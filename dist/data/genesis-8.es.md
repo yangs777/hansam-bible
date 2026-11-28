@@ -1,6 +1,6 @@
-# Génesis 8:1–14
+# Génesis 8:1–19
 
-Hansam Yang · Original Bible · v0.4.37
+Hansam Yang · Original Bible · v0.4.38
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -50,6 +50,10 @@ Previous v0.4.36
 
 Dios se acordó de Noé, de todos los animales silvestres y de todo el ganado que estaban con él en el arca. Dios hizo pasar un viento sobre la tierra, y las aguas se calmaron.
 
+Previous v0.4.37
+
+Dios se acordó de Noé, de todos los animales silvestres y de todo el ganado que estaban con él en el arca. Dios hizo pasar un viento sobre la tierra, y las aguas se calmaron.
+
 ## 2 · HYB.GEN.008.002
 
 Hebrew display (MT/WLC): וַיִּסָּֽכְרוּ֙ מַעְיְנֹ֣ת תְּה֔וֹם וַֽאֲרֻבֹּ֖ת הַשָּׁמָ֑יִם וַיִּכָּלֵ֥א הַגֶּ֖שֶׁם מִן־הַשָּׁמָֽיִם׃
@@ -85,6 +89,10 @@ Previous v0.4.35
 Se cerraron las fuentes del abismo y las compuertas de los cielos, y cesó la lluvia que caía del cielo.
 
 Previous v0.4.36
+
+Se cerraron las fuentes del abismo y las compuertas de los cielos, y cesó la lluvia que caía del cielo.
+
+Previous v0.4.37
 
 Se cerraron las fuentes del abismo y las compuertas de los cielos, y cesó la lluvia que caía del cielo.
 
@@ -126,6 +134,10 @@ Previous v0.4.36
 
 Las aguas siguieron retirándose de la tierra y habían disminuido al final de los ciento cincuenta días.
 
+Previous v0.4.37
+
+Las aguas siguieron retirándose de la tierra y habían disminuido al final de los ciento cincuenta días.
+
 ## 4 · HYB.GEN.008.004
 
 Hebrew display (MT/WLC): וַתָּ֤נַח הַתֵּבָה֙ בַּחֹ֣דֶשׁ הַשְּׁבִיעִ֔י בְּשִׁבְעָה־עָשָׂ֥ר י֖וֹם לַחֹ֑דֶשׁ עַ֖ל הָרֵ֥י אֲרָרָֽט׃
@@ -161,6 +173,10 @@ Previous v0.4.35
 El día diecisiete del séptimo mes, el arca reposó en los montes de Ararat.
 
 Previous v0.4.36
+
+El día diecisiete del séptimo mes, el arca reposó en los montes de Ararat.
+
+Previous v0.4.37
 
 El día diecisiete del séptimo mes, el arca reposó en los montes de Ararat.
 
@@ -202,6 +218,10 @@ Previous v0.4.36
 
 Las aguas siguieron menguando hasta el décimo mes; el primer día del décimo mes aparecieron las cumbres de los montes.
 
+Previous v0.4.37
+
+Las aguas siguieron menguando hasta el décimo mes; el primer día del décimo mes aparecieron las cumbres de los montes.
+
 ## 6 · HYB.GEN.008.006
 
 Hebrew display (MT/WLC): וַֽיְהִ֕י מִקֵּ֖ץ אַרְבָּעִ֣ים י֑וֹם וַיִּפְתַּ֣ח נֹ֔חַ אֶת־חַלּ֥וֹן הַתֵּבָ֖ה אֲשֶׁ֥ר עָשָֽׂה׃
@@ -240,6 +260,10 @@ Previous v0.4.36
 
 Al cabo de cuarenta días, Noé abrió la ventana del arca que había hecho.
 
+Previous v0.4.37
+
+Al cabo de cuarenta días, Noé abrió la ventana del arca que había hecho.
+
 ## 7 · HYB.GEN.008.007
 
 Hebrew display (MT/WLC): וַיְשַׁלַּ֖ח אֶת־הָֽעֹרֵ֑ב וַיֵּצֵ֤א יָצוֹא֙ וָשׁ֔וֹב עַד־יְבֹ֥שֶׁת הַמַּ֖יִם מֵעַ֥ל הָאָֽרֶץ׃
@@ -273,6 +297,10 @@ Previous v0.4.35
 Soltó al cuervo, que salió y estuvo yendo y viniendo hasta que se secaron las aguas sobre la tierra.
 
 Previous v0.4.36
+
+Soltó al cuervo, que salió y estuvo yendo y viniendo hasta que se secaron las aguas sobre la tierra.
+
+Previous v0.4.37
 
 Soltó al cuervo, que salió y estuvo yendo y viniendo hasta que se secaron las aguas sobre la tierra.
 
@@ -314,6 +342,10 @@ Previous v0.4.36
 
 Luego soltó a la paloma de su lado para ver si las aguas habían bajado de la superficie del suelo.
 
+Previous v0.4.37
+
+Luego soltó a la paloma de su lado para ver si las aguas habían bajado de la superficie del suelo.
+
 ## 9 · HYB.GEN.008.009
 
 Hebrew display (MT/WLC): וְלֹֽא־מָצְאָה֩ הַיּוֹנָ֨ה מָנ֜וֹחַ לְכַף־רַגְלָ֗הּ וַתָּ֤שָׁב אֵלָיו֙ אֶל־הַתֵּבָ֔ה כִּי־מַ֖יִם עַל־פְּנֵ֣י כָל־הָאָ֑רֶץ וַיִּשְׁלַ֤ח יָדוֹ֙ וַיִּקָּחֶ֔הָ וַיָּבֵ֥א אֹתָ֛הּ אֵלָ֖יו אֶל־הַתֵּבָֽה׃
@@ -349,6 +381,10 @@ Final opinion (Korean original): Gemini의 발바닥 어휘 보존 제안을 수
 Counterargument (Korean): 발바닥이 쉴 곳은 원어 신체 표현을 드러내지만 자연스러운 한국어보다 다소 직역투다. 잡아 역시 원문의 폭넓은 취함 동사를 구체화한 선택이며 받았다는 대안도 가능하다.
 
 Previous v0.4.36
+
+La paloma no encontró dónde posar la planta de su pie y volvió a él, al arca, porque había agua sobre la superficie de toda la tierra. Él extendió la mano, la tomó y la metió consigo en el arca.
+
+Previous v0.4.37
 
 La paloma no encontró dónde posar la planta de su pie y volvió a él, al arca, porque había agua sobre la superficie de toda la tierra. Él extendió la mano, la tomó y la metió consigo en el arca.
 
@@ -390,6 +426,10 @@ Previous v0.4.36
 
 Esperó otros siete días y volvió a soltar a la paloma desde el arca.
 
+Previous v0.4.37
+
+Esperó otros siete días y volvió a soltar a la paloma desde el arca.
+
 ## 11 · HYB.GEN.008.011
 
 Hebrew display (MT/WLC): וַתָּבֹ֨א אֵלָ֤יו הַיּוֹנָה֙ לְעֵ֣ת עֶ֔רֶב וְהִנֵּ֥ה עֲלֵה־זַ֖יִת טָרָ֣ף בְּפִ֑יהָ וַיֵּ֣דַע נֹ֔חַ כִּי־קַ֥לּוּ הַמַּ֖יִם מֵעַ֥ל הָאָֽרֶץ׃
@@ -428,6 +468,10 @@ Previous v0.4.36
 
 La paloma vino a él al atardecer, y en su pico había una hoja de olivo recién arrancada. Noé supo que las aguas habían bajado de la tierra.
 
+Previous v0.4.37
+
+La paloma vino a él al atardecer, y en su pico había una hoja de olivo recién arrancada. Noé supo que las aguas habían bajado de la tierra.
+
 ## 12 · HYB.GEN.008.012
 
 Hebrew display (MT/WLC): וַיִּיָּ֣חֶל ע֔וֹד שִׁבְעַ֥ת יָמִ֖ים אֲחֵרִ֑ים וַיְשַׁלַּח֙ אֶת־הַיּוֹנָ֔ה וְלֹֽא־יָסְפָ֥ה שׁוּב־אֵלָ֖יו עֽוֹד׃
@@ -455,6 +499,10 @@ Esperó otros siete días y soltó a la paloma. Esta ya no volvió a él.
 Final opinion (Korean original): 추가 이레·재방출·미귀환을 보존하고 주어 전환을 명확히 한다. 한국어 다시/더 중복 지적을 수용해 이레를 더 기다린 뒤로 다듬는다. BDB 전사 j.bf.aa의 니팔 기다리다와 문맥이 번역을 지지한다. 피엘 형태만으로 강조·사역 의미를 단정했던 초기 Gemini 설명은 채택하지 않는다. 스페인어 soltó a la paloma는 새를 내보내는 자연스러운 문맥 번역이므로 유지한다.
 
 Counterargument (Korean): 니팔 표기와 어근 논의는 현대 장치·독립 증인 대조 없이 전승의 우선순위로 확정하지 않는다. 미귀환 진술은 새의 이후 생존·행방을 말하지 않는다.
+
+Previous v0.4.37
+
+Esperó otros siete días y soltó a la paloma. Esta ya no volvió a él.
 
 ## 13 · HYB.GEN.008.013
 
@@ -484,6 +532,10 @@ Final opinion (Korean original): 601년·첫째 달·첫날과 방주 덮개·�
 
 Counterargument (Korean): 그리스어가 다른 히브리어를 반영할 가능성을 배제하지 못한다. 장치와 독립 히브리어 증인 대조가 없어 더 이른 읽기는 미확정이다. 601년을 노아의 나이로 이해하는 문맥과 이 절에 나이 명시가 없는 점을 구별한다.
 
+Previous v0.4.37
+
+En el año seiscientos uno, en el primer mes, el primer día del mes, las aguas se habían secado de sobre la tierra. Noé quitó la cubierta del arca y vio que la superficie del suelo estaba seca.
+
 ## 14 · HYB.GEN.008.014
 
 Hebrew display (MT/WLC): וּבַחֹ֨דֶשׁ֙ הַשֵּׁנִ֔י בְּשִׁבְעָ֧ה וְעֶשְׂרִ֛ים י֖וֹם לַחֹ֑דֶשׁ יָבְשָׁ֖ה הָאָֽרֶץ׃
@@ -512,6 +564,150 @@ Final opinion (Korean original): 둘째 달27일과 땅의 마름을 보존한�
 
 Counterargument (Korean): 같은 마르다로 옮기면 두 어근과 날짜 차이가 번역 표면에서 약해질 수 있으나 어근만으로 엄격한 단계론을 입증하지 못한다. 영어 had dried out 자체가 언제나 완전건조를 뜻한다는 Gemini 일반화도 채택하지 않는다.
 
+Previous v0.4.37
+
+En el segundo mes, el día veintisiete del mes, la tierra estaba seca.
+
+## 15 · HYB.GEN.008.015
+
+Hebrew display (MT/WLC): וַיְדַבֵּ֥ר אֱלֹהִ֖ים אֶל־נֹ֥חַ לֵאמֹֽר׃
+
+Dios habló a Noé y le dijo:
+
+Nota 10: La edición griega de Swete (1901, vol.I, p.13) dice Señor Dios; el hebreo fijado solo dice Dios. Se conserva provisionalmente el hebreo directo; el griego puede explicitar el título en contexto. No se determina otra base hebrea ni la prioridad textual sin cotejar el aparato moderno y testigos hebreos independientes.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.8.15
+
+### Traducción seleccionada: mejor opción actual
+
+하나님이 말씀하셨다는 정형 도입을 현대 한국어로 자연화한다. 이르시되라는 문체는 기존 장의 문체와 맞지 않아 채택하지 않는다. 고정 히브리어의 אֱלֹהִים을 본문에 두고 실제 읽은 그리스어의 긴 신명은 각주에 둔다.
+
+#### gemini-3.8-flash-medium
+
+Y habló Dios a Noé, diciendo:
+
+Final opinion (Korean original): 신명 표기에서 히브리어 엘로힘(אֱלֹהִים)을 정확히 보존하고, 과도한 고어체 번역을 지양하며 삼언어의 대응을 직관적이고 일관되게 확정합니다.
+
+#### gpt-6.1-sol
+
+Dios habló a Noé y le dijo:
+
+Final opinion (Korean original): 제공된 고정 히브리어·실제 모델 응답·직접 열람한 그리스어 인쇄판 관찰을 대조한 현 편집자의 최종 의견: 하나님이 말씀하셨다는 정형 도입을 현대 한국어로 자연화한다. 이르시되라는 문체는 기존 장의 문체와 맞지 않아 채택하지 않는다. 고정 히브리어의 אֱלֹהִים을 본문에 두고 실제 읽은 그리스어의 긴 신명은 각주에 둔다.
+
+Counterargument (Korean): 그리스어의 긴 호칭이 다른 히브리어를 반영했을 가능성은 배제하지 못하나 직접 증거가 없어 더 이른 읽기는 결정하지 않는다.
+
+## 16 · HYB.GEN.008.016
+
+Hebrew display (MT/WLC): צֵ֖א מִן־הַתֵּבָ֑ה אַתָּ֕ה וְאִשְׁתְּךָ֛ וּבָנֶ֥יךָ וּנְשֵֽׁי־בָנֶ֖יךָ אִתָּֽךְ׃
+
+«Sal del arca, tú y tu mujer, tus hijos y las mujeres de tus hijos contigo.
+
+Nota 11: Las mujeres de tus hijos se expresa en coreano como nueras. El mandato singular se dirige a Noé e incluye a su familia. El hebreo fijado y Swete (p.13) enumeran aquí a Noé, su mujer, sus hijos y sus nueras. No se verificó otra lectura hebrea; faltan el aparato moderno y testigos independientes. Se sigue provisionalmente el hebreo directo sin inventar variantes.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.8.16
+
+### Traducción seleccionada: mejor opción actual
+
+노아에게 주어진 단수 명령과 네 아내·아들들·며느리들의 동반 관계 및 순서를 보존한다. Gemini 초기의 며느리들이라는 종결은 독립 서술처럼 들려 채택하지 않는다. OSHB의 אִתָּךְ 여성형 표기와 문맥상 노아 지시를 구별하며 성별 형태만으로 수신자를 바꾸지 않는다.
+
+#### gemini-3.8-flash-medium
+
+“Sal del arca, tú y tu mujer, y tus hijos y las mujeres de tus hijos contigo.
+
+Final opinion (Korean original): 18절의 실제 하선 순서(남성 그룹-여성 그룹)와 대비되는 16절의 명령 순서(부부 단위 짝)를 의도적으로 왜곡하지 않고 그대로 반영한 번역안입니다.
+
+#### gpt-6.1-sol
+
+«Sal del arca, tú y tu mujer, tus hijos y las mujeres de tus hijos contigo.
+
+Final opinion (Korean original): 제공된 고정 히브리어·실제 모델 응답·직접 열람한 그리스어 인쇄판 관찰을 대조한 현 편집자의 최종 의견: 노아에게 주어진 단수 명령과 네 아내·아들들·며느리들의 동반 관계 및 순서를 보존한다. Gemini 초기의 며느리들이라는 종결은 독립 서술처럼 들려 채택하지 않는다. OSHB의 אִתָּךְ 여성형 표기와 문맥상 노아 지시를 구별하며 성별 형태만으로 수신자를 바꾸지 않는다.
+
+Counterargument (Korean): 휴지형 형태의 역사적 기원은 제공된 OSHB 태그만으로 확정하지 않는다. 문법 주석과 원문 단어를 구별하고 별도 신학적 가족 위계를 만들지 않는다.
+
+## 17 · HYB.GEN.008.017
+
+Hebrew display (MT/WLC): כָּל־הַחַיָּ֨ה אֲשֶֽׁר־אִתְּךָ֜ מִכָּל־בָּשָׂ֗ר בָּע֧וֹף וּבַבְּהֵמָ֛ה וּבְכָל־הָרֶ֛מֶשׂ הָרֹמֵ֥שׂ עַל־הָאָ֖רֶץ הוצא אִתָּ֑ךְ וְשָֽׁרְצ֣וּ בָאָ֔רֶץ וּפָר֥וּ וְרָב֖וּ עַל־הָאָֽרֶץ׃
+
+Saca contigo a todos los seres vivos que están contigo, de toda carne: las aves, el ganado y todo lo que se arrastra por la tierra, para que pululen por la tierra, sean fecundos y se multipliquen en ella».
+
+Nota 12: WLC/OSHB distingue la forma escrita, ketiv הוצא, y la leída, qere הַיְצֵ֣א. Se conserva la primera en el texto mostrado y la segunda por separado; ambas permiten sacar, sin demostrar salida forzada o voluntaria. Swete (p.13) termina con dos imperativos plurales de segunda persona sobre el aumento; el hebreo tiene tres verbos plurales de tercera persona referidos a los seres vivos. Se sigue provisionalmente el hebreo directo. Sin el aparato moderno y testigos hebreos independientes, la prioridad queda abierta.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.8.17
+
+### Traducción seleccionada: mejor opción actual
+
+고정 XML의 케티브 הוצא를 표시문에 두고 별도 케레 הַיְצֵ֣א를 해시로 묶은 메타데이터와 각주에 보존한다. 둘 다 OSHB에서 사역 명령형으로 태그되어 있다. 케티브가 절대부정사일 수도 있다는 Gemini 초기 추정은 별도 문법 근거가 없어 채택하지 않는다. 한국어 모든 생물과 목록은 מכל בשר의 포괄 범위를 자연화한다. שרץ·פרה·רבה 세 동사 및 생물들이라는 주어를 살리고 명령에 잇는 목적/결과 의미로 옮긴다. 그리스어의 2인칭 복수 두 명령과 구별한다.
+
+#### gemini-3.8-flash-medium
+
+Saca contigo todo ser viviente de toda carne que está contigo: las aves, el ganado y todo reptil que se arrastra sobre la tierra; y bullan en la tierra, y sean fecundos y se multipliquen sobre la tierra.”
+
+Final opinion (Korean original): 케티브와 케레의 자음/낭독 전승 차이를 각주로 균형 있게 설명하고, 번성 3동사의 주어(동물들)와 법(결과/목적적 완료연결법)을 정확히 살려 번역과 각주를 완성합니다.
+
+#### gpt-6.1-sol
+
+Saca contigo a todos los seres vivos que están contigo, de toda carne: las aves, el ganado y todo lo que se arrastra por la tierra, para que pululen por la tierra, sean fecundos y se multipliquen en ella».
+
+Final opinion (Korean original): 제공된 고정 히브리어·실제 모델 응답·직접 열람한 그리스어 인쇄판 관찰을 대조한 현 편집자의 최종 의견: 고정 XML의 케티브 הוצא를 표시문에 두고 별도 케레 הַיְצֵ֣א를 해시로 묶은 메타데이터와 각주에 보존한다. 둘 다 OSHB에서 사역 명령형으로 태그되어 있다. 케티브가 절대부정사일 수도 있다는 Gemini 초기 추정은 별도 문법 근거가 없어 채택하지 않는다. 한국어 모든 생물과 목록은 מכל בשר의 포괄 범위를 자연화한다. שרץ·פרה·רבה 세 동사 및 생물들이라는 주어를 살리고 명령에 잇는 목적/결과 의미로 옮긴다. 그리스어의 2인칭 복수 두 명령과 구별한다.
+
+Counterargument (Korean): 모든 육체를 한국어 본문에서 문자 그대로 반복하지 않아 히브리어의 동격·포괄 표현이 약해질 수 있다. 케레를 표시 기본형으로 삼는 편집 방식도 가능하나 이번 판은 고정 자음 본문을 유지하고 낭독 형태를 숨기지 않는다. 완전한 동의어나 강제/자발 차이를 확정하지 않는다.
+
+## 18 · HYB.GEN.008.018
+
+Hebrew display (MT/WLC): וַיֵּ֖צֵא־נֹ֑חַ וּבָנָ֛יו וְאִשְׁתּ֥וֹ וּנְשֵֽׁי־בָנָ֖יו אִתּֽוֹ׃
+
+Salió Noé, y con él sus hijos, su mujer y las mujeres de sus hijos.
+
+Nota 13: El hebreo enumera a Noé, sus hijos, su mujer y sus nueras; Swete (p.13) pone a la mujer antes de los hijos, como en el v.16. El griego puede armonizar las listas; se conserva provisionalmente el hebreo directo. El orden no prueba separación ni reunión de parejas. Sin cotejo del aparato moderno y testigos hebreos independientes, la prioridad queda abierta.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.8.18
+
+### Traducción seleccionada: mejor opción actual
+
+히브리어의 노아·아들들·아내·며느리 순서와 동반 관계를 유지한다. 실제 읽은 그리스어의 아내·아들들 순서는 각주에 둔다. Gemini 초기 및 최종의 실제 하선 대열·남성 먼저 여성 뒤라는 단정은 명사 열거만으로 입증되지 않아 배제한다.
+
+#### gemini-3.8-flash-medium
+
+Salió, pues, Noé, y sus hijos, y su mujer, y las mujeres de sus hijos con él.
+
+Final opinion (Korean original): 히브리어 저본의 고유한 가족 나열 순서를 정직하게 반영하여 16절과의 서사적 긴장과 배치를 온전히 살립니다.
+
+#### gpt-6.1-sol
+
+Salió Noé, y con él sus hijos, su mujer y las mujeres de sus hijos.
+
+Final opinion (Korean original): 제공된 고정 히브리어·실제 모델 응답·직접 열람한 그리스어 인쇄판 관찰을 대조한 현 편집자의 최종 의견: 히브리어의 노아·아들들·아내·며느리 순서와 동반 관계를 유지한다. 실제 읽은 그리스어의 아내·아들들 순서는 각주에 둔다. Gemini 초기 및 최종의 실제 하선 대열·남성 먼저 여성 뒤라는 단정은 명사 열거만으로 입증되지 않아 배제한다.
+
+Counterargument (Korean): 문장상 열거 순서는 분명하지만 실제 공간 대열이나 시간차를 알려 주지는 않는다. 그리스어 순서가 조화인지 다른 저본인지 장치 미대조로 미확정이다.
+
+## 19 · HYB.GEN.008.019
+
+Hebrew display (MT/WLC): כָּל־הַֽחַיָּ֗ה כָּל־הָרֶ֨מֶשׂ֙ וְכָל־הָע֔וֹף כֹּ֖ל רוֹמֵ֣שׂ עַל־הָאָ֑רֶץ לְמִשְׁפְּחֹ֣תֵיהֶ֔ם יָצְא֖וּ מִן־הַתֵּבָֽה׃
+
+Todos los animales silvestres, todos los seres que se arrastran y todas las aves, todo lo que se mueve por la tierra, salieron del arca por familias.
+
+Nota 14: El hebreo enumera seres vivos, seres que se arrastran, aves y todo lo que se mueve, por sus familias; el coreano dice grupos en este contexto animal. Swete (p.13) enumera animales silvestres, ganado, aves y reptiles, según su género. No se establecen taxones biológicos modernos. Se conserva provisionalmente el hebreo directo; falta cotejar el aparato moderno y testigos hebreos independientes para decidir entre reformulación traductora y otra base hebrea.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.8.19
+
+### Traducción seleccionada: mejor opción actual
+
+들짐승·기어 다니는 것·새와 총괄 움직임 표현 및 무리별 퇴장을 옮긴다. משפחות는 동물 문맥에서 무리별로 자연화하고 영어·스페인어는 가족 표현을 유지한다. 현대 종·과·짝을 역수입하지 않는다. 그리스어 동물 목록과 종류별 표현은 각주로 분리한다. Gemini 최종의 질서정연함·저자의 의도 단정은 복수 동사와 가족 표현만으로 입증되지 않아 본문에 더하지 않는다.
+
+#### gemini-3.8-flash-medium
+
+Todos los animales, todo reptil y toda ave, todo lo que se mueve sobre la tierra, salieron del arca según sus familias.
+
+Final opinion (Korean original): 동물들의 독특한 하선 질서를 나타내는 מִשְׁפָּחָה의 언어적 특성을 한국어 '무리별로', 영어 'by their families', 스페인어 'por familias'로 삼언어 일관성 있게 확정합니다.
+
+#### gpt-6.1-sol
+
+Todos los animales silvestres, todos los seres que se arrastran y todas las aves, todo lo que se mueve por la tierra, salieron del arca por familias.
+
+Final opinion (Korean original): 제공된 고정 히브리어·실제 모델 응답·직접 열람한 그리스어 인쇄판 관찰을 대조한 현 편집자의 최종 의견: 들짐승·기어 다니는 것·새와 총괄 움직임 표현 및 무리별 퇴장을 옮긴다. משפחות는 동물 문맥에서 무리별로 자연화하고 영어·스페인어는 가족 표현을 유지한다. 현대 종·과·짝을 역수입하지 않는다. 그리스어 동물 목록과 종류별 표현은 각주로 분리한다. Gemini 최종의 질서정연함·저자의 의도 단정은 복수 동사와 가족 표현만으로 입증되지 않아 본문에 더하지 않는다.
+
+Counterargument (Korean): משפחות의 혈연 비유가 한국어 무리에서 덜 드러날 수 있어 직역을 각주로 알린다. 총괄구의 범위와 그리스어의 다른 목록이 다른 저본인지 번역상 정리인지는 확정하지 않는다.
+
 ## Notes
 
 Viento en el v.1 sigue el contexto; quedan abiertas las asociaciones de espíritu/aliento. Swete1901 p.12 incluye una lista más larga de aves y reptiles, sin establecer su base hebrea. El v.3 conserva el retroceso continuo y el fin de150 días sin añadir otro período.
@@ -520,11 +716,11 @@ En el v.4 WLC y las consonantes examinadas de Leningrado5r leen diecisiete; Swet
 
 La entrada es una transcripción digital. Se distinguen fotografías, ediciones académicas, traducciones antiguas y morfología. El cotejo completo y la revisión especializada quedan pendientes.
 
-Las lecturas alternativas, motivos de selección, explicaciones y lagunas de consulta de los vv.6–14 figuran en sus notas.
+Las otras lecturas, motivos, explicaciones y lagunas de consulta figuran en las notas de los versículos correspondientes.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 8:1–14 (es), research pilot v0.4.37. https://yangs777.github.io/hansam-bible/es/genesis-8/
+Hansam Yang. Original Bible: Genesis 8:1–19 (es), research pilot v0.4.38. https://yangs777.github.io/hansam-bible/es/genesis-8/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
