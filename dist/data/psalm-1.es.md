@@ -1,6 +1,6 @@
 # Salmo 1
 
-Hansam Yang · Original Bible · v0.4.38
+Hansam Yang · Original Bible · v0.4.39
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -175,6 +175,10 @@ Previous v0.4.36
 Dichosa la persona que no camina según el consejo de los malvados, ni se detiene en el camino de los pecadores, ni se sienta en el asiento de los burladores.
 
 Previous v0.4.37
+
+Dichosa la persona que no camina según el consejo de los malvados, ni se detiene en el camino de los pecadores, ni se sienta en el asiento de los burladores.
+
+Previous v0.4.38
 
 Dichosa la persona que no camina según el consejo de los malvados, ni se detiene en el camino de los pecadores, ni se sienta en el asiento de los burladores.
 
@@ -368,6 +372,10 @@ Previous v0.4.37
 
 Más bien, su deleite está en la instrucción de YHWH, y la recita día y noche.
 
+Previous v0.4.38
+
+Más bien, su deleite está en la instrucción de YHWH, y la recita día y noche.
+
 Previous v0.4.4
 
 Más bien, su deleite está en la instrucción de YHWH, y la recita día y noche.
@@ -555,6 +563,10 @@ Previous v0.4.36
 Es como un árbol plantado junto a canales de agua, que da su fruto a su tiempo y cuya hoja no se marchita. Todo lo que hace prospera.
 
 Previous v0.4.37
+
+Es como un árbol plantado junto a canales de agua, que da su fruto a su tiempo y cuya hoja no se marchita. Todo lo que hace prospera.
+
+Previous v0.4.38
 
 Es como un árbol plantado junto a canales de agua, que da su fruto a su tiempo y cuya hoja no se marchita. Todo lo que hace prospera.
 
@@ -748,6 +760,10 @@ Previous v0.4.37
 
 ¡No así los malvados! Son como el tamo que el viento se lleva.
 
+Previous v0.4.38
+
+¡No así los malvados! Son como el tamo que el viento se lleva.
+
 Previous v0.4.4
 
 ¡No así los malvados! Son como el tamo que el viento se lleva.
@@ -935,6 +951,10 @@ Previous v0.4.36
 Por eso los malvados no se mantendrán en pie en el juicio, ni los pecadores en la asamblea de los justos.
 
 Previous v0.4.37
+
+Por eso los malvados no se mantendrán en pie en el juicio, ni los pecadores en la asamblea de los justos.
+
+Previous v0.4.38
 
 Por eso los malvados no se mantendrán en pie en el juicio, ni los pecadores en la asamblea de los justos.
 
@@ -1128,6 +1148,10 @@ Previous v0.4.37
 
 Porque YHWH conoce el camino de los justos, pero el camino de los malvados perece.
 
+Previous v0.4.38
+
+Porque YHWH conoce el camino de los justos, pero el camino de los malvados perece.
+
 Previous v0.4.4
 
 Porque YHWH conoce el camino de los justos, pero el camino de los malvados perece.
@@ -1162,7 +1186,7 @@ En el versículo 6, lo que perece es ‘el camino de los malvados’. El versíc
 
 ## Citation
 
-Hansam Yang. Original Bible: Psalm 1:1–6 (es), research pilot v0.4.38. https://yangs777.github.io/hansam-bible/es/psalm-1/
+Hansam Yang. Original Bible: Psalm 1:1–6 (es), research pilot v0.4.39. https://yangs777.github.io/hansam-bible/es/psalm-1/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
