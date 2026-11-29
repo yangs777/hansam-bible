@@ -1,12 +1,12 @@
-# Genesis 9:1–5
+# Genesis 9:1–10
 
-Hansam Yang · Original Bible · v0.4.40
+Hansam Yang · Original Bible · v0.4.41
 
 AI-assisted translation draft · specialist and native-language review pending
 
 This is a research draft. It does not claim discovery of an autograph or a complete reconstruction of the earliest text.
 
-God blesses Noah and his sons and speaks about life and blood. Pinned Hebrew is followed provisionally; other readings and reasons remain in verse footnotes.
+God speaks to Noah and his sons about life and blood and establishes a covenant with them, their descendants and living creatures. The text is provisional; other readings and reasons are preserved in verse footnotes.
 
 Basis: WLC 4.20/OSHB 고정 전사의 방어 가능한 잠정 저본. GPT·Gemini 독립 초기안과 실제 최종 교차·난구 검토, 기존 Claude 초안 비교. Swete1901 제1권13–14쪽 주본문 직접 열람, 레닌그라드5v 핵심자음 한정 확인. 대안·사유·접근 공백은 절 각주. 현대 비평장치·독립 히브리어 증인 전면 대조·인간 전문가 검수 미완료.
 
@@ -46,6 +46,10 @@ Final opinion (Korean original): 현 Codex GPT 편집자의 실제 최종 의견
 
 Counterargument (Korean): 그리스어 추가가 원래 있었을 가능성을 장치 미대조 상태에서 배제할 수 없다. 조화적 확대는 가능한 설명이지 입증된 전승사가 아니다.
 
+Previous v0.4.40
+
+God blessed Noah and his sons and said to them, “Be fruitful and multiply and fill the earth.
+
 ## 2 · HYB.GEN.009.002
 
 Hebrew display (MT/WLC): וּמוֹרַאֲכֶ֤ם וְחִתְּכֶם֙ יִֽהְיֶ֔ה עַ֚ל כָּל־חַיַּ֣ת הָאָ֔רֶץ וְעַ֖ל כָּל־ע֣וֹף הַשָּׁמָ֑יִם בְּכֹל֩ אֲשֶׁ֨ר תִּרְמֹ֧שׂ הָֽאֲדָמָ֛ה וּֽבְכָל־דְּגֵ֥י הַיָּ֖ם בְּיֶדְכֶ֥ם נִתָּֽנוּ׃
@@ -81,6 +85,10 @@ Final opinion (Korean original): 현 Codex GPT 편집자의 실제 최종 의견
 
 Counterargument (Korean): תרמש האדמה의 여성형 일치는 확인되지만 구문의 의미는 형태 주석만으로 완전히 결정되지 않는다. 모든 목록을 두려움에 연결하는 해석과 뒤 증여에 더 긴밀히 연결하는 해석이 가능하다. 손은 원문에서 단수 집합 관용이나 영어 복수 hands도 관용적 자연화다.
 
+Previous v0.4.40
+
+Every animal of the earth and every bird of the heavens, all that moves on the ground and all the fish of the sea will fear and dread you. They have been given into your hands.
+
 ## 3 · HYB.GEN.009.003
 
 Hebrew display (MT/WLC): כָּל־רֶ֨מֶשׂ֙ אֲשֶׁ֣ר הוּא־חַ֔י לָכֶ֥ם יִהְיֶ֖ה לְאָכְלָ֑ה כְּיֶ֣רֶק עֵ֔שֶׂב נָתַ֥תִּי לָכֶ֖ם אֶת־כֹּֽל׃
@@ -115,6 +123,10 @@ Final opinion (Korean original): 현 Codex GPT 편집자의 실제 최종 의견
 
 Counterargument (Korean): 현재형 증여를 원문의 엄숙성을 약화한다고 단정할 근거는 없다. רמש를 현대 분류의 특정 동물군으로 한정하거나 푸른 식물을 현대 채소류로만 좁히지 않는다.
 
+Previous v0.4.40
+
+Every moving thing that is alive will be food for you. As with the green plants, I have given you all these things.
+
 ## 4 · HYB.GEN.009.004
 
 Hebrew display (MT/WLC): אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃
@@ -148,6 +160,10 @@ But you must not eat flesh with its life, that is, its blood.
 Final opinion (Korean original): 현 Codex GPT 편집자의 실제 최종 의견: 피를 생명의 설명적 동격으로 읽고 함께라는 동반 상태를 세 언어에 유지한다. 직접 고정 히브리어와 레닌그라드 핵심자음 한정 확인을 바탕으로 잠정 선택한다. 그리스어의 생명의 피 결합 및 살아 있는 고기 해석은 각주로 구별한다.
 
 Counterargument (Korean): 살아 있는 동물에서 살을 떼는 특정 행위 금지로 해석할 수 있으나 본문 자체가 두 세부 금지를 모두 문법적으로 확정한다고 주장할 수 없다. 동격은 유력한 해석이며 독립 증인 대조를 대신하지 않는다.
+
+Previous v0.4.40
+
+But you must not eat flesh with its life, that is, its blood.
 
 ## 5 · HYB.GEN.009.005
 
@@ -185,6 +201,180 @@ Final opinion (Korean original): 현 Codex GPT 편집자의 실제 최종 의견
 
 Counterargument (Korean): 각 사람에게 그 동료의 생명에 대한 책임을 묻는다는 번역은 압축된 히브리어 관계의 해석이다. 생명을 요구한다라는 더 직접적인 법적 표현도 가능하며, 이 절만으로 특정 형벌 집행 절차·대속자 개념을 본문에 추가하지 않는다.
 
+Previous v0.4.40
+
+And for your lifeblood I will surely demand an accounting. From every animal I will demand it; and from humankind, from each person, I will demand an accounting for the life of their fellow human.
+
+## 6 · HYB.GEN.009.006
+
+Hebrew display (MT/WLC): שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃
+
+Whoever sheds human blood, by a human shall that person’s blood be shed, for God made humankind in the image of God.
+
+Footnote 6: Ba-adam is provisionally read as “by a human.” Swete’s Greek (1901, vol.I, p.14) expresses recompense for blood and later has “I made,” unlike Hebrew’s “he made.” Hebrew’s agent reading and third person are retained without specifying an executing authority or procedure. Uninspected modern apparatus and independent Hebrew witnesses leave the Greek’s Hebrew background and priority unresolved.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.6
+
+### Current best selected translation
+
+בָּאָדָם을 평행구조에서 사람에 의해로 잠정 읽고 피의 수동 표현과 עשה의3인칭 창조 주어를 보존한다. 그리스어 대가·1인칭 차이는 각주로 둔다. 문법만으로 구체 사법기관·형벌절차를 확정하지 않는다.
+
+#### claude-sonnet-5-5
+
+Whoever sheds the blood of man, by man shall his blood be shed, for God made man in his own image.
+
+Final opinion (Korean original): '사람에 의해'로 잠정 정리한다.
+
+#### gemini-3.8-flash-medium
+
+Whoever sheds the blood of man, by man shall his blood be shed; for in the image of God He made man.
+
+Final opinion (Korean original): 고정 WLC 본문의 자음과 통사론을 신뢰하여 3인칭 동사 עָשָׂה(하나님께서 만드셨다)와 도구·행위자격 בָּאָדָם(사람에 의해)을 잠정 본문으로 확정합니다. 기존 클로드 초안의 '자기 형상대로'는 원문의 3인칭 신명 대격(하나님의 형상으로)을 대명사로 자의적 단순화한 결함이 있으므로 이를 바로잡습니다.
+
+#### gpt-6.1-sol
+
+Whoever sheds human blood, by a human shall that person’s blood be shed, for God made humankind in the image of God.
+
+Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: בָּאָדָם을 평행구조에서 사람에 의해로 잠정 읽고 피의 수동 표현과 עשה의3인칭 창조 주어를 보존한다. 그리스어 대가·1인칭 차이는 각주로 둔다. 문법만으로 구체 사법기관·형벌절차를 확정하지 않는다.
+
+Counterargument (Korean): בָּאָדָם의 대가·처소 해석과 그리스어1인칭이 경쟁 가능하다. 행위자 해석이 문맥상 유력하나 현대 장치·독립 증인 미대조로 최초 읽기를 단정할 수 없다.
+
+## 7 · HYB.GEN.009.007
+
+Hebrew display (MT/WLC): וְאַתֶּ֖ם פְּר֣וּ וּרְב֑וּ שִׁרְצ֥וּ בָאָ֖רֶץ וּרְבוּ־בָֽהּ׃
+
+And you, be fruitful and multiply; teem on the earth and multiply in it.”
+
+Footnote 7: Pinned Hebrew has four commands, including repeated multiplication. Shirtzu is rendered “teem”; Swete’s Greek (p.14) instead expresses filling the earth. Its final command also means multiplication, providing no evidence here for “rule.” Hebrew’s wording is provisionally retained; modern apparatus and independent Hebrew witnesses remain uncollated.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.7
+
+### Current best selected translation
+
+네 명령과 두 번의 번성을 유지하고 שרצו를 땅에 가득 퍼지다로 자연화한다.9:1부터 이어진 발화를 닫는다. 실제 Swete의 채움·번성과 달리 지배 명령을 역본에 귀속한 초기 추정을 철회한다.
+
+#### claude-sonnet-5-5
+
+And you, be fruitful and multiply, increase greatly on the earth and multiply in it."
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-3.8-flash-medium
+
+And as for you, be fruitful and multiply; teem on the earth and multiply in it.
+
+Final opinion (Korean original): MT 자음 전승이 확고하며, Swete 14쪽 스캔에서도 해당 구문이 번성(πληθύνεσθε)으로 확인되어 칠십인역을 '지배하라'의 근거로 삼으려던 초기 가설은 철회되었습니다. 생명의 보존과 왕성한 확산을 강조하는 MT의 반복 구조를 그대로 채택합니다.
+
+#### gpt-6.1-sol
+
+And you, be fruitful and multiply; teem on the earth and multiply in it.”
+
+Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: 네 명령과 두 번의 번성을 유지하고 שרצו를 땅에 가득 퍼지다로 자연화한다.9:1부터 이어진 발화를 닫는다. 실제 Swete의 채움·번성과 달리 지배 명령을 역본에 귀속한 초기 추정을 철회한다.
+
+Counterargument (Korean): 가득 퍼지다는 생물의 왕성한 증식을 풀어 쓴 표현이다. 그리스어 채움과 의미가 겹치나 동일 히브리어 어휘의 독립 확인으로 세지 않는다.
+
+## 8 · HYB.GEN.009.008
+
+Hebrew display (MT/WLC): וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־נֹ֔חַ וְאֶל־בָּנָ֥יו אִתּ֖וֹ לֵאמֹֽר׃
+
+God said to Noah and to his sons with him,
+
+Footnote 8: “With him” qualifies Noah’s sons. Lemor introduces the following direct speech rather than requiring a separate “saying.” Swete’s Greek (p.14) likewise addresses Noah and his sons with him. No meaning-changing alternative source text was verified in this inspection. Pinned Hebrew remains provisional; modern apparatus and independent Hebrew witnesses remain uncollated.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.8
+
+### Current best selected translation
+
+노아와 그와 함께 있는 아들들을 병렬 수신자로 보존하고 לאמר는 직접화법 도입으로 처리한다. 의미가 달라지는 다른 읽기는 이번 확인에서 발견하지 못했다.
+
+#### claude-sonnet-5-5
+
+Then God said to Noah and to his sons with him,
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-3.8-flash-medium
+
+Then God spoke to Noah and to his sons with him, saying,
+
+Final opinion (Korean original): 원문의 전치사 병렬 구조를 있는 그대로 보존하여 아들들이 언약의 공식적인 당사자이자 수신자임을 드러내며, לֵאמֹר의 번역투 중복을 피해 3언어 모두 간결하고 권위 있는 서술문으로 확정합니다.
+
+#### gpt-6.1-sol
+
+God said to Noah and to his sons with him,
+
+Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: 노아와 그와 함께 있는 아들들을 병렬 수신자로 보존하고 לאמר는 직접화법 도입으로 처리한다. 의미가 달라지는 다른 읽기는 이번 확인에서 발견하지 못했다.
+
+Counterargument (Korean): 별도 말하여 이르시되로 직역할 수 있다. 이번 열람에서 다른 읽기를 못 찾았다는 것은 다른 전승이 전혀 없다는 증명이 아니다.
+
+## 9 · HYB.GEN.009.009
+
+Hebrew display (MT/WLC): וַאֲנִ֕י הִנְנִ֥י מֵקִ֛ים אֶת־בְּרִיתִ֖י אִתְּכֶ֑ם וְאֶֽת־זַרְעֲכֶ֖ם אַֽחֲרֵיכֶֽם׃
+
+“Look, I am establishing my covenant with you and your descendants after you,
+
+Footnote 9: Meqim is rendered “establishing”; “confirming” a previously promised covenant is also possible. The participle alone does not settle inauguration versus confirmation. Swete’s Greek (p.14) also uses a present verb of establishing. Zera is a collective noun, rendered “descendants.” Pinned Hebrew is followed provisionally; modern apparatus and independent Hebrew witnesses remain uncollated.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.9
+
+### Current best selected translation
+
+주어 강조와 주의 환기를 내가·보아라로 옮기고 מקים은 세운다, 집합 זרע는 자손으로 옮긴다. 새 발화를 열고10절에서 닫지 않는다. 기존 언약 확정 해석은 각주에 남긴다.
+
+#### claude-sonnet-5-5
+
+"Behold, I establish my covenant with you and your offspring after you,
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-3.8-flash-medium
+
+“And as for Me, behold, I establish My covenant with you and with your offspring after you,
+
+Final opinion (Korean original): 분사는 발화 순간부터 효력을 발휘하는 현행적이고 지속적인 확립을 의미합니다. זֶרַע 역시 단일 인물이 아닌 세 아들로부터 번성할 인류 전체를 가리키는 집합명사로 번역하는 것이 문맥에 부합합니다.
+
+#### gpt-6.1-sol
+
+“Look, I am establishing my covenant with you and your descendants after you,
+
+Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: 주어 강조와 주의 환기를 내가·보아라로 옮기고 מקים은 세운다, 집합 זרע는 자손으로 옮긴다. 새 발화를 열고10절에서 닫지 않는다. 기존 언약 확정 해석은 각주에 남긴다.
+
+Counterargument (Korean): 6:18과 연결해 확정한다로 옮길 수 있다. 분사 하나만으로 즉시 법적 발효나 지속적 효력의 구체 양상을 증명할 수 없다.
+
+## 10 · HYB.GEN.009.010
+
+Hebrew display (MT/WLC): וְאֵ֨ת כָּל־נֶ֤פֶשׁ הַֽחַיָּה֙ אֲשֶׁ֣ר אִתְּכֶ֔ם בָּע֧וֹף בַּבְּהֵמָ֛ה וּֽבְכָל־חַיַּ֥ת הָאָ֖רֶץ אִתְּכֶ֑ם מִכֹּל֙ יֹצְאֵ֣י הַתֵּבָ֔ה לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃
+
+and with every living creature that is with you: the birds, the livestock, and every animal of the earth with you—from all that came out of the ark to every animal of the earth.
+
+Footnote 10: The final “from all that came out of the ark to every animal of the earth” interprets mikkol...lekol as a range; a summary, “all that came out of the ark, namely every land animal,” is also possible. Swete’s Greek (p.14) ends with those leaving the ark, without Hebrew’s final “every animal of the earth.” The longer Hebrew is provisionally retained without asserting survival outside the ark. Uncollated modern apparatus and independent Hebrew witnesses leave Greek shortening versus Hebrew expansion unresolved.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.10
+
+### Current best selected translation
+
+언약의 수신 생물과 새·가축·땅의 짐승 목록, 반복 함께, 히브리어 긴 끝을 보존한다. מכל...לכל를 범위로 풀고 동격적 요약 대안은 각주에 둔다. 그리스어의 짧은 끝은 독립 확인한 학술판 읽기로 기록한다.
+
+#### claude-sonnet-5-5
+
+and with every living creature that is with you, the birds, the livestock, and every beast of the earth with you, as many as came out of the ark; it is for every beast of the earth.
+
+Final opinion (Korean original): MT 표기를 보존하여 '땅의 모든 짐승에 이르기까지'로 정리한다.
+
+#### gemini-3.8-flash-medium
+
+and with every living creature that is with you, the birds, the livestock, and every beast of the earth with you, from all that came out of the ark to every beast of the earth.
+
+Final opinion (Korean original): 방주 밖 생존을 본문으로부터 단정하는 것은 무리한 추론이며, 고정 히브리어의 긴 본문(מִכֹּל... לְכֹל)을 임의로 생략하지 않고 그대로 완역합니다. 9절에서 시작된 발언이 11절로 연속되므로 따옴표를 닫지 않고 개방해 둡니다.
+
+#### gpt-6.1-sol
+
+and with every living creature that is with you: the birds, the livestock, and every animal of the earth with you—from all that came out of the ark to every animal of the earth.
+
+Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: 언약의 수신 생물과 새·가축·땅의 짐승 목록, 반복 함께, 히브리어 긴 끝을 보존한다. מכל...לכל를 범위로 풀고 동격적 요약 대안은 각주에 둔다. 그리스어의 짧은 끝은 독립 확인한 학술판 읽기로 기록한다.
+
+Counterargument (Korean): 범위 번역은 해석이며 동격적 요약도 가능하다. 미래 후손만의 범위나 방주 밖 생존 여부를 이 구문만으로 확정하지 않는다. 긴 본문이 자동으로 원래 본문인 것은 아니다.
+
 ## Notes
 
 The selection is provisional, not a claim to the earliest text or completed specialist review. Independent proposals, actual final opinions, textual evidence and access gaps are preserved.
@@ -193,7 +383,7 @@ Other readings, reasons, translation issues and access gaps appear in each verse
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–5 (en), research pilot v0.4.40. https://yangs777.github.io/hansam-bible/en/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–10 (en), research pilot v0.4.41. https://yangs777.github.io/hansam-bible/en/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
