@@ -1,6 +1,6 @@
-# Génesis 9:1–10
+# Génesis 9:1–15
 
-Hansam Yang · Original Bible · v0.4.41
+Hansam Yang · Original Bible · v0.4.42
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -50,6 +50,10 @@ Previous v0.4.40
 
 Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
 
+Previous v0.4.41
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
 ## 2 · HYB.GEN.009.002
 
 Hebrew display (MT/WLC): וּמוֹרַאֲכֶ֤ם וְחִתְּכֶם֙ יִֽהְיֶ֔ה עַ֚ל כָּל־חַיַּ֣ת הָאָ֔רֶץ וְעַ֖ל כָּל־ע֣וֹף הַשָּׁמָ֑יִם בְּכֹל֩ אֲשֶׁ֨ר תִּרְמֹ֧שׂ הָֽאֲדָמָ֛ה וּֽבְכָל־דְּגֵ֥י הַיָּ֖ם בְּיֶדְכֶ֥ם נִתָּֽנוּ׃
@@ -86,6 +90,10 @@ Final opinion (Korean original): 현 Codex GPT 편집자의 실제 최종 의견
 Counterargument (Korean): תרמש האדמה의 여성형 일치는 확인되지만 구문의 의미는 형태 주석만으로 완전히 결정되지 않는다. 모든 목록을 두려움에 연결하는 해석과 뒤 증여에 더 긴밀히 연결하는 해석이 가능하다. 손은 원문에서 단수 집합 관용이나 영어 복수 hands도 관용적 자연화다.
 
 Previous v0.4.40
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.41
 
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
@@ -127,6 +135,10 @@ Previous v0.4.40
 
 Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
 
+Previous v0.4.41
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
 ## 4 · HYB.GEN.009.004
 
 Hebrew display (MT/WLC): אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃
@@ -162,6 +174,10 @@ Final opinion (Korean original): 현 Codex GPT 편집자의 실제 최종 의견
 Counterargument (Korean): 살아 있는 동물에서 살을 떼는 특정 행위 금지로 해석할 수 있으나 본문 자체가 두 세부 금지를 모두 문법적으로 확정한다고 주장할 수 없다. 동격은 유력한 해석이며 독립 증인 대조를 대신하지 않는다.
 
 Previous v0.4.40
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.41
 
 Pero no coman carne con su vida, es decir, con su sangre.
 
@@ -205,6 +221,10 @@ Previous v0.4.40
 
 Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
 
+Previous v0.4.41
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
 ## 6 · HYB.GEN.009.006
 
 Hebrew display (MT/WLC): שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃
@@ -238,6 +258,10 @@ A quien derrame sangre humana, por un ser humano le será derramada su sangre, p
 Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: בָּאָדָם을 평행구조에서 사람에 의해로 잠정 읽고 피의 수동 표현과 עשה의3인칭 창조 주어를 보존한다. 그리스어 대가·1인칭 차이는 각주로 둔다. 문법만으로 구체 사법기관·형벌절차를 확정하지 않는다.
 
 Counterargument (Korean): בָּאָדָם의 대가·처소 해석과 그리스어1인칭이 경쟁 가능하다. 행위자 해석이 문맥상 유력하나 현대 장치·독립 증인 미대조로 최초 읽기를 단정할 수 없다.
+
+Previous v0.4.41
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
 
 ## 7 · HYB.GEN.009.007
 
@@ -273,6 +297,10 @@ Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의
 
 Counterargument (Korean): 가득 퍼지다는 생물의 왕성한 증식을 풀어 쓴 표현이다. 그리스어 채움과 의미가 겹치나 동일 히브리어 어휘의 독립 확인으로 세지 않는다.
 
+Previous v0.4.41
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
 ## 8 · HYB.GEN.009.008
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־נֹ֔חַ וְאֶל־בָּנָ֥יו אִתּ֖וֹ לֵאמֹֽר׃
@@ -306,6 +334,10 @@ Dios dijo a Noé y a sus hijos que estaban con él:
 Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: 노아와 그와 함께 있는 아들들을 병렬 수신자로 보존하고 לאמר는 직접화법 도입으로 처리한다. 의미가 달라지는 다른 읽기는 이번 확인에서 발견하지 못했다.
 
 Counterargument (Korean): 별도 말하여 이르시되로 직역할 수 있다. 이번 열람에서 다른 읽기를 못 찾았다는 것은 다른 전승이 전혀 없다는 증명이 아니다.
+
+Previous v0.4.41
+
+Dios dijo a Noé y a sus hijos que estaban con él:
 
 ## 9 · HYB.GEN.009.009
 
@@ -341,6 +373,10 @@ Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의
 
 Counterargument (Korean): 6:18과 연결해 확정한다로 옮길 수 있다. 분사 하나만으로 즉시 법적 발효나 지속적 효력의 구체 양상을 증명할 수 없다.
 
+Previous v0.4.41
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
 ## 10 · HYB.GEN.009.010
 
 Hebrew display (MT/WLC): וְאֵ֨ת כָּל־נֶ֤פֶשׁ הַֽחַיָּה֙ אֲשֶׁ֣ר אִתְּכֶ֔ם בָּע֧וֹף בַּבְּהֵמָ֛ה וּֽבְכָל־חַיַּ֥ת הָאָ֖רֶץ אִתְּכֶ֑ם מִכֹּל֙ יֹצְאֵ֣י הַתֵּבָ֔ה לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃
@@ -375,6 +411,180 @@ Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의
 
 Counterargument (Korean): 범위 번역은 해석이며 동격적 요약도 가능하다. 미래 후손만의 범위나 방주 밖 생존 여부를 이 구문만으로 확정하지 않는다. 긴 본문이 자동으로 원래 본문인 것은 아니다.
 
+Previous v0.4.41
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+## 11 · HYB.GEN.009.011
+
+Hebrew display (MT/WLC): וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם וְלֹֽא־יִכָּרֵ֧ת כָּל־בָּשָׂ֛ר ע֖וֹד מִמֵּ֣י הַמַּבּ֑וּל וְלֹֽא־יִהְיֶ֥ה ע֛וֹד מַבּ֖וּל לְשַׁחֵ֥ת הָאָֽרֶץ׃
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Nota 11: «Establecer» también puede expresar confirmar la alianza. El griego de Swete (1901, vol.I, p.14) expresa morir y especifica un diluvio de agua y toda la tierra. Se conservan provisionalmente la eliminación y la tierra del hebreo fijado. Toda carne es colectivo; no se amplía a protección de cada criatura frente a cualquier inundación. Sin aparato moderno ni testigos hebreos independientes cotejados, no se decide entre traducción explicativa y otra base hebrea.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.11
+
+### Traducción seleccionada: mejor opción actual
+
+הקמתי를 언약 수립·확정으로 옮기고 두 부정과 עוד를 보존한다. כל בשר는 문맥상 생물 전체의 멸절에 관한 집합 표현으로 옮기며 개별 홍수 피해의 부재로 확대하지 않는다. 히브리어의 끊어짐과 땅을 따르고 그리스어 차이는 각주로 둔다.
+
+#### claude-sonnet-5-5
+
+Establezco mi pacto con ustedes: nunca más será exterminada toda carne por las aguas del diluvio, ni habrá más diluvio para destruir la tierra.»
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-3.8-flash-medium
+
+Y establezco mi pacto con vosotros, y nunca más será exterminada toda carne por las aguas del diluvio, ni habrá más diluvio para destruir la tierra”.
+
+Final opinion (Korean original): 인용부호 종결 규칙과 행성적 심판 재발 방지라는 언약의 집합적 성격을 온전히 보존한 후보안을 채택함.
+
+#### gpt-6.1-sol
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: הקמתי를 언약 수립·확정으로 옮기고 두 부정과 עוד를 보존한다. כל בשר는 문맥상 생물 전체의 멸절에 관한 집합 표현으로 옮기며 개별 홍수 피해의 부재로 확대하지 않는다. 히브리어의 끊어짐과 땅을 따르고 그리스어 차이는 각주로 둔다.
+
+Counterargument (Korean): כל בשר와 부정의 범위는 문맥 해석을 요구한다. 집합 표현이 지리적 범위나 개별 피해를 모두 해결하지 않는다. Swete의 죽다·온 땅이 다른 히브리어를 반영하는지는 미확정이다.
+
+## 12 · HYB.GEN.009.012
+
+Hebrew display (MT/WLC): וַיֹּ֣אמֶר אֱלֹהִ֗ים זֹ֤את אֽוֹת־הַבְּרִית֙ אֲשֶׁר־אֲנִ֣י נֹתֵ֗ן בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֛ין כָּל־נֶ֥פֶשׁ חַיָּ֖ה אֲשֶׁ֣ר אִתְּכֶ֑ם לְדֹרֹ֖ת עוֹלָֽם׃
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Nota 12: El griego de Swete (p.14) especifica que el Señor Dios habló a Noé; el hebreo fijado solo dice que Dios habló. Se mantiene provisionalmente el hebreo más breve y defendible. Sin aparato moderno ni testigos hebreos independientes, no se decide entre explicitación griega y otra base. La relativa que doy puede relacionarse con la señal o con la alianza; se conserva su conexión.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.12
+
+### Traducción seleccionada: mejor opción actual
+
+אשר의 수식 범위를 표징·언약 중 하나로 강제하지 않고 세 당사자와 함께 있는 생물을 보존한다. נותן은 현재의 부여를, לדרת עולם은 세대에 걸친 지속을 표현한다. 그리스어의 주·노아 수신자를 히브리어 본문에 보충하지 않는다.
+
+#### claude-sonnet-5-5
+
+Dijo Dios: «Esta es la señal del pacto que yo establezco entre yo y ustedes, y todo ser viviente que está con ustedes, por generaciones perpetuas:
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-3.8-flash-medium
+
+Y dijo Dios: “Esta es la señal del pacto que yo pongo entre mí y vosotros y todo ser viviente que está con vosotros, por generaciones perpetuas:
+
+Final opinion (Korean original): 후보안은 연계형 '언약의 표징' 전체와의 유기적 관계를 살려 양측 구문 분석을 모두 포용하므로 채택함.
+
+#### gpt-6.1-sol
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: אשר의 수식 범위를 표징·언약 중 하나로 강제하지 않고 세 당사자와 함께 있는 생물을 보존한다. נותן은 현재의 부여를, לדרת עולם은 세대에 걸친 지속을 표현한다. 그리스어의 주·노아 수신자를 히브리어 본문에 보충하지 않는다.
+
+Counterargument (Korean): אשר의 선행사를 언약으로 한정하거나 표징과 연결하는 대안이 남는다. 분사만으로 지속·법적 효력을 모두 도출할 수 없으며 그리스어의 주·노아 추가의 선후는 장치 미대조로 미확정이다.
+
+## 13 · HYB.GEN.009.013
+
+Hebrew display (MT/WLC): אֶת־קַשְׁתִּ֕י נָתַ֖תִּי בֶּֽעָנָ֑ן וְהָֽיְתָה֙ לְא֣וֹת בְּרִ֔ית בֵּינִ֖י וּבֵ֥ין הָאָֽרֶץ׃
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Nota 13: El hebreo dice literalmente mi arco; el contexto de la nube señala el arco iris, sin describir explícitamente un desarme. Se traduce provisionalmente el perfecto como he puesto; Swete (p.14) usa presente, y también cabe un presente performativo. Ninguna opción demuestra que entonces se creara por primera vez el arco iris. Faltan el aparato moderno y testigos hebreos independientes; la base del tiempo griego queda abierta.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.13
+
+### Traducción seleccionada: mejor opción actual
+
+קשתי는 구름 문맥에서 무지개로 옮기고 영어·스페인어의 활 어휘와 소유를 보존한다. נתתי는 두었다로 잠정 선택하되 수행적 현재와 그리스어 현재형을 각주로 둔다. 무기 폐기·무지개의 최초 창조 또는 선재를 확정하지 않는다.
+
+#### claude-sonnet-5-5
+
+He puesto mi arco en la nube, y será señal del pacto entre yo y la tierra.
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-3.8-flash-medium
+
+He puesto mi arco en la nube, y será por señal de pacto entre mí y la tierra.
+
+Final opinion (Korean original): 과도한 상징적 주석이나 창조론적 단정을 지양하고 히브리어 완료 시상과 문맥적 무지개 어휘를 정직하게 반영한 후보안을 채택함.
+
+#### gpt-6.1-sol
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: קשתי는 구름 문맥에서 무지개로 옮기고 영어·스페인어의 활 어휘와 소유를 보존한다. נתתי는 두었다로 잠정 선택하되 수행적 현재와 그리스어 현재형을 각주로 둔다. 무기 폐기·무지개의 최초 창조 또는 선재를 확정하지 않는다.
+
+Counterargument (Korean): 완료형은 수행적 현재로도 읽힐 수 있고 활의 상징도 해석상 가능하다. 이를 본문 명시나 자연사 증명으로 단정할 수 없다. 선택은 잠정적이다.
+
+## 14 · HYB.GEN.009.014
+
+Hebrew display (MT/WLC): וְהָיָ֕ה בְּעַֽנְנִ֥י עָנָ֖ן עַל־הָאָ֑רֶץ וְנִרְאֲתָ֥ה הַקֶּ֖שֶׁת בֶּעָנָֽן׃
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Nota 14: Swete (p.14) tiene mi arco, mientras el hebreo fijado dice el arco. Se conserva el artículo hebreo. El posesivo griego podría explicar el versículo anterior, pero sin aparato moderno ni testigos hebreos independientes no se decide su prioridad. Los versículos 14–15 se leen unidos: nube y arco seguidos por el recuerdo, sin afirmar que toda nube produzca un arco iris.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.14
+
+### Traducción seleccionada: mejor opción actual
+
+בענני의1인칭 구름 형성과 ונראתה의 나타남을 함께 시간조건절로 옮겨15절 기억에 연결한다. 정관사의 활을 무지개로 자연화하고 그리스어 소유 차이는 각주로 둔다. 모든 구름에 무지개가 발생한다는 법칙으로 확장하지 않는다.
+
+#### claude-sonnet-5-5
+
+Cuando yo haga venir nubes sobre la tierra, y el arco aparezca en las nubes,
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-3.8-flash-medium
+
+Y sucederá que cuando yo haga venir nubes sobre la tierra y el arco sea visto en la nube,
+
+Final opinion (Korean original): 14절을 전제 조건으로 삼아 15절의 언약 기억으로 수렴시키는 통사론적 연결이 완벽하므로 후보안을 채택함.
+
+#### gpt-6.1-sol
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: בענני의1인칭 구름 형성과 ונראתה의 나타남을 함께 시간조건절로 옮겨15절 기억에 연결한다. 정관사의 활을 무지개로 자연화하고 그리스어 소유 차이는 각주로 둔다. 모든 구름에 무지개가 발생한다는 법칙으로 확장하지 않는다.
+
+Counterargument (Korean): 구름 형성과 무지개 가시화를 별도 서술로 읽을 가능성이 있다. 다만15절 기억과의 연결이 현재 문맥에서 유력하며 그리스어 소유의 배후 저본은 미확정이다.
+
+## 15 · HYB.GEN.009.015
+
+Hebrew display (MT/WLC): וְזָכַרְתִּ֣י אֶת־בְּרִיתִ֗י אֲשֶׁ֤ר בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֛ין כָּל־נֶ֥פֶשׁ חַיָּ֖ה בְּכָל־בָּשָׂ֑ר וְלֹֽא־יִֽהְיֶ֨ה ע֤וֹד הַמַּ֨יִם֙ לְמַבּ֔וּל לְשַׁחֵ֖ת כָּל־בָּשָֽׂר׃
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Nota 15: Todo ser viviente de toda carne expresa el alcance de kol nefesh hayyah bekhol basar; entre toda carne es una alternativa más literal. Swete (p.14) también expresa criatura y carne. No se identificó otra lectura de significado distinto en esta inspección; falta el cotejo completo de aparato moderno y testigos hebreos independientes. Se mantiene provisionalmente el hebreo y recordar, sin añadir una afirmación sobre el olvido.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.15
+
+### Traducción seleccionada: mejor opción actual
+
+וזכרתי를 앞 시간절의 귀결로 읽고 기억하다를 보존한다. כל נפש חיה בכל בשר는 육체를 지닌 모든 생물로 풀어 대상의 범위를 살린다. 물·홍수·모든 생물의 멸절과 부정을 유지하며16절까지 이어지는 발화를 닫지 않는다.
+
+#### claude-sonnet-5-5
+
+me acordaré de mi pacto, que existe entre yo y ustedes y todo ser viviente de toda carne; y las aguas no volverán a ser diluvio para destruir toda carne.
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-3.8-flash-medium
+
+entonces me acordaré de mi pacto que hay entre mí y vosotros y todo ser viviente en toda carne; y las aguas no volverán a ser más un diluvio para destruir toda carne.
+
+Final opinion (Korean original): '육체를 지닌 모든 생물'로 생명체의 범주 한정을 매끄럽게 번역하고 발화 부호 및 언약 대상을 정확히 살린 후보안을 채택함.
+
+#### gpt-6.1-sol
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: וזכרתי를 앞 시간절의 귀결로 읽고 기억하다를 보존한다. כל נפש חיה בכל בשר는 육체를 지닌 모든 생물로 풀어 대상의 범위를 살린다. 물·홍수·모든 생물의 멸절과 부정을 유지하며16절까지 이어지는 발화를 닫지 않는다.
+
+Counterargument (Korean): 모든 육체 가운데 있는 모든 생물이라는 직역이 소속 범위를 더 드러낸다. 기억하다에는 언약 이행의 함의가 가능하나 본문 동사를 대체하거나 신적 망각 심리를 추론하지 않는다.
+
 ## Notes
 
 La selección es provisional; no afirma el texto más antiguo ni una revisión especializada completa. Se conservan propuestas independientes, opiniones finales reales, testimonios y lagunas de consulta.
@@ -383,7 +593,7 @@ Las otras lecturas, sus motivos, cuestiones de traducción y lagunas de consulta
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–10 (es), research pilot v0.4.41. https://yangs777.github.io/hansam-bible/es/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–15 (es), research pilot v0.4.42. https://yangs777.github.io/hansam-bible/es/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

@@ -1,6 +1,6 @@
 # Genesis 8:1–22
 
-Hansam Yang · Original Bible · v0.4.41
+Hansam Yang · Original Bible · v0.4.42
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -66,6 +66,10 @@ Previous v0.4.40
 
 God remembered Noah and all the wild animals and all the livestock that were with him in the ark. God caused a wind to pass over the earth, and the waters subsided.
 
+Previous v0.4.41
+
+God remembered Noah and all the wild animals and all the livestock that were with him in the ark. God caused a wind to pass over the earth, and the waters subsided.
+
 ## 2 · HYB.GEN.008.002
 
 Hebrew display (MT/WLC): וַיִּסָּֽכְרוּ֙ מַעְיְנֹ֣ת תְּה֔וֹם וַֽאֲרֻבֹּ֖ת הַשָּׁמָ֑יִם וַיִּכָּלֵ֥א הַגֶּ֖שֶׁם מִן־הַשָּׁמָֽיִם׃
@@ -117,6 +121,10 @@ Previous v0.4.39
 The springs of the deep and the windows of the heavens were closed, and the rain from the heavens was restrained.
 
 Previous v0.4.40
+
+The springs of the deep and the windows of the heavens were closed, and the rain from the heavens was restrained.
+
+Previous v0.4.41
 
 The springs of the deep and the windows of the heavens were closed, and the rain from the heavens was restrained.
 
@@ -174,6 +182,10 @@ Previous v0.4.40
 
 The waters kept receding from the earth, and at the end of the one hundred and fifty days they had diminished.
 
+Previous v0.4.41
+
+The waters kept receding from the earth, and at the end of the one hundred and fifty days they had diminished.
+
 ## 4 · HYB.GEN.008.004
 
 Hebrew display (MT/WLC): וַתָּ֤נַח הַתֵּבָה֙ בַּחֹ֣דֶשׁ הַשְּׁבִיעִ֔י בְּשִׁבְעָה־עָשָׂ֥ר י֖וֹם לַחֹ֑דֶשׁ עַ֖ל הָרֵ֥י אֲרָרָֽט׃
@@ -225,6 +237,10 @@ Previous v0.4.39
 On the seventeenth day of the seventh month, the ark came to rest in the mountains of Ararat.
 
 Previous v0.4.40
+
+On the seventeenth day of the seventh month, the ark came to rest in the mountains of Ararat.
+
+Previous v0.4.41
 
 On the seventeenth day of the seventh month, the ark came to rest in the mountains of Ararat.
 
@@ -282,6 +298,10 @@ Previous v0.4.40
 
 The waters continued to decrease until the tenth month; on the first day of the tenth month, the tops of the mountains appeared.
 
+Previous v0.4.41
+
+The waters continued to decrease until the tenth month; on the first day of the tenth month, the tops of the mountains appeared.
+
 ## 6 · HYB.GEN.008.006
 
 Hebrew display (MT/WLC): וַֽיְהִ֕י מִקֵּ֖ץ אַרְבָּעִ֣ים י֑וֹם וַיִּפְתַּ֣ח נֹ֔חַ אֶת־חַלּ֥וֹן הַתֵּבָ֖ה אֲשֶׁ֥ר עָשָֽׂה׃
@@ -336,6 +356,10 @@ Previous v0.4.40
 
 At the end of forty days, Noah opened the window of the ark that he had made.
 
+Previous v0.4.41
+
+At the end of forty days, Noah opened the window of the ark that he had made.
+
 ## 7 · HYB.GEN.008.007
 
 Hebrew display (MT/WLC): וַיְשַׁלַּ֖ח אֶת־הָֽעֹרֵ֑ב וַיֵּצֵ֤א יָצוֹא֙ וָשׁ֔וֹב עַד־יְבֹ֥שֶׁת הַמַּ֖יִם מֵעַ֥ל הָאָֽרֶץ׃
@@ -385,6 +409,10 @@ Previous v0.4.39
 He sent out the raven, and it went out, going to and fro until the waters had dried up from the earth.
 
 Previous v0.4.40
+
+He sent out the raven, and it went out, going to and fro until the waters had dried up from the earth.
+
+Previous v0.4.41
 
 He sent out the raven, and it went out, going to and fro until the waters had dried up from the earth.
 
@@ -442,6 +470,10 @@ Previous v0.4.40
 
 Then he sent out the dove from his side to see whether the waters had receded from the surface of the ground.
 
+Previous v0.4.41
+
+Then he sent out the dove from his side to see whether the waters had receded from the surface of the ground.
+
 ## 9 · HYB.GEN.008.009
 
 Hebrew display (MT/WLC): וְלֹֽא־מָצְאָה֩ הַיּוֹנָ֨ה מָנ֜וֹחַ לְכַף־רַגְלָ֗הּ וַתָּ֤שָׁב אֵלָיו֙ אֶל־הַתֵּבָ֔ה כִּי־מַ֖יִם עַל־פְּנֵ֣י כָל־הָאָ֑רֶץ וַיִּשְׁלַ֤ח יָדוֹ֙ וַיִּקָּחֶ֔הָ וַיָּבֵ֥א אֹתָ֛הּ אֵלָ֖יו אֶל־הַתֵּבָֽה׃
@@ -493,6 +525,10 @@ Previous v0.4.39
 The dove found no resting place for the sole of its foot, and it returned to him in the ark, for water was on the surface of the whole earth. He reached out his hand, took it, and brought it to himself into the ark.
 
 Previous v0.4.40
+
+The dove found no resting place for the sole of its foot, and it returned to him in the ark, for water was on the surface of the whole earth. He reached out his hand, took it, and brought it to himself into the ark.
+
+Previous v0.4.41
 
 The dove found no resting place for the sole of its foot, and it returned to him in the ark, for water was on the surface of the whole earth. He reached out his hand, took it, and brought it to himself into the ark.
 
@@ -550,6 +586,10 @@ Previous v0.4.40
 
 He waited another seven days and again sent the dove out from the ark.
 
+Previous v0.4.41
+
+He waited another seven days and again sent the dove out from the ark.
+
 ## 11 · HYB.GEN.008.011
 
 Hebrew display (MT/WLC): וַתָּבֹ֨א אֵלָ֤יו הַיּוֹנָה֙ לְעֵ֣ת עֶ֔רֶב וְהִנֵּ֥ה עֲלֵה־זַ֖יִת טָרָ֣ף בְּפִ֑יהָ וַיֵּ֣דַע נֹ֔חַ כִּי־קַ֥לּוּ הַמַּ֖יִם מֵעַ֥ל הָאָֽרֶץ׃
@@ -604,6 +644,10 @@ Previous v0.4.40
 
 The dove came to him toward evening, and there in its beak was a freshly plucked olive leaf. Noah knew that the waters had receded from the earth.
 
+Previous v0.4.41
+
+The dove came to him toward evening, and there in its beak was a freshly plucked olive leaf. Noah knew that the waters had receded from the earth.
+
 ## 12 · HYB.GEN.008.012
 
 Hebrew display (MT/WLC): וַיִּיָּ֣חֶל ע֔וֹד שִׁבְעַ֥ת יָמִ֖ים אֲחֵרִ֑ים וַיְשַׁלַּח֙ אֶת־הַיּוֹנָ֔ה וְלֹֽא־יָסְפָ֥ה שׁוּב־אֵלָ֖יו עֽוֹד׃
@@ -645,6 +689,10 @@ Previous v0.4.39
 He waited another seven days and sent out the dove. It did not return to him again.
 
 Previous v0.4.40
+
+He waited another seven days and sent out the dove. It did not return to him again.
+
+Previous v0.4.41
 
 He waited another seven days and sent out the dove. It did not return to him again.
 
@@ -692,6 +740,10 @@ Previous v0.4.40
 
 In the six hundred and first year, in the first month, on the first day of the month, the waters had dried up from the earth. Noah removed the covering of the ark and saw that the surface of the ground was dry.
 
+Previous v0.4.41
+
+In the six hundred and first year, in the first month, on the first day of the month, the waters had dried up from the earth. Noah removed the covering of the ark and saw that the surface of the ground was dry.
+
 ## 14 · HYB.GEN.008.014
 
 Hebrew display (MT/WLC): וּבַחֹ֨דֶשׁ֙ הַשֵּׁנִ֔י בְּשִׁבְעָ֧ה וְעֶשְׂרִ֛ים י֖וֹם לַחֹ֑דֶשׁ יָבְשָׁ֖ה הָאָֽרֶץ׃
@@ -736,6 +788,10 @@ Previous v0.4.40
 
 In the second month, on the twenty-seventh day of the month, the earth was dry.
 
+Previous v0.4.41
+
+In the second month, on the twenty-seventh day of the month, the earth was dry.
+
 ## 15 · HYB.GEN.008.015
 
 Hebrew display (MT/WLC): וַיְדַבֵּ֥ר אֱלֹהִ֖ים אֶל־נֹ֥חַ לֵאמֹֽר׃
@@ -773,6 +829,10 @@ Previous v0.4.39
 God spoke to Noah, saying,
 
 Previous v0.4.40
+
+God spoke to Noah, saying,
+
+Previous v0.4.41
 
 God spoke to Noah, saying,
 
@@ -816,6 +876,10 @@ Previous v0.4.40
 
 “Come out of the ark, you and your wife and your sons and your sons’ wives with you.
 
+Previous v0.4.41
+
+“Come out of the ark, you and your wife and your sons and your sons’ wives with you.
+
 ## 17 · HYB.GEN.008.017
 
 Hebrew display (MT/WLC): כָּל־הַחַיָּ֨ה אֲשֶֽׁר־אִתְּךָ֜ מִכָּל־בָּשָׂ֗ר בָּע֧וֹף וּבַבְּהֵמָ֛ה וּבְכָל־הָרֶ֛מֶשׂ הָרֹמֵ֥שׂ עַל־הָאָ֖רֶץ הוצא אִתָּ֑ךְ וְשָֽׁרְצ֣וּ בָאָ֔רֶץ וּפָר֥וּ וְרָב֖וּ עַל־הָאָֽרֶץ׃
@@ -853,6 +917,10 @@ Previous v0.4.39
 Bring out with you every living creature that is with you, of all flesh—birds, livestock, and everything that creeps on the earth—so that they may swarm on the earth and be fruitful and multiply on the earth.”
 
 Previous v0.4.40
+
+Bring out with you every living creature that is with you, of all flesh—birds, livestock, and everything that creeps on the earth—so that they may swarm on the earth and be fruitful and multiply on the earth.”
+
+Previous v0.4.41
 
 Bring out with you every living creature that is with you, of all flesh—birds, livestock, and everything that creeps on the earth—so that they may swarm on the earth and be fruitful and multiply on the earth.”
 
@@ -896,6 +964,10 @@ Previous v0.4.40
 
 Noah came out, and his sons and his wife and his sons’ wives with him.
 
+Previous v0.4.41
+
+Noah came out, and his sons and his wife and his sons’ wives with him.
+
 ## 19 · HYB.GEN.008.019
 
 Hebrew display (MT/WLC): כָּל־הַֽחַיָּ֗ה כָּל־הָרֶ֨מֶשׂ֙ וְכָל־הָע֔וֹף כֹּ֖ל רוֹמֵ֣שׂ עַל־הָאָ֑רֶץ לְמִשְׁפְּחֹ֣תֵיהֶ֔ם יָצְא֖וּ מִן־הַתֵּבָֽה׃
@@ -933,6 +1005,10 @@ Previous v0.4.39
 Every wild animal, every creeping thing, and every bird—everything that moves on the earth—came out of the ark by their families.
 
 Previous v0.4.40
+
+Every wild animal, every creeping thing, and every bird—everything that moves on the earth—came out of the ark by their families.
+
+Previous v0.4.41
 
 Every wild animal, every creeping thing, and every bird—everything that moves on the earth—came out of the ark by their families.
 
@@ -978,6 +1054,10 @@ Previous v0.4.40
 
 Noah built an altar to YHWH. He took some of all the clean livestock and of all the clean birds and offered up burnt offerings on the altar.
 
+Previous v0.4.41
+
+Noah built an altar to YHWH. He took some of all the clean livestock and of all the clean birds and offered up burnt offerings on the altar.
+
 ## 21 · HYB.GEN.008.021
 
 Hebrew display (MT/WLC): וַיָּ֣רַח יְהוָה֮ אֶת־רֵ֣יחַ הַנִּיחֹחַ֒ וַיֹּ֨אמֶר יְהוָ֜ה אֶל־לִבּ֗וֹ לֹֽא־אֹ֠סִף לְקַלֵּ֨ל ע֤וֹד אֶת־הָֽאֲדָמָה֙ בַּעֲב֣וּר הָֽאָדָ֔ם כִּ֠י יֵ֣צֶר לֵ֧ב הָאָדָ֛ם רַ֖ע מִנְּעֻרָ֑יו וְלֹֽא־אֹסִ֥ף ע֛וֹד לְהַכּ֥וֹת אֶת־כָּל־חַ֖י כַּֽאֲשֶׁ֥ר עָשִֽׂיתִי׃
@@ -1017,6 +1097,10 @@ Previous v0.4.39
 YHWH smelled the pleasing aroma and said in his heart, “I will never again curse the ground because of humankind, for what the human heart devises is evil from youth. Nor will I ever again strike down every living thing as I have done.
 
 Previous v0.4.40
+
+YHWH smelled the pleasing aroma and said in his heart, “I will never again curse the ground because of humankind, for what the human heart devises is evil from youth. Nor will I ever again strike down every living thing as I have done.
+
+Previous v0.4.41
 
 YHWH smelled the pleasing aroma and said in his heart, “I will never again curse the ground because of humankind, for what the human heart devises is evil from youth. Nor will I ever again strike down every living thing as I have done.
 
@@ -1062,6 +1146,10 @@ Previous v0.4.40
 
 As long as the earth endures, seedtime and harvest, cold and heat, summer and winter, day and night will not cease.”
 
+Previous v0.4.41
+
+As long as the earth endures, seedtime and harvest, cold and heat, summer and winter, day and night will not cease.”
+
 ## Notes
 
 Wind in verse 1 follows the narrative context; spirit/breath associations remain open. Swete1901 p.12 includes a longer bird/reptile list, whose Hebrew background is unresolved. Verse 3 retains continuing recession and the end of 150 days without adding another period.
@@ -1074,7 +1162,7 @@ Other readings, selection reasons, translation details and source-access gaps ap
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 8:1–22 (en), research pilot v0.4.41. https://yangs777.github.io/hansam-bible/en/genesis-8/
+Hansam Yang. Original Bible: Genesis 8:1–22 (en), research pilot v0.4.42. https://yangs777.github.io/hansam-bible/en/genesis-8/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
