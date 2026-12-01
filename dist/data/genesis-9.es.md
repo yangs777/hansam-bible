@@ -1,12 +1,12 @@
-# Génesis 9:1–15
+# Génesis 9:1–20
 
-Hansam Yang · Original Bible · v0.4.42
+Hansam Yang · Original Bible · v0.4.43
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
 Este es un borrador de investigación. No afirma haber descubierto un autógrafo ni reconstruido por completo el texto más antiguo.
 
-Dios habla a Noé y a sus hijos sobre la vida y la sangre y establece una alianza con ellos, sus descendientes y los seres vivientes. El texto es provisional; las otras lecturas y sus motivos se conservan en notas.
+Dios habla sobre la vida y la sangre y establece una alianza con los seres vivientes. El relato presenta a los hijos de Noé y su viña. Las otras lecturas y sus motivos se conservan en las notas.
 
 Basis: WLC 4.20/OSHB 고정 전사의 방어 가능한 잠정 저본. GPT·Gemini 독립 초기안과 실제 최종 교차·난구 검토, 기존 Claude 초안 비교. Swete1901 제1권13–14쪽 주본문 직접 열람, 레닌그라드5v 핵심자음 한정 확인. 대안·사유·접근 공백은 절 각주. 현대 비평장치·독립 히브리어 증인 전면 대조·인간 전문가 검수 미완료.
 
@@ -54,6 +54,10 @@ Previous v0.4.41
 
 Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
 
+Previous v0.4.42
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
 ## 2 · HYB.GEN.009.002
 
 Hebrew display (MT/WLC): וּמוֹרַאֲכֶ֤ם וְחִתְּכֶם֙ יִֽהְיֶ֔ה עַ֚ל כָּל־חַיַּ֣ת הָאָ֔רֶץ וְעַ֖ל כָּל־ע֣וֹף הַשָּׁמָ֑יִם בְּכֹל֩ אֲשֶׁ֨ר תִּרְמֹ֧שׂ הָֽאֲדָמָ֛ה וּֽבְכָל־דְּגֵ֥י הַיָּ֖ם בְּיֶדְכֶ֥ם נִתָּֽנוּ׃
@@ -94,6 +98,10 @@ Previous v0.4.40
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
 Previous v0.4.41
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.42
 
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
@@ -139,6 +147,10 @@ Previous v0.4.41
 
 Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
 
+Previous v0.4.42
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
 ## 4 · HYB.GEN.009.004
 
 Hebrew display (MT/WLC): אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃
@@ -178,6 +190,10 @@ Previous v0.4.40
 Pero no coman carne con su vida, es decir, con su sangre.
 
 Previous v0.4.41
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.42
 
 Pero no coman carne con su vida, es decir, con su sangre.
 
@@ -225,6 +241,10 @@ Previous v0.4.41
 
 Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
 
+Previous v0.4.42
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
 ## 6 · HYB.GEN.009.006
 
 Hebrew display (MT/WLC): שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃
@@ -260,6 +280,10 @@ Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의
 Counterargument (Korean): בָּאָדָם의 대가·처소 해석과 그리스어1인칭이 경쟁 가능하다. 행위자 해석이 문맥상 유력하나 현대 장치·독립 증인 미대조로 최초 읽기를 단정할 수 없다.
 
 Previous v0.4.41
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.42
 
 A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
 
@@ -301,6 +325,10 @@ Previous v0.4.41
 
 Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
 
+Previous v0.4.42
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
 ## 8 · HYB.GEN.009.008
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־נֹ֔חַ וְאֶל־בָּנָ֥יו אִתּ֖וֹ לֵאמֹֽר׃
@@ -336,6 +364,10 @@ Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의
 Counterargument (Korean): 별도 말하여 이르시되로 직역할 수 있다. 이번 열람에서 다른 읽기를 못 찾았다는 것은 다른 전승이 전혀 없다는 증명이 아니다.
 
 Previous v0.4.41
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.42
 
 Dios dijo a Noé y a sus hijos que estaban con él:
 
@@ -377,6 +409,10 @@ Previous v0.4.41
 
 «Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
 
+Previous v0.4.42
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
 ## 10 · HYB.GEN.009.010
 
 Hebrew display (MT/WLC): וְאֵ֨ת כָּל־נֶ֤פֶשׁ הַֽחַיָּה֙ אֲשֶׁ֣ר אִתְּכֶ֔ם בָּע֧וֹף בַּבְּהֵמָ֛ה וּֽבְכָל־חַיַּ֥ת הָאָ֖רֶץ אִתְּכֶ֑ם מִכֹּל֙ יֹצְאֵ֣י הַתֵּבָ֔ה לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃
@@ -415,6 +451,10 @@ Previous v0.4.41
 
 y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
 
+Previous v0.4.42
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
 ## 11 · HYB.GEN.009.011
 
 Hebrew display (MT/WLC): וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם וְלֹֽא־יִכָּרֵ֧ת כָּל־בָּשָׂ֛ר ע֖וֹד מִמֵּ֣י הַמַּבּ֑וּל וְלֹֽא־יִהְיֶ֥ה ע֛וֹד מַבּ֖וּל לְשַׁחֵ֥ת הָאָֽרֶץ׃
@@ -448,6 +488,10 @@ Establezco mi alianza con ustedes: nunca más será exterminada toda carne por l
 Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: הקמתי를 언약 수립·확정으로 옮기고 두 부정과 עוד를 보존한다. כל בשר는 문맥상 생물 전체의 멸절에 관한 집합 표현으로 옮기며 개별 홍수 피해의 부재로 확대하지 않는다. 히브리어의 끊어짐과 땅을 따르고 그리스어 차이는 각주로 둔다.
 
 Counterargument (Korean): כל בשר와 부정의 범위는 문맥 해석을 요구한다. 집합 표현이 지리적 범위나 개별 피해를 모두 해결하지 않는다. Swete의 죽다·온 땅이 다른 히브리어를 반영하는지는 미확정이다.
+
+Previous v0.4.42
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
 
 ## 12 · HYB.GEN.009.012
 
@@ -483,6 +527,10 @@ Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의
 
 Counterargument (Korean): אשר의 선행사를 언약으로 한정하거나 표징과 연결하는 대안이 남는다. 분사만으로 지속·법적 효력을 모두 도출할 수 없으며 그리스어의 주·노아 추가의 선후는 장치 미대조로 미확정이다.
 
+Previous v0.4.42
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
 ## 13 · HYB.GEN.009.013
 
 Hebrew display (MT/WLC): אֶת־קַשְׁתִּ֕י נָתַ֖תִּי בֶּֽעָנָ֑ן וְהָֽיְתָה֙ לְא֣וֹת בְּרִ֔ית בֵּינִ֖י וּבֵ֥ין הָאָֽרֶץ׃
@@ -516,6 +564,10 @@ He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
 Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의견: קשתי는 구름 문맥에서 무지개로 옮기고 영어·스페인어의 활 어휘와 소유를 보존한다. נתתי는 두었다로 잠정 선택하되 수행적 현재와 그리스어 현재형을 각주로 둔다. 무기 폐기·무지개의 최초 창조 또는 선재를 확정하지 않는다.
 
 Counterargument (Korean): 완료형은 수행적 현재로도 읽힐 수 있고 활의 상징도 해석상 가능하다. 이를 본문 명시나 자연사 증명으로 단정할 수 없다. 선택은 잠정적이다.
+
+Previous v0.4.42
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
 
 ## 14 · HYB.GEN.009.014
 
@@ -551,6 +603,10 @@ Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의
 
 Counterargument (Korean): 구름 형성과 무지개 가시화를 별도 서술로 읽을 가능성이 있다. 다만15절 기억과의 연결이 현재 문맥에서 유력하며 그리스어 소유의 배후 저본은 미확정이다.
 
+Previous v0.4.42
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
 ## 15 · HYB.GEN.009.015
 
 Hebrew display (MT/WLC): וְזָכַרְתִּ֣י אֶת־בְּרִיתִ֗י אֲשֶׁ֤ר בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֛ין כָּל־נֶ֥פֶשׁ חַיָּ֖ה בְּכָל־בָּשָׂ֑ר וְלֹֽא־יִֽהְיֶ֨ה ע֤וֹד הַמַּ֨יִם֙ לְמַבּ֔וּל לְשַׁחֵ֖ת כָּל־בָּשָֽׂר׃
@@ -585,6 +641,180 @@ Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의
 
 Counterargument (Korean): 모든 육체 가운데 있는 모든 생물이라는 직역이 소속 범위를 더 드러낸다. 기억하다에는 언약 이행의 함의가 가능하나 본문 동사를 대체하거나 신적 망각 심리를 추론하지 않는다.
 
+Previous v0.4.42
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+## 16 · HYB.GEN.009.016
+
+Hebrew display (MT/WLC): וְהָיְתָ֥ה הַקֶּ֖שֶׁת בֶּֽעָנָ֑ן וּרְאִיתִ֗יהָ לִזְכֹּר֙ בְּרִ֣ית עוֹלָ֔ם בֵּ֣ין אֱלֹהִ֔ים וּבֵין֙ כָּל־נֶ֣פֶשׁ חַיָּ֔ה בְּכָל־בָּשָׂ֖ר אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Nota 16: El hebreo fijado dice el arco y entre Dios; el griego de Swete (1901, vol.I, p.14) dice mi arco y entre mí. Se conserva provisionalmente el cambio de persona del hebreo defendible, en vez de armonizarlo con el griego. Sin aparato moderno ni testigos hebreos independientes, no se decide entre armonización y otra base hebrea. El contexto de la nube identifica el arco iris.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.16
+
+### Traducción seleccionada: mejor opción actual
+
+구름 문맥의 활을 한국어 무지개로 옮기고 영어·스페인어 활을 유지한다. 내가 본다는1인칭과 하나님이라는3인칭을 함께 보존하며 그리스어 나의 활·나 사이는 각주에 둔다. 목적 부정사의 기억을 유지하고 발화를 닫는다.
+
+#### claude-sonnet-5-5
+
+Cuando el arco esté en las nubes, lo veré y me acordaré del pacto perpetuo entre Dios y todo ser viviente de toda carne que hay sobre la tierra.»
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-4-hydrogen-high
+
+El arco estará en la nube, y lo veré para recordar el pacto perpetuo entre Dios y todo ser viviente de toda carne que está sobre la tierra.”
+
+Final opinion (Korean original): 구름 문맥에서 '무지개' 역어는 한국어 가독성을 위한 방어 가능한 선택이며 각주에 '활'의 원의를 명시했으므로 유지할 수 있다. 무엇보다 1인칭 동사와 3인칭 '하나님'의 긴장을 그리스어식 1인칭('나 사이')으로 평탄화하지 않고 잠정 보존한 점이 타당하다. 현재의 3개 언어 번역과 각주를 그대로 채택(accept)한다.
+
+#### gpt-6.1-sol
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 구름 문맥의 활을 한국어 무지개로 옮기고 영어·스페인어 활을 유지한다. 내가 본다는1인칭과 하나님이라는3인칭을 함께 보존하며 그리스어 나의 활·나 사이는 각주에 둔다. 목적 부정사의 기억을 유지하고 발화를 닫는다.
+
+Counterargument (Korean): 시간·조건절로 연결하면 목적 구조가 더 선명할 수 있고 무지개는 활의 이미지를 풀어 옮긴 말이다. 그리스어1인칭과 히브리어3인칭의 발생 이유·우열은 현대 장치 미열람으로 확정할 수 없다.
+
+## 17 · HYB.GEN.009.017
+
+Hebrew display (MT/WLC): וַיֹּ֥אמֶר אֱלֹהִ֖ים אֶל־נֹ֑חַ זֹ֤את אֽוֹת־הַבְּרִית֙ אֲשֶׁ֣ר הֲקִמֹ֔תִי בֵּינִ֕י וּבֵ֥ין כָּל־בָּשָׂ֖ר אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Nota 17: He establecido también puede traducirse he confirmado. Se conservan provisionalmente el perfecto y el verbo hebreo de establecer. Swete (p.14) usa un verbo de concertar una alianza; esa diferencia léxica no demuestra otra base hebrea. Falta el cotejo del aparato moderno y de testigos hebreos independientes.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.17
+
+### Traducción seleccionada: mejor opción actual
+
+הקמתי 완료형을 세운 언약으로 옮기고 כל בשר의 육체 어휘를 Gemini 권고에 따라 한국어에도 보존한다. 기존 모든 생물도 의미상 가능한 번역이지만 최종 본문은 모든 육체를 택한다. 스페인어는 긴 병렬구의 부담이 있으나 명료한 당사자 둘을 유지한다.
+
+#### claude-sonnet-5-5
+
+Dijo Dios a Noé: «Esta es la señal del pacto que he establecido entre yo y toda carne que hay sobre la tierra.»
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Y dijo Dios a Noé: “Esta es la señal del pacto que he establecido entre mí y toda carne que está sobre la tierra.”
+
+Final opinion (Korean original): 한국어는 홍수 서사 전반(9:11, 15, 16, 17)을 관통하는 핵심어 כָּל־בָּשָׂר를 보존해 '땅 위의 모든 육체 사이에'로 바로잡는다. 스페인어는 'entre mí y ...'의 비표준 격 문제와 'entre yo y ...'의 부자연스러움을 피하기 위해 택한 'entre toda carne que hay sobre la tierra y yo'가 규범문법상 허용되는 합리적 절충이므로, 율동적 부담과 어순 도치를 비평 기록에 남기되 현행 스페인어·영어 번역은 유지한다. 또한 초기 Gemini가 언급한 raw_xml의 페투하(פ) 표지는 이번 입력 source에 raw_xml 자체가 없어 본인은 확인하지 못했다.
+
+#### gpt-6.1-sol
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: הקמתי 완료형을 세운 언약으로 옮기고 כל בשר의 육체 어휘를 Gemini 권고에 따라 한국어에도 보존한다. 기존 모든 생물도 의미상 가능한 번역이지만 최종 본문은 모든 육체를 택한다. 스페인어는 긴 병렬구의 부담이 있으나 명료한 당사자 둘을 유지한다.
+
+Counterargument (Korean): 모든 육체는 한국어에서 직역투로 들릴 수 있으며 모든 생물도 문맥상 방어 가능하다. 스페인어는 긴 관계절 뒤의 y yo가 무겁다. 어순 변경을 원문 의미의 변경이나 신학적 서열의 변경으로 단정하지 않는다.
+
+## 18 · HYB.GEN.009.018
+
+Hebrew display (MT/WLC): וַיִּֽהְי֣וּ בְנֵי־נֹ֗חַ הַיֹּֽצְאִים֙ מִן־הַתֵּבָ֔ה שֵׁ֖ם וְחָ֣ם וָיָ֑פֶת וְחָ֕ם ה֖וּא אֲבִ֥י כְנָֽעַן׃
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Nota 18: La explicación admite Cam era o Cam es el padre de Canaán. Swete (p.14) también indica esa relación. No se identificó otra lectura de significado distinto en esta comparación. Se sigue provisionalmente el hebreo fijado; faltan el aparato moderno y testigos hebreos independientes.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.18
+
+### Traducción seleccionada: mejor opción actual
+
+나온 분사는 노아의 아들들을 한정하고 함과 가나안의 관계는 별도 설명문으로 옮긴다. 동사 없는 명사문의 시제를 과거 서사와 맞추되 현재형 대안도 각주로 남긴다. 독립대명사를 재귀대명사라고 하지 않는다.
+
+#### claude-sonnet-5-5
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet; y Cam es el padre de Canaán.
+
+Final opinion (Korean original): 본문 문장으로 연결한다.
+
+#### gemini-4-hydrogen-high
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet; y Cam era el padre de Canaán.
+
+Final opinion (Korean original): 18절 전체가 홍수 직후 방주에서 나온 세 아들을 소개하는 과거 서사 단락(וַיִּהְיוּ) 안에 놓여 있으므로, 설명문도 서사 시제에 맞추어 과거('였다' / 'was' / 'era')로 통일한 현재 번역이 자연스럽다. 특히 스페인어 부정과거('fueron')와 불완전과거('era')의 상(aspect) 대조가 매끄럽다. 각주에 현재형('이다'/'is'/'es') 대안도 명확히 열어 두었으므로 채택(accept)한다.
+
+#### gpt-6.1-sol
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 나온 분사는 노아의 아들들을 한정하고 함과 가나안의 관계는 별도 설명문으로 옮긴다. 동사 없는 명사문의 시제를 과거 서사와 맞추되 현재형 대안도 각주로 남긴다. 독립대명사를 재귀대명사라고 하지 않는다.
+
+Counterargument (Korean): 동사 없는 배경 설명문은 현재형으로도 옮길 수 있다. 명사문 자체는 과거 시제를 표시하지 않으므로 문맥에 따른 편집 선택이며 부자 관계의 기원·연대를 이 구절만으로 확정하지 않는다.
+
+## 19 · HYB.GEN.009.019
+
+Hebrew display (MT/WLC): שְׁלֹשָׁ֥ה אֵ֖לֶּה בְּנֵי־נֹ֑חַ וּמֵאֵ֖לֶּה נָֽפְצָ֥ה כָל־הָאָֽרֶץ׃
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Nota 19: El hebreo dice literalmente «de estos toda la tierra se dispersó», con toda la tierra como sujeto. Se entiende tierra como sus habitantes y se explicita provisionalmente la metonimia con la gente, cambiando el sujeto gramatical. Swete (1901, vol.I, p.14) usa un sujeto plural dispersado por la tierra. Sin aparato moderno ni testigos hebreos independientes, no se decide entre aclaración traductora y otra base hebrea.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.19
+
+### Traducción seleccionada: mejor opción actual
+
+온 땅이 문법적 주어인 환유를 사람들로 설명해 지각 자체가 흩어진다는 오독을 줄인다. 이로써 원문 주어가 바뀌는 한계를 각주에 분명히 적었다. 스페인어는 Gemini 권고대로 la gente를 택하고 채우다라는 설명은 각주에서 제거한다.
+
+#### claude-sonnet-5-5
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó toda la tierra.
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Estos tres eran los hijos de Noé, y de estos se dispersó toda la tierra.
+
+Final opinion (Korean original): 직역('온 땅이 흩어졌다')을 취하면 한국어·영어·스페인어 독자에게 땅덩어리 자체가 사방으로 갈라졌다는 문자적 오독을 유발하므로, 성서 히브리어에서 흔한 용기-내용물 환유(cf. 창 11:1)를 '사람들/주민'으로 풀어 본문 가독성을 확보하되 각주에서 직역 구문과 그리스어 차이를 밝히는 전략이 실용적으로 타당하다. 다만 스페인어 'la población'은 서사 문체에 맞게 'la gente'로 수정하고, 각주에서도 직역과 동사 의미(채우다가 아니라 퍼지다/흩어지다)를 더 정교하게 다듬을 필요가 있다.
+
+#### gpt-6.1-sol
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la población por toda la tierra.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 온 땅이 문법적 주어인 환유를 사람들로 설명해 지각 자체가 흩어진다는 오독을 줄인다. 이로써 원문 주어가 바뀌는 한계를 각주에 분명히 적었다. 스페인어는 Gemini 권고대로 la gente를 택하고 채우다라는 설명은 각주에서 제거한다.
+
+Counterargument (Korean): 주민을 보충하면 히브리어의 온 땅이라는 주어를 처격으로 바꾸며 그리스어와 유사한 표면 구문이 된다. 원문 환유는 각주에서 반드시 드러내고 형태주석의 어근 분석을 독립 문법 증명으로 세지 않는다.
+
+## 20 · HYB.GEN.009.020
+
+Hebrew display (MT/WLC): וַיָּ֥חֶל נֹ֖חַ אִ֣ישׁ הָֽאֲדָמָ֑ה וַיִּטַּ֖ע כָּֽרֶם׃
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Nota 20: La lectura elegida toma hombre de la tierra como aposición y une comenzó con plantar. Otra interpretación es Noé comenzó a ser labrador y plantó una viña; la gran división masorética después de tierra favorece esa objeción. Swete (1901, vol.I, pp.14–15) enlaza comenzar, labrador y plantar; la traducción moderna NETS (p.11 impresa) interpreta a Noé como el primer cultivador. Primero interpreta comenzar, no corresponde a una palabra hebrea separada y no se añade aquí. Ediciones y traducciones no son manuscritos en sí. Faltan los aparatos modernos hebreo y de Gotinga y testigos hebreos independientes.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.20
+
+### Traducción seleccionada: mejor opción actual
+
+시작하다와 뒤의 심다를 연결하고 땅의 사람을 노아의 동격으로 잠정 읽는다. 아티나흐 구획은 농부가 되기 시작했다라는 대안에 유리한 반론으로 각주에 밝힌다. 최초는 독립 단어가 없다는 사실만으로 배제되는 해석은 아니나 여기서는 본문에 보충하지 않는다.
+
+#### claude-sonnet-5-5
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Final opinion (Korean original): '땅을 갈던 사람'으로 잠정 정리한다.
+
+#### gemini-4-hydrogen-high
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Final opinion (Korean original): 아티나흐 구획을 따르는 '농부가 되기 시작하다' 해석은 히브리어 문장 안에 '되기(לִהְיוֹת)'라는 부정사가 생략되어 있다고 전제해야 하는 반면, '포도원을 심기 시작했다' 해석은 두 정형동사(וַיָּחֶל ... וַיִּטַּע)의 개시적 연속 구문으로 읽되 '땅을 일구는 사람(אִישׁ הָאֲדָמָה)'을 동격으로 처리하여 불필요한 생략 보충을 줄인다. '최초'를 추가할 근거는 본문에 전혀 없다. 두 통사 대안 모두 가능하나 현행 번역이 방어 가능하고 각주가 이 구문 논쟁을 투명하게 제시하므로 채택(accept)한다.
+
+#### gpt-6.1-sol
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 시작하다와 뒤의 심다를 연결하고 땅의 사람을 노아의 동격으로 잠정 읽는다. 아티나흐 구획은 농부가 되기 시작했다라는 대안에 유리한 반론으로 각주에 밝힌다. 최초는 독립 단어가 없다는 사실만으로 배제되는 해석은 아니나 여기서는 본문에 보충하지 않는다.
+
+Counterargument (Korean): הָאֲדָמָה의 아티나흐는 첫 반절을 시작하다·노아·땅의 사람으로 묶는다. 농부가 되기 시작했다를 무문법으로 배제할 수 없다. NETS의 최초 해석도 존재하지만 히브리어 저본에 별도 서수가 있는 것처럼 주장하지 않는다.
+
 ## Notes
 
 La selección es provisional; no afirma el texto más antiguo ni una revisión especializada completa. Se conservan propuestas independientes, opiniones finales reales, testimonios y lagunas de consulta.
@@ -593,7 +823,7 @@ Las otras lecturas, sus motivos, cuestiones de traducción y lagunas de consulta
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–15 (es), research pilot v0.4.42. https://yangs777.github.io/hansam-bible/es/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–20 (es), research pilot v0.4.43. https://yangs777.github.io/hansam-bible/es/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
