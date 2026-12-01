@@ -1,12 +1,12 @@
-# Génesis 9:1–20
+# Génesis 9:1–23
 
-Hansam Yang · Original Bible · v0.4.43
+Hansam Yang · Original Bible · v0.4.44
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
 Este es un borrador de investigación. No afirma haber descubierto un autógrafo ni reconstruido por completo el texto más antiguo.
 
-Dios habla sobre la vida y la sangre y establece una alianza con los seres vivientes. El relato presenta a los hijos de Noé y su viña. Las otras lecturas y sus motivos se conservan en las notas.
+Dios habla sobre la vida y la sangre y establece una alianza con los seres vivientes. Siguen la viña, el episodio de la tienda y las acciones de los hijos. Las otras lecturas y sus motivos se conservan en las notas.
 
 Basis: WLC 4.20/OSHB 고정 전사의 방어 가능한 잠정 저본. GPT·Gemini 독립 초기안과 실제 최종 교차·난구 검토, 기존 Claude 초안 비교. Swete1901 제1권13–14쪽 주본문 직접 열람, 레닌그라드5v 핵심자음 한정 확인. 대안·사유·접근 공백은 절 각주. 현대 비평장치·독립 히브리어 증인 전면 대조·인간 전문가 검수 미완료.
 
@@ -58,6 +58,10 @@ Previous v0.4.42
 
 Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
 
+Previous v0.4.43
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
 ## 2 · HYB.GEN.009.002
 
 Hebrew display (MT/WLC): וּמוֹרַאֲכֶ֤ם וְחִתְּכֶם֙ יִֽהְיֶ֔ה עַ֚ל כָּל־חַיַּ֣ת הָאָ֔רֶץ וְעַ֖ל כָּל־ע֣וֹף הַשָּׁמָ֑יִם בְּכֹל֩ אֲשֶׁ֨ר תִּרְמֹ֧שׂ הָֽאֲדָמָ֛ה וּֽבְכָל־דְּגֵ֥י הַיָּ֖ם בְּיֶדְכֶ֥ם נִתָּֽנוּ׃
@@ -102,6 +106,10 @@ Previous v0.4.41
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
 Previous v0.4.42
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.43
 
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
@@ -151,6 +159,10 @@ Previous v0.4.42
 
 Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
 
+Previous v0.4.43
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
 ## 4 · HYB.GEN.009.004
 
 Hebrew display (MT/WLC): אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃
@@ -194,6 +206,10 @@ Previous v0.4.41
 Pero no coman carne con su vida, es decir, con su sangre.
 
 Previous v0.4.42
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.43
 
 Pero no coman carne con su vida, es decir, con su sangre.
 
@@ -245,6 +261,10 @@ Previous v0.4.42
 
 Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
 
+Previous v0.4.43
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
 ## 6 · HYB.GEN.009.006
 
 Hebrew display (MT/WLC): שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃
@@ -284,6 +304,10 @@ Previous v0.4.41
 A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
 
 Previous v0.4.42
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.43
 
 A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
 
@@ -329,6 +353,10 @@ Previous v0.4.42
 
 Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
 
+Previous v0.4.43
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
 ## 8 · HYB.GEN.009.008
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־נֹ֔חַ וְאֶל־בָּנָ֥יו אִתּ֖וֹ לֵאמֹֽר׃
@@ -368,6 +396,10 @@ Previous v0.4.41
 Dios dijo a Noé y a sus hijos que estaban con él:
 
 Previous v0.4.42
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.43
 
 Dios dijo a Noé y a sus hijos que estaban con él:
 
@@ -413,6 +445,10 @@ Previous v0.4.42
 
 «Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
 
+Previous v0.4.43
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
 ## 10 · HYB.GEN.009.010
 
 Hebrew display (MT/WLC): וְאֵ֨ת כָּל־נֶ֤פֶשׁ הַֽחַיָּה֙ אֲשֶׁ֣ר אִתְּכֶ֔ם בָּע֧וֹף בַּבְּהֵמָ֛ה וּֽבְכָל־חַיַּ֥ת הָאָ֖רֶץ אִתְּכֶ֑ם מִכֹּל֙ יֹצְאֵ֣י הַתֵּבָ֔ה לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃
@@ -455,6 +491,10 @@ Previous v0.4.42
 
 y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
 
+Previous v0.4.43
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
 ## 11 · HYB.GEN.009.011
 
 Hebrew display (MT/WLC): וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם וְלֹֽא־יִכָּרֵ֧ת כָּל־בָּשָׂ֛ר ע֖וֹד מִמֵּ֣י הַמַּבּ֑וּל וְלֹֽא־יִהְיֶ֥ה ע֛וֹד מַבּ֖וּל לְשַׁחֵ֥ת הָאָֽרֶץ׃
@@ -490,6 +530,10 @@ Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의
 Counterargument (Korean): כל בשר와 부정의 범위는 문맥 해석을 요구한다. 집합 표현이 지리적 범위나 개별 피해를 모두 해결하지 않는다. Swete의 죽다·온 땅이 다른 히브리어를 반영하는지는 미확정이다.
 
 Previous v0.4.42
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.43
 
 Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
 
@@ -531,6 +575,10 @@ Previous v0.4.42
 
 Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
 
+Previous v0.4.43
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
 ## 13 · HYB.GEN.009.013
 
 Hebrew display (MT/WLC): אֶת־קַשְׁתִּ֕י נָתַ֖תִּי בֶּֽעָנָ֑ן וְהָֽיְתָה֙ לְא֣וֹת בְּרִ֔ית בֵּינִ֖י וּבֵ֥ין הָאָֽרֶץ׃
@@ -566,6 +614,10 @@ Final opinion (Korean original): 현재 Codex GPT 편집자의 실제 최종 의
 Counterargument (Korean): 완료형은 수행적 현재로도 읽힐 수 있고 활의 상징도 해석상 가능하다. 이를 본문 명시나 자연사 증명으로 단정할 수 없다. 선택은 잠정적이다.
 
 Previous v0.4.42
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.43
 
 He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
 
@@ -607,6 +659,10 @@ Previous v0.4.42
 
 Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
 
+Previous v0.4.43
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
 ## 15 · HYB.GEN.009.015
 
 Hebrew display (MT/WLC): וְזָכַרְתִּ֣י אֶת־בְּרִיתִ֗י אֲשֶׁ֤ר בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֛ין כָּל־נֶ֥פֶשׁ חַיָּ֖ה בְּכָל־בָּשָׂ֑ר וְלֹֽא־יִֽהְיֶ֨ה ע֤וֹד הַמַּ֨יִם֙ לְמַבּ֔וּל לְשַׁחֵ֖ת כָּל־בָּשָֽׂר׃
@@ -645,6 +701,10 @@ Previous v0.4.42
 
 Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
 
+Previous v0.4.43
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
 ## 16 · HYB.GEN.009.016
 
 Hebrew display (MT/WLC): וְהָיְתָ֥ה הַקֶּ֖שֶׁת בֶּֽעָנָ֑ן וּרְאִיתִ֗יהָ לִזְכֹּר֙ בְּרִ֣ית עוֹלָ֔ם בֵּ֣ין אֱלֹהִ֔ים וּבֵין֙ כָּל־נֶ֣פֶשׁ חַיָּ֔ה בְּכָל־בָּשָׂ֖ר אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃
@@ -678,6 +738,10 @@ El arco estará en la nube, y lo miraré para recordar la alianza eterna entre D
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 구름 문맥의 활을 한국어 무지개로 옮기고 영어·스페인어 활을 유지한다. 내가 본다는1인칭과 하나님이라는3인칭을 함께 보존하며 그리스어 나의 활·나 사이는 각주에 둔다. 목적 부정사의 기억을 유지하고 발화를 닫는다.
 
 Counterargument (Korean): 시간·조건절로 연결하면 목적 구조가 더 선명할 수 있고 무지개는 활의 이미지를 풀어 옮긴 말이다. 그리스어1인칭과 히브리어3인칭의 발생 이유·우열은 현대 장치 미열람으로 확정할 수 없다.
+
+Previous v0.4.43
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
 
 ## 17 · HYB.GEN.009.017
 
@@ -713,6 +777,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 모든 육체는 한국어에서 직역투로 들릴 수 있으며 모든 생물도 문맥상 방어 가능하다. 스페인어는 긴 관계절 뒤의 y yo가 무겁다. 어순 변경을 원문 의미의 변경이나 신학적 서열의 변경으로 단정하지 않는다.
 
+Previous v0.4.43
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
 ## 18 · HYB.GEN.009.018
 
 Hebrew display (MT/WLC): וַיִּֽהְי֣וּ בְנֵי־נֹ֗חַ הַיֹּֽצְאִים֙ מִן־הַתֵּבָ֔ה שֵׁ֖ם וְחָ֣ם וָיָ֑פֶת וְחָ֕ם ה֖וּא אֲבִ֥י כְנָֽעַן׃
@@ -746,6 +814,10 @@ Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padr
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 나온 분사는 노아의 아들들을 한정하고 함과 가나안의 관계는 별도 설명문으로 옮긴다. 동사 없는 명사문의 시제를 과거 서사와 맞추되 현재형 대안도 각주로 남긴다. 독립대명사를 재귀대명사라고 하지 않는다.
 
 Counterargument (Korean): 동사 없는 배경 설명문은 현재형으로도 옮길 수 있다. 명사문 자체는 과거 시제를 표시하지 않으므로 문맥에 따른 편집 선택이며 부자 관계의 기원·연대를 이 구절만으로 확정하지 않는다.
+
+Previous v0.4.43
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
 
 ## 19 · HYB.GEN.009.019
 
@@ -781,6 +853,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 주민을 보충하면 히브리어의 온 땅이라는 주어를 처격으로 바꾸며 그리스어와 유사한 표면 구문이 된다. 원문 환유는 각주에서 반드시 드러내고 형태주석의 어근 분석을 독립 문법 증명으로 세지 않는다.
 
+Previous v0.4.43
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
 ## 20 · HYB.GEN.009.020
 
 Hebrew display (MT/WLC): וַיָּ֥חֶל נֹ֖חַ אִ֣ישׁ הָֽאֲדָמָ֑ה וַיִּטַּ֖ע כָּֽרֶם׃
@@ -815,6 +891,106 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): הָאֲדָמָה의 아티나흐는 첫 반절을 시작하다·노아·땅의 사람으로 묶는다. 농부가 되기 시작했다를 무문법으로 배제할 수 없다. NETS의 최초 해석도 존재하지만 히브리어 저본에 별도 서수가 있는 것처럼 주장하지 않는다.
 
+Previous v0.4.43
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+## 21 · HYB.GEN.009.021
+
+Hebrew display (MT/WLC): וַיֵּ֥שְׁתְּ מִן־הַיַּ֖יִן וַיִּשְׁכָּ֑ר וַיִּתְגַּ֖ל בְּת֥וֹךְ אָהֳלֹֽה׃
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Nota 21: Se descubrió presenta la exposición como suceso; quedó descubierto es otra interpretación. No se precisa intención ni intervención de otra persona. Se interpreta provisionalmente אָהֳלֹה como su tienda, de Noé, según la anotación y el contexto. Otra interpretación es la tienda de ella (Bergsma y Hahn, JBL124/1 [2005], p.38 n.55); los autores no deciden entre femenino intencional y grafía masculina arcaica. La nota q informa una diferencia de ketiv/qere con BHS, sin verificar aquí su aparato. Swete (1901, vol.I, p.15) dice en su casa. Se conserva la interpretación hebrea defendible; faltan los aparatos modernos hebreo y de Gotinga y el cotejo de manuscritos hebreos independientes.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.21
+
+### Traducción seleccionada: mejor opción actual
+
+마시다·취하다·노출의 서사 연쇄를 세 언어에서 사건으로 보존하도록 Gemini 교체문을 수용한다. 벌거벗었다는 말만으로 의도적 탈의나 타인에 의한 탈의를 확정하지 않는다. 장막은 고정 모음·형태주석과 문맥에 따라 노아의 것으로 읽되 여성 소유 해석·옛 철자와 q주석의 검증 공백을 각주에 둔다.
+
+#### gemini-4-hydrogen-high
+
+Y bebió del vino, se embriagó y se descubrió en medio de su tienda.
+
+Final opinion (Korean original): 방어 가능한 잠정 저본인 WLC 4.20/OSHB를 보류 없이 채택하되, וַיִּתְגַּל의 서사 사건성과 재귀·중간태를 살려 한국어·영어·스페인어를 ‘벌거벗었다 / uncovered himself / se descubrió’로 정렬하고, 결과 상태적 뉘앙스(‘몸이 드러난 채 있었다 / 벌거벗게 되었다’)와 소유·사본 공백은 절 각주에서 다루는 것이 최선이다.
+
+#### gpt-6.1-sol
+
+Bebió del vino, se embriagó y quedó descubierto dentro de su tienda.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 마시다·취하다·노출의 서사 연쇄를 세 언어에서 사건으로 보존하도록 Gemini 교체문을 수용한다. 벌거벗었다는 말만으로 의도적 탈의나 타인에 의한 탈의를 확정하지 않는다. 장막은 고정 모음·형태주석과 문맥에 따라 노아의 것으로 읽되 여성 소유 해석·옛 철자와 q주석의 검증 공백을 각주에 둔다.
+
+Counterargument (Korean): 히트파엘은 사건적 재귀·중간태와 결과적 노출 모두 허용할 여지가 있어 본문의 재귀 표현이 의도적 탈의로 읽힐 수 있다. 장막 어말 ה의 소유와 BHS/L 보고는 현대 장치·독립 사본 미대조로 최종 확정할 수 없다.
+
+## 22 · HYB.GEN.009.022
+
+Hebrew display (MT/WLC): וַיַּ֗רְא חָ֚ם אֲבִ֣י כְנַ֔עַן אֵ֖ת עֶרְוַ֣ת אָבִ֑יו וַיַּגֵּ֥ד לִשְׁנֵֽי־אֶחָ֖יו בַּחֽוּץ׃
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Nota 22: Swete (1901, vol.I, p.15) explicita salir antes de contar; el hebreo fijado no contiene ese verbo. Se conserva el hebreo y se entiende afuera como ubicación de los hermanos; también puede ubicar el relato. Existen interpretaciones sexuales de la desnudez de su padre (Bergsma y Hahn, 2005), pero son interpretación, no otra redacción manuscrita. El contexto de cubrir y no ver favorece conservar ver sin añadir un acto concreto. Sin aparato moderno ni testigos hebreos independientes, no se decide entre aclaración griega y otra base. Es una decisión sobre lo que se explicita al traducir, no una refutación manuscrita de esa interpretación.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.22
+
+### Traducción seleccionada: mejor opción actual
+
+보았다와 알렸다는 명시적 동사를 옮긴다. 바깥을 두 형제의 위치로 푼 한국어·스페인어와 모호성을 남긴 영어의 구체화 차이를 인정한다. 성적 해석을 사본으로 반증했다고 하지 않고 번역에 특정 행위를 보충하지 않는 결정을 유지한다.
+
+#### claude-sonnet-5-5
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó fuera a sus dos hermanos.
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Y Cam, padre de Canaán, vio la desnudez de su padre y avisó a sus dos hermanos afuera.
+
+Final opinion (Korean original): 9:23의 옷으로 덮기 및 보지 않기와 직접 대구를 이루므로 본문은 ‘보았다’와 ‘벌거벗은 몸’을 그대로 유지하여 채택한다. 성적 완곡어 해석을 본문에 추가하지 않는 것은 번역 범위 제한의 편집 결정이지, 그 학술 해석을 사본적으로 반증·배제했다는 뜻이 아님을 각주에서 명확히 구분해야 한다.
+
+#### gpt-6.1-sol
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 보았다와 알렸다는 명시적 동사를 옮긴다. 바깥을 두 형제의 위치로 푼 한국어·스페인어와 모호성을 남긴 영어의 구체화 차이를 인정한다. 성적 해석을 사본으로 반증했다고 하지 않고 번역에 특정 행위를 보충하지 않는 결정을 유지한다.
+
+Counterargument (Korean): 성적 완곡어 해석은 뒤의 저주와 서사의 압축을 설명한다는 강한 반론이 있다. 다만 옷으로 덮고 보지 않는 대구는 시각적 표현을 그대로 번역할 이유가 되며 성적 해석을 역사적으로 반증한 것은 아니다. 바깥은 알린 행위의 장소일 수도 있다.
+
+## 23 · HYB.GEN.009.023
+
+Hebrew display (MT/WLC): וַיִּקַּח֩ שֵׁ֨ם וָיֶ֜פֶת אֶת־הַשִּׂמְלָ֗ה וַיָּשִׂ֨ימוּ֙ עַל־שְׁכֶ֣ם שְׁנֵיהֶ֔ם וַיֵּֽלְכוּ֙ אֲחֹ֣רַנִּ֔ית וַיְכַסּ֕וּ אֵ֖ת עֶרְוַ֣ת אֲבִיהֶ֑ם וּפְנֵיהֶם֙ אֲחֹ֣רַנִּ֔ית וְעֶרְוַ֥ת אֲבִיהֶ֖ם לֹ֥א רָאֽוּ׃
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Nota 23: El hebreo dice el hombro de ambos; Swete (1901, vol.I, p.15) dice sus dos espaldas. Se conserva provisionalmente el hebreo defendible. Sin aparato moderno ni testigos hebreos independientes, no se decide entre ajuste traductor y otra base. El verbo inicial singular ante sujeto compuesto no exige que solo Sem tomara el manto. No se identifica a su dueño. Se expresa naturalmente hombro singular con ambos sin fijar su postura exacta. Faltan la atribución completa y las fechas de las siglas de omisión de Swete.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.23
+
+### Traducción seleccionada: mejor opción actual
+
+두 아들의 공동 행동을 유지하고 셈의 단독 주도권을 확정하지 않는다. 영어에 both와 backward 반복을 보존하고 한국어의 인과 연결을 없앤 Gemini 수정안을 수용한다. 옷 소유자·나란히 선 자세·각자 한쪽 어깨 같은 물리적 재구성은 확정하지 않는다.
+
+#### claude-sonnet-5-5
+
+Entonces Sem y Jafet tomaron un manto, lo pusieron sobre sus hombros, y caminando hacia atrás cubrieron la desnudez de su padre; sus rostros estaban vueltos hacia atrás, y no vieron la desnudez de su padre.
+
+Final opinion (Korean original): 현재 번역을 잠정안으로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Entonces Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre; sus rostros estaban vueltos hacia atrás, y no vieron la desnudez de su padre.
+
+Final opinion (Korean original): 단수 선행 동사는 복합 주어 앞의 일반적 문법 일치로 보아 두 아들의 공동 행위로 옮기되 셈의 주도권 여부를 본문이나 각주에서 확정하지 않는다. 초기안의 ‘나란히’, ‘각자 한쪽 어깨’ 같은 물리적 재구성을 본문 확정으로 간주하지 않고 원문의 간결한 묘사를 유지하며, 한국어 종결 연결과 영어의 ‘both’ 및 ‘backward’ 반복만 복원해 수정 채택한다.
+
+#### gpt-6.1-sol
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 두 아들의 공동 행동을 유지하고 셈의 단독 주도권을 확정하지 않는다. 영어에 both와 backward 반복을 보존하고 한국어의 인과 연결을 없앤 Gemini 수정안을 수용한다. 옷 소유자·나란히 선 자세·각자 한쪽 어깨 같은 물리적 재구성은 확정하지 않는다.
+
+Counterargument (Korean): 단수 선행 동사가 셈의 주도성을 암시한다는 해석이 가능하지만 통사만으로 확정되지 않는다. 영어 복수 shoulders와 한국어 무관사 겉옷은 원문의 단수·정관사를 형태 그대로 재현하지 않은 자연어 선택이다.
+
 ## Notes
 
 La selección es provisional; no afirma el texto más antiguo ni una revisión especializada completa. Se conservan propuestas independientes, opiniones finales reales, testimonios y lagunas de consulta.
@@ -823,7 +999,7 @@ Las otras lecturas, sus motivos, cuestiones de traducción y lagunas de consulta
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–20 (es), research pilot v0.4.43. https://yangs777.github.io/hansam-bible/es/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–23 (es), research pilot v0.4.44. https://yangs777.github.io/hansam-bible/es/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
