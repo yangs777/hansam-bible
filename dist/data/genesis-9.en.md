@@ -1,12 +1,12 @@
-# Genesis 9:1–23
+# Genesis 9:1–28
 
-Hansam Yang · Original Bible · v0.4.44
+Hansam Yang · Original Bible · v0.4.45
 
 AI-assisted translation draft · specialist and native-language review pending
 
 This is a research draft. It does not claim discovery of an autograph or a complete reconstruction of the earliest text.
 
-God speaks about life and blood and establishes a covenant with living creatures. The vineyard and tent episode and the sons’ actions follow. Other readings and reasons are preserved in verse footnotes.
+God speaks about life and blood and establishes a covenant with living creatures. The vineyard and tent episode, the sons’ actions, Noah’s words and his years after the flood follow. Other readings and reasons are preserved in verse footnotes.
 
 Basis: WLC 4.20/OSHB 고정 전사의 방어 가능한 잠정 저본. GPT·Gemini 독립 초기안과 실제 최종 교차·난구 검토, 기존 Claude 초안 비교. Swete1901 제1권13–14쪽 주본문 직접 열람, 레닌그라드5v 핵심자음 한정 확인. 대안·사유·접근 공백은 절 각주. 현대 비평장치·독립 히브리어 증인 전면 대조·인간 전문가 검수 미완료.
 
@@ -62,6 +62,10 @@ Previous v0.4.43
 
 God blessed Noah and his sons and said to them, “Be fruitful and multiply and fill the earth.
 
+Previous v0.4.44
+
+God blessed Noah and his sons and said to them, “Be fruitful and multiply and fill the earth.
+
 ## 2 · HYB.GEN.009.002
 
 Hebrew display (MT/WLC): וּמוֹרַאֲכֶ֤ם וְחִתְּכֶם֙ יִֽהְיֶ֔ה עַ֚ל כָּל־חַיַּ֣ת הָאָ֔רֶץ וְעַ֖ל כָּל־ע֣וֹף הַשָּׁמָ֑יִם בְּכֹל֩ אֲשֶׁ֨ר תִּרְמֹ֧שׂ הָֽאֲדָמָ֛ה וּֽבְכָל־דְּגֵ֥י הַיָּ֖ם בְּיֶדְכֶ֥ם נִתָּֽנוּ׃
@@ -110,6 +114,10 @@ Previous v0.4.42
 Every animal of the earth and every bird of the heavens, all that moves on the ground and all the fish of the sea will fear and dread you. They have been given into your hands.
 
 Previous v0.4.43
+
+Every animal of the earth and every bird of the heavens, all that moves on the ground and all the fish of the sea will fear and dread you. They have been given into your hands.
+
+Previous v0.4.44
 
 Every animal of the earth and every bird of the heavens, all that moves on the ground and all the fish of the sea will fear and dread you. They have been given into your hands.
 
@@ -163,6 +171,10 @@ Previous v0.4.43
 
 Every moving thing that is alive will be food for you. As with the green plants, I have given you all these things.
 
+Previous v0.4.44
+
+Every moving thing that is alive will be food for you. As with the green plants, I have given you all these things.
+
 ## 4 · HYB.GEN.009.004
 
 Hebrew display (MT/WLC): אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃
@@ -210,6 +222,10 @@ Previous v0.4.42
 But you must not eat flesh with its life, that is, its blood.
 
 Previous v0.4.43
+
+But you must not eat flesh with its life, that is, its blood.
+
+Previous v0.4.44
 
 But you must not eat flesh with its life, that is, its blood.
 
@@ -265,6 +281,10 @@ Previous v0.4.43
 
 And for your lifeblood I will surely demand an accounting. From every animal I will demand it; and from humankind, from each person, I will demand an accounting for the life of their fellow human.
 
+Previous v0.4.44
+
+And for your lifeblood I will surely demand an accounting. From every animal I will demand it; and from humankind, from each person, I will demand an accounting for the life of their fellow human.
+
 ## 6 · HYB.GEN.009.006
 
 Hebrew display (MT/WLC): שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃
@@ -308,6 +328,10 @@ Previous v0.4.42
 Whoever sheds human blood, by a human shall that person’s blood be shed, for God made humankind in the image of God.
 
 Previous v0.4.43
+
+Whoever sheds human blood, by a human shall that person’s blood be shed, for God made humankind in the image of God.
+
+Previous v0.4.44
 
 Whoever sheds human blood, by a human shall that person’s blood be shed, for God made humankind in the image of God.
 
@@ -357,6 +381,10 @@ Previous v0.4.43
 
 And you, be fruitful and multiply; teem on the earth and multiply in it.”
 
+Previous v0.4.44
+
+And you, be fruitful and multiply; teem on the earth and multiply in it.”
+
 ## 8 · HYB.GEN.009.008
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־נֹ֔חַ וְאֶל־בָּנָ֥יו אִתּ֖וֹ לֵאמֹֽר׃
@@ -400,6 +428,10 @@ Previous v0.4.42
 God said to Noah and to his sons with him,
 
 Previous v0.4.43
+
+God said to Noah and to his sons with him,
+
+Previous v0.4.44
 
 God said to Noah and to his sons with him,
 
@@ -449,6 +481,10 @@ Previous v0.4.43
 
 “Look, I am establishing my covenant with you and your descendants after you,
 
+Previous v0.4.44
+
+“Look, I am establishing my covenant with you and your descendants after you,
+
 ## 10 · HYB.GEN.009.010
 
 Hebrew display (MT/WLC): וְאֵ֨ת כָּל־נֶ֤פֶשׁ הַֽחַיָּה֙ אֲשֶׁ֣ר אִתְּכֶ֔ם בָּע֧וֹף בַּבְּהֵמָ֛ה וּֽבְכָל־חַיַּ֥ת הָאָ֖רֶץ אִתְּכֶ֑ם מִכֹּל֙ יֹצְאֵ֣י הַתֵּבָ֔ה לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃
@@ -495,6 +531,10 @@ Previous v0.4.43
 
 and with every living creature that is with you: the birds, the livestock, and every animal of the earth with you—from all that came out of the ark to every animal of the earth.
 
+Previous v0.4.44
+
+and with every living creature that is with you: the birds, the livestock, and every animal of the earth with you—from all that came out of the ark to every animal of the earth.
+
 ## 11 · HYB.GEN.009.011
 
 Hebrew display (MT/WLC): וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם וְלֹֽא־יִכָּרֵ֧ת כָּל־בָּשָׂ֛ר ע֖וֹד מִמֵּ֣י הַמַּבּ֑וּל וְלֹֽא־יִהְיֶ֥ה ע֛וֹד מַבּ֖וּל לְשַׁחֵ֥ת הָאָֽרֶץ׃
@@ -534,6 +574,10 @@ Previous v0.4.42
 I establish my covenant with you: never again shall all flesh be cut off by the waters of a flood, and never again shall there be a flood to destroy the earth.”
 
 Previous v0.4.43
+
+I establish my covenant with you: never again shall all flesh be cut off by the waters of a flood, and never again shall there be a flood to destroy the earth.”
+
+Previous v0.4.44
 
 I establish my covenant with you: never again shall all flesh be cut off by the waters of a flood, and never again shall there be a flood to destroy the earth.”
 
@@ -579,6 +623,10 @@ Previous v0.4.43
 
 God said, “This is the sign of the covenant that I am giving between me and you and every living creature with you, for all generations to come:
 
+Previous v0.4.44
+
+God said, “This is the sign of the covenant that I am giving between me and you and every living creature with you, for all generations to come:
+
 ## 13 · HYB.GEN.009.013
 
 Hebrew display (MT/WLC): אֶת־קַשְׁתִּ֕י נָתַ֖תִּי בֶּֽעָנָ֑ן וְהָֽיְתָה֙ לְא֣וֹת בְּרִ֔ית בֵּינִ֖י וּבֵ֥ין הָאָֽרֶץ׃
@@ -618,6 +666,10 @@ Previous v0.4.42
 I have set my bow in the cloud, and it shall be a sign of the covenant between me and the earth.
 
 Previous v0.4.43
+
+I have set my bow in the cloud, and it shall be a sign of the covenant between me and the earth.
+
+Previous v0.4.44
 
 I have set my bow in the cloud, and it shall be a sign of the covenant between me and the earth.
 
@@ -663,6 +715,10 @@ Previous v0.4.43
 
 When I bring a cloud over the earth and the bow appears in the cloud,
 
+Previous v0.4.44
+
+When I bring a cloud over the earth and the bow appears in the cloud,
+
 ## 15 · HYB.GEN.009.015
 
 Hebrew display (MT/WLC): וְזָכַרְתִּ֣י אֶת־בְּרִיתִ֗י אֲשֶׁ֤ר בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֛ין כָּל־נֶ֥פֶשׁ חַיָּ֖ה בְּכָל־בָּשָׂ֑ר וְלֹֽא־יִֽהְיֶ֨ה ע֤וֹד הַמַּ֨יִם֙ לְמַבּ֔וּל לְשַׁחֵ֖ת כָּל־בָּשָֽׂר׃
@@ -705,6 +761,10 @@ Previous v0.4.43
 
 I will remember my covenant between me and you and every living creature of all flesh, and the waters shall never again become a flood to destroy all flesh.
 
+Previous v0.4.44
+
+I will remember my covenant between me and you and every living creature of all flesh, and the waters shall never again become a flood to destroy all flesh.
+
 ## 16 · HYB.GEN.009.016
 
 Hebrew display (MT/WLC): וְהָיְתָ֥ה הַקֶּ֖שֶׁת בֶּֽעָנָ֑ן וּרְאִיתִ֗יהָ לִזְכֹּר֙ בְּרִ֣ית עוֹלָ֔ם בֵּ֣ין אֱלֹהִ֔ים וּבֵין֙ כָּל־נֶ֣פֶשׁ חַיָּ֔ה בְּכָל־בָּשָׂ֖ר אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃
@@ -740,6 +800,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 시간·조건절로 연결하면 목적 구조가 더 선명할 수 있고 무지개는 활의 이미지를 풀어 옮긴 말이다. 그리스어1인칭과 히브리어3인칭의 발생 이유·우열은 현대 장치 미열람으로 확정할 수 없다.
 
 Previous v0.4.43
+
+The bow shall be in the cloud, and I will look at it to remember the everlasting covenant between God and every living creature of all flesh that is on the earth.”
+
+Previous v0.4.44
 
 The bow shall be in the cloud, and I will look at it to remember the everlasting covenant between God and every living creature of all flesh that is on the earth.”
 
@@ -781,6 +845,10 @@ Previous v0.4.43
 
 God said to Noah, “This is the sign of the covenant that I have established between me and all flesh that is on the earth.”
 
+Previous v0.4.44
+
+God said to Noah, “This is the sign of the covenant that I have established between me and all flesh that is on the earth.”
+
 ## 18 · HYB.GEN.009.018
 
 Hebrew display (MT/WLC): וַיִּֽהְי֣וּ בְנֵי־נֹ֗חַ הַיֹּֽצְאִים֙ מִן־הַתֵּבָ֔ה שֵׁ֖ם וְחָ֣ם וָיָ֑פֶת וְחָ֕ם ה֖וּא אֲבִ֥י כְנָֽעַן׃
@@ -816,6 +884,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 동사 없는 배경 설명문은 현재형으로도 옮길 수 있다. 명사문 자체는 과거 시제를 표시하지 않으므로 문맥에 따른 편집 선택이며 부자 관계의 기원·연대를 이 구절만으로 확정하지 않는다.
 
 Previous v0.4.43
+
+The sons of Noah who came out of the ark were Shem, Ham, and Japheth. Ham was the father of Canaan.
+
+Previous v0.4.44
 
 The sons of Noah who came out of the ark were Shem, Ham, and Japheth. Ham was the father of Canaan.
 
@@ -857,6 +929,10 @@ Previous v0.4.43
 
 These three were the sons of Noah, and from them people spread over the whole earth.
 
+Previous v0.4.44
+
+These three were the sons of Noah, and from them people spread over the whole earth.
+
 ## 20 · HYB.GEN.009.020
 
 Hebrew display (MT/WLC): וַיָּ֥חֶל נֹ֖חַ אִ֣ישׁ הָֽאֲדָמָ֑ה וַיִּטַּ֖ע כָּֽרֶם׃
@@ -895,6 +971,10 @@ Previous v0.4.43
 
 Noah, a man of the soil, began to plant a vineyard.
 
+Previous v0.4.44
+
+Noah, a man of the soil, began to plant a vineyard.
+
 ## 21 · HYB.GEN.009.021
 
 Hebrew display (MT/WLC): וַיֵּ֥שְׁתְּ מִן־הַיַּ֖יִן וַיִּשְׁכָּ֑ר וַיִּתְגַּ֖ל בְּת֥וֹךְ אָהֳלֹֽה׃
@@ -922,6 +1002,10 @@ He drank some of the wine, became drunk, and lay uncovered inside his tent.
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 마시다·취하다·노출의 서사 연쇄를 세 언어에서 사건으로 보존하도록 Gemini 교체문을 수용한다. 벌거벗었다는 말만으로 의도적 탈의나 타인에 의한 탈의를 확정하지 않는다. 장막은 고정 모음·형태주석과 문맥에 따라 노아의 것으로 읽되 여성 소유 해석·옛 철자와 q주석의 검증 공백을 각주에 둔다.
 
 Counterargument (Korean): 히트파엘은 사건적 재귀·중간태와 결과적 노출 모두 허용할 여지가 있어 본문의 재귀 표현이 의도적 탈의로 읽힐 수 있다. 장막 어말 ה의 소유와 BHS/L 보고는 현대 장치·독립 사본 미대조로 최종 확정할 수 없다.
+
+Previous v0.4.44
+
+He drank some of the wine, became drunk, and uncovered himself inside his tent.
 
 ## 22 · HYB.GEN.009.022
 
@@ -957,6 +1041,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 성적 완곡어 해석은 뒤의 저주와 서사의 압축을 설명한다는 강한 반론이 있다. 다만 옷으로 덮고 보지 않는 대구는 시각적 표현을 그대로 번역할 이유가 되며 성적 해석을 역사적으로 반증한 것은 아니다. 바깥은 알린 행위의 장소일 수도 있다.
 
+Previous v0.4.44
+
+Ham, the father of Canaan, saw his father’s nakedness and told his two brothers outside.
+
 ## 23 · HYB.GEN.009.023
 
 Hebrew display (MT/WLC): וַיִּקַּח֩ שֵׁ֨ם וָיֶ֜פֶת אֶת־הַשִּׂמְלָ֗ה וַיָּשִׂ֨ימוּ֙ עַל־שְׁכֶ֣ם שְׁנֵיהֶ֔ם וַיֵּֽלְכוּ֙ אֲחֹ֣רַנִּ֔ית וַיְכַסּ֕וּ אֵ֖ת עֶרְוַ֣ת אֲבִיהֶ֑ם וּפְנֵיהֶם֙ אֲחֹ֣רַנִּ֔ית וְעֶרְוַ֥ת אֲבִיהֶ֖ם לֹ֥א רָאֽוּ׃
@@ -991,6 +1079,174 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 단수 선행 동사가 셈의 주도성을 암시한다는 해석이 가능하지만 통사만으로 확정되지 않는다. 영어 복수 shoulders와 한국어 무관사 겉옷은 원문의 단수·정관사를 형태 그대로 재현하지 않은 자연어 선택이다.
 
+Previous v0.4.44
+
+Shem and Japheth took the garment, placed it across the shoulders of both of them, walked backward, and covered their father’s nakedness. Their faces were turned backward, and they did not see their father’s nakedness.
+
+## 24 · HYB.GEN.009.024
+
+Hebrew display (MT/WLC): וַיִּ֥יקֶץ נֹ֖חַ מִיֵּינ֑וֹ וַיֵּ֕דַע אֵ֛ת אֲשֶׁר־עָ֥שָׂה־ל֖וֹ בְּנ֥וֹ הַקָּטָֽן׃
+
+Noah awoke from his wine and learned what his younger son had done to him.
+
+Footnote 24: Younger may also be understood as youngest. Swete (1901, vol.I, p.15) uses a comparative for the younger son. The defensible pinned Hebrew is retained without fixing the birth order; connection with Ham in the preceding action is preferred to identifying the son as Canaan. Grandson or sexual-injury interpretations are not verified alternate manuscript wordings. No specific act is supplied. Modern Hebrew and Göttingen apparatus and independent Hebrew witnesses remain uncollated.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.24
+
+### Current best selected translation
+
+초기안의 막내를 작은아들/younger로 조정해 출생서열을 확정하지 않고 행위는 특정하지 않는다.
+
+#### claude-opus-5-5
+
+Noah awoke from his wine and came to know what his youngest son had done to him.
+
+Final opinion (Korean original): Gen.9.20-27에는 현행 채택문이 없다. 이 검토는 미래 채택용 연구 자료이며 preferred_wording은 잠정 의견이다. 핵심 판단: (1) 22-23절 עֶרְוָה는 문자적 '벌거벗은 몸/nakedness/desnudez'로 옮기고 해석(완곡어설)은 주석으로만 분리한다. (2) 21절 אָהֳלֹה는 WLC·L 형태와 OSHB 태그대로 '그의 장막'이며, 여성 '그녀의'는 입증된 읽기가 아니다. (3) 24절 בְּנוֹ הַקָּטָן은 ko/es에서 모호성을 보존하고 en은 'youngest'. (4) 26-27절 לָמוֹ는 형태 태그대로 복수 '그들의'로 통일한다(이전 초안 en의 'his'는 고쳐야 한다). (5) 27절 וְיִשְׁכֹּן 주어는 en/es에서 모호하게 두고, ko는 경어 때문에 야벳 쪽으로 기울어지므로 주석으로 '하나님' 해석을 병기한다. (6) 저주 대상은 가나안이며 발화자는 노아라는 점을 주석으로 분명히 해 인종 차별적 오용과 본문을 분리한다.
+
+#### gemini-4-hydrogen-high
+
+Noah awoke from his wine and knew what his youngest son had done to him.
+
+Final opinion (Korean original): 번역과 각주 모두 현행 편집 후보를 채택(accept)한다. 고정 히브리어 저본이 문법·의미상 방어 가능하므로 보류하지 않으며, 출생 서열의 경쟁 해석(작은/더 어린/막내), 행위 불특정성, Swete 비교급 보고 및 비평장치 접근 공백이 삼개 언어 각주에 투명하게 공개되어 있다.
+
+#### gpt-6.1-sol
+
+Noah awoke from his wine and learned what his youngest son had done to him.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 초기안의 막내를 작은아들/younger로 조정해 출생서열을 확정하지 않고 행위는 특정하지 않는다.
+
+Counterargument (Korean): 작은아들은 여전히 출생서열을 암시할 수 있으며 막내 해석도 가능하다. 그에게 한 일은 중대한 침해를 시사할 수 있으나 구체 행위는 미명시다.
+
+## 25 · HYB.GEN.009.025
+
+Hebrew display (MT/WLC): וַיֹּ֖אמֶר אָר֣וּר כְּנָ֑עַן עֶ֥בֶד עֲבָדִ֖ים יִֽהְיֶ֥ה לְאֶחָֽיו׃
+
+He said, “Cursed be Canaan; a servant of servants shall he be to his brothers.”
+
+Footnote 25: Servant of servants is read as an emphatic lowest servant. Swete (1901, vol.I, p.15) prints Canaan and a servant/domestic expression; its apparatus reports Ham for E. The pinned Hebrew and the printed Greek main text support retaining Canaan provisionally. Ham would smooth the link with the preceding action, but narrative smoothness alone does not justify changing Canaan. E has not been independently identified or dated here; modern apparatus and independent Hebrew witnesses remain uncollated. Neither the exact kinship range nor skin color is specified.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.25
+
+### Current best selected translation
+
+가나안을 유지하고 종들의 종의 반복 형식을 세 언어에서 살린다. 저주 선언과 되리라를 구별한다.
+
+#### claude-opus-5-5
+
+And he said, “Cursed be Canaan; a servant of servants shall he be to his brothers.”
+
+Final opinion (Korean original): Gen.9.20-27에는 현행 채택문이 없다. 이 검토는 미래 채택용 연구 자료이며 preferred_wording은 잠정 의견이다. 핵심 판단: (1) 22-23절 עֶרְוָה는 문자적 '벌거벗은 몸/nakedness/desnudez'로 옮기고 해석(완곡어설)은 주석으로만 분리한다. (2) 21절 אָהֳלֹה는 WLC·L 형태와 OSHB 태그대로 '그의 장막'이며, 여성 '그녀의'는 입증된 읽기가 아니다. (3) 24절 בְּנוֹ הַקָּטָן은 ko/es에서 모호성을 보존하고 en은 'youngest'. (4) 26-27절 לָמוֹ는 형태 태그대로 복수 '그들의'로 통일한다(이전 초안 en의 'his'는 고쳐야 한다). (5) 27절 וְיִשְׁכֹּן 주어는 en/es에서 모호하게 두고, ko는 경어 때문에 야벳 쪽으로 기울어지므로 주석으로 '하나님' 해석을 병기한다. (6) 저주 대상은 가나안이며 발화자는 노아라는 점을 주석으로 분명히 해 인종 차별적 오용과 본문을 분리한다.
+
+#### gemini-4-hydrogen-high
+
+He said: Cursed be Canaan; a servant of servants he shall be to his brothers.
+
+Final opinion (Korean original): 한국어 본문만 수정 채택(revise)한다. ‘가장 낮은 종’을 ‘종들의 종’으로 고쳐 세 언어 간 형식 통일과 각주 인용 일치를 확보한다. 가나안 본문 유지와 Swete E ‘함’ 장치 보고 및 E 실물·연대 미확인 명시는 그대로 유지한다.
+
+#### gpt-6.1-sol
+
+He said, “Cursed be Canaan; a servant of servants shall he be to his brothers.”
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 가나안을 유지하고 종들의 종의 반복 형식을 세 언어에서 살린다. 저주 선언과 되리라를 구별한다. Gemini는 한국어 후보에 가장 낮은 종이 남았다고 지적했지만 제공 후보에는 이미 종들의 종으로 수정되어 있었다. 요구 교체문이 후보와 동일하므로 추가 수정 없이 그 문구를 유지한다.
+
+Counterargument (Korean): Swete 장치의 E는 함을 보고하며 앞 사건과 연결이 쉬워진다. 그러나 확인된 고정 히브리어와 그리스어 주본문은 가나안이다.
+
+## 26 · HYB.GEN.009.026
+
+Hebrew display (MT/WLC): וַיֹּ֕אמֶר בָּר֥וּךְ יְהֹוָ֖ה אֱלֹ֣הֵי שֵׁ֑ם וִיהִ֥י כְנַ֖עַן עֶ֥בֶד לָֽמוֹ׃
+
+He said, “Blessed be YHWH, the God of Shem; may Canaan be their servant.
+
+Footnote 26: Pinned OSHB morphology analyzes lamo as plural, their. Swete (1901, vol.I, p.15) has singular his; the Hebrew itself may also be interpreted as a poetic singular. Their is provisionally retained for the repeated refrain and plural form, without fixing whether it denotes Shem’s descendants or Shem and Japheth. Morphology annotations are not independent manuscript evidence. Greek interpretation versus a different Hebrew source is unresolved without modern apparatus and independent Hebrew witnesses. The blessing praises YHWH, the God of Shem, rather than Shem directly.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.26
+
+### Current best selected translation
+
+찬송 대상은 여호와이며 לָמוֹ 복수를 잠정 유지한다. 단수 역본·해석은 절 각주로 보존한다.
+
+#### claude-opus-5-5
+
+And he said, “Blessed be YHWH, the God of Shem; and let Canaan be their servant.
+
+Final opinion (Korean original): Gen.9.20-27에는 현행 채택문이 없다. 이 검토는 미래 채택용 연구 자료이며 preferred_wording은 잠정 의견이다. 핵심 판단: (1) 22-23절 עֶרְוָה는 문자적 '벌거벗은 몸/nakedness/desnudez'로 옮기고 해석(완곡어설)은 주석으로만 분리한다. (2) 21절 אָהֳלֹה는 WLC·L 형태와 OSHB 태그대로 '그의 장막'이며, 여성 '그녀의'는 입증된 읽기가 아니다. (3) 24절 בְּנוֹ הַקָּטָן은 ko/es에서 모호성을 보존하고 en은 'youngest'. (4) 26-27절 לָמוֹ는 형태 태그대로 복수 '그들의'로 통일한다(이전 초안 en의 'his'는 고쳐야 한다). (5) 27절 וְיִשְׁכֹּן 주어는 en/es에서 모호하게 두고, ko는 경어 때문에 야벳 쪽으로 기울어지므로 주석으로 '하나님' 해석을 병기한다. (6) 저주 대상은 가나안이며 발화자는 노아라는 점을 주석으로 분명히 해 인종 차별적 오용과 본문을 분리한다.
+
+#### gemini-4-hydrogen-high
+
+And he said: Blessed be YHWH, the God of Shem; and let Canaan be a servant to them.
+
+Final opinion (Korean original): 번역과 각주 모두 채택(accept)한다. 27절과 후렴의 문법적 형태를 일관되게 보존하되 셈의 후손인지 셈·야벳인지 확정하지 않고, 단수 읽기(Swete 주본문 및 시적 단수 해석), 형태주석의 비독립성, 그리스어 단수의 저본 미확인 공백을 삼개 언어 각주로 완비했다.
+
+#### gpt-6.1-sol
+
+He said, “Blessed be YHWH, the God of Shem; may Canaan be their servant.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 찬송 대상은 여호와이며 לָמוֹ 복수를 잠정 유지한다. 단수 역본·해석은 절 각주로 보존한다.
+
+Counterargument (Korean): 단수 셈과 단수 그리스어를 고려하면 그의가 더 자연스러울 수 있다. 복수 형태주석만으로 단수 해석을 반증할 수 없다.
+
+## 27 · HYB.GEN.009.027
+
+Hebrew display (MT/WLC): יַ֤פְתְּ אֱלֹהִים֙ לְיֶ֔פֶת וְיִשְׁכֹּ֖ן בְּאָֽהֳלֵי־שֵׁ֑ם וִיהִ֥י כְנַ֖עַן עֶ֥בֶד לָֽמוֹ׃
+
+May God make room for Japheth, and may he dwell in the tents of Shem; may Canaan be their servant.”
+
+Footnote 27: He is provisionally understood as Japheth; continuity with God as the preceding subject is also a strong reading. Hebrew does not repeat a name, and its simple verb dwell is not rendered causatively. The link between Japheth as beneficiary and dwelling is preferred without excluding God as subject. Swete (1901, vol.I, p.15) likewise does not name that subject and has houses of Shem and plural their. Its apparatus also reports Ham and singular his for E. Pinned Hebrew Canaan, tents and the plural are retained. E’s identification and date and modern apparatus and independent Hebrew witnesses remain unchecked. The wordplay with Japheth is not restricted to territorial expansion.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.27
+
+### Current best selected translation
+
+거주 동사의 주어는 야벳으로 잠정 읽되 하나님 해석을 각주로 열어 둔다. 원문 단순형과 장막 복수를 유지한다.
+
+#### claude-opus-5-5
+
+May God make room for Japheth, and may he dwell in the tents of Shem; and let Canaan be their servant.”
+
+Final opinion (Korean original): Gen.9.20-27에는 현행 채택문이 없다. 이 검토는 미래 채택용 연구 자료이며 preferred_wording은 잠정 의견이다. 핵심 판단: (1) 22-23절 עֶרְוָה는 문자적 '벌거벗은 몸/nakedness/desnudez'로 옮기고 해석(완곡어설)은 주석으로만 분리한다. (2) 21절 אָהֳלֹה는 WLC·L 형태와 OSHB 태그대로 '그의 장막'이며, 여성 '그녀의'는 입증된 읽기가 아니다. (3) 24절 בְּנוֹ הַקָּטָן은 ko/es에서 모호성을 보존하고 en은 'youngest'. (4) 26-27절 לָמוֹ는 형태 태그대로 복수 '그들의'로 통일한다(이전 초안 en의 'his'는 고쳐야 한다). (5) 27절 וְיִשְׁכֹּן 주어는 en/es에서 모호하게 두고, ko는 경어 때문에 야벳 쪽으로 기울어지므로 주석으로 '하나님' 해석을 병기한다. (6) 저주 대상은 가나안이며 발화자는 노아라는 점을 주석으로 분명히 해 인종 차별적 오용과 본문을 분리한다.
+
+#### gemini-4-hydrogen-high
+
+May God make space for Japheth, and let him dwell in the tents of Shem; and let Canaan be a servant to them.
+
+Final opinion (Korean original): 번역과 각주 모두 채택(accept)한다. 원문의 단순형 동사·장막 복수·לָמוֹ 복수를 충실히 지키면서, 한국어 ‘그가’의 야벳 편향성과 하나님 주어 경쟁 해석, Swete 주본문(‘집들’, 복수) 및 Swete 장치 E(‘함’, 단수) 보고, E의 실물·연대 미확인을 삼개 언어 각주에 균형 있게 제시했다.
+
+#### gpt-6.1-sol
+
+May God make room for Japheth, and may he dwell in the tents of Shem; may Canaan be their servant.”
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 거주 동사의 주어는 야벳으로 잠정 읽되 하나님 해석을 각주로 열어 둔다. 원문 단순형과 장막 복수를 유지한다.
+
+Counterargument (Korean): 명시 주어 하나님을 계속 주어로 읽는 통사적 반론이 강하다. 한국어 비경어 그가는 야벳 쪽으로 기울며 이를 각주에 공개한다.
+
+## 28 · HYB.GEN.009.028
+
+Hebrew display (MT/WLC): וַֽיְחִי־נֹ֖חַ אַחַ֣ר הַמַּבּ֑וּל שְׁלֹ֤שׁ מֵאוֹת֙ שָׁנָ֔ה וַֽחֲמִשִּׁ֖ים שָׁנָֽה׃
+
+Noah lived three hundred and fifty years after the flood.
+
+Footnote 28: Both pinned Hebrew and the inspected Swete Greek edition (1901, vol.I, p.15) give 350 years after the flood. No alternative number for this verse was verified here. The defensible baseline is retained; full modern apparatus and independent Hebrew collation and historical verification remain incomplete.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.28
+
+### Current best selected translation
+
+홍수 뒤350년을 보존하며 총수명이나 더 살았다는 말을 추가하지 않는다.
+
+#### gemini-4-hydrogen-high
+
+Noah lived three hundred and fifty years after the flood.
+
+Final opinion (Korean original): 번역과 각주 모두 채택(accept)한다. 350년 수치를 그대로 보존하고 확인되지 않은 이문을 만들어 넣지 않은 태도가 원칙에 부합한다.
+
+#### gpt-6.1-sol
+
+Noah lived three hundred and fifty years after the flood.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 홍수 뒤350년을 보존하며 총수명이나 더 살았다는 말을 추가하지 않는다.
+
+Counterargument (Korean): 수치의 번역 일치는 역사적 연대나 최초 원문을 증명하지 않는다.
+
 ## Notes
 
 The selection is provisional, not a claim to the earliest text or completed specialist review. Independent proposals, actual final opinions, textual evidence and access gaps are preserved.
@@ -999,7 +1255,7 @@ Other readings, reasons, translation issues and access gaps appear in each verse
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–23 (en), research pilot v0.4.44. https://yangs777.github.io/hansam-bible/en/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–28 (en), research pilot v0.4.45. https://yangs777.github.io/hansam-bible/en/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
