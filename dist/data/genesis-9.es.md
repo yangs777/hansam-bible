@@ -1,12 +1,12 @@
-# Génesis 9:1–28
+# Génesis 9:1–29
 
-Hansam Yang · Original Bible · v0.4.45
+Hansam Yang · Original Bible · v0.4.46
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
 Este es un borrador de investigación. No afirma haber descubierto un autógrafo ni reconstruido por completo el texto más antiguo.
 
-Dios habla sobre la vida y la sangre y establece una alianza con los seres vivientes. Siguen la viña, la tienda, las acciones de los hijos, las palabras de Noé y sus años después del diluvio. Las otras lecturas y sus motivos se conservan en las notas.
+Dios habla sobre la vida y la sangre y establece una alianza con los seres vivientes. Siguen la viña, la tienda, las acciones de los hijos, las palabras de Noé, sus años después del diluvio, su vida total y su muerte. Las otras lecturas y sus motivos se conservan en las notas.
 
 Basis: WLC 4.20/OSHB 고정 전사의 방어 가능한 잠정 저본. GPT·Gemini 독립 초기안과 실제 최종 교차·난구 검토, 기존 Claude 초안 비교. Swete1901 제1권13–14쪽 주본문 직접 열람, 레닌그라드5v 핵심자음 한정 확인. 대안·사유·접근 공백은 절 각주. 현대 비평장치·독립 히브리어 증인 전면 대조·인간 전문가 검수 미완료.
 
@@ -66,6 +66,10 @@ Previous v0.4.44
 
 Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
 
+Previous v0.4.45
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
 ## 2 · HYB.GEN.009.002
 
 Hebrew display (MT/WLC): וּמוֹרַאֲכֶ֤ם וְחִתְּכֶם֙ יִֽהְיֶ֔ה עַ֚ל כָּל־חַיַּ֣ת הָאָ֔רֶץ וְעַ֖ל כָּל־ע֣וֹף הַשָּׁמָ֑יִם בְּכֹל֩ אֲשֶׁ֨ר תִּרְמֹ֧שׂ הָֽאֲדָמָ֛ה וּֽבְכָל־דְּגֵ֥י הַיָּ֖ם בְּיֶדְכֶ֥ם נִתָּֽנוּ׃
@@ -118,6 +122,10 @@ Previous v0.4.43
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
 Previous v0.4.44
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.45
 
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
@@ -175,6 +183,10 @@ Previous v0.4.44
 
 Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
 
+Previous v0.4.45
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
 ## 4 · HYB.GEN.009.004
 
 Hebrew display (MT/WLC): אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃
@@ -226,6 +238,10 @@ Previous v0.4.43
 Pero no coman carne con su vida, es decir, con su sangre.
 
 Previous v0.4.44
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.45
 
 Pero no coman carne con su vida, es decir, con su sangre.
 
@@ -285,6 +301,10 @@ Previous v0.4.44
 
 Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
 
+Previous v0.4.45
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
 ## 6 · HYB.GEN.009.006
 
 Hebrew display (MT/WLC): שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃
@@ -332,6 +352,10 @@ Previous v0.4.43
 A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
 
 Previous v0.4.44
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.45
 
 A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
 
@@ -385,6 +409,10 @@ Previous v0.4.44
 
 Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
 
+Previous v0.4.45
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
 ## 8 · HYB.GEN.009.008
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־נֹ֔חַ וְאֶל־בָּנָ֥יו אִתּ֖וֹ לֵאמֹֽר׃
@@ -432,6 +460,10 @@ Previous v0.4.43
 Dios dijo a Noé y a sus hijos que estaban con él:
 
 Previous v0.4.44
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.45
 
 Dios dijo a Noé y a sus hijos que estaban con él:
 
@@ -485,6 +517,10 @@ Previous v0.4.44
 
 «Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
 
+Previous v0.4.45
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
 ## 10 · HYB.GEN.009.010
 
 Hebrew display (MT/WLC): וְאֵ֨ת כָּל־נֶ֤פֶשׁ הַֽחַיָּה֙ אֲשֶׁ֣ר אִתְּכֶ֔ם בָּע֧וֹף בַּבְּהֵמָ֛ה וּֽבְכָל־חַיַּ֥ת הָאָ֖רֶץ אִתְּכֶ֑ם מִכֹּל֙ יֹצְאֵ֣י הַתֵּבָ֔ה לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃
@@ -535,6 +571,10 @@ Previous v0.4.44
 
 y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
 
+Previous v0.4.45
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
 ## 11 · HYB.GEN.009.011
 
 Hebrew display (MT/WLC): וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם וְלֹֽא־יִכָּרֵ֧ת כָּל־בָּשָׂ֛ר ע֖וֹד מִמֵּ֣י הַמַּבּ֑וּל וְלֹֽא־יִהְיֶ֥ה ע֛וֹד מַבּ֖וּל לְשַׁחֵ֥ת הָאָֽרֶץ׃
@@ -578,6 +618,10 @@ Previous v0.4.43
 Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
 
 Previous v0.4.44
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.45
 
 Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
 
@@ -627,6 +671,10 @@ Previous v0.4.44
 
 Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
 
+Previous v0.4.45
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
 ## 13 · HYB.GEN.009.013
 
 Hebrew display (MT/WLC): אֶת־קַשְׁתִּ֕י נָתַ֖תִּי בֶּֽעָנָ֑ן וְהָֽיְתָה֙ לְא֣וֹת בְּרִ֔ית בֵּינִ֖י וּבֵ֥ין הָאָֽרֶץ׃
@@ -670,6 +718,10 @@ Previous v0.4.43
 He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
 
 Previous v0.4.44
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.45
 
 He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
 
@@ -719,6 +771,10 @@ Previous v0.4.44
 
 Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
 
+Previous v0.4.45
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
 ## 15 · HYB.GEN.009.015
 
 Hebrew display (MT/WLC): וְזָכַרְתִּ֣י אֶת־בְּרִיתִ֗י אֲשֶׁ֤ר בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֛ין כָּל־נֶ֥פֶשׁ חַיָּ֖ה בְּכָל־בָּשָׂ֑ר וְלֹֽא־יִֽהְיֶ֨ה ע֤וֹד הַמַּ֨יִם֙ לְמַבּ֔וּל לְשַׁחֵ֖ת כָּל־בָּשָֽׂר׃
@@ -765,6 +821,10 @@ Previous v0.4.44
 
 Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
 
+Previous v0.4.45
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
 ## 16 · HYB.GEN.009.016
 
 Hebrew display (MT/WLC): וְהָיְתָ֥ה הַקֶּ֖שֶׁת בֶּֽעָנָ֑ן וּרְאִיתִ֗יהָ לִזְכֹּר֙ בְּרִ֣ית עוֹלָ֔ם בֵּ֣ין אֱלֹהִ֔ים וּבֵין֙ כָּל־נֶ֣פֶשׁ חַיָּ֔ה בְּכָל־בָּשָׂ֖ר אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃
@@ -804,6 +864,10 @@ Previous v0.4.43
 El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
 
 Previous v0.4.44
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.45
 
 El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
 
@@ -849,6 +913,10 @@ Previous v0.4.44
 
 Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
 
+Previous v0.4.45
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
 ## 18 · HYB.GEN.009.018
 
 Hebrew display (MT/WLC): וַיִּֽהְי֣וּ בְנֵי־נֹ֗חַ הַיֹּֽצְאִים֙ מִן־הַתֵּבָ֔ה שֵׁ֖ם וְחָ֣ם וָיָ֑פֶת וְחָ֕ם ה֖וּא אֲבִ֥י כְנָֽעַן׃
@@ -888,6 +956,10 @@ Previous v0.4.43
 Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
 
 Previous v0.4.44
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.45
 
 Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
 
@@ -933,6 +1005,10 @@ Previous v0.4.44
 
 Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
 
+Previous v0.4.45
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
 ## 20 · HYB.GEN.009.020
 
 Hebrew display (MT/WLC): וַיָּ֥חֶל נֹ֖חַ אִ֣ישׁ הָֽאֲדָמָ֑ה וַיִּטַּ֖ע כָּֽרֶם׃
@@ -975,6 +1051,10 @@ Previous v0.4.44
 
 Noé, hombre de la tierra, comenzó a plantar una viña.
 
+Previous v0.4.45
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
 ## 21 · HYB.GEN.009.021
 
 Hebrew display (MT/WLC): וַיֵּ֥שְׁתְּ מִן־הַיַּ֖יִן וַיִּשְׁכָּ֑ר וַיִּתְגַּ֖ל בְּת֥וֹךְ אָהֳלֹֽה׃
@@ -1004,6 +1084,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 히트파엘은 사건적 재귀·중간태와 결과적 노출 모두 허용할 여지가 있어 본문의 재귀 표현이 의도적 탈의로 읽힐 수 있다. 장막 어말 ה의 소유와 BHS/L 보고는 현대 장치·독립 사본 미대조로 최종 확정할 수 없다.
 
 Previous v0.4.44
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.45
 
 Bebió del vino, se embriagó y se descubrió dentro de su tienda.
 
@@ -1045,6 +1129,10 @@ Previous v0.4.44
 
 Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
 
+Previous v0.4.45
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
 ## 23 · HYB.GEN.009.023
 
 Hebrew display (MT/WLC): וַיִּקַּח֩ שֵׁ֨ם וָיֶ֜פֶת אֶת־הַשִּׂמְלָ֗ה וַיָּשִׂ֨ימוּ֙ עַל־שְׁכֶ֣ם שְׁנֵיהֶ֔ם וַיֵּֽלְכוּ֙ אֲחֹ֣רַנִּ֔ית וַיְכַסּ֕וּ אֵ֖ת עֶרְוַ֣ת אֲבִיהֶ֑ם וּפְנֵיהֶם֙ אֲחֹ֣רַנִּ֔ית וְעֶרְוַ֥ת אֲבִיהֶ֖ם לֹ֥א רָאֽוּ׃
@@ -1083,6 +1171,10 @@ Previous v0.4.44
 
 Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
 
+Previous v0.4.45
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
 ## 24 · HYB.GEN.009.024
 
 Hebrew display (MT/WLC): וַיִּ֥יקֶץ נֹ֖חַ מִיֵּינ֑וֹ וַיֵּ֕דַע אֵ֛ת אֲשֶׁר־עָ֥שָׂה־ל֖וֹ בְּנ֥וֹ הַקָּטָֽן׃
@@ -1116,6 +1208,10 @@ Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 초기안의 막내를 작은아들/younger로 조정해 출생서열을 확정하지 않고 행위는 특정하지 않는다.
 
 Counterargument (Korean): 작은아들은 여전히 출생서열을 암시할 수 있으며 막내 해석도 가능하다. 그에게 한 일은 중대한 침해를 시사할 수 있으나 구체 행위는 미명시다.
+
+Previous v0.4.45
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
 
 ## 25 · HYB.GEN.009.025
 
@@ -1151,6 +1247,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): Swete 장치의 E는 함을 보고하며 앞 사건과 연결이 쉬워진다. 그러나 확인된 고정 히브리어와 그리스어 주본문은 가나안이다.
 
+Previous v0.4.45
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
 ## 26 · HYB.GEN.009.026
 
 Hebrew display (MT/WLC): וַיֹּ֕אמֶר בָּר֥וּךְ יְהֹוָ֖ה אֱלֹ֣הֵי שֵׁ֑ם וִיהִ֥י כְנַ֖עַן עֶ֥בֶד לָֽמוֹ׃
@@ -1184,6 +1284,10 @@ Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 찬송 대상은 여호와이며 לָמוֹ 복수를 잠정 유지한다. 단수 역본·해석은 절 각주로 보존한다.
 
 Counterargument (Korean): 단수 셈과 단수 그리스어를 고려하면 그의가 더 자연스러울 수 있다. 복수 형태주석만으로 단수 해석을 반증할 수 없다.
+
+Previous v0.4.45
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
 
 ## 27 · HYB.GEN.009.027
 
@@ -1219,6 +1323,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 명시 주어 하나님을 계속 주어로 읽는 통사적 반론이 강하다. 한국어 비경어 그가는 야벳 쪽으로 기울며 이를 각주에 공개한다.
 
+Previous v0.4.45
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
 ## 28 · HYB.GEN.009.028
 
 Hebrew display (MT/WLC): וַֽיְחִי־נֹ֖חַ אַחַ֣ר הַמַּבּ֑וּל שְׁלֹ֤שׁ מֵאוֹת֙ שָׁנָ֔ה וַֽחֲמִשִּׁ֖ים שָׁנָֽה׃
@@ -1247,6 +1355,38 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 수치의 번역 일치는 역사적 연대나 최초 원문을 증명하지 않는다.
 
+Previous v0.4.45
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+## 29 · HYB.GEN.009.029
+
+Hebrew display (MT/WLC): וַיִּֽהְיוּ֙ כָּל־יְמֵי־נֹ֔חַ תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וַחֲמִשִּׁ֖ים שָׁנָ֑ה וַיָּמֹֽת׃
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Nota 29: Todos los días de Noé también puede traducirse la duración de la vida de Noé. El hebreo fijado y Swete (1901, vol. I, p. 15), consultado directamente, dan una vida total de 950 años y su muerte. No se verificó otra cifra ni redacción en otro testigo, por lo que no se inventa ninguna. Se conserva provisionalmente la base defendible. Faltan el cotejo del aparato hebreo moderno y de Gotinga y testigos hebreos independientes y la verificación histórica de esa duración.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.9.29
+
+### Traducción seleccionada: mejor opción actual
+
+כָּל־יְמֵי는 총 생애를 나타내며 수치900+50과 마지막 사망 동사를 보존한다. 앞절의 홍수 뒤350년을 반복하거나 수명950년을 홍수 뒤 기간으로 바꾸지 않는다.
+
+#### gemini-4-hydrogen-high
+
+Y fueron todos los días de Noé novecientos cincuenta años, y murió.
+
+Final opinion (Korean original): 제공 자료 범위 내에서 Gen.9.29의 selected 본문과 삼개 언어 각주는 문법·수치·시간 범위 구별·이문 비생성·한계 공개 요건을 모두 충족하므로 현행 안을 그대로 잠정 채택(accept)한다. 편집자 측이 보고한 Swete 1901(제1권 15쪽) 직접 시각 열람 기록은 타당한 판본 근거로 수용하되, 이번 최종 교차검토 모델 자신은 Swete 스캔이나 기타 외부 증인을 직접 열람하지 않고 제공된 JSON 자료만 검토했음을 분명히 구별하여 기록한다.
+
+#### gpt-6.1-sol
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 총생애950년과 노아의 죽음을 보존한 세 언어 후보 및 각주를 그대로 잠정 채택한다. Gemini의 직역도·문두 접속사 생략 반론을 검토했다. 한국어 산 날은 모두는 모든 날의 생애 의미를 풀어 쓰며 인물이나 사건을 추가하지 않는다. 영어·스페인어의 문두 접속사 생략은 총수명과 마지막 사망 연결을 바꾸지 않는다. 현대 장치·독립 히브리어 증인·역사성의 공백을 유지한다.
+
+Counterargument (Korean): 한국어 산 날은 모두는 원문의 모든 날을 풀어 쓴 표현이며 수명은 더 자연스러운 대안이다. 연수 단위의 반복을 합쳤고 수치 일치는 최초 원문·역사적 수명의 증거가 아니다. 독립 히브리어·현대 장치 대조는 미완료다.
+
 ## Notes
 
 La selección es provisional; no afirma el texto más antiguo ni una revisión especializada completa. Se conservan propuestas independientes, opiniones finales reales, testimonios y lagunas de consulta.
@@ -1255,7 +1395,7 @@ Las otras lecturas, sus motivos, cuestiones de traducción y lagunas de consulta
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–28 (es), research pilot v0.4.45. https://yangs777.github.io/hansam-bible/es/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–29 (es), research pilot v0.4.46. https://yangs777.github.io/hansam-bible/es/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
