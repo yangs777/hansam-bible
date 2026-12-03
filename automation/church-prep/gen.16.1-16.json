@@ -1,0 +1,409 @@
+{
+  "unit_id": "gen.16.1-16",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-03T07:14:55Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.16.1-16.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트 하나(Elpenor, 16장 두 쪽)만 실제로 열었다. 15장을 가리키는 상호 참조(ענה 어근)는 같은 실행에서 만든 이전 단위 gen.15.1-21의 도시에를 근거로 한다. 성적 관용 표현은 원문 그대로 옮기고 뜻은 각주 후보로만 밝혔다. 이 도시에는 채택본이 아니며 게시물도 아니다.",
+  "verses": [
+    {
+      "id": "Gen.16.1",
+      "hebrew_sha256": "3c6110e7633da12037fd914a153265c5378b87337a3bbf6c5241ec4c64a1a832",
+      "translations": {
+        "ko": "아브람의 아내 사래는 그에게 자식을 낳아 주지 못하였다. 그녀에게는 이집트 사람 여종이 하나 있었는데, 이름은 하갈이었다.",
+        "en": "Now Sarai, Abram's wife, had borne him no children. She had an Egyptian slave woman whose name was Hagar.",
+        "es": "Sarai, mujer de Abram, no le había dado hijos; y ella tenía una sierva egipcia que se llamaba Agar."
+      },
+      "reason_ko": "주어를 앞세운 배경 진술(וְשָׂרַי … לֹא יָלְדָה לוֹ, 칼 완료)과 소유 명사문 וְלָהּ שִׁפְחָה מִצְרִית, 이름 절 וּשְׁמָהּ הָגָר를 옮겼다. שִׁפְחָה는 ko \"여종\", en \"slave woman\", es \"sierva\"로 옮겼다.",
+      "strongest_objection_ko": "שִׁפְחָה를 en에서 \"maidservant\"처럼 부드럽게 옮길지, \"slave\"로 신분을 분명히 할지 의견이 갈린다.",
+      "current_opinion_ko": "하갈이 주인에게 넘겨지는 문맥(3, 6절)상 법적 예속 신분이 드러나야 하므로 en \"slave woman\"을 둔다. ko \"여종\", es \"sierva\"도 같은 뜻이다.",
+      "reconsider_if_ko": "편집 방침이 שִׁפְחָה의 en 번역어를 따로 정하면 따른다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.16.2",
+      "hebrew_sha256": "0f2709943e636ed96baf4104701c3e203cd103261885bfe15d9ec85cdf996ba2",
+      "translations": {
+        "ko": "사래가 아브람에게 말했다. \"보십시오, 여호와께서 나에게 아이를 낳지 못하게 하셨으니, 부디 내 여종에게 들어가십시오. 혹시 그녀를 통하여 내가 자식을 얻을 수 있을지 모릅니다.\" 아브람은 사래의 말을 들었다.",
+        "en": "Sarai said to Abram, \"Look now, YHWH has kept me from bearing children. Please go in to my slave woman; perhaps I shall obtain children by her.\" And Abram listened to the voice of Sarai.",
+        "es": "Sarai dijo a Abram: «Mira, YHWH me ha impedido tener hijos; te ruego que te llegues a mi sierva; quizá tendré hijos por medio de ella». Y Abram escuchó la voz de Sarai."
+      },
+      "reason_ko": "הִנֵּה־נָא, עֲצָרַנִי יְהוָה מִלֶּדֶת(칼 완료 + 1공단 접미어, \"낳지 못하게 막으셨다\"), בֹּא־נָא אֶל(관용 표현 그대로), אוּלַי אִבָּנֶה מִמֶּנָּה(니팔 미완료 1공단 בנה \"세워지다\"), וַיִּשְׁמַע … לְקוֹל을 옮겼다. 관용 표현 \"들어가다\"는 원문 그대로 두고 뜻은 각주 후보로 밝혔다.",
+      "strongest_objection_ko": "אִבָּנֶה는 직역하면 \"내가 세워지다\"(בֵּן \"아들\"과 말장난)이므로 \"자식을 얻다\"는 의역이다. 칠십인역(Elpenor 판)도 \"ἵνα τεκνοποιήσωμαι ἐξ αὐτῆς\"(그녀에게서 자식을 얻으려고)로 의역한다.",
+      "current_opinion_ko": "뜻을 본문에 두고 직역은 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 핵심 말장난을 본문에서 살리기로 하면 바꾼다.",
+      "hard_points_ko": "complex_markup: raw XML에서 OSHB 주(\"We read one or more vowels in L differently from BHS.\")가 מִמֶּ֑נָּה 바로 뒤에 있다. 어느 모음이 다른지와 BHS 독법은 주석·패킷에 없어 확인하지 못했다(access gap). 자음이 같으므로 뜻 차이는 작을 것으로 추정한다.",
+      "footnote_candidates": [
+        {
+          "ko": "직역 \"내가 그녀로 말미암아 세워질 것이다\"",
+          "en": "Literally \"I shall be built up from her\"",
+          "es": "Lit. «seré edificada por ella»"
+        },
+        {
+          "ko": "\"들어가다\"는 동침을 뜻하는 히브리어 관용 표현이다",
+          "en": "\"Go in to\" is a Hebrew idiom for sexual union",
+          "es": "«Llegarse a» es un modismo hebreo para la unión sexual"
+        }
+      ]
+    },
+    {
+      "id": "Gen.16.3",
+      "hebrew_sha256": "392503c2e5d626f51a6b17864288b10ef915e0a5d9dbd905fd624954e45afab7",
+      "translations": {
+        "ko": "아브람이 가나안 땅에 산 지 십 년이 지난 뒤에, 아브람의 아내 사래가 자기 여종 이집트 사람 하갈을 데려다가 자기 남편 아브람에게 아내로 주었다.",
+        "en": "So after Abram had lived ten years in the land of Canaan, Sarai, Abram's wife, took Hagar the Egyptian, her slave woman, and gave her to Abram her husband as his wife.",
+        "es": "Y al cabo de diez años de habitar Abram en la tierra de Canaán, Sarai, mujer de Abram, tomó a Agar la egipcia, su sierva, y se la dio a Abram su marido por mujer."
+      },
+      "reason_ko": "와우연속 동사 둘(וַתִּקַּח, וַתִּתֵּן)과 동격(אֵשֶׁת־אַבְרָם, הַמִּצְרִית, שִׁפְחָתָהּ, אִישָׁהּ), 시간 구 מִקֵּץ עֶשֶׂר שָׁנִים לְשֶׁבֶת אַבְרָם, לוֹ לְאִשָּׁה를 옮겼다.",
+      "strongest_objection_ko": "לְאִשָּׁה를 \"첩\"으로 옮기는 해석이 있으나 원문 낱말은 \"아내\"(אִשָּׁה)이다. ko는 לוֹ(\"그에게\")를 따로 옮기지 않았다.",
+      "current_opinion_ko": "원문 낱말대로 \"아내\"로 둔다. לוֹ는 \"남편 아브람에게\"와 겹쳐 ko에서 생략해도 뜻이 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.16.4",
+      "hebrew_sha256": "e28183658ed6013913db4493509d00450a12b0f8418fb74f38789fd7e2f4025f",
+      "translations": {
+        "ko": "그가 하갈에게 들어가니 하갈이 임신하였다. 하갈은 자기가 임신한 것을 알자, 자기 여주인이 하찮게 보였다.",
+        "en": "He went in to Hagar, and she conceived; and when she saw that she had conceived, her mistress was lowered in her eyes.",
+        "es": "Él se llegó a Agar, y ella concibió; y cuando vio que había concebido, su señora fue menospreciada a sus ojos."
+      },
+      "reason_ko": "와우연속 동사 넷(וַיָּבֹא, וַתַּהַר, וַתֵּרֶא, וַתֵּקַל)과 כִּי הָרָתָה를 옮겼다. וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ는 칼 \"가볍다\"의 주어가 여주인이므로 \"여주인이 그녀 눈에 하찮게 보였다\"로 옮겼다. ko는 대명사 \"그녀\"를 이름 \"하갈\"로 풀었다.",
+      "strongest_objection_ko": "능동 \"하갈이 여주인을 업신여겼다\"로 옮기면 더 자연스럽지만 원문은 상태 동사 구문이다. 칠십인역(Elpenor 판)은 \"ἠτιμάσθη ἡ κυρία ἐναντίον αὐτῆς\"(여주인이 그녀 앞에서 멸시를 받았다)이다.",
+      "current_opinion_ko": "원문 구문을 살리는 편을 둔다. 관용 표현 \"들어가다\"는 2절과 같게 둔다.",
+      "reconsider_if_ko": "문체 검토에서 능동화를 요구하면 \"하갈은 … 여주인을 업신여겼다\"로 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"들어가다\"는 동침을 뜻하는 히브리어 관용 표현이다",
+          "en": "\"Go in to\" is a Hebrew idiom for sexual union",
+          "es": "«Llegarse a» es un modismo hebreo para la unión sexual"
+        }
+      ]
+    },
+    {
+      "id": "Gen.16.5",
+      "hebrew_sha256": "81b5f48a2219954642a4f7693793a7be90f793b912da5627e7ca2dd0cab7df49",
+      "translations": {
+        "ko": "사래가 아브람에게 말했다. \"나의 억울함이 당신에게 돌아가기를 바랍니다. 내가 내 여종을 당신 품에 주었는데, 그녀가 자기가 임신한 것을 알고 나서 내가 그녀 눈에 하찮게 되었습니다. 여호와께서 나와 당신 사이를 판단하시기를 바랍니다.\"",
+        "en": "Then Sarai said to Abram, \"May the wrong done to me be on you! I gave my slave woman into your bosom, and when she saw that she had conceived, I was lowered in her eyes. May YHWH judge between me and you.\"",
+        "es": "Sarai dijo a Abram: «¡Mi agravio sea sobre ti! Yo puse a mi sierva en tu seno, y cuando vio que había concebido, fui menospreciada a sus ojos. Juzgue YHWH entre tú y yo»."
+      },
+      "reason_ko": "חֲמָסִי עָלֶיךָ(명사문 \"나의 억울함이 당신 위에\")를 책임 전가의 외침으로 옮겼다. 앞세운 אָנֹכִי נָתַתִּי, בְּחֵיקֶךָ, 4절과 같은 וָאֵקַל(1공단 \"내가 가벼워졌다\"), 지시형 יִשְׁפֹּט יְהוָה(바람)를 옮겼다.",
+      "strongest_objection_ko": "es \"entre tú y yo\"는 원문 순서(나와 당신)를 바꾸었다. 칠십인역(Elpenor 판)은 \"ἀδικοῦμαι ἐκ σοῦ\"(당신 때문에 내가 억울하다)와 \"κρίναι ὁ Θεός\"(하나님께서 판단하시기를)이다.",
+      "current_opinion_ko": "세 언어 모두 바람(저주)의 형태로 옮겼다. es 순서는 스페인어 관용이다. 마소라 본문의 יהוה를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup: וּבֵינֶֽיׄךָ의 י 위에 마소라 특수점(puncta extraordinaria, 패킷에 U+05C4로 표시)이 있다. raw XML 주: \"Puncta extraordinaria -- a \\u05c4 is used to mark such marks in the text when they are above the line…\". 특수점은 그 글자를 의심하거나 주목하라는 서기관 표시로 알려져 있다. 이 낱말에서 י가 없으면 단수형 철자 בֵּינְךָ(\"당신 사이\")가 된다. 뜻(\"나와 당신 사이\")은 같다고 보고 번역에 반영하지 않는다. 다만 이 표시를 평탄화하지 않고 기록한다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.16.6",
+      "hebrew_sha256": "c14682ca2bfccece76b46abdd1b579c0469559e5232fef0ca75214c215dd1ef2",
+      "translations": {
+        "ko": "아브람이 사래에게 말했다. \"보시오, 당신의 여종은 당신 손에 있으니, 당신 보기에 좋은 대로 그녀에게 하시오.\" 사래가 그녀를 괴롭게 하자, 그녀는 사래를 피하여 도망쳤다.",
+        "en": "Abram said to Sarai, \"Look, your slave woman is in your hand; do to her what is good in your eyes.\" Then Sarai afflicted her, and she fled from her presence.",
+        "es": "Abram dijo a Sarai: «Mira, tu sierva está en tu mano; haz con ella lo que bien te parezca». Y Sarai la afligió, y ella huyó de su presencia."
+      },
+      "reason_ko": "הִנֵּה שִׁפְחָתֵךְ בְּיָדֵךְ, 명령 עֲשִׂי־לָהּ הַטּוֹב בְּעֵינָיִךְ, 피엘 וַתְּעַנֶּהָ(괴롭게 하다, 15:13과 같은 어근), וַתִּבְרַח מִפָּנֶיהָ를 옮겼다. ko는 מִפָּנֶיהָ의 \"그녀\"를 \"사래\"로 밝혔다.",
+      "strongest_objection_ko": "וַתְּעַנֶּהָ의 구체적 행위는 원문에 없다. \"학대하다\"로 강하게 옮기면 원문보다 구체적이 된다.",
+      "current_opinion_ko": "15:13과 같은 어근이므로 같은 낱말 계열(\"괴롭게 하다/afflict\")로 옮기고, 원문에 없는 구체적 행위는 덧붙이지 않는다. en도 \"afflicted\"로 11절 \"affliction\"과 이어지게 했다.",
+      "reconsider_if_ko": "편집 방침이 ענה 피엘의 번역어를 통일하면 따른다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.16.7",
+      "hebrew_sha256": "59e05804fcc0999ab33b355bd1db531f04089b0d7086cb68eee9c2a073f2ff95",
+      "translations": {
+        "ko": "여호와의 사자가 광야의 물샘 곁, 곧 술로 가는 길에 있는 샘 곁에서 그녀를 발견하였다.",
+        "en": "The angel of YHWH found her by the spring of water in the wilderness, the spring on the way to Shur.",
+        "es": "El ángel de YHWH la halló junto a la fuente de agua en el desierto, junto a la fuente que está en el camino de Shur."
+      },
+      "reason_ko": "וַיִּמְצָאָהּ(찾아 만나다, 3여단 접미어)와 מַלְאַךְ יְהוָה, 장소 구 둘(עַל־עֵין הַמַּיִם בַּמִּדְבָּר, עַל־הָעַיִן בְּדֶרֶךְ שׁוּר)을 옮겼다. מַלְאָךְ은 ko 전통 \"사자\"(보냄 받은 이), en/es \"angel/ángel\"로 옮겼다.",
+      "strongest_objection_ko": "מַלְאָךְ의 기본 뜻은 \"사자, 보냄 받은 자\"이다. en/es \"angel\"은 후대 개념이 섞인다는 의견이 있다.",
+      "current_opinion_ko": "이 대목의 존재는 여호와를 대리하므로(13절) 전통 번역어를 쓰고 기본 뜻은 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 מַלְאָךְ을 \"messenger\"로 옮기기로 하면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"사자\": 히브리어 מַלְאָךְ, \"보냄 받은 이\"",
+          "en": "\"angel\": Hebrew malak, \"messenger\"",
+          "es": "«ángel»: hebreo malak, «mensajero»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.16.8",
+      "hebrew_sha256": "692568e43b63b61739d0afa4fed4f2ce0221bf40207fcaa614f305cfa4c5c3fa",
+      "translations": {
+        "ko": "그가 말했다. \"사래의 여종 하갈아, 너는 어디에서 왔으며 어디로 가느냐?\" 그녀가 대답했다. \"저는 제 여주인 사래를 피하여 도망치는 중입니다.\"",
+        "en": "And he said, \"Hagar, slave of Sarai, where have you come from and where are you going?\" She said, \"I am fleeing from my mistress Sarai.\"",
+        "es": "Y le dijo: «Agar, sierva de Sarai, ¿de dónde vienes y adónde vas?». Ella respondió: «Huyo de la presencia de Sarai mi señora»."
+      },
+      "reason_ko": "부름말 הָגָר שִׁפְחַת שָׂרַי, 의문 둘(אֵי־מִזֶּה בָאת, 완료 / וְאָנָה תֵלֵכִי, 미완료), 대답의 분사 אָנֹכִי בֹּרַחַת(진행)을 옮겼다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 \"καὶ εἶπεν αὐτῇ ὁ ἄγγελος Κυρίου\"로 말하는 이를 밝힌다. 마소라 본문은 \"그가 말했다\"뿐이다.",
+      "current_opinion_ko": "마소라 본문대로 대명사로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.16.9",
+      "hebrew_sha256": "78816278035b485fa422f15011c3aa71a1cd5443f7a58ffe104b7f07aa9ca78f",
+      "translations": {
+        "ko": "여호와의 사자가 그녀에게 말했다. \"네 여주인에게 돌아가서 그녀의 손 아래에서 자신을 낮추어라.\"",
+        "en": "The angel of YHWH said to her, \"Return to your mistress and submit yourself under her hand.\"",
+        "es": "El ángel de YHWH le dijo: «Vuelve a tu señora y humíllate bajo su mano»."
+      },
+      "reason_ko": "명령 둘(שׁוּבִי, 히트파엘 וְהִתְעַנִּי \"스스로 낮추다\")과 תַּחַת יָדֶיהָ(쌍수 \"그녀의 두 손 아래\")를 옮겼다. וְהִתְעַנִּי는 6절 피엘 וַתְּעַנֶּהָ와 같은 어근이다.",
+      "strongest_objection_ko": "같은 어근의 반복(괴롭게 하다 → 스스로 낮추다)이 번역에서 잘 드러나지 않는다.",
+      "current_opinion_ko": "각 언어에서 자연스러운 낱말을 쓰고 어근 연결은 이 기록에 남긴다.",
+      "reconsider_if_ko": "편집 방침이 어근 연결을 각주로 드러내기로 하면 각주를 추가한다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.16.10",
+      "hebrew_sha256": "c8ec947c8fce5cf7bc71c7fb177e8e1803ff08fcede00816e99e230befc87774",
+      "translations": {
+        "ko": "여호와의 사자가 또 그녀에게 말했다. \"내가 네 자손을 크게 번성하게 하여, 너무 많아서 셀 수 없게 하겠다.\"",
+        "en": "The angel of YHWH also said to her, \"I will greatly multiply your offspring, so that they cannot be counted for multitude.\"",
+        "es": "Le dijo también el ángel de YHWH: «Multiplicaré en gran manera tu descendencia, que no podrá ser contada a causa de la multitud»."
+      },
+      "reason_ko": "הַרְבָּה אַרְבֶּה(히필 부정사 절대형 + 미완료, 강조)를 \"크게 번성하게 하다\"로, 니팔 וְלֹא יִסָּפֵר מֵרֹב를 \"많아서 셀 수 없다\"로 옮겼다. \"또/also/también\"은 같은 도입 공식이 반복되는 것을 반영한 것이다.",
+      "strongest_objection_ko": "\"또/also\"는 원문에 없는 낱말이다. 같은 도입 공식(וַיֹּאמֶר לָהּ מַלְאַךְ יְהוָה)이 9-11절에 세 번 나와 화자 교체 여부가 논의된다.",
+      "current_opinion_ko": "반복을 독자에게 드러내는 최소 보충이다. 화자는 같은 여호와의 사자로 본다.",
+      "reconsider_if_ko": "검토에서 보충을 금하면 \"또\"를 뺀다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.16.11",
+      "hebrew_sha256": "20a0c2c18330f1a34e0fefb2b2ffe6b1c526d56ff42c35e079e398d84f86eee4",
+      "translations": {
+        "ko": "여호와의 사자가 그녀에게 말했다. \"보라, 네가 임신하였으니 아들을 낳을 것이다. 그 이름을 이스마엘이라고 하여라. 여호와께서 네 고통을 들으셨기 때문이다.\"",
+        "en": "And the angel of YHWH said to her, \"Behold, you are pregnant and will bear a son, and you shall call his name Ishmael, because YHWH has heard your affliction.",
+        "es": "Y le dijo el ángel de YHWH: «He aquí que estás encinta y darás a luz un hijo, y llamarás su nombre Ismael, porque YHWH ha oído tu aflicción."
+      },
+      "reason_ko": "הִנָּךְ הָרָה(형용사 \"임신한\")와 וְיֹלַדְתְּ(분사, 임박한 미래), 와우완료 וְקָרָאת(2여단 \"부르게 될 것이다\"), 이유절 כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ를 옮겼다. עָנְיֵךְ는 6·9절과 같은 어근(ענה)의 명사이다. 인용이 여러 절에 걸친다. ko는 절 단위 기록이라 절마다 따옴표를 열고 닫고, en/es는 인용이 끝나는 절에서 닫는다. 조판 단계에서 통일한다.",
+      "strongest_objection_ko": "וְקָרָאת는 명령이 아니라 예고(\"부를 것이다\")로 옮길 수도 있다. 이스마엘(יִשְׁמָעֵאל \"하나님이 들으신다\")의 뜻이 번역에서 드러나지 않는다.",
+      "current_opinion_ko": "예고·지시 모두 가능하므로 ko는 지시 \"하여라\", en/es는 \"shall call / llamarás\"로 둔다. 이름 뜻은 각주 후보로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"이스마엘\"은 \"하나님께서 들으신다\"는 뜻이다",
+          "en": "Ishmael means \"God hears\"",
+          "es": "Ismael significa «Dios oye»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.16.12",
+      "hebrew_sha256": "e3c342ad897722db6262be4c600eb65fc60084289756b694a2dad5b01847dbb2",
+      "translations": {
+        "ko": "\"그는 들나귀 같은 사람이 될 것이다. 그의 손은 모든 사람을 거스르고, 모든 사람의 손은 그를 거스를 것이다. 그는 자기 모든 형제들의 맞은편에 살 것이다.\"",
+        "en": "He shall be a wild donkey of a man, his hand against everyone and everyone's hand against him, and he shall dwell over against all his brothers.\"",
+        "es": "Él será como asno montés entre los hombres; su mano será contra todos, y la mano de todos contra él, y habitará frente a todos sus hermanos»."
+      },
+      "reason_ko": "פֶּרֶא אָדָם(연계형 \"사람 중의 들나귀\")과 명사문 둘(יָדוֹ בַכֹּל, וְיַד כֹּל בּוֹ), וְעַל־פְּנֵי כָל־אֶחָיו יִשְׁכֹּן을 옮겼다. 원문은 이스마엘 개인에 대한 예고이므로 집단·민족에 대한 평가를 덧붙이지 않았다. 인용이 여러 절에 걸친다. ko는 절 단위 기록이라 절마다 따옴표를 열고 닫고, en/es는 인용이 끝나는 절에서 닫는다. 조판 단계에서 통일한다.",
+      "strongest_objection_ko": "עַל־פְּנֵי는 \"맞서\"(적대) 대신 \"동쪽에\" 또는 \"곁에\"로 옮길 수 있다. 칠십인역(Elpenor 판)은 \"ἄγροικος ἄνθρωπος\"(들사람)와 \"κατὰ πρόσωπον πάντων τῶν ἀδελφῶν αὐτοῦ\"이다. es \"como asno montés entre los hombres\"는 연계형을 풀어 쓴 것이다.",
+      "current_opinion_ko": "세 언어 모두 공간적 표현(\"맞은편에/over against/frente a\")으로 맞추고, 적대 뜻과 \"동쪽에\"는 각주 후보로 둔다.",
+      "reconsider_if_ko": "어휘 연구에서 \"동쪽에\"가 우세하다고 보면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"맞은편에\": 또는 \"맞서\", \"동쪽에\"",
+          "en": "\"over against\": or \"in defiance of\", \"to the east of\"",
+          "es": "«frente a»: o «en contra de», «al oriente de»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.16.13",
+      "hebrew_sha256": "85665e9747890c925279ea7a383edfd251518538174ddf9a4ca79a895c5f791b",
+      "translations": {
+        "ko": "하갈은 자기에게 말씀하신 여호와의 이름을 \"당신은 나를 보시는 하나님이십니다\"라고 불렀다. 그녀가 \"내가 여기서도 나를 보시는 분의 뒤를 보았단 말인가?\" 하고 말하였기 때문이다.",
+        "en": "So she called the name of YHWH who spoke to her, \"You are a God who sees me,\" for she said, \"Have I really seen here the back of the one who sees me?\"",
+        "es": "Y ella llamó el nombre de YHWH que le hablaba: «Tú eres un Dios que me ve», porque dijo: «¿Acaso también aquí he visto la espalda del que me ve?»."
+      },
+      "reason_ko": "וַתִּקְרָא שֵׁם־יְהוָה הַדֹּבֵר אֵלֶיהָ(분사 \"말씀하시는 분\")와 이름 문장 אַתָּה אֵל רֳאִי, 이유절 כִּי אָמְרָה와 의문 הֲגַם הֲלֹם רָאִיתִי אַחֲרֵי רֹאִי를 옮겼다. ko는 주어 \"하갈\"을 밝혔다. אַחֲרֵי는 \"뒤\"(지나간 뒤 모습)로 읽었다.",
+      "strongest_objection_ko": "13절 후반은 히브리어가 매우 어렵다. 직역은 \"내가 여기서도 나를 보시는 분 뒤에서 보았는가?\"이다. 본문이 손상되었다고 보는 견해도 있다(출처 미확인, 모델 일반 지식). אֵל רֳאִי는 \"보시는 하나님\" 또는 \"보이시는 하나님\"이 될 수 있다. 칠십인역(Elpenor 판)은 \"σὺ ὁ Θεὸς ὁ ἐπιδών με … καὶ γὰρ ἐνώπιον εἶδον ὀφθέντα μοι\"(나를 굽어보신 하나님 … 내게 나타나신 분을 내가 마주 보았다)이다.",
+      "current_opinion_ko": "\"뒤를 보았다\"는 하나의 개연성 있는 해석일 뿐이다. 그래서 직역과 칠십인역 방향을 각주 후보로 함께 둔다. 이 절은 편집자 판단이 꼭 필요한 crux로 표시한다.",
+      "reconsider_if_ko": "본문 비평 자료에서 수정 독법(예: \"하나님을 보고도 살았는가\", 출처 미확인·모델 일반 지식)의 근거를 확인하면 재검토한다(이번 실행에서는 열지 않음).",
+      "hard_points_ko": "crux: הֲגַם הֲלֹם רָאִיתִי אַחֲרֵי רֹאִי의 뜻이 불확실하다. רֳאִי/רֹאִי는 모음이 다른 같은 어근의 두 형태이다(패킷: Ncmsa / Vqrmsc+Sp1cs). 번역은 하나의 해석이며, 다른 해석을 각주 후보에 둔다.",
+      "footnote_candidates": [
+        {
+          "ko": "직역 \"내가 여기서도 나를 보시는 분 뒤에서 보았는가?\"(뜻이 불확실함)",
+          "en": "Literally \"Have I even here seen after the one who sees me?\" (meaning uncertain)",
+          "es": "Lit. «¿También aquí he visto tras el que me ve?» (sentido incierto)"
+        },
+        {
+          "ko": "칠십인역: \"내게 나타나신 분을 내가 마주 보았다\"",
+          "en": "Septuagint: \"I have seen face to face the one who appeared to me\"",
+          "es": "Septuaginta: «he visto cara a cara al que se me apareció»"
+        },
+        {
+          "ko": "\"나를 보시는 하나님\": 또는 \"봄의 하나님\"",
+          "en": "\"a God who sees me\": or \"God of seeing\"",
+          "es": "«un Dios que me ve»: o «Dios de la visión»"
+        },
+        {
+          "ko": "\"나를 보시는 하나님\": 히브리어 \"엘 로이\"",
+          "en": "\"a God who sees me\": Hebrew El-roi",
+          "es": "«un Dios que me ve»: hebreo El-roí"
+        }
+      ]
+    },
+    {
+      "id": "Gen.16.14",
+      "hebrew_sha256": "658502e4824f985a6f69aff7cdb37339b9521c6435c88151bd3dbbcec5396415",
+      "translations": {
+        "ko": "그래서 그 우물을 브엘라해로이라고 불렀다. 그 우물은 가데스와 베렛 사이에 있다.",
+        "en": "Therefore the well was called Beer-lahai-roi; it is between Kadesh and Bered.",
+        "es": "Por eso se llamó al pozo Beer-lajai-roí; he aquí, está entre Cades y Bered."
+      },
+      "reason_ko": "עַל־כֵּן과 비인칭 주어 קָרָא(칼 완료 3남단, \"사람들이 불렀다\"), 이름 בְּאֵר לַחַי רֹאִי, הִנֵּה בֵין־קָדֵשׁ וּבֵין בָּרֶד를 옮겼다. ko/en은 הִנֵּה를 옮기지 않았고 es는 \"he aquí\"로 옮겼다.",
+      "strongest_objection_ko": "ko/en과 es에서 הִנֵּה 처리가 다르다. 이름의 뜻(\"나를 보시는 살아 계신 분의 우물\")이 드러나지 않는다. 칠십인역(Elpenor 판)은 이름을 \"Φρέαρ οὗ ἐνώπιον εἶδον\"(내가 마주 본 우물)으로 옮긴다.",
+      "current_opinion_ko": "지명 설명의 הִנֵּה는 \"보라\" 없이도 뜻이 같다. 이름 뜻은 각주 후보로 둔다.",
+      "reconsider_if_ko": "자체 검토에서 세 언어의 הִנֵּה 처리를 통일하라고 하면 따른다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"브엘라해로이\"는 \"나를 보시는 살아 계신 분의 우물\"이라는 뜻으로 볼 수 있다",
+          "en": "Beer-lahai-roi may mean \"well of the Living One who sees me\"",
+          "es": "Beer-lajai-roí puede significar «pozo del Viviente que me ve»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.16.15",
+      "hebrew_sha256": "7b1aded7316bfcfe31e23894b6627db386dce1ed3893ce4e2107a17748dd4fd6",
+      "translations": {
+        "ko": "하갈이 아브람에게 아들을 낳아 주었고, 아브람은 하갈이 낳은 자기 아들의 이름을 이스마엘이라고 하였다.",
+        "en": "Hagar bore Abram a son, and Abram called the name of his son, whom Hagar bore, Ishmael.",
+        "es": "Agar dio a luz un hijo a Abram, y Abram llamó Ismael al hijo que le dio a luz Agar."
+      },
+      "reason_ko": "וַתֵּלֶד הָגָר לְאַבְרָם בֵּן과 וַיִּקְרָא אַבְרָם שֶׁם־בְּנוֹ, 관계절 אֲשֶׁר־יָלְדָה הָגָר, 이름을 옮겼다. 11절에서는 하갈이 이름을 지으라는 말을 들었으나 여기서는 아브람이 이름을 짓는다. 원문대로 두었다.",
+      "strongest_objection_ko": "11절과 15절 이름 짓는 사람이 다르다는 점을 각주로 설명하자는 의견이 있을 수 있다.",
+      "current_opinion_ko": "원문이 설명하지 않으므로 번역에서 조화시키지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.16.16",
+      "hebrew_sha256": "18764aec0bf28c99df9defb9750aa202f18fce46c95aa062faab33d480b70c1c",
+      "translations": {
+        "ko": "하갈이 아브람에게 이스마엘을 낳아 주었을 때, 아브람은 여든여섯 살이었다.",
+        "en": "Abram was eighty-six years old when Hagar bore Ishmael to Abram.",
+        "es": "Abram tenía ochenta y seis años cuando Agar le dio a luz a Ismael."
+      },
+      "reason_ko": "나이 표현(בֶּן־שְׁמֹנִים שָׁנָה וְשֵׁשׁ שָׁנִים, 86세)과 부정사 구 בְּלֶדֶת־הָגָר אֶת־יִשְׁמָעֵאל לְאַבְרָם을 옮겼다.",
+      "strongest_objection_ko": "es \"le dio a luz\"는 לְאַבְרָם을 대명사 \"le\"로 줄였다.",
+      "current_opinion_ko": "앞에 Abram이 나오므로 뜻이 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ],
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.16.2",
+        "question_ko": "OSHB 주(L의 모음을 BHS와 다르게 읽음)가 מִמֶּנָּה 뒤에 있음. 어느 모음인지 미확인, 자음이 같아 뜻 차이는 작을 것으로 추정. 칠십인역 \"τεκνοποιήσωμαι\"는 의역."
+      },
+      {
+        "verses": "Gen.16.5",
+        "question_ko": "וּבֵינֶיךָ의 י 위 특수점(puncta extraordinaria). 뜻 동일. 칠십인역 \"ὁ Θεός\"."
+      },
+      {
+        "verses": "Gen.16.12",
+        "question_ko": "פֶּרֶא אָדָם 대 칠십인역 \"ἄγροικος ἄνθρωπος\"."
+      },
+      {
+        "verses": "Gen.16.13-14",
+        "question_ko": "13절 후반의 난해 구문과 칠십인역 \"ἐνώπιον εἶδον ὀφθέντα μοι\", 14절 \"Φρέαρ οὗ ἐνώπιον εἶδον\". 본문 손상 가능성은 이번에 열지 않은 비평 장치가 필요."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-03T07:09:37.850210+00:00",
+        "excerpt": "Gen.16.2 note after מִמֶּ֑נָּה: \"We read one or more vowels in L differently from BHS.\"; Gen.16.5 וּ/בֵינֶֽיׄ/ךָ with note \"Puncta extraordinaria -- a \\u05c4 is used to mark such marks in the text when they are above the line…\"",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Genesis 16, part 1 (Elpenor / ellopos.net; edition not named on the page)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/16.asp",
+        "accessed_utc": "2026-12-03T07:14:55Z",
+        "excerpt": "16:2 \"ἵνα τεκνοποιήσωμαι ἐξ αὐτῆς\"; 16:4 \"ἠτιμάσθη ἡ κυρία ἐναντίον αὐτῆς\"; 16:5 \"ἀδικοῦμαι ἐκ σοῦ … κρίναι ὁ Θεὸς ἀνὰ μέσον ἐμοῦ καὶ σοῦ\"; 16:8 \"καὶ εἶπεν αὐτῇ ὁ ἄγγελος Κυρίου. ῎Αγαρ, παιδίσκη Σάρας\""
+      },
+      {
+        "name": "Septuagint Genesis 16, part 2 (Elpenor / ellopos.net)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/16.asp?pg=2",
+        "accessed_utc": "2026-12-03T07:14:55Z",
+        "excerpt": "16:12 \"οὗτος ἔσται ἄγροικος ἄνθρωπος … κατὰ πρόσωπον πάντων τῶν ἀδελφῶν αὐτοῦ\"; 16:13 \"σὺ ὁ Θεὸς ὁ ἐπιδών με, ὅτι εἶπε· καὶ γὰρ ἐνώπιον εἶδον ὀφθέντα μοι\"; 16:14 \"ἐκάλεσε τὸ φρέαρ Φρέαρ οὗ ἐνώπιον εἶδον\""
+      }
+    ],
+    "assessment_ko": "의미를 바꾸는 히브리 자음 본문 이형은 확인하지 못했다. 16:2 모음 주석과 16:5 특수점은 뜻을 바꾸지 않는다. 16:13 후반은 해석상 가장 어려운 crux여서 직역과 다른 해석을 각주 후보로 남기고 편집자 판단에 맡긴다. 본문은 WLC를 따른다. WORKER.md 6단계의 소유자 규칙(2026-11-27)을 따랐다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타를 이번 실행에서 열지 않았다. 그래서 16:13 수정 독법의 근거를 판단하지 못했다. Elpenor 칠십인역 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진(16:5 특수점 포함)은 보지 않았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "16:11 ko \"또\" 근거 미기재",
+        "16:13 רֳאִי(Ncmsa)에 \"나를\"을 넣음, \"봄의 하나님\" 대안 없음",
+        "16:5 ko 평서 단정 대 en/es 바람",
+        "16:13 직역 표현 셋이 불일치",
+        "16:6 en \"dealt harshly\"가 의견 서술과 불일치",
+        "16:13 칠십인역 각주 누락",
+        "16:13 본문 손상설·수정 독법 출처 미표시",
+        "16:5 en \"embrace\"가 원문보다 성적 느낌"
+      ],
+      "fixed": [
+        "16:11 \"또\" 삭제",
+        "16:13 \"봄의 하나님\" 각주 추가",
+        "16:5 ko 바람 형태",
+        "16:13 직역 통일",
+        "16:6 en \"afflicted\"",
+        "16:13 칠십인역 각주 추가",
+        "출처 미확인·모델 일반 지식 표시",
+        "16:5 en \"bosom\", ko \"품에 주었는데\""
+      ],
+      "not_fixed_ko": "없음."
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "16:7 ko \"물\" 누락, en/es 한정 관사",
+        "16:11 ko \"또\"",
+        "16:6 en 어근 연결",
+        "16:13 칠십인역 각주 누락, 직역 불일치, es גַּם 누락",
+        "16:5 hard_points 괄호 풀이 오류",
+        "16:2 모음 차이 뜻 동일 단정 근거 없음",
+        "16:12 세 언어 뜻 강도 차이"
+      ],
+      "fixed": [
+        "16:7 \"물샘\", \"the spring\", \"la fuente\"",
+        "16:11",
+        "16:6",
+        "16:13 각주·직역·es \"también\"",
+        "16:5 \"당신 사이\"로 정정",
+        "16:2 미확인·추정으로 서술",
+        "16:12 세 언어 공간적 표현, 적대 뜻은 각주"
+      ],
+      "not_fixed_ko": "없음. 형태 코드와 complex_markup 위치는 맞다고 확인됨."
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
