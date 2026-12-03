@@ -2,10 +2,10 @@
 
 교회 컴퓨터의 Claude(다른 계정)가 남는 주간 한도로 원문성경 다음 대목의 준비 자료를 만들어 GitHub에 올리게 하는 설정입니다. 집 PC의 번역 파이프라인이 그 자료를 받아 씁니다. 교회 쪽은 번역 준비만 하고, 사이트 공개·삭제·결제는 하지 않습니다.
 
-## 설치 때 알려 주실 것 (오케스트레이터에게)
-- 교회 PC Claude 계정의 주간 사용량: ____ %, 리셋: ____요일 ____시
-- 고를 수 있는 가장 좋은 모델: (Opus 가능 / Sonnet까지)
-- 교회 PC가 켜져 있는 시간: (24시간 / ____시~____시) → 24시간이 아니면 예약 시간을 그 안으로 줄입니다.
+## 확인된 설정 (2026-12-03 주인님)
+- 교회 PC Claude: Pro 요금제, 주간 리셋 금요일 23:00(한국 시각), 12-03 기준 21% 사용, Opus 사용 가능.
+- 교회 PC는 24시간 켜 둠 → 예약 하루 6번 그대로, 사용량 90%에서 멈춤.
+- GitHub: 교회 GitHub 계정 협업자 초대(쓰기)와 main 보호 규칙 `protect-main`은 12-03 집 쪽에서 걸어 두었습니다. 아래 2번에서는 초대 수락과 토큰만 하시면 됩니다.
 
 ## 1. 프로그램 (교회 PC)
 - [ ] Claude 데스크톱 앱 설치 → 교회에 맡긴 주인님 명의 구글 계정으로 로그인.
@@ -14,14 +14,8 @@
 
 ## 2. GitHub 권한 (교회 GitHub 계정을 협업자로, main은 보호)
 교회 홈페이지를 관리하는 교회 GitHub 계정을 씁니다. 그 계정은 원문성경 저장소에 쓰기 권한만 받고, main(사이트 공개 브랜치)은 규칙으로 막습니다. 나중에 후임자에게 계정을 넘겨도 원문성경 사이트는 안전합니다.
-- [ ] (집, yangs777로) github.com/yangs777/hansam-bible → Settings → Collaborators → Add people → 교회 GitHub 계정 → Write.
-- [ ] (집, yangs777로) Settings → Rules → Rulesets → New branch ruleset
-  - 이름 `protect-main`, Enforcement: Active
-  - Target branches: Include default branch(main)
-  - Bypass list: Repository admin(= 주인님, 집 PC의 자동 공개는 그대로 됨)
-  - 체크: Restrict updates, Restrict deletions, Block force pushes → 저장.
-  - (원하시면 이 두 단계는 집 쪽 Claude가 대신 할 수 있습니다. 교회 GitHub 계정 이름만 알려 주세요.)
-- [ ] (교회 PC, 교회 GitHub 계정으로) 초대 메일·알림에서 수락.
+- [x] (집, 12-03 완료) 교회 GitHub 계정을 협업자(Write)로 초대, main 보호 규칙 `protect-main`(업데이트·삭제·강제 push 금지, 우회는 저장소 관리자=주인님만).
+- [ ] (교회 PC, 교회 GitHub 계정으로) https://github.com/yangs777/hansam-bible/invitations 에서 수락.
 - [ ] (교회 GitHub 계정) Settings → Developer settings → Fine-grained tokens → Generate new token.
   - Resource owner: 교회 계정, Repository access: `yangs777/hansam-bible`만
   - Permissions → Contents: Read and write (나머지는 없음), 만료 90일
