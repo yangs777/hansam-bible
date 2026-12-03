@@ -1,0 +1,483 @@
+{
+  "unit_id": "gen.12.1-20",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-03T06:51:23Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.12.1-20.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트 하나(Elpenor, 12장 두 쪽)만 실제로 열었다. 이 도시에는 채택본이 아니며 게시물도 아니다.",
+  "verses": [
+    {
+      "id": "Gen.12.1",
+      "hebrew_sha256": "4e30f9c9a72df1a238c3299be697fde4dca5bbd486fcad311c3936fe93cbab1c",
+      "translations": {
+        "ko": "여호와께서 아브람에게 말씀하셨다. \"너는 네 땅과 네 친족과 네 아버지의 집을 떠나, 내가 너에게 보여 줄 땅으로 가거라.\"",
+        "en": "YHWH said to Abram, \"Go from your land, from your kindred, and from your father's house, to the land that I will show you.\"",
+        "es": "YHWH dijo a Abram: «Vete de tu tierra, de tu parentela y de la casa de tu padre, a la tierra que yo te mostraré»."
+      },
+      "reason_ko": "세 개의 מִן 구(땅·친족·아버지의 집)를 순서대로 모두 살렸다. מוֹלֶדֶת는 출생지보다 친족 집단으로 보아 \"친족\"으로 옮겼다. אַרְאֶךָּ(히필 미완료 1인칭)는 미래 \"보여 줄\"로 옮겼다.",
+      "strongest_objection_ko": "לֶךְ־לְךָ의 재귀적 여격(לְךָ)을 \"너 자신을 위하여 가라\"로 드러내야 한다는 견해가 있다. 또 מוֹלֶדֶת를 \"고향/출생지\"로 보는 번역도 흔하다.",
+      "current_opinion_ko": "לְךָ는 강조·재귀적 뉘앙스일 뿐 별도 목적을 진술하지 않으므로 \"너는 … 가거라\"로 충분하다. \"친족\"을 유지한다.",
+      "reconsider_if_ko": "편집 방침이 재귀적 여격을 문자적으로 반영하기로 하거나, 문맥상 מוֹלֶדֶת를 지역으로 읽는 근거가 우세하면 재검토.",
+      "hard_points_ko": "לֶךְ־לְךָ: 명령형 + 재귀적 여격. 번역에서 별도 어구로 드러내지 않았다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"고향\"",
+          "en": "Or \"birthplace\"",
+          "es": "O «tierra natal»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.12.2",
+      "hebrew_sha256": "852357f8943a6938c5cb44b118f951693c66905cc9df4178121173d2d622eaab",
+      "translations": {
+        "ko": "내가 너를 큰 민족이 되게 하고, 너에게 복을 주어 네 이름을 크게 하겠다. 너는 복이 되어라.",
+        "en": "I will make you into a great nation, and I will bless you and make your name great; and be a blessing.",
+        "es": "Haré de ti una nación grande, te bendeciré y engrandeceré tu nombre; y sé tú una bendición."
+      },
+      "reason_ko": "1인칭 동사 셋(עשׂה·ברך·גדל)을 모두 옮기고, 마지막 וֶהְיֵה는 형태대로(칼 명령형 2남단) \"되어라\"로 옮겼다.",
+      "strongest_objection_ko": "명령형이 미완료 연쇄 뒤에서 결과(\"그리하여 네가 복이 될 것이다\")를 나타낸다고 보는 해석이 강하다. 칠십인역(Elpenor 판)은 \"ἔσῃ εὐλογημένος\"(너는 복을 받은 자가 될 것이다)로 되어 있다.",
+      "current_opinion_ko": "본문 형태를 우선하여 명령형으로 두고, 결과 해석은 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 이런 명령형을 결과절로 일관되게 옮기기로 하면 본문과 각주를 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그리하여 너는 복이 될 것이다\"",
+          "en": "Or \"so that you will be a blessing\"",
+          "es": "O «de modo que serás una bendición»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.12.3",
+      "hebrew_sha256": "6e0265951b1cb2a6aa668d128eb32e00310cecb3345bddf7c385e9b56ca11607",
+      "translations": {
+        "ko": "너에게 복을 비는 이들에게는 내가 복을 주고, 너를 업신여기는 자는 내가 저주하겠다. 땅의 모든 족속이 너로 말미암아 복을 받을 것이다.",
+        "en": "I will bless those who bless you, and whoever treats you with contempt I will curse; and in you all the clans of the earth will be blessed.",
+        "es": "Bendeciré a los que te bendigan, y al que te menosprecie lo maldeciré; y en ti serán benditas todas las familias de la tierra."
+      },
+      "reason_ko": "מְבָרְכֶיךָ(복수)와 מְקַלֶּלְךָ(단수)의 수 차이를 \"이들/자\"로 살렸다. 동사 어근이 다르다(קלל 피엘 \"가볍게 여기다, 업신여기다\" vs ארר \"저주하다\"). 그래서 앞의 것은 \"업신여기다\", 뒤의 것은 \"저주하다\"로 구분했다. נִבְרְכוּ는 니팔로 수동 \"복을 받을 것이다\"로 옮겼다. ko는 같은 피엘 ברך를 사람의 행위는 \"복을 빌다\", 하나님의 행위는 \"복을 주다\"로 나눠 한국어 관용을 따랐다. en/es는 한 동사(bless/bendecir)로 두었다. 뜻은 같다. מִשְׁפְּחֹת는 \"족속\"으로 옮겼다.",
+      "strongest_objection_ko": "קלל 피엘도 \"저주하다\"로 옮기는 전통이 강하다. 니팔 נִבְרְכוּ를 재귀(\"너로 인하여 스스로 복을 빈다\")로 보는 해석도 학계에서 유력하다.",
+      "current_opinion_ko": "어근 구분을 살리는 것이 원문에 더 충실하다고 본다. 니팔은 수동을 본문에 두고 재귀 해석을 각주 후보로 둔다. 칠십인역도 수동(ἐνευλογηθήσονται)이다.",
+      "reconsider_if_ko": "편집 방침이 קלל/ארר를 모두 \"저주\"로 통일하기로 하거나 니팔 재귀 해석을 본문에 두기로 하면 재검토.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"너를 들어 스스로 복을 빌 것이다\"",
+          "en": "Or \"will bless themselves by you\"",
+          "es": "O «se bendecirán por ti»"
+        },
+        {
+          "ko": "\"업신여기는\": 또는 \"저주하는\"",
+          "en": "\"treats you with contempt\": or \"curses you\"",
+          "es": "«te menosprecie»: o «te maldiga»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.12.4",
+      "hebrew_sha256": "a918f6ac4064cc009f9344007833514160dba225cbd67ecb9a3aae23ddf5b9b4",
+      "translations": {
+        "ko": "아브람은 여호와께서 그에게 말씀하신 대로 길을 떠났고, 롯도 그와 함께 갔다. 아브람이 하란을 떠날 때 그는 일흔다섯 살이었다.",
+        "en": "So Abram went, as YHWH had told him, and Lot went with him. Abram was seventy-five years old when he departed from Haran.",
+        "es": "Abram se fue, como YHWH le había dicho, y Lot fue con él. Abram tenía setenta y cinco años cuando salió de Harán."
+      },
+      "reason_ko": "וַיֵּלֶךְ 두 번(아브람, 롯)을 모두 살렸다. 나이 표현 \"다섯 해와 일흔 해\"는 75세로 옮겼다. בְּצֵאתוֹ מֵחָרָן은 \"하란을 떠날 때\"로 옮겼다.",
+      "strongest_objection_ko": "\"말씀하신 대로\"를 \"명령하신 대로\"로 강하게 옮기자는 의견이 있을 수 있으나 동사는 דבר(말하다)이다.",
+      "current_opinion_ko": "\"말씀하신 대로\"를 유지한다.",
+      "reconsider_if_ko": "없음(어휘·구문이 단순).",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.12.5",
+      "hebrew_sha256": "87483f3d51c83cfa4875e2d59717c61315b8d55a91456e58b1bae38f52181bf5",
+      "translations": {
+        "ko": "아브람은 자기 아내 사래와 자기 형제의 아들 롯과, 그들이 모은 모든 재산과 하란에서 얻은 사람들을 데리고 가나안 땅으로 가려고 길을 나섰다. 그리고 그들은 가나안 땅에 이르렀다.",
+        "en": "Abram took Sarai his wife and Lot his brother's son, and all the possessions they had gathered, and the persons they had acquired in Haran; and they set out to go to the land of Canaan, and they came to the land of Canaan.",
+        "es": "Abram tomó a Sarai su mujer y a Lot hijo de su hermano, todos los bienes que habían acumulado y las personas que habían adquirido en Harán; y salieron para ir a la tierra de Canaán, y llegaron a la tierra de Canaán."
+      },
+      "reason_ko": "אֵת 목적어 넷(사래, 롯, 재산, 사람들)을 모두 옮겼다. 마지막 두 절(가려고 나섰다 / 이르렀다)을 줄이지 않고 반복했다. הַנֶּפֶשׁ אֲשֶׁר עָשׂוּ는 문자적으로 \"그들이 만든 영혼\"이다. 재산 목록 안에 있으므로 \"얻은 사람들\"(종·식솔)로 옮겼다.",
+      "strongest_objection_ko": "הַנֶּפֶשׁ אֲשֶׁר עָשׂוּ를 \"개종시킨 사람들\"로 보는 후대 유대 해석이 있다. 또 내가 연 칠십인역(Elpenor 판)에는 \"그리고 그들이 가나안 땅에 이르렀다\"에 해당하는 절이 보이지 않는다.",
+      "current_opinion_ko": "마소라 본문(WLC)을 따라 두 절을 모두 유지한다. Elpenor 판의 생략은 판본 사정(같은 어구 반복으로 인한 탈락 가능성 포함)을 확인하지 못했으므로 여기서는 관찰로만 기록한다. \"얻은 사람들\"을 본문에 두고 문자적 의미는 각주 후보로 둔다.",
+      "reconsider_if_ko": "비평 칠십인역(Göttingen/Rahlfs)에서 생략이 확인되고 그것이 더 이른 본문이라는 근거가 있으면 각주 후보로 올린다.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 직역: \"그들이 하란에서 만든 영혼(사람)\"",
+          "en": "Hebrew literally \"the souls they had made in Haran\"",
+          "es": "Lit. en hebreo «las almas que habían hecho en Harán»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.12.6",
+      "hebrew_sha256": "2ce7161dad145ca8d0a779ba24ad6c7c06bf39e8cb89a18a0418bb69de5d423e",
+      "translations": {
+        "ko": "아브람은 그 땅을 지나 세겜이라는 곳까지, 모레의 상수리나무까지 이르렀다. 그때 그 땅에는 가나안 사람이 살고 있었다.",
+        "en": "Abram passed through the land as far as the place of Shechem, as far as the oak of Moreh. At that time the Canaanites were in the land.",
+        "es": "Abram atravesó la tierra hasta el lugar de Siquem, hasta el roble de Moré. En aquel tiempo los cananeos estaban en la tierra."
+      },
+      "reason_ko": "עַד가 두 번 나오는 병렬 구문을 ko/en/es 모두 \"…까지, …까지\"로 살렸다. הַכְּנַעֲנִי는 단수 집합 명사여서 ko는 \"가나안 사람\", en/es는 복수로 옮겼다. 원문에는 \"살고 있었다\"에 해당하는 동사가 없고 \"그때 그 땅에\" 뿐이다. ko의 \"살고 있었다\"는 존재문을 자연스럽게 옮긴 것이고, en/es는 \"were in the land\"로 옮겼다.",
+      "strongest_objection_ko": "אֵלוֹן은 \"상수리나무\"(oak)인지 \"테레빈나무\"인지 정해지지 않았다. מוֹרֶה를 고유명사가 아니라 \"가르치는 이/신탁을 주는 이\"로 보는 해석도 있다. 칠십인역(Elpenor 판)은 \"τὴν δρῦν τὴν ὑψηλήν\"(높은 상수리나무)이다.",
+      "current_opinion_ko": "\"모레의 상수리나무\"를 본문에 두고 나무 종류는 각주 후보로 둔다. 칠십인역의 \"높은\"은 번역상의 해석으로 보고 채택하지 않는다.",
+      "reconsider_if_ko": "편집 방침이 אֵלוֹן을 일관되게 \"테레빈나무\"로 옮기기로 하면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"테레빈나무\"",
+          "en": "Or \"terebinth\"",
+          "es": "O «terebinto»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.12.7",
+      "hebrew_sha256": "6a1fcb5272856e235234bf66abfdaa50d0424f1020fe0c99a4ccd93fdceba756",
+      "translations": {
+        "ko": "여호와께서 아브람에게 나타나 말씀하셨다. \"내가 이 땅을 네 자손에게 주겠다.\" 그는 자기에게 나타나신 여호와께 그곳에서 제단을 쌓았다.",
+        "en": "YHWH appeared to Abram and said, \"To your offspring I will give this land.\" So he built an altar there to YHWH, who had appeared to him.",
+        "es": "YHWH se apareció a Abram y dijo: «A tu descendencia daré esta tierra». Y él edificó allí un altar a YHWH, que se le había aparecido."
+      },
+      "reason_ko": "וַיֵּרָא(니팔 \"나타나다\")와 הַנִּרְאֶה אֵלָיו(나타나신 분)의 반복을 살렸다. 제단을 쌓은 주어는 원문에 이름 없이 3인칭 남성 단수이므로 \"그는\"으로 두었다. זֶרַע는 집합 의미로 \"자손\"으로 옮겼다.",
+      "strongest_objection_ko": "\"씨\"로 직역해 집합/단수 해석 여지를 남겨야 한다는 의견이 있다. 칠십인역(Elpenor 판)은 제단 절에 \"Αβραμ\"을 명시한다.",
+      "current_opinion_ko": "\"자손\"을 유지하되 직역 \"씨\"를 각주 후보로 둔다. 주어 명시는 칠십인역의 설명적 보충으로 보고 따르지 않는다.",
+      "reconsider_if_ko": "편집 방침이 זֶרַע를 일관되게 \"씨\"로 옮기기로 하면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "직역 \"씨\"",
+          "en": "Literally \"seed\"",
+          "es": "Lit. «simiente»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.12.8",
+      "hebrew_sha256": "cd7389b8a6f7c4bc36ff22fcbc780d1cac43ae6beb21e93fc051b45f54efa65b",
+      "translations": {
+        "ko": "그는 거기서 베델 동쪽 산지로 옮겨 가서 장막을 쳤다. 서쪽에는 베델이, 동쪽에는 아이가 있었다. 그는 거기서 여호와께 제단을 쌓고 여호와의 이름을 불렀다.",
+        "en": "From there he moved on to the hill country east of Bethel and pitched his tent, with Bethel on the west and Ai on the east. There he built an altar to YHWH and called on the name of YHWH.",
+        "es": "De allí se trasladó a la región montañosa al oriente de Betel y plantó su tienda, con Betel al occidente y Hai al oriente. Allí edificó un altar a YHWH e invocó el nombre de YHWH."
+      },
+      "reason_ko": "הָהָרָה(방향 접미어)는 \"산지로\", מִקֶּדֶם/מִיָּם은 \"동쪽/서쪽\"(문자적으로 \"앞/바다 쪽\")으로 옮겼다. 절 여섯(옮김, 장막, 베델 서, 아이 동, 제단, 이름을 부름)을 모두 살렸다.",
+      "strongest_objection_ko": "וַיִּקְרָא בְּשֵׁם יְהוָה는 \"여호와의 이름으로 예배하였다\" 또는 \"여호와의 이름을 선포하였다\"로 볼 수도 있다. אָהֳלֹה의 철자(아래 hard_points)를 번역에서 드러내지 않았다.",
+      "current_opinion_ko": "\"이름을 불렀다\"는 원문 표현에 가장 가깝다. 다른 해석은 각주 후보로 둔다. 장막 철자는 의미(\"그의 장막\")에 차이가 없다.",
+      "reconsider_if_ko": "편집 방침이 이 관용구를 \"예배하였다\"로 통일하기로 하면 바꾼다.",
+      "hard_points_ko": "complex_markup: אָהֳלֹה는 3인칭 남성 단수 접미어를 ה로 쓴 옛 철자이다(뜻은 \"그의 장막\"). OSHB 패킷에는 \"We have abandoned or added a ketib/qere relative to BHS. In doing this we agree with L against BHS.\"라는 주(note n=\"q\")가 있다. 곧 곧 이곳에서 WLC/OSHB의 Ketiv/Qere 처리는 BHS와 다르고 레닌그라드 사본(L)을 따른다. 주석은 \"뺐거나 더했다\"고만 하므로 방향은 주석만으로 알 수 없다. 패킷에 Qere 요소가 없으므로 BHS의 Ketiv/Qere 표시를 \"뺀\" 쪽으로 추정할 뿐이다. BHS 장치 자체는 이번에 열어 보지 못했다(access_gaps 참조). 번역은 Ketiv/Qere 어느 쪽이든 같다. 그래도 평탄화하지 않고 여기 명시한다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"여호와의 이름으로 예배하였다\"",
+          "en": "Or \"worshiped in the name of YHWH\"",
+          "es": "O «adoró en el nombre de YHWH»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.12.9",
+      "hebrew_sha256": "66245b3eddcaf20ab184e8b25483c9bd6b778e4188b5590eb79cba21e9cf0f4d",
+      "translations": {
+        "ko": "아브람은 계속 길을 가며 차츰 네게브 쪽으로 옮겨 갔다.",
+        "en": "Then Abram journeyed on, moving by stages toward the Negev.",
+        "es": "Luego Abram siguió su camino, avanzando por etapas hacia el Néguev."
+      },
+      "reason_ko": "הָלוֹךְ וְנָסוֹעַ(부정사 절대형 둘)는 계속·단계적 이동을 나타내므로 \"계속 … 차츰\"으로 옮겼다. הַנֶּגְבָּה는 지명 \"네게브 쪽으로\"로 옮겼다.",
+      "strongest_objection_ko": "נֶגֶב를 방위 \"남쪽\"으로 옮기자는 의견이 있다. 칠십인역(Elpenor 판)은 \"ἐν τῇ ἐρήμῳ\"(광야에서)이다.",
+      "current_opinion_ko": "지역명 \"네게브\"를 본문에 두고 \"남쪽\"은 각주 후보로 둔다. 칠십인역의 \"광야\"는 지명 해석의 차이로 보고 의미 변경 이형으로 다루지 않는다.",
+      "reconsider_if_ko": "편집 방침이 창세기에서 네게브를 방위로 통일하기로 하면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"남쪽으로\"",
+          "en": "Or \"toward the south\"",
+          "es": "O «hacia el sur»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.12.10",
+      "hebrew_sha256": "032881a144a276fdfaae09f4381bb5339d867e9277e817b28b5d702843230769",
+      "translations": {
+        "ko": "그 땅에 기근이 들었다. 그래서 아브람은 이집트에 나그네로 머물려고 그리로 내려갔다. 그 땅에 기근이 심하였기 때문이다.",
+        "en": "Now there was a famine in the land, and Abram went down to Egypt to sojourn there, for the famine was severe in the land.",
+        "es": "Hubo hambre en la tierra, y Abram descendió a Egipto para residir allí como forastero, porque el hambre era grave en la tierra."
+      },
+      "reason_ko": "לָגוּר(גור \"나그네로 머물다\")의 법적 함의를 \"나그네로 머물려고\"로 살렸다. כָבֵד(\"무겁다\")는 \"심하였다\"로 옮겼다. \"그 땅에 기근\"이 두 번 나오는 반복도 유지했다.",
+      "strongest_objection_ko": "\"그래서\"는 원문 וַ(그리고)보다 인과를 강하게 드러낸다.",
+      "current_opinion_ko": "뒤의 כִּי절이 이유를 명시하므로 ko \"그래서\"는 줄일 수 있다. 의미 손실은 없다고 본다.",
+      "reconsider_if_ko": "문체 검토에서 접속사를 원문 그대로 두기로 하면 \"그래서\"를 뺀다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.12.11",
+      "hebrew_sha256": "67426d89bd66c12af538759520f148d86d4b1c0f8fec059c94a255a9e505751d",
+      "translations": {
+        "ko": "그가 이집트에 거의 들어가게 되었을 때 자기 아내 사래에게 말했다. \"자, 보시오. 나는 당신이 용모가 아름다운 여인인 줄 알고 있소.\"",
+        "en": "When he was about to enter Egypt, he said to Sarai his wife, \"Look now, I know that you are a woman beautiful to look at.",
+        "es": "Cuando estaba a punto de entrar en Egipto, dijo a Sarai su mujer: «Mira, yo sé que eres una mujer de hermoso aspecto."
+      },
+      "reason_ko": "הִקְרִיב לָבוֹא는 \"들어가려고 가까이 이르렀을 때\"이다. הִנֵּה־נָא는 \"자, 보시오\"로 옮겼다. יְפַת־מַרְאֶה는 \"용모가 아름다운\"으로 옮겼다. 원문에서 말하는 이는 이름 없이 \"그\"이므로 그대로 두었다. 직접 인용은 13절까지 이어지므로 en/es는 따옴표를 닫지 않았다.",
+      "strongest_objection_ko": "ko는 절마다 따옴표를 닫아 en/es와 인용 부호 방식이 다르다.",
+      "current_opinion_ko": "절 단위 기록이라 ko는 절마다 닫았다. 최종 조판에서 통일하면 된다(내용 차이는 없음).",
+      "reconsider_if_ko": "편집 방침이 절을 넘는 인용 부호 규칙을 정하면 그에 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.12.12",
+      "hebrew_sha256": "1e7d8a0bd93f92e36560550840c1f93cdcf0b0bbb87f7a6c9faffdacfa4fe6e9",
+      "translations": {
+        "ko": "\"이집트 사람들이 당신을 보면 '이 여자는 그의 아내다' 하고 나를 죽이고 당신은 살려 둘 것이오.\"",
+        "en": "When the Egyptians see you, they will say, 'This is his wife.' Then they will kill me, but you they will keep alive.",
+        "es": "Cuando te vean los egipcios, dirán: \"Esta es su mujer\"; y me matarán a mí, pero a ti te dejarán con vida."
+      },
+      "reason_ko": "וְהָיָה כִּי는 \"…하면\"으로 옮겼다. 목적어 대조(אֹתִי … וְאֹתָךְ)를 \"나를 … 당신은\"으로 살렸다. 인용문 \"그의 아내다\"(אִשְׁתּוֹ זֹאת)를 그대로 두었다.",
+      "strongest_objection_ko": "יְחַיּוּ(피엘)를 \"살려 둘 것이다\" 대신 \"데려가 살게 할 것이다\"처럼 의도를 덧붙이는 번역이 있다.",
+      "current_opinion_ko": "원문이 진술하지 않는 의도를 덧붙이지 않고 \"살려 둘 것이오\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.12.13",
+      "hebrew_sha256": "e17e7f1d83056a0fd07cc0db1806dac74932506064761553643a2de08fbe1622",
+      "translations": {
+        "ko": "\"그러니 부디 당신은 내 누이라고 말해 주시오. 그러면 당신 덕분에 내가 잘 지내고, 당신 때문에 내 목숨이 살 것이오.\"",
+        "en": "Please say that you are my sister, so that it may go well with me because of you, and my life may be spared on your account.\"",
+        "es": "Di, te ruego, que eres mi hermana, para que me vaya bien por causa de ti y mi vida sea preservada gracias a ti»."
+      },
+      "reason_ko": "אִמְרִי־נָא의 נָא를 \"부디\"로 살렸다. 목적 접속사 לְמַעַן과 결과 절 וְחָיְתָה를 모두 옮겼다. 원인 표현 둘(בַעֲבוּרֵךְ, בִּגְלָלֵךְ)을 \"덕분에\", \"때문에\"로 구분했다.",
+      "strongest_objection_ko": "ko 첫머리 \"그러니\"는 원문에 접속사가 없다.",
+      "current_opinion_ko": "앞 절과의 논리 연결을 돕는 최소한의 보충이다. 뺄 수도 있다.",
+      "reconsider_if_ko": "문체 검토에서 접속사 보충을 금하면 뺀다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.12.14",
+      "hebrew_sha256": "4993a36f8f66970b3d142843f863bd17372907cf7efb1d60c4bb6d004754f8c5",
+      "translations": {
+        "ko": "아브람이 이집트에 들어갔을 때, 이집트 사람들은 그 여인이 매우 아름다운 것을 보았다.",
+        "en": "When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.",
+        "es": "Cuando Abram entró en Egipto, los egipcios vieron que la mujer era muy hermosa."
+      },
+      "reason_ko": "וַיִּרְאוּ … אֶת־הָאִשָּׁה כִּי־יָפָה הִוא מְאֹד(\"그 여인을 보았다, 곧 그가 매우 아름다운 것을\")를 \"그 여인이 매우 아름다운 것을 보았다\"로 합쳤다. הָאִשָּׁה는 관사 그대로 \"그 여인\"으로 옮겼다.",
+      "strongest_objection_ko": "목적어 + כִּי절 구문을 둘로 나눠 \"그 여인을 보았는데 매우 아름다웠다\"로 옮겨야 원문 구조가 더 드러난다는 의견이 있다.",
+      "current_opinion_ko": "의미가 같으므로 자연스러운 합친 형태를 유지한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.12.15",
+      "hebrew_sha256": "b72a63f1f0b5ea89729c17f2febaa689d896c71f9cbb298e273079c77c6617c8",
+      "translations": {
+        "ko": "바로의 고관들이 그 여인을 보고 바로 앞에서 그를 칭찬하였다. 그리하여 그 여인은 바로의 집으로 들여졌다.",
+        "en": "Pharaoh's officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh's house.",
+        "es": "Los oficiales del faraón la vieron y la alabaron ante el faraón, y la mujer fue llevada a la casa del faraón."
+      },
+      "reason_ko": "וַתֻּקַּח(칼 수동형, 패킷 형태 VQw3fs, \"취해지다\")의 수동을 살려 \"들여졌다\"로 옮겼다. 원문에 없는 강제성(\"끌려갔다\")이나 동기를 덧붙이지 않았다. שָׂרֵי פַרְעֹה는 \"바로의 고관들\"로 옮겼다. 전치사 없는 בֵּית פַּרְעֹה는 방향의 대격으로 보았다.",
+      "strongest_objection_ko": "\"들여졌다\"는 한국어로 다소 어색하다. 능동 \"데려갔다\"로 바꾸면 주어를 보충해야 한다.",
+      "current_opinion_ko": "원문의 수동을 유지한다(자체 검토 후 원문에 없는 \"도\"는 뺐다).",
+      "reconsider_if_ko": "한국어 문체 검토에서 더 자연스러운 수동 표현이 제시되면 바꾼다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.12.16",
+      "hebrew_sha256": "f4658ef0f3e8d40960d69616e5da1c2553312cbe16e5ccb64b3f3c8971104d5b",
+      "translations": {
+        "ko": "그는 그 여인 때문에 아브람을 잘 대우하였다. 그래서 아브람에게 양 떼와 소 떼와 수나귀들과 남종들과 여종들과 암나귀들과 낙타들이 생겼다.",
+        "en": "And he treated Abram well for her sake, and Abram acquired flocks and herds, male donkeys, male servants and female servants, female donkeys, and camels.",
+        "es": "Y él trató bien a Abram por causa de ella, y Abram obtuvo ovejas y vacas, asnos, siervos y siervas, asnas y camellos."
+      },
+      "reason_ko": "הֵיטִיב의 주어는 원문에 명시되지 않았다(문맥상 바로). 그래서 ko/en/es 모두 대명사 \"그\"로 두었다. 목록 일곱 항목을 원문 순서대로 모두 옮겼다(양·소, 수나귀, 남종, 여종, 암나귀, 낙타). ויהי לו는 \"생겼다/얻었다\"로 옮겼다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 순서는 같으나(πρόβατα, μόσχοι, ὄνοι, παῖδες, παιδίσκαι, ἡμίονοι, κάμηλοι) 암나귀 자리에 \"노새\"(ἡμίονοι)를 쓴다. en/es의 \"Abram acquired / Abram obtuvo\"는 원문 \"그에게 있게 되었다\"를 능동으로 바꾼 것이다.",
+      "current_opinion_ko": "마소라 본문의 어휘를 따른다. 칠십인역의 차이는 번역/전승상의 차이로 기록만 한다. 주어 \"그\"는 원문대로 두고 해석적 보충을 피한다.",
+      "reconsider_if_ko": "편집 방침이 불명확한 주어를 명시하기로 하면 \"바로는\"으로 바꾼다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.12.17",
+      "hebrew_sha256": "6add3ba64ffcfaae49e3f33da5f6c9a2ecd94aa2d74446ce8a02bf118b539b23",
+      "translations": {
+        "ko": "그러나 여호와께서 아브람의 아내 사래의 일 때문에 바로와 그의 집안을 큰 재앙들로 치셨다.",
+        "en": "But YHWH struck Pharaoh and his household with great plagues because of Sarai, Abram's wife.",
+        "es": "Pero YHWH hirió al faraón y a su casa con grandes plagas por causa de Sarai, mujer de Abram."
+      },
+      "reason_ko": "וַיְנַגַּע(피엘 \"치다\")와 동족 목적어 נְגָעִים גְּדֹלִים(\"큰 재앙들\")을 살렸다. 원문에서 \"그의 집안\"은 재앙 뒤에 덧붙여지지만 번역에서는 목적어로 함께 묶었다. עַל־דְּבַר שָׂרַי는 \"사래의 일 때문에\"로 옮겼다. יהוה 뒤의 paseq(׀)는 번역에 반영하지 않았다.",
+      "strongest_objection_ko": "\"그러나\"는 원문 וַ보다 대조를 강하게 드러낸다. 칠십인역(Elpenor 판)은 주어가 \"ὁ Θεός\"이고 \"μεγάλοις καὶ πονηροῖς\"(크고 심한)로 형용사가 하나 더 있다.",
+      "current_opinion_ko": "마소라 본문의 יהוה와 형용사 하나를 따른다. 칠십인역 차이는 기록만 하고 본문을 바꾸지 않는다. \"그러나\"는 서사 전환상 허용되는 연결로 본다.",
+      "reconsider_if_ko": "칠십인역 주어 차이가 히브리 이형에 근거한다는 증거가 제시되면 각주 후보로 검토한다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.12.18",
+      "hebrew_sha256": "e57eab77451f5c9f14b56047907320cf681e59642cd1f81f10ba42df582701e9",
+      "translations": {
+        "ko": "바로가 아브람을 불러 말했다. \"네가 어찌하여 나에게 이런 일을 하였느냐? 어찌하여 그가 네 아내라고 나에게 알리지 않았느냐?\"",
+        "en": "Pharaoh called Abram and said, \"What is this you have done to me? Why did you not tell me that she was your wife?",
+        "es": "El faraón llamó a Abram y dijo: «¿Qué es esto que me has hecho? ¿Por qué no me declaraste que ella era tu mujer?"
+      },
+      "reason_ko": "מַה־זֹּאת עָשִׂיתָ לִּי와 לָמָּה לֹא־הִגַּדְתָּ לִּי 두 질문을 모두 살렸다. 인용은 19절까지 이어지므로 en/es는 따옴표를 닫지 않았다.",
+      "strongest_objection_ko": "ko는 절 단위로 따옴표를 닫아 en/es와 다르다(11절과 같은 문제).",
+      "current_opinion_ko": "내용 차이는 없다. 조판 단계에서 통일한다.",
+      "reconsider_if_ko": "편집 방침이 절을 넘는 인용 부호 규칙을 정하면 그에 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.12.19",
+      "hebrew_sha256": "6cde3ef641b62b328dbbc5d9c6efc94c1807f2c10ac3c50a90be8f60913d3a40",
+      "translations": {
+        "ko": "\"어찌하여 '그는 내 누이다' 하여 내가 그를 내 아내로 맞아들이게 하였느냐? 이제 여기 네 아내가 있으니 데리고 가거라.\"",
+        "en": "Why did you say, 'She is my sister,' so that I took her as my wife? Now then, here is your wife; take her and go.\"",
+        "es": "¿Por qué dijiste: \"Es mi hermana\", de modo que yo la tomé por mujer? Ahora, pues, aquí está tu mujer; tómala y vete»."
+      },
+      "reason_ko": "וָאֶקַּח(와우 연속 미완료 1인칭)를 앞 질문의 결과 \"그래서 내가 맞아들였다\"로 옮겼다. 명령 둘(קַח, וָלֵךְ)을 모두 살렸다.",
+      "strongest_objection_ko": "וָאֶקַּח를 \"맞아들이려 하였다\"(미완 시도)로 보는 해석이 있다. 그러면 혼인이 실제로 이루어졌는지에 대해 원문보다 단정이 약해진다.",
+      "current_opinion_ko": "와우 연속 미완료의 일반 용법에 따라 \"맞아들였다\"로 둔다. 원문이 진술하지 않는 성적 내용은 덧붙이지 않는다. 시도 해석은 각주 후보로 둔다.",
+      "reconsider_if_ko": "문법 검토에서 이 구문을 시도로 읽는 근거가 더 강하다고 판단되면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"내가 그를 아내로 맞아들이려 하였다\"",
+          "en": "Or \"so that I was going to take her as my wife\"",
+          "es": "O «de modo que yo iba a tomarla por mujer»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.12.20",
+      "hebrew_sha256": "713ae27587bd53d82e69358849e7c2d33b4354de62ebc5515bf33e3816b56451",
+      "translations": {
+        "ko": "바로가 그에 관하여 사람들에게 명령하자, 그들이 그와 그의 아내와 그에게 속한 모든 것을 떠나보냈다.",
+        "en": "Pharaoh gave men orders concerning him, and they sent him away with his wife and all that he had.",
+        "es": "El faraón dio órdenes a unos hombres acerca de él, y ellos lo despidieron a él, a su mujer y todo lo que tenía."
+      },
+      "reason_ko": "עָלָיו(\"그에 관하여\")와 아나르트로스 אֲנָשִׁים(\"사람들\")을 살렸다. 목적어 셋(그, 그의 아내, 그에게 속한 모든 것)을 모두 옮겼다. וַיְשַׁלְּחוּ(피엘)는 \"떠나보냈다\"로 옮겼다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 끝에 \"καὶ Λὼτ μετ᾿ αὐτοῦ\"(그리고 롯도 그와 함께)를 덧붙이며, 그 판은 이를 꺾쇠괄호로 표시한다.",
+      "current_opinion_ko": "마소라 본문에는 롯 구절이 없다. 13:1에 롯이 나오므로 조화를 위한 보충으로 보고 본문에 넣지 않는다. 판본 장치를 확인하지 못했으므로 각주 후보로도 올리지 않는다.",
+      "reconsider_if_ko": "비평 칠십인역 장치에서 그 구절의 전승 범위가 확인되면 각주 후보로 검토한다.",
+      "footnote_candidates": []
+    }
+  ],
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449): a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.12.2-3",
+        "question_ko": "2절 וֶהְיֵה(명령형) 대 칠십인역 \"ἔσῃ εὐλογημένος\"; 3절 니팔 נִבְרְכוּ의 수동/재귀. 해석 차이이며 히브리 자음 본문 이형의 증거는 확인하지 못함."
+      },
+      {
+        "verses": "Gen.12.5",
+        "question_ko": "내가 연 Elpenor 칠십인역에는 \"그리고 그들이 가나안 땅에 이르렀다\"가 없다. 비평판 확인 전에는 판본 사정인지 실제 그리스어 전승인지 판단하지 않는다."
+      },
+      {
+        "verses": "Gen.12.6-7",
+        "question_ko": "칠십인역 6절 \"τὴν δρῦν τὴν ὑψηλήν\"(높은 상수리나무, 모레 대신)과 7절 주어 Αβραμ 명시. 해석적 번역·설명적 보충으로 보임."
+      },
+      {
+        "verses": "Gen.12.9",
+        "question_ko": "칠십인역 \"ἐν τῇ ἐρήμῳ\"(광야에서) 대 הַנֶּגְבָּה. 지명 해석 차이."
+      },
+      {
+        "verses": "Gen.12.8",
+        "question_ko": "אָהֳלֹה 철자: OSHB 주는 Ketiv/Qere 처리가 BHS와 다르며 L을 따른다고 밝힌다(방향은 주석만으로 불명, 패킷에 Qere 없음). 뜻은 같다."
+      },
+      {
+        "verses": "Gen.12.16",
+        "question_ko": "칠십인역의 ἡμίονοι(노새, 암나귀 자리). 순서는 같다. 번역상 차이로 보고 마소라 본문을 따른다."
+      },
+      {
+        "verses": "Gen.12.17",
+        "question_ko": "칠십인역 주어 ὁ Θεός 및 \"καὶ πονηροῖς\" 추가. 히브리 근거 미확인."
+      },
+      {
+        "verses": "Gen.12.20",
+        "question_ko": "칠십인역(Elpenor 판, 꺾쇠괄호) \"καὶ Λὼτ μετ᾿ αὐτοῦ\" 추가. 13:1과의 조화로 보임."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-03T06:44:52.483694+00:00",
+        "excerpt": "Gen.12.8 note n=\"q\": \"We have abandoned or added a ketib/qere relative to BHS. In doing this we agree with L against BHS.\"",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Genesis 12, part 1 (Elpenor / ellopos.net; edition not named on the page)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/12.asp",
+        "accessed_utc": "2026-12-03T06:51:23Z",
+        "excerpt": "12:2 \"καὶ ἔσῃ εὐλογημένος\"; 12:3 \"καὶ ἐνευλογηθήσονται ἐν σοὶ πᾶσαι αἱ φυλαὶ τῆς γῆς\"; 12:5 ends \"καὶ ἐξήλθοσαν πορευθῆναι εἰς γῆν Χαναάν. 6 καὶ διώδευσεν\"; 12:6 \"ἐπὶ τὴν δρῦν τὴν ὑψηλήν\"; 12:7 \"ᾠκοδόμησεν ἐκεῖ ῞Αβραμ θυσιαστήριον\"; 12:9 \"ἐστρατοπέδευσεν ἐν τῇ ἐρήμῳ\""
+      },
+      {
+        "name": "Septuagint Genesis 12, part 2 (Elpenor / ellopos.net)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/12.asp?pg=2",
+        "accessed_utc": "2026-12-03T06:51:23Z",
+        "excerpt": "12:16 \"πρόβατα καὶ μόσχοι καὶ ὄνοι καὶ παῖδες καὶ παιδίσκαι καὶ ἡμίονοι καὶ κάμηλοι\"; 12:17 \"ἤτασεν ὁ Θεὸς τὸν Φαραὼ ἐτασμοῖς μεγάλοις καὶ πονηροῖς\"; 12:20 \"<καὶ Λὼτ μετ᾿ αὐτοῦ>\""
+      }
+    ],
+    "assessment_ko": "의미를 바꾸는 히브리 자음 본문 이형은 확인하지 못했다. 칠십인역(Elpenor 판)의 차이(5, 6, 9, 16, 17, 20절)는 번역·조화·판본 차이일 가능성이 높다. 그래서 본문은 WLC를 따르고 차이는 기록만 한다. 소유자 규칙(2026-11-27, automation/church-worker/WORKER.md 6단계에 기록)에 따라 더 개연성 있는 독법은 본문에, 다른 독법은 각주 후보에 두었다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본(창세기 12장 단편 여부 포함), 타르굼·페쉬타를 이번 실행에서 열지 않았다. Elpenor 칠십인역 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진은 보지 않았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "12:6 ko \"곧\"이 עַד…עַד 병렬을 동격으로 바꿈",
+        "12:15 ko \"도\"는 원문에 없음",
+        "12:15 וַתֻּקַּח를 호팔로 잘못 기술(패킷 VQw3fs = 칼 수동)",
+        "12:12 ko \"나는 죽이고\"가 주어로 오독될 수 있음",
+        "12:3 ko가 같은 피엘 ברך를 두 낱말로 옮긴 이유 미기재",
+        "12:19 각주 ko(시도)와 en/es(임박) 어긋남",
+        "12:16 es \"asnos\" 수컷 표시 없음(작은 문제)",
+        "12:16 칠십인역 \"순서가 다르다\"는 잘못(순서 같음, ἡμίονοι만 다름)",
+        "12:2/3/5/7/16 칠십인역 주장에 발췌가 없음",
+        "12:8 \"BHS가 Ketiv/Qere를 둔다\"는 주석만으로는 근거 부족",
+        "기준판 이름과 소유자 규칙의 출처가 패킷에 없음",
+        "method_ko \"페이지 하나\" 대 증인 두 쪽"
+      ],
+      "fixed": [
+        "12:6 병렬로 수정",
+        "12:15 \"도\" 삭제, 칼 수동으로 정정",
+        "12:12 \"나를\"",
+        "12:3 이유 추가",
+        "12:19 각주 통일(하려 하였다/was going to/iba a)",
+        "12:16 순서 주장 삭제",
+        "칠십인역 발췌 2·3·5·7·16절 추가",
+        "12:8 서술 완화",
+        "소유자 규칙 출처 WORKER.md 명시, 기준판은 WORKER.md 6단계의 WLC 4.20 표기를 따름",
+        "method_ko 정정"
+      ],
+      "not_fixed_ko": "12:16 es \"asnos\"는 바로 뒤 \"asnas\"와 대비되어 스페인어로 충분하다고 보아 유지."
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "12:15 호팔 오기(VQw3fs = 칼 수동)",
+        "12:11 ko \"보기에 아름다운\"이 \"당신 생각에\"로 오독 가능",
+        "12:8 주석 방향 추론 과장, 발췌에서 주석 뒷문장 누락",
+        "12:5 등 칠십인역 주장에 발췌 없음",
+        "variant_questions에 6·9절 누락",
+        "12:3 각주 ko \"서로\"(상호)와 en/es 재귀 불일치",
+        "12:6 \"곧\" 동격 문제"
+      ],
+      "fixed": [
+        "12:15 정정",
+        "12:11 \"용모가 아름다운\"",
+        "12:8 서술 완화와 주석 전문 기록",
+        "발췌 추가",
+        "6·7·9절 variant_questions 추가",
+        "12:3 각주 \"스스로\"",
+        "12:6 병렬"
+      ],
+      "not_fixed_ko": "없음. 나머지 형태 설명은 패킷 형태 코드와 맞는다고 확인됨."
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
