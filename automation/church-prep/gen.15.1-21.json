@@ -1,0 +1,494 @@
+{
+  "unit_id": "gen.15.1-21",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-03T07:09:14Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.15.1-21.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트 하나(Elpenor, 15장 두 쪽)만 실제로 열었다. 14장을 가리키는 상호 참조(14:22 수행적 완료 원칙)는 같은 실행에서 만든 이전 단위 gen.14.1-24의 도시에를 근거로 한다. 이 도시에는 채택본이 아니며 게시물도 아니다.",
+  "verses": [
+    {
+      "id": "Gen.15.1",
+      "hebrew_sha256": "a133b21ecf8445810692c80631b56b6725637698257903ca856dfbf699b5b844",
+      "translations": {
+        "ko": "이 일들 뒤에 여호와의 말씀이 환상 가운데 아브람에게 임하였다. \"아브람아, 두려워하지 마라. 나는 너의 방패이다. 너의 상이 매우 클 것이다.\"",
+        "en": "After these things the word of YHWH came to Abram in a vision: \"Do not be afraid, Abram. I am a shield to you; your reward will be very great.\"",
+        "es": "Después de estas cosas vino la palabra de YHWH a Abram en visión: «No temas, Abram; yo soy tu escudo; tu recompensa será muy grande»."
+      },
+      "reason_ko": "הָיָה דְבַר־יְהוָה אֶל(말씀이 임하다)과 בַּמַּחֲזֶה(환상 가운데), 금지 지시형 אַל־תִּירָא(Vqj2ms), אָנֹכִי מָגֵן לָךְ, 명사문 שְׂכָרְךָ הַרְבֵּה מְאֹד(הַרְבֵּה는 히필 부정사 절대형 Vha를 부사로 씀)를 옮겼다. לֵאמֹר는 세 언어 모두 콜론/인용 도입으로 처리했다.",
+      "strongest_objection_ko": "שְׂכָרְךָ הַרְבֵּה מְאֹד를 앞 구와 동격으로 보아 \"나는 너의 방패요, 너의 매우 큰 상이다\"로 읽는 해석이 있다. 칠십인역(Elpenor 판)은 \"ἐγὼ ὑπερασπίζω σου\"(내가 너를 방패로 지킨다)와 \"ὁ μισθός σου πολὺς ἔσται σφόδρα\"(너의 상이 매우 클 것이다)이다.",
+      "current_opinion_ko": "명사문을 독립 문장으로 읽는 것이 더 자연스럽고 칠십인역도 그렇게 읽는다. 동격 해석은 각주 후보로 둔다.",
+      "reconsider_if_ko": "문법 검토에서 동격 해석이 우세하다고 판단되면 본문과 각주를 바꾼다.",
+      "hard_points_ko": "לָךְ는 OSHB 형태 코드 Sp2fs이지만 휴지(자케프) 위치의 남성 접미어 모양으로 보고 \"너(아브람)\"로 옮겼다. אַחַר 뒤의 paseq(׀)는 번역에 영향이 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"나는 너의 방패요, 너의 매우 큰 상이다\"",
+          "en": "Or \"I am your shield, your very great reward\"",
+          "es": "O «yo soy tu escudo, tu recompensa muy grande»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.15.2",
+      "hebrew_sha256": "49e28efbff12305597c47bcbe83638e105c3c801efca074ea998eccb870d00b9",
+      "translations": {
+        "ko": "아브람이 말했다. \"주 여호와여, 저에게 무엇을 주시겠습니까? 저는 자식 없이 지내고 있고, 제 집의 상속자는 다메섹 사람 엘리에셀입니다.\"",
+        "en": "Abram said, \"Lord YHWH, what will you give me, while I continue childless, and the heir of my house is Eliezer of Damascus?\"",
+        "es": "Abram respondió: «Señor YHWH, ¿qué me darás, si sigo sin hijos, y el heredero de mi casa es Eliezer de Damasco?»."
+      },
+      "reason_ko": "אֲדֹנָי יֱהוִה는 신명 יהוה(패킷 lemma 3069, 엘로힘 모음)를 포함하므로 정책대로 ko \"주 여호와\", en/es \"Lord YHWH / Señor YHWH\"로 옮겼다. 상황절 וְאָנֹכִי הוֹלֵךְ עֲרִירִי(분사 \"가고 있다\")를 \"자식 없이 지내고 있다\"로 옮겼다. 뜻이 불분명한 וּבֶן־מֶשֶׁק בֵּיתִי הוּא דַּמֶּשֶׂק אֱלִיעֶזֶר를 3절의 \"상속자\" 문맥에 맞춰 \"제 집의 상속자는 다메섹 사람 엘리에셀\"로 옮겼다.",
+      "strongest_objection_ko": "מֶשֶׁק는 이곳에만 나오는 낱말이라 \"상속자\"는 추정이다. דַּמֶּשֶׂק과 말장난일 가능성이 크다. הוֹלֵךְ를 \"세상을 떠나다(죽다)\"로 보는 해석도 있다. 칠십인역(Elpenor 판)은 \"ἐγὼ δὲ ἀπολύομαι ἄτεκνος\"(나는 자식 없이 떠난다)와 \"ὁ δὲ υἱὸς Μασὲκ τῆς οἰκογενοῦς μου\"(내 집 여종의 아들 마섹)이다.",
+      "current_opinion_ko": "문맥(3절)이 상속 문제이므로 \"상속자\"가 가장 개연성 있다. 다른 해석과 직역은 각주 후보로 둔다.",
+      "reconsider_if_ko": "어휘 연구에서 מֶשֶׁק의 뜻이 확정되면 바꾼다.",
+      "hard_points_ko": "crux: מֶשֶׁק(hapax)와 הוּא דַּמֶּשֶׂק אֱלִיעֶזֶר의 구문(직역 \"그는 다메섹, 엘리에셀\")이 불분명하다. 해석을 각주 후보에 밝힌다.",
+      "footnote_candidates": [
+        {
+          "ko": "직역 \"내 집의 메섹의 아들은 다메섹 엘리에셀이다\"(뜻이 불분명함)",
+          "en": "Hebrew obscure: literally \"the son of mesheq of my house is Dammesek Eliezer\"",
+          "es": "Hebreo oscuro: lit. «el hijo de mesec de mi casa es Dammesec Eliezer»"
+        },
+        {
+          "ko": "\"지내고 있고\": 또는 \"세상을 떠나게 되었고\"",
+          "en": "\"continue childless\": or \"am departing childless\"",
+          "es": "«sigo sin hijos»: o «me voy sin hijos»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.15.3",
+      "hebrew_sha256": "e68851137edf7196a467b21d8ad10b74142039ca74559f7902b477279340648e",
+      "translations": {
+        "ko": "아브람이 또 말했다. \"보십시오, 주께서 저에게 자손을 주지 않으셨습니다. 보십시오, 제 집안의 한 사람이 저의 상속자가 될 것입니다.\"",
+        "en": "And Abram said, \"Look, you have given me no offspring; and behold, a member of my household will be my heir.\"",
+        "es": "Y dijo Abram: «Mira, no me has dado descendencia; y he aquí, uno de mi casa será mi heredero»."
+      },
+      "reason_ko": "הֵן לִי לֹא נָתַתָּה זָרַע(앞세운 לִי로 강조)와 둘째 וְהִנֵּה(\"보십시오/behold/he aquí\"), בֶן־בֵּיתִי יוֹרֵשׁ אֹתִי(분사 \"상속하는 자\", 임박한 미래)를 옮겼다. בֶן־בֵּיתִי(\"내 집의 아들\")는 혈연 아들이 아니라 집안 사람이므로 \"집안의 한 사람\"으로 옮겼다.",
+      "strongest_objection_ko": "בֶן־בֵּיתִי를 \"집에서 난 종\"으로 옮기는 전통이 있다. 칠십인역(Elpenor 판)은 \"ὁ δὲ οἰκογενής μου\"(내 집에서 난 자)이다.",
+      "current_opinion_ko": "원문은 신분(종)을 명시하지 않으므로 \"집안의 한 사람\"으로 둔다. \"집에서 난 종\"은 각주 후보로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"제 집에서 난 종\"",
+          "en": "Or \"a slave born in my house\"",
+          "es": "O «un siervo nacido en mi casa»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.15.4",
+      "hebrew_sha256": "2104776a20b8f890a404bfb28411358bba4805be020a7f22391841402dbcc1e5",
+      "translations": {
+        "ko": "그러자 여호와의 말씀이 그에게 임하였다. \"이 사람이 너의 상속자가 되지 못할 것이다. 오직 네 몸에서 나올 자가 너의 상속자가 될 것이다.\"",
+        "en": "And behold, the word of YHWH came to him: \"This man shall not be your heir; only one who will come from your own body shall be your heir.\"",
+        "es": "Y he aquí que la palabra de YHWH vino a él: «Este no será tu heredero, sino uno que saldrá de tus entrañas; ese será tu heredero»."
+      },
+      "reason_ko": "וְהִנֵּה는 en/es \"behold / he aquí\"로, ko는 \"그러자\"로 옮겼다. 명사문 דְבַר־יְהוָה אֵלָיו에는 동사가 없어 \"임하였다/came\"를 보충했다. 부정 לֹא יִירָשְׁךָ זֶה와 כִּי־אִם … הוּא יִירָשֶׁךָ, מִמֵּעֶיךָ(\"네 내장에서\" = 네 몸에서)를 옮겼다.",
+      "strongest_objection_ko": "ko는 הִנֵּה를 옮기지 않았다.",
+      "current_opinion_ko": "ko에서 \"보라\"는 서사 문장에 어색하다. \"그러자\"가 즉각성(הִנֵּה)을 어느 정도 전한다.",
+      "reconsider_if_ko": "문체 검토에서 הִנֵּה를 일관되게 \"보라\"로 옮기기로 하면 바꾼다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.5",
+      "hebrew_sha256": "fa00fc11f9b7ce9a2f017d3adb4c9cf16edc15e3fb11cb296d857e913228dd10",
+      "translations": {
+        "ko": "그분이 그를 밖으로 데리고 나가서 말씀하셨다. \"자, 하늘을 바라보아라. 네가 별들을 셀 수 있거든 세어 보아라.\" 또 그에게 말씀하셨다. \"네 자손이 이와 같을 것이다.\"",
+        "en": "He brought him outside and said, \"Look now toward the heavens, and count the stars, if you are able to count them.\" Then he said to him, \"So shall your offspring be.\"",
+        "es": "Lo sacó fuera y le dijo: «Mira ahora hacia el cielo y cuenta las estrellas, si puedes contarlas». Y le dijo: «Así será tu descendencia»."
+      },
+      "reason_ko": "וַיּוֹצֵא(히필 \"데리고 나가다\")와 הַחוּצָה, 명령 둘(הַבֶּט־נָא 히필, וּסְפֹר), 조건 אִם־תּוּכַל, 두 번째 וַיֹּאמֶר와 כֹּה יִהְיֶה זַרְעֶךָ를 옮겼다. 주어는 원문에 이름이 없으므로 대명사(ko 존칭 \"그분\")로 두었다.",
+      "strongest_objection_ko": "ko \"그분\"은 존칭으로 주어를 하나님으로 확정한다. en/es \"he\"는 열려 있다.",
+      "current_opinion_ko": "문맥(4절 여호와의 말씀)상 주어는 분명하다. 한국어 존대 체계상 피할 수 없는 선택이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.6",
+      "hebrew_sha256": "76e0ae043eb5e80f848dcd27b277f41ccbae8cd7bc69150b339e79023b4a6ba9",
+      "translations": {
+        "ko": "아브람이 여호와를 믿으니, 그분께서 이것을 그의 의로 여기셨다.",
+        "en": "And he believed YHWH, and he counted it to him as righteousness.",
+        "es": "Y él creyó a YHWH, y él se lo contó por justicia."
+      },
+      "reason_ko": "וְהֶאֱמִן בַּיהוָה(히필 완료 + 와우, 와우연속 미완료가 아님)와 וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה(칼 와우연속 + 3여단 접미어 \"그것을\")를 옮겼다. 원문은 두 절 모두 주어 이름이 없다. ko는 첫 주어를 \"아브람\"으로 밝히고(5절 대화 상대), 둘째 주어는 존칭 \"그분께서\"로 하나님을 가리키게 했다. en/es는 대명사로 두었다.",
+      "strongest_objection_ko": "두 번째 동사의 주어를 아브람으로 보아 \"아브람이 그것(약속)을 그분의 의로 여겼다\"로 읽는 소수 해석이 있다. 칠십인역(Elpenor 판)은 \"ἐπίστευσεν ῞Αβραμ τῷ Θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην\"(아브람이 하나님을 믿었고, 그것이 그에게 의로 여겨졌다)이다. ko \"아브람\"은 원문에 없는 이름이다.",
+      "current_opinion_ko": "하나님이 여기신다는 읽기가 더 개연성 있으므로 ko 본문에 두고 소수 해석은 각주 후보로 둔다. 한국어 존대 체계상 ko는 주어를 정해야 한다. en/es는 원문처럼 열어 둔다.",
+      "reconsider_if_ko": "편집 방침이 en/es에도 주어를 밝히기로 하면 \"YHWH counted it\"로 바꾼다. weqatal וְהֶאֱמִן의 지속·반복 뜻을 드러내기로 하면 \"믿고 있었다\"로 바꾼다.",
+      "hard_points_ko": "crux: 두 동사의 주어가 원문에 명시되지 않는다. וְהֶאֱמִן은 이야기 흐름의 와우연속 미완료가 아니라 와우 + 완료(Vhp3ms)라서, 지속적 태도나 배경 진술로 볼 수 있다. 칠십인역은 둘째 동사를 수동(ἐλογίσθη)으로 옮겨 주어 문제를 피한다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"아브람이 그것을 그분의 의로 여겼다\"(소수 해석)",
+          "en": "Or \"and he (Abram) counted it to him (God) as righteousness\" (minority reading)",
+          "es": "O «y él (Abram) se lo contó a él (Dios) por justicia» (lectura minoritaria)"
+        }
+      ]
+    },
+    {
+      "id": "Gen.15.7",
+      "hebrew_sha256": "5434f30433dfe9b5de89648aef0d46bde1c1c161f35ef7cf10242cfd47f1432a",
+      "translations": {
+        "ko": "그분이 그에게 말씀하셨다. \"나는 이 땅을 너에게 주어 차지하게 하려고 너를 갈대아 사람의 우르에서 이끌어 낸 여호와이다.\"",
+        "en": "He said to him, \"I am YHWH who brought you out from Ur of the Chaldeans to give you this land to possess.\"",
+        "es": "Y le dijo: «Yo soy YHWH, que te saqué de Ur de los caldeos para darte esta tierra en posesión»."
+      },
+      "reason_ko": "אֲנִי יְהוָה(자기 소개 공식), 관계절 הוֹצֵאתִיךָ(히필 완료 1공단 + 2남단 접미어), 목적 부정사 둘(לָתֶת, לְרִשְׁתָּהּ)을 옮겼다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 \"ἐγὼ ὁ Θεὸς ὁ ἐξαγαγών σε ἐκ χώρας Χαλδαίων\"으로 신명 대신 Θεός, 우르 대신 \"χώρας\"(땅)이다.",
+      "current_opinion_ko": "마소라 본문의 יהוה와 지명 우르를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.8",
+      "hebrew_sha256": "d099fe31eef853d00ecb16e96c76c8ab3bb3521c6f878c8005bb80b41f694239",
+      "translations": {
+        "ko": "그가 말했다. \"주 여호와여, 제가 이 땅을 차지할 것을 무엇으로 알 수 있겠습니까?\"",
+        "en": "He said, \"Lord YHWH, how am I to know that I shall possess it?\"",
+        "es": "Él dijo: «Señor YHWH, ¿en qué conoceré que la he de poseer?»."
+      },
+      "reason_ko": "וַיֹּאמַר(휴지형)의 주어 이름이 없어 대명사로 두었다. אֲדֹנָי יֱהוִה는 2절과 같게 옮겼다. בַּמָּה אֵדַע와 כִּי אִירָשֶׁנָּה(3여단 접미어 \"그것을\" = 땅)를 옮겼다. ko는 접미어를 \"이 땅을\"로 밝혔다.",
+      "strongest_objection_ko": "ko \"이 땅을\"은 접미어 \"그것\"을 구체화한 것이다.",
+      "current_opinion_ko": "7절의 \"이 땅\"을 가리키는 것이 분명하므로 뜻 변화가 없다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.9",
+      "hebrew_sha256": "56c7c5c9b4b4a1688c2e87d0015e8b276965624e6bd955c3a2ca68996ba928d1",
+      "translations": {
+        "ko": "그분이 그에게 말씀하셨다. \"나를 위하여 삼 년 된 암송아지와 삼 년 된 암염소와 삼 년 된 숫양과 산비둘기 한 마리와 집비둘기 새끼 한 마리를 가져오너라.\"",
+        "en": "He said to him, \"Bring me a three-year-old heifer, a three-year-old female goat, a three-year-old ram, a turtledove, and a young pigeon.\"",
+        "es": "Le dijo: «Tráeme una becerra de tres años, una cabra de tres años, un carnero de tres años, una tórtola y un pichón»."
+      },
+      "reason_ko": "קְחָה לִי(칼 명령 + 강조 접미 ה, \"나를 위하여 가져오라\")와 동물 다섯을 옮겼다. מְשֻׁלֶּשֶׁת/מְשֻׁלָּשׁ(푸알 분사, 패킷 VPsfsa/VPsmsa)는 \"삼 년 된\"으로 옮겼다.",
+      "strongest_objection_ko": "מְשֻׁלָּשׁ를 \"세 마리씩\"(셋으로 된)으로 보는 해석도 있다. ko \"한 마리\"는 원문에 없는 수사이다(단수 명사를 한국어로 드러낸 것).",
+      "current_opinion_ko": "칠십인역(Elpenor 판)도 \"τριετίζουσαν\"(삼 년 된)이다. \"세 마리씩\"은 각주 후보로 둔다. \"한 마리\"는 단수를 밝히는 최소 보충이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"세 마리씩\"",
+          "en": "Or \"three each\"",
+          "es": "O «tres de cada»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.15.10",
+      "hebrew_sha256": "a3e8437db2a0e2a164df67b04300695e995db9725af5558f111820bbf46fde65",
+      "translations": {
+        "ko": "그는 그분을 위하여 이 모든 것을 가져다가 가운데를 쪼개어, 쪼갠 것을 서로 마주 보게 놓았다. 그러나 새는 쪼개지 않았다.",
+        "en": "He brought him all these and cut them in half, and laid each half opposite the other; but he did not cut the birds.",
+        "es": "Él le trajo todas estas cosas y las partió por la mitad, y puso cada mitad frente a la otra; pero no partió las aves."
+      },
+      "reason_ko": "וַיִּקַּח־לוֹ(לוֹ \"그를 위하여\")와 피엘 וַיְבַתֵּר(쪼개다) בַּתָּוֶךְ, וַיִּתֵּן אִישׁ־בִּתְרוֹ לִקְרַאת רֵעֵהוּ(\"각 조각을 그 짝과 마주 보게\"), 대조절 וְאֶת־הַצִפֹּר לֹא בָתָר(칼 완료)를 옮겼다. הַצִפֹּר는 단수 집합 명사라 \"새/the birds\"로 옮겼다.",
+      "strongest_objection_ko": "לוֹ는 \"자기를 위하여\"(재귀)로도 읽힌다. 칠십인역(Elpenor 판)은 \"ἔλαβε δὲ αὐτῷ πάντα ταῦτα … καὶ ἔθηκεν αὐτὰ ἀντιπρόσωπα ἀλλήλοις\"이다.",
+      "current_opinion_ko": "9절 קְחָה לִי(\"나를 위하여 가져오라\")에 대한 응답이므로 \"그분을 위하여\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup: OSHB 주 n=\"1\"(\"BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\")이 raw XML에서 הַ/צִפֹּ֖ר 바로 뒤에 있다. 이 낱말은 관사 뒤 צ에 다게쉬가 없다. 번역에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.11",
+      "hebrew_sha256": "bb14b96cbb76351c6a19b45eedbf6452fd806d2eaf3b6f33c68345520812b675",
+      "translations": {
+        "ko": "맹금들이 그 사체들 위로 내려오자, 아브람이 그것들을 쫓아 보냈다.",
+        "en": "When birds of prey came down on the carcasses, Abram drove them away.",
+        "es": "Cuando las aves de rapiña descendieron sobre los cadáveres, Abram las ahuyentó."
+      },
+      "reason_ko": "וַיֵּרֶד הָעַיִט(단수 집합 \"맹금\")과 עַל־הַפְּגָרִים, 히필 וַיַּשֵּׁב(נשׁב \"불어 쫓다\")과 목적어 אֹתָם을 옮겼다. 두 와우연속 동사의 연결을 \"…자\"로 옮겼다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 \"συνεκάθησεν αὐτοῖς ῞Αβραμ\"(아브람이 그것들과 함께 앉았다)이다. 같은 자음을 \"앉았다\"(ישב)로 읽은 것으로 보인다. 또 \"ἐπὶ τὰ διχοτομήματα αὐτῶν\"(그 쪼갠 조각들 위에)이 더 있다.",
+      "current_opinion_ko": "마소라 본문의 히필 \"쫓아 보냈다\"를 따른다. 칠십인역 차이는 기록만 한다.",
+      "reconsider_if_ko": "비평 장치에서 \"앉았다\" 읽기가 더 이른 전승이라는 근거가 있으면 각주 후보로 검토한다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.12",
+      "hebrew_sha256": "e3d77b44c8138d214e1419593584c225d00ff6cbfd0d7cd794d4e3615d2718a9",
+      "translations": {
+        "ko": "해가 질 무렵 아브람에게 깊은 잠이 쏟아졌다. 그리고 보라, 크고 캄캄한 두려움이 그를 덮쳐 왔다.",
+        "en": "As the sun was going down, a deep sleep fell upon Abram; and behold, a great and dark dread was falling upon him.",
+        "es": "Cuando el sol estaba por ponerse, cayó sobre Abram un sueño profundo; y he aquí que un temor grande y oscuro caía sobre él."
+      },
+      "reason_ko": "וַיְהִי הַשֶּׁמֶשׁ לָבוֹא(해가 지려 할 때)와 앞세운 주어 תַרְדֵּמָה נָפְלָה, וְהִנֵּה와 분사 נֹפֶלֶת를 옮겼다. אֵימָה חֲשֵׁכָה גְדֹלָה는 여성 단수 세 낱말이 이어진 것으로, 하나의 \"크고 캄캄한 두려움\"으로 옮겼다.",
+      "strongest_objection_ko": "\"두려움, 곧 큰 어둠\"(두 명사의 동격)으로 읽을 수도 있다. 칠십인역(Elpenor 판)은 \"ἔκστασις\"(황홀경)와 \"φόβος σκοτεινὸς μέγας\"(크고 어두운 두려움)이다.",
+      "current_opinion_ko": "칠십인역도 한 덩어리로 읽는다. 동격 해석은 각주 후보로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"두려움, 곧 큰 어둠이\"",
+          "en": "Or \"dread, a great darkness\"",
+          "es": "O «terror, una gran oscuridad»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.15.13",
+      "hebrew_sha256": "6f64b6cc91e8744235c87491846b202a2c0841480161a2ea652aa6be1ed68b8f",
+      "translations": {
+        "ko": "그분이 아브람에게 말씀하셨다. \"너는 분명히 알아라. 네 자손이 자기들의 땅이 아닌 곳에서 나그네가 되어 그 땅 사람들을 섬길 것이고, 그들은 사백 년 동안 네 자손을 괴롭힐 것이다.\"",
+        "en": "Then he said to Abram, \"Know for certain that your offspring will be sojourners in a land that is not theirs, and they will serve them, and they will afflict them for four hundred years.",
+        "es": "Entonces dijo a Abram: «Ten por cierto que tu descendencia será extranjera en una tierra que no es suya, y servirá a los de allí, y estos la afligirán cuatrocientos años."
+      },
+      "reason_ko": "יָדֹעַ תֵּדַע(부정사 절대형 강조)를 \"분명히 알아라\"로 옮겼다. 내용절의 동사 셋(יִהְיֶה, 칼 וַעֲבָדוּם, 피엘 וְעִנּוּ)과 기간 \"사백 년\"을 옮겼다. וַעֲבָדוּם(칼 와우완료 3공복 + 3남복 접미어)은 \"자손이 그들(그 땅 사람들)을 섬긴다\"로, וְעִנּוּ אֹתָם은 \"그들(그 땅 사람들)이 자손을 괴롭힌다\"로 읽었다. ko/es는 대명사를 풀었고 en은 원문처럼 대명사로 두었다. 인용이 여러 절에 걸친다. ko는 절 단위 기록이라 절마다 따옴표를 열고 닫고, en/es는 인용이 끝나는 절에서 닫는다. 조판 단계에서 통일한다.",
+      "strongest_objection_ko": "וַעֲבָדוּם의 주어·목적어를 반대로 보아 \"그들이 네 자손을 종으로 부릴 것이다\"로 옮기는 해석이 흔하다. 칠십인역(Elpenor 판)은 \"δουλώσουσιν αὐτοὺς καὶ κακώσουσιν αὐτοὺς καὶ ταπεινώσουσιν αὐτούς\"로 동사가 하나 더 있다. en 대명사는 모호하다.",
+      "current_opinion_ko": "칼 עבד + 목적어는 \"섬기다\"이므로 주어는 자손으로 본다. 결과적 뜻(종살이)은 같다. 다른 해석은 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 en에서도 대명사를 풀기로 하면 \"they will serve the people there\"로 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그들이 네 자손을 종으로 부리고\"",
+          "en": "Or \"they will enslave them\"",
+          "es": "O «ellos los esclavizarán»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.15.14",
+      "hebrew_sha256": "2e6ab2d1a5924962e105fa9e5536e9b7898cf20495ba0b6e50b9b3940c186c29",
+      "translations": {
+        "ko": "\"그러나 그들이 섬길 그 민족도 내가 심판할 것이다. 그 뒤에 그들은 많은 재물을 가지고 나올 것이다.\"",
+        "en": "But I will also judge the nation that they will serve, and afterward they will come out with great possessions.",
+        "es": "Pero también a la nación a la cual servirán juzgaré yo; y después saldrán con grandes riquezas."
+      },
+      "reason_ko": "וְגַם(\"또한\")과 앞세운 목적어 אֶת־הַגּוֹי, 분사 דָּן אָנֹכִי(심판하려 하는 자는 나), וְאַחֲרֵי־כֵן과 יֵצְאוּ בִּרְכֻשׁ גָּדוֹל을 옮겼다. 인용이 여러 절에 걸친다. ko는 절 단위 기록이라 절마다 따옴표를 열고 닫고, en/es는 인용이 끝나는 절에서 닫는다. 조판 단계에서 통일한다.",
+      "strongest_objection_ko": "\"그러나\"는 원문 וְגַם의 \"또한\"보다 대조가 강하다.",
+      "current_opinion_ko": "13절의 고난에 대한 반전이므로 대조 접속을 허용한다. \"또한/도\"도 살렸다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.15",
+      "hebrew_sha256": "2306b68331c3402793b2e10d7e34b9de5dcd1d39347847f30d918e47f9f9be57",
+      "translations": {
+        "ko": "\"너는 평안히 네 조상들에게로 갈 것이고, 좋은 노년에 묻힐 것이다.\"",
+        "en": "As for you, you will go to your fathers in peace; you will be buried at a good old age.",
+        "es": "Y tú irás a tus padres en paz; serás sepultado en buena vejez."
+      },
+      "reason_ko": "앞세운 וְאַתָּה, תָּבוֹא אֶל־אֲבֹתֶיךָ בְּשָׁלוֹם, 니팔 תִּקָּבֵר(묻히다)와 בְּשֵׂיבָה טוֹבָה를 옮겼다. 인용이 여러 절에 걸친다. ko는 절 단위 기록이라 절마다 따옴표를 열고 닫고, en/es는 인용이 끝나는 절에서 닫는다. 조판 단계에서 통일한다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 \"τραφεὶς ἐν γήρᾳ καλῷ\"(좋은 노년에 길러져)로 \"묻힐 것이다\" 대신 다른 동사를 쓴다.",
+      "current_opinion_ko": "마소라 본문의 니팔 \"묻히다\"를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.16",
+      "hebrew_sha256": "562fa0dc3fb30b03d0c12bb4caa7d8556cf8e32e32781e9f157e1656b49b2cb2",
+      "translations": {
+        "ko": "\"그들은 사 대째에 이곳으로 돌아올 것이다. 아모리 사람의 죄악이 아직 가득 차지 않았기 때문이다.\"",
+        "en": "And they will return here in the fourth generation, for the iniquity of the Amorites is not yet complete.\"",
+        "es": "Y en la cuarta generación volverán acá, porque aún no ha llegado a su colmo la iniquidad de los amorreos»."
+      },
+      "reason_ko": "וְדוֹר רְבִיעִי(넷째 세대)와 יָשׁוּבוּ הֵנָּה, 이유절 כִּי לֹא־שָׁלֵם עֲוֺן הָאֱמֹרִי עַד־הֵנָּה(형용사 שָׁלֵם \"온전한, 가득 찬\", עַד־הֵנָּה \"지금까지\")를 옮겼다. 단수 집합 הָאֱמֹרִי는 ko \"아모리 사람\", en/es 복수로 옮겼다.",
+      "strongest_objection_ko": "דּוֹר를 \"한평생(약 백 년)\"으로 보아 13절 사백 년과 맞추는 해석이 있다. 칠십인역(Elpenor 판)은 \"αἱ ἁμαρτίαι τῶν ᾿Αμορραίων\"(복수 죄들)이다. 원문이 말하는 것은 아모리 사람의 죄악이 아직 차지 않았다는 것뿐이다.",
+      "current_opinion_ko": "\"넷째 세대\"를 본문에 두고 \"한평생\" 해석은 각주 후보로 둔다. 원문 밖의 민족 평가는 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"사 대째\": 또는 \"네 번째 한평생(약 백 년씩)\"",
+          "en": "\"fourth generation\": or \"fourth lifetime\" (about a century each)",
+          "es": "«cuarta generación»: o «cuarta vida» (de un siglo cada una)"
+        }
+      ]
+    },
+    {
+      "id": "Gen.15.17",
+      "hebrew_sha256": "9444f860c567867bee049dd20c16631a7107c1eabf1745d18eb8af9038b90fff",
+      "translations": {
+        "ko": "해가 져서 캄캄해졌을 때, 보라, 연기 나는 화덕과 타오르는 횃불이 이 쪼갠 조각들 사이로 지나갔다.",
+        "en": "When the sun had gone down and it was dark, behold, a smoking firepot and a flaming torch passed between these pieces.",
+        "es": "Cuando el sol se puso y hubo oscuridad, he aquí un horno humeante y una antorcha de fuego que pasó entre estas mitades."
+      },
+      "reason_ko": "וַיְהִי הַשֶּׁמֶשׁ בָּאָה(완료 \"졌다\", 12절 לָבוֹא와 대비)와 וַעֲלָטָה הָיָה(짙은 어둠), וְהִנֵּה, 주어 둘(תַנּוּר עָשָׁן, לַפִּיד אֵשׁ), 관계절 אֲשֶׁר עָבַר(단수 동사), בֵּין הַגְּזָרִים הָאֵלֶּה를 옮겼다.",
+      "strongest_objection_ko": "관계절 동사가 단수(עָבַר)라 횃불만 지나갔다고 볼 수도 있다. 칠십인역(Elpenor 판)은 \"φλὸξ ἐγένετο\"(불꽃이 생겼다)를 עֲלָטָה 자리에 쓴다.",
+      "current_opinion_ko": "화덕과 횃불을 한 현상으로 보아 단수 동사를 쓴 것으로 이해한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.18",
+      "hebrew_sha256": "91b9766c8a6d4fbfd7285185b3433573fe7d972def3e8fd98db60c795be15b29",
+      "translations": {
+        "ko": "그날 여호와께서 아브람과 언약을 맺으며 말씀하셨다. \"내가 이 땅을 네 자손에게 준다. 이집트 강에서부터 큰 강 곧 유프라테스 강까지이다.\"",
+        "en": "On that day YHWH made a covenant with Abram, saying, \"To your offspring I give this land, from the river of Egypt to the great river, the river Euphrates,",
+        "es": "Aquel día YHWH hizo un pacto con Abram, diciendo: «A tu descendencia doy esta tierra, desde el río de Egipto hasta el río grande, el río Éufrates:"
+      },
+      "reason_ko": "כָּרַת … בְּרִית(언약을 \"자르다\" = 맺다)와 אֶת־אַבְרָם, לֵאמֹר, 수행적 완료 נָתַתִּי(말하는 순간 주는 행위)를 세 언어 모두 현재형으로 옮겼다(14:22와 같은 원칙). 범위 מִנְּהַר מִצְרַיִם עַד־הַנָּהָר הַגָּדֹל נְהַר־פְּרָת를 원문 그대로 옮겼다.",
+      "strongest_objection_ko": "נָתַתִּי를 과거 \"주었다\" 또는 확정 미래 \"주리라\"로 옮기는 전통이 있다. 영토 약속 본문이므로 원문 범위 밖의 확대 해석을 조심해야 한다. 칠십인역(Elpenor 판)은 미래 \"δώσω\"이다.",
+      "current_opinion_ko": "수행적 현재를 본문에 두고 \"주었다\"를 각주 후보로 둔다. 원문 지명 외의 현대 지리·정치 해석은 덧붙이지 않는다.",
+      "reconsider_if_ko": "편집 방침이 수행적 완료를 과거로 옮기기로 하면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"주었다\"",
+          "en": "Or \"I have given\"",
+          "es": "O «he dado»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.15.19",
+      "hebrew_sha256": "f0848f191d16a18fab9b394f4d19b201fe82d8b1f357eaa9541f3a6b23544522",
+      "translations": {
+        "ko": "\"곧 겐 사람과 그니스 사람과 갓몬 사람과,\"",
+        "en": "the Kenites, the Kenizzites, the Kadmonites,",
+        "es": "los ceneos, los cenezeos, los cadmoneos,"
+      },
+      "reason_ko": "18절 \"이 땅\"과 동격인 민족 목록이 시작된다. 목적어 표지 אֶת가 붙은 단수 집합 민족명 셋을 ko \"…사람\", en/es 복수로 옮겼다. 인용이 여러 절에 걸친다. ko는 절 단위 기록이라 절마다 따옴표를 열고 닫고, en/es는 인용이 끝나는 절에서 닫는다. 조판 단계에서 통일한다.",
+      "strongest_objection_ko": "목록이 \"땅\"과 동격인지, 따로 붙은 목적어인지 구문이 분명하지 않다.",
+      "current_opinion_ko": "\"그 땅에 사는 민족들\"을 열거한 동격으로 본다. 목록만 옮기고 해석을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.20",
+      "hebrew_sha256": "81888940b385a3bf88152ee3573df5f26ff2e043aae9f707d4e3eeda6c2cdb12",
+      "translations": {
+        "ko": "\"헷 사람과 브리스 사람과 르바 사람과,\"",
+        "en": "the Hittites, the Perizzites, the Rephaim,",
+        "es": "los heteos, los ferezeos, los refaítas,"
+      },
+      "reason_ko": "민족명 셋을 옮겼다. הָרְפָאִים은 패킷에서 복수(Ngmpa)이고 나머지는 단수 집합이다. 인용이 여러 절에 걸친다. ko는 절 단위 기록이라 절마다 따옴표를 열고 닫고, en/es는 인용이 끝나는 절에서 닫는다. 조판 단계에서 통일한다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판) 목록은 이 절에서 차이가 없다(Χετταίους, Φερεζαίους, Ραφαείν).",
+      "current_opinion_ko": "마소라 본문을 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.15.21",
+      "hebrew_sha256": "898fd6a12bb3972077d2271aec0800cd226681d7f4c7c483a8e57a15954496c5",
+      "translations": {
+        "ko": "\"아모리 사람과 가나안 사람과 기르가스 사람과 여부스 사람이다.\"",
+        "en": "the Amorites, the Canaanites, the Girgashites, and the Jebusites.\"",
+        "es": "los amorreos, los cananeos, los gergeseos y los jebuseos»."
+      },
+      "reason_ko": "민족명 넷을 옮겼다. ko \"…이다\"는 한국어 문장을 끝맺는 최소 서술이며 목록의 구문 관계(19절 참조)는 정하지 않는다. 인용이 여러 절에 걸친다. ko는 절 단위 기록이라 절마다 따옴표를 열고 닫고, en/es는 인용이 끝나는 절에서 닫는다. 조판 단계에서 통일한다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)에는 \"τοὺς Εὐαίους\"(히위 사람)가 하나 더 있어 목록이 열하나가 된다.",
+      "current_opinion_ko": "마소라 본문의 열 민족을 따른다. 칠십인역의 추가는 다른 목록과의 조화로 보이며 기록만 한다.",
+      "reconsider_if_ko": "비평 장치에서 히위 사람 추가가 히브리 전승(예: 사마리아 오경)에 있다고 확인되면 각주 후보로 검토한다.",
+      "footnote_candidates": []
+    }
+  ],
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.15.1",
+        "question_ko": "칠십인역 \"ἐγὼ ὑπερασπίζω σου\"(동사)와 \"ὁ μισθός σου πολὺς ἔσται σφόδρα\". 구문 해석 차이."
+      },
+      {
+        "verses": "Gen.15.2-3",
+        "question_ko": "מֶשֶׁק(hapax) 대 칠십인역 \"υἱὸς Μασὲκ τῆς οἰκογενοῦς μου\"; הוֹלֵךְ 대 \"ἀπολύομαι\"."
+      },
+      {
+        "verses": "Gen.15.6",
+        "question_ko": "칠십인역은 주어 \"Αβραμ\"을 밝히고 둘째 동사를 수동(ἐλογίσθη)으로 옮김."
+      },
+      {
+        "verses": "Gen.15.7",
+        "question_ko": "칠십인역 \"ὁ Θεός\", \"ἐκ χώρας Χαλδαίων\"(우르 대신 땅)."
+      },
+      {
+        "verses": "Gen.15.10",
+        "question_ko": "OSHB 주 n=\"1\"이 הַצִפֹּר 뒤에 놓임(대상 낱말은 위치로 추정). 번역 영향 없음."
+      },
+      {
+        "verses": "Gen.15.11",
+        "question_ko": "וַיַּשֵּׁב(쫓았다) 대 칠십인역 \"συνεκάθησεν αὐτοῖς\"(함께 앉았다), \"ἐπὶ τὰ διχοτομήματα αὐτῶν\" 추가."
+      },
+      {
+        "verses": "Gen.15.13,15,17",
+        "question_ko": "칠십인역 13절 동사 셋, 15절 \"τραφεὶς\", 17절 \"φλὸξ ἐγένετο\"."
+      },
+      {
+        "verses": "Gen.15.21",
+        "question_ko": "칠십인역 \"τοὺς Εὐαίους\"(히위 사람) 추가."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-03T07:03:30.923513+00:00",
+        "excerpt": "Gen.15.10 note n=\"1\" after הַ/צִפֹּ֖ר: \"BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\"",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Genesis 15, part 1 (Elpenor / ellopos.net; edition not named on the page)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/15.asp",
+        "accessed_utc": "2026-12-03T07:09:14Z",
+        "excerpt": "15:1 \"ἐγὼ ὑπερασπίζω σου· ὁ μισθός σου πολὺς ἔσται σφόδρα\"; 15:2 \"ἐγὼ δὲ ἀπολύομαι ἄτεκνος· ὁ δὲ υἱὸς Μασὲκ τῆς οἰκογενοῦς μου, οὗτος Δαμασκὸς ᾿Ελιέζερ\"; 15:3 \"ὁ δὲ οἰκογενής μου\"; 15:6 \"ἐπίστευσεν ῞Αβραμ τῷ Θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην\"; 15:7 \"ἐγὼ ὁ Θεὸς ὁ ἐξαγαγών σε ἐκ χώρας Χαλδαίων\"; 15:9 \"δάμαλιν τριετίζουσαν\"; 15:10 \"ἔλαβε δὲ αὐτῷ πάντα ταῦτα καὶ διεῖλεν αὐτὰ μέσα καὶ ἔθηκεν αὐτὰ ἀντιπρόσωπα ἀλλήλοις, τὰ δὲ ὄρνεα οὐ διεῖλε\""
+      },
+      {
+        "name": "Septuagint Genesis 15, part 2 (Elpenor / ellopos.net)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/15.asp?pg=2",
+        "accessed_utc": "2026-12-03T07:09:14Z",
+        "excerpt": "15:11 \"κατέβη δὲ ὄρνεα ἐπὶ τὰ σώματα, ἐπὶ τὰ διχοτομήματα αὐτῶν, καὶ συνεκάθησεν αὐτοῖς ῞Αβραμ\"; 15:12 \"ἔκστασις … φόβος σκοτεινὸς μέγας\"; 15:13 \"δουλώσουσιν αὐτοὺς καὶ κακώσουσιν αὐτοὺς καὶ ταπεινώσουσιν αὐτοὺς\"; 15:15 \"τραφεὶς ἐν γήρᾳ καλῷ\"; 15:16 \"αἱ ἁμαρτίαι τῶν ᾿Αμορραίων\"; 15:17 \"φλὸξ ἐγένετο\"; 15:18 \"δώσω τὴν γῆν ταύτην\"; 15:20 \"Χετταίους … Φερεζαίους καὶ Ραφαεὶν\"; 15:21 \"καὶ τοὺς Εὐαίους\""
+      }
+    ],
+    "assessment_ko": "의미를 바꾸는 히브리 자음 본문 이형은 확인하지 못했다. 칠십인역(Elpenor 판)의 차이 가운데 11절(쫓았다/앉았다)은 같은 자음의 다른 읽기일 수 있다. 21절(히위 사람 추가)은 목록 조화일 수 있다. 둘 다 기록만 한다. 본문은 WLC를 따른다. 해석상 crux는 2절(מֶשֶׁק)과 6절(주어)이며, WORKER.md 6단계의 소유자 규칙(2026-11-27)에 따라 더 개연성 있는 해석을 본문에, 다른 해석을 각주 후보에 두었다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타를 이번 실행에서 열지 않았다. 그래서 21절 목록 차이의 히브리 전승 여부를 판단하지 못했다. Elpenor 칠십인역 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진은 보지 않았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "15:3 둘째 וְהִנֵּה 누락",
+        "15:14 en 현재형(미완료와 불일치)",
+        "15:2 en \"But\"",
+        "15:17 es \"aquellas\"(먼 지시)",
+        "15:13 \"동사 넷\" 오기",
+        "15:13 각주 ko 능동 대 en/es 수동",
+        "15:12 각주 병렬 \"과/and\" 대 반론 동격",
+        "15:6 ko 주어 명시 대 en/es 대명사(기록됨, 비교 대상)",
+        "15:10 칠십인역 인용 일부가 발췌에 없음"
+      ],
+      "fixed": [
+        "15:3 세 언어에 \"보십시오/behold/he aquí\"",
+        "15:14 \"will serve\"",
+        "15:2 \"Abram said\"",
+        "15:17 \"estas mitades\", \"pasó\"",
+        "15:13 서술 정정, 각주 통일",
+        "15:12 각주 동격으로 통일",
+        "15:10 발췌 확장"
+      ],
+      "not_fixed_ko": "15:6 ko 주어 명시는 한국어 존대 체계상 피할 수 없는 선택으로 사유에 기록하고 유지(GPT/Gemini 비교 시 확인 항목)."
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "15:12 각주 불일치, ko \"덮쳤다\"가 분사 진행 뜻을 놓침",
+        "15:13 각주 구조 불일치",
+        "15:16 es 각주 \"época\" 뜻 차이",
+        "15:17 지시사·시제, ko \"고기\" 보충",
+        "15:21 ko \"…의 땅이다\"가 구문 불확실성을 덮음",
+        "15:2 en \"But\", es 각주 음역",
+        "baseline \"WLC 4.20\" 근거 미확인",
+        "15:10 variant_questions 표현"
+      ],
+      "fixed": [
+        "15:12 \"덮쳐 왔다\", 각주 동격",
+        "15:13 각주",
+        "15:16 \"cuarta vida\"",
+        "15:17 ko \"이 쪼갠 조각들\", es 정정",
+        "15:21 ko \"…사람이다\"",
+        "15:2 정정",
+        "15:10 표현 정정"
+      ],
+      "not_fixed_ko": "WLC 4.20 표기는 automation/church-worker/WORKER.md 6단계에 있는 기준 표기이므로 유지(검토자는 그 파일을 읽지 않음)."
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
