@@ -1,5 +1,7 @@
 # Original Bible cloud work
 
+> 2026-12-03 owner authorization (church PC worker): a local Claude desktop scheduled task on the owner's church PC, running on branch `church-worker` and following `automation/church-worker/WORKER.md`, is authorized and uses that account's included plan quota. The cloud-credit-only restriction below concerns an expired promotion and does not apply to that worker. Everything else below (no main pushes, unadopted records only, no invented evidence) still applies.
+
 2026-10-30 billing correction: Projects and Routines are excluded from the promotional cloud-session bonus. They consume subscription allowance. Never start or resume this work through a Routine/Project, local CLI or Remote Control to spend that bonus, even if the work policy is enabled. The controller alone may enable the policy after verifying the authorized standalone route and a current owner/UI balance confirmation. Do not enable it yourself. Only a standalone cloud session outside Projects/Routines launched by the official claude --cloud command or ordinary Code cloud UI is authorized. Use the --standalone-cloud caller marker; the marker is not billing proof. Official terms: https://support.claude.com/en/articles/17152539-cloud-sessions-bonus-credit-promotion
 
 Founder and original creator: Hansam Yang. Ancient WLC text is public domain; OSHB morphology is CC BY 4.0. Preserve those scopes.
