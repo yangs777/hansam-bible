@@ -1,0 +1,568 @@
+{
+  "unit_id": "gen.14.1-24",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-03T07:03:12Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.14.1-24.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트 하나(Elpenor, 14장 세 쪽)만 실제로 열었다. 13장을 가리키는 상호 참조는 같은 실행에서 만든 이전 단위 gen.13.1-18의 패킷·도시에를 근거로 한다. 지명·인명은 한국어 전통 음역을 따랐다. 이 도시에는 채택본이 아니며 게시물도 아니다.",
+  "verses": [
+    {
+      "id": "Gen.14.1",
+      "hebrew_sha256": "a52f66e68aa140f8590bdbefb06cbbaea1b40e8beb8cd9f62cb9b116a9f00095",
+      "translations": {
+        "ko": "시날 왕 아므라벨과 엘라살 왕 아리옥과 엘람 왕 그돌라오멜과 고임 왕 디달의 때에,",
+        "en": "In the days of Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of Goiim,",
+        "es": "En los días de Amrafel rey de Sinar, Arioc rey de Elasar, Quedorlaomer rey de Elam y Tidal rey de Goyim,"
+      },
+      "reason_ko": "וַיְהִי בִּימֵי는 다음 절의 주절(עָשׂוּ מִלְחָמָה)로 이어지는 시간 도입구이므로 세 언어 모두 쉼표로 끝내 2절과 한 문장이 되게 했다. 왕 넷과 나라 넷을 원문 순서대로 모두 옮겼다. גּוֹיִם은 패킷에서 고유명사(Np)로 표시되어 지명 \"고임\"으로 옮겼다.",
+      "strongest_objection_ko": "גּוֹיִם을 보통명사 \"여러 민족\"으로 옮기는 전통이 있다. 칠십인역(Elpenor 판)도 \"βασιλεὺς ἐθνῶν\"(민족들의 왕)이다. 또 칠십인역은 \"ἐν τῇ βασιλείᾳ\"(…의 치세에)로 시작한다.",
+      "current_opinion_ko": "다른 왕들이 모두 지명과 짝을 이루므로 지명으로 본다. \"민족들\"은 각주 후보로 둔다.",
+      "reconsider_if_ko": "고대 근동 자료에서 이 칭호가 보통명사로 쓰였다는 근거가 확인되면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"여러 민족의 왕\"",
+          "en": "Or \"king of nations\"",
+          "es": "O «rey de naciones»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.2",
+      "hebrew_sha256": "db1e54cb85f7e17d92f25c623f655999f0e99e70cf6de6adb37fa132437eb393",
+      "translations": {
+        "ko": "그들이 소돔 왕 베라와 고모라 왕 비르사와 아드마 왕 시납과 스보임 왕 세메벨과 벨라 곧 소알 왕과 전쟁을 벌였다.",
+        "en": "they made war with Bera king of Sodom, Birsha king of Gomorrah, Shinab king of Admah, Shemeber king of Zeboiim, and the king of Bela (that is, Zoar).",
+        "es": "hicieron guerra contra Bera rey de Sodoma, Birsa rey de Gomorra, Sinab rey de Adma, Semeber rey de Zeboim y el rey de Bela (que es Zoar)."
+      },
+      "reason_ko": "עָשׂוּ מִלְחָמָה(칼 완료 3공복)를 \"전쟁을 벌였다\"로 옮겼다. 주어는 1절의 네 왕이다. 상대 왕 다섯(넷은 이름 있음, 벨라 왕은 이름 없음)과 설명구 הִיא־צֹעַר를 모두 옮겼다. ko \"그들이\"는 동사의 인칭을 드러낸 것이다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)의 왕 이름은 상당히 다르다(Βαλλά, Βαρσά, Σενναάρ, Συμοβόρ, \"βασιλέως Βαλάκ\"; 발췌 참조). 이것이 다른 히브리 독법을 반영하는지는 확인하지 못했다.",
+      "current_opinion_ko": "마소라 본문의 이름을 따른다. 칠십인역의 차이는 기록만 한다.",
+      "reconsider_if_ko": "비평 장치에서 이름의 히브리 이형이 확인되면 각주 후보로 검토한다.",
+      "hard_points_ko": "complex_markup: 스보임은 Ketiv צביים / Qere צְבוֹיִים(raw XML <w type=\"x-ketiv\">와 <rdg type=\"x-qere\">)이다. 같은 단어에 OSHB 주 n=\"k\"(\"We read one or more consonants in L differently from BHS.\")도 붙어 있다. 곧 OSHB는 L의 자음을 BHS와 다르게 읽는다고 밝힌다. 어느 자음인지는 주석에 나오지 않는다. 지명은 어느 독법이든 같으므로 번역은 같고, 이 사실을 평탄화하지 않고 기록한다. שִׁנְאָב 뒤의 paseq(׀)는 번역에 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.3",
+      "hebrew_sha256": "015d44350a831bb5fc93aecd61b47fec81441b0a1a2ceff263af127fe5110e17",
+      "translations": {
+        "ko": "이들은 모두 싯딤 골짜기로 모여 연합하였다. 그곳은 지금의 염해이다.",
+        "en": "All these joined forces in the Valley of Siddim (that is, the Salt Sea).",
+        "es": "Todos estos se reunieron en el valle de Sidim (que es el mar Salado)."
+      },
+      "reason_ko": "כָּל־אֵלֶּה חָבְרוּ(칼 완료 \"연합하다\")와 אֶל־עֵמֶק הַשִּׂדִּים, 설명구 הוּא יָם הַמֶּלַח를 모두 옮겼다. ko는 설명구를 별도 문장으로 풀었다.",
+      "strongest_objection_ko": "ko \"지금의\"는 원문에 없는 보충이다. \"이들 모두\"가 다섯 왕만인지 아홉 왕 모두인지 정해지지 않았다.",
+      "current_opinion_ko": "설명구가 화자 시점의 지명 설명임을 드러내는 최소 보충으로 보았다. 그래도 원문에 없으므로 검토에서 뺄 수 있다. \"모두\"의 범위는 원문처럼 열어 둔다.",
+      "reconsider_if_ko": "검토에서 보충어를 빼기로 하면 \"그곳은 염해이다\"로 바꾼다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.4",
+      "hebrew_sha256": "5aa3c62db13adbc9669072d25bf02cc9494af7cc6047063007f70f45189fc3db",
+      "translations": {
+        "ko": "그들은 열두 해 동안 그돌라오멜을 섬기다가, 열세째 해에 반역하였다.",
+        "en": "Twelve years they had served Chedorlaomer, and in the thirteenth year they rebelled.",
+        "es": "Doce años habían servido a Quedorlaomer, y en el año decimotercero se rebelaron."
+      },
+      "reason_ko": "기간(שְׁתֵּים עֶשְׂרֵה שָׁנָה)과 시점(וּשְׁלֹשׁ־עֶשְׂרֵה שָׁנָה)을 구분했다. 뒤의 것은 기수이지만 문맥상 \"열세째 해에\"로 옮겼다. עָבְדוּ와 מָרָדוּ(칼 완료 3공복)를 살렸다.",
+      "strongest_objection_ko": "שְׁלֹשׁ־עֶשְׂרֵה שָׁנָה를 \"열세 해 동안 반역하였다\"로 읽을 수도 있다. 칠십인역(Elpenor 판)은 \"τῷ δὲ τρισκαιδεκάτῳ ἔτει\"(열세째 해에)이다.",
+      "current_opinion_ko": "5절 \"열넷째 해에\"와 이어지는 흐름상 시점으로 읽는다. 칠십인역도 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"열세 해 동안 반역하였다\"",
+          "en": "Or \"for thirteen years they rebelled\"",
+          "es": "O «durante trece años se rebelaron»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.5",
+      "hebrew_sha256": "c39da5fccd886c6d003e695ed73eb99ddebcee6ef7d991fda92be1a2f8d6bcae",
+      "translations": {
+        "ko": "열넷째 해에 그돌라오멜과 그와 함께한 왕들이 와서, 아스드롯 가르나임에서 르바 사람들을, 함에서 수스 사람들을, 사웨 기랴다임에서 엠 사람들을 쳤다.",
+        "en": "In the fourteenth year Chedorlaomer and the kings who were with him came and struck the Rephaim in Ashteroth-karnaim, the Zuzim in Ham, and the Emim in Shaveh-kiriathaim,",
+        "es": "En el año decimocuarto vinieron Quedorlaomer y los reyes que estaban con él, e hirieron a los refaítas en Astarot Karnaim, a los zuzitas en Ham y a los emitas en Save Quiriataim,"
+      },
+      "reason_ko": "בָּא(단수)는 그돌라오멜에 맞추고 וַיַּכּוּ(히필 복수)는 연합군 전체로 옮겼다. 민족 셋과 지명 셋을 짝지어 모두 옮겼다. בְּהָם은 패킷에서 전치사 + 고유명사(HR/Np)이므로 \"함에서\"로 옮겼다. en/es는 6절로 이어지는 목적어 나열을 쉼표로 이었다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 이 자리를 \"ἔθνη ἰσχυρὰ ἅμα αὐτοῖς\"(그들과 함께 강한 민족들)로 옮긴다. 같은 자음 בהם을 \"그들과 함께\"(בָּהֶם)로 읽은 것으로 보인다. 또 르바 사람들을 \"γίγαντας\"(거인들)로 옮긴다.",
+      "current_opinion_ko": "마소라 모음 표기의 지명 \"함\"을 본문에 두고 다른 읽기를 각주 후보로 둔다. 원문은 고유명사 רְפָאִים이므로 \"거인\"으로 해석하지 않는다.",
+      "reconsider_if_ko": "비평 장치에서 בָּהֶם 읽기가 더 이른 전승이라는 근거가 있으면 재검토.",
+      "footnote_candidates": [
+        {
+          "ko": "같은 자음을 \"그들과 함께\"로 읽을 수도 있다(칠십인역)",
+          "en": "The same consonants can be read \"with them\" (so the Septuagint)",
+          "es": "Las mismas consonantes pueden leerse «con ellos» (así la Septuaginta)"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.6",
+      "hebrew_sha256": "1a1540838d4a5bac43fd66a6e3881b0a3954942780a63886f2f3ad4307a3f43a",
+      "translations": {
+        "ko": "또 그들의 산지 세일에서 호리 사람들을 쳤다. 그 범위는 광야 가에 있는 엘바란까지였다.",
+        "en": "and the Horites in their hill country of Seir, as far as El-paran, which is by the wilderness.",
+        "es": "y a los horeos en su monte Seír, hasta El Parán, que está junto al desierto."
+      },
+      "reason_ko": "5절 וַיַּכּוּ의 목적어 나열(וְאֶת־הַחֹרִי)이 이어진다. בְּהַרְרָם שֵׂעִיר(3남복 접미어 \"그들의 산지 세일\")와 עַד אֵיל פָּארָן, 관계절 אֲשֶׁר עַל־הַמִּדְבָּר를 옮겼다. ko는 독립 문장이라 동사 \"쳤다\"를 다시 쓰고 범위를 \"…까지였다\"로 풀었다. en/es는 5절 동사에 이어 목적어로 두었다.",
+      "strongest_objection_ko": "ko에서 5절 동사를 반복한 것은 문장 분리 때문이다. אֵיל פָּארָן은 \"바란의 테레빈나무/상수리나무\"로 볼 수 있고, 칠십인역(Elpenor 판)도 \"τῆς τερεβίνθου τῆς Φαράν\"이다.",
+      "current_opinion_ko": "패킷이 אֵיל을 고유명사(Np) 일부로 표시하므로 지명 \"엘바란\"을 본문에 두고 나무 뜻은 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 지명 속 보통명사를 옮기기로 하면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"바란의 상수리나무(테레빈나무)\"",
+          "en": "Or \"the terebinth of Paran\"",
+          "es": "O «el terebinto de Parán»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.7",
+      "hebrew_sha256": "4ab66cfaa136a9baa2e9e09af9b1ead9b0d83566c52f6077b4b34c08c00f21a7",
+      "translations": {
+        "ko": "그들은 돌아서서 엔미스밧 곧 가데스에 이르러, 아말렉 사람들의 온 땅을 치고, 하사손다말에 사는 아모리 사람들도 쳤다.",
+        "en": "Then they turned back and came to En-mishpat (that is, Kadesh), and struck all the country of the Amalekites, and also the Amorites who were living in Hazazon-tamar.",
+        "es": "Luego volvieron y llegaron a En Mispat (que es Cades), e hirieron todo el territorio de los amalecitas, y también a los amorreos que habitaban en Hazezon Tamar."
+      },
+      "reason_ko": "와우연속 동사 셋(돌아서다, 이르다, 치다)과 설명구 הִוא קָדֵשׁ, 목적어 둘(שְׂדֵה הָעֲמָלֵקִי, הָאֱמֹרִי), 분사 관계 הַיֹּשֵׁב을 모두 옮겼다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 \"πάντας τοὺς ἄρχοντας ᾿Αμαλήκ\"(아말렉의 모든 우두머리)로, שְׂדֵה(들, 땅)를 שָׂרֵי(우두머리들)처럼 읽은 것으로 보인다.",
+      "current_opinion_ko": "마소라 본문 \"땅\"을 따른다. 칠십인역 차이는 기록만 한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.8",
+      "hebrew_sha256": "d5d61957107f6fda6edb2145e3512b61aea891ab8c9697d32c8d4a97c36ddea5",
+      "translations": {
+        "ko": "그러자 소돔 왕과 고모라 왕과 아드마 왕과 스보임 왕과 벨라 곧 소알 왕이 나와서, 싯딤 골짜기에서 그들과 맞서 전열을 갖추었다.",
+        "en": "Then the king of Sodom, the king of Gomorrah, the king of Admah, the king of Zeboiim, and the king of Bela (that is, Zoar) went out, and they drew up their battle lines against them in the Valley of Siddim,",
+        "es": "Entonces salieron el rey de Sodoma, el rey de Gomorra, el rey de Adma, el rey de Zeboim y el rey de Bela (que es Zoar), y ordenaron la batalla contra ellos en el valle de Sidim,"
+      },
+      "reason_ko": "וַיֵּצֵא(단수, 첫 주어에 일치)와 주어 다섯, וַיַּעַרְכוּ אִתָּם מִלְחָמָה(전열을 갖추다)를 옮겼다. en/es는 9절의 상대 목록으로 이어지게 쉼표로 끝냈다.",
+      "strongest_objection_ko": "ko \"그러자\"는 원문 וַ보다 인과가 강하다.",
+      "current_opinion_ko": "서사 연결상 허용되는 범위로 본다.",
+      "reconsider_if_ko": "문체 검토에서 접속사 보충을 금하면 뺀다.",
+      "hard_points_ko": "complex_markup: 스보임 Ketiv צביים / Qere צְבוֹיִם. 2절의 Qere(צְבוֹיִים)와 모음·철자가 조금 다르다(raw XML). 번역은 같은 지명이다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.9",
+      "hebrew_sha256": "351c2ff58a5b67ac5a9a9ec904228c1b7a0edc393e5a8b2d77b5a30d3a952913",
+      "translations": {
+        "ko": "곧 엘람 왕 그돌라오멜과 고임 왕 디달과 시날 왕 아므라벨과 엘라살 왕 아리옥, 네 왕이 다섯 왕과 맞섰다.",
+        "en": "against Chedorlaomer king of Elam, Tidal king of Goiim, Amraphel king of Shinar, and Arioch king of Ellasar: four kings against the five.",
+        "es": "contra Quedorlaomer rey de Elam, Tidal rey de Goyim, Amrafel rey de Sinar y Arioc rey de Elasar: cuatro reyes contra los cinco."
+      },
+      "reason_ko": "8절 אִתָּם(\"그들과\")을 구체화하는 אֵת 구다. 1절과 다른 순서(그돌라오멜이 먼저)를 그대로 살렸다. אַרְבָּעָה מְלָכִים אֶת־הַחֲמִשָּׁה를 옮겼다.",
+      "strongest_objection_ko": "ko는 8절과 문장을 나누어 \"곧\"으로 이었다. 원문에 \"맞섰다\"라는 동사는 따로 없다.",
+      "current_opinion_ko": "8절과 이어진 문장의 동격 설명이라 한국어로 \"곧\"을 쓰고, 생략된 서술을 \"맞섰다\"로 보충했다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.10",
+      "hebrew_sha256": "6264fbefceca01442595329b55991a0c295245551f415743c6e719608f36b5a4",
+      "translations": {
+        "ko": "싯딤 골짜기에는 역청 구덩이가 많았다. 소돔 왕과 고모라 왕이 달아나다가 거기에 빠졌고, 남은 자들은 산으로 달아났다.",
+        "en": "Now the Valley of Siddim was full of bitumen pits; and as the kings of Sodom and Gomorrah fled, they fell into them, and the rest fled to the hill country.",
+        "es": "El valle de Sidim estaba lleno de pozos de betún; y al huir los reyes de Sodoma y Gomorra, cayeron allí, y los que quedaron huyeron al monte."
+      },
+      "reason_ko": "בֶּאֱרֹת בֶּאֱרֹת חֵמָר(반복으로 \"구덩이 투성이\")를 \"많았다/full of\"로 옮겼다. מֶלֶךְ־סְדֹם וַעֲמֹרָה는 단수 \"왕\"이 두 지명에 걸리지만 동사가 복수(וַיָּנֻסוּ)이므로 두 왕으로 옮겼다. וַיִּפְּלוּ־שָׁמָּה(방향 접미어 \"그리로 떨어지다\"), הַנִּשְׁאָרִים(니팔 분사), הֶרָה(방향 접미어)를 옮겼다.",
+      "strongest_objection_ko": "וַיִּפְּלוּ־שָׁמָּה를 \"거기에 숨었다/거기서 쓰러졌다\"로 보는 해석이 있다(소돔 왕이 17절에 다시 나오므로 죽지 않았다).",
+      "current_opinion_ko": "\"빠졌다\"는 죽음을 단정하지 않으므로 17절과 충돌하지 않는다. 다른 해석은 각주 후보로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup: OSHB 주 n=\"1\": \"BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\" 형태의 타당성이 의심스러운 자리에서 BHS가 L을 충실히 따랐고 OSHB도 그 형태를 유지한다는 뜻이다. raw XML에서 이 주는 הַ/שִׂדִּ֗ים 바로 뒤에 있다. 이 낱말은 관사 뒤 שׂ에 다게쉬가 없어서, 주석은 이 형태와 관련된 것으로 보인다. 번역에는 영향이 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"거기에 몸을 숨겼다\"",
+          "en": "Or \"they hid there\"",
+          "es": "O «se escondieron allí»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.11",
+      "hebrew_sha256": "8e81abc6a85cc85faff80d0c2ecc7df09cdb8db12827cb319426d003a6d639ab",
+      "translations": {
+        "ko": "그들은 소돔과 고모라의 모든 재물과 모든 양식을 빼앗아 갔다.",
+        "en": "They took all the goods of Sodom and Gomorrah and all their provisions, and went their way.",
+        "es": "Tomaron todos los bienes de Sodoma y Gomorra y todas sus provisiones, y se fueron."
+      },
+      "reason_ko": "וַיִּקְחוּ … וַיֵּלֵכוּ(가져가다, 가다)와 목적어 둘(רְכֻשׁ, אָכְלָם)을 옮겼다. 주어는 문맥상 네 왕의 군대다.",
+      "strongest_objection_ko": "주어(3남복)가 원문에 명시되지 않아 바로 앞 절의 다섯 왕과 혼동될 수 있다. ko \"빼앗아 갔다\"는 두 동사를 하나로 합쳤다.",
+      "current_opinion_ko": "원문대로 대명사 주어를 두었다(자체 검토 후 en \"The enemy\" 보충을 뺌). ko 합침은 뜻을 잃지 않는다.",
+      "reconsider_if_ko": "편집 방침이 불명확한 주어를 명시하기로 하면 \"그 왕들의 군대\"로 보충한다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.12",
+      "hebrew_sha256": "e5cd1ccbf83b635dfe2749f3eeda7739d27f4af2ebb70faa5041a48740890fe9",
+      "translations": {
+        "ko": "그들은 아브람의 조카 롯과 그의 재물도 빼앗아 갔다. 롯은 소돔에 살고 있었다.",
+        "en": "They also took Lot, Abram's nephew, and his goods, and went their way; and he was living in Sodom.",
+        "es": "Tomaron también a Lot, sobrino de Abram, y sus bienes, y se fueron; y él habitaba en Sodoma."
+      },
+      "reason_ko": "אֶת־לוֹט וְאֶת־רְכֻשׁוֹ 뒤에 오는 동격 בֶּן־אֲחִי אַבְרָם(\"아브람의 형제의 아들\")은 롯을 가리킨다. 이것을 \"조카\"로 옮겼다. 상황절 וְהוּא יֹשֵׁב בִּסְדֹם을 옮겼다.",
+      "strongest_objection_ko": "상황절을 이유(\"for\")로 옮겨 롯이 붙잡힌 까닭을 밝혀야 한다는 의견이 있다.",
+      "current_opinion_ko": "원문 וְ를 그대로 \"and/y\"로 두고, ko는 상황절을 독립 문장으로 옮겼다(자체 검토 후 en/es의 이유 접속사를 뺌).",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.13",
+      "hebrew_sha256": "4267519c8abc05dcfe2cd5de6ebac597e833e2ec4a7148813b3a2616a51a7b48",
+      "translations": {
+        "ko": "도망쳐 나온 한 사람이 와서 히브리 사람 아브람에게 알렸다. 그때 아브람은 아모리 사람 마므레의 상수리나무들 곁에 살고 있었다. 마므레는 에스골과 아넬의 형제였고, 이들은 아브람과 동맹을 맺은 사람들이었다.",
+        "en": "Then a fugitive came and told Abram the Hebrew, who was living by the oaks of Mamre the Amorite, brother of Eshcol and of Aner; these were allies of Abram.",
+        "es": "Entonces llegó un fugitivo y avisó a Abram el hebreo, que habitaba junto a los robles de Mamré el amorreo, hermano de Escol y de Aner; estos eran aliados de Abram."
+      },
+      "reason_ko": "הַפָּלִיט(관사 있는 집합/총칭 \"도망자\")를 \"도망쳐 나온 한 사람\"으로 옮겼다. הָעִבְרִי(\"히브리 사람\"), 분사 שֹׁכֵן, בְּאֵלֹנֵי(복수), 동격 אֲחִי … וַאֲחִי, בַּעֲלֵי בְרִית(언약의 주인들 = 동맹자)를 모두 옮겼다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 הָעִבְרִי를 \"τῷ περάτῃ\"(건너온 자)로 옮기고, 아넬을 \"Αὐνάν\"으로 쓴다. 또 \"상수리나무\"를 단수(τῇ δρυΐ)로 쓴다.",
+      "current_opinion_ko": "마소라 본문의 민족 호칭 \"히브리 사람\"과 복수를 따른다. \"건너온 자\"는 어원 해석으로 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 אֵלוֹן을 \"테레빈나무\"로 통일하기로 하면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"히브리 사람\": 칠십인역은 \"건너온 사람\"",
+          "en": "\"the Hebrew\": the Septuagint has \"the one who crossed over\"",
+          "es": "«el hebreo»: la Septuaginta dice «el que cruzó»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.14",
+      "hebrew_sha256": "aceddf005b16d1068646efa22f1588d4d99f379b6a22be1cc20bde5e96359f50",
+      "translations": {
+        "ko": "아브람은 자기 친족이 사로잡혔다는 말을 듣고, 자기 집에서 태어나 훈련받은 사람 삼백열여덟 명을 이끌고 단까지 뒤쫓아 갔다.",
+        "en": "When Abram heard that his kinsman had been taken captive, he led out his trained men, born in his house, three hundred and eighteen, and pursued as far as Dan.",
+        "es": "Cuando Abram oyó que su pariente había sido llevado cautivo, sacó a sus hombres adiestrados, nacidos en su casa, trescientos dieciocho, y los persiguió hasta Dan."
+      },
+      "reason_ko": "נִשְׁבָּה(니팔 완료 \"사로잡히다\")와 אָחִיו(롯, 13:8처럼 친족)를 옮겼다. וַיָּרֶק(히필 ריק, 직역 \"비우다/쏟아내다\")는 \"이끌고 나가다\"로 옮겼다. חֲנִיכָיו(\"훈련받은 자들\", 이 구절에만 나옴)와 동격 יְלִידֵי בֵיתוֹ, 숫자 318, 추격 וַיִּרְדֹּף עַד־דָּן을 옮겼다.",
+      "strongest_objection_ko": "וַיָּרֶק의 뜻이 확실하지 않다. 칠십인역(Elpenor 판)은 \"ἠρίθμησε\"(세었다)로, 다른 동사(פקד 등)를 읽었거나 의역한 것으로 보인다. אָחִיו를 직역 \"형제\"로 두자는 의견도 있다. es \"los persiguió\"의 \"los\"는 원문에 없는 목적어다.",
+      "current_opinion_ko": "\"이끌고\"는 히필 ריק의 문맥적 뜻으로 무난하다. \"세었다\"는 각주 후보로 둔다. es 목적어는 스페인어 문법상 자연스러운 보충이다.",
+      "reconsider_if_ko": "어휘 연구에서 וַיָּרֶק을 \"무장시키다\"로 읽는 근거가 우세하면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"이끌고\": 히브리어는 \"비우다, 쏟아내다\"(동원하다). 칠십인역은 \"세었다\"",
+          "en": "\"led out\": Hebrew literally \"emptied out\" (i.e., mobilized); the Septuagint has \"counted\"",
+          "es": "«sacó»: hebreo lit. «vació» (movilizó); la Septuaginta dice «contó»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.15",
+      "hebrew_sha256": "f093fa381e029d8c293a95abc7ca443562c8efaf860dddb94395b6f1bb7a656d",
+      "translations": {
+        "ko": "그는 밤에 자기 종들과 함께 무리를 나누어 그들을 쳤고, 다메섹 북쪽에 있는 호바까지 뒤쫓아 갔다.",
+        "en": "He divided his forces against them by night, he and his servants, and struck them and pursued them as far as Hobah, which is north of Damascus.",
+        "es": "Dividió sus fuerzas contra ellos de noche, él y sus siervos, y los hirió y los persiguió hasta Hoba, que está al norte de Damasco."
+      },
+      "reason_ko": "וַיֵּחָלֵק עֲלֵיהֶם לַיְלָה(니팔 \"나뉘다\", 곧 무리를 나누어 덮치다)와 주어 동격 הוּא וַעֲבָדָיו, 히필 וַיַּכֵּם, וַיִּרְדְּפֵם을 옮겼다. מִשְּׂמֹאל לְדַמָּשֶׂק(직역 \"다메섹의 왼쪽\")는 동쪽을 향해 방위를 잡는 관습에 따라 \"북쪽\"으로 옮겼다.",
+      "strongest_objection_ko": "\"왼쪽\"을 방위로 바꾸는 것은 해석이다. 칠십인역(Elpenor 판)은 \"ἐν ἀριστερᾷ Δαμασκοῦ\"(다메섹 왼쪽)로 직역한다.",
+      "current_opinion_ko": "방위 해석은 널리 인정된다. 직역은 각주 후보로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "직역 \"다메섹의 왼쪽\"",
+          "en": "Literally \"on the left of Damascus\"",
+          "es": "Lit. «a la izquierda de Damasco»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.16",
+      "hebrew_sha256": "a8f6fd37d2c97cb63afc2b18201aaf64e30f0711a52f81399abbfb681e623ae2",
+      "translations": {
+        "ko": "그는 모든 재물을 되찾아 왔고, 자기 친족 롯과 그의 재물과 여자들과 백성도 되찾아 왔다.",
+        "en": "He brought back all the goods, and also brought back his kinsman Lot with his goods, and the women too, and the people.",
+        "es": "Recuperó todos los bienes, y también recuperó a su pariente Lot y sus bienes, y también a las mujeres y al pueblo."
+      },
+      "reason_ko": "히필 וַיָּשֶׁב과 הֵשִׁיב 두 번, וְגַם 두 번, 목적어(모든 재물, 롯, 그의 재물, 여자들, 백성)를 모두 옮겼다.",
+      "strongest_objection_ko": "אָחִיו를 \"친족\" 대신 \"형제/조카\"로 옮기자는 의견이 있다.",
+      "current_opinion_ko": "14절과 같게 \"친족\"으로 둔다.",
+      "reconsider_if_ko": "편집 방침이 אָח를 \"형제\"로 통일하기로 하면 바꾼다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.17",
+      "hebrew_sha256": "dacb7470dabd6dc23859de8a7636801b116c0cf35e4fb042452d0f71a008786d",
+      "translations": {
+        "ko": "아브람이 그돌라오멜과 그와 함께한 왕들을 치고 돌아오자, 소돔 왕이 그를 맞으러 사웨 골짜기 곧 왕의 골짜기로 나왔다.",
+        "en": "After he returned from defeating Chedorlaomer and the kings who were with him, the king of Sodom went out to meet him at the Valley of Shaveh (that is, the King's Valley).",
+        "es": "Después que volvió de derrotar a Quedorlaomer y a los reyes que estaban con él, el rey de Sodoma salió a su encuentro al valle de Save (que es el valle del Rey)."
+      },
+      "reason_ko": "וַיֵּצֵא … לִקְרָאתוֹ(맞으러 나오다), אַחֲרֵי שׁוּבוֹ מֵהַכּוֹת(치고 돌아온 뒤), 목적어 둘, אֶל־עֵמֶק שָׁוֵה와 설명구 הוּא עֵמֶק הַמֶּלֶךְ를 옮겼다. ko는 원문의 \"그\"를 \"아브람\"으로 밝혔다.",
+      "strongest_objection_ko": "ko \"아브람이\"는 원문에 없는 이름 보충이다(원문은 3남단 접미어). en/es는 \"he\"이다. 칠십인역(Elpenor 판)은 \"τοῦ Σαβύ … τὸ πεδίον τῶν βασιλέων\"(왕들의 들)로 복수이다.",
+      "current_opinion_ko": "한국어 문장에서 주어를 밝히지 않으면 소돔 왕과 혼동될 수 있어 보충했다. 칠십인역 복수는 기록만 한다.",
+      "reconsider_if_ko": "검토에서 이름 보충을 금하면 \"그가\"로 바꾼다.",
+      "hard_points_ko": "complex_markup: OSHB 주 n=\"n\"(\"Marks an anomalous form.\")과 n=\"p\"(\"We read punctuation in L differently from BHS.\")가 있다. raw XML에서 두 주는 모두 כְּדָרלָעֹ֔מֶר 바로 뒤(וְאֶת 앞)에 있다. 이 낱말은 1·4·5·9절의 כְּדָרְלָעֹמֶר와 달리 ר 아래 모음 기호가 없다. 형태·문장 부호 차이 모두 번역에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.18",
+      "hebrew_sha256": "6464bfcf1bd7135bf93f22377005352b35de4d916e86b4e2c192d95d1ddc45f6",
+      "translations": {
+        "ko": "그때 살렘 왕 멜기세덱이 빵과 포도주를 가지고 나왔다. 그는 지극히 높으신 하나님의 제사장이었다.",
+        "en": "And Melchizedek king of Salem brought out bread and wine; he was priest of God Most High.",
+        "es": "Y Melquisedec, rey de Salem, sacó pan y vino; él era sacerdote del Dios Altísimo."
+      },
+      "reason_ko": "주어를 앞세운 וּמַלְכִּי־צֶדֶק(장면 도입)와 הוֹצִיא(히필 완료 \"가지고 나오다\"), 상황절 וְהוּא כֹהֵן לְאֵל עֶלְיוֹן을 옮겼다. אֵל עֶלְיוֹן은 신명 יהוה가 아니므로 \"지극히 높으신 하나님/God Most High/Dios Altísimo\"로 옮겼다.",
+      "strongest_objection_ko": "אֵל עֶלְיוֹן을 고유 신명 \"엘 엘욘\"으로 음역해야 한다는 의견이 있다. ko \"그때\"는 원문 וּ의 보충이다.",
+      "current_opinion_ko": "22절에서 아브람이 이 칭호를 יהוה와 동격으로 쓰므로 칭호로 옮긴다. 음역은 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 אֵל 칭호를 음역하기로 하면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"엘 엘욘\"",
+          "en": "Hebrew El Elyon",
+          "es": "Hebreo El Elyón"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.19",
+      "hebrew_sha256": "9d5237c23fb29e776beb353ff2477285d8e37a967fa3a572b2802a81afb4c83c",
+      "translations": {
+        "ko": "그는 아브람에게 복을 빌며 말했다. \"아브람이 하늘과 땅을 지으신 분, 지극히 높으신 하나님께 복을 받기를 바랍니다.\"",
+        "en": "He blessed him and said, \"Blessed be Abram by God Most High, Creator of heaven and earth;",
+        "es": "Lo bendijo y dijo: «Bendito sea Abram del Dios Altísimo, creador del cielo y de la tierra;"
+      },
+      "reason_ko": "וַיְבָרְכֵהוּ(피엘 + 3남단 접미어)와 수동 분사 בָּרוּךְ אַבְרָם לְאֵל עֶלְיוֹן(\"아브람이 지극히 높으신 하나님께 복 받기를\")을 옮겼다. קֹנֵה(칼 분사 연계형)는 \"지으신 분/Creator\"로 옮겼다. ko도 수동 구조(아브람이 … 복을 받기를)를 유지했다.",
+      "strongest_objection_ko": "קֹנֵה는 \"소유하신 분\"으로 옮길 수도 있다. 이 인용은 20절 전반까지 이어진다.",
+      "current_opinion_ko": "\"지으신\"은 창조 문맥(하늘과 땅)에 잘 맞는다. \"소유하신\"은 각주 후보로 둔다. 인용이 여러 절에 걸친다. ko는 절 단위 기록이라 절마다 따옴표를 닫고, en/es는 인용이 끝나는 절에서 닫는다. 조판 단계에서 통일한다.",
+      "reconsider_if_ko": "어휘 연구에서 קנה의 \"소유\" 뜻이 이 구절에서 우세하다고 보면 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"하늘과 땅의 주인\"",
+          "en": "Or \"Possessor of heaven and earth\"",
+          "es": "O «dueño del cielo y de la tierra»"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.20",
+      "hebrew_sha256": "98b7970d26df005d678b453feea4c9e7c18054d2492392478b06c9982dc2356c",
+      "translations": {
+        "ko": "\"당신의 원수들을 당신의 손에 넘겨주신 지극히 높으신 하나님은 복되십니다.\" 그러자 그가 그에게 모든 것의 십분의 일을 주었다.",
+        "en": "and blessed be God Most High, who has delivered your enemies into your hand!\" And he gave him a tenth of everything.",
+        "es": "y bendito sea el Dios Altísimo, que entregó a tus enemigos en tu mano». Y él le dio el diezmo de todo."
+      },
+      "reason_ko": "וּבָרוּךְ אֵל עֶלְיוֹן과 관계절 אֲשֶׁר־מִגֵּן(피엘 완료 \"넘겨주다\") צָרֶיךָ בְּיָדֶךָ를 옮겼다. 마지막 וַיִּתֶּן־לוֹ מַעֲשֵׂר מִכֹּל은 원문에 주는 이와 받는 이의 이름이 없다. 그래서 세 언어 모두 대명사(\"그가 그에게/he … him/él le\")로 두어 원문의 모호함을 지켰다.",
+      "strongest_objection_ko": "문맥(아브람이 전리품을 가졌다)과 칠십인역(Elpenor 판: \"καὶ ἔδωκεν αὐτῷ ῞Αβραμ δεκάτην ἀπὸ πάντων\")은 아브람이 주었다고 읽는다. 대명사만 두면 독자가 멜기세덱이 주었다고 오해할 수 있다. ",
+      "current_opinion_ko": "\"아브람이 멜기세덱에게 주었다\"가 더 개연성 있는 해석이다. 하지만 이름은 원문이 아닌 해석이므로 본문은 대명사로 두고 해석을 각주 후보로 밝힌다. 이것은 소유자 규칙(더 개연성 있는 독법은 본문에)의 예외로 남겨 두니, 편집자가 판단해야 한다.",
+      "reconsider_if_ko": "편집 방침이 주어 모호성을 본문에서 해소하기로 하면 \"아브람이 멜기세덱에게\"로 바꾼다. ",
+      "hard_points_ko": "crux: 십일조를 준 사람이 원문에 명시되지 않음. 마소라 본문은 \"그가 그에게\"뿐이다. 칠십인역(Elpenor 판)은 \"Αβραμ\"을 명시한다. 이 차이를 평탄화하지 않는다.",
+      "footnote_candidates": [
+        {
+          "ko": "아브람이 멜기세덱에게 준 것으로 보인다. 칠십인역은 \"아브람이\"를 명시한다",
+          "en": "Most likely Abram gave Melchizedek the tenth; the Septuagint names Abram",
+          "es": "Probablemente Abram dio el diezmo a Melquisedec; la Septuaginta nombra a Abram"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.21",
+      "hebrew_sha256": "12ca0c2ff8454b6352bfda82fec6faa508e30364b9636199fafd72646e8161f9",
+      "translations": {
+        "ko": "소돔 왕이 아브람에게 말했다. \"사람들은 내게 주고, 재물은 당신이 가지시오.\"",
+        "en": "The king of Sodom said to Abram, \"Give me the people, and take the goods for yourself.\"",
+        "es": "El rey de Sodoma dijo a Abram: «Dame las personas, y toma los bienes para ti»."
+      },
+      "reason_ko": "명령 둘(תֶּן־לִי, קַח־לָךְ)과 대조되는 목적어(הַנֶּפֶשׁ \"사람들\", הָרְכֻשׁ \"재물\")를 옮겼다. הַנֶּפֶשׁ은 집합 단수로 \"사람들\"로 옮겼다.",
+      "strongest_objection_ko": "לָךְ의 접미어가 패킷에서 2여단(Sp2fs)으로 표시되어 있다. 문맥상 아브람(남성)이므로 휴지형(pausal) 모음의 표시로 본다.",
+      "current_opinion_ko": "실룩이 붙은 휴지형이라 남성 לְךָ가 לָךְ로 나타나는 것으로 보고 남성으로 옮긴다. 형태 코드는 그대로 기록한다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "לָךְ: OSHB 형태 코드 HR/Sp2fs(2인칭 여성 단수)이나, 휴지형(21절은 실룩)에서 남성 접미어가 같은 모양이 되므로 뜻은 \"너(아브람)에게\"이다. 23절 לָךְ(아트나흐 휴지)도 같다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.22",
+      "hebrew_sha256": "7a981f67131516ba6455a1ccb404c9a83657f4ddc0c3c92a0774b45533262eb0",
+      "translations": {
+        "ko": "아브람이 소돔 왕에게 말했다. \"하늘과 땅을 지으신 분, 지극히 높으신 하나님 여호와께 내가 손을 들어 맹세합니다.\"",
+        "en": "Abram said to the king of Sodom, \"I raise my hand to YHWH, God Most High, Creator of heaven and earth,",
+        "es": "Abram dijo al rey de Sodoma: «Alzo mi mano a YHWH, Dios Altísimo, creador del cielo y de la tierra,"
+      },
+      "reason_ko": "הֲרִימֹתִי יָדִי(히필 완료 1공단, 맹세의 몸짓)를 세 언어 모두 수행적 현재(\"손을 들어 맹세합니다 / I raise my hand / Alzo mi mano\")로 옮겼다. 23절의 맹세문을 이끄는 구절이다. 신명 יְהוָה와 동격 אֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ를 모두 옮겼다.",
+      "strongest_objection_ko": "히브리어 완료형을 그대로 \"손을 들었다\"로 옮겨야 한다는 의견이 있다. 칠십인역(Elpenor 판)은 미래 \"ἐκτενῶ\"(내가 손을 뻗겠다)이고 \"Κύριον τὸν Θεὸν τὸν ὕψιστον\"로 신명을 가진다. 일부 전승에 이 절의 יהוה가 없다는 말이 있으나 이번 실행에서 확인한 자료는 없다.",
+      "current_opinion_ko": "수행적 완료(말하는 순간 맹세)는 세 언어 모두 현재형이 자연스럽다. 직역은 각주 후보로 둔다. 마소라 본문의 יהוה를 유지한다.",
+      "reconsider_if_ko": "사마리아 오경·쿰란 등에서 יהוה가 빠진 독법이 확인되면 각주 후보로 검토한다(이번에는 열지 않음).",
+      "footnote_candidates": [
+        {
+          "ko": "직역 \"손을 들었습니다\"(맹세의 표현)",
+          "en": "Literally \"I have raised my hand\" (an oath formula)",
+          "es": "Lit. «he alzado mi mano» (fórmula de juramento)"
+        }
+      ]
+    },
+    {
+      "id": "Gen.14.23",
+      "hebrew_sha256": "526905877a98cf7b66ea0aab1eb4f231f55161eeaa800cc668bc6892a6f1b9a7",
+      "translations": {
+        "ko": "\"실 한 오라기나 신발 끈 하나라도 당신의 것은 아무것도 가지지 않겠습니다. 당신이 '내가 아브람을 부자로 만들었다' 하고 말하지 못하게 하려는 것입니다.\"",
+        "en": "that I will take nothing, not a thread or a sandal strap, nothing that is yours, so that you may not say, 'I have made Abram rich.'",
+        "es": "que no tomaré nada, ni un hilo ni una correa de sandalia, nada de lo que es tuyo, para que no digas: \"Yo enriquecí a Abram\"."
+      },
+      "reason_ko": "אִם … וְאִם 맹세문(부정 맹세 \"결코 … 않겠다\")을 부정 서술로 옮겼다. מִחוּט וְעַד שְׂרוֹךְ־נַעַל(실에서 신발 끈까지), מִכָּל־אֲשֶׁר־לָךְ, וְלֹא תֹאמַר, 인용 אֲנִי הֶעֱשַׁרְתִּי(히필 \"부유하게 하다\")를 옮겼다. 인용이 여러 절에 걸친다. ko는 절 단위 기록이라 절마다 따옴표를 닫고, en/es는 인용이 끝나는 절에서 닫는다. 조판 단계에서 통일한다.",
+      "strongest_objection_ko": "ko \"…하려는 것입니다\"는 וְלֹא תֹאמַר를 목적절로 해석한 것이다. 원문은 \"그리고 당신은 말하지 않을 것이다\"이다.",
+      "current_opinion_ko": "맹세의 동기를 밝히는 흐름상 목적으로 읽는 것이 자연스럽다. en/es도 \"so that / para que\"로 같게 옮겼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.14.24",
+      "hebrew_sha256": "55bc4026bf338bbc0e9c64f057c627812c95d5c2f685908b4d55cf4ae8d8d89b",
+      "translations": {
+        "ko": "\"다만 젊은이들이 먹은 것과 나와 함께 간 사람들, 곧 아넬과 에스골과 마므레의 몫은 예외입니다. 그들이 자기 몫을 가지게 하십시오.\"",
+        "en": "I will take nothing but what the young men have eaten, and the share of the men who went with me: Aner, Eshcol, and Mamre. Let them take their share.\"",
+        "es": "Nada para mí, sino solo lo que comieron los jóvenes y la parte de los hombres que fueron conmigo: Aner, Escol y Mamré. Que ellos tomen su parte»."
+      },
+      "reason_ko": "בִּלְעָדַי(1공단 접미어 \"나 말고, 나는 아니다\")와 רַק, 관계절 둘, 이름 셋(원문 순서 아넬, 에스골, 마므레), 지시형 יִקְחוּ(\"가지게 하라\")를 옮겼다.",
+      "strongest_objection_ko": "en \"I will take nothing but\"는 בִּלְעָדַי를 풀어 쓴 것이다. ko에는 בִּלְעָדַי의 \"나는 아니다\" 뜻이 약하다. 칠십인역(Elpenor 판)은 이름 순서가 \"᾿Εσχώλ, Αὐνάν, Μαμβρῆ\"이다.",
+      "current_opinion_ko": "בִּלְעָדַי는 앞 절 맹세를 이어 \"나는 갖지 않는다, 다만…\"을 뜻한다. ko \"다만 … 예외입니다\"로 그 뜻을 담았다. 이름 순서는 마소라 본문을 따른다.",
+      "reconsider_if_ko": "문체 검토에서 ko에 \"나는 아무것도 갖지 않겠고\"를 넣으라고 하면 넣는다.",
+      "footnote_candidates": []
+    }
+  ],
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.14.2,8",
+        "question_ko": "스보임 Ketiv/Qere와 2절의 OSHB 주 n=\"k\"(L의 자음을 BHS와 다르게 읽음). 지명 동일."
+      },
+      {
+        "verses": "Gen.14.5",
+        "question_ko": "בְּהָם(\"함에서\", MT) 대 칠십인역 \"ἔθνη ἰσχυρὰ ἅμα αὐτοῖς\"(בָּהֶם \"그들과 함께\"로 읽은 듯). 각주 후보로 둠."
+      },
+      {
+        "verses": "Gen.14.7",
+        "question_ko": "שְׂדֵה(땅) 대 칠십인역 \"τοὺς ἄρχοντας\"(שָׂרֵי로 읽은 듯)."
+      },
+      {
+        "verses": "Gen.14.10,17",
+        "question_ko": "OSHB 주(10절 n=\"1\", 17절 n=\"n\", n=\"p\"): 형태·문장 부호 문제. 번역 영향 없음."
+      },
+      {
+        "verses": "Gen.14.13",
+        "question_ko": "הָעִבְרִי 대 칠십인역 \"τῷ περάτῃ\"."
+      },
+      {
+        "verses": "Gen.14.14",
+        "question_ko": "וַיָּרֶק 대 칠십인역 \"ἠρίθμησε\"(세었다)."
+      },
+      {
+        "verses": "Gen.14.20",
+        "question_ko": "십일조를 준 사람: MT 대명사만, 칠십인역 \"Αβραμ\" 명시."
+      },
+      {
+        "verses": "Gen.14.22",
+        "question_ko": "MT의 יְהוָה. 칠십인역(Elpenor)도 \"Κύριον\"을 가짐. 다른 전승(사마리아 오경, 쿰란 창세기 외경 등)은 이번에 열지 않아 판단하지 않음."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-03T06:57:20.488981+00:00",
+        "excerpt": "Gen.14.2 <w type=\"x-ketiv\">צביים</w> / qere צְבוֹיִ֔ים; note n=\"k\" \"We read one or more consonants in L differently from BHS.\"; Gen.14.8 <w type=\"x-ketiv\">צביים</w> / qere צְבוֹיִ֔ם; Gen.14.10 note n=\"1\" after הַ/שִׂדִּ֗ים \"BHS has been faithful to the Leningrad Codex …\"; Gen.14.17 notes n=\"n\" \"Marks an anomalous form.\" and n=\"p\" \"We read punctuation in L differently from BHS.\" after כְּדָרלָעֹ֔מֶר",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Genesis 14, part 1 (Elpenor / ellopos.net; edition not named on the page)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/14.asp",
+        "accessed_utc": "2026-12-03T07:03:12Z",
+        "excerpt": "14:1 \"ΕΓΕΝΕΤΟ δὲ ἐν τῇ βασιλείᾳ … Θαργὰλ βασιλεὺς ἐθνῶν\"; 14:2 \"μετὰ Βαλλὰ βασιλέως Σοδόμων καὶ μετὰ Βαρσὰ βασιλέως Γομόρρας καὶ μετὰ Σενναὰρ βασιλέως ᾿Αδαμὰ καὶ μετὰ Συμοβὸρ βασιλέως Σεβωείμ, καὶ βασιλέως Βαλὰκ\"; 14:4 \"τῷ δὲ τρισκαιδεκάτῳ ἔτει\"; 14:5 \"κατέκοψαν τοὺς γίγαντας … καὶ ἔθνη ἰσχυρὰ ἅμα αὐτοῖς\"; 14:6 \"ἕως τῆς τερεβίνθου τῆς Φαράν\"; 14:7 \"πάντας τοὺς ἄρχοντας ᾿Αμαλήκ\""
+      },
+      {
+        "name": "Septuagint Genesis 14, part 2 (Elpenor / ellopos.net)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/14.asp?pg=2",
+        "accessed_utc": "2026-12-03T07:03:12Z",
+        "excerpt": "14:13 \"ἀπήγγειλεν ῞Αβραμ τῷ περάτῃ … παρὰ τῇ δρυῒ τῇ Μαμβρῇ … ᾿Εσχὼλ καὶ τοῦ ἀδελφοῦ Αὐνάν\"; 14:14 \"ἠρίθμησε τοὺς ἰδίους οἰκογενεῖς αὐτοῦ\"; 14:15 \"ἐν ἀριστερᾷ Δαμασκοῦ\"; 14:17 \"εἰς τὴν κοιλάδα τοῦ Σαβὺ (τοῦτο ἦν τὸ πεδίον τῶν βασιλέων)\""
+      },
+      {
+        "name": "Septuagint Genesis 14, part 3 (Elpenor / ellopos.net)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/14.asp?pg=3",
+        "accessed_utc": "2026-12-03T07:03:12Z",
+        "excerpt": "14:20 \"καὶ ἔδωκεν αὐτῷ ῞Αβραμ δεκάτην ἀπὸ πάντων\"; 14:22 \"ἐκτενῶ τὴν χεῖρά μου πρὸς Κύριον τὸν Θεὸν τὸν ὕψιστον\"; 14:24 \"᾿Εσχώλ, Αὐνάν, Μαμβρῆ\""
+      }
+    ],
+    "assessment_ko": "본문은 WLC를 따른다. 의미에 영향을 줄 수 있는 차이는 5절(함/그들과 함께)과 20절(십일조를 준 사람)이고, 둘 다 각주 후보로 올렸다. 7·13·14절 칠십인역 차이는 다른 모음 읽기나 의역으로 보이며 기록만 한다. Ketiv/Qere와 OSHB 주는 모두 번역에 영향이 없다. WORKER.md 6단계의 소유자 규칙(2026-11-27)에 따라 더 개연성 있는 독법은 본문에 두었다. 다만 20절은 이름 보충이 해석이므로 대명사를 유지하고 편집자 판단으로 남겼다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본(1QapGen 포함), 타르굼·페쉬타를 이번 실행에서 열지 않았다. 그래서 22절 יהוה의 전승 차이는 판단하지 못했다. Elpenor 칠십인역 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진은 보지 않았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:6 ko \"이르렀다\" 보충, \"그들의\" 누락",
+        "14:15 ko \"이기고\", 14:11 en \"The enemy\" 보충",
+        "14:22 en/es \"But/Pero\" 대조 추가",
+        "14:12 en/es 상황절을 이유절로 바꿈",
+        "14:21 \"실룩 직전\" 부정확",
+        "14:19-24 ko 따옴표가 설명과 다름",
+        "14:20 ko \"찬양을 드립니다\"가 19절 בָּרוּךְ 번역과 불일치",
+        "14:22 ko/en/es 시제와 각주 엇갈림",
+        "14:13 각주 ko \"강을\" 보충",
+        "14:24 ko 문장 어색",
+        "14:2 칠십인역 이름 세 개가 발췌에 없음",
+        "self_review 빈 배열(검토 전 상태)"
+      ],
+      "fixed": [
+        "14:6 \"그들의 산지 세일\", 범위 표현",
+        "14:15 ko \"쳤고\", es \"hirió\"",
+        "14:11 en \"They\"",
+        "14:22 접속사 삭제, 세 언어 수행적 현재로 통일, 각주는 직역",
+        "14:12 en/es \"and/y\"",
+        "14:21/23 휴지 설명 정정",
+        "ko 따옴표 절마다 닫음",
+        "14:20 \"복되십니다\"",
+        "14:13 각주 \"건너온 사람\"",
+        "14:24 \"그들이\"",
+        "14:2 발췌에 이름 추가",
+        "self_review 기록"
+      ],
+      "not_fixed_ko": "없음."
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:17 두 주의 XML 위치(כְּדָרלָעֹמֶר 뒤)와 다른 악센트 추측",
+        "14:10 주 위치(הַשִׂדִּים 뒤)를 밝히지 않음",
+        "ko 따옴표 설명과 실제 불일치",
+        "14:2 칠십인역 이름 발췌 부족",
+        "14:13 각주 \"강을\"",
+        "14:22 en/es \"But/Pero\"",
+        "14:21 실룩 위치 설명",
+        "14:19-20 ko 높임 수준 불일치",
+        "OSHB 발췌에 14:8/10/17 주 누락"
+      ],
+      "fixed": [
+        "14:17 위치 명시·추측 삭제",
+        "14:10 위치 명시",
+        "따옴표 정리",
+        "발췌 보강",
+        "14:13 각주",
+        "14:22 접속사 삭제",
+        "14:21 정정",
+        "14:20 ko \"당신의 … 복되십니다\"로 높임 통일",
+        "OSHB 발췌 보강"
+      ],
+      "not_fixed_ko": "없음. 형태 코드 설명은 모두 패킷과 맞다고 확인됨."
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
