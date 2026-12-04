@@ -1,0 +1,487 @@
+{
+  "unit_id": "gen.19.1-22",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-04T04:25:00Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.19.1-22.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트 하나(Elpenor, 19장 1~3쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 발췌는 그 보고 그대로이다. 성적 관용 표현은 원문 그대로 옮기고 뜻은 각주 후보로만 밝혔다. 윤리적 평가를 덧붙이지 않았다. 이 도시에(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "verses": [
+    {
+      "id": "Gen.19.1",
+      "hebrew_sha256": "29f7d8dae8fc990733bbc25e90efaeab1345411b14de72c3b1dc361757382d05",
+      "translations": {
+        "ko": "그 두 천사가 저녁에 소돔에 이르렀다. 그때 롯은 소돔 성문에 앉아 있었다. 롯은 그들을 보자 일어나 맞으며 얼굴을 땅에 대고 절하였다.",
+        "en": "The two angels came to Sodom in the evening, while Lot was sitting in the gate of Sodom. When Lot saw them, he rose to meet them and bowed with his face to the ground.",
+        "es": "Llegaron los dos ángeles a Sodoma al anochecer, y Lot estaba sentado a la puerta de Sodoma. Al verlos, Lot se levantó a recibirlos y se postró rostro en tierra."
+      },
+      "reason_ko": "וַיָּבֹאוּ שְׁנֵי הַמַּלְאָכִים סְדֹמָה בָּעֶרֶב, 상황절 וְלוֹט יֹשֵׁב(분사) בְּשַׁעַר־סְדֹם, וַיַּרְא־לוֹט וַיָּקָם לִקְרָאתָם, וַיִּשְׁתַּחוּ אַפַּיִם אָרְצָה를 옮겼다.",
+      "strongest_objection_ko": "מַלְאָךְ의 기본 뜻은 \"보낸 자, 사자\"이다. \"천사\"는 해석이 들어간 번역이다.",
+      "current_opinion_ko": "18장의 \"세 사람\" 가운데 둘로 이어지는 하나님의 사자이므로 세 언어 모두 \"천사 / angels / ángeles\"를 두고 기본 뜻을 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 מַלְאָךְ를 \"사자 / messenger\"로 통일하면 따른다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"천사\"의 히브리어는 \"보낸 자, 사자\"라는 뜻이다.",
+          "en": "The Hebrew word for \"angels\" means \"messengers.\"",
+          "es": "La palabra hebrea para «ángeles» significa «mensajeros»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.19.2",
+      "hebrew_sha256": "ac4fd7e7796a2e495d95949c48594aba76e5e2b5f1baf3383e88b85b4cff223f",
+      "translations": {
+        "ko": "그가 말하였다. \"보십시오, 내 주들이여, 부디 이 종의 집으로 들르셔서 밤을 지내시고 발을 씻으십시오. 그리고 아침 일찍 일어나 가실 길을 가십시오.\" 그들이 말하였다. \"아니다. 우리는 오히려 광장에서 밤을 지내겠다.\"",
+        "en": "He said, \"Look, my lords, please turn aside to your servant's house and spend the night and wash your feet; then you may rise early and go on your way.\" They said, \"No; rather, we will spend the night in the square.\"",
+        "es": "Y dijo: «Ahora, señores míos, os ruego que os desviéis a casa de vuestro siervo, paséis la noche y os lavéis los pies; y por la mañana os levantaréis temprano y seguiréis vuestro camino». Ellos respondieron: «No, sino que pasaremos la noche en la plaza»."
+      },
+      "reason_ko": "הִנֶּה נָּא־אֲדֹנַי(OSHB lemma 113, 파타흐 모음 \"내 주들\"), 복수 명령 סוּרוּ נָא, וְלִינוּ, וְרַחֲצוּ רַגְלֵיכֶם, 완료 연속 וְהִשְׁכַּמְתֶּם וַהֲלַכְתֶּם לְדַרְכְּכֶם, 그리고 복수 응답 לֹּא כִּי בָרְחוֹב נָלִין을 옮겼다.",
+      "strongest_objection_ko": "ko 응답 \"아니다\"(해라체)는 손님의 말투로 낮게 들릴 수 있다.",
+      "current_opinion_ko": "응답 לֹּא כִּי의 대조를 ko \"오히려\", en \"rather\", es \"sino que\"로 살렸다. ko는 18장 손님 말투(해라체)와 맞춘다. סוּרוּ는 3절과 같이 \"들르다/돌이키다 / turn aside / desviarse\"로 옮겼다. אֲדֹנַי는 18:3(카메츠 모음, lemma 113)과 달리 파타흐 모음으로 사람에게 쓰는 \"내 주들\"이다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup: OSHB 주가 וַהֲלַכְתֶּם 뒤에 있다. raw XML 주: \"We read one or more vowels in L differently from BHS.\" 어느 낱말의 어떤 모음인지 패킷으로는 특정하지 못했다. 주변 낱말의 자음은 분명하므로 번역에 영향이 없다고 본다. 이 표시를 평탄화하지 않고 기록한다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.3",
+      "hebrew_sha256": "ed4e4958491b665c49eb98d983ec8825e8f638fcb60665f9395f963a025976c0",
+      "translations": {
+        "ko": "그가 그들에게 간곡히 권하자, 그들이 그에게로 돌이켜 그의 집으로 들어갔다. 그는 그들을 위해 잔치를 베풀고 누룩 없는 빵을 구웠고, 그들이 먹었다.",
+        "en": "But he pressed them strongly, so they turned aside to him and entered his house; and he made them a feast and baked unleavened bread, and they ate.",
+        "es": "Pero él les insistió mucho, y se desviaron hacia él y entraron en su casa; y les hizo un banquete, coció panes sin levadura, y comieron."
+      },
+      "reason_ko": "וַיִּפְצַר־בָּם מְאֹד, וַיָּסֻרוּ אֵלָיו, וַיָּבֹאוּ אֶל־בֵּיתוֹ, וַיַּעַשׂ לָהֶם מִשְׁתֶּה, 목적어를 앞세운 וּמַצּוֹת אָפָה, וַיֹּאכֵלוּ를 옮겼다.",
+      "strongest_objection_ko": "מִשְׁתֶּה는 \"마실 것이 있는 잔치\"로 \"잔치\"보다 구체적이다.",
+      "current_opinion_ko": "일반 번역어 \"잔치 / feast / banquete\"를 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.4",
+      "hebrew_sha256": "284a22013adbb099ca7628d43eb5505449d090d17daa840982905af9f941b921",
+      "translations": {
+        "ko": "그들이 눕기 전에, 그 성의 사람들, 곧 소돔 사람들이 젊은이부터 노인까지 사방에서 온 백성이 그 집을 에워쌌다.",
+        "en": "Before they lay down, the men of the city, the men of Sodom, surrounded the house, young and old, all the people from every quarter.",
+        "es": "Antes que se acostasen, los hombres de la ciudad, los varones de Sodoma, rodearon la casa, desde el joven hasta el viejo, todo el pueblo de todos los extremos."
+      },
+      "reason_ko": "טֶרֶם יִשְׁכָּבוּ, 주어 וְאַנְשֵׁי הָעִיר אַנְשֵׁי סְדֹם(동격), 닢알 완료 נָסַבּוּ עַל־הַבַּיִת, מִנַּעַר וְעַד־זָקֵן, כָּל־הָעָם מִקָּצֶה를 옮겼다.",
+      "strongest_objection_ko": "ko는 동격 구들을 동사 앞에 모아 원문 순서(동사 뒤 동격)와 다르다.",
+      "current_opinion_ko": "ko 어순상 불가피하며 정보 손실이 없다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.5",
+      "hebrew_sha256": "ff7f27921a21eb961c2dfdeba4f96e9fac9a9c2ab159d936717ede6e92988eba",
+      "translations": {
+        "ko": "그들이 롯을 불러 그에게 말하였다. \"오늘 밤 너에게 온 그 사람들이 어디 있느냐? 그들을 우리에게로 데리고 나오너라. 우리가 그들을 알겠다.\"",
+        "en": "And they called to Lot and said to him, \"Where are the men who came to you tonight? Bring them out to us, that we may know them.\"",
+        "es": "Y llamaron a Lot y le dijeron: «¿Dónde están los hombres que vinieron a ti esta noche? Sácalos a nosotros, para que los conozcamos»."
+      },
+      "reason_ko": "וַיִּקְרְאוּ אֶל־לוֹט וַיֹּאמְרוּ לוֹ, 의문 אַיֵּה הָאֲנָשִׁים אֲשֶׁר־בָּאוּ אֵלֶיךָ הַלָּיְלָה, 히필 명령 + 접미사 הוֹצִיאֵם אֵלֵינוּ, 청유형 וְנֵדְעָה אֹתָם을 옮겼다.",
+      "strongest_objection_ko": "יָדַע는 여기서 8절(\"남자를 알지 못한\")처럼 성관계를 가리키는 관용어로 읽힌다. 직역 \"알다\"는 그 뜻을 숨긴다. 칠십인역(Elpenor 판)은 \"ἵνα συγγενώμεθα αὐτοῖς\"이다.",
+      "current_opinion_ko": "방법 원칙(관용 표현은 원문 그대로, 뜻은 각주)에 따라 세 언어 모두 \"알다\"로 직역하고 뜻을 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 이 구절에서 뜻을 본문에 드러내라고 하면 따른다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"알다\"는 여기서 성관계를 뜻하는 관용 표현이다(8절 참조).",
+          "en": "\"Know\" here is an idiom for sexual relations (compare verse 8).",
+          "es": "«Conocer» es aquí un modismo para las relaciones sexuales (compárese el versículo 8)."
+        }
+      ]
+    },
+    {
+      "id": "Gen.19.6",
+      "hebrew_sha256": "bfc51a0d0330e332b78a71090588f895dde5fedfe5281e637a7a44e5f568c90e",
+      "translations": {
+        "ko": "롯은 문 어귀로 그들에게 나가서 뒤로 문을 닫고,",
+        "en": "Lot went out to them at the entrance and shut the door behind him,",
+        "es": "Lot salió a ellos a la entrada, cerró la puerta tras sí,"
+      },
+      "reason_ko": "וַיֵּצֵא אֲלֵהֶם לוֹט הַפֶּתְחָה(방향 접미 ה), 목적어를 앞세운 וְהַדֶּלֶת סָגַר אַחֲרָיו를 옮겼다. פֶּתַח(어귀)와 דֶּלֶת(문짝)를 구별했다.",
+      "strongest_objection_ko": "문장이 7절로 이어지게 쉼표로 끝냈다.",
+      "current_opinion_ko": "6~7절은 한 동작 흐름이므로 세 언어 모두 쉼표로 이었다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.7",
+      "hebrew_sha256": "daf285cde3cfc51f76499be91deb75240276cb2985150523353901aff619cebc",
+      "translations": {
+        "ko": "말하였다. \"내 형제들아, 제발 악한 짓을 하지 마라.",
+        "en": "and said, \"Please, my brothers, do not do evil.",
+        "es": "y dijo: «Os ruego, hermanos míos, no hagáis mal."
+      },
+      "reason_ko": "וַיֹּאמַר, אַל־נָא + 히필 미완료(HVhi2mp) תָּרֵעוּ(금지, \"악을 행하다\"), 호격 אַחַי를 옮겼다.",
+      "strongest_objection_ko": "ko \"악한 짓을\"은 히필 동사 하나를 동사구로 풀었다.",
+      "current_opinion_ko": "뜻을 더하지 않는 풀이이다. 이 말은 8절에서 닫힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.8",
+      "hebrew_sha256": "4f27beab1f1199b2afb0327b12b3613602adbe7d9419b2765fd2c02cc6b44c3f",
+      "translations": {
+        "ko": "보아라, 나에게 남자를 알지 못한 딸이 둘 있다. 내가 그들을 너희에게 데리고 나갈 테니, 너희 눈에 좋은 대로 그들에게 하여라. 다만 이 사람들에게는 아무 일도 하지 마라. 그들이 이렇게 내 지붕 그늘 아래로 들어왔으니 말이다.\"",
+        "en": "Look, I have two daughters who have not known a man. Let me bring them out to you, and do to them as is good in your eyes; only do nothing to these men, for they have come under the shelter of my roof.\"",
+        "es": "He aquí, tengo dos hijas que no han conocido varón; os las sacaré, y haced con ellas como bien os parezca; solamente a estos varones no hagáis nada, pues para esto vinieron a la sombra de mi tejado»."
+      },
+      "reason_ko": "הִנֵּה־נָא לִי שְׁתֵּי בָנוֹת אֲשֶׁר לֹא־יָדְעוּ אִישׁ, 청유형 אוֹצִיאָה־נָּא אֶתְהֶן אֲלֵיכֶם, 명령 וַעֲשׂוּ לָהֶן כַּטּוֹב בְּעֵינֵיכֶם, רַק לָאֲנָשִׁים הָאֵל אַל־תַּעֲשׂוּ דָבָר, 이유절 כִּי־עַל־כֵּן בָּאוּ בְּצֵל קֹרָתִי를 모두 옮겼다. 원문의 내용을 그대로 옮기고 윤리적 평가를 덧붙이지 않았다.",
+      "strongest_objection_ko": "כִּי־עַל־כֵּן(18:5와 같은 표현)을 en \"for\", es \"pues para esto\"로 다르게 옮겼다. en \"shelter\"는 צֵל(\"그늘\")의 풀이이다.",
+      "current_opinion_ko": "es는 18:5처럼 \"para esto\"를 살렸고 ko는 \"이렇게 … 들어왔으니\"로 이유를 옮겼다. en도 일관성을 위해 다르게 쓸 수 있으나 뜻은 같다. en \"shelter\"는 관용 풀이로 둔다.",
+      "reconsider_if_ko": "편집 방침이 כִּי־עַל־כֵּן의 통일 번역을 정하면 따른다.",
+      "hard_points_ko": "\"남자를 알지 못한\"은 5절과 같은 동사 יָדַע의 관용 용법이다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"남자를 알지 못한\"은 남자와 잠자리를 하지 않았다는 관용 표현이다.",
+          "en": "\"Have not known a man\" is an idiom for having had no sexual relations.",
+          "es": "«No han conocido varón» es un modismo que indica que no han tenido relaciones sexuales."
+        }
+      ]
+    },
+    {
+      "id": "Gen.19.9",
+      "hebrew_sha256": "e909b483b2a42620e8a6dc7a7ef1c4d82b8c7854d2741f020be132113f774cbb",
+      "translations": {
+        "ko": "그들이 말하였다. \"저리 비켜라!\" 또 말하였다. \"이자가 나그네로 들어와 살더니 재판관 노릇을 하려 한다! 이제 우리가 그들보다 너를 더 해치겠다.\" 그들은 그 사람, 곧 롯을 몹시 밀어붙이며 문을 부수려고 다가왔다.",
+        "en": "But they said, \"Stand back!\" And they said, \"This one came to sojourn, and he keeps acting as judge! Now we will deal worse with you than with them.\" Then they pressed hard against the man, against Lot, and drew near to break the door.",
+        "es": "Pero ellos dijeron: «¡Quítate de ahí!». Y dijeron: «Este vino como forastero, ¡y quiere hacerse juez! Ahora te haremos más mal que a ellos». Y forcejeaban mucho con el varón, con Lot, y se acercaron para romper la puerta."
+      },
+      "reason_ko": "וַיֹּאמְרוּ גֶּשׁ־הָלְאָה, 둘째 וַיֹּאמְרוּ, הָאֶחָד בָּא־לָגוּר, 부정사 절대형 + 바브 연속 וַיִּשְׁפֹּט שָׁפוֹט(강조), עַתָּה נָרַע לְךָ מֵהֶם(비교 מִן), וַיִּפְצְרוּ בָאִישׁ בְּלוֹט מְאֹד, וַיִּגְּשׁוּ לִשְׁבֹּר הַדָּלֶת을 옮겼다.",
+      "strongest_objection_ko": "וַיִּשְׁפֹּט שָׁפוֹט은 \"줄곧 재판하려 한다\"(반복)인지 \"정말로 재판한다\"(강조)인지 갈린다. ko \"이자가\"는 הָאֶחָד(\"그 하나\")의 경멸 뉘앙스를 풀이한 것이다.",
+      "current_opinion_ko": "강조형을 의도·습관 표현(\"노릇을 하려 한다 / keeps acting / quiere hacerse\")으로 옮겼다. 세 언어 모두 같은 범위이다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "וַיֹּאמְרוּ 뒤에 פָּסֵק(׀)가 있다. בָאִישׁ בְּלוֹט는 동격(\"그 사람, 곧 롯\")이다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.10",
+      "hebrew_sha256": "d9b2aeea7394515250d7861217f105543c20f82d31875043281fc2aede74a91a",
+      "translations": {
+        "ko": "그러자 그 사람들이 손을 내밀어 롯을 집 안 자기들에게로 들이고 문을 닫았다.",
+        "en": "But the men reached out their hands and brought Lot into the house to them, and shut the door.",
+        "es": "Entonces los varones extendieron la mano, metieron a Lot en casa con ellos y cerraron la puerta."
+      },
+      "reason_ko": "וַיִּשְׁלְחוּ הָאֲנָשִׁים אֶת־יָדָם(단수 \"그들의 손\"), 히필 וַיָּבִיאוּ אֶת־לוֹט אֲלֵיהֶם הַבָּיְתָה, 목적어를 앞세운 וְאֶת־הַדֶּלֶת סָגָרוּ를 옮겼다. הָאֲנָשִׁים은 문맥상 집 안의 두 손님이다.",
+      "strongest_objection_ko": "יָדָם은 단수인데 en \"hands\"는 복수이다.",
+      "current_opinion_ko": "en 관용상 복수가 자연스럽다. es \"la mano\"는 단수를 살렸다. 뜻 차이는 없다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.11",
+      "hebrew_sha256": "8ed54cab44b8c0ee480b5884b00765950c8837df6cbcf25eadc9238ae1cced07",
+      "translations": {
+        "ko": "그리고 그들은 집 어귀에 있던 사람들을 작은 자부터 큰 자까지 쳐서 눈을 멀게 하였다. 그 사람들은 어귀를 찾다가 지쳐 버렸다.",
+        "en": "And they struck the men who were at the entrance of the house with blindness, from small to great, so that they wearied themselves trying to find the entrance.",
+        "es": "Y a los hombres que estaban a la entrada de la casa los hirieron con ceguera, desde el menor hasta el mayor, de manera que se fatigaban buscando la entrada."
+      },
+      "reason_ko": "목적어를 앞세운 וְאֶת־הָאֲנָשִׁים אֲשֶׁר־פֶּתַח הַבַּיִת, 히필 완료 הִכּוּ בַּסַּנְוֵרִים, מִקָּטֹן וְעַד־גָּדוֹל, וַיִּלְאוּ לִמְצֹא הַפָּתַח를 옮겼다.",
+      "strongest_objection_ko": "סַנְוֵרִים은 일반적인 실명이 아니라 갑작스러운 눈부심이나 혼란을 뜻할 수 있다.",
+      "current_opinion_ko": "본문은 \"눈을 멀게 / blindness / ceguera\"로 두고 다른 뜻을 각주 후보로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"눈을 멀게 하였다\"는 갑자기 눈이 부시게 하거나 어리둥절하게 했다는 뜻일 수도 있다.",
+          "en": "\"Blindness\" may denote a sudden dazzling or confusion rather than ordinary blindness.",
+          "es": "«Ceguera» puede designar un deslumbramiento o confusión repentina más que una ceguera común."
+        }
+      ]
+    },
+    {
+      "id": "Gen.19.12",
+      "hebrew_sha256": "657465e48cc4a9a697016ef95bb09c70912e719f4969c83addffffb6eecf9c49",
+      "translations": {
+        "ko": "그 사람들이 롯에게 말하였다. \"여기에 너에게 속한 사람이 또 누가 있느냐? 사위나 네 아들들이나 네 딸들이나, 이 성 안에 너에게 속한 것은 무엇이든 이곳에서 데리고 나가거라.",
+        "en": "Then the men said to Lot, \"Whom else do you have here? A son-in-law, your sons, your daughters, and anyone you have in the city—bring them out of the place.",
+        "es": "Y los varones dijeron a Lot: «¿Tienes aquí alguien más? Yerno, tus hijos y tus hijas, y todo lo que tengas en la ciudad, sácalo del lugar."
+      },
+      "reason_ko": "וַיֹּאמְרוּ הָאֲנָשִׁים אֶל־לוֹט, 의문 עֹד מִי־לְךָ פֹה, 목록 חָתָן וּבָנֶיךָ וּבְנֹתֶיךָ וְכֹל אֲשֶׁר־לְךָ בָּעִיר, 히필 명령 הוֹצֵא מִן־הַמָּקוֹם을 옮겼다. חָתָן은 단수(접미사 없음)이다.",
+      "strongest_objection_ko": "וְכֹל אֲשֶׁר־לְךָ를 en은 사람(\"anyone\"), ko/es는 사람과 재산을 포함하는 \"것/lo que\"로 옮겨 다르다.",
+      "current_opinion_ko": "원문 כֹל אֲשֶׁר은 사람과 소유를 다 포함할 수 있다. en도 \"all you have\"로 맞출 수 있으나, 뒤 명령의 대상이 사람이므로 en은 사람으로 두었다. 차이를 기록한다. 이 말은 13절에서 닫힌다.",
+      "reconsider_if_ko": "세 언어 통일이 요구되면 en을 \"all you have in the city\"로 바꾼다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.13",
+      "hebrew_sha256": "81771be8e1eabd10e1ae300749fb9e3f9f61b01ac0f3dac115956b0a131fc820",
+      "translations": {
+        "ko": "우리가 이곳을 멸하려 하기 때문이다. 그들에 대한 부르짖음이 여호와 앞에 커졌으므로, 여호와께서 이곳을 멸하라고 우리를 보내셨다.\"",
+        "en": "For we are about to destroy this place, because the outcry against them has grown great before YHWH, and YHWH has sent us to destroy it.\"",
+        "es": "Porque vamos a destruir este lugar, por cuanto el clamor contra ellos ha llegado a ser grande delante de YHWH; y YHWH nos ha enviado a destruirlo»."
+      },
+      "reason_ko": "이유절 כִּי־מַשְׁחִתִים(히필 분사, 임박) אֲנַחְנוּ אֶת־הַמָּקוֹם הַזֶּה, 둘째 כִּי־גָדְלָה צַעֲקָתָם אֶת־פְּנֵי יְהוָה, 피엘 וַיְשַׁלְּחֵנוּ יְהוָה לְשַׁחֲתָהּ를 옮겼다. 18:20처럼 צַעֲקָתָם을 \"그들에 대한 부르짖음\"으로 옮겼다.",
+      "strongest_objection_ko": "צַעֲקָתָם은 \"그들의 부르짖음\"(그들이 내는 외침)으로도 읽힌다.",
+      "current_opinion_ko": "18:20~21과 같은 해석(피해자의 호소)을 일관되게 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.14",
+      "hebrew_sha256": "292faa73ca9dd363a18367341e3fe3fe2ac867de77c4cd2b07c8864492f8fd3a",
+      "translations": {
+        "ko": "롯이 나가서 자기 딸들과 결혼할 사위들에게 말하였다. \"일어나 이곳에서 나가거라. 여호와께서 이 성을 멸하려 하신다.\" 그러나 그의 사위들은 그가 농담하는 줄로 여겼다.",
+        "en": "So Lot went out and spoke to his sons-in-law, who were to marry his daughters, and said, \"Get up, get out of this place, for YHWH is about to destroy the city.\" But he seemed to his sons-in-law to be jesting.",
+        "es": "Salió Lot y habló a sus yernos, los que habían de tomar a sus hijas, y dijo: «Levantaos, salid de este lugar, porque YHWH va a destruir la ciudad». Mas pareció a sus yernos como que se burlaba."
+      },
+      "reason_ko": "וַיֵּצֵא לוֹט וַיְדַבֵּר אֶל־חֲתָנָיו לֹקְחֵי בְנֹתָיו(분사), 명령 קוּמוּ צְּאוּ מִן־הַמָּקוֹם הַזֶּה, 이유절 כִּי־מַשְׁחִית יְהוָה אֶת־הָעִיר, וַיְהִי כִמְצַחֵק בְּעֵינֵי חֲתָנָיו를 옮겼다.",
+      "strongest_objection_ko": "분사 לֹקְחֵי בְנֹתָיו는 \"딸들과 이미 결혼한\"으로도 읽힌다. 그러면 이 딸들은 15절의 \"여기 있는 두 딸\" 밖의 다른 딸들이 된다.",
+      "current_opinion_ko": "8절(\"남자를 알지 못한 두 딸\")과 15절을 함께 보면 약혼한 사위로 읽는 쪽이 문맥에 더 잘 맞는다고 보아 본문에 두고, 다른 독법을 각주 후보로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "וַיְדַבֵּר와 חֲתָנָיו 뒤에 פָּסֵק(׀)가 있다. מְצַחֵק(피엘 분사 \"농담하는\")은 צחק 어근으로 17:17, 18:12~15의 \"웃다\"와 같다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"딸들과 결혼할 사위들\"은 \"딸들과 결혼한 사위들\"로도 옮길 수 있다.",
+          "en": "\"Who were to marry his daughters\" may also be rendered \"who had married his daughters.\"",
+          "es": "«Los que habían de tomar a sus hijas» puede traducirse también «los que habían tomado a sus hijas»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.19.15",
+      "hebrew_sha256": "07edb1ac9856d1247a963460cb2b46b4fd5a37841815317e77e919df25ef9b97",
+      "translations": {
+        "ko": "동이 틀 무렵 천사들이 롯을 재촉하여 말하였다. \"일어나 여기 있는 네 아내와 네 두 딸을 데리고 가거라. 이 성의 죄악 가운데 네가 쓸려 가지 않도록 하여라.\"",
+        "en": "When dawn came up, the angels urged Lot, saying, \"Get up, take your wife and your two daughters who are here, lest you be swept away in the iniquity of the city.\"",
+        "es": "Al rayar el alba, los ángeles daban prisa a Lot, diciendo: «Levántate, toma a tu mujer y a tus dos hijas que se hallan aquí, para que no seas barrido en la iniquidad de la ciudad»."
+      },
+      "reason_ko": "시간절 וּכְמוֹ הַשַּׁחַר עָלָה, 히필 וַיָּאִיצוּ הַמַּלְאָכִים בְּלוֹט לֵאמֹר, 명령 קוּם קַח, 목적어 אֶת־אִשְׁתְּךָ וְאֶת־שְׁתֵּי בְנֹתֶיךָ הַנִּמְצָאֹת(닢알 분사), פֶּן־תִּסָּפֶה בַּעֲוֺן הָעִיר를 옮겼다.",
+      "strongest_objection_ko": "עָוֺן은 \"죄악\"과 \"그 죄의 벌\" 두 뜻이 있다.",
+      "current_opinion_ko": "본문은 \"죄악 / iniquity / iniquidad\"를 두고 \"벌\"을 각주 후보로 둔다. ספה는 세 언어 모두 \"쓸려 가다 / swept away / ser barrido\"로 옮겼다(18:23 es \"destruir\"와는 다르다).",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"죄악\"은 \"죄악에 대한 벌\"로도 옮길 수 있다.",
+          "en": "\"Iniquity\" may also be rendered \"punishment.\"",
+          "es": "«Iniquidad» puede traducirse también «castigo»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.19.16",
+      "hebrew_sha256": "f8581eb2141cfe1d881fa9e2bab90ace272fefc75e4abf3ae0bde9bb31f39a7b",
+      "translations": {
+        "ko": "그가 머뭇거리자, 그 사람들이 그의 손과 그의 아내의 손과 그의 두 딸의 손을 잡았다. 여호와께서 그를 불쌍히 여기셨기 때문이다. 그들은 그를 이끌어 내어 성 밖에 두었다.",
+        "en": "But he lingered. So the men seized him and his wife and his two daughters by the hand, YHWH being merciful to him, and they brought him out and set him outside the city.",
+        "es": "Y como él se demoraba, los varones lo asieron de la mano, a él, a su mujer y a sus dos hijas, por la misericordia de YHWH para con él; y lo sacaron y lo pusieron fuera de la ciudad."
+      },
+      "reason_ko": "힛팔펠 וַיִּתְמַהְמָהּ, 히필 וַיַּחֲזִקוּ הָאֲנָשִׁים בְּיָדוֹ וּבְיַד־אִשְׁתּוֹ וּבְיַד שְׁתֵּי בְנֹתָיו, 상황구 בְּחֶמְלַת יְהוָה עָלָיו, 히필 וַיֹּצִאֻהוּ וַיַּנִּחֻהוּ מִחוּץ לָעִיר를 옮겼다. 마지막 두 동사의 목적어는 단수(그를)이다.",
+      "strongest_objection_ko": "ko \"불쌍히 여기셨기 때문이다\"는 전치사구 בְּחֶמְלַת를 이유절로 풀었다. 칠십인역(Elpenor 판)은 \"ἐν τῷ φείσασθαι Κύριον αὐτοῦ\"(주께서 그를 아끼심으로)이다.",
+      "current_opinion_ko": "전치사구의 이유 뜻을 살린 풀이로 둔다. 단수 목적어 \"그를\"은 원문대로 두었다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "וַיִּתְמַהְמָהּ 뒤에 פָּסֵק(׀)가 있다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.17",
+      "hebrew_sha256": "4d6a95c82139d9671095a11c00c5cc33b851829ced61e7e1b05a9748174839c6",
+      "translations": {
+        "ko": "그들이 그들을 밖으로 이끌어 냈을 때, 그가 말하였다. \"네 목숨을 위하여 피하여라. 뒤를 돌아보지 말고, 온 평지 어디에도 머물지 마라. 산으로 피하여라. 네가 쓸려 가지 않도록 하여라.\"",
+        "en": "And as they brought them outside, he said, \"Escape for your life! Do not look behind you or stop anywhere in the plain. Escape to the hill country, lest you be swept away.\"",
+        "es": "Y cuando los hubieron sacado fuera, dijo: «Escapa por tu vida; no mires atrás, ni te detengas en toda la llanura; escapa al monte, para que no seas barrido»."
+      },
+      "reason_ko": "וַיְהִי כְהוֹצִיאָם אֹתָם הַחוּצָה, 단수 וַיֹּאמֶר, 닢알 명령 הִמָּלֵט עַל־נַפְשֶׁךָ, 금지 אַל־תַּבִּיט אַחֲרֶיךָ וְאַל־תַּעֲמֹד בְּכָל־הַכִּכָּר, הָהָרָה הִמָּלֵט, פֶּן־תִּסָּפֶה를 옮겼다. 말하는 이는 단수 \"그\"이다.",
+      "strongest_objection_ko": "복수 주어(이끌어 낸 이들) 뒤에 단수 화자가 나와 누가 말하는지 원문이 밝히지 않는다.",
+      "current_opinion_ko": "원문대로 \"그 / he / dijo\"로 두고 해석을 덧붙이지 않는다. הָהָרָה(단수)는 \"산으로 / to the hill country / al monte\"로 옮겼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.18",
+      "hebrew_sha256": "72e1efdf70ca03bc9d1343ac9462556ddb2243f929627b55991146042d6a0f84",
+      "translations": {
+        "ko": "롯이 그들에게 말하였다. \"내 주여, 제발 그러지 마십시오.",
+        "en": "And Lot said to them, \"Oh no, my lord!",
+        "es": "Lot les dijo: «No, te ruego, señor mío."
+      },
+      "reason_ko": "וַיֹּאמֶר לוֹט אֲלֵהֶם, אַל־נָא אֲדֹנָי를 옮겼다. 듣는 이는 복수(אֲלֵהֶם)이다. 호칭 אֲדֹנָי의 형태는 복수(HNcmpc/Sp1cs, lemma 136)이지만, 신적 칭호로 쓰일 때는 한 분을 부르는 관례적 형태이다. 단수 \"내 주\"로 옮긴 것은 해석상의 선택이다.",
+      "strongest_objection_ko": "OSHB는 이 אֲדֹנָי를 lemma 136(신적 칭호 아도나이, 카메츠 모음)으로 분석한다. 그러면 \"주여\"(하나님)로 옮겨야 한다. 19절의 단수 2인칭(\"주의 눈, 주께서 베푸신 인자\")도 하나님께 하는 말로 읽힐 수 있다. 칠십인역(Elpenor 판)은 \"δέομαι κύριε\"이다.",
+      "current_opinion_ko": "18:3(그곳은 OSHB lemma 113)과 같은 처리 원칙으로, 장면 속 듣는 이(천사들)에게 하는 존칭 \"내 주여 / my lord / señor mío\"를 본문에 두고, 마소라 모음·OSHB 분석에 따른 신적 칭호 독법을 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 마소라 모음(신적 칭호)을 우선하면 본문을 \"주여 / Lord / Señor\"로 바꾼다.",
+      "hard_points_ko": "crux: 18:3(lemma 113)과 달리 여기는 OSHB가 lemma 136으로 분석한다. 듣는 이는 복수, 호칭 형태는 복수(관례적 신적 칭호 형태), 19절 2인칭 동사·접미사는 단수이다. 이 말은 20절까지 이어진다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"내 주여\": 마소라 모음은 이 낱말을 하나님께 쓰는 칭호 \"주여\"(아도나이)로 읽는다.",
+          "en": "\"My lord\": the Masoretic vowels read this word as the divine title \"Lord\" (Adonai).",
+          "es": "«Señor mío»: las vocales masoréticas leen esta palabra como el título divino «Señor» (Adonai)."
+        }
+      ]
+    },
+    {
+      "id": "Gen.19.19",
+      "hebrew_sha256": "983a359a6d39ca03613732fe36b6d691a3d3c49ef708435240b171c3a513d102",
+      "translations": {
+        "ko": "보십시오, 주의 종이 주의 눈에 은혜를 입었고, 주께서 제 목숨을 살리시려고 저에게 베푸신 인자가 큽니다. 그러나 저는 산으로 피할 수 없습니다. 재앙이 저를 덮쳐 제가 죽을지도 모릅니다.",
+        "en": "Behold, your servant has found favor in your sight, and you have shown great kindness to me in saving my life. But I cannot escape to the hill country, lest disaster overtake me and I die.",
+        "es": "He aquí, ha hallado tu siervo gracia en tus ojos, y has engrandecido tu bondad que has hecho conmigo dándome la vida; pero yo no podré escapar al monte, no sea que me alcance el mal y muera."
+      },
+      "reason_ko": "הִנֵּה־נָא מָצָא עַבְדְּךָ חֵן בְּעֵינֶיךָ, 히필 וַתַּגְדֵּל חַסְדְּךָ אֲשֶׁר עָשִׂיתָ עִמָּדִי לְהַחֲיוֹת אֶת־נַפְשִׁי, 앞세운 וְאָנֹכִי לֹא אוּכַל לְהִמָּלֵט הָהָרָה, פֶּן־תִּדְבָּקַנִי הָרָעָה וָמַתִּי를 옮겼다. 2인칭은 모두 단수이다.",
+      "strongest_objection_ko": "ko \"주의 / 주께서\"는 2인칭 존칭인데, 18절 호칭 문제(사람인가 하나님인가)와 겹쳐 독자가 하나님으로 읽을 수 있다. חֶסֶד를 ko \"인자\", en \"kindness\", es \"bondad\"로 옮겨 깊이가 다르다.",
+      "current_opinion_ko": "ko 존칭 \"주\"는 18:3과 같은 방식이며 두 독법 모두에 맞는다. חֶסֶד는 이 맥락(생명을 살린 호의)에서 세 번역어가 같은 범위라고 본다.",
+      "reconsider_if_ko": "편집 방침이 חֶסֶד의 고정 번역어를 정하면 따른다.",
+      "hard_points_ko": "הָרָעָה(\"그 재앙/악\")는 관사가 붙어 있다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.20",
+      "hebrew_sha256": "c1ad50d0f2e7227aa758ebcdbe58bd3f644eb7d768b1098e0791d3fbf4152f32",
+      "translations": {
+        "ko": "보십시오, 이 성은 도망하기에 가깝고 작은 곳입니다. 제가 그리로 피하게 해 주십시오. 그곳은 작은 곳이 아닙니까? 그러면 제 목숨이 살 것입니다.\"",
+        "en": "Behold, this city is near enough to flee to, and it is a little one. Let me escape there—is it not a little one?—and my life will live.\"",
+        "es": "He aquí, esta ciudad está cerca para huir allá, y es pequeña; permíteme escapar allá —¿no es pequeña?— y vivirá mi alma»."
+      },
+      "reason_ko": "הִנֵּה־נָא הָעִיר הַזֹּאת קְרֹבָה לָנוּס שָׁמָּה וְהִיא מִצְעָר, 닢알 청유형 אִמָּלְטָה נָּא שָׁמָּה, 수사 의문 הֲלֹא מִצְעָר הִוא, וּתְחִי נַפְשִׁי를 옮겼다.",
+      "strongest_objection_ko": "en \"my life will live\"는 영어로 어색하다.",
+      "current_opinion_ko": "en은 \"my life will live\"로 동사를 원문대로 살렸다. 18절에서 열린 말이 여기서 닫힌다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "מִצְעָר(\"작은 것\")는 22절 צוֹעַר(소알)와 말놀이이다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.21",
+      "hebrew_sha256": "cbb2d9de852007449de18e955bbe604616e7d2e6d312fa83821420ffca86c035",
+      "translations": {
+        "ko": "그가 그에게 말하였다. \"보아라, 내가 이 일에서도 네 청을 들어주어, 네가 말한 그 성을 뒤엎지 않겠다.",
+        "en": "He said to him, \"Behold, I grant you this favor also, that I will not overthrow the city of which you have spoken.",
+        "es": "Y le dijo: «He aquí, también en esto te he concedido tu ruego: no derribaré la ciudad de que has hablado."
+      },
+      "reason_ko": "וַיֹּאמֶר אֵלָיו, 관용 הִנֵּה נָשָׂאתִי פָנֶיךָ(\"네 얼굴을 들었다\" 곧 청을 들어주었다) גַּם לַדָּבָר הַזֶּה, 부정 목적 לְבִלְתִּי הָפְכִּי אֶת־הָעִיר אֲשֶׁר דִּבַּרְתָּ를 옮겼다.",
+      "strongest_objection_ko": "완료 נָשָׂאתִי를 en 현재 \"grant\"로 옮겨 ko/es 완료와 다르다.",
+      "current_opinion_ko": "선언적 완료로 보아 en 현재형이 자연스럽다고 본다. 뜻은 같다. 관용구의 직역은 각주 후보로 둔다. 이 말은 22절에서 닫힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"네 청을 들어주어\"는 직역하면 \"네 얼굴을 들어\"이다.",
+          "en": "\"I grant you this favor\" is literally \"I have lifted up your face.\"",
+          "es": "«Te he concedido tu ruego» es literalmente «he alzado tu rostro»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.19.22",
+      "hebrew_sha256": "dab4567be031469e7fcc98fb62f900d17b44428c3e17a4a9b1a3d814f979e9a3",
+      "translations": {
+        "ko": "서둘러 그리로 피하여라. 네가 그곳에 이를 때까지 나는 아무 일도 할 수 없다.\" 그래서 그 성의 이름을 소알이라 불렀다.",
+        "en": "Hurry, escape there, for I can do nothing until you arrive there.\" Therefore the name of the city was called Zoar.",
+        "es": "Date prisa, escapa allá, porque nada podré hacer hasta que hayas llegado allí». Por eso se llamó el nombre de la ciudad Zoar."
+      },
+      "reason_ko": "피엘 명령 מַהֵר, 닢알 명령 הִמָּלֵט שָׁמָּה, 이유절 כִּי לֹא אוּכַל לַעֲשׂוֹת דָּבָר עַד־בֹּאֲךָ שָׁמָּה, 원인론 עַל־כֵּן קָרָא שֵׁם־הָעִיר צוֹעַר를 옮겼다. קָרָא(3남단)는 비인칭으로 보아 ko는 주어 없는 능동, en/es는 수동으로 옮겼다.",
+      "strongest_objection_ko": "קָרָא의 주어를 롯으로 보는 해석도 있다.",
+      "current_opinion_ko": "원문이 주어를 밝히지 않으므로 비인칭으로 둔다. 이름 풀이는 각주 후보로 둔다. 칠십인역(Elpenor 판)은 \"Σηγώρ\"이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"소알\"은 20절의 \"작은 곳\"(미츠아르)과 소리가 비슷하다.",
+          "en": "\"Zoar\" sounds like \"a little one\" (mits'ar) in verse 20.",
+          "es": "«Zoar» suena como «pequeña» (mits'ar) del versículo 20."
+        }
+      ]
+    }
+  ],
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.19.2",
+        "question_ko": "OSHB 주(L의 모음을 BHS와 다르게 읽음)가 וַהֲלַכְתֶּם 뒤에 있다. 어느 모음인지 미확인. 자음은 같아 뜻 차이는 작을 것으로 추정한다."
+      },
+      {
+        "verses": "Gen.19.18",
+        "question_ko": "אֲדֹנָי의 모음(신적 칭호, OSHB lemma 136)과 듣는 이 복수(אֲלֵהֶם)의 불일치. 자음 문제는 아니다. 칠십인역은 \"κύριε\"."
+      },
+      {
+        "verses": "Gen.19.16",
+        "question_ko": "마소라 본문 \"בְּחֶמְלַת יְהוָה עָלָיו\" 대 칠십인역(Elpenor 판) \"ἐν τῷ φείσασθαι Κύριον αὐτοῦ\". 같은 뜻의 번역으로 보인다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-04T03:24:04.046430+00:00",
+        "excerpt": "Gen.19.2 note after וַ/הֲלַכְתֶּ֣ם: \"We read one or more vowels in L differently from BHS.\"; 19:2 אֲדֹנַ֗/י lemma=113; 19:18 אֲדֹנָֽ/י lemma=136",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Genesis 19, part 1 (Elpenor / ellopos.net; edition not named on the page)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/19.asp",
+        "accessed_utc": "2026-12-04T04:25:00Z",
+        "excerpt": "19:2 \"ἰδοὺ κύριοι\" … \"καὶ εἶπαν· οὐχί\"; 19:5 \"ἵνα συγγενώμεθα αὐτοῖς\"; 19:9 \"εἶπαν δὲ αὐτῷ· ἀπόστα ἐκεῖ\"",
+        "via": "web-fetch subagent in this session"
+      },
+      {
+        "name": "Septuagint Genesis 19, part 2 (Elpenor / ellopos.net)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/19.asp?pg=2",
+        "accessed_utc": "2026-12-04T04:25:00Z",
+        "excerpt": "19:16 \"ἐν τῷ φείσασθαι Κύριον αὐτοῦ\"; 19:18 \"δέομαι κύριε\"; 19:19 \"εὗρεν ὁ παῖς σου ἔλεος\"",
+        "via": "web-fetch subagent in this session"
+      },
+      {
+        "name": "Septuagint Genesis 19, part 3 (Elpenor / ellopos.net)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/19.asp?pg=3",
+        "accessed_utc": "2026-12-04T04:25:00Z",
+        "excerpt": "19:20 \"ἥ ἐστι μικρά\"; 19:22 \"ἐκάλεσε τὸ ὄνομα τῆς πόλεως ἐκείνης Σηγώρ\"",
+        "via": "web-fetch subagent in this session"
+      }
+    ],
+    "assessment_ko": "의미를 바꾸는 히브리 자음 본문 이형은 확인하지 못했다. 19:2 모음 주석은 뜻을 바꾸지 않는 것으로 본다. 19:18 호칭은 모음·해석의 문제로 18:3과 같은 방식으로 처리했다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따르고 다른 독법은 각주 후보로 둔다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. 19:2 OSHB 주가 가리키는 정확한 모음을 확인하지 못했다. Elpenor 칠십인역 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진은 보지 않았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "19:18 '호칭은 단수 형태'가 OSHB 형태(Ncmpc, 복수)와 어긋남",
+        "19:22 reason '수동'이 ko 능동과 불일치",
+        "19:5 ko '끌어내라'의 강제 뉘앙스",
+        "19:2 סוּרוּ의 '돌이키다' 뜻이 ko/es에서 빠짐, en에 הִנֶּה 누락",
+        "19:15·17 es 'destruido'가 '쓸려 가다'와 불일치",
+        "19:19 ko '두렵습니다'는 원문에 없는 감정",
+        "칠십인역 인용은 두 파일로 확인 불가"
+      ],
+      "fixed": [
+        "19:18 형태는 복수(관례적 신적 칭호), 단수 번역은 해석이라고 명시",
+        "19:22 reason 수정",
+        "19:5 ko '데리고 나오너라'",
+        "19:2 ko '들르셔서', es 'os desviéis', en 'Look'",
+        "19:15·17 es 'barrido', 관련 설명 수정",
+        "19:19 ko '죽을지도 모릅니다'",
+        "칠십인역 인용은 이 실행의 웹 가져오기 보고에 근거함. 고치지 않음"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "19:18 '단수 형태' 오류(A와 같음)",
+        "19:2·18 설명이 18:3 처리를 서로 다르게 말함",
+        "19:7 '지시형'이라 했으나 형태는 미완료(HVhi2mp)",
+        "19:17·19 en 'hills' 복수가 הָהָרָה 단수와 불일치",
+        "19:2 en הִנֶּה 누락, 응답 כִּי 미번역"
+      ],
+      "fixed": [
+        "19:18 A와 같이 수정",
+        "19:2·18 설명을 '18:3은 lemma 113·카메츠, 처리 원칙은 같음'으로 맞춤",
+        "19:7 'אַל־נָא + 히필 미완료(금지)'",
+        "19:17·19 en 'hill country'",
+        "19:2 en 'Look', 응답 ko '오히려' / en 'rather' / es 'sino que'"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
