@@ -1,0 +1,353 @@
+{
+  "unit_id": "gen.19.23-38",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-04T04:45:00Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.19.23-38.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트 하나(Elpenor, 19장 3·4쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 발췌는 그 보고 그대로이다. 31~35절의 성적 표현은 원문 수준을 넘지 않게 직역하고 관용어 뜻만 각주 후보로 밝혔다. 윤리적 평가를 덧붙이지 않았다. 이 도시에(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "verses": [
+    {
+      "id": "Gen.19.23",
+      "hebrew_sha256": "26666d3a51a70c08fbee5b67ff185f00efe227f7de0ee327ba421f84c63a3f0d",
+      "translations": {
+        "ko": "해가 땅 위에 떠올랐을 때 롯이 소알에 이르렀다.",
+        "en": "The sun had risen on the earth when Lot came to Zoar.",
+        "es": "El sol había salido sobre la tierra cuando Lot llegó a Zoar."
+      },
+      "reason_ko": "주어를 앞세운 두 완료절 הַשֶּׁמֶשׁ יָצָא עַל־הָאָרֶץ와 וְלוֹט בָּא צֹעֲרָה(방향 접미 ה)를 동시 상황으로 옮겼다.",
+      "strongest_objection_ko": "두 절을 \"~때\"로 묶은 것은 해석이다. 원문은 나란한 두 완료절이다.",
+      "current_opinion_ko": "15절 \"동이 틀 무렵\"과 이어지는 시간 표시로 보아 시간절로 묶었다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.24",
+      "hebrew_sha256": "2a48db633a880960f2cbb4a28128ca1e5f383e7b6132bf2b59b890a9258355de",
+      "translations": {
+        "ko": "여호와께서 여호와께로부터 하늘에서 유황과 불을 소돔과 고모라 위에 비처럼 내리셨다.",
+        "en": "Then YHWH rained on Sodom and on Gomorrah sulfur and fire from YHWH out of heaven.",
+        "es": "Entonces YHWH hizo llover sobre Sodoma y sobre Gomorra azufre y fuego de parte de YHWH desde los cielos."
+      },
+      "reason_ko": "주어를 앞세운 וַיהוָה הִמְטִיר(히필 완료), עַל־סְדֹם וְעַל־עֲמֹרָה, 목적어 גָּפְרִית וָאֵשׁ, מֵאֵת יְהוָה מִן־הַשָּׁמָיִם를 옮겼다. 신명 יהוה가 두 번 나오며 둘 다 여호와/YHWH로 옮겼다.",
+      "strongest_objection_ko": "\"여호와께서 … 여호와께로부터\"는 같은 분을 다시 부른 히브리 문체(명사 반복)인지, 두 주체를 구별하는지 해석이 갈린다. 칠십인역(Elpenor 판)도 \"Κύριος … παρὰ Κυρίου\"로 두 번 쓴다.",
+      "current_opinion_ko": "원문의 반복을 세 언어 모두 그대로 두고 해석을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "crux: 신명 반복. ko 어순을 바꾸어 \"여호와께로부터 하늘에서\"를 앞에 모았다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.25",
+      "hebrew_sha256": "6d7e3fac7fffe24b5d2bd979f7f52395ea3dcb5fc5982706a09f61e28f96b1f5",
+      "translations": {
+        "ko": "그분이 그 성들과 온 평지와 그 성들에 사는 모든 사람과 땅에서 자라는 것을 뒤엎으셨다.",
+        "en": "And he overthrew those cities, and all the plain, and all the inhabitants of the cities, and what grew on the ground.",
+        "es": "Y derribó aquellas ciudades, y toda la llanura, con todos los habitantes de las ciudades y lo que crecía en la tierra."
+      },
+      "reason_ko": "וַיַּהֲפֹךְ의 네 목적어 אֶת־הֶעָרִים הָאֵל, וְאֵת כָּל־הַכִּכָּר, וְאֵת כָּל־יֹשְׁבֵי הֶעָרִים, וְצֶמַח הָאֲדָמָה를 옮겼다. הפך는 19:21과 같이 ko \"뒤엎다\", en \"overthrow\", es \"derribar\"로 옮겼다.",
+      "strongest_objection_ko": "ko \"그 성들\"은 הָאֵל(\"이\")의 지시를 \"그\"로 옮겼다.",
+      "current_opinion_ko": "ko 서술 문맥에서 자연스러운 지시어이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.26",
+      "hebrew_sha256": "3c40ac60f78d9101817250c223a5d0fa457a5a912402ff094a27183371d2e3a7",
+      "translations": {
+        "ko": "그러나 롯의 아내는 그의 뒤에서 돌아보다가 소금 기둥이 되었다.",
+        "en": "But Lot's wife, behind him, looked back, and she became a pillar of salt.",
+        "es": "Pero la mujer de Lot miró atrás, a espaldas de él, y se volvió columna de sal."
+      },
+      "reason_ko": "וַתַּבֵּט אִשְׁתּוֹ מֵאַחֲרָיו, וַתְּהִי נְצִיב מֶלַח를 옮겼다. אִשְׁתּוֹ(\"그의 아내\")의 \"그\"를 롯으로 밝혔다.",
+      "strongest_objection_ko": "\"롯의\"는 원문에 없는 이름 보충이다. מֵאַחֲרָיו는 \"그의 뒤에서\"(아내의 위치)와 \"그의 뒤를\"(돌아본 방향) 둘 다 가능하다.",
+      "current_opinion_ko": "25절 주어가 하나님이므로 혼동을 막으려고 세 언어 모두 \"롯의\"를 보충했다. מֵאַחֲרָיו는 아내의 위치로 읽었다.",
+      "reconsider_if_ko": "편집 방침이 이름 보충을 금하면 \"그의 아내\"로 바꾼다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.27",
+      "hebrew_sha256": "79b3a5d426f08dca886e15fbb54f73d6580be3bebbb786abccbc81bcd85589a7",
+      "translations": {
+        "ko": "아브라함은 아침 일찍 일어나, 전에 여호와 앞에 서 있던 곳으로 갔다.",
+        "en": "Abraham rose early in the morning and went to the place where he had stood before YHWH.",
+        "es": "Abraham madrugó y fue al lugar donde había estado delante de YHWH."
+      },
+      "reason_ko": "히필 וַיַּשְׁכֵּם אַבְרָהָם בַּבֹּקֶר, אֶל־הַמָּקוֹם אֲשֶׁר־עָמַד שָׁם אֶת־פְּנֵי יְהוָה를 옮겼다. 18:22과 이어진다.",
+      "strongest_objection_ko": "원문에는 \"가다\" 동사가 없다. 세 언어 모두 \"갔다 / went / fue\"를 보충했다.",
+      "current_opinion_ko": "אֶל(\"~으로\")이 이동을 함축하므로 최소 보충으로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.28",
+      "hebrew_sha256": "f9f72c8fa47070e5404c89ab1ee245892552e1944bb519e38aef79873ef45c1a",
+      "translations": {
+        "ko": "그가 소돔과 고모라 쪽과 온 평지 땅 쪽을 내려다보니, 보라, 그 땅에서 연기가 가마의 연기처럼 치솟고 있었다.",
+        "en": "He looked down toward Sodom and Gomorrah and toward all the land of the plain, and he saw, and behold, the smoke of the land went up like the smoke of a kiln.",
+        "es": "Y miró hacia abajo, hacia Sodoma y Gomorra, y hacia toda la tierra de la llanura, y vio, y he aquí que el humo de la tierra subía como el humo de un horno."
+      },
+      "reason_ko": "히필 וַיַּשְׁקֵף עַל־פְּנֵי סְדֹם וַעֲמֹרָה וְעַל־כָּל־פְּנֵי אֶרֶץ הַכִּכָּר, וַיַּרְא, וְהִנֵּה עָלָה קִיטֹר הָאָרֶץ כְּקִיטֹר הַכִּבְשָׁן을 옮겼다.",
+      "strongest_objection_ko": "ko는 וַיַּרְא를 \"보니\"로 앞 동사에 합쳤다. כִּבְשָׁן은 \"가마/용광로\" 중 어느 것인지 정해지지 않는다.",
+      "current_opinion_ko": "ko 합침은 관용이다. es도 \"miró hacia abajo\"로 내려다봄을 살렸다. כִּבְשָׁן은 ko \"가마\", en \"kiln\", es \"horno\"로 같은 범위로 옮겼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.29",
+      "hebrew_sha256": "686ecf045ac825d8f3bdffbbd33e62377af04daeff810e13b0535d9d3165ea40",
+      "translations": {
+        "ko": "하나님께서 평지의 성들을 멸하실 때에 아브라함을 기억하셨다. 그리고 롯이 살던 성들을 뒤엎으실 때에 롯을 그 뒤엎음 가운데서 내보내셨다.",
+        "en": "So it was that, when God destroyed the cities of the plain, God remembered Abraham and sent Lot out of the midst of the overthrow, when he overthrew the cities in which Lot had lived.",
+        "es": "Así, cuando Dios destruyó las ciudades de la llanura, Dios se acordó de Abraham y envió a Lot fuera de en medio del derribo, cuando derribó las ciudades donde Lot habitaba."
+      },
+      "reason_ko": "וַיְהִי בְּשַׁחֵת אֱלֹהִים אֶת־עָרֵי הַכִּכָּר, וַיִּזְכֹּר אֱלֹהִים אֶת־אַבְרָהָם, 피엘 וַיְשַׁלַּח אֶת־לוֹט מִתּוֹךְ הַהֲפֵכָה, בַּהֲפֹךְ אֶת־הֶעָרִים אֲשֶׁר־יָשַׁב בָּהֵן לוֹט를 옮겼다. 이 절은 אֱלֹהִים을 쓰므로 \"하나님 / God / Dios\"로 옮겼다.",
+      "strongest_objection_ko": "ko는 두 번째 אֱלֹהִים을 생략했다. 명사 הֲפֵכָה와 부정사 הֲפֹךְ의 말놀이가 en/es만큼 ko에서 드러나지 않는다.",
+      "current_opinion_ko": "ko \"뒤엎음 / 뒤엎으실\"로 같은 어근을 살렸다. 주어 반복 생략은 ko 관용이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.30",
+      "hebrew_sha256": "53a59fd96b82b396c154d41568dda1f27767a1ffb2fd31c6dcb8e90942f92328",
+      "translations": {
+        "ko": "롯은 소알에서 올라가 두 딸과 함께 산에서 살았다. 소알에 사는 것이 두려웠기 때문이다. 그는 두 딸과 함께 동굴에서 살았다.",
+        "en": "Now Lot went up out of Zoar and lived in the hill country with his two daughters, for he was afraid to live in Zoar. So he lived in a cave, he and his two daughters.",
+        "es": "Lot subió de Zoar y habitó en el monte, y sus dos hijas con él, porque tuvo miedo de quedarse en Zoar; y habitó en una cueva, él y sus dos hijas."
+      },
+      "reason_ko": "וַיַּעַל לוֹט מִצּוֹעַר וַיֵּשֶׁב בָּהָר וּשְׁתֵּי בְנֹתָיו עִמּוֹ, 이유절 כִּי יָרֵא לָשֶׁבֶת בְּצוֹעַר, וַיֵּשֶׁב בַּמְּעָרָה הוּא וּשְׁתֵּי בְנֹתָיו를 옮겼다. בָּהָר는 19:17과 같이 en \"hill country\"로 옮겼다.",
+      "strongest_objection_ko": "בַּמְּעָרָה에는 관사가 있어 \"그 동굴\"인데 en/es는 부정관사로 옮겼다.",
+      "current_opinion_ko": "처음 나오는 장소의 히브리 관사는 영어·스페인어 부정관사가 자연스럽다고 본다. ko는 관사가 없다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.31",
+      "hebrew_sha256": "bdfe16804e5512c088b9ed3afca41a38de4573f23bf937fef24248c9951dc59e",
+      "translations": {
+        "ko": "맏딸이 작은딸에게 말하였다. \"우리 아버지는 늙었고, 온 세상의 관습대로 우리에게 들어올 남자가 땅에 없다.",
+        "en": "And the firstborn said to the younger, \"Our father is old, and there is not a man in the land to come in to us after the manner of all the earth.",
+        "es": "Y la mayor dijo a la menor: «Nuestro padre es viejo, y no hay varón en la tierra que entre a nosotras conforme a la costumbre de toda la tierra."
+      },
+      "reason_ko": "וַתֹּאמֶר הַבְּכִירָה אֶל־הַצְּעִירָה, אָבִינוּ זָקֵן, וְאִישׁ אֵין בָּאָרֶץ לָבוֹא עָלֵינוּ כְּדֶרֶךְ כָּל־הָאָרֶץ를 옮겼다. לָבוֹא עַל(\"~에게 들어오다\")은 성관계를 뜻하는 관용어로 직역했다.",
+      "strongest_objection_ko": "בָּאָרֶץ는 \"이 지방에\"인지 \"온 세상에\"인지 해석이 갈린다(딸들이 온 세상이 멸망한 것으로 여겼다는 해석).",
+      "current_opinion_ko": "원문대로 지시어 없이 \"땅 / the land / la tierra\"로 두고 해석은 덧붙이지 않는다. 관용어의 뜻은 각주 후보로 둔다. 이 말은 32절에서 닫힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"우리에게 들어올\"은 잠자리를 같이한다는 관용 표현이다. 혼인의 뜻은 \"온 세상의 관습대로\"에서 나온다.",
+          "en": "\"Come in to us\" is an idiom for sexual relations; the sense of marriage comes from \"after the manner of all the earth.\"",
+          "es": "«Entre a nosotras» es un modismo para la unión sexual; el sentido de matrimonio viene de «conforme a la costumbre de toda la tierra»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.19.32",
+      "hebrew_sha256": "b70d56a815d68bf43bae315a07cfc078cf3a8258e0a8ee549fd84046964a4a9a",
+      "translations": {
+        "ko": "자, 우리가 아버지께 포도주를 마시게 하고 그와 잠자리를 같이하여, 우리 아버지에게서 자손을 이어 가자.\"",
+        "en": "Come, let us make our father drink wine, and let us lie with him, that we may preserve offspring from our father.\"",
+        "es": "Ven, demos a beber vino a nuestro padre, y acostémonos con él, para que conservemos descendencia de nuestro padre»."
+      },
+      "reason_ko": "명령 לְכָה, 히필 미완료 נַשְׁקֶה אֶת־אָבִינוּ יַיִן, 청유형 וְנִשְׁכְּבָה עִמּוֹ, 피엘 וּנְחַיֶּה מֵאָבִינוּ זָרַע를 옮겼다. שָׁכַב עִם/אֶת(\"~와 함께 눕다\")는 성관계를 뜻하는 원문 표현이다. ko \"잠자리를 같이하다\", en \"lie with\", es \"acostarse con\"으로 원문 수준 그대로 옮기고 더 자세히 풀지 않았다.",
+      "strongest_objection_ko": "נְחַיֶּה … זָרַע(\"씨를 살리다\")를 ko \"자손을 이어 가다\"로 풀었다.",
+      "current_opinion_ko": "원문의 목적(후손 보존)을 그대로 옮기고 윤리적 평가를 덧붙이지 않았다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.33",
+      "hebrew_sha256": "5ca8fde16df1c4fc768b6e86c4c5811e4c9ed5d803dbe0192bd674f86d9ee08d",
+      "translations": {
+        "ko": "그날 밤 그들은 아버지에게 포도주를 마시게 하였다. 맏딸이 들어가 아버지와 잠자리를 같이하였으나, 그는 딸이 눕는 것도 일어나는 것도 알지 못하였다.",
+        "en": "So they made their father drink wine that night, and the firstborn went in and lay with her father; he did not know when she lay down or when she arose.",
+        "es": "Y dieron a beber vino a su padre aquella noche; y entró la mayor y se acostó con su padre, y él no supo cuándo ella se acostó ni cuándo se levantó."
+      },
+      "reason_ko": "히필 וַתַּשְׁקֶיןָ(3여복) אֶת־אֲבִיהֶן יַיִן בַּלַּיְלָה הוּא, וַתָּבֹא הַבְּכִירָה וַתִּשְׁכַּב אֶת־אָבִיהָ, וְלֹא־יָדַע בְּשִׁכְבָהּ וּבְקוּמָהּ를 옮겼다. שָׁכַב עִם/אֶת(\"~와 함께 눕다\")는 성관계를 뜻하는 원문 표현이다. ko \"잠자리를 같이하다\", en \"lie with\", es \"acostarse con\"으로 원문 수준 그대로 옮기고 더 자세히 풀지 않았다.",
+      "strongest_objection_ko": "וַתִּשְׁכַּב אֶת־אָבִיהָ는 35절 עִמּוֹ와 달리 전치사 אֶת를 쓴다. 이 차이를 번역에서 구별하지 않았다.",
+      "current_opinion_ko": "두 전치사 모두 \"~와 함께\"로 읽힌다고 보아 같은 번역어를 썼다. 차이는 여기 기록한다.",
+      "reconsider_if_ko": "편집 방침이 전치사 차이를 번역에 드러내라고 하면 따른다.",
+      "hard_points_ko": "complex_markup: וּבְקׄוּמָהּ에 마소라 특수점(puncta extraordinaria)이 있다. 패킷 인코딩상 U+05C4가 ק 바로 뒤에 있어 ק 위의 점으로 표기되어 있다. 실제 사본에서 어느 글자 위인지는 사진으로 확인하지 못했다. raw XML 주: \"Puncta extraordinaria -- a \\u05c4 is used to mark such marks in the text when they are above the line and a \\u05c5 when they are below the line.\" 35절 같은 낱말 וּבְקֻמָהּ는 ו 없는 철자이고 점도 없다. 이 표시의 기능은 패킷이 설명하지 않는다. 뜻(\"그녀가 일어날 때\")은 같으므로 번역에 반영하지 않고 평탄화하지 않은 채 기록한다. הוּא(\"그\")는 여성 명사가 아닌 לַיְלָה에 맞는 지시어이다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.34",
+      "hebrew_sha256": "c3799bae5878d444081063f05f7e2d22bb237d95d548b06358eaa8dd8b74c10e",
+      "translations": {
+        "ko": "이튿날 맏딸이 작은딸에게 말하였다. \"보아라, 어젯밤에는 내가 아버지와 잠자리를 같이하였다. 오늘 밤에도 그에게 포도주를 마시게 하자. 그리고 너도 들어가 그와 잠자리를 같이하여, 우리 아버지에게서 자손을 이어 가자.\"",
+        "en": "The next day the firstborn said to the younger, \"Look, I lay last night with my father. Let us make him drink wine tonight also; then you go in and lie with him, that we may preserve offspring from our father.\"",
+        "es": "Al día siguiente dijo la mayor a la menor: «He aquí, yo me acosté anoche con mi padre; démosle a beber vino también esta noche, y entra tú y acuéstate con él, para que conservemos descendencia de nuestro padre»."
+      },
+      "reason_ko": "וַיְהִי מִמָּחֳרָת, וַתֹּאמֶר הַבְּכִירָה אֶל־הַצְּעִירָה, הֵן־שָׁכַבְתִּי אֶמֶשׁ אֶת־אָבִי, 청유형 + 접미사 נַשְׁקֶנּוּ יַיִן גַּם־הַלַּיְלָה, 2여단 명령 וּבֹאִי שִׁכְבִי עִמּוֹ, וּנְחַיֶּה מֵאָבִינוּ זָרַע를 옮겼다. שָׁכַב עִם/אֶת(\"~와 함께 눕다\")는 성관계를 뜻하는 원문 표현이다. ko \"잠자리를 같이하다\", en \"lie with\", es \"acostarse con\"으로 원문 수준 그대로 옮기고 더 자세히 풀지 않았다.",
+      "strongest_objection_ko": "אָבִי(\"내 아버지\")를 ko는 \"아버지\"로만 옮겼다.",
+      "current_opinion_ko": "ko 관용상 소유 표시를 생략했다. en/es는 \"my father / mi padre\"로 살렸다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.35",
+      "hebrew_sha256": "8cba2d837bf9a4a3baa16ad9db678552ef69628d40d0020b76f0fc2c9c2919b6",
+      "translations": {
+        "ko": "그날 밤에도 그들은 아버지에게 포도주를 마시게 하였다. 작은딸이 일어나 그와 잠자리를 같이하였으나, 그는 딸이 눕는 것도 일어나는 것도 알지 못하였다.",
+        "en": "So they made their father drink wine that night also, and the younger arose and lay with him; he did not know when she lay down or when she arose.",
+        "es": "También aquella noche dieron a beber vino a su padre; y se levantó la menor y se acostó con él, y él no supo cuándo ella se acostó ni cuándo se levantó."
+      },
+      "reason_ko": "וַתַּשְׁקֶיןָ גַּם בַּלַּיְלָה הַהוּא אֶת־אֲבִיהֶן יָיִן, וַתָּקָם הַצְּעִירָה וַתִּשְׁכַּב עִמּוֹ, וְלֹא־יָדַע בְּשִׁכְבָהּ וּבְקֻמָהּ를 옮겼다. שָׁכַב עִם/אֶת(\"~와 함께 눕다\")는 성관계를 뜻하는 원문 표현이다. ko \"잠자리를 같이하다\", en \"lie with\", es \"acostarse con\"으로 원문 수준 그대로 옮기고 더 자세히 풀지 않았다.",
+      "strongest_objection_ko": "33절 \"들어가\"(וַתָּבֹא)와 달리 여기는 \"일어나\"(וַתָּקָם)이다.",
+      "current_opinion_ko": "원문 동사 차이를 세 언어 모두 살렸다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.36",
+      "hebrew_sha256": "c756a7f30cf36fc69c8d866314cebdc98b2c73277fe81c051bee482978f7fa1c",
+      "translations": {
+        "ko": "이렇게 롯의 두 딸이 아버지로 말미암아 임신하였다.",
+        "en": "Thus both the daughters of Lot became pregnant by their father.",
+        "es": "Así concibieron las dos hijas de Lot de su padre."
+      },
+      "reason_ko": "וַתַּהֲרֶיןָ(3여복) שְׁתֵּי בְנוֹת־לוֹט מֵאֲבִיהֶן을 옮겼다.",
+      "strongest_objection_ko": "ko \"이렇게 / Thus / Así\"는 바브 연속형을 요약 연결로 옮긴 해석이다.",
+      "current_opinion_ko": "앞 장면의 결과를 말하는 요약절로 보아 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.19.37",
+      "hebrew_sha256": "0e2505c40a93add318adf9d46002490cf387ac77f50e27177b441dab118cd720",
+      "translations": {
+        "ko": "맏딸은 아들을 낳고 그 이름을 모압이라 하였다. 그는 오늘날까지 모압의 조상이다.",
+        "en": "The firstborn bore a son and called his name Moab. He is the father of Moab to this day.",
+        "es": "La mayor dio a luz un hijo, y llamó su nombre Moab; este es el padre de Moab hasta hoy."
+      },
+      "reason_ko": "וַתֵּלֶד הַבְּכִירָה בֵּן, וַתִּקְרָא שְׁמוֹ מוֹאָב, הוּא אֲבִי־מוֹאָב עַד־הַיּוֹם을 옮겼다. אֲבִי는 ko \"조상\", en/es \"father/padre\"로 옮겼다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 이름 풀이 \"λέγουσα· ἐκ τοῦ πατρός μου\"(내 아버지에게서)를 더한다. 마소라 본문에는 없다.",
+      "current_opinion_ko": "본문은 마소라 본문을 따르고 칠십인역 추가구를 각주 후보로 둔다. ko \"조상\"은 민족의 시조를 뜻하는 관용 풀이이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역에는 \"'내 아버지에게서'라고 하며\"가 더 있다. \"모압\"을 \"아버지에게서\"라는 말과 연결한 풀이이다.",
+          "en": "The Septuagint adds \"saying, 'From my father,'\" linking the name Moab with \"from father.\"",
+          "es": "La Septuaginta añade «diciendo: \"De mi padre\"», relacionando el nombre Moab con «del padre»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.19.38",
+      "hebrew_sha256": "9c489be1b56de7468764117d3b5be3cb49469961a719596393372c39c70f73b7",
+      "translations": {
+        "ko": "작은딸도 아들을 낳고 그 이름을 벤암미라 하였다. 그는 오늘날까지 암몬 자손의 조상이다.",
+        "en": "The younger also bore a son and called his name Ben-ammi. He is the father of the sons of Ammon to this day.",
+        "es": "La menor también dio a luz un hijo, y llamó su nombre Ben-ammi; este es el padre de los hijos de Amón hasta hoy."
+      },
+      "reason_ko": "주어를 앞세운 וְהַצְּעִירָה גַם־הִוא יָלְדָה בֵּן(완료), וַתִּקְרָא שְׁמוֹ בֶּן־עַמִּי, הוּא אֲבִי בְנֵי־עַמּוֹן עַד־הַיּוֹם을 옮겼다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 이름을 \"᾿Αμμάν\"으로 적고 \"λέγουσα· υἱὸς γένους μου\"(내 겨레의 아들)를 더한다.",
+      "current_opinion_ko": "본문은 마소라 본문을 따르고 이름 뜻과 칠십인역 독법을 각주 후보로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"벤암미\"는 \"내 백성(친족)의 아들\"이라는 뜻이다. 칠십인역은 이름을 \"암만\"으로 적고 \"'내 겨레의 아들'이라고 하며\"를 더한다.",
+          "en": "\"Ben-ammi\" means \"son of my people (kin).\" The Septuagint names him \"Amman\" and adds \"saying, 'Son of my kin.'\"",
+          "es": "«Ben-ammi» significa «hijo de mi pueblo (parentela)». La Septuaginta lo llama «Ammán» y añade «diciendo: \"Hijo de mi linaje\"»."
+        }
+      ]
+    }
+  ],
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.19.24",
+        "question_ko": "신명 반복(יְהוָה … מֵאֵת יְהוָה). 칠십인역(Elpenor 판) \"Κύριος … παρὰ Κυρίου\"도 같다. 이형 문제가 아니라 해석 문제이다."
+      },
+      {
+        "verses": "Gen.19.33",
+        "question_ko": "וּבְקׄוּמָהּ의 특수점(패킷 인코딩상 ק 뒤)과 완전 철자(ו). 35절 וּבְקֻמָהּ는 결여 철자이다. 뜻은 같다."
+      },
+      {
+        "verses": "Gen.19.37-38",
+        "question_ko": "칠십인역(Elpenor 판)은 이름 풀이 구(\"ἐκ τοῦ πατρός μου\", \"υἱὸς γένους μου\")를 더하고 38절 이름을 \"᾿Αμμάν\"으로 적는다. 다른 히브리 대본의 흔적인지 설명적 확장인지 판단하지 못했다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-04T03:29:57.565958+00:00",
+        "excerpt": "Gen.19.33 וּ/בְ/קׄוּמָֽ/הּ with note \"Puncta extraordinaria -- a \\u05c4 is used to mark such marks in the text when they are above the line…\"",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Genesis 19, part 3 (Elpenor / ellopos.net; edition not named on the page)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/19.asp?pg=3",
+        "accessed_utc": "2026-12-04T04:45:00Z",
+        "excerpt": "19:24 \"καὶ Κύριος ἔβρεξεν ἐπὶ Σόδομα καὶ Γόμορρα θεῖον, καὶ πῦρ παρὰ Κυρίου ἐξ οὐρανοῦ\"; 19:26 \"καὶ ἐγένετο στήλη ἁλός\"; 19:29 \"ἐμνήσθη ὁ Θεὸς τοῦ ῾Αβραάμ\"",
+        "via": "web-fetch subagent in this session"
+      },
+      {
+        "name": "Septuagint Genesis 19, part 4 (Elpenor / ellopos.net)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/19.asp?pg=4",
+        "accessed_utc": "2026-12-04T04:45:00Z",
+        "excerpt": "19:37 \"ἐκάλεσε τὸ ὄνομα αὐτοῦ Μωὰβ λέγουσα· ἐκ τοῦ πατρός μου\"; 19:38 \"ἐκάλεσε τὸ ὄνομα αὐτοῦ ᾿Αμμάν, λέγουσα· υἱὸς γένους μου\"",
+        "via": "web-fetch subagent in this session"
+      }
+    ],
+    "assessment_ko": "의미를 바꾸는 히브리 자음 본문 이형은 확인하지 못했다. 19:33 특수점과 철자 차이는 뜻을 바꾸지 않는다. 37~38절 칠십인역 추가구는 각주 후보로 둔다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따른다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. 37~38절 칠십인역 추가구의 다른 증거 여부를 판단하지 못했다. Elpenor 칠십인역 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진(19:33 특수점 포함)은 보지 않았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "19:31 ko '이 땅'에 원문에 없는 지시어",
+        "19:32 en 'we will'(청유형 아님), es 'conservaremos'(목적절 아님)",
+        "19:29 칠십인역 인용이 주어 생략의 근거가 못 됨",
+        "19:28 es에 '내려다봄' 누락",
+        "19:31 각주가 '혼인'으로 뜻을 좁힘",
+        "19:38 en 'people of Ammon'이 ko/es '자손'과 다름",
+        "19:26 es 'estatua'(경미)"
+      ],
+      "fixed": [
+        "19:31 ko '땅에'",
+        "19:32 en 'let us lie', es 'para que conservemos'",
+        "19:29 칠십인역 인용 삭제",
+        "19:28 es 'miró hacia abajo'",
+        "19:31 각주를 '잠자리 관용, 혼인 뜻은 관습 구에서'로 수정",
+        "19:38 en 'sons of Ammon'",
+        "19:26 es 'columna de sal'"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "19:33 특수점 위치를 'ו 위'로 적었으나 패킷 인코딩상 ק 뒤",
+        "19:32 en 청유형 불일치(A와 같음)",
+        "19:32 es 목적절 불일치(A와 같음)",
+        "19:38 각주 es 'Amán'이 하만과 혼동",
+        "19:24 en 두 번째 עַל 미반영(사소)"
+      ],
+      "fixed": [
+        "19:33 인코딩상 ק 뒤, 사본 위치 미확인으로 수정",
+        "19:32 A와 같이 수정",
+        "19:38 es 'Ammán'",
+        "19:24 en 'on Sodom and on Gomorrah'"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
