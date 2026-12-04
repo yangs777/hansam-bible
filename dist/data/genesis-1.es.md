@@ -1,6 +1,6 @@
 # Génesis 1
 
-Hansam Yang · Original Bible · v0.4.50
+Hansam Yang · Original Bible · v0.4.51
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -229,6 +229,10 @@ Previous v0.4.49
 Al comienzo, Dios creó los cielos y la tierra.
 
 Previous v0.4.5
+
+Al comienzo, Dios creó los cielos y la tierra.
+
+Previous v0.4.50
 
 Al comienzo, Dios creó los cielos y la tierra.
 
@@ -468,6 +472,10 @@ Previous v0.4.5
 
 La tierra estaba sin forma y vacía; la oscuridad cubría la superficie del abismo, y un viento de Dios se cernía sobre la superficie de las aguas.
 
+Previous v0.4.50
+
+La tierra estaba sin forma y vacía; la oscuridad cubría la superficie del abismo, y un viento de Dios se cernía sobre la superficie de las aguas.
+
 Previous v0.4.6
 
 La tierra estaba sin forma y vacía; la oscuridad cubría la superficie del abismo, y un viento de Dios se cernía sobre la superficie de las aguas.
@@ -704,6 +712,10 @@ Previous v0.4.5
 
 Dios dijo: «Que haya luz». Y hubo luz.
 
+Previous v0.4.50
+
+Dios dijo: «Que haya luz». Y hubo luz.
+
 Previous v0.4.6
 
 Dios dijo: «Que haya luz». Y hubo luz.
@@ -934,6 +946,10 @@ Previous v0.4.5
 
 Dios vio que la luz era buena y separó la luz de la oscuridad.
 
+Previous v0.4.50
+
+Dios vio que la luz era buena y separó la luz de la oscuridad.
+
 Previous v0.4.6
 
 Dios vio que la luz era buena y separó la luz de la oscuridad.
@@ -1161,6 +1177,10 @@ Previous v0.4.49
 Dios llamó Día a la luz, y a la oscuridad la llamó Noche. Llegó la tarde y llegó la mañana: un día.
 
 Previous v0.4.5
+
+Dios llamó Día a la luz, y a la oscuridad la llamó Noche. Llegó la tarde y llegó la mañana: un día.
+
+Previous v0.4.50
 
 Dios llamó Día a la luz, y a la oscuridad la llamó Noche. Llegó la tarde y llegó la mañana: un día.
 
@@ -1400,6 +1420,10 @@ Previous v0.4.5
 
 Dios dijo: «Que haya una bóveda en medio de las aguas, que separe unas aguas de otras».
 
+Previous v0.4.50
+
+Dios dijo: «Que haya una bóveda en medio de las aguas, que separe unas aguas de otras».
+
 Previous v0.4.6
 
 Dios dijo: «Que haya una bóveda en medio de las aguas, que separe unas aguas de otras».
@@ -1627,6 +1651,10 @@ Previous v0.4.49
 Dios hizo la bóveda y separó las aguas que estaban debajo de ella de las que estaban encima. Y así fue.
 
 Previous v0.4.5
+
+Dios hizo la bóveda y separó las aguas que estaban debajo de ella de las que estaban encima. Y así fue.
+
+Previous v0.4.50
 
 Dios hizo la bóveda y separó las aguas que estaban debajo de ella de las que estaban encima. Y así fue.
 
@@ -1860,6 +1888,10 @@ Previous v0.4.5
 
 Dios llamó Cielo a la bóveda. Llegó la tarde y llegó la mañana: un segundo día.
 
+Previous v0.4.50
+
+Dios llamó Cielo a la bóveda. Llegó la tarde y llegó la mañana: un segundo día.
+
 Previous v0.4.6
 
 Dios llamó Cielo a la bóveda. Llegó la tarde y llegó la mañana: un segundo día.
@@ -2087,6 +2119,10 @@ Previous v0.4.49
 Dios dijo: «Que las aguas bajo el cielo se reúnan en un solo lugar y aparezca lo seco». Y así fue.
 
 Previous v0.4.5
+
+Dios dijo: «Que las aguas bajo el cielo se reúnan en un solo lugar y aparezca lo seco». Y así fue.
+
+Previous v0.4.50
 
 Dios dijo: «Que las aguas bajo el cielo se reúnan en un solo lugar y aparezca lo seco». Y así fue.
 
@@ -2320,6 +2356,10 @@ Previous v0.4.5
 
 Dios llamó Tierra a lo seco, y a la reunión de las aguas la llamó Mares. Dios vio que era bueno.
 
+Previous v0.4.50
+
+Dios llamó Tierra a lo seco, y a la reunión de las aguas la llamó Mares. Dios vio que era bueno.
+
 Previous v0.4.6
 
 Dios llamó Tierra a lo seco, y a la reunión de las aguas la llamó Mares. Dios vio que era bueno.
@@ -2547,6 +2587,10 @@ Previous v0.4.49
 Dios dijo: «Que la tierra haga brotar vegetación: plantas que produzcan semilla y árboles frutales que den fruto según sus clases, con semilla dentro del fruto, sobre la tierra». Y así fue.
 
 Previous v0.4.5
+
+Dios dijo: «Que la tierra haga brotar vegetación: plantas que produzcan semilla y árboles frutales que den fruto según sus clases, con semilla dentro del fruto, sobre la tierra». Y así fue.
+
+Previous v0.4.50
 
 Dios dijo: «Que la tierra haga brotar vegetación: plantas que produzcan semilla y árboles frutales que den fruto según sus clases, con semilla dentro del fruto, sobre la tierra». Y así fue.
 
@@ -2780,6 +2824,10 @@ Previous v0.4.5
 
 La tierra produjo vegetación: plantas que daban semilla según sus clases y árboles que daban fruto con semilla dentro, según sus clases. Dios vio que era bueno.
 
+Previous v0.4.50
+
+La tierra produjo vegetación: plantas que daban semilla según sus clases y árboles que daban fruto con semilla dentro, según sus clases. Dios vio que era bueno.
+
 Previous v0.4.6
 
 La tierra produjo vegetación: plantas que daban semilla según sus clases y árboles que daban fruto con semilla dentro, según sus clases. Dios vio que era bueno.
@@ -3007,6 +3055,10 @@ Previous v0.4.49
 Llegó la tarde y llegó la mañana: un tercer día.
 
 Previous v0.4.5
+
+Llegó la tarde y llegó la mañana: un tercer día.
+
+Previous v0.4.50
 
 Llegó la tarde y llegó la mañana: un tercer día.
 
@@ -3240,6 +3292,10 @@ Previous v0.4.5
 
 Dios dijo: «Que haya luminarias en la bóveda del cielo para separar el día de la noche, y que sirvan para señalar signos, tiempos señalados, días y años.
 
+Previous v0.4.50
+
+Dios dijo: «Que haya luminarias en la bóveda del cielo para separar el día de la noche, y que sirvan para señalar signos, tiempos señalados, días y años.
+
 Previous v0.4.6
 
 Dios dijo: «Que haya luminarias en la bóveda del cielo para separar el día de la noche, y que sirvan para señalar signos, tiempos señalados, días y años.
@@ -3467,6 +3523,10 @@ Previous v0.4.49
 Que sean luminarias en la bóveda del cielo para alumbrar la tierra». Y así fue.
 
 Previous v0.4.5
+
+Que sean luminarias en la bóveda del cielo para alumbrar la tierra». Y así fue.
+
+Previous v0.4.50
 
 Que sean luminarias en la bóveda del cielo para alumbrar la tierra». Y así fue.
 
@@ -3700,6 +3760,10 @@ Previous v0.4.5
 
 Dios hizo las dos grandes luminarias: la mayor para regir el día y la menor para regir la noche, y también las estrellas.
 
+Previous v0.4.50
+
+Dios hizo las dos grandes luminarias: la mayor para regir el día y la menor para regir la noche, y también las estrellas.
+
 Previous v0.4.6
 
 Dios hizo las dos grandes luminarias: la mayor para regir el día y la menor para regir la noche, y también las estrellas.
@@ -3927,6 +3991,10 @@ Previous v0.4.49
 Dios las puso en la bóveda del cielo para alumbrar la tierra,
 
 Previous v0.4.5
+
+Dios las puso en la bóveda del cielo para alumbrar la tierra,
+
+Previous v0.4.50
 
 Dios las puso en la bóveda del cielo para alumbrar la tierra,
 
@@ -4160,6 +4228,10 @@ Previous v0.4.5
 
 para regir el día y la noche y separar la luz de la oscuridad. Dios vio que era bueno.
 
+Previous v0.4.50
+
+para regir el día y la noche y separar la luz de la oscuridad. Dios vio que era bueno.
+
 Previous v0.4.6
 
 para regir el día y la noche y separar la luz de la oscuridad. Dios vio que era bueno.
@@ -4387,6 +4459,10 @@ Previous v0.4.49
 Llegó la tarde y llegó la mañana: un cuarto día.
 
 Previous v0.4.5
+
+Llegó la tarde y llegó la mañana: un cuarto día.
+
+Previous v0.4.50
 
 Llegó la tarde y llegó la mañana: un cuarto día.
 
@@ -4620,6 +4696,10 @@ Previous v0.4.5
 
 Dios dijo: «Que las aguas pululen de seres vivos, y que los seres alados vuelen sobre la tierra, ante la bóveda del cielo».
 
+Previous v0.4.50
+
+Dios dijo: «Que las aguas pululen de seres vivos, y que los seres alados vuelen sobre la tierra, ante la bóveda del cielo».
+
 Previous v0.4.6
 
 Dios dijo: «Que las aguas pululen de seres vivos, y que los seres alados vuelen sobre la tierra, ante la bóveda del cielo».
@@ -4847,6 +4927,10 @@ Previous v0.4.49
 Dios creó los grandes seres marinos y todos los seres vivos que se mueven, de los que las aguas pulularon según sus clases, y todo ser alado según su clase. Dios vio que era bueno.
 
 Previous v0.4.5
+
+Dios creó los grandes seres marinos y todos los seres vivos que se mueven, de los que las aguas pulularon según sus clases, y todo ser alado según su clase. Dios vio que era bueno.
+
+Previous v0.4.50
 
 Dios creó los grandes seres marinos y todos los seres vivos que se mueven, de los que las aguas pulularon según sus clases, y todo ser alado según su clase. Dios vio que era bueno.
 
@@ -5080,6 +5164,10 @@ Previous v0.4.5
 
 Dios los bendijo diciendo: «Sean fecundos y multiplíquense; llenen las aguas de los mares, y que los seres alados se multipliquen en la tierra».
 
+Previous v0.4.50
+
+Dios los bendijo diciendo: «Sean fecundos y multiplíquense; llenen las aguas de los mares, y que los seres alados se multipliquen en la tierra».
+
 Previous v0.4.6
 
 Dios los bendijo diciendo: «Sean fecundos y multiplíquense; llenen las aguas de los mares, y que los seres alados se multipliquen en la tierra».
@@ -5307,6 +5395,10 @@ Previous v0.4.49
 Llegó la tarde y llegó la mañana: un quinto día.
 
 Previous v0.4.5
+
+Llegó la tarde y llegó la mañana: un quinto día.
+
+Previous v0.4.50
 
 Llegó la tarde y llegó la mañana: un quinto día.
 
@@ -5540,6 +5632,10 @@ Previous v0.4.5
 
 Dios dijo: «Que la tierra produzca seres vivos según sus clases: ganado, seres que se arrastran y animales silvestres de la tierra según sus clases». Y así fue.
 
+Previous v0.4.50
+
+Dios dijo: «Que la tierra produzca seres vivos según sus clases: ganado, seres que se arrastran y animales silvestres de la tierra según sus clases». Y así fue.
+
 Previous v0.4.6
 
 Dios dijo: «Que la tierra produzca seres vivos según sus clases: ganado, seres que se arrastran y animales silvestres de la tierra según sus clases». Y así fue.
@@ -5767,6 +5863,10 @@ Previous v0.4.49
 Dios hizo los animales silvestres de la tierra según sus clases, el ganado según sus clases y todo lo que se arrastra por el suelo según su clase. Dios vio que era bueno.
 
 Previous v0.4.5
+
+Dios hizo los animales silvestres de la tierra según sus clases, el ganado según sus clases y todo lo que se arrastra por el suelo según su clase. Dios vio que era bueno.
+
+Previous v0.4.50
 
 Dios hizo los animales silvestres de la tierra según sus clases, el ganado según sus clases y todo lo que se arrastra por el suelo según su clase. Dios vio que era bueno.
 
@@ -6006,6 +6106,10 @@ Previous v0.4.5
 
 Dios dijo: «Hagamos a la humanidad a nuestra imagen, conforme a nuestra semejanza; que gobiernen sobre los peces del mar, los seres alados del cielo, el ganado, toda la tierra y todo ser que se arrastra por ella».
 
+Previous v0.4.50
+
+Dios dijo: «Hagamos a la humanidad a nuestra imagen, conforme a nuestra semejanza; que gobiernen sobre los peces del mar, los seres alados del cielo, el ganado, toda la tierra y todo ser que se arrastra por ella».
+
 Previous v0.4.6
 
 Dios dijo: «Hagamos a la humanidad a nuestra imagen, conforme a nuestra semejanza; que gobiernen sobre los peces del mar, los seres alados del cielo, el ganado, toda la tierra y todo ser que se arrastra por ella».
@@ -6239,6 +6343,10 @@ Previous v0.4.49
 Dios creó al ser humano a su imagen; a imagen de Dios lo creó; varón y mujer los creó.
 
 Previous v0.4.5
+
+Dios creó al ser humano a su imagen; a imagen de Dios lo creó; varón y mujer los creó.
+
+Previous v0.4.50
 
 Dios creó al ser humano a su imagen; a imagen de Dios lo creó; varón y mujer los creó.
 
@@ -6478,6 +6586,10 @@ Previous v0.4.5
 
 Dios los bendijo y les dijo: «Sean fecundos y multiplíquense; llenen la tierra y sométanla. Gobiernen sobre los peces del mar, los seres alados del cielo y todo ser vivo que se mueve en la tierra».
 
+Previous v0.4.50
+
+Dios los bendijo y les dijo: «Sean fecundos y multiplíquense; llenen la tierra y sométanla. Gobiernen sobre los peces del mar, los seres alados del cielo y todo ser vivo que se mueve en la tierra».
+
 Previous v0.4.6
 
 Dios los bendijo y les dijo: «Sean fecundos y multiplíquense; llenen la tierra y sométanla. Gobiernen sobre los peces del mar, los seres alados del cielo y todo ser vivo que se mueve en la tierra».
@@ -6705,6 +6817,10 @@ Previous v0.4.49
 Dios dijo: «Miren, les he dado toda planta que da semilla sobre la superficie de toda la tierra y todo árbol cuyo fruto da semilla. Serán su alimento.
 
 Previous v0.4.5
+
+Dios dijo: «Miren, les he dado toda planta que da semilla sobre la superficie de toda la tierra y todo árbol cuyo fruto da semilla. Serán su alimento.
+
+Previous v0.4.50
 
 Dios dijo: «Miren, les he dado toda planta que da semilla sobre la superficie de toda la tierra y todo árbol cuyo fruto da semilla. Serán su alimento.
 
@@ -6938,6 +7054,10 @@ Previous v0.4.5
 
 Y a todo animal silvestre de la tierra, a todo ser alado del cielo y a todo lo que se arrastra por la tierra y tiene vida, les he dado toda planta verde como alimento». Y así fue.
 
+Previous v0.4.50
+
+Y a todo animal silvestre de la tierra, a todo ser alado del cielo y a todo lo que se arrastra por la tierra y tiene vida, les he dado toda planta verde como alimento». Y así fue.
+
 Previous v0.4.6
 
 Y a todo animal silvestre de la tierra, a todo ser alado del cielo y a todo lo que se arrastra por la tierra y tiene vida, les he dado toda planta verde como alimento». Y así fue.
@@ -7168,6 +7288,10 @@ Previous v0.4.5
 
 Dios vio todo cuanto había hecho, y miren: era muy bueno. Llegó la tarde y llegó la mañana: el sexto día.
 
+Previous v0.4.50
+
+Dios vio todo cuanto había hecho, y miren: era muy bueno. Llegó la tarde y llegó la mañana: el sexto día.
+
 Previous v0.4.6
 
 Dios vio todo cuanto había hecho, y miren: era muy bueno. Llegó la tarde y llegó la mañana: el sexto día.
@@ -7200,7 +7324,7 @@ Nueva traducción del TM-WLC mostrado. No se ha completado la colación directa 
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 1:1–31 (es), research pilot v0.4.50. https://yangs777.github.io/hansam-bible/es/genesis-1/
+Hansam Yang. Original Bible: Genesis 1:1–31 (es), research pilot v0.4.51. https://yangs777.github.io/hansam-bible/es/genesis-1/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

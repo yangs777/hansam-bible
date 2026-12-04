@@ -1,6 +1,6 @@
 # Genesis 9:1–29
 
-Hansam Yang · Original Bible · v0.4.50
+Hansam Yang · Original Bible · v0.4.51
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -86,6 +86,10 @@ Previous v0.4.49
 
 God blessed Noah and his sons and said to them, “Be fruitful and multiply and fill the earth.
 
+Previous v0.4.50
+
+God blessed Noah and his sons and said to them, “Be fruitful and multiply and fill the earth.
+
 ## 2 · HYB.GEN.009.002
 
 Hebrew display (MT/WLC): וּמוֹרַאֲכֶ֤ם וְחִתְּכֶם֙ יִֽהְיֶ֔ה עַ֚ל כָּל־חַיַּ֣ת הָאָ֔רֶץ וְעַ֖ל כָּל־ע֣וֹף הַשָּׁמָ֑יִם בְּכֹל֩ אֲשֶׁ֨ר תִּרְמֹ֧שׂ הָֽאֲדָמָ֛ה וּֽבְכָל־דְּגֵ֥י הַיָּ֖ם בְּיֶדְכֶ֥ם נִתָּֽנוּ׃
@@ -158,6 +162,10 @@ Previous v0.4.48
 Every animal of the earth and every bird of the heavens, all that moves on the ground and all the fish of the sea will fear and dread you. They have been given into your hands.
 
 Previous v0.4.49
+
+Every animal of the earth and every bird of the heavens, all that moves on the ground and all the fish of the sea will fear and dread you. They have been given into your hands.
+
+Previous v0.4.50
 
 Every animal of the earth and every bird of the heavens, all that moves on the ground and all the fish of the sea will fear and dread you. They have been given into your hands.
 
@@ -235,6 +243,10 @@ Previous v0.4.49
 
 Every moving thing that is alive will be food for you. As with the green plants, I have given you all these things.
 
+Previous v0.4.50
+
+Every moving thing that is alive will be food for you. As with the green plants, I have given you all these things.
+
 ## 4 · HYB.GEN.009.004
 
 Hebrew display (MT/WLC): אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃
@@ -306,6 +318,10 @@ Previous v0.4.48
 But you must not eat flesh with its life, that is, its blood.
 
 Previous v0.4.49
+
+But you must not eat flesh with its life, that is, its blood.
+
+Previous v0.4.50
 
 But you must not eat flesh with its life, that is, its blood.
 
@@ -385,6 +401,10 @@ Previous v0.4.49
 
 And for your lifeblood I will surely demand an accounting. From every animal I will demand it; and from humankind, from each person, I will demand an accounting for the life of their fellow human.
 
+Previous v0.4.50
+
+And for your lifeblood I will surely demand an accounting. From every animal I will demand it; and from humankind, from each person, I will demand an accounting for the life of their fellow human.
+
 ## 6 · HYB.GEN.009.006
 
 Hebrew display (MT/WLC): שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃
@@ -452,6 +472,10 @@ Previous v0.4.48
 Whoever sheds human blood, by a human shall that person’s blood be shed, for God made humankind in the image of God.
 
 Previous v0.4.49
+
+Whoever sheds human blood, by a human shall that person’s blood be shed, for God made humankind in the image of God.
+
+Previous v0.4.50
 
 Whoever sheds human blood, by a human shall that person’s blood be shed, for God made humankind in the image of God.
 
@@ -525,6 +549,10 @@ Previous v0.4.49
 
 And you, be fruitful and multiply; teem on the earth and multiply in it.”
 
+Previous v0.4.50
+
+And you, be fruitful and multiply; teem on the earth and multiply in it.”
+
 ## 8 · HYB.GEN.009.008
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־נֹ֔חַ וְאֶל־בָּנָ֥יו אִתּ֖וֹ לֵאמֹֽר׃
@@ -592,6 +620,10 @@ Previous v0.4.48
 God said to Noah and to his sons with him,
 
 Previous v0.4.49
+
+God said to Noah and to his sons with him,
+
+Previous v0.4.50
 
 God said to Noah and to his sons with him,
 
@@ -665,6 +697,10 @@ Previous v0.4.49
 
 “Look, I am establishing my covenant with you and your descendants after you,
 
+Previous v0.4.50
+
+“Look, I am establishing my covenant with you and your descendants after you,
+
 ## 10 · HYB.GEN.009.010
 
 Hebrew display (MT/WLC): וְאֵ֨ת כָּל־נֶ֤פֶשׁ הַֽחַיָּה֙ אֲשֶׁ֣ר אִתְּכֶ֔ם בָּע֧וֹף בַּבְּהֵמָ֛ה וּֽבְכָל־חַיַּ֥ת הָאָ֖רֶץ אִתְּכֶ֑ם מִכֹּל֙ יֹצְאֵ֣י הַתֵּבָ֔ה לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃
@@ -735,6 +771,10 @@ Previous v0.4.49
 
 and with every living creature that is with you: the birds, the livestock, and every animal of the earth with you—from all that came out of the ark to every animal of the earth.
 
+Previous v0.4.50
+
+and with every living creature that is with you: the birds, the livestock, and every animal of the earth with you—from all that came out of the ark to every animal of the earth.
+
 ## 11 · HYB.GEN.009.011
 
 Hebrew display (MT/WLC): וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם וְלֹֽא־יִכָּרֵ֧ת כָּל־בָּשָׂ֛ר ע֖וֹד מִמֵּ֣י הַמַּבּ֑וּל וְלֹֽא־יִהְיֶ֥ה ע֛וֹד מַבּ֖וּל לְשַׁחֵ֥ת הָאָֽרֶץ׃
@@ -798,6 +838,10 @@ Previous v0.4.48
 I establish my covenant with you: never again shall all flesh be cut off by the waters of a flood, and never again shall there be a flood to destroy the earth.”
 
 Previous v0.4.49
+
+I establish my covenant with you: never again shall all flesh be cut off by the waters of a flood, and never again shall there be a flood to destroy the earth.”
+
+Previous v0.4.50
 
 I establish my covenant with you: never again shall all flesh be cut off by the waters of a flood, and never again shall there be a flood to destroy the earth.”
 
@@ -867,6 +911,10 @@ Previous v0.4.49
 
 God said, “This is the sign of the covenant that I am giving between me and you and every living creature with you, for all generations to come:
 
+Previous v0.4.50
+
+God said, “This is the sign of the covenant that I am giving between me and you and every living creature with you, for all generations to come:
+
 ## 13 · HYB.GEN.009.013
 
 Hebrew display (MT/WLC): אֶת־קַשְׁתִּ֕י נָתַ֖תִּי בֶּֽעָנָ֑ן וְהָֽיְתָה֙ לְא֣וֹת בְּרִ֔ית בֵּינִ֖י וּבֵ֥ין הָאָֽרֶץ׃
@@ -930,6 +978,10 @@ Previous v0.4.48
 I have set my bow in the cloud, and it shall be a sign of the covenant between me and the earth.
 
 Previous v0.4.49
+
+I have set my bow in the cloud, and it shall be a sign of the covenant between me and the earth.
+
+Previous v0.4.50
 
 I have set my bow in the cloud, and it shall be a sign of the covenant between me and the earth.
 
@@ -999,6 +1051,10 @@ Previous v0.4.49
 
 When I bring a cloud over the earth and the bow appears in the cloud,
 
+Previous v0.4.50
+
+When I bring a cloud over the earth and the bow appears in the cloud,
+
 ## 15 · HYB.GEN.009.015
 
 Hebrew display (MT/WLC): וְזָכַרְתִּ֣י אֶת־בְּרִיתִ֗י אֲשֶׁ֤ר בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֛ין כָּל־נֶ֥פֶשׁ חַיָּ֖ה בְּכָל־בָּשָׂ֑ר וְלֹֽא־יִֽהְיֶ֨ה ע֤וֹד הַמַּ֨יִם֙ לְמַבּ֔וּל לְשַׁחֵ֖ת כָּל־בָּשָֽׂר׃
@@ -1065,6 +1121,10 @@ Previous v0.4.49
 
 I will remember my covenant between me and you and every living creature of all flesh, and the waters shall never again become a flood to destroy all flesh.
 
+Previous v0.4.50
+
+I will remember my covenant between me and you and every living creature of all flesh, and the waters shall never again become a flood to destroy all flesh.
+
 ## 16 · HYB.GEN.009.016
 
 Hebrew display (MT/WLC): וְהָיְתָ֥ה הַקֶּ֖שֶׁת בֶּֽעָנָ֑ן וּרְאִיתִ֗יהָ לִזְכֹּר֙ בְּרִ֣ית עוֹלָ֔ם בֵּ֣ין אֱלֹהִ֔ים וּבֵין֙ כָּל־נֶ֣פֶשׁ חַיָּ֔ה בְּכָל־בָּשָׂ֖ר אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃
@@ -1124,6 +1184,10 @@ Previous v0.4.48
 The bow shall be in the cloud, and I will look at it to remember the everlasting covenant between God and every living creature of all flesh that is on the earth.”
 
 Previous v0.4.49
+
+The bow shall be in the cloud, and I will look at it to remember the everlasting covenant between God and every living creature of all flesh that is on the earth.”
+
+Previous v0.4.50
 
 The bow shall be in the cloud, and I will look at it to remember the everlasting covenant between God and every living creature of all flesh that is on the earth.”
 
@@ -1189,6 +1253,10 @@ Previous v0.4.49
 
 God said to Noah, “This is the sign of the covenant that I have established between me and all flesh that is on the earth.”
 
+Previous v0.4.50
+
+God said to Noah, “This is the sign of the covenant that I have established between me and all flesh that is on the earth.”
+
 ## 18 · HYB.GEN.009.018
 
 Hebrew display (MT/WLC): וַיִּֽהְי֣וּ בְנֵי־נֹ֗חַ הַיֹּֽצְאִים֙ מִן־הַתֵּבָ֔ה שֵׁ֖ם וְחָ֣ם וָיָ֑פֶת וְחָ֕ם ה֖וּא אֲבִ֥י כְנָֽעַן׃
@@ -1248,6 +1316,10 @@ Previous v0.4.48
 The sons of Noah who came out of the ark were Shem, Ham, and Japheth. Ham was the father of Canaan.
 
 Previous v0.4.49
+
+The sons of Noah who came out of the ark were Shem, Ham, and Japheth. Ham was the father of Canaan.
+
+Previous v0.4.50
 
 The sons of Noah who came out of the ark were Shem, Ham, and Japheth. Ham was the father of Canaan.
 
@@ -1313,6 +1385,10 @@ Previous v0.4.49
 
 These three were the sons of Noah, and from them people spread over the whole earth.
 
+Previous v0.4.50
+
+These three were the sons of Noah, and from them people spread over the whole earth.
+
 ## 20 · HYB.GEN.009.020
 
 Hebrew display (MT/WLC): וַיָּ֥חֶל נֹ֖חַ אִ֣ישׁ הָֽאֲדָמָ֑ה וַיִּטַּ֖ע כָּֽרֶם׃
@@ -1375,6 +1451,10 @@ Previous v0.4.49
 
 Noah, a man of the soil, began to plant a vineyard.
 
+Previous v0.4.50
+
+Noah, a man of the soil, began to plant a vineyard.
+
 ## 21 · HYB.GEN.009.021
 
 Hebrew display (MT/WLC): וַיֵּ֥שְׁתְּ מִן־הַיַּ֖יִן וַיִּשְׁכָּ֑ר וַיִּתְגַּ֖ל בְּת֥וֹךְ אָהֳלֹֽה׃
@@ -1424,6 +1504,10 @@ Previous v0.4.48
 He drank some of the wine, became drunk, and uncovered himself inside his tent.
 
 Previous v0.4.49
+
+He drank some of the wine, became drunk, and uncovered himself inside his tent.
+
+Previous v0.4.50
 
 He drank some of the wine, became drunk, and uncovered himself inside his tent.
 
@@ -1485,6 +1569,10 @@ Previous v0.4.49
 
 Ham, the father of Canaan, saw his father’s nakedness and told his two brothers outside.
 
+Previous v0.4.50
+
+Ham, the father of Canaan, saw his father’s nakedness and told his two brothers outside.
+
 ## 23 · HYB.GEN.009.023
 
 Hebrew display (MT/WLC): וַיִּקַּח֩ שֵׁ֨ם וָיֶ֜פֶת אֶת־הַשִּׂמְלָ֗ה וַיָּשִׂ֨ימוּ֙ עַל־שְׁכֶ֣ם שְׁנֵיהֶ֔ם וַיֵּֽלְכוּ֙ אֲחֹ֣רַנִּ֔ית וַיְכַסּ֕וּ אֵ֖ת עֶרְוַ֣ת אֲבִיהֶ֑ם וּפְנֵיהֶם֙ אֲחֹ֣רַנִּ֔ית וְעֶרְוַ֥ת אֲבִיהֶ֖ם לֹ֥א רָאֽוּ׃
@@ -1543,6 +1631,10 @@ Previous v0.4.49
 
 Shem and Japheth took the garment, placed it across the shoulders of both of them, walked backward, and covered their father’s nakedness. Their faces were turned backward, and they did not see their father’s nakedness.
 
+Previous v0.4.50
+
+Shem and Japheth took the garment, placed it across the shoulders of both of them, walked backward, and covered their father’s nakedness. Their faces were turned backward, and they did not see their father’s nakedness.
+
 ## 24 · HYB.GEN.009.024
 
 Hebrew display (MT/WLC): וַיִּ֥יקֶץ נֹ֖חַ מִיֵּינ֑וֹ וַיֵּ֕דַע אֵ֛ת אֲשֶׁר־עָ֥שָׂה־ל֖וֹ בְּנ֥וֹ הַקָּטָֽן׃
@@ -1594,6 +1686,10 @@ Previous v0.4.48
 Noah awoke from his wine and learned what his younger son had done to him.
 
 Previous v0.4.49
+
+Noah awoke from his wine and learned what his younger son had done to him.
+
+Previous v0.4.50
 
 Noah awoke from his wine and learned what his younger son had done to him.
 
@@ -1651,6 +1747,10 @@ Previous v0.4.49
 
 He said, “Cursed be Canaan; a servant of servants shall he be to his brothers.”
 
+Previous v0.4.50
+
+He said, “Cursed be Canaan; a servant of servants shall he be to his brothers.”
+
 ## 26 · HYB.GEN.009.026
 
 Hebrew display (MT/WLC): וַיֹּ֕אמֶר בָּר֥וּךְ יְהֹוָ֖ה אֱלֹ֣הֵי שֵׁ֑ם וִיהִ֥י כְנַ֖עַן עֶ֥בֶד לָֽמוֹ׃
@@ -1702,6 +1802,10 @@ Previous v0.4.48
 He said, “Blessed be YHWH, the God of Shem; may Canaan be their servant.
 
 Previous v0.4.49
+
+He said, “Blessed be YHWH, the God of Shem; may Canaan be their servant.
+
+Previous v0.4.50
 
 He said, “Blessed be YHWH, the God of Shem; may Canaan be their servant.
 
@@ -1759,6 +1863,10 @@ Previous v0.4.49
 
 May God make room for Japheth, and may he dwell in the tents of Shem; may Canaan be their servant.”
 
+Previous v0.4.50
+
+May God make room for Japheth, and may he dwell in the tents of Shem; may Canaan be their servant.”
+
 ## 28 · HYB.GEN.009.028
 
 Hebrew display (MT/WLC): וַֽיְחִי־נֹ֖חַ אַחַ֣ר הַמַּבּ֑וּל שְׁלֹ֤שׁ מֵאוֹת֙ שָׁנָ֔ה וַֽחֲמִשִּׁ֖ים שָׁנָֽה׃
@@ -1807,6 +1915,10 @@ Previous v0.4.49
 
 Noah lived three hundred and fifty years after the flood.
 
+Previous v0.4.50
+
+Noah lived three hundred and fifty years after the flood.
+
 ## 29 · HYB.GEN.009.029
 
 Hebrew display (MT/WLC): וַיִּֽהְיוּ֙ כָּל־יְמֵי־נֹ֔חַ תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וַחֲמִשִּׁ֖ים שָׁנָ֑ה וַיָּמֹֽת׃
@@ -1851,6 +1963,10 @@ Previous v0.4.49
 
 All the days of Noah were nine hundred and fifty years, and he died.
 
+Previous v0.4.50
+
+All the days of Noah were nine hundred and fifty years, and he died.
+
 ## Notes
 
 The selection is provisional, not a claim to the earliest text or completed specialist review. Independent proposals, actual final opinions, textual evidence and access gaps are preserved.
@@ -1859,7 +1975,7 @@ Other readings, reasons, translation issues and access gaps appear in each verse
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–29 (en), research pilot v0.4.50. https://yangs777.github.io/hansam-bible/en/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–29 (en), research pilot v0.4.51. https://yangs777.github.io/hansam-bible/en/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
