@@ -1,0 +1,325 @@
+{
+  "unit_id": "gen.17.1-14",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-04T03:10:00Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.17.1-14.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트 하나(Elpenor, 17장 두 쪽)만 열었다. 이 사이트는 웹 가져오기 보조 에이전트를 통해 읽었고, 아래 발췌는 그 에이전트가 보고한 그대로이다. 이 도시에는 채택본이 아니며 게시물도 아니다.",
+  "verses": [
+    {
+      "id": "Gen.17.1",
+      "hebrew_sha256": "c072b70e51834e97aab49b6dc502002cd7bce1717368c58487ba38701ec96c67",
+      "translations": {
+        "ko": "아브람이 아흔아홉 살이었을 때, 여호와께서 아브람에게 나타나 그에게 말씀하셨다. \"나는 엘 샤다이이다. 너는 내 앞에서 걸으며 온전하여라.\"",
+        "en": "When Abram was ninety-nine years old, YHWH appeared to Abram and said to him, \"I am El Shaddai. Walk before me, and be blameless.\"",
+        "es": "Cuando Abram tenía noventa y nueve años, YHWH se apareció a Abram y le dijo: «Yo soy El Shaddai. Anda delante de mí y sé íntegro."
+      },
+      "reason_ko": "וַיְהִי + 나이 표현(בֶּן־תִּשְׁעִים שָׁנָה וְתֵשַׁע שָׁנִים)을 때의 부사절로, 닢알 וַיֵּרָא를 \"나타나다\"로 옮겼다. 자기 소개 אֲנִי־אֵל שַׁדַּי와 두 명령형 הִתְהַלֵּךְ(히트파엘 \"걷다, 행하다\"), וֶהְיֵה תָמִים을 옮겼다.",
+      "strongest_objection_ko": "שַׁדַּי의 뜻이 확정되지 않았다. 전통 번역 \"전능한\"을 본문에 넣을지, 음역만 둘지 의견이 갈린다. 칠십인역(Elpenor 판)은 \"ἐγώ εἰμι ὁ Θεός σου\"로 별칭 없이 옮긴다.",
+      "current_opinion_ko": "뜻이 불확실하므로 본문은 세 언어 모두 음역 \"엘 샤다이 / El Shaddai\"를 두고, 전통 번역과 칠십인역 독법을 각주 후보로 둔다. תָמִים은 ko \"온전\", en \"blameless\", es \"íntegro\"로 옮겼다.",
+      "reconsider_if_ko": "편집 방침이 אֵל שַׁדַּי의 고정 번역어를 정하면 따른다.",
+      "footnote_candidates": [
+        {
+          "ko": "엘 샤다이: 전통적으로 \"전능한 하나님\"으로 옮긴다. 낱말의 어원과 정확한 뜻은 확실하지 않다. 칠십인역은 여기서 \"너의 하나님\"으로 옮겼다.",
+          "en": "El Shaddai: traditionally rendered \"God Almighty\"; the etymology and exact meaning are uncertain. The Septuagint here has \"your God.\"",
+          "es": "El Shaddai: tradicionalmente «Dios Todopoderoso»; la etimología y el sentido exacto son inciertos. La Septuaginta dice aquí «tu Dios»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.17.2",
+      "hebrew_sha256": "e1ba7fbed2a19d3da43e5122c2f5781b76f48f40fb0a84528c888d3615664163",
+      "translations": {
+        "ko": "내가 나와 너 사이에 내 언약을 세워, 너를 매우 크게 번성하게 하겠다.\"",
+        "en": "I will set my covenant between me and you, and I will multiply you exceedingly.\"",
+        "es": "Pondré mi pacto entre mí y ti, y te multiplicaré en gran manera»."
+      },
+      "reason_ko": "청유형(cohortative) וְאֶתְּנָה(칼 \"주다/두다\", Vqh1cs)와 וְאַרְבֶּה(히필 \"많게 하다\", Vhh1cs)를 의지의 미래로 옮겼다. בִּמְאֹד מְאֹד는 \"매우 크게\". 1절의 말이 이어지므로 따옴표를 여기서 닫는다.",
+      "strongest_objection_ko": "נָתַן + בְּרִית를 \"세우다\"로 옮기면 7절 הֵקִים(\"세우다\")과 구별이 흐려진다.",
+      "current_opinion_ko": "ko \"세워\"를 두되 en \"set\", es \"Pondré\"로 נָתַן의 기본 뜻(두다)을 살렸다. 7절은 en \"establish\", es \"Estableceré\"로 구별한다.",
+      "reconsider_if_ko": "ko에서도 2절과 7절 동사를 구별하라는 편집 결정이 있으면 2절을 \"두어\"로 바꾼다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.3",
+      "hebrew_sha256": "7d167405a2ca3df969e3082cdeed1e3c1f67fbe46b5e677ace904e3681b2ad69",
+      "translations": {
+        "ko": "아브람이 얼굴을 대고 엎드리자, 하나님께서 그에게 말씀하셨다.",
+        "en": "Abram fell on his face, and God spoke with him, saying,",
+        "es": "Abram cayó sobre su rostro, y Dios habló con él, diciendo:"
+      },
+      "reason_ko": "וַיִּפֹּל … עַל־פָּנָיו(\"자기 얼굴 위로 엎드리다\")와 피엘 וַיְדַבֵּר אִתּוֹ אֱלֹהִים לֵאמֹר를 옮겼다. 1절 יְהוָה와 달리 여기는 אֱלֹהִים이므로 \"하나님\"으로 구별했다.",
+      "strongest_objection_ko": "לֵאמֹר를 ko에서 생략하면 인용 도입 표지가 사라진다.",
+      "current_opinion_ko": "ko는 뒤 절에 직접 인용이 이어지므로 \"말씀하셨다\"로 충분하다고 본다. en/es는 \"saying/diciendo\"로 남겼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.4",
+      "hebrew_sha256": "191f1a317d05e4a585eb1346ec73ffb76f52776f5e1980257de1d1a032a39bae",
+      "translations": {
+        "ko": "\"나로 말하자면, 보아라, 내 언약이 너와 함께 있다. 너는 수많은 민족의 아버지가 될 것이다.",
+        "en": "\"As for me, behold, my covenant is with you, and you shall become the father of a multitude of nations.",
+        "es": "«En cuanto a mí, he aquí, mi pacto está contigo, y serás padre de una multitud de naciones."
+      },
+      "reason_ko": "앞세운 독립 대명사 אֲנִי(9절 וְאַתָּה와 짝을 이룸)를 \"나로 말하자면\"으로, הִנֵּה בְרִיתִי אִתָּךְ를 명사문으로 옮겼다. וְהָיִיתָ לְאַב הֲמוֹן גּוֹיִם의 הֲמוֹן(\"무리\")은 ko \"수많은\", en/es \"multitude\"로 옮겼다.",
+      "strongest_objection_ko": "אֲנִי를 \"나로 말하자면\"으로 두면 ko가 무겁고, 생략하면 9절 \"너로 말하자면\"과의 대조가 사라진다.",
+      "current_opinion_ko": "4절과 9절의 대조(하나님 쪽 의무 / 아브라함 쪽 의무)가 단락 구조이므로 세 언어 모두 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.5",
+      "hebrew_sha256": "1ce58e2022f2061c0ab4937e02dc2ac561b9bda6fae8c932c1efae6a1f97a007",
+      "translations": {
+        "ko": "다시는 네 이름을 아브람이라 부르지 않을 것이다. 네 이름은 아브라함이 될 것이니, 내가 너를 수많은 민족의 아버지로 삼았기 때문이다.",
+        "en": "No longer shall your name be called Abram; your name shall be Abraham, for I have made you the father of a multitude of nations.",
+        "es": "Y no se llamará más tu nombre Abram, sino que tu nombre será Abraham, porque te he puesto por padre de una multitud de naciones."
+      },
+      "reason_ko": "닢알 וְלֹא־יִקָּרֵא עוֹד אֶת־שִׁמְךָ(목적 표지 את가 닢알과 함께 쓰인 비인칭 구문), וְהָיָה שִׁמְךָ אַבְרָהָם, 이유절 כִּי אַב־הֲמוֹן גּוֹיִם נְתַתִּיךָ를 옮겼다. 완료 נְתַתִּיךָ는 선언된 결정으로 \"삼았다\"로 옮겼다.",
+      "strongest_objection_ko": "נְתַתִּיךָ를 미래(\"삼겠다\")로 옮겨야 한다는 견해가 있을 수 있다.",
+      "current_opinion_ko": "선언적 완료로 보아 완료형을 둔다. 이름 놀이(אַבְרָהָם / אַב־הֲמוֹן)는 번역으로 살릴 수 없으므로 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 이름 풀이 각주를 본문 주석으로 따로 둔다면 그쪽으로 옮긴다.",
+      "hard_points_ko": "이름 놀이: 본문은 אַבְרָהָם을 אַב־הֲמוֹן(\"무리의 아버지\")과 소리로 연결한다. 철자상 정확한 어원 설명은 아니다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"아브라함\"은 히브리어 \"아브 하몬\"(무리의 아버지)과 소리가 비슷하다. 본문은 이름을 이 약속과 연결한다.",
+          "en": "\"Abraham\" sounds like Hebrew av hamon, \"father of a multitude\"; the text links the name to this promise.",
+          "es": "«Abraham» suena como el hebreo av hamón, «padre de una multitud»; el texto vincula el nombre con esta promesa."
+        }
+      ]
+    },
+    {
+      "id": "Gen.17.6",
+      "hebrew_sha256": "e539670d0a779067a4a5c0013d8a63e8ae65f30caa12316cc442f948183ccf8b",
+      "translations": {
+        "ko": "내가 너를 매우 크게 생육하게 하여 너에게서 민족들이 나오게 하겠다. 왕들도 너에게서 나올 것이다.",
+        "en": "I will make you exceedingly fruitful; I will make nations of you, and kings shall come from you.",
+        "es": "Te haré fructificar en gran manera; haré de ti naciones, y reyes saldrán de ti."
+      },
+      "reason_ko": "히필 완료 연속 וְהִפְרֵתִי(\"열매 맺게 하다\"), וּנְתַתִּיךָ לְגוֹיִם(\"너를 민족들로 만들다\"), 그리고 주어를 앞세운 וּמְלָכִים מִמְּךָ יֵצֵאוּ를 옮겼다.",
+      "strongest_objection_ko": "ko \"너에게서 민족들이 나오게\"는 원문 \"너를 민족들로 삼다\"를 풀어 쓴 것이다.",
+      "current_opinion_ko": "ko는 자연스러움을 위해 풀어 썼고 en/es는 \"make nations of you / haré de ti naciones\"로 원문 구조에 가깝다. 뜻은 같다.",
+      "reconsider_if_ko": "ko 직역(\"너를 민족들이 되게 하겠다\")을 원하면 바꾼다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.7",
+      "hebrew_sha256": "d35644f7d6e35e90202372bafbaac689f3e639e8f2756a7c61aa0b71409c56bc",
+      "translations": {
+        "ko": "내가 나와 너 사이에, 그리고 네 뒤에 올 네 자손 사이에 대대로 내 언약을 세워 영원한 언약으로 삼고, 너와 네 뒤의 자손에게 하나님이 되겠다.",
+        "en": "I will establish my covenant between me and you and your offspring after you throughout their generations as an everlasting covenant, to be God to you and to your offspring after you.",
+        "es": "Estableceré mi pacto entre mí y ti y tu descendencia después de ti, por sus generaciones, como pacto perpetuo, para ser Dios para ti y para tu descendencia después de ti."
+      },
+      "reason_ko": "히필 완료 연속 וַהֲקִמֹתִי(\"세우다\"), 세 겹의 בֵּין, לְדֹרֹתָם, לִבְרִית עוֹלָם, 목적 부정사 לִהְיוֹת לְךָ לֵאלֹהִים וּלְזַרְעֲךָ אַחֲרֶיךָ를 모두 옮겼다. 집합 단수 זֶרַע는 ko \"자손\", en \"offspring\", es \"descendencia\".",
+      "strongest_objection_ko": "לִהְיוֹת לְךָ לֵאלֹהִים를 \"너의 하나님이 되다\"로 옮기는 편이 자연스럽다는 의견이 있다.",
+      "current_opinion_ko": "원문은 소유격이 아니라 לְ 전치사 구문이므로 \"너에게 하나님이 되다\"를 둔다. 뜻 차이는 없다.",
+      "reconsider_if_ko": "편집 방침이 \"너의 하나님\" 관용형을 정하면 따른다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.8",
+      "hebrew_sha256": "11286a777ea8a10890741b930ac547248dbd5dd29b98e2b9a0ebefd592fc5df1",
+      "translations": {
+        "ko": "내가 너와 네 뒤의 자손에게 네가 나그네로 사는 땅, 곧 가나안 온 땅을 영원한 소유로 주고, 나는 그들의 하나님이 되겠다.\"",
+        "en": "I will give to you and to your offspring after you the land of your sojournings, all the land of Canaan, as an everlasting possession, and I will be their God.\"",
+        "es": "Te daré a ti y a tu descendencia después de ti la tierra de tus peregrinaciones, toda la tierra de Canaán, en posesión perpetua, y yo seré su Dios»."
+      },
+      "reason_ko": "וְנָתַתִּי … אֵת אֶרֶץ מְגֻרֶיךָ אֵת כָּל־אֶרֶץ כְּנַעַן(두 번째 את 구는 동격)과 לַאֲחֻזַּת עוֹלָם, וְהָיִיתִי לָהֶם לֵאלֹהִים를 옮겼다. מְגֻרֶיךָ(\"너의 나그네살이\", 복수)는 ko \"네가 나그네로 사는\"으로 풀었다. 4절에서 열린 하나님의 말씀이 여기서 끝나므로 따옴표를 닫는다.",
+      "strongest_objection_ko": "אֶרֶץ מְגֻרֶיךָ를 en \"the land where you are a sojourner\"로 풀어 쓰는 편이 더 자연스럽다.",
+      "current_opinion_ko": "en/es는 복수형을 살린 직역(\"sojournings / peregrinaciones\")을 둔다. 원문이 명시한 땅(가나안 온 땅) 외의 범위는 덧붙이지 않았다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "פָּסֵק(׀)가 אֵת 뒤에 있다. 낭독 표시이며 뜻에는 영향이 없다. 칠십인역(Elpenor 판)은 \"εἰς κατάσχεσιν αἰώνιον\"(영원한 소유로).",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.9",
+      "hebrew_sha256": "67aad3ffcb835995a4e1448bd702c27efd582665b97834ae4b95d8d01e58c4be",
+      "translations": {
+        "ko": "하나님께서 아브라함에게 말씀하셨다. \"너로 말하자면, 너는 내 언약을 지켜야 한다. 너와 네 뒤의 자손이 대대로 지켜야 한다.",
+        "en": "God said to Abraham, \"As for you, you shall keep my covenant, you and your offspring after you throughout their generations.",
+        "es": "Dijo Dios a Abraham: «En cuanto a ti, guardarás mi pacto, tú y tu descendencia después de ti, por sus generaciones."
+      },
+      "reason_ko": "וַיֹּאמֶר אֱלֹהִים אֶל־אַבְרָהָם, 앞세운 וְאַתָּה(4절 אֲנִי와 대조), 목적어를 앞세운 אֶת־בְּרִיתִי תִשְׁמֹר, 동격 אַתָּה וְזַרְעֲךָ אַחֲרֶיךָ לְדֹרֹתָם을 옮겼다. ko에서 동격 구를 둘째 문장으로 풀었다.",
+      "strongest_objection_ko": "ko가 \"지켜야 한다\"를 두 번 써서 원문(동사 한 번)보다 길다.",
+      "current_opinion_ko": "ko 동격 구를 한 문장에 넣으면 지나치게 길어지므로 둔다. en/es는 원문처럼 동사 한 번이다.",
+      "reconsider_if_ko": "ko 한 문장 직역을 원하면 \"너와 네 뒤의 자손은 대대로 내 언약을 지켜야 한다\"로 줄인다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.10",
+      "hebrew_sha256": "0795e71735cdf8cad1dfd9311ef58d865cb82f1eda441dc621873537e7167292",
+      "translations": {
+        "ko": "너희가 지켜야 할, 나와 너희 사이와 네 뒤의 자손 사이의 내 언약은 이것이다. 너희 가운데 모든 남자는 할례를 받아야 한다.",
+        "en": "This is my covenant, which you shall keep, between me and you and your offspring after you: every male among you shall be circumcised.",
+        "es": "Este es mi pacto, que guardaréis, entre mí y vosotros y tu descendencia después de ti: todo varón entre vosotros será circuncidado."
+      },
+      "reason_ko": "זֹאת בְּרִיתִי אֲשֶׁר תִּשְׁמְרוּ(2복), בֵּינִי וּבֵינֵיכֶם וּבֵין זַרְעֲךָ(2단) 사이의 인칭 바뀜을 그대로 두었다. 닢알 부정사 절대형 הִמּוֹל(HVNa)을 명령적 용법으로 보고 \"할례를 받아야 한다\"로 옮겼다. לָכֶם은 \"너희 가운데\".",
+      "strongest_objection_ko": "2복과 2단이 섞인 원문을 하나로 통일하면 읽기 쉽지만 원문 정보를 잃는다.",
+      "current_opinion_ko": "원문의 인칭 바뀜을 ko·es는 보존한다. en \"you\"는 단수와 복수를 형태로 구별하지 못한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.11",
+      "hebrew_sha256": "e0718ca07297d6a03d4f21002b4bca14c268b68f082982d30fdd1cc014819a2c",
+      "translations": {
+        "ko": "너희는 너희 포피의 살에 할례를 받아야 한다. 그것이 나와 너희 사이의 언약의 표징이 될 것이다.",
+        "en": "You shall be circumcised in the flesh of your foreskin, and it shall be a sign of the covenant between me and you.",
+        "es": "Seréis circuncidados en la carne de vuestro prepucio, y será señal del pacto entre mí y vosotros."
+      },
+      "reason_ko": "וּנְמַלְתֶּם(OSHB 형태 HC/VNq2mp, 닢알 완료 연속 2복)을 \"할례를 받아야 한다\"로, 목적 표지가 붙은 אֵת בְּשַׂר עָרְלַתְכֶם을 할례의 부위로 옮겼다. וְהָיָה לְאוֹת בְּרִית בֵּינִי וּבֵינֵיכֶם의 주어(3남단)는 앞의 행위 전체로 보아 \"그것\"으로 옮겼다.",
+      "strongest_objection_ko": "OSHB는 이 낱말만 lemma 5243 b(נמל)로, 10·12·13·14절의 할례 동사는 4135 a(מוּל)로 분석한다. 어근 분석이 다르다는 점이 남는다.",
+      "current_opinion_ko": "두 분석 모두 닢알이므로 수동 \"할례를 받다\"는 바뀌지 않는다. 능동으로 읽을 형태적 근거는 없다.",
+      "reconsider_if_ko": "형태 분석이 뜻 차이를 낳는다는 근거가 나오면 다시 본다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.12",
+      "hebrew_sha256": "37759e10621acda65ef320b53c04a42ec9622d09831fd62ebce4fec57fd6aad2",
+      "translations": {
+        "ko": "너희 가운데 모든 남자는 대대로 난 지 여드레 만에 할례를 받아야 한다. 집에서 태어난 자든, 네 자손이 아닌 어떤 이방인에게서 돈으로 산 자든 그러하다.",
+        "en": "Throughout your generations every male among you shall be circumcised when he is eight days old, whether born in the house or bought with money from any foreigner who is not of your offspring.",
+        "es": "Por vuestras generaciones, todo varón entre vosotros será circuncidado a los ocho días de nacido, tanto el nacido en casa como el comprado por dinero a cualquier extranjero que no sea de tu descendencia."
+      },
+      "reason_ko": "앞세운 וּבֶן־שְׁמֹנַת יָמִים(\"여드레 된 아들\"), 닢알 미완료 יִמּוֹל, כָּל־זָכָר, לְדֹרֹתֵיכֶם, 그리고 두 부류 יְלִיד בָּיִת / מִקְנַת־כֶּסֶף מִכֹּל בֶּן־נֵכָר, 관계절 אֲשֶׁר לֹא מִזַּרְעֲךָ הוּא를 모두 옮겼다.",
+      "strongest_objection_ko": "관계절 אֲשֶׁר לֹא מִזַּרְעֲךָ הוּא가 바로 앞 בֶּן־נֵכָר만 꾸미는지, 두 부류 전체(집에서 난 종 포함)를 꾸미는지 해석이 갈린다.",
+      "current_opinion_ko": "가장 가까운 선행사 בֶּן־נֵכָר를 꾸민다고 보는 것이 자연스럽다. 다만 집에서 태어난 종도 아브라함의 자손이 아니라는 점은 문맥상 함께 전제된다.",
+      "reconsider_if_ko": "관계절 범위에 대한 편집 결정이 있으면 따른다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.13",
+      "hebrew_sha256": "3163fa8a78a433dd87e3e4b71262a4c77e074533615258628b3f9d21e0659252",
+      "translations": {
+        "ko": "네 집에서 태어난 자와 네 돈으로 산 자는 반드시 할례를 받아야 한다. 그리하여 내 언약이 너희 살에 있어 영원한 언약이 될 것이다.",
+        "en": "The one born in your house and the one bought with your money must surely be circumcised. So my covenant shall be in your flesh as an everlasting covenant.",
+        "es": "Ha de ser circuncidado sin falta el nacido en tu casa y el comprado por tu dinero; así estará mi pacto en vuestra carne como pacto perpetuo."
+      },
+      "reason_ko": "부정사 절대형 + 미완료 הִמּוֹל יִמּוֹל(강조)을 \"반드시\"로, 단수 יְלִיד בֵּיתְךָ와 מִקְנַת כַּסְפֶּךָ, 완료 연속 וְהָיְתָה בְרִיתִי בִּבְשַׂרְכֶם לִבְרִית עוֹלָם을 옮겼다. 2단(네 집, 네 돈)과 2복(너희 살)의 바뀜을 보존했다.",
+      "strongest_objection_ko": "וְהָיְתָה를 결과(\"그리하여\")가 아니라 단순 연결(\"그리고\")로 옮겨야 한다는 견해가 있다.",
+      "current_opinion_ko": "완료 연속이 앞 명령의 결과를 말하는 흐름이므로 \"그리하여 / So / así\"를 둔다.",
+      "reconsider_if_ko": "단순 연결이 낫다는 편집 결정이 있으면 바꾼다.",
+      "hard_points_ko": "פָּסֵק(׀)가 הִמּוֹל 뒤에 있다. 낭독 표시이며 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.17.14",
+      "hebrew_sha256": "6969e0149841ff0db5c8ea94dde608ef9bed6e5a83287b970a345d2b5c94dabb",
+      "translations": {
+        "ko": "할례받지 않은 남자, 곧 자기 포피의 살에 할례를 받지 않은 자, 그 사람은 자기 백성에게서 끊어질 것이다. 그가 내 언약을 깨뜨렸다.\"",
+        "en": "An uncircumcised male who is not circumcised in the flesh of his foreskin, that person shall be cut off from his people; he has broken my covenant.\"",
+        "es": "Y el varón incircunciso que no sea circuncidado en la carne de su prepucio, esa persona será cortada de su pueblo; ha quebrantado mi pacto»."
+      },
+      "reason_ko": "앞세운 주제어 וְעָרֵל זָכָר와 관계절 אֲשֶׁר לֹא־יִמּוֹל אֶת־בְּשַׂר עָרְלָתוֹ, 닢알 완료 연속 וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ, 목적어를 앞세운 접속사 없는 절 אֶת־בְּרִיתִי הֵפַר(히필 완료)를 옮겼다. מֵעַמֶּיהָ(Ncmpc/Sp3fs)는 문법상 \"그(여성, נֶפֶשׁ)의 백성들\"이다. 복수형이지만 관용적으로 단수 \"자기 백성\"으로 옮겼다.",
+      "strongest_objection_ko": "마지막 절을 문법상 이유(\"깨뜨렸기 때문이다\")로 읽을 수도 있다. \"끊어지다\"(כרת 닢알)가 공동체에서의 배제인지 죽음(또는 하나님에 의한 단절)인지 해석이 갈린다.",
+      "current_opinion_ko": "원문에 접속사가 없으므로 독립 선언으로 둔다. \"끊어지다\"는 원문 동사를 그대로 옮기고 해석은 각주 후보로 남긴다. 칠십인역의 \"여드레째 날에\"는 마소라 본문에 없으므로 각주 후보로만 둔다.",
+      "reconsider_if_ko": "사마리아 오경이나 쿰란 사본에서 \"여드레째 날에\"가 확인되면 본문 근거를 다시 평가한다.",
+      "hard_points_ko": "פָּסֵק(׀)가 וְעָרֵל 뒤에 있다. 하나님의 말씀(9절부터)이 여기서 끝나므로 따옴표를 닫는다.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역에는 \"자기 포피의 살에\" 뒤에 \"여드레째 날에\"가 더 있다.",
+          "en": "The Septuagint adds \"on the eighth day\" after \"the flesh of his foreskin.\"",
+          "es": "La Septuaginta añade «al octavo día» después de «la carne de su prepucio»."
+        },
+        {
+          "ko": "\"끊어진다\"는 공동체에서 쫓겨남으로 보기도 하고, 하나님께서 그 사람을 끊으시는 것(이른 죽음이나 후손 단절)으로 보기도 한다.",
+          "en": "\"Cut off\" is understood either as exclusion from the community or as being cut off by God (early death or loss of descendants).",
+          "es": "«Ser cortado» se entiende como exclusión de la comunidad o como ser cortado por Dios (muerte prematura o pérdida de descendencia)."
+        }
+      ]
+    }
+  ],
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.17.1",
+        "question_ko": "אֵל שַׁדַּי 대 칠십인역(Elpenor 판) \"ὁ Θεός σου\". 번역 선택의 문제로 보이며 히브리 자음 이형의 근거는 확인하지 못했다."
+      },
+      {
+        "verses": "Gen.17.14",
+        "question_ko": "칠십인역(Elpenor 판)은 \"τὴν σάρκα τῆς ἀκροβυστίας αὐτοῦ\" 뒤에 \"τῇ ἡμέρᾳ τῇ ὀγδόῃ\"(여드레째 날에)를 더한다. 사마리아 오경 등 다른 증거에 같은 독법이 있는지는 이번에 열지 않았다."
+      },
+      {
+        "verses": "Gen.17.8, 17.13, 17.14",
+        "question_ko": "פָּסֵק 표시. 낭독 표시이며 이형 문제가 아니다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-04T03:05:54.512469+00:00",
+        "excerpt": "Gen.17.1-14: OSHB note 요소 없음. 17:11 וּ/נְמַלְתֶּ֕ם morph=HC/VNq2mp; 17:10 הִמּ֥וֹל morph=HVNa",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Genesis 17, part 1 (Elpenor / ellopos.net; edition not named on the page)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/17.asp",
+        "accessed_utc": "2026-12-04T03:10:00Z",
+        "excerpt": "17:1 \"ἐγώ εἰμι ὁ Θεός σου\"; 17:4 \"καὶ ἔσῃ πατὴρ πλήθους ἐθνῶν\"; 17:5 \"ὅτι πατέρα πολλῶν ἐθνῶν τέθεικά σε\"; 17:8 \"εἰς κατάσχεσιν αἰώνιον\"",
+        "via": "web-fetch subagent in this session"
+      },
+      {
+        "name": "Septuagint Genesis 17, part 2 (Elpenor / ellopos.net)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/17.asp?pg=2",
+        "accessed_utc": "2026-12-04T03:10:00Z",
+        "excerpt": "17:12 \"καὶ παιδίον ὀκτὼ ἡμερῶν περιτμηθήσεται ὑμῖν\"; 17:14 \"ὃς οὐ περιτμηθήσεται τὴν σάρκα τῆς ἀκροβυστίας αὐτοῦ τῇ ἡμέρᾳ τῇ ὀγδόῃ, ἐξολοθρευθήσεται\"",
+        "via": "web-fetch subagent in this session"
+      }
+    ],
+    "assessment_ko": "의미를 바꾸는 히브리 자음 본문 이형은 확인하지 못했다. 17:14의 칠십인역 추가구(\"여드레째 날에\")는 12절 규정과 맞추려는 설명적 확장일 수 있다. 그러나 다른 증거를 열지 않았으므로 판단하지 않는다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따르고 칠십인역 독법은 각주 후보로 둔다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. 그래서 17:14 추가구의 다른 증거 여부를 판단하지 못했다. Elpenor 칠십인역 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진은 보지 않았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "17:10 '세 언어 모두 인칭 바뀜 보존'은 en에서 사실이 아님",
+        "17:11 נמל 분석 대립 견해가 근거 없고 의견과 모순",
+        "17:14 '이유로 옮기는 번역이 많다'는 확인할 수 없는 주장",
+        "baseline의 'WLC 4.20'·WORKER.md·소유자 규칙이 패킷만으로는 확인 안 됨",
+        "17:14 מֵעַמֶּיהָ 복수를 단수로 옮긴 이유 미기재(사소)"
+      ],
+      "fixed": [
+        "17:10 의견 수정(en은 구별 불가)",
+        "17:11 OSHB lemma 차이(5243 b / 4135 a)만 근거로 다시 씀",
+        "17:14 '문법상 이유로 읽을 수도 있다'로 수정",
+        "17:14 복수→단수 관용 처리 명시",
+        "baseline 지적은 고치지 않음: WLC 4.20·소유자 규칙은 이 실행이 읽은 automation/church-worker/WORKER.md 6단계에 적혀 있음(검토자는 그 파일을 받지 않았음)"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "17:1 es 따옴표가 1절에서 닫히고 2절에서 또 닫힘",
+        "17:11 형태 설명이 raw_xml(lemma 5243 b)과 어긋남, 능동 읽기 근거 없음",
+        "17:14 복수 מֵעַמֶּיהָ와 단수 번역 설명 불일치(경미)"
+      ],
+      "fixed": [
+        "17:1 es 닫는 따옴표 삭제",
+        "17:11 A와 같이 수정",
+        "17:14 A와 같이 수정"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
