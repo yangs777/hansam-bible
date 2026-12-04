@@ -1,12 +1,12 @@
-# Genesis 10:1–27
+# Genesis 10:1–32
 
-Hansam Yang · Original Bible · v0.4.49
+Hansam Yang · Original Bible · v0.4.50
 
 AI-assisted translation draft · specialist and native-language review pending
 
 This is a research draft. It does not claim discovery of an autograph or a complete reconstruction of the earliest text.
 
-The family lines after the flood continue through Canaan’s descendants and boundaries, the summary of Ham’s line, and the descendants of Shem, Aram, Eber and Joktan. Other readings and selection reasons appear in verse footnotes.
+The family lines after the flood continue through Joktan’s descendants and their dwelling area, concluding with Shem’s line and the dispersal of the nations. Other readings and selection reasons appear in verse footnotes.
 
 Basis: WLC4.20/OSHB 고정 전사의 방어 가능한 잠정 저본. GPT·Gemini 독립 초기안과 실제 최종 교차·난구 검토. Swete1901 제1권15쪽 직접 열람. 기존 Claude 초안 재사용. 다른 읽기·선택 사유·접근 공백은 절 각주와 판본 기록. 현대 장치·독립 히브리어 증인 전면 대조·인간 전문가 검수 미완료.
 
@@ -48,6 +48,10 @@ Previous v0.4.48
 
 These are the family lines of Noah’s sons, Shem, Ham and Japheth. Sons were born to them after the flood.
 
+Previous v0.4.49
+
+These are the family lines of Noah’s sons, Shem, Ham and Japheth. Sons were born to them after the flood.
+
 ## 2 · HYB.GEN.010.002
 
 Hebrew display (MT/WLC): בְּנֵ֣י יֶ֔פֶת גֹּ֣מֶר וּמָג֔וֹג וּמָדַ֖י וְיָוָ֣ן וְתֻבָ֑ל וּמֶ֖שֶׁךְ וְתִירָֽס׃
@@ -84,6 +88,10 @@ Previous v0.4.48
 
 The sons of Japheth were Gomer, Magog, Madai, Javan, Tubal, Meshech and Tiras.
 
+Previous v0.4.49
+
+The sons of Japheth were Gomer, Magog, Madai, Javan, Tubal, Meshech and Tiras.
+
 ## 3 · HYB.GEN.010.003
 
 Hebrew display (MT/WLC): וּבְנֵ֖י גֹּ֑מֶר אַשְׁכֲּנַ֥ז וְרִיפַ֖ת וְתֹגַרְמָֽה׃
@@ -115,6 +123,10 @@ Previous v0.4.47
 The sons of Gomer were Ashkenaz, Riphath and Togarmah.
 
 Previous v0.4.48
+
+The sons of Gomer were Ashkenaz, Riphath and Togarmah.
+
+Previous v0.4.49
 
 The sons of Gomer were Ashkenaz, Riphath and Togarmah.
 
@@ -154,6 +166,10 @@ Previous v0.4.48
 
 The sons of Javan were Elishah, Tarshish, Kittim and Dodanim.
 
+Previous v0.4.49
+
+The sons of Javan were Elishah, Tarshish, Kittim and Dodanim.
+
 ## 5 · HYB.GEN.010.005
 
 Hebrew display (MT/WLC): מֵ֠אֵלֶּה נִפְרְד֞וּ אִיֵּ֤י הַגּוֹיִם֙ בְּאַרְצֹתָ֔ם אִ֖ישׁ לִלְשֹׁנ֑וֹ לְמִשְׁפְּחֹתָ֖ם בְּגוֹיֵהֶֽם׃
@@ -187,6 +203,10 @@ Previous v0.4.47
 From these the coastland peoples spread out in their lands, each according to its language, by their clans within their nations.
 
 Previous v0.4.48
+
+From these the coastland peoples spread out in their lands, each according to its language, by their clans within their nations.
+
+Previous v0.4.49
 
 From these the coastland peoples spread out in their lands, each according to its language, by their clans within their nations.
 
@@ -226,6 +246,10 @@ Previous v0.4.48
 
 The sons of Ham were Cush, Mizraim, Put and Canaan.
 
+Previous v0.4.49
+
+The sons of Ham were Cush, Mizraim, Put and Canaan.
+
 ## 7 · HYB.GEN.010.007
 
 Hebrew display (MT/WLC): וּבְנֵ֣י כ֔וּשׁ סְבָא֙ וַֽחֲוִילָ֔ה וְסַבְתָּ֥ה וְרַעְמָ֖ה וְסַבְתְּכָ֑א וּבְנֵ֥י רַעְמָ֖ה שְׁבָ֥א וּדְדָֽן׃
@@ -262,6 +286,10 @@ Previous v0.4.48
 
 The sons of Cush were Seba, Havilah, Sabtah, Raamah and Sabteca. The sons of Raamah were Sheba and Dedan.
 
+Previous v0.4.49
+
+The sons of Cush were Seba, Havilah, Sabtah, Raamah and Sabteca. The sons of Raamah were Sheba and Dedan.
+
 ## 8 · HYB.GEN.010.008
 
 Hebrew display (MT/WLC): וְכ֖וּשׁ יָלַ֣ד אֶת־נִמְרֹ֑ד ה֣וּא הֵחֵ֔ל לִֽהְי֥וֹת גִּבֹּ֖ר בָּאָֽרֶץ׃
@@ -291,6 +319,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 용사는 전사로 좁게 들릴 수 있다. powerful man이라는 더 넓은 뜻이 가능하다.
 
 Previous v0.4.48
+
+Cush fathered Nimrod. He began to be a mighty man on the earth.
+
+Previous v0.4.49
 
 Cush fathered Nimrod. He began to be a mighty man on the earth.
 
@@ -326,6 +358,10 @@ Previous v0.4.48
 
 He was a mighty hunter before YHWH. That is why it is said, “Like Nimrod, a mighty hunter before YHWH.”
 
+Previous v0.4.49
+
+He was a mighty hunter before YHWH. That is why it is said, “Like Nimrod, a mighty hunter before YHWH.”
+
 ## 10 · HYB.GEN.010.010
 
 Hebrew display (MT/WLC): וַתְּהִ֨י רֵאשִׁ֤ית מַמְלַכְתּוֹ֙ בָּבֶ֔ל וְאֶ֖רֶךְ וְאַכַּ֣ד וְכַלְנֵ֑ה בְּאֶ֖רֶץ שִׁנְעָֽר׃
@@ -355,6 +391,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): Calneh의 정체와 vocalization을 문제 삼는 해석이 있으나 독립 증인·장치를 직접 확인하기 전 이문으로 확정하지 않는다.
 
 Previous v0.4.48
+
+The beginning of his kingdom was Babel, Erech, Accad and Calneh, in the land of Shinar.
+
+Previous v0.4.49
 
 The beginning of his kingdom was Babel, Erech, Accad and Calneh, in the land of Shinar.
 
@@ -390,6 +430,10 @@ Previous v0.4.48
 
 From that land Asshur went out and built Nineveh, Rehoboth-ir and Calah.
 
+Previous v0.4.49
+
+From that land Asshur went out and built Nineveh, Rehoboth-ir and Calah.
+
 ## 12 · HYB.GEN.010.012
 
 Hebrew display (MT/WLC): וְֽאֶת־רֶ֔סֶן בֵּ֥ין נִֽינְוֵ֖ה וּבֵ֣ין כָּ֑לַח הִ֖וא הָעִ֥יר הַגְּדֹלָֽה׃
@@ -419,6 +463,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 큰 성읍이 레센·니느웨 또는 성읍군을 가리킬 가능성을 번역이 모두 동등하게 남기지는 못한다.
 
 Previous v0.4.48
+
+He also built Resen between Nineveh and Calah. This is the great city.
+
+Previous v0.4.49
 
 He also built Resen between Nineveh and Calah. This is the great city.
 
@@ -454,6 +502,10 @@ Previous v0.4.48
 
 Mizraim fathered the Ludim, Anamim, Lehabim and Naphtuhim.
 
+Previous v0.4.49
+
+Mizraim fathered the Ludim, Anamim, Lehabim and Naphtuhim.
+
 ## 14 · HYB.GEN.010.014
 
 Hebrew display (MT/WLC): וְֽאֶת־פַּתְרֻסִ֞ים וְאֶת־כַּסְלֻחִ֗ים אֲשֶׁ֨ר יָצְא֥וּ מִשָּׁ֛ם פְּלִשְׁתִּ֖ים וְאֶת־כַּפְתֹּרִֽים׃
@@ -486,6 +538,10 @@ Previous v0.4.48
 
 He also fathered the Pathrusim, the Casluhim—from whom the Philistines came—and the Caphtorim.
 
+Previous v0.4.49
+
+He also fathered the Pathrusim, the Casluhim—from whom the Philistines came—and the Caphtorim.
+
 ## 15 · HYB.GEN.010.015
 
 Hebrew display (MT/WLC): וּכְנַ֗עַן יָלַ֛ד אֶת־צִידֹ֥ן בְּכֹר֖וֹ וְאֶת־חֵֽת׃
@@ -513,6 +569,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 도시·민족을 인물처럼 기술하는 계보의 수사적 형식을 문자적 생물학 계보로 읽힐 위험이 있다.
 
 Previous v0.4.48
+
+Canaan fathered Sidon his firstborn and Heth.
+
+Previous v0.4.49
 
 Canaan fathered Sidon his firstborn and Heth.
 
@@ -548,6 +608,10 @@ Previous v0.4.48
 
 He also fathered the Jebusite, the Amorite and the Girgashite.
 
+Previous v0.4.49
+
+He also fathered the Jebusite, the Amorite and the Girgashite.
+
 ## 17 · HYB.GEN.010.017
 
 Hebrew display (MT/WLC): וְאֶת־הַֽחִוִּ֥י וְאֶת־הַֽעַרְקִ֖י וְאֶת־הַסִּינִֽי׃
@@ -580,6 +644,10 @@ Previous v0.4.48
 
 He also fathered the Hivite, the Arkite and the Sinite.
 
+Previous v0.4.49
+
+He also fathered the Hivite, the Arkite and the Sinite.
+
 ## 18 · HYB.GEN.010.018
 
 Hebrew display (MT/WLC): וְאֶת־הָֽאַרְוָדִ֥י וְאֶת־הַצְּמָרִ֖י וְאֶת־הַֽחֲמָתִ֑י וְאַחַ֣ר נָפֹ֔צוּ מִשְׁפְּח֖וֹת הַֽכְּנַעֲנִֽי׃
@@ -607,6 +675,10 @@ He also fathered the Arvadite, the Zemarite and the Hamathite. Afterward the cla
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 15절의 낳음 목록에 이어 정관사 단수 집단명 세 개를 보존한다. 뒤의 נפצו는 씨족들의 흩어짐이며 정복·강제추방을 덧붙이지 않는다. 두 독립 초기안과 실제 Gemini 최종 반론을 고정 원문 및 직접 열람한 Swete·사본사진의 한정 근거와 대조했다. 최종 요청 수정은 별도 기록대로 반영하고 본문·절 각주를 잠정 채택한다. 현대 장치·독립 증인 전면 대조와 인간 전문가 검수는 미완료다.
 
 Counterargument (Korean): 집단 단수가 한 개인처럼 읽힐 위험이 있다.
+
+Previous v0.4.49
+
+He also fathered the Arvadite, the Zemarite and the Hamathite. Afterward the clans of the Canaanites spread out.
 
 ## 19 · HYB.GEN.010.019
 
@@ -636,6 +708,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 라사 위치가 불명확하며 방향을 현대 지도 경계로 고정하면 과하다.
 
+Previous v0.4.49
+
+The territory of the Canaanites extended from Sidon toward Gerar as far as Gaza, and toward Sodom, Gomorrah, Admah and Zeboiim as far as Lasha.
+
 ## 20 · HYB.GEN.010.020
 
 Hebrew display (MT/WLC): אֵ֣לֶּה בְנֵי־חָ֔ם לְמִשְׁפְּחֹתָ֖ם לִלְשֹֽׁנֹתָ֑ם בְּאַרְצֹתָ֖ם בְּגוֹיֵהֶֽם׃
@@ -661,6 +737,10 @@ These are the descendants of Ham, by their clans and languages, in their lands a
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 씨족·언어·땅·민족 네 분류를 모두 남긴 계보 요약이다. 나뉜이라는 표현이 별도 사건을 과하게 보충할 수 있어 최종 검토에서 점검한다. 초기안의 나뉜은 별도 사건을 보충할 수 있어 삭제했다. 두 독립 초기안과 실제 Gemini 최종 반론을 고정 원문 및 직접 열람한 Swete·사본사진의 한정 근거와 대조했다. 최종 요청 수정은 별도 기록대로 반영하고 본문·절 각주를 잠정 채택한다. 현대 장치·독립 증인 전면 대조와 인간 전문가 검수는 미완료다.
 
 Counterargument (Korean): 함의 아들들과 자손 중 어느 쪽이 계보 요약에 적합한지 검토한다.
+
+Previous v0.4.49
+
+These are the descendants of Ham, by their clans and languages, in their lands and nations.
 
 ## 21 · HYB.GEN.010.021
 
@@ -690,6 +770,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 셈이 야벳의 형이라는 반대 구문도 가능하다. 히브리어 어순만으로 연령을 확정하지 않는다.
 
+Previous v0.4.49
+
+Children were also born to Shem, the ancestor of all the descendants of Eber and the brother of Japheth the elder.
+
 ## 22 · HYB.GEN.010.022
 
 Hebrew display (MT/WLC): בְּנֵ֥י שֵׁ֖ם עֵילָ֣ם וְאַשּׁ֑וּר וְאַרְפַּכְשַׁ֖ד וְל֥וּד וַֽאֲרָֽם׃
@@ -717,6 +801,10 @@ The sons of Shem were Elam, Asshur, Arpachshad, Lud and Aram.
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 셈의 다섯 아들을 순서대로 보존한다. 앗수르는 앞선 11절의 음역과 일치시킨다. 룻을 다른 인명 루트와 혼동하지 않도록 원문을 보존한다. 두 독립 초기안과 실제 Gemini 최종 반론을 고정 원문 및 직접 열람한 Swete·사본사진의 한정 근거와 대조했다. 최종 요청 수정은 별도 기록대로 반영하고 본문·절 각주를 잠정 채택한다. 현대 장치·독립 증인 전면 대조와 인간 전문가 검수는 미완료다.
 
 Counterargument (Korean): 고유명 음역을 앞뒤 장과 맞춰야 한다.
+
+Previous v0.4.49
+
+The sons of Shem were Elam, Asshur, Arpachshad, Lud and Aram.
 
 ## 23 · HYB.GEN.010.023
 
@@ -746,6 +834,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 마스와 메섹을 조화시키는 대안이 있으나 해당 증인 미열람이다.
 
+Previous v0.4.49
+
+The sons of Aram were Uz, Hul, Gether and Mash.
+
 ## 24 · HYB.GEN.010.024
 
 Hebrew display (MT/WLC): וְאַרְפַּכְשַׁ֖ד יָלַ֣ד אֶת־שָׁ֑לַח וְשֶׁ֖לַח יָלַ֥ד אֶת־עֵֽבֶר׃
@@ -773,6 +865,10 @@ Arpachshad fathered Shelah, and Shelah fathered Eber.
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 고정 히브리어에는 아르박삿→셀라→에벨이며 중간 세대를 보충하지 않는다. 그리스어에 추가 세대가 있다는 기억은 실제 열람 전 미검증이다. 두 독립 초기안과 실제 Gemini 최종 반론을 고정 원문 및 직접 열람한 Swete·사본사진의 한정 근거와 대조했다. 최종 요청 수정은 별도 기록대로 반영하고 본문·절 각주를 잠정 채택한다. 현대 장치·독립 증인 전면 대조와 인간 전문가 검수는 미완료다.
 
 Counterargument (Korean): 중간 가이난 추가 계보의 읽기를 실제 학술판에서 확인해야 한다.
+
+Previous v0.4.49
+
+Arpachshad fathered Shelah, and Shelah fathered Eber.
 
 ## 25 · HYB.GEN.010.025
 
@@ -802,6 +898,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 땅은 사람들의 거주지·민족 분할을 함축할 수 있지만 사건의 정체는 미상이다.
 
+Previous v0.4.49
+
+Two sons were born to Eber. One was named Peleg, because in his days the earth was divided; his brother was named Joktan.
+
 ## 26 · HYB.GEN.010.026
 
 Hebrew display (MT/WLC): וְיָקְטָ֣ן יָלַ֔ד אֶת־אַלְמוֹדָ֖ד וְאֶת־שָׁ֑לֶף וְאֶת־חֲצַרְמָ֖וֶת וְאֶת־יָֽרַח׃
@@ -829,6 +929,10 @@ Joktan fathered Almodad, Sheleph, Hazarmaveth and Jerah.
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 욕단과 네 아들의 고유명·낳음 관계·순서를 보존한다. 하살마웻을 어원 번역으로 바꾸지 않는다. 두 독립 초기안과 실제 Gemini 최종 반론을 고정 원문 및 직접 열람한 Swete·사본사진의 한정 근거와 대조했다. 최종 요청 수정은 별도 기록대로 반영하고 본문·절 각주를 잠정 채택한다. 현대 장치·독립 증인 전면 대조와 인간 전문가 검수는 미완료다.
 
 Counterargument (Korean): 이름을 현대 민족·도시와 확정 연결하지 않는다.
+
+Previous v0.4.49
+
+Joktan fathered Almodad, Sheleph, Hazarmaveth and Jerah.
 
 ## 27 · HYB.GEN.010.027
 
@@ -858,13 +962,153 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 2
 
 Counterargument (Korean): 원문은 목적어 세 개뿐이며 보충 동사가 원문에 있는 것으로 오인되면 안 된다.
 
+Previous v0.4.49
+
+He also fathered Hadoram, Uzal and Diklah.
+
+## 28 · HYB.GEN.010.028
+
+Hebrew display (MT/WLC): וְאֶת־עוֹבָ֥ל וְאֶת־אֲבִֽימָאֵ֖ל וְאֶת־שְׁבָֽא׃
+
+He also fathered Obal, Abimael and Sheba.
+
+Footnote 25: The inspected Greek main text of Swete (1901, vol. I, p. 16) lists only Abimael and Sheba here, without Obal. The three names in pinned Hebrew are provisionally retained. Direct evidence does not establish whether Greek omitted a name or followed another Hebrew source; modern apparatus and independent Hebrew witnesses remain uncollated. The fathering verb is supplied from the object list beginning in verse 26 for independent reading.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.10.28
+
+### Current best selected translation
+
+26절의 욕단이 낳았다는 목록이 이어진다. 세 목적어와 순서를 보존하고 독립 표시를 위한 주어·동사 보충을 명시한다. 앞선10:7의 스바와 철자를 통일하되 동일 인물이라고 확정하지 않는다.
+
+#### gemini-4-hydrogen-high
+
+Obal, Abimael, Sheba,
+
+Final opinion (Korean original): 고정 히브리어(WLC 4.20)의 세 인명(עובל, אבימאל, שבא)과 순서를 보존하고, 이미 채택된 10:26–27의 문체(‘또 … 낳았다’) 및 철자 규칙(스바=Sabá)과 일관되게 맞춘 현재 세 언어 본문을 채택한다. 직접 열람한 레닌그라드 사본 6r 사진에서 עובל 자음을 한정 확인했고, Swete(1901) 1권 16쪽 그리스어 주본문에서 오발 없이 아비마엘과 스바만 열거하는 차이는 절 각주에 투명하게 기록했다.
+
+#### gpt-6.1-sol
+
+He also fathered Obal, Abimael and Sheba.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 26절의 욕단이 낳았다는 목록이 이어진다. 세 목적어와 순서를 보존하고 독립 표시를 위한 주어·동사 보충을 명시한다. 앞선10:7의 스바와 철자를 통일하되 동일 인물이라고 확정하지 않는다. 독립 초기안·실제 Gemini 최종 반론·고정 원문·직접 열람한 학술판과 사본 사진을 대조해 본문과 각주를 잠정 채택한다. 모델 합의는 증인 증거가 아니며 현대 장치·독립 증인 전면 대조와 인간 전문가 검수는 미완료다.
+
+Counterargument (Korean): 원문에는 낳음 동사가 없고 목적어만 있어 절별 독립 번역은 생략을 보충한다. 오발의 에발 읽기에 대한 기억은 실제 증인 열람 전 미검증이다.
+
+## 29 · HYB.GEN.010.029
+
+Hebrew display (MT/WLC): וְאֶת־אוֹפִ֥ר וְאֶת־חֲוִילָ֖ה וְאֶת־יוֹבָ֑ב כָּל־אֵ֖לֶּה בְּנֵ֥י יָקְטָֽן׃
+
+He also fathered Ophir, Havilah and Jobab. All these were the sons of Joktan.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.10.29
+
+### Current best selected translation
+
+세 이름을 순서대로 보존하고 모든 이들이 욕단의 아들들이라는 총괄을 앞선26절 이후 목록 전체에 연결한다. 오빌·하윌라를 현대 지역으로 확정하지 않는다.
+
+#### gemini-4-hydrogen-high
+
+Ophir, Havilah, and Jobab; all these were the sons of Joktan.
+
+Final opinion (Korean original): 세 인명(אופר, חוילה, יובב)과 순서, 그리고 목록 전체를 닫는 명사문 총괄(‘이들은 모두 욕단의 아들들이다’)을 누락이나 과한 확장 없이 옮겼다. ‘욕단=Joctán’ 규칙 및 10:26–28의 문체(‘또 … 낳았다’)와 일치하며, 직접 열람한 Swete 1901 1권 16쪽에서도 의미 변경 이문이 확인되지 않아 본문을 그대로 채택한다(각주 없음).
+
+#### gpt-6.1-sol
+
+He also fathered Ophir, Havilah and Jobab. All these were the sons of Joktan.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 세 이름을 순서대로 보존하고 모든 이들이 욕단의 아들들이라는 총괄을 앞선26절 이후 목록 전체에 연결한다. 오빌·하윌라를 현대 지역으로 확정하지 않는다. 독립 초기안·실제 Gemini 최종 반론·고정 원문·직접 열람한 학술판과 사본 사진을 대조해 본문과 각주를 잠정 채택한다. 모델 합의는 증인 증거가 아니며 현대 장치·독립 증인 전면 대조와 인간 전문가 검수는 미완료다.
+
+Counterargument (Korean): 욕단의 아들들이라는 총괄이 이 절의 세 이름만 가리키는 것처럼 읽힐 위험이 있다. 기존 하윌라·스바와 같은 이름이 곧 같은 계보를 뜻하지 않는다.
+
+## 30 · HYB.GEN.010.030
+
+Hebrew display (MT/WLC): וַֽיְהִ֥י מוֹשָׁבָ֖ם מִמֵּשָׁ֑א בֹּאֲכָ֥ה סְפָ֖רָה הַ֥ר הַקֶּֽדֶם׃
+
+Their dwelling area extended from Mesha toward Sephar, the hill country of the east.
+
+Footnote 26: Alternatively, Sephar and the eastern hill country can be read separately, or hill country can be rendered as a single eastern mountain. The text provisionally takes the unmarked following phrase in pinned Hebrew as apposition and retains the direction toward Sephar. The inspected Swete edition (1901, vol. I, p. 17) renders from Mesha until coming to Sophēra, a mountain of the east. This does not establish another Hebrew reading. Exact locations, a final syntactic decision, modern apparatus and independent witnesses remain unreviewed.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.10.30
+
+### Current best selected translation
+
+מושבם은 그들의 거주지, ממֵשא는 출발 지점, באכה ספרה는 스발로 가는 방향, הר הקדם은 동쪽의 산 또는 산지이다. 히브리어에 עד가 없으므로 한국어까지는 과도할 수 있어 최종 검토에서 방향과 동격 관계를 다듬는다. 초기안의 동쪽 산지까지를 삭제하고 동격·방향을 분명히 했다. 산/산지 대안과 지명 위치 공백은 절 각주에 남긴다.
+
+#### gemini-4-hydrogen-high
+
+Their dwelling extended from Mesha in the direction of Sephar, the hill country of the east.
+
+Final opinion (Korean original): מִמֵּשָׁא(출발점)와 בֹּאֲכָה סְפָרָה(방향 표현), 그리고 무전치사 후속구 הַר הַקֶּדֶם(동쪽 산지)을 잠정 동격으로 읽어 초기안의 과도한 ‘까지’ 표현을 덜어낸 현재 본문을 채택한다. 지명의 정확한 위치 미확인, 별도 지점 해석 및 단일 ‘동쪽의 산’ 대안, 직접 열람한 Swete 1901 1권 17쪽의 ‘스발에 이르기까지(ἕως ἐλθεῖν εἰς Σωφηρα), 동쪽의 산(ὄρος ἀνατολῶν)’ 읽기와 미대조 공백이 세 언어 각주에 충실히 반영되어 있다.
+
+#### gpt-6.1-sol
+
+Their dwelling area extended from Mesha toward Sephar, the hill country of the east.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: מושבם은 그들의 거주지, ממֵשא는 출발 지점, באכה ספרה는 스발로 가는 방향, הר הקדם은 동쪽의 산 또는 산지이다. 히브리어에 עד가 없으므로 한국어까지는 과도할 수 있어 최종 검토에서 방향과 동격 관계를 다듬는다. 초기안의 동쪽 산지까지를 삭제하고 동격·방향을 분명히 했다. 산/산지 대안과 지명 위치 공백은 절 각주에 남긴다. 독립 초기안·실제 Gemini 최종 반론·고정 원문·직접 열람한 학술판과 사본 사진을 대조해 본문과 각주를 잠정 채택한다. 모델 합의는 증인 증거가 아니며 현대 장치·독립 증인 전면 대조와 인간 전문가 검수는 미완료다.
+
+Counterargument (Korean): 스발을 동쪽 산과 동격으로 볼지 이동 방향 설명으로 볼지, הר를 하나의 산 또는 산지로 볼지 여지가 있다. 메사·스발의 정확한 위치는 미확인이다.
+
+## 31 · HYB.GEN.010.031
+
+Hebrew display (MT/WLC): אֵ֣לֶּה בְנֵי־שֵׁ֔ם לְמִשְׁפְּחֹתָ֖ם לִלְשֹׁנֹתָ֑ם בְּאַרְצֹתָ֖ם לְגוֹיֵהֶֽם׃
+
+These are the descendants of Shem, according to their clans, languages and nations, in their lands.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.10.31
+
+### Current best selected translation
+
+씨족·언어·땅·민족 네 요소를 모두 보존한다. בני는 이 계보 요약에서 먼 후손도 포함하므로 자손으로 옮겨20절과 맞춘다. 나뉨이라는 별도 동작을 덧붙이지 않는다. 초기안의 민족 안에 있는을 바로잡아 ל의 세 분류와 ב의 땅을 구별했다. 자연스러운 문장 구조를 위해 땅과 민족의 어순을 바꾸었다.
+
+#### gemini-4-hydrogen-high
+
+These are the sons of Shem, according to their clans, according to their languages, in their lands, according to their nations.
+
+Final opinion (Korean original): 씨족(לְ)·언어(לְ)·민족(לְ) 세 요소와 땅(בְּ) 한 요소의 전치사 차이를 세 언어 모두에서 정확히 구별해 반영했고(‘ל/ב 구분 우선’ 원칙 충족), ‘나뉨’ 같은 원문에 없는 동작을 덧붙이지 않았다. 또한 20절과 맞추어 장 마감 요약의 בְנֵי־שֵׁם을 ‘자손/descendants/descendientes’로 옮겨 문맥에 부합하므로 현재 본문을 그대로 채택한다.
+
+#### gpt-6.1-sol
+
+These are the descendants of Shem, by their clans and languages, in their lands and nations.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 씨족·언어·땅·민족 네 요소를 모두 보존한다. בני는 이 계보 요약에서 먼 후손도 포함하므로 자손으로 옮겨20절과 맞춘다. 나뉨이라는 별도 동작을 덧붙이지 않는다. 초기안의 민족 안에 있는을 바로잡아 ל의 세 분류와 ב의 땅을 구별했다. 자연스러운 문장 구조를 위해 땅과 민족의 어순을 바꾸었다. 독립 초기안·실제 Gemini 최종 반론·고정 원문·직접 열람한 학술판과 사본 사진을 대조해 본문과 각주를 잠정 채택한다. 모델 합의는 증인 증거가 아니며 현대 장치·독립 증인 전면 대조와 인간 전문가 검수는 미완료다.
+
+Counterargument (Korean): sons를 자손으로 풀어쓰면 원문 단어 대응이 덜 보이지만 장 안의 먼 후손을 요약하는 문맥이 이를 지지한다.
+
+## 32 · HYB.GEN.010.032
+
+Hebrew display (MT/WLC): אֵ֣לֶּה מִשְׁפְּחֹ֧ת בְּנֵי־נֹ֛חַ לְתוֹלְדֹתָ֖ם בְּגוֹיֵהֶ֑ם וּמֵאֵ֜לֶּה נִפְרְד֧וּ הַגּוֹיִ֛ם בָּאָ֖רֶץ אַחַ֥ר הַמַּבּֽוּל׃
+
+These are the clans of Noah’s sons, according to their genealogies, within their nations. From these the nations separated and spread out over the earth after the flood.
+
+Footnote 27: Were divided or branched out are other possible renderings. Separation and dispersal render pinned Hebrew nipredu with on the earth, without adding forced expulsion or a specific historical event. The inspected Swete edition (1901, vol. I, p. 17) has were scattered (diesparēsan). This translation difference alone cannot recover another Hebrew text. Modern apparatus and independent witnesses remain uncollated, and the historical event is not established.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.10.32
+
+### Current best selected translation
+
+노아의 아들들의 씨족·계보·민족을 보존하며 מאלה의 출처 관계와 נפרדו의 분리·분산을 옮긴다. 홍수 뒤라는 시간 표지는 남기고 11장 사건과의 시간표나 현대 민족 분류를 부과하지 않는다. Gemini 초기안의 지적을 수용해 ל의 계보와 ב의 민족을 구별했다. 퍼져 나갔다는 문맥 번역이며 강제 분산은 아니다.
+
+#### gemini-4-hydrogen-high
+
+These are the clans of the sons of Noah, according to their genealogies, in their nations; and from these the nations branched out on the earth after the flood.
+
+Final opinion (Korean original): 전반부의 לְתוֹלְדֹתָם(계보에 따라)과 בְּגוֹיֵהֶם(각자의 민족 안에 있는) 구분은 타당하나, 후반부 נִפְרְדוּ ... בָּאָרֶץ에서 한국어는 ‘갈라져 땅에 퍼져 나갔다’로 분리와 분산을 모두 살린 반면, 영어(‘spread out’)와 스페인어(‘se dispersaron’)는 분리(נִפְרְדוּ) 의미를 누락한 채 분산만 남겼다. 특히 스페인어 ‘se dispersaron’은 각주에서 히브리어와 대조하는 Swete 그리스어 읽기(διεσπάρησαν / ‘fueron dispersadas’)와 같은 어휘가 되어 본문과 각주가 충돌한다. 따라서 영어·스페인어 본문에 분리·확산 의미를 복원하고(‘separated and spread out’ / ‘se separaron y se extendieron’), 스페인어 각주의 대안 표기도 본문과 겹치지 않게(‘Se dividieron o se ramificaron’) 바로잡도록 수정한다.
+
+#### gpt-6.1-sol
+
+These are the clans of Noah’s sons, according to their genealogies and nations. From these the nations spread out over the earth after the flood.
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 노아의 아들들의 씨족·계보·민족을 보존하며 מאלה의 출처 관계와 נפרדו의 분리·분산을 옮긴다. 홍수 뒤라는 시간 표지는 남기고 11장 사건과의 시간표나 현대 민족 분류를 부과하지 않는다. Gemini 초기안의 지적을 수용해 ל의 계보와 ב의 민족을 구별했다. 퍼져 나갔다는 문맥 번역이며 강제 분산은 아니다. 독립 초기안·실제 Gemini 최종 반론·고정 원문·직접 열람한 학술판과 사본 사진을 대조해 본문과 각주를 잠정 채택한다. 모델 합의는 증인 증거가 아니며 현대 장치·독립 증인 전면 대조와 인간 전문가 검수는 미완료다. 32절 영어·스페인어의 분리 의미를 명시하는 실제 수정안을 수용했다. 기존 spread out 및 se dispersaron도 분산을 자연스럽게 나타내므로 그 자체를 오역으로 확정하지 않으며, 분리와 확산을 세언어에 명시하려는 편집 선택이다. 그리스어와의 번역 차이가 곧 히브리어 이문이라는 주장은 수용하지 않는다. Gemini 최종응답의 직접 열람 표현은 제공받은 편집자 열람 기록에 대한 진술이며 Gemini 자신은 도구를 쓰지 않았다.
+
+Counterargument (Korean): נפרדו는 갈라지다이며 퍼져 나갔다는 표현은 문맥적이다. 분리되었다로 좁힐 수도 있고 הארץ는 땅·세계를 가리킬 수 있다.
+
 ## Notes
 
 The selection is provisional. It establishes neither the earliest wording nor completed specialist review. Textual evidence, access gaps and actual model opinions are preserved.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 10:1–27 (en), research pilot v0.4.49. https://yangs777.github.io/hansam-bible/en/genesis-10/
+Hansam Yang. Original Bible: Genesis 10:1–32 (en), research pilot v0.4.50. https://yangs777.github.io/hansam-bible/en/genesis-10/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
