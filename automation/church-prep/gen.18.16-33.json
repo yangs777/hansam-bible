@@ -1,0 +1,383 @@
+{
+  "unit_id": "gen.18.16-33",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-04T04:05:00Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.18.16-33.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트 하나(Elpenor, 18장 2·3쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 발췌는 그 보고 그대로이다. 22절 서기관 교정 전승은 모델 일반 지식이며 출처를 열지 않았다. 이 도시에(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "verses": [
+    {
+      "id": "Gen.18.16",
+      "hebrew_sha256": "df8b7dcd6e940a733036110a876d0fc118f0aab387fccb7d2e85da217b0e792e",
+      "translations": {
+        "ko": "그 사람들이 거기서 일어나 소돔 쪽을 내려다보았다. 아브라함은 그들을 배웅하려고 함께 걸어가고 있었다.",
+        "en": "The men rose from there and looked down toward Sodom, and Abraham was walking with them to send them on their way.",
+        "es": "Los hombres se levantaron de allí y miraron hacia Sodoma; y Abraham iba con ellos para despedirlos."
+      },
+      "reason_ko": "וַיָּקֻמוּ מִשָּׁם הָאֲנָשִׁים, 히필 וַיַּשְׁקִפוּ עַל־פְּנֵי סְדֹם(\"내려다보다\"), 상황절 וְאַבְרָהָם הֹלֵךְ(분사) עִמָּם, 피엘 부정사 לְשַׁלְּחָם을 옮겼다.",
+      "strongest_objection_ko": "שקף 히필은 \"내려다보다\"인데 es \"miraron hacia\"는 방향만 살렸다.",
+      "current_opinion_ko": "es도 높은 곳에서 바라보는 뜻을 담도록 \"miraron hacia\"를 \"se asomaron hacia\"로 바꿀 수 있으나 뜻 차이는 작다고 보아 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.17",
+      "hebrew_sha256": "cecc04774bb4ad77ad82bb1a62e52073002de6d181d16fa5b3608648e4051cb7",
+      "translations": {
+        "ko": "여호와께서 말씀하셨다. \"내가 하려는 일을 아브라함에게 숨기겠느냐?",
+        "en": "YHWH said, \"Shall I hide from Abraham what I am about to do?",
+        "es": "YHWH dijo: «¿Encubriré yo a Abraham lo que voy a hacer?"
+      },
+      "reason_ko": "주어를 앞세운 וַיהוָה אָמָר(완료, 장면 전환), 의문 분사 הַמְכַסֶּה אֲנִי מֵאַבְרָהָם, 관계절 אֲשֶׁר אֲנִי עֹשֶׂה(분사, 임박)를 옮겼다.",
+      "strongest_objection_ko": "אָמָר는 소리 내어 한 말이 아니라 속으로 한 생각(\"생각하셨다\")일 수 있다.",
+      "current_opinion_ko": "원문 동사가 \"말하다\"이므로 그대로 두고 해석을 덧붙이지 않는다. 이 말은 19절에서 닫힌다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB 본문은 이 절의 신명을 וַֽיהֹוָ֖ה(홀렘 모음)로 적는다. 같은 יהוה이며 번역은 여호와/YHWH이다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.18",
+      "hebrew_sha256": "ad5dd0230b4106434ef268b153c40ed39b1d2403eeae41bfd6a63daedcd2c528",
+      "translations": {
+        "ko": "아브라함은 반드시 크고 강한 민족이 될 것이고, 땅의 모든 민족이 그로 말미암아 복을 받을 것이다.",
+        "en": "Abraham shall surely become a great and mighty nation, and all the nations of the earth shall be blessed in him.",
+        "es": "Abraham ciertamente llegará a ser una nación grande y poderosa, y en él serán benditas todas las naciones de la tierra."
+      },
+      "reason_ko": "앞세운 וְאַבְרָהָם, 부정사 절대형 + 미완료 הָיוֹ יִהְיֶה(강조), לְגוֹי גָּדוֹל וְעָצוּם, 닢알 완료 연속 וְנִבְרְכוּ בוֹ כֹּל גּוֹיֵי הָאָרֶץ를 옮겼다.",
+      "strongest_objection_ko": "בָּרַךְ 닢알은 수동(\"복을 받다\")과 재귀·상호(\"그의 이름으로 서로 복을 빌다\") 두 뜻으로 읽힌다. 칠십인역(Elpenor 판)은 수동 \"ἐνευλογηθήσονται\"이다.",
+      "current_opinion_ko": "수동을 본문에 두고 재귀 독법을 각주 후보로 둔다.",
+      "reconsider_if_ko": "편집 방침이 창세기의 닢알 בָּרַךְ에 통일 번역을 정하면 따른다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그로 말미암아 복을 받을 것이다\"는 \"그의 이름으로 서로 복을 빌 것이다\"로도 옮길 수 있다.",
+          "en": "\"Shall be blessed in him\" may also be rendered \"shall bless themselves by him.\"",
+          "es": "«En él serán benditas» puede traducirse también «se bendecirán por él»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.18.19",
+      "hebrew_sha256": "26e3eb5b650922b5976d05aba7b267d077c81ab20956db81a8720aa7c072b2a3",
+      "translations": {
+        "ko": "내가 그를 택하였으니, 이는 그가 자기 자녀들과 자기 뒤에 올 집안에 명하여 여호와의 길을 지켜 의와 공의를 행하게 하려는 것이요, 그리하여 여호와가 아브라함에 대하여 말한 것을 그에게 이루려는 것이다.\"",
+        "en": "For I have chosen him, so that he may command his children and his household after him to keep the way of YHWH by doing righteousness and justice, so that YHWH may bring upon Abraham what he has spoken concerning him.\"",
+        "es": "Porque yo lo he escogido, para que mande a sus hijos y a su casa después de él que guarden el camino de YHWH, haciendo justicia y derecho, para que YHWH haga venir sobre Abraham lo que ha hablado acerca de él»."
+      },
+      "reason_ko": "כִּי יְדַעְתִּיו(\"내가 그를 알았다\"), 목적절 לְמַעַן אֲשֶׁר יְצַוֶּה אֶת־בָּנָיו וְאֶת־בֵּיתוֹ אַחֲרָיו, 완료 연속 וְשָׁמְרוּ דֶּרֶךְ יְהוָה, לַעֲשׂוֹת צְדָקָה וּמִשְׁפָּט, 둘째 목적절 לְמַעַן הָבִיא יְהוָה עַל־אַבְרָהָם אֵת אֲשֶׁר־דִּבֶּר עָלָיו을 옮겼다. 화자가 자신을 3인칭 \"여호와\"로 부른다.",
+      "strongest_objection_ko": "יָדַע를 \"택하다\"로 옮기는 것은 해석이다. 직역은 \"알았다\"이다. 칠십인역(Elpenor 판)은 \"ᾔδειν γὰρ ὅτι\"(내가 알았으니 그가 …할 것을)로 목적어 없이 내용절로 읽는다.",
+      "current_opinion_ko": "언약 관계의 \"앎\"으로 보아 \"택하였다\"를 본문에 두고 직역과 칠십인역 독법을 각주 후보로 둔다. בָּנָיו는 \"자녀들 / children / hijos\"로 옮겼다.",
+      "reconsider_if_ko": "편집 방침이 יָדַע의 직역을 우선하면 본문을 \"내가 그를 알았으니\"로 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"택하였으니\"는 직역하면 \"알았으니\"이다. 칠십인역은 \"그가 … 명할 것을 내가 알았다\"로 읽는다.",
+          "en": "\"Chosen\" is literally \"known.\" The Septuagint reads \"I knew that he would command….\"",
+          "es": "«Escogido» es literalmente «conocido». La Septuaginta lee «yo sabía que él mandaría…»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.18.20",
+      "hebrew_sha256": "548f014036e58a933755750aa2900783af046736a7ff3fe50c5034a3b8ce2900",
+      "translations": {
+        "ko": "여호와께서 말씀하셨다. \"소돔과 고모라에 대한 부르짖음이 참으로 크고, 그들의 죄가 참으로 매우 무겁다.",
+        "en": "Then YHWH said, \"The outcry against Sodom and Gomorrah is indeed great, and their sin is indeed very grave.",
+        "es": "Entonces YHWH dijo: «El clamor contra Sodoma y Gomorra ciertamente es grande, y su pecado ciertamente es muy grave."
+      },
+      "reason_ko": "וַיֹּאמֶר יְהוָה, 주제어를 앞세운 두 절 זַעֲקַת סְדֹם וַעֲמֹרָה כִּי־רָבָּה와 וְחַטָּאתָם כִּי כָבְדָה מְאֹד를 옮겼다. 두 כִּי는 강조(\"참으로\")로 보았다.",
+      "strongest_objection_ko": "זַעֲקַת סְדֹם(연계형)은 \"소돔에 대한 부르짖음\"(피해자의 호소)과 \"소돔의 부르짖음\" 둘 다 가능하다.",
+      "current_opinion_ko": "21절 \"나에게 이른 그 부르짖음\"이 피해자의 호소로 읽히므로 \"~에 대한 / against / contra\"를 둔다. 이 말은 21절에서 닫힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.21",
+      "hebrew_sha256": "d7974c1189e0c83fe08edb76c8008085c17c47975b5a83bc5d54adfd18d8e301",
+      "translations": {
+        "ko": "이제 내가 내려가서, 나에게 이른 그 성에 대한 부르짖음대로 그들이 다 행하였는지 보겠다. 그렇지 않다면 내가 알겠다.\"",
+        "en": "I will go down now and see whether they have done altogether according to its outcry that has come to me; and if not, I will know.\"",
+        "es": "Descenderé ahora y veré si han hecho del todo conforme a su clamor que ha llegado hasta mí; y si no, lo sabré»."
+      },
+      "reason_ko": "청유형 אֵרֲדָה־נָּא וְאֶרְאֶה, 의문 הַכְּצַעֲקָתָהּ הַבָּאָה אֵלַי עָשׂוּ כָּלָה, וְאִם־לֹא אֵדָעָה를 옮겼다. הַבָּאָה는 OSHB가 관사 + 완료(HTd/Vqp3fs)로 분석한다. צַעֲקָתָהּ의 3여단 접미사는 도시(소돔)를 받으므로 ko \"그 성에 대한\", en \"its\", es \"su\"로 옮겼다. OSHB는 כָּלָה를 명사(HNcfsa)로 분석하며, 여기서는 그 명사를 부사적으로(\"다/완전히\") 읽었다.",
+      "strongest_objection_ko": "כָּלָה를 \"다/완전히\"가 아니라 명사 \"멸절\"로 읽어 \"(그렇다면) 멸절하겠다\"로 옮기는 해석이 있다. 칠십인역(Elpenor 판)은 \"συντελοῦνται\"이다.",
+      "current_opinion_ko": "부사 \"다 / altogether / del todo\"를 본문에 두고 \"멸절\" 해석을 각주 후보로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "עָשׂוּ 뒤에 פָּסֵק(׀)가 있다. 낭독 표시이며 뜻에 영향이 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그들이 다 행하였는지\"는 \"그들이 그렇게 행하였다면 멸절이다\"로 읽을 수도 있다.",
+          "en": "\"Whether they have done altogether\" may also be read \"if they have done so, [it means] destruction.\"",
+          "es": "«Si han hecho del todo» puede leerse también «si así lo han hecho, [habrá] destrucción»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.18.22",
+      "hebrew_sha256": "06faa539a9adbc94aa092dcbdba4d54769724838f2404cb1eb0c8271257f2293",
+      "translations": {
+        "ko": "그 사람들은 거기서 돌이켜 소돔으로 갔고, 아브라함은 여전히 여호와 앞에 서 있었다.",
+        "en": "So the men turned from there and went toward Sodom, while Abraham still stood before YHWH.",
+        "es": "Los hombres se apartaron de allí y fueron hacia Sodoma; pero Abraham seguía de pie delante de YHWH."
+      },
+      "reason_ko": "וַיִּפְנוּ מִשָּׁם הָאֲנָשִׁים וַיֵּלְכוּ סְדֹמָה(방향 접미 ה), 상황절 וְאַבְרָהָם עוֹדֶנּוּ עֹמֵד לִפְנֵי יְהוָה를 옮겼다.",
+      "strongest_objection_ko": "마지막 절은 서기관 교정(tiqqun soferim)의 예로 전해지며, 본래 \"여호와께서 아브라함 앞에 서 계셨다\"였다는 전승이 있다. 이 전승은 모델 일반 지식이며 이번 실행에서 출처를 열지 않았다.",
+      "current_opinion_ko": "본문은 마소라 본문을 따른다. 전승은 출처를 확인한 뒤에만 각주로 쓰도록 각주 후보에 \"출처 확인 필요\"를 붙여 둔다. 칠십인역(Elpenor 판)도 \"᾿Αβραὰμ δὲ ἔτι ἦν ἑστηκὼς ἐναντίον Κυρίου\"로 마소라 본문과 같다.",
+      "reconsider_if_ko": "랍비 문헌·마소라 목록에서 이 교정 전승을 확인하면 각주를 확정한다.",
+      "footnote_candidates": [
+        {
+          "ko": "[출처 확인 필요] 유대 전승은 이 구절을 서기관이 고친 곳으로 보며, 본래 \"여호와께서 아브라함 앞에 서 계셨다\"였다고 전한다.",
+          "en": "[Source to be verified] Jewish tradition lists this as a scribal correction, the original reading being \"YHWH stood before Abraham.\"",
+          "es": "[Fuente por verificar] La tradición judía lo cuenta entre las correcciones de los escribas; la lectura original sería «YHWH estaba de pie delante de Abraham»."
+        }
+      ]
+    },
+    {
+      "id": "Gen.18.23",
+      "hebrew_sha256": "34060031740f2e5401f2df20f6dcc0c9ecad6fe372a3b6d35d38a7b0b2d64e36",
+      "translations": {
+        "ko": "아브라함이 가까이 나아가 말하였다. \"당신께서 정말 의인을 악인과 함께 쓸어버리시겠습니까?",
+        "en": "Then Abraham drew near and said, \"Will you indeed sweep away the righteous with the wicked?",
+        "es": "Abraham se acercó y dijo: «¿De veras destruirás al justo con el impío?"
+      },
+      "reason_ko": "וַיִּגַּשׁ אַבְרָהָם וַיֹּאמַר, 의문 הַאַף תִּסְפֶּה(2남단) צַדִּיק עִם־רָשָׁע을 옮겼다. 하나님께 하는 2인칭에 칭호를 더하지 않았다.",
+      "strongest_objection_ko": "ko \"당신께서\"는 하나님께 어색하다. es \"destruirás\"는 ספה(\"쓸어버리다\")보다 넓은 말이다.",
+      "current_opinion_ko": "원문에 칭호가 없으므로 ko는 \"당신\"을 높임으로 둔다(17:18과 같은 원칙). es는 관용 동사 \"destruir\"를 두되 28절 שחת(\"멸하다\")도 \"destruir\"여서 구별이 약해진다는 점을 기록한다.",
+      "reconsider_if_ko": "편집 방침이 하나님께 드리는 ko 2인칭 존칭이나 ספה/שחת 구별을 정하면 따른다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.24",
+      "hebrew_sha256": "f2419822ee8b60d5ceb4b48ff544bcc91c51dfa8093a7e16dc48bfa08e36bbfe",
+      "translations": {
+        "ko": "그 성 안에 의인 오십 명이 있을지도 모릅니다. 그래도 정말 쓸어버리시고, 그 안에 있는 의인 오십 명을 위하여 그곳을 용서하지 않으시겠습니까?",
+        "en": "Suppose there are fifty righteous within the city; will you indeed sweep it away and not spare the place for the sake of the fifty righteous who are in it?",
+        "es": "Quizá haya cincuenta justos dentro de la ciudad; ¿de veras la destruirás y no perdonarás el lugar por amor a los cincuenta justos que están en ella?"
+      },
+      "reason_ko": "אוּלַי יֵשׁ חֲמִשִּׁים צַדִּיקִם בְּתוֹךְ הָעִיר, 의문 הַאַף תִּסְפֶּה וְלֹא־תִשָּׂא לַמָּקוֹם, לְמַעַן חֲמִשִּׁים הַצַּדִּיקִם אֲשֶׁר בְּקִרְבָּהּ를 옮겼다. נָשָׂא לְ는 \"(죄를) 담당하다/용서하다\"로 보았다.",
+      "strongest_objection_ko": "נָשָׂא לְ를 en \"spare\"(살려 두다)로 옮기면 ko \"용서하다\"와 뉘앙스가 다르다.",
+      "current_opinion_ko": "ko/es는 \"용서하다 / perdonar\", en은 문맥상 \"spare\"를 둔다. 뜻은 같은 범위이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.25",
+      "hebrew_sha256": "bd361ac5c1faa6dfae5264c10e1831052687d7daf5700a2af894b9ad046af30b",
+      "translations": {
+        "ko": "그런 일을 하시는 것, 곧 의인을 악인과 함께 죽이셔서 의인과 악인이 똑같이 되게 하시는 것은 당신께 결코 있을 수 없습니다. 결코 그럴 수 없습니다! 온 땅을 심판하시는 분이 공의를 행하지 않으시겠습니까?\"",
+        "en": "Far be it from you to do such a thing, to put the righteous to death with the wicked, so that the righteous fare as the wicked! Far be it from you! Shall not the Judge of all the earth do justice?\"",
+        "es": "¡Lejos de ti hacer tal cosa, hacer morir al justo con el impío, y que el justo sea como el impío! ¡Lejos de ti! El Juez de toda la tierra, ¿no hará justicia?»."
+      },
+      "reason_ko": "חָלִלָה לְּךָ מֵעֲשֹׂת כַּדָּבָר הַזֶּה, 히필 부정사 לְהָמִית צַדִּיק עִם־רָשָׁע, 완료 연속 וְהָיָה כַצַּדִּיק כָּרָשָׁע, 반복 חָלִלָה לָּךְ, 의문 הֲשֹׁפֵט כָּל־הָאָרֶץ לֹא יַעֲשֶׂה מִשְׁפָּט를 옮겼다.",
+      "strongest_objection_ko": "ko에서 חָלִלָה를 두 번 다른 말(\"결코 있을 수 없습니다 / 결코 그럴 수 없습니다\")로 옮겨 반복이 흐려졌다.",
+      "current_opinion_ko": "ko 문장 구조상 첫 חָלִלָה는 긴 내용절의 술어가 되어야 하므로 다르게 썼다. 두 표현 모두 \"결코\"로 반복을 드러낸다. 23절에서 열린 말이 여기서 닫힌다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "מֵעֲשֹׂת 뒤에 פָּסֵק(׀)가 있다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.26",
+      "hebrew_sha256": "09ed6e24874d847cc042556273c6dd282ac7150f2d06396d7d10b765f3b7ee58",
+      "translations": {
+        "ko": "여호와께서 말씀하셨다. \"내가 만일 소돔에서, 그 성 안에서 의인 오십 명을 찾으면, 그들 때문에 그곳 전체를 용서하겠다.\"",
+        "en": "YHWH said, \"If I find in Sodom fifty righteous within the city, I will spare the whole place for their sake.\"",
+        "es": "YHWH dijo: «Si hallo en Sodoma cincuenta justos dentro de la ciudad, perdonaré todo el lugar por amor a ellos»."
+      },
+      "reason_ko": "조건절 אִם־אֶמְצָא בִסְדֹם חֲמִשִּׁים צַדִּיקִם בְּתוֹךְ הָעִיר와 귀결 완료 연속 וְנָשָׂאתִי לְכָל־הַמָּקוֹם בַּעֲבוּרָם을 옮겼다. 24절과 같이 נָשָׂא לְ는 ko/es \"용서하다\", en \"spare\"이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "24절과 같은 번역어로 일관되게 옮겼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.27",
+      "hebrew_sha256": "8767238e6574373e6465f4dc6bd2dbf8c151fa4140a78acf17c07b3998d09372",
+      "translations": {
+        "ko": "아브라함이 대답하였다. \"보십시오, 저는 티끌과 재일 뿐인데도 감히 주께 말씀드렸습니다.",
+        "en": "Abraham answered and said, \"Behold, I have ventured to speak to the Lord, though I am but dust and ashes.",
+        "es": "Abraham respondió y dijo: «He aquí, me he atrevido a hablar al Señor, aunque soy polvo y ceniza."
+      },
+      "reason_ko": "וַיַּעַן אַבְרָהָם וַיֹּאמַר, הִנֵּה־נָא, 히필 완료 הוֹאַלְתִּי לְדַבֵּר אֶל־אֲדֹנָי, 상황절 וְאָנֹכִי עָפָר וָאֵפֶר를 옮겼다. אֲדֹנָי(OSHB lemma 136, Ncmpc/Sp1cs)은 여기서 아브라함이 여호와께 쓰는 칭호이므로 ko \"주\", en \"the Lord\", es \"el Señor\"로 옮겼다.",
+      "strongest_objection_ko": "상황절 וְאָנֹכִי …를 양보(\"~인데도\")로 옮긴 것은 해석이다. ko는 \"대답하였다\"로 וַיַּעַן … וַיֹּאמַר 두 동사를 하나로 줄였다.",
+      "current_opinion_ko": "겸손의 대조가 분명하므로 양보로 둔다. ko 동사 축약은 관용이다. 이 말은 28절 질문까지 이어진다. 칠십인역(Elpenor 판)은 \"πρὸς τὸν Κύριόν μου\"이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.28",
+      "hebrew_sha256": "418a2443a247a2fd57d6d4b15c04bdde9c6e92162f10d5eea6fff31cba49edda",
+      "translations": {
+        "ko": "의인 오십 명에서 다섯 명이 모자랄지도 모릅니다. 그 다섯 명 때문에 성 전체를 멸하시겠습니까?\" 그가 말씀하셨다. \"내가 거기서 마흔다섯 명을 찾으면 멸하지 않겠다.\"",
+        "en": "Suppose the fifty righteous lack five; will you destroy the whole city for lack of five?\" And he said, \"I will not destroy it if I find forty-five there.\"",
+        "es": "Quizá falten cinco de los cincuenta justos; ¿destruirás por cinco toda la ciudad?». Y dijo: «No la destruiré si hallo allí cuarenta y cinco»."
+      },
+      "reason_ko": "אוּלַי יַחְסְרוּן(눈 첨가 미완료) חֲמִשִּׁים הַצַּדִּיקִם חֲמִשָּׁה, 히필 의문 הֲתַשְׁחִית בַּחֲמִשָּׁה אֶת־כָּל־הָעִיר, 응답 לֹא אַשְׁחִית אִם־אֶמְצָא שָׁם אַרְבָּעִים וַחֲמִשָּׁה를 옮겼다. 응답 화자는 원문처럼 \"그\"로 두었다.",
+      "strongest_objection_ko": "בַּחֲמִשָּׁה의 בְּ를 \"다섯 때문에\"(ko/es)와 \"다섯이 모자라서\"(en)로 달리 옮겼다.",
+      "current_opinion_ko": "뜻은 같다(모자란 다섯 때문에). en은 영어 관용을 따랐다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.29",
+      "hebrew_sha256": "040c0ab65955b36825176a999774178fc13c49e087aa71d768bb8f601e74077e",
+      "translations": {
+        "ko": "그가 다시 그에게 말하였다. \"거기서 마흔 명이 찾아질지도 모릅니다.\" 그가 말씀하셨다. \"그 마흔 명 때문에 내가 그렇게 하지 않겠다.\"",
+        "en": "Again he spoke to him and said, \"Suppose forty are found there.\" He said, \"For the sake of the forty I will not do it.\"",
+        "es": "Volvió a hablarle y dijo: «Quizá se hallen allí cuarenta». Y dijo: «No lo haré por amor a los cuarenta»."
+      },
+      "reason_ko": "히필 וַיֹּסֶף עוֹד לְדַבֵּר אֵלָיו וַיֹּאמַר, 닢알 אוּלַי יִמָּצְאוּן שָׁם אַרְבָּעִים, 응답 לֹא אֶעֱשֶׂה בַּעֲבוּר הָאַרְבָּעִים을 옮겼다. 화자를 원문처럼 \"그\"로 두었다.",
+      "strongest_objection_ko": "וַיֹּסֶף עוֹד(\"또 다시\")의 중복을 ko/en/es 모두 한 낱말로 줄였다.",
+      "current_opinion_ko": "관용 축약이며 뜻을 잃지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.30",
+      "hebrew_sha256": "80a62877f610e100991a362150b095daa0ed5c4134e896fd2a45e75d9ea1ffdc",
+      "translations": {
+        "ko": "그가 말하였다. \"주께서 노하지 마시기를 바랍니다. 제가 말씀드리겠습니다. 거기서 서른 명이 찾아질지도 모릅니다.\" 그가 말씀하셨다. \"내가 거기서 서른 명을 찾으면 그렇게 하지 않겠다.\"",
+        "en": "Then he said, \"Oh let not the Lord be angry, and I will speak. Suppose thirty are found there.\" He said, \"I will not do it if I find thirty there.\"",
+        "es": "Y dijo: «No se enoje ahora el Señor, y hablaré: quizá se hallen allí treinta». Y dijo: «No lo haré si hallo allí treinta»."
+      },
+      "reason_ko": "지시형 אַל־נָא יִחַר לַאדֹנָי, 청유형 וַאֲדַבֵּרָה, 닢알 יִמָּצְאוּן, 응답 לֹא אֶעֱשֶׂה אִם־אֶמְצָא שָׁם שְׁלֹשִׁים을 옮겼다. אֲדֹנָי(OSHB lemma 136, Ncmpc/Sp1cs)은 여기서 아브라함이 여호와께 쓰는 칭호이므로 ko \"주\", en \"the Lord\", es \"el Señor\"로 옮겼다.",
+      "strongest_objection_ko": "칠십인역(Elpenor 판)은 \"μή τι κύριε, ἐὰν λαλήσω;\"로 호격이다.",
+      "current_opinion_ko": "마소라 본문의 3인칭 표현(\"주께서 노하지 마시기를\")을 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.31",
+      "hebrew_sha256": "97ee2e4da6f5604325505542033cd3145d17de0e80f5107de00293a843ebf8ec",
+      "translations": {
+        "ko": "그가 말하였다. \"보십시오, 제가 감히 주께 말씀드렸습니다. 거기서 스무 명이 찾아질지도 모릅니다.\" 그가 말씀하셨다. \"그 스무 명 때문에 멸하지 않겠다.\"",
+        "en": "He said, \"Behold, I have ventured to speak to the Lord. Suppose twenty are found there.\" He said, \"For the sake of the twenty I will not destroy it.\"",
+        "es": "Dijo: «He aquí, me he atrevido a hablar al Señor: quizá se hallen allí veinte». Y dijo: «No la destruiré por amor a los veinte»."
+      },
+      "reason_ko": "27절과 같은 הִנֵּה־נָא הוֹאַלְתִּי לְדַבֵּר אֶל־אֲדֹנָי, 닢알 יִמָּצְאוּן שָׁם עֶשְׂרִים, 응답 לֹא אַשְׁחִית בַּעֲבוּר הָעֶשְׂרִים을 옮겼다. אֲדֹנָי(OSHB lemma 136, Ncmpc/Sp1cs)은 여기서 아브라함이 여호와께 쓰는 칭호이므로 ko \"주\", en \"the Lord\", es \"el Señor\"로 옮겼다.",
+      "strongest_objection_ko": "ko \"멸하지 않겠다\"에 목적어가 없다. en/es는 \"it/la\"(성)를 보충했다.",
+      "current_opinion_ko": "원문 אַשְׁחִית에 목적어가 없으나 문맥상 성을 가리키므로 en/es 보충은 정당하다고 본다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.32",
+      "hebrew_sha256": "89f1d3c7e6da4f56e6903d19ea36dc13eef7ba2f1b2af9608839ce459be3c231",
+      "translations": {
+        "ko": "그가 말하였다. \"주께서 노하지 마시기를 바랍니다. 이번 한 번만 더 말씀드리겠습니다. 거기서 열 명이 찾아질지도 모릅니다.\" 그가 말씀하셨다. \"그 열 명 때문에 멸하지 않겠다.\"",
+        "en": "Then he said, \"Oh let not the Lord be angry, and I will speak just this once more. Suppose ten are found there.\" He said, \"For the sake of the ten I will not destroy it.\"",
+        "es": "Y dijo: «No se enoje ahora el Señor; hablaré solamente esta vez: quizá se hallen allí diez». Y dijo: «No la destruiré por amor a los diez»."
+      },
+      "reason_ko": "30절과 같은 אַל־נָא יִחַר לַאדֹנָי, 청유형 וַאֲדַבְּרָה אַךְ־הַפַּעַם, 닢알 יִמָּצְאוּן שָׁם עֲשָׂרָה, 응답 לֹא אַשְׁחִית בַּעֲבוּר הָעֲשָׂרָה를 옮겼다. אֲדֹנָי(OSHB lemma 136, Ncmpc/Sp1cs)은 여기서 아브라함이 여호와께 쓰는 칭호이므로 ko \"주\", en \"the Lord\", es \"el Señor\"로 옮겼다.",
+      "strongest_objection_ko": "אַךְ־הַפַּעַם은 \"이번만\"이며 \"더\"는 문맥상 보충이다. es \"solamente esta vez\"는 보충 없이 옮겼다.",
+      "current_opinion_ko": "ko/en의 \"더 / more\"는 앞선 요청들과의 관계를 드러내는 최소 보충으로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.18.33",
+      "hebrew_sha256": "8901ef82ca130c2650ee83d2804edaa884bd956884be55b1da79aad8558726ae",
+      "translations": {
+        "ko": "여호와께서 아브라함과 말씀을 마치시자 떠나가셨고, 아브라함은 자기 곳으로 돌아갔다.",
+        "en": "YHWH went his way when he had finished speaking to Abraham, and Abraham returned to his place.",
+        "es": "YHWH se fue cuando terminó de hablar con Abraham, y Abraham volvió a su lugar."
+      },
+      "reason_ko": "וַיֵּלֶךְ יְהוָה, 시간절 כַּאֲשֶׁר כִּלָּה(피엘 완료) לְדַבֵּר אֶל־אַבְרָהָם, 상황절 וְאַבְרָהָם שָׁב לִמְקֹמוֹ를 옮겼다.",
+      "strongest_objection_ko": "ko는 시간절을 앞세워 원문 순서(떠나다 → 마치다)를 바꾸었다.",
+      "current_opinion_ko": "ko 어순상 자연스러우며 정보 손실이 없다. en/es는 원문 순서를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ],
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.18.19",
+        "question_ko": "כִּי יְדַעְתִּיו 대 칠십인역(Elpenor 판) \"ᾔδειν γὰρ ὅτι\"(목적어 없는 내용절). 히브리 대본 차이인지 번역 선택인지 판단하지 못했다."
+      },
+      {
+        "verses": "Gen.18.22",
+        "question_ko": "서기관 교정(tiqqun soferim) 전승에 따르면 본래 \"여호와께서 아브라함 앞에 서 계셨다\"였다고 한다(모델 일반 지식, 출처 미확인). 마소라 본문과 칠십인역(Elpenor 판)은 모두 \"아브라함이 여호와/주 앞에\"이다."
+      },
+      {
+        "verses": "Gen.18.27-32",
+        "question_ko": "אֲדֹנָי(lemma 136)의 칠십인역 표기는 27절 \"τὸν Κύριόν μου\", 30·32절 호격 \"κύριε\"로 마소라 본문의 3인칭 표현과 형식이 다르다. 뜻은 같다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-04T03:19:38.431314+00:00",
+        "excerpt": "Gen.18.16-33: OSHB note 요소 없음. 18:27 אֲדֹנָ֔/י lemma=136 morph=HNcmpc/Sp1cs; 18:21 הַ/בָּ֥אָה morph=HTd/Vqp3fs",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Genesis 18, part 2 (Elpenor / ellopos.net; edition not named on the page)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/18.asp?pg=2",
+        "accessed_utc": "2026-12-04T04:05:00Z",
+        "excerpt": "18:18 \"ἐνευλογηθήσονται ἐν αὐτῷ πάντα τὰ ἔθνη τῆς γῆς\"; 18:19 \"ᾔδειν γὰρ ὅτι συντάξει τοῖς υἱοῖς αὐτοῦ\"",
+        "via": "web-fetch subagent in this session"
+      },
+      {
+        "name": "Septuagint Genesis 18, part 3 (Elpenor / ellopos.net)",
+        "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/18.asp?pg=3",
+        "accessed_utc": "2026-12-04T04:05:00Z",
+        "excerpt": "18:21 \"εἰ κατὰ τὴν κραυγὴν αὐτῶν τὴν ἐρχομένην πρός με συντελοῦνται, εἰ δὲ μή, ἵνα γνῶ\"; 18:22 \"᾿Αβραὰμ δὲ ἔτι ἦν ἑστηκὼς ἐναντίον Κυρίου\"; 18:27 \"πρὸς τὸν Κύριόν μου\"; 18:30 \"μή τι κύριε, ἐὰν λαλήσω;\"; 18:32 \"μήτι κύριε, ἐὰν λαλήσω ἔτι ἅπαξ\"",
+        "via": "web-fetch subagent in this session"
+      }
+    ],
+    "assessment_ko": "의미를 바꾸는 히브리 자음 본문 이형은 확인하지 못했다. 이 단락의 crux는 18절 닢알 בָּרַךְ의 뜻, 19절 יָדַע의 뜻, 21절 כָּלָה의 해석, 22절 서기관 교정 전승이다. 모두 본문은 WLC를 따르고 다른 해석은 각주 후보로 둔다. 22절 전승 각주는 출처 확인 전에는 쓰지 않도록 표시했다. 소유자 규칙(2026-11-27)을 따랐다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 마소라 목록과 랍비 문헌(22절 tiqqun soferim 확인용), Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. Elpenor 칠십인역 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "18:21 3여단 접미사가 ko·es에서 빠짐",
+        "18:21 OSHB가 כָּלָה를 명사로 분석한 점 미기재",
+        "18:29 objection이 ko 축약을 빠뜨림",
+        "18:27-32 variant의 32절 κύριε가 발췌에 없음",
+        "18:26 ko가 בִסְדֹם과 בְּתוֹךְ הָעִיר를 하나로 합침"
+      ],
+      "fixed": [
+        "18:21 ko '그 성에 대한', es 'su clamor'",
+        "18:21 reason에 OSHB 명사 분석과 부사적 읽기 명시",
+        "18:29 objection 수정",
+        "칠십인역 발췌에 18:32 문구 추가(같은 웹 가져오기 보고에 있었음)",
+        "18:26 ko '소돔에서, 그 성 안에서'"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "18:21 접미사 누락(A와 같음)",
+        "18:21 각주 ko가 1인칭 동사, en/es는 명사 독법으로 불일치",
+        "18:22 각주의 '아직/still'이 다른 필드 문구와 다름",
+        "18:29 objection 사실 오류(A와 같음)"
+      ],
+      "fixed": [
+        "18:21 A와 같이 수정",
+        "18:21 각주 ko '멸절이다'로 명사 독법 통일",
+        "18:22 각주 세 언어에서 '아직/still/seguía' 삭제",
+        "18:29 A와 같이 수정"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
