@@ -1,6 +1,6 @@
 # Génesis 10:1–32
 
-Hansam Yang · Original Bible · v0.4.51
+Hansam Yang · Original Bible · v0.4.52
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -56,6 +56,10 @@ Previous v0.4.50
 
 Estas son las genealogías de los hijos de Noé: Sem, Cam y Jafet. Después del diluvio les nacieron hijos.
 
+Previous v0.4.51
+
+Estas son las genealogías de los hijos de Noé: Sem, Cam y Jafet. Después del diluvio les nacieron hijos.
+
 ## 2 · HYB.GEN.010.002
 
 Hebrew display (MT/WLC): בְּנֵ֣י יֶ֔פֶת גֹּ֣מֶר וּמָג֔וֹג וּמָדַ֖י וְיָוָ֣ן וְתֻבָ֑ל וּמֶ֖שֶׁךְ וְתִירָֽס׃
@@ -100,6 +104,10 @@ Previous v0.4.50
 
 Los hijos de Jafet fueron Gómer, Magog, Maday, Javán, Tubal, Mésec y Tirás.
 
+Previous v0.4.51
+
+Los hijos de Jafet fueron Gómer, Magog, Maday, Javán, Tubal, Mésec y Tirás.
+
 ## 3 · HYB.GEN.010.003
 
 Hebrew display (MT/WLC): וּבְנֵ֖י גֹּ֑מֶר אַשְׁכֲּנַ֥ז וְרִיפַ֖ת וְתֹגַרְמָֽה׃
@@ -139,6 +147,10 @@ Previous v0.4.49
 Los hijos de Gómer fueron Asquenaz, Rifat y Togarmá.
 
 Previous v0.4.50
+
+Los hijos de Gómer fueron Asquenaz, Rifat y Togarmá.
+
+Previous v0.4.51
 
 Los hijos de Gómer fueron Asquenaz, Rifat y Togarmá.
 
@@ -186,6 +198,10 @@ Previous v0.4.50
 
 Los hijos de Javán fueron Elisá, Tarsis, Quitim y Dodanim.
 
+Previous v0.4.51
+
+Los hijos de Javán fueron Elisá, Tarsis, Quitim y Dodanim.
+
 ## 5 · HYB.GEN.010.005
 
 Hebrew display (MT/WLC): מֵ֠אֵלֶּה נִפְרְד֞וּ אִיֵּ֤י הַגּוֹיִם֙ בְּאַרְצֹתָ֔ם אִ֖ישׁ לִלְשֹׁנ֑וֹ לְמִשְׁפְּחֹתָ֖ם בְּגוֹיֵהֶֽם׃
@@ -227,6 +243,10 @@ Previous v0.4.49
 De estos se dispersaron los pueblos de las costas en sus tierras, cada uno según su lengua, por sus clanes dentro de sus naciones.
 
 Previous v0.4.50
+
+De estos se dispersaron los pueblos de las costas en sus tierras, cada uno según su lengua, por sus clanes dentro de sus naciones.
+
+Previous v0.4.51
 
 De estos se dispersaron los pueblos de las costas en sus tierras, cada uno según su lengua, por sus clanes dentro de sus naciones.
 
@@ -274,6 +294,10 @@ Previous v0.4.50
 
 Los hijos de Cam fueron Cus, Misraim, Put y Canaán.
 
+Previous v0.4.51
+
+Los hijos de Cam fueron Cus, Misraim, Put y Canaán.
+
 ## 7 · HYB.GEN.010.007
 
 Hebrew display (MT/WLC): וּבְנֵ֣י כ֔וּשׁ סְבָא֙ וַֽחֲוִילָ֔ה וְסַבְתָּ֥ה וְרַעְמָ֖ה וְסַבְתְּכָ֑א וּבְנֵ֥י רַעְמָ֖ה שְׁבָ֥א וּדְדָֽן׃
@@ -318,6 +342,10 @@ Previous v0.4.50
 
 Los hijos de Cus fueron Sebá, Javilá, Sabtá, Ramá y Sabtecá. Los hijos de Ramá fueron Sabá y Dedán.
 
+Previous v0.4.51
+
+Los hijos de Cus fueron Sebá, Javilá, Sabtá, Ramá y Sabtecá. Los hijos de Ramá fueron Sabá y Dedán.
+
 ## 8 · HYB.GEN.010.008
 
 Hebrew display (MT/WLC): וְכ֖וּשׁ יָלַ֣ד אֶת־נִמְרֹ֑ד ה֣וּא הֵחֵ֔ל לִֽהְי֥וֹת גִּבֹּ֖ר בָּאָֽרֶץ׃
@@ -355,6 +383,10 @@ Previous v0.4.49
 Cus engendró a Nimrod. Él comenzó a ser un hombre poderoso en la tierra.
 
 Previous v0.4.50
+
+Cus engendró a Nimrod. Él comenzó a ser un hombre poderoso en la tierra.
+
+Previous v0.4.51
 
 Cus engendró a Nimrod. Él comenzó a ser un hombre poderoso en la tierra.
 
@@ -398,6 +430,10 @@ Previous v0.4.50
 
 Era un poderoso cazador delante de YHWH. Por eso se dice: «Como Nimrod, poderoso cazador delante de YHWH».
 
+Previous v0.4.51
+
+Era un poderoso cazador delante de YHWH. Por eso se dice: «Como Nimrod, poderoso cazador delante de YHWH».
+
 ## 10 · HYB.GEN.010.010
 
 Hebrew display (MT/WLC): וַתְּהִ֨י רֵאשִׁ֤ית מַמְלַכְתּוֹ֙ בָּבֶ֔ל וְאֶ֖רֶךְ וְאַכַּ֣ד וְכַלְנֵ֑ה בְּאֶ֖רֶץ שִׁנְעָֽר׃
@@ -435,6 +471,10 @@ Previous v0.4.49
 El comienzo de su reino fue Babel, Érec, Acad y Calné, en la tierra de Sinar.
 
 Previous v0.4.50
+
+El comienzo de su reino fue Babel, Érec, Acad y Calné, en la tierra de Sinar.
+
+Previous v0.4.51
 
 El comienzo de su reino fue Babel, Érec, Acad y Calné, en la tierra de Sinar.
 
@@ -478,6 +518,10 @@ Previous v0.4.50
 
 De aquella tierra salió Asur y edificó Nínive, Rejobot Ir y Cálaj.
 
+Previous v0.4.51
+
+De aquella tierra salió Asur y edificó Nínive, Rejobot Ir y Cálaj.
+
 ## 12 · HYB.GEN.010.012
 
 Hebrew display (MT/WLC): וְֽאֶת־רֶ֔סֶן בֵּ֥ין נִֽינְוֵ֖ה וּבֵ֣ין כָּ֑לַח הִ֖וא הָעִ֥יר הַגְּדֹלָֽה׃
@@ -515,6 +559,10 @@ Previous v0.4.49
 También edificó Resén, entre Nínive y Cálaj. Esta es la gran ciudad.
 
 Previous v0.4.50
+
+También edificó Resén, entre Nínive y Cálaj. Esta es la gran ciudad.
+
+Previous v0.4.51
 
 También edificó Resén, entre Nínive y Cálaj. Esta es la gran ciudad.
 
@@ -558,6 +606,10 @@ Previous v0.4.50
 
 Misraim engendró a los ludim, anamim, lehabim y naftujim.
 
+Previous v0.4.51
+
+Misraim engendró a los ludim, anamim, lehabim y naftujim.
+
 ## 14 · HYB.GEN.010.014
 
 Hebrew display (MT/WLC): וְֽאֶת־פַּתְרֻסִ֞ים וְאֶת־כַּסְלֻחִ֗ים אֲשֶׁ֨ר יָצְא֥וּ מִשָּׁ֛ם פְּלִשְׁתִּ֖ים וְאֶת־כַּפְתֹּרִֽים׃
@@ -598,6 +650,10 @@ Previous v0.4.50
 
 También engendró a los patrusim, a los caslujim —de quienes salieron los filisteos— y a los caftorim.
 
+Previous v0.4.51
+
+También engendró a los patrusim, a los caslujim —de quienes salieron los filisteos— y a los caftorim.
+
 ## 15 · HYB.GEN.010.015
 
 Hebrew display (MT/WLC): וּכְנַ֗עַן יָלַ֛ד אֶת־צִידֹ֥ן בְּכֹר֖וֹ וְאֶת־חֵֽת׃
@@ -633,6 +689,10 @@ Previous v0.4.49
 Canaán engendró a Sidón, su primogénito, y a Het.
 
 Previous v0.4.50
+
+Canaán engendró a Sidón, su primogénito, y a Het.
+
+Previous v0.4.51
 
 Canaán engendró a Sidón, su primogénito, y a Het.
 
@@ -676,6 +736,10 @@ Previous v0.4.50
 
 También engendró al jebuseo, al amorreo y al guirgaseo.
 
+Previous v0.4.51
+
+También engendró al jebuseo, al amorreo y al guirgaseo.
+
 ## 17 · HYB.GEN.010.017
 
 Hebrew display (MT/WLC): וְאֶת־הַֽחִוִּ֥י וְאֶת־הַֽעַרְקִ֖י וְאֶת־הַסִּינִֽי׃
@@ -716,6 +780,10 @@ Previous v0.4.50
 
 También engendró al heveo, al arqueo y al sineo.
 
+Previous v0.4.51
+
+También engendró al heveo, al arqueo y al sineo.
+
 ## 18 · HYB.GEN.010.018
 
 Hebrew display (MT/WLC): וְאֶת־הָֽאַרְוָדִ֥י וְאֶת־הַצְּמָרִ֖י וְאֶת־הַֽחֲמָתִ֑י וְאַחַ֣ר נָפֹ֔צוּ מִשְׁפְּח֖וֹת הַֽכְּנַעֲנִֽי׃
@@ -749,6 +817,10 @@ Previous v0.4.49
 También engendró al arvadeo, al zemareo y al jamateo. Después se dispersaron los clanes de los cananeos.
 
 Previous v0.4.50
+
+También engendró al arvadeo, al zemareo y al jamateo. Después se dispersaron los clanes de los cananeos.
+
+Previous v0.4.51
 
 También engendró al arvadeo, al zemareo y al jamateo. Después se dispersaron los clanes de los cananeos.
 
@@ -788,6 +860,10 @@ Previous v0.4.50
 
 El territorio de los cananeos se extendía desde Sidón en dirección a Guerar hasta Gaza, y en dirección a Sodoma, Gomorra, Admá y Seboím hasta Lasa.
 
+Previous v0.4.51
+
+El territorio de los cananeos se extendía desde Sidón en dirección a Guerar hasta Gaza, y en dirección a Sodoma, Gomorra, Admá y Seboím hasta Lasa.
+
 ## 20 · HYB.GEN.010.020
 
 Hebrew display (MT/WLC): אֵ֣לֶּה בְנֵי־חָ֔ם לְמִשְׁפְּחֹתָ֖ם לִלְשֹֽׁנֹתָ֑ם בְּאַרְצֹתָ֖ם בְּגוֹיֵהֶֽם׃
@@ -819,6 +895,10 @@ Previous v0.4.49
 Estos son los descendientes de Cam, según sus clanes y lenguas, en sus tierras y naciones.
 
 Previous v0.4.50
+
+Estos son los descendientes de Cam, según sus clanes y lenguas, en sus tierras y naciones.
+
+Previous v0.4.51
 
 Estos son los descendientes de Cam, según sus clanes y lenguas, en sus tierras y naciones.
 
@@ -858,6 +938,10 @@ Previous v0.4.50
 
 También le nacieron hijos a Sem, antepasado de todos los descendientes de Éber y hermano de Jafet el mayor.
 
+Previous v0.4.51
+
+También le nacieron hijos a Sem, antepasado de todos los descendientes de Éber y hermano de Jafet el mayor.
+
 ## 22 · HYB.GEN.010.022
 
 Hebrew display (MT/WLC): בְּנֵ֥י שֵׁ֖ם עֵילָ֣ם וְאַשּׁ֑וּר וְאַרְפַּכְשַׁ֖ד וְל֥וּד וַֽאֲרָֽם׃
@@ -891,6 +975,10 @@ Previous v0.4.49
 Los hijos de Sem fueron Elam, Asur, Arpacsad, Lud y Aram.
 
 Previous v0.4.50
+
+Los hijos de Sem fueron Elam, Asur, Arpacsad, Lud y Aram.
+
+Previous v0.4.51
 
 Los hijos de Sem fueron Elam, Asur, Arpacsad, Lud y Aram.
 
@@ -930,6 +1018,10 @@ Previous v0.4.50
 
 Los hijos de Aram fueron Uz, Jul, Guéter y Mas.
 
+Previous v0.4.51
+
+Los hijos de Aram fueron Uz, Jul, Guéter y Mas.
+
 ## 24 · HYB.GEN.010.024
 
 Hebrew display (MT/WLC): וְאַרְפַּכְשַׁ֖ד יָלַ֣ד אֶת־שָׁ֑לַח וְשֶׁ֖לַח יָלַ֥ד אֶת־עֵֽבֶר׃
@@ -963,6 +1055,10 @@ Previous v0.4.49
 Arpacsad engendró a Sélaj, y Sélaj engendró a Éber.
 
 Previous v0.4.50
+
+Arpacsad engendró a Sélaj, y Sélaj engendró a Éber.
+
+Previous v0.4.51
 
 Arpacsad engendró a Sélaj, y Sélaj engendró a Éber.
 
@@ -1002,6 +1098,10 @@ Previous v0.4.50
 
 A Éber le nacieron dos hijos. Uno se llamaba Péleg, porque en sus días se dividió la tierra; su hermano se llamaba Joctán.
 
+Previous v0.4.51
+
+A Éber le nacieron dos hijos. Uno se llamaba Péleg, porque en sus días se dividió la tierra; su hermano se llamaba Joctán.
+
 ## 26 · HYB.GEN.010.026
 
 Hebrew display (MT/WLC): וְיָקְטָ֣ן יָלַ֔ד אֶת־אַלְמוֹדָ֖ד וְאֶת־שָׁ֑לֶף וְאֶת־חֲצַרְמָ֖וֶת וְאֶת־יָֽרַח׃
@@ -1035,6 +1135,10 @@ Previous v0.4.49
 Joctán engendró a Almodad, Sélef, Jazar Mávet y Jéraj.
 
 Previous v0.4.50
+
+Joctán engendró a Almodad, Sélef, Jazar Mávet y Jéraj.
+
+Previous v0.4.51
 
 Joctán engendró a Almodad, Sélef, Jazar Mávet y Jéraj.
 
@@ -1074,6 +1178,10 @@ Previous v0.4.50
 
 También engendró a Hadoram, Uzal y Diclá.
 
+Previous v0.4.51
+
+También engendró a Hadoram, Uzal y Diclá.
+
 ## 28 · HYB.GEN.010.028
 
 Hebrew display (MT/WLC): וְאֶת־עוֹבָ֥ל וְאֶת־אֲבִֽימָאֵ֖ל וְאֶת־שְׁבָֽא׃
@@ -1106,6 +1214,10 @@ Previous v0.4.50
 
 También engendró a Obal, Abimael y Sabá.
 
+Previous v0.4.51
+
+También engendró a Obal, Abimael y Sabá.
+
 ## 29 · HYB.GEN.010.029
 
 Hebrew display (MT/WLC): וְאֶת־אוֹפִ֥ר וְאֶת־חֲוִילָ֖ה וְאֶת־יוֹבָ֑ב כָּל־אֵ֖לֶּה בְּנֵ֥י יָקְטָֽן׃
@@ -1133,6 +1245,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 욕단의 아들들이라는 총괄이 이 절의 세 이름만 가리키는 것처럼 읽힐 위험이 있다. 기존 하윌라·스바와 같은 이름이 곧 같은 계보를 뜻하지 않는다.
 
 Previous v0.4.50
+
+También engendró a Ofir, Javilá y Jobab. Todos estos fueron hijos de Joctán.
+
+Previous v0.4.51
 
 También engendró a Ofir, Javilá y Jobab. Todos estos fueron hijos de Joctán.
 
@@ -1168,6 +1284,10 @@ Previous v0.4.50
 
 Su territorio se extendía desde Mesá en dirección a Sefar, la región montañosa del este.
 
+Previous v0.4.51
+
+Su territorio se extendía desde Mesá en dirección a Sefar, la región montañosa del este.
+
 ## 31 · HYB.GEN.010.031
 
 Hebrew display (MT/WLC): אֵ֣לֶּה בְנֵי־שֵׁ֔ם לְמִשְׁפְּחֹתָ֖ם לִלְשֹׁנֹתָ֑ם בְּאַרְצֹתָ֖ם לְגוֹיֵהֶֽם׃
@@ -1195,6 +1315,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): sons를 자손으로 풀어쓰면 원문 단어 대응이 덜 보이지만 장 안의 먼 후손을 요약하는 문맥이 이를 지지한다.
 
 Previous v0.4.50
+
+Estos son los descendientes de Sem, según sus clanes, lenguas y naciones, en sus tierras.
+
+Previous v0.4.51
 
 Estos son los descendientes de Sem, según sus clanes, lenguas y naciones, en sus tierras.
 
@@ -1230,13 +1354,17 @@ Previous v0.4.50
 
 Estos son los clanes de los hijos de Noé, según sus genealogías, en sus naciones. De ellos se separaron y se extendieron las naciones por la tierra después del diluvio.
 
+Previous v0.4.51
+
+Estos son los clanes de los hijos de Noé, según sus genealogías, en sus naciones. De ellos se separaron y se extendieron las naciones por la tierra después del diluvio.
+
 ## Notes
 
 La selección es provisional. No establece la redacción más antigua ni una revisión especializada completa. Se conservan testimonios, lagunas de consulta y opiniones reales de modelos.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 10:1–32 (es), research pilot v0.4.51. https://yangs777.github.io/hansam-bible/es/genesis-10/
+Hansam Yang. Original Bible: Genesis 10:1–32 (es), research pilot v0.4.52. https://yangs777.github.io/hansam-bible/es/genesis-10/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
