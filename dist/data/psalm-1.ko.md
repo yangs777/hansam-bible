@@ -1,6 +1,6 @@
 # 시편 1편
 
-Hansam Yang · Original Bible · v0.4.52
+Hansam Yang · Original Bible · v0.4.53
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -239,6 +239,10 @@ Previous v0.4.50
 복되다, 그 사람은. 악인들의 조언을 따라 걷지 않고, 죄인들의 길에 서지 않으며, 비웃는 자들의 자리에 앉지 않는 사람.
 
 Previous v0.4.51
+
+복되다, 그 사람은. 악인들의 조언을 따라 걷지 않고, 죄인들의 길에 서지 않으며, 비웃는 자들의 자리에 앉지 않는 사람.
+
+Previous v0.4.52
 
 복되다, 그 사람은. 악인들의 조언을 따라 걷지 않고, 죄인들의 길에 서지 않으며, 비웃는 자들의 자리에 앉지 않는 사람.
 
@@ -488,6 +492,10 @@ Previous v0.4.51
 
 오히려 그의 기쁨은 여호와의 가르침에 있고, 그분의 가르침을 밤낮으로 읊조린다.
 
+Previous v0.4.52
+
+오히려 그의 기쁨은 여호와의 가르침에 있고, 그분의 가르침을 밤낮으로 읊조린다.
+
 Previous v0.4.6
 
 오히려 그의 기쁨은 YHWH의 가르침에 있고, 그분의 가르침을 밤낮으로 읊조린다.
@@ -731,6 +739,10 @@ Previous v0.4.50
 그는 물길들 곁에 심긴 나무와 같아서, 제때 열매를 내고 잎이 시들지 않는다. 그가 하는 모든 일이 잘 이루어진다.
 
 Previous v0.4.51
+
+그는 물길들 곁에 심긴 나무와 같아서, 제때 열매를 내고 잎이 시들지 않는다. 그가 하는 모든 일이 잘 이루어진다.
+
+Previous v0.4.52
 
 그는 물길들 곁에 심긴 나무와 같아서, 제때 열매를 내고 잎이 시들지 않는다. 그가 하는 모든 일이 잘 이루어진다.
 
@@ -980,6 +992,10 @@ Previous v0.4.51
 
 악인들은 그렇지 않다. 오히려 바람이 몰아내는 겨와 같다.
 
+Previous v0.4.52
+
+악인들은 그렇지 않다. 오히려 바람이 몰아내는 겨와 같다.
+
 Previous v0.4.6
 
 악인들은 그렇지 않다. 오히려 바람이 몰아내는 겨와 같다.
@@ -1223,6 +1239,10 @@ Previous v0.4.50
 그러므로 악인들은 심판에서 서지 못하며, 죄인들은 의인들의 회중 가운데 서지 못한다.
 
 Previous v0.4.51
+
+그러므로 악인들은 심판에서 서지 못하며, 죄인들은 의인들의 회중 가운데 서지 못한다.
+
+Previous v0.4.52
 
 그러므로 악인들은 심판에서 서지 못하며, 죄인들은 의인들의 회중 가운데 서지 못한다.
 
@@ -1472,6 +1492,10 @@ Previous v0.4.51
 
 여호와께서 의인들의 길을 아시기 때문이다. 그러나 악인들의 길은 멸망한다.
 
+Previous v0.4.52
+
+여호와께서 의인들의 길을 아시기 때문이다. 그러나 악인들의 길은 멸망한다.
+
 Previous v0.4.6
 
 YHWH께서 의인들의 길을 아시기 때문이다. 그러나 악인들의 길은 멸망한다.
@@ -1498,7 +1522,7 @@ YHWH께서 의인들의 길을 아시기 때문이다. 그러나 악인들의 �
 
 ## Citation
 
-Hansam Yang. Original Bible: Psalm 1:1–6 (ko), research pilot v0.4.52. https://yangs777.github.io/hansam-bible/ko/psalm-1/
+Hansam Yang. Original Bible: Psalm 1:1–6 (ko), research pilot v0.4.53. https://yangs777.github.io/hansam-bible/ko/psalm-1/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
