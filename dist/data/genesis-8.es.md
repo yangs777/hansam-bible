@@ -1,6 +1,6 @@
 # Génesis 8:1–22
 
-Hansam Yang · Original Bible · v0.4.53
+Hansam Yang · Original Bible · v0.4.54
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -114,6 +114,10 @@ Previous v0.4.52
 
 Dios se acordó de Noé, de todos los animales silvestres y de todo el ganado que estaban con él en el arca. Dios hizo pasar un viento sobre la tierra, y las aguas se calmaron.
 
+Previous v0.4.53
+
+Dios se acordó de Noé, de todos los animales silvestres y de todo el ganado que estaban con él en el arca. Dios hizo pasar un viento sobre la tierra, y las aguas se calmaron.
+
 ## 2 · HYB.GEN.008.002
 
 Hebrew display (MT/WLC): וַיִּסָּֽכְרוּ֙ מַעְיְנֹ֣ת תְּה֔וֹם וַֽאֲרֻבֹּ֖ת הַשָּׁמָ֑יִם וַיִּכָּלֵ֥א הַגֶּ֖שֶׁם מִן־הַשָּׁמָֽיִם׃
@@ -213,6 +217,10 @@ Previous v0.4.51
 Se cerraron las fuentes del abismo y las compuertas de los cielos, y cesó la lluvia que caía del cielo.
 
 Previous v0.4.52
+
+Se cerraron las fuentes del abismo y las compuertas de los cielos, y cesó la lluvia que caía del cielo.
+
+Previous v0.4.53
 
 Se cerraron las fuentes del abismo y las compuertas de los cielos, y cesó la lluvia que caía del cielo.
 
@@ -318,6 +326,10 @@ Previous v0.4.52
 
 Las aguas siguieron retirándose de la tierra y habían disminuido al final de los ciento cincuenta días.
 
+Previous v0.4.53
+
+Las aguas siguieron retirándose de la tierra y habían disminuido al final de los ciento cincuenta días.
+
 ## 4 · HYB.GEN.008.004
 
 Hebrew display (MT/WLC): וַתָּ֤נַח הַתֵּבָה֙ בַּחֹ֣דֶשׁ הַשְּׁבִיעִ֔י בְּשִׁבְעָה־עָשָׂ֥ר י֖וֹם לַחֹ֑דֶשׁ עַ֖ל הָרֵ֥י אֲרָרָֽט׃
@@ -417,6 +429,10 @@ Previous v0.4.51
 El día diecisiete del séptimo mes, el arca reposó en los montes de Ararat.
 
 Previous v0.4.52
+
+El día diecisiete del séptimo mes, el arca reposó en los montes de Ararat.
+
+Previous v0.4.53
 
 El día diecisiete del séptimo mes, el arca reposó en los montes de Ararat.
 
@@ -522,6 +538,10 @@ Previous v0.4.52
 
 Las aguas siguieron menguando hasta el décimo mes; el primer día del décimo mes aparecieron las cumbres de los montes.
 
+Previous v0.4.53
+
+Las aguas siguieron menguando hasta el décimo mes; el primer día del décimo mes aparecieron las cumbres de los montes.
+
 ## 6 · HYB.GEN.008.006
 
 Hebrew display (MT/WLC): וַֽיְהִ֕י מִקֵּ֖ץ אַרְבָּעִ֣ים י֑וֹם וַיִּפְתַּ֣ח נֹ֔חַ אֶת־חַלּ֥וֹן הַתֵּבָ֖ה אֲשֶׁ֥ר עָשָֽׂה׃
@@ -624,6 +644,10 @@ Previous v0.4.52
 
 Al cabo de cuarenta días, Noé abrió la ventana del arca que había hecho.
 
+Previous v0.4.53
+
+Al cabo de cuarenta días, Noé abrió la ventana del arca que había hecho.
+
 ## 7 · HYB.GEN.008.007
 
 Hebrew display (MT/WLC): וַיְשַׁלַּ֖ח אֶת־הָֽעֹרֵ֑ב וַיֵּצֵ֤א יָצוֹא֙ וָשׁ֔וֹב עַד־יְבֹ֥שֶׁת הַמַּ֖יִם מֵעַ֥ל הָאָֽרֶץ׃
@@ -721,6 +745,10 @@ Previous v0.4.51
 Soltó al cuervo, que salió y estuvo yendo y viniendo hasta que se secaron las aguas sobre la tierra.
 
 Previous v0.4.52
+
+Soltó al cuervo, que salió y estuvo yendo y viniendo hasta que se secaron las aguas sobre la tierra.
+
+Previous v0.4.53
 
 Soltó al cuervo, que salió y estuvo yendo y viniendo hasta que se secaron las aguas sobre la tierra.
 
@@ -826,6 +854,10 @@ Previous v0.4.52
 
 Luego soltó a la paloma de su lado para ver si las aguas habían bajado de la superficie del suelo.
 
+Previous v0.4.53
+
+Luego soltó a la paloma de su lado para ver si las aguas habían bajado de la superficie del suelo.
+
 ## 9 · HYB.GEN.008.009
 
 Hebrew display (MT/WLC): וְלֹֽא־מָצְאָה֩ הַיּוֹנָ֨ה מָנ֜וֹחַ לְכַף־רַגְלָ֗הּ וַתָּ֤שָׁב אֵלָיו֙ אֶל־הַתֵּבָ֔ה כִּי־מַ֖יִם עַל־פְּנֵ֣י כָל־הָאָ֑רֶץ וַיִּשְׁלַ֤ח יָדוֹ֙ וַיִּקָּחֶ֔הָ וַיָּבֵ֥א אֹתָ֛הּ אֵלָ֖יו אֶל־הַתֵּבָֽה׃
@@ -925,6 +957,10 @@ Previous v0.4.51
 La paloma no encontró dónde posar la planta de su pie y volvió a él, al arca, porque había agua sobre la superficie de toda la tierra. Él extendió la mano, la tomó y la metió consigo en el arca.
 
 Previous v0.4.52
+
+La paloma no encontró dónde posar la planta de su pie y volvió a él, al arca, porque había agua sobre la superficie de toda la tierra. Él extendió la mano, la tomó y la metió consigo en el arca.
+
+Previous v0.4.53
 
 La paloma no encontró dónde posar la planta de su pie y volvió a él, al arca, porque había agua sobre la superficie de toda la tierra. Él extendió la mano, la tomó y la metió consigo en el arca.
 
@@ -1030,6 +1066,10 @@ Previous v0.4.52
 
 Esperó otros siete días y volvió a soltar a la paloma desde el arca.
 
+Previous v0.4.53
+
+Esperó otros siete días y volvió a soltar a la paloma desde el arca.
+
 ## 11 · HYB.GEN.008.011
 
 Hebrew display (MT/WLC): וַתָּבֹ֨א אֵלָ֤יו הַיּוֹנָה֙ לְעֵ֣ת עֶ֔רֶב וְהִנֵּ֥ה עֲלֵה־זַ֖יִת טָרָ֣ף בְּפִ֑יהָ וַיֵּ֣דַע נֹ֔חַ כִּי־קַ֥לּוּ הַמַּ֖יִם מֵעַ֥ל הָאָֽרֶץ׃
@@ -1132,6 +1172,10 @@ Previous v0.4.52
 
 La paloma vino a él al atardecer, y en su pico había una hoja de olivo recién arrancada. Noé supo que las aguas habían bajado de la tierra.
 
+Previous v0.4.53
+
+La paloma vino a él al atardecer, y en su pico había una hoja de olivo recién arrancada. Noé supo que las aguas habían bajado de la tierra.
+
 ## 12 · HYB.GEN.008.012
 
 Hebrew display (MT/WLC): וַיִּיָּ֣חֶל ע֔וֹד שִׁבְעַ֥ת יָמִ֖ים אֲחֵרִ֑ים וַיְשַׁלַּח֙ אֶת־הַיּוֹנָ֔ה וְלֹֽא־יָסְפָ֥ה שׁוּב־אֵלָ֖יו עֽוֹד׃
@@ -1221,6 +1265,10 @@ Previous v0.4.51
 Esperó otros siete días y soltó a la paloma. Esta ya no volvió a él.
 
 Previous v0.4.52
+
+Esperó otros siete días y soltó a la paloma. Esta ya no volvió a él.
+
+Previous v0.4.53
 
 Esperó otros siete días y soltó a la paloma. Esta ya no volvió a él.
 
@@ -1316,6 +1364,10 @@ Previous v0.4.52
 
 En el año seiscientos uno, en el primer mes, el primer día del mes, las aguas se habían secado de sobre la tierra. Noé quitó la cubierta del arca y vio que la superficie del suelo estaba seca.
 
+Previous v0.4.53
+
+En el año seiscientos uno, en el primer mes, el primer día del mes, las aguas se habían secado de sobre la tierra. Noé quitó la cubierta del arca y vio que la superficie del suelo estaba seca.
+
 ## 14 · HYB.GEN.008.014
 
 Hebrew display (MT/WLC): וּבַחֹ֨דֶשׁ֙ הַשֵּׁנִ֔י בְּשִׁבְעָ֧ה וְעֶשְׂרִ֛ים י֖וֹם לַחֹ֑דֶשׁ יָבְשָׁ֖ה הָאָֽרֶץ׃
@@ -1408,6 +1460,10 @@ Previous v0.4.52
 
 En el segundo mes, el día veintisiete del mes, la tierra estaba seca.
 
+Previous v0.4.53
+
+En el segundo mes, el día veintisiete del mes, la tierra estaba seca.
+
 ## 15 · HYB.GEN.008.015
 
 Hebrew display (MT/WLC): וַיְדַבֵּ֥ר אֱלֹהִ֖ים אֶל־נֹ֥חַ לֵאמֹֽר׃
@@ -1493,6 +1549,10 @@ Previous v0.4.51
 Dios habló a Noé y le dijo:
 
 Previous v0.4.52
+
+Dios habló a Noé y le dijo:
+
+Previous v0.4.53
 
 Dios habló a Noé y le dijo:
 
@@ -1584,6 +1644,10 @@ Previous v0.4.52
 
 «Sal del arca, tú y tu mujer, tus hijos y las mujeres de tus hijos contigo.
 
+Previous v0.4.53
+
+«Sal del arca, tú y tu mujer, tus hijos y las mujeres de tus hijos contigo.
+
 ## 17 · HYB.GEN.008.017
 
 Hebrew display (MT/WLC): כָּל־הַחַיָּ֨ה אֲשֶֽׁר־אִתְּךָ֜ מִכָּל־בָּשָׂ֗ר בָּע֧וֹף וּבַבְּהֵמָ֛ה וּבְכָל־הָרֶ֛מֶשׂ הָרֹמֵ֥שׂ עַל־הָאָ֖רֶץ הוצא אִתָּ֑ךְ וְשָֽׁרְצ֣וּ בָאָ֔רֶץ וּפָר֥וּ וְרָב֖וּ עַל־הָאָֽרֶץ׃
@@ -1669,6 +1733,10 @@ Previous v0.4.51
 Saca contigo a todos los seres vivos que están contigo, de toda carne: las aves, el ganado y todo lo que se arrastra por la tierra, para que pululen por la tierra, sean fecundos y se multipliquen en ella».
 
 Previous v0.4.52
+
+Saca contigo a todos los seres vivos que están contigo, de toda carne: las aves, el ganado y todo lo que se arrastra por la tierra, para que pululen por la tierra, sean fecundos y se multipliquen en ella».
+
+Previous v0.4.53
 
 Saca contigo a todos los seres vivos que están contigo, de toda carne: las aves, el ganado y todo lo que se arrastra por la tierra, para que pululen por la tierra, sean fecundos y se multipliquen en ella».
 
@@ -1760,6 +1828,10 @@ Previous v0.4.52
 
 Salió Noé, y con él sus hijos, su mujer y las mujeres de sus hijos.
 
+Previous v0.4.53
+
+Salió Noé, y con él sus hijos, su mujer y las mujeres de sus hijos.
+
 ## 19 · HYB.GEN.008.019
 
 Hebrew display (MT/WLC): כָּל־הַֽחַיָּ֗ה כָּל־הָרֶ֨מֶשׂ֙ וְכָל־הָע֔וֹף כֹּ֖ל רוֹמֵ֣שׂ עַל־הָאָ֑רֶץ לְמִשְׁפְּחֹ֣תֵיהֶ֔ם יָצְא֖וּ מִן־הַתֵּבָֽה׃
@@ -1845,6 +1917,10 @@ Previous v0.4.51
 Todos los animales silvestres, todos los seres que se arrastran y todas las aves, todo lo que se mueve por la tierra, salieron del arca por familias.
 
 Previous v0.4.52
+
+Todos los animales silvestres, todos los seres que se arrastran y todas las aves, todo lo que se mueve por la tierra, salieron del arca por familias.
+
+Previous v0.4.53
 
 Todos los animales silvestres, todos los seres que se arrastran y todas las aves, todo lo que se mueve por la tierra, salieron del arca por familias.
 
@@ -1938,6 +2014,10 @@ Previous v0.4.52
 
 Noé construyó un altar a YHWH. Tomó de todo el ganado puro y de todas las aves puras, y ofreció holocaustos sobre el altar.
 
+Previous v0.4.53
+
+Noé construyó un altar a YHWH. Tomó de todo el ganado puro y de todas las aves puras, y ofreció holocaustos sobre el altar.
+
 ## 21 · HYB.GEN.008.021
 
 Hebrew display (MT/WLC): וַיָּ֣רַח יְהוָה֮ אֶת־רֵ֣יחַ הַנִּיחֹחַ֒ וַיֹּ֨אמֶר יְהוָ֜ה אֶל־לִבּ֗וֹ לֹֽא־אֹ֠סִף לְקַלֵּ֨ל ע֤וֹד אֶת־הָֽאֲדָמָה֙ בַּעֲב֣וּר הָֽאָדָ֔ם כִּ֠י יֵ֣צֶר לֵ֧ב הָאָדָ֛ם רַ֖ע מִנְּעֻרָ֑יו וְלֹֽא־אֹסִ֥ף ע֛וֹד לְהַכּ֥וֹת אֶת־כָּל־חַ֖י כַּֽאֲשֶׁ֥ר עָשִֽׂיתִי׃
@@ -2025,6 +2105,10 @@ Previous v0.4.51
 YHWH percibió el aroma agradable y dijo en su corazón: «No volveré a maldecir el suelo por causa del ser humano, porque lo que forja el corazón humano es malo desde su juventud. Tampoco volveré a herir a todo ser viviente como lo he hecho.
 
 Previous v0.4.52
+
+YHWH percibió el aroma agradable y dijo en su corazón: «No volveré a maldecir el suelo por causa del ser humano, porque lo que forja el corazón humano es malo desde su juventud. Tampoco volveré a herir a todo ser viviente como lo he hecho.
+
+Previous v0.4.53
 
 YHWH percibió el aroma agradable y dijo en su corazón: «No volveré a maldecir el suelo por causa del ser humano, porque lo que forja el corazón humano es malo desde su juventud. Tampoco volveré a herir a todo ser viviente como lo he hecho.
 
@@ -2118,6 +2202,10 @@ Previous v0.4.52
 
 Mientras dure la tierra, no cesarán la siembra y la cosecha, el frío y el calor, el verano y el invierno, el día y la noche».
 
+Previous v0.4.53
+
+Mientras dure la tierra, no cesarán la siembra y la cosecha, el frío y el calor, el verano y el invierno, el día y la noche».
+
 ## Notes
 
 Viento en el v.1 sigue el contexto; quedan abiertas las asociaciones de espíritu/aliento. Swete1901 p.12 incluye una lista más larga de aves y reptiles, sin establecer su base hebrea. El v.3 conserva el retroceso continuo y el fin de150 días sin añadir otro período.
@@ -2130,7 +2218,7 @@ Las otras lecturas, motivos, explicaciones y lagunas de consulta figuran en las 
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 8:1–22 (es), research pilot v0.4.53. https://yangs777.github.io/hansam-bible/es/genesis-8/
+Hansam Yang. Original Bible: Genesis 8:1–22 (es), research pilot v0.4.54. https://yangs777.github.io/hansam-bible/es/genesis-8/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
