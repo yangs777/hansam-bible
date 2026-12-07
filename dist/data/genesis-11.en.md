@@ -1,6 +1,6 @@
 # Genesis 11
 
-Hansam Yang · Original Bible · v0.4.54
+Hansam Yang · Original Bible · v0.4.55
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -52,6 +52,10 @@ Previous v0.4.53
 
 All the people of the earth had one language and the same words.
 
+Previous v0.4.54
+
+All the people of the earth had one language and the same words.
+
 ## 2 · HYB.GEN.011.002
 
 Hebrew display (MT/WLC): וַֽיְהִ֖י בְּנָסְעָ֣ם מִקֶּ֑דֶם וַֽיִּמְצְא֥וּ בִקְעָ֛ה בְּאֶ֥רֶץ שִׁנְעָ֖ר וַיֵּ֥שְׁבוּ שָֽׁם׃
@@ -92,6 +96,10 @@ Previous v0.4.53
 
 As they journeyed from the east, they found a plain in the land of Shinar and settled there.
 
+Previous v0.4.54
+
+As they journeyed from the east, they found a plain in the land of Shinar and settled there.
+
 ## 3 · HYB.GEN.011.003
 
 Hebrew display (MT/WLC): וַיֹּאמְר֞וּ אִ֣ישׁ אֶל־רֵעֵ֗הוּ הָ֚בָה נִלְבְּנָ֣ה לְבֵנִ֔ים וְנִשְׂרְפָ֖ה לִשְׂרֵפָ֑ה וַתְּהִ֨י לָהֶ֤ם הַלְּבֵנָה֙ לְאָ֔בֶן וְהַ֣חֵמָ֔ר הָיָ֥ה לָהֶ֖ם לַחֹֽמֶר׃
@@ -125,6 +133,10 @@ Previous v0.4.52
 They said to one another, “Come, let us make bricks and fire them thoroughly.” They used brick in place of stone and bitumen in place of mortar.
 
 Previous v0.4.53
+
+They said to one another, “Come, let us make bricks and fire them thoroughly.” They used brick in place of stone and bitumen in place of mortar.
+
+Previous v0.4.54
 
 They said to one another, “Come, let us make bricks and fire them thoroughly.” They used brick in place of stone and bitumen in place of mortar.
 
@@ -164,6 +176,10 @@ Previous v0.4.53
 
 They said, “Come, let us build ourselves a city and a tower with its top in the heavens, and make a name for ourselves, so that we will not be scattered over the face of the whole earth.”
 
+Previous v0.4.54
+
+They said, “Come, let us build ourselves a city and a tower with its top in the heavens, and make a name for ourselves, so that we will not be scattered over the face of the whole earth.”
+
 ## 5 · HYB.GEN.011.005
 
 Hebrew display (MT/WLC): וַיֵּ֣רֶד יְהוָ֔ה לִרְאֹ֥ת אֶת־הָעִ֖יר וְאֶת־הַמִּגְדָּ֑ל אֲשֶׁ֥ר בָּנ֖וּ בְּנֵ֥י הָאָדָֽם׃
@@ -197,6 +213,10 @@ Previous v0.4.52
 The LORD came down to see the city and the tower that the people had built.
 
 Previous v0.4.53
+
+The LORD came down to see the city and the tower that the people had built.
+
+Previous v0.4.54
 
 The LORD came down to see the city and the tower that the people had built.
 
@@ -236,6 +256,10 @@ Previous v0.4.53
 
 The LORD said, “Look, they are one people and all have one language, and this is what they have begun to do. Now nothing they plan to do will be beyond their reach.
 
+Previous v0.4.54
+
+The LORD said, “Look, they are one people and all have one language, and this is what they have begun to do. Now nothing they plan to do will be beyond their reach.
+
 ## 7 · HYB.GEN.011.007
 
 Hebrew display (MT/WLC): הָ֚בָה נֵֽרְדָ֔ה וְנָבְלָ֥ה שָׁ֖ם שְׂפָתָ֑ם אֲשֶׁר֙ לֹ֣א יִשְׁמְע֔וּ אִ֖ישׁ שְׂפַ֥ת רֵעֵֽהוּ׃
@@ -269,6 +293,10 @@ Previous v0.4.52
 Come, let us go down and confuse their language there, so that they will not understand one another’s speech.”
 
 Previous v0.4.53
+
+Come, let us go down and confuse their language there, so that they will not understand one another’s speech.”
+
+Previous v0.4.54
 
 Come, let us go down and confuse their language there, so that they will not understand one another’s speech.”
 
@@ -308,6 +336,10 @@ Previous v0.4.53
 
 The LORD scattered them from there over the face of the whole earth, and they stopped building the city.
 
+Previous v0.4.54
+
+The LORD scattered them from there over the face of the whole earth, and they stopped building the city.
+
 ## 9 · HYB.GEN.011.009
 
 Hebrew display (MT/WLC): עַל־כֵּ֞ן קָרָ֤א שְׁמָהּ֙ בָּבֶ֔ל כִּי־שָׁ֛ם בָּלַ֥ל יְהוָ֖ה שְׂפַ֣ת כָּל־הָאָ֑רֶץ וּמִשָּׁם֙ הֱפִיצָ֣ם יְהוָ֔ה עַל־פְּנֵ֖י כָּל־הָאָֽרֶץ׃
@@ -341,6 +373,10 @@ Previous v0.4.52
 That is why it was called Babel, because there the LORD confused the language of the whole earth, and from there the LORD scattered them over the face of the whole earth.
 
 Previous v0.4.53
+
+That is why it was called Babel, because there the LORD confused the language of the whole earth, and from there the LORD scattered them over the face of the whole earth.
+
+Previous v0.4.54
 
 That is why it was called Babel, because there the LORD confused the language of the whole earth, and from there the LORD scattered them over the face of the whole earth.
 
@@ -380,6 +416,10 @@ Previous v0.4.53
 
 This is the family history of Shem. Shem was one hundred years old when he fathered Arpachshad, two years after the flood.
 
+Previous v0.4.54
+
+This is the family history of Shem. Shem was one hundred years old when he fathered Arpachshad, two years after the flood.
+
 ## 11 · HYB.GEN.011.011
 
 Hebrew display (MT/WLC): וַֽיְחִי־שֵׁ֗ם אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־אַרְפַּכְשָׁ֔ד חֲמֵ֥שׁ מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -413,6 +453,10 @@ Previous v0.4.52
 After fathering Arpachshad, Shem lived five hundred years and fathered sons and daughters.
 
 Previous v0.4.53
+
+After fathering Arpachshad, Shem lived five hundred years and fathered sons and daughters.
+
+Previous v0.4.54
 
 After fathering Arpachshad, Shem lived five hundred years and fathered sons and daughters.
 
@@ -452,6 +496,10 @@ Previous v0.4.53
 
 Arpachshad was thirty-five years old when he fathered Shelah.
 
+Previous v0.4.54
+
+Arpachshad was thirty-five years old when he fathered Shelah.
+
 ## 13 · HYB.GEN.011.013
 
 Hebrew display (MT/WLC): וַֽיְחִ֣י אַרְפַּכְשַׁ֗ד אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שֶׁ֔לַח שָׁלֹ֣שׁ שָׁנִ֔ים וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -481,6 +529,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 편집자가 직접 열람해 기록한 Swete 그리스어판(1901, I, 17–18쪽)은 아르박삿–가이난–셀라 계보, 가이난 출생 뒤 430년, 사망 문구를 전하며 이는 70인역 주요 증인의 중대한 계보·연대 대안이다. 또한 한국어 본문의 '더 살며'는 원문의 두 연속 wayyiqtol('살았고 … 낳았다')을 동시·분사적 서술로 풀어 해석적 부사 '더'를 보탠 점이므로, 직역을 선호하는 gemini_initial('403년을 살았고, 아들들과 딸들을 낳았다')이 더 엄격하다는 반론이 가능하다. 이는 검토자의 반론이며 개별 고대사본의 직접 검증을 뜻하지 않는다.
 
 Previous v0.4.53
+
+After fathering Shelah, Arpachshad lived four hundred three years and fathered sons and daughters.
+
+Previous v0.4.54
 
 After fathering Shelah, Arpachshad lived four hundred three years and fathered sons and daughters.
 
@@ -516,6 +568,10 @@ Previous v0.4.53
 
 Shelah was thirty years old when he fathered Eber.
 
+Previous v0.4.54
+
+Shelah was thirty years old when he fathered Eber.
+
 ## 15 · HYB.GEN.011.015
 
 Hebrew display (MT/WLC): וַֽיְחִי־שֶׁ֗לַח אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־עֵ֔בֶר שָׁלֹ֣שׁ שָׁנִ֔ים וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -545,6 +601,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 1
 Counterargument (Korean): 편집자가 Swete 인쇄판(1901, I, 18쪽)에서 직접 확인해 기록한 '에벨 출생 뒤 330년'과 '그리고 죽었다' 문구는 14절(130세)과 합산해 460년 구조를 이루며 창세기 5장 형식과 통일성을 보인다. 반면 고정 히브리어는 13절과 동일한 403년이 반복되고 사망 문구가 없어 필사 동화나 정형구 탈락 가능성을 배제할 수 없다. 또한 한국어 본문의 '더 살며'는 원문 접속 구문의 직역('살았고 … 낳았다')보다 의역이 섞여 있다. 이는 검토자의 반론이며 개별 고대사본의 직접 검증을 뜻하지 않는다.
 
 Previous v0.4.53
+
+After fathering Eber, Shelah lived four hundred three years and fathered sons and daughters.
+
+Previous v0.4.54
 
 After fathering Eber, Shelah lived four hundred three years and fathered sons and daughters.
 
@@ -580,6 +640,10 @@ Previous v0.4.53
 
 Eber was thirty-four years old when he fathered Peleg.
 
+Previous v0.4.54
+
+Eber was thirty-four years old when he fathered Peleg.
+
 ## 17 · HYB.GEN.011.017
 
 Hebrew display (MT/WLC): וַֽיְחִי־עֵ֗בֶר אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־פֶּ֔לֶג שְׁלֹשִׁ֣ים שָׁנָ֔ה וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -609,6 +673,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 3
 Counterargument (Korean): 편집자가 직접 열람한 Swete 1901 그리스어 학술판(I, 18쪽)이 270년 수치와 사망 문구('καὶ ἀπέθανεν')를 함께 전하며, 마소라 본문(MT) 외의 고대 역본과 사마리아오경(SP) 계통에서 족장 연대와 결말 공식이 다르게 전승된다는 점에서, 재현 가능한 고정 히브리어 430년 본문이 최초 원문 수치를 그대로 보존했다고 단정할 수 없다. 또한 모델들이 언급하는 SP 등 미열람 증인과 현대 BHS/BHQ·괴팅겐 비평장치 대조가 빠져 있다. 모델의 일반적 SP 언급은 이번 직접검증 증거가 아니다.
 
 Previous v0.4.53
+
+After fathering Peleg, Eber lived four hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.54
 
 After fathering Peleg, Eber lived four hundred thirty years and fathered sons and daughters.
 
@@ -644,6 +712,10 @@ Previous v0.4.53
 
 Peleg was thirty years old when he fathered Reu.
 
+Previous v0.4.54
+
+Peleg was thirty years old when he fathered Reu.
+
 ## 19 · HYB.GEN.011.019
 
 Hebrew display (MT/WLC): וַֽיְחִי־פֶ֗לֶג אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־רְע֔וּ תֵּ֥שַׁע שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -673,6 +745,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 9
 Counterargument (Korean): 편집자가 직접 열람한 Swete 1901 그리스어 학술판(I, 18쪽)은 209년이라는 수치는 히브리어와 같지만 절 끝에 사망 문구('καὶ ἀπέθανεν')를 덧붙이고 있어, 창세기 5장의 결말 공식과 마찬가지로 마소라 본문에서 사망 문구가 생략된 것인지 아니면 그리스어 역본 계열에서 보충된 것인지를 현대 비평장치와 사마리아오경 대조 없이 이 판본만으로 확정할 수 없다. 모델의 일반적 SP 언급은 이번 직접검증 증거가 아니다.
 
 Previous v0.4.53
+
+After fathering Reu, Peleg lived two hundred nine years and fathered sons and daughters.
+
+Previous v0.4.54
 
 After fathering Reu, Peleg lived two hundred nine years and fathered sons and daughters.
 
@@ -708,6 +784,10 @@ Previous v0.4.53
 
 Reu was thirty-two years old when he fathered Serug.
 
+Previous v0.4.54
+
+Reu was thirty-two years old when he fathered Serug.
+
 ## 21 · HYB.GEN.011.021
 
 Hebrew display (MT/WLC): וַיְחִ֣י רְע֗וּ אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שְׂר֔וּג שֶׁ֥בַע שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -737,6 +817,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 7
 Counterargument (Korean): 편집자가 직접 열람한 Swete 그리스어 학술판(1901, I, p.18)은 207년 뒤에 사망 문구('… καὶ ἀπέθανεν')를 덧붙여 창세기 5장과 유사한 결말 형식을 취하는 반면 고정 히브리어에는 사망 문구가 없다. 어떤 형식(사망 문구 포함 대 생략)이 더 이른 전승인지 Swete 학술판 한 곳만으로 판정할 수 없으며 현대 비평장치·독립 증인 대조가 남아 있다는 점이 최강 반론이다. 모델의 일반적 SP 언급은 이번 직접검증 증거가 아니다.
 
 Previous v0.4.53
+
+After fathering Serug, Reu lived two hundred seven years and fathered sons and daughters.
+
+Previous v0.4.54
 
 After fathering Serug, Reu lived two hundred seven years and fathered sons and daughters.
 
@@ -772,6 +856,10 @@ Previous v0.4.53
 
 Serug was thirty years old when he fathered Nahor.
 
+Previous v0.4.54
+
+Serug was thirty years old when he fathered Nahor.
+
 ## 23 · HYB.GEN.011.023
 
 Hebrew display (MT/WLC): וַיְחִ֣י שְׂר֗וּג אַחֲרֵ֛י הוֹלִיד֥וֹ אֶת־נָח֖וֹר מָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -799,6 +887,10 @@ After fathering Nahor, Serug lived two hundred years and fathered sons and daugh
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 200년을 나홀 출생 뒤 기간으로 읽고 남녀 자녀를 모두 보존한다. Gemini 초기안의 더가 원문외정보라는 반론은 받아들이지 않는다. 뒤라는 관계를 자연스럽게 나타내는 표현이며 새 사망절과 다르다. Swete의 같은200년/사망과 사마리아전사의100년/총230/사망을 각주에서 비교한다. 서로 다른 정형구 전통의 선후는 미결이다.
 
 Counterargument (Korean): Swete 그리스어판(200년+사망)과 사마리아 학술 전사(100년·총수명 230년+사망)의 수치·문구 차이는 중요한 반론이며, 고정 히브리어 저본의 잠정 채택은 최초 읽기 확정이 아니다. 사본 원영상 및 현대 BHS/BHQ·괴팅겐 비평장치 대조는 미완료다.
+
+Previous v0.4.54
+
+After fathering Nahor, Serug lived two hundred years and fathered sons and daughters.
 
 ## 24 · HYB.GEN.011.024
 
@@ -828,6 +920,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 9
 
 Counterargument (Korean): Swete 그리스어판과 사마리아 학술 전사 두 전승이 나홀의 나이를 모두 79세로 일치해 읽는 점은 고정 마소라 히브리어 29세에 대한 강한 반론이다. 다만 두 전승의 일치만으로 더 이른 수치가 확정되지 않으며, 고정 저본의 잠정 채택 역시 최초 읽기 확정이 아니다. 사본 원영상 및 현대 BHS/BHQ·괴팅겐 비평장치 대조는 미완료다.
 
+Previous v0.4.54
+
+Nahor was twenty-nine years old when he fathered Terah.
+
 ## 25 · HYB.GEN.011.025
 
 Hebrew display (MT/WLC): וַיְחִ֣י נָח֗וֹר אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־תֶּ֔רַח תְּשַֽׁע־עֶשְׂרֵ֥ה שָׁנָ֖ה וּמְאַ֣ת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -855,6 +951,10 @@ After fathering Terah, Nahor lived one hundred nineteen years and fathered sons 
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 119년은 데라출생뒤 기간이며148년을 본문에 대신넣지 않는다. 그리스어129년/사망, 사마리아69년/총148/사망은 각각 다른 전통으로 각주에 남긴다. 숫자체계의 대칭성이나 모델합의만으로 어느 전통이 최초인지 결정하지 않는다.
 
 Counterargument (Korean): Swete 그리스어판(129년+사망)과 사마리아 학술 전사(69년·총수명 148년+사망)의 수치·문구 차이는 중요한 반론이며, 고정 히브리어 저본의 잠정 채택은 최초 읽기 확정이 아니다. 사본 원영상 및 현대 BHS/BHQ·괴팅겐 비평장치 대조는 미완료다.
+
+Previous v0.4.54
+
+After fathering Terah, Nahor lived one hundred nineteen years and fathered sons and daughters.
 
 ## 26 · HYB.GEN.011.026
 
@@ -884,6 +984,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 70년 직후에 세 아들의 출생을 단정적 완료형(וַיּוֹלֶד)으로 잇는 번역은 독자에게 세쌍둥이 혹은 칠십 세 일괄 출생으로 오독될 여지가 있으며, 반대로 창 11:32·12:4와의 연대 긴장 때문에 '칠십 세 이후 낳기 시작했다'로 풀어야 한다는 해석적 반론이 제기된다. 또한 직접 확인한 Swete(1901, I, 18쪽) 학술판도 70세와 세 아들을 지지하나 이는 실물 사본이 아니며 BHS/BHQ·괴팅겐 장치와 사마리아오경·독립 히브리어 증인의 전면 대조는 미완료다.
 
+Previous v0.4.54
+
+Terah lived seventy years and fathered Abram, Nahor, and Haran.
+
 ## 27 · HYB.GEN.011.027
 
 Hebrew display (MT/WLC): וְאֵ֨לֶּה֙ תּוֹלְדֹ֣ת תֶּ֔רַח תֶּ֚רַח הוֹלִ֣יד אֶת־אַבְרָ֔ם אֶת־נָח֖וֹר וְאֶת־הָרָ֑ן וְהָרָ֖ן הוֹלִ֥יד אֶת־לֽוֹט׃
@@ -909,6 +1013,10 @@ These are the generations of Terah: Terah fathered Abram, Nahor, and Haran, and 
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 톨레돗 표제와 데라의세아들 및하란-롯관계를 보존했다. 내력/가족기록이라는넓은의미는 인정하되 계보라는기존용어도 문맥상가능하다. 스페인어descendencia가단순자손만으로좁혀보일반론은남지만 뒤서사와함께읽을수있다. 실제열람으로의미를바꿀특정변이를확인하지못했다.
 
 Counterargument (Korean): תּוֹלְדֹת를 한국어 '계보'와 스페인어 'descendencia'로 옮기면 바로 이어지는 28~32절의 이주·혼인·사망 및 아브라함 서사 전체를 여는 표제('내력/역사/generaciones')라는 문맥적 폭을 단순 자손 명단으로 좁혀 읽히게 할 수 있다는 반론이 가능하다. 아울러 현대 BHS/BHQ·괴팅겐 장치 및 독립 히브리어·사마리아오경 증인의 대조가 아직 완료되지 않았다.
+
+Previous v0.4.54
+
+These are the generations of Terah: Terah fathered Abram, Nahor, and Haran, and Haran fathered Lot.
 
 ## 28 · HYB.GEN.011.028
 
@@ -938,6 +1046,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): עַל־פְּנֵי를 공간적 직역('아버지의 면전에서')으로 읽거나 מוֹלַדְתּוֹ를 '친족의 땅'으로 풀 여지가 있으며, Swete 학술판이 증언하는 그리스어 전통에는 '우르'가 없고 '갈대아 사람들의 땅'으로 나온다. 또한 현대 BHS/BHQ·괴팅겐 비평장치와 레닌그라드 사본 해당면·사마리아오경 대조가 미완료이므로 현 본문은 잠정 우선안에 머문다.
 
+Previous v0.4.54
+
+Haran died while his father Terah was still alive, in the land of his birth, in Ur of the Chaldeans.
+
 ## 29 · HYB.GEN.011.029
 
 Hebrew display (MT/WLC): וַיִּקַּ֨ח אַבְרָ֧ם וְנָח֛וֹר לָהֶ֖ם נָשִׁ֑ים שֵׁ֤ם אֵֽשֶׁת־אַבְרָם֙ שָׂרָ֔י וְשֵׁ֤ם אֵֽשֶׁת־נָחוֹר֙ מִלְכָּ֔ה בַּת־הָרָ֥ן אֲבִֽי־מִלְכָּ֖ה וַֽאֲבִ֥י יִסְכָּֽה׃
@@ -964,6 +1076,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 히브리어 원문의 반복 구조인 אֲבִי־מִלְכָּה וַאֲבִי יִסְכָּה('밀가의 아버지이자 이스가의 아버지')를 '밀가와 이스가의 아버지'로 묶어 표현해 원문 어순의 반복 강조가 약화되었고, 현대 비평장치와 독립 히브리어·사마리아오경 증인의 대조 및 레닌그라드 사본 직접 판독이 아직 완료되지 않았다.
 
+Previous v0.4.54
+
+Abram and Nahor took wives for themselves. Abram’s wife was named Sarai, and Nahor’s wife was named Milcah, the daughter of Haran, who was the father of Milcah and Iscah.
+
 ## 30 · HYB.GEN.011.030
 
 Hebrew display (MT/WLC): וַתְּהִ֥י שָׂרַ֖י עֲקָרָ֑ה אֵ֥ין לָ֖הּ וָלָֽד׃
@@ -989,6 +1105,10 @@ Sarai was unable to conceive; she had no child.
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 수태불가와무자녀의두진술을한국어두문장으로분리해원문에없는인과접속을줄였다. 영어·스페인어도상태와무자녀를함께보존한다. 현대의학진단이나영구성을확정하지않는다. 사마리아전사의ילד와WLCולד형태차이는여기서의미변화로과장하지않는다.
 
 Counterargument (Korean): עֲקָרָה를 전통적 역어('불임/아이를 낳지 못함') 대신 '임신하지 못했다'로 옮김으로써 출산 결과보다 수태 기능에 초점을 맞춘 해석으로 보일 수 있으며, 현대 비평장치와 독립 히브리어·사마리아오경 증인 및 레닌그라드 사본 직접 판독 공백이 남아 있다.
+
+Previous v0.4.54
+
+Sarai was unable to conceive; she had no child.
 
 ## 31 · HYB.GEN.011.031
 
@@ -1018,6 +1138,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 사마리아 학술 전사가 밀가 추가 및 아브람·나홀 명시를 포함하고 Swete 그리스어판과 함께 단수 사역(“그가 그들을 데리고 나왔다”)을 읽는 점은 고정 마소라 복수 표현(“그들이 그들과 함께 나갔다”)에 대한 중요한 반론이며, 고정 저본의 잠정 채택은 최초 읽기 확정이 아니다. 사본 원영상 및 현대 비평장치 대조는 미완료다.
 
+Previous v0.4.54
+
+Terah took his son Abram, his grandson Lot son of Haran, and his daughter-in-law Sarai, the wife of his son Abram. They left Ur of the Chaldeans together to go to the land of Canaan, but when they reached Haran, they settled there.
+
 ## 32 · HYB.GEN.011.032
 
 Hebrew display (MT/WLC): וַיִּהְי֣וּ יְמֵי־תֶ֔רַח חָמֵ֥שׁ שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיָּ֥מָת תֶּ֖רַח בְּחָרָֽן׃
@@ -1046,13 +1170,17 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 2
 
 Counterargument (Korean): 사마리아 학술 전사의 145년 읽기는 70세와 아브람의 출발 나이 75세의 합과 일치하며 고정 마소라·Swete 그리스어판의 205년과 맞서는 중요한 반론이다. 고정 히브리어 저본의 잠정 채택은 최초 읽기 확정이 아니며, 사본 원영상 및 현대 BHS/BHQ·괴팅겐 비평장치 대조는 미완료다.
 
+Previous v0.4.54
+
+Terah lived a total of two hundred five years and died in Haran.
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 11:1–32 (en), research pilot v0.4.54. https://yangs777.github.io/hansam-bible/en/genesis-11/
+Hansam Yang. Original Bible: Genesis 11:1–32 (en), research pilot v0.4.55. https://yangs777.github.io/hansam-bible/en/genesis-11/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
