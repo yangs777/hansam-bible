@@ -1,0 +1,462 @@
+{
+ "unit_id": "gen.23.1-20",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T04:00:00Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.23.1-20.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트(Elpenor, 23장 1·2쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 발췌는 그 보고 그대로이다. 이 도시에(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.23.1",
+   "hebrew_sha256": "d6ea187eee2fc9c94f6e42dac10582be0696cf4f5b84215420be76efbe4d19e5",
+   "translations": {
+    "ko": "사라는 백스물일곱 해를 살았다. 이것이 사라가 누린 햇수였다.",
+    "en": "Sarah lived a hundred and twenty-seven years; these were the years of the life of Sarah.",
+    "es": "Fue la vida de Sara ciento veintisiete años; estos fueron los años de la vida de Sara."
+   },
+   "reason_ko": "וַיִּהְיוּ חַיֵּי שָׂרָה מֵאָה שָׁנָה וְעֶשְׂרִים שָׁנָה וְשֶׁבַע שָׁנִים, שְׁנֵי חַיֵּי שָׂרָה. 백/스물/일곱마다 \"해\"를 되풀이하는 원문 꼴은 우리말 수사로 합쳤다.",
+   "strongest_objection_ko": "\"해\" 반복을 살려 \"백 년과 이십 년과 칠 년\"으로 직역할 수 있다.",
+   "current_opinion_ko": "뜻이 같아 자연스러운 수사로 두었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.2",
+   "hebrew_sha256": "006ede2fb665e6ddad9190883984fcd62b28bb7da5fcc67e8612e1d4ebe352ee",
+   "translations": {
+    "ko": "사라는 가나안 땅 기럇아르바, 곧 헤브론에서 죽었다. 아브라함이 사라를 위하여 애곡하고 울려고 들어갔다.",
+    "en": "And Sarah died at Kiriath-arba (that is, Hebron) in the land of Canaan, and Abraham went in to mourn for Sarah and to weep for her.",
+    "es": "Y murió Sara en Quiriat-arba, que es Hebrón, en la tierra de Canaán; y entró Abraham a hacer duelo por Sara y a llorarla."
+   },
+   "reason_ko": "וַתָּמָת שָׂרָה בְּקִרְיַת אַרְבַּע הִוא חֶבְרוֹן בְּאֶרֶץ כְּנָעַן, וַיָּבֹא אַבְרָהָם לִסְפֹּד לְשָׂרָה וְלִבְכֹּתָהּ(두 목적 부정사)를 옮겼다.",
+   "strongest_objection_ko": "וַיָּבֹא(들어갔다)가 어디로 들어갔는지(장막 등)는 원문에 없다.",
+   "current_opinion_ko": "두 목적 부정사를 목적절로 살렸다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"ἐν πόλει ᾿Αρβόκ, ἥ ἐστιν ἐν τῷ κοιλώματι\"는 \"골짜기에 있는\"을 더한다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "칠십인역은 \"골짜기에 있는 아르복 성\"이라고 한다.",
+     "en": "The Septuagint has \"in the city of Arbok, which is in the valley.\"",
+     "es": "La Septuaginta dice «en la ciudad de Arboc, que está en el valle»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.23.3",
+   "hebrew_sha256": "182e42092d2de1a0fa18556fd15427cf833458011b3fd1a254a4b16451245b89",
+   "translations": {
+    "ko": "아브라함이 죽은 아내 곁에서 일어나 헷 사람들에게 말하였다.",
+    "en": "And Abraham rose up from before his dead and spoke to the sons of Heth, saying,",
+    "es": "Luego se levantó Abraham de delante de su muerto y habló a los hijos de Het, diciendo:"
+   },
+   "reason_ko": "וַיָּקָם … מֵעַל פְּנֵי מֵתוֹ(그의 죽은 이 앞에서), וַיְדַבֵּר אֶל־בְּנֵי־חֵת לֵאמֹר를 옮겼다.",
+   "strongest_objection_ko": "ko \"죽은 아내\"는 מֵתוֹ(그의 죽은 이)를 풀었다. \"헷 사람들\"은 בְּנֵי־חֵת(헷의 자손)를 풀었다.",
+   "current_opinion_ko": "ko 관용으로 뜻이 보존된다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.4",
+   "hebrew_sha256": "5862f9b2a54e8e1665270a1a9b1e137d5de923bd6abfc211c2808606b503d044",
+   "translations": {
+    "ko": "\"나는 여러분 가운데 사는 나그네요 거류민입니다. 여러분 가운데서 무덤으로 쓸 땅을 나에게 주십시오. 그러면 내 죽은 이를 내 앞에서 치워 장사하겠습니다.\"",
+    "en": "\"I am a sojourner and a resident alien among you; give me property for a burial place among you, that I may bury my dead out of my sight.\"",
+    "es": "«Extranjero y forastero soy entre vosotros; dadme propiedad para sepultura entre vosotros, y sepultaré a mi muerto de delante de mí»."
+   },
+   "reason_ko": "גֵּר־וְתוֹשָׁב(나그네와 거류민) אָנֹכִי עִמָּכֶם, תְּנוּ לִי אֲחֻזַּת־קֶבֶר עִמָּכֶם, וְאֶקְבְּרָה(청유형) מֵתִי מִלְּפָנָי를 옮겼다. אֲחֻזָּה는 \"소유지\".",
+   "strongest_objection_ko": "מִלְּפָנָי를 \"내 앞에서 치워\"로 풀었다. 단순히 \"내 앞에서\"로 두면 뜻이 모호해진다.",
+   "current_opinion_ko": "\"치워\"를 보충해 뜻을 살렸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"무덤으로 쓸 땅\"은 직역하면 \"무덤 소유지\"이다.",
+     "en": "\"Property for a burial place\" is literally \"a holding of a grave.\"",
+     "es": "«Propiedad para sepultura» es literalmente «posesión de sepulcro»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.23.5",
+   "hebrew_sha256": "268e654ac647a24ade586344781b3a13ef16610f227adef6bcb720de80368c4f",
+   "translations": {
+    "ko": "헷 사람들이 아브라함에게 대답하였다.",
+    "en": "The sons of Heth answered Abraham, saying to him,",
+    "es": "Y respondieron los hijos de Het a Abraham, diciéndole:"
+   },
+   "reason_ko": "וַיַּעֲנוּ בְנֵי־חֵת אֶת־אַבְרָהָם לֵאמֹר לוֹ를 옮겼다.",
+   "strongest_objection_ko": "לֵאמֹר לוֹ의 לוֹ를 לוּ(\"부디\")로 읽어 6절 첫머리에 붙이는 제안이 있을 수 있다(14절과 같은 꼴). 사본 증거는 확인하지 못했다.",
+   "current_opinion_ko": "WLC대로 \"그에게\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.6",
+   "hebrew_sha256": "72a0f53526bdd3167928af0958caed74089869036c24af9f4cf02ce9e4d2a0d5",
+   "translations": {
+    "ko": "\"내 주여, 우리 말을 들어 보십시오. 당신은 우리 가운데 계신 하나님의 지도자이십니다. 우리 무덤 가운데 가장 좋은 곳에 당신의 죽은 이를 장사하십시오. 우리 가운데 누구도 당신이 죽은 이를 장사하지 못하도록 자기 무덤을 거절하지 않을 것입니다.\"",
+    "en": "\"Hear us, my lord; you are a prince of God among us. Bury your dead in the choicest of our tombs. None of us will withhold from you his tomb, to keep you from burying your dead.\"",
+    "es": "«Óyenos, señor mío; eres un príncipe de Dios entre nosotros. En lo mejor de nuestros sepulcros sepulta a tu muerto; ninguno de nosotros te negará su sepulcro para impedirte sepultar a tu muerto»."
+   },
+   "reason_ko": "שְׁמָעֵנוּ ׀ אֲדֹנִי, נְשִׂיא אֱלֹהִים אַתָּה בְּתוֹכֵנוּ, בְּמִבְחַר קְבָרֵינוּ קְבֹר אֶת־מֵתֶךָ, אִישׁ מִמֶּנּוּ אֶת־קִבְרוֹ לֹא־יִכְלֶה מִמְּךָ מִקְּבֹר מֵתֶךָ를 옮겼다.",
+   "strongest_objection_ko": "נְשִׂיא אֱלֹהִים의 אֱלֹהִים을 최상급(\"큰/위대한 지도자\")으로 읽는 해석이 있다.",
+   "current_opinion_ko": "직역 \"하나님의 지도자\"를 본문에, 최상급 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"βασιλεὺς παρὰ Θεοῦ σὺ εἶ ἐν ἡμῖν\"은 \"하나님께로부터 온 왕\"으로 옮기고. 발췌는 \"ἄκουσον δὲ ἡμῶν\"부터라 절 첫머리를 다 포함하는지 확인하지 못했다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"하나님의 지도자\"는 \"강력한 지도자\"라는 뜻의 관용 표현일 수 있다.",
+     "en": "\"A prince of God\" may be an idiom for \"a mighty prince.\"",
+     "es": "«Príncipe de Dios» puede ser un modismo por «príncipe poderoso»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.23.7",
+   "hebrew_sha256": "88677b738a9b3f4f0d06e6a6798347bc39a1e82bf7ec9f2f18f2047d3185f3c6",
+   "translations": {
+    "ko": "아브라함이 일어나 그 땅 백성인 헷 사람들에게 절하였다.",
+    "en": "Abraham rose and bowed to the people of the land, to the sons of Heth.",
+    "es": "Y Abraham se levantó y se inclinó ante el pueblo de la tierra, los hijos de Het."
+   },
+   "reason_ko": "וַיָּקָם, וַיִּשְׁתַּחוּ לְעַם־הָאָרֶץ לִבְנֵי־חֵת(동격)를 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.8",
+   "hebrew_sha256": "026501a7dd1c6ac6f571861b49c6a71454da9f44e38a4d0640a5e1d3d74af808",
+   "translations": {
+    "ko": "그리고 그들에게 말하였다. \"내가 내 죽은 이를 내 앞에서 치워 장사하는 것이 여러분의 뜻이라면, 내 말을 듣고 나를 위하여 소할의 아들 에브론에게 청해 주십시오.",
+    "en": "And he spoke with them, saying, \"If it is your will that I bury my dead out of my sight, hear me and entreat for me Ephron the son of Zohar,",
+    "es": "Y habló con ellos, diciendo: «Si es vuestra voluntad que yo sepulte a mi muerto de delante de mí, oídme e interceded por mí ante Efrón hijo de Zohar,"
+   },
+   "reason_ko": "אִם־יֵשׁ אֶת־נַפְשְׁכֶם(여러분의 뜻이라면), לִקְבֹּר אֶת־מֵתִי מִלְּפָנַי, שְׁמָעוּנִי, וּפִגְעוּ־לִי בְּעֶפְרוֹן בֶּן־צֹחַר를 옮겼다.",
+   "strongest_objection_ko": "אִם־יֵשׁ אֶת־נַפְשְׁכֶם은 직역하면 \"여러분의 마음(목숨)에 있다면\"이다.",
+   "current_opinion_ko": "뜻이 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.9",
+   "hebrew_sha256": "e30fc3a4e25cd481eb09e8da96406947bc8d8b6cf05f52d80c5909351e9f5d8f",
+   "translations": {
+    "ko": "그가 자기 밭 끝에 있는 자기 소유의 막벨라 굴을 나에게 주도록 해 주십시오. 값을 다 받고 여러분 가운데서 나에게 넘겨주어 무덤 소유지가 되게 해 주십시오.\"",
+    "en": "that he may give me the cave of Machpelah, which is his, which is at the end of his field. For the full price let him give it to me in your presence as property for a burial place.\"",
+    "es": "para que me dé la cueva de Macpela, que es suya, que está al extremo de su campo; que por el precio completo me la dé en medio de vosotros, como propiedad para sepultura»."
+   },
+   "reason_ko": "וְיִתֶּן־לִי(지시형), אֶת־מְעָרַת הַמַּכְפֵּלָה אֲשֶׁר־לוֹ, אֲשֶׁר בִּקְצֵה שָׂדֵהוּ, בְּכֶסֶף מָלֵא(가득 찬 은=제값), יִתְּנֶנָּה לִי בְּתוֹכְכֶם לַאֲחֻזַּת־קָבֶר를 옮겼다.",
+   "strongest_objection_ko": "ko \"값을 다 받고\"는 בְּכֶסֶף מָלֵא를 풀었다. מַכְפֵּלָה를 \"두 겹(굴)\"이라는 보통명사로 읽는 해석도 있다.",
+   "current_opinion_ko": "고유명사로 두고 뜻은 각주로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"τὸ σπήλαιον τὸ διπλοῦν\"은 מַכְפֵּלָה를 \"두 겹 굴\"로 옮긴다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"막벨라\"는 \"두 겹\"이라는 뜻으로 풀이되기도 한다. 칠십인역은 \"두 겹 굴\"이라고 옮긴다.",
+     "en": "\"Machpelah\" may mean \"double\"; the Septuagint renders \"the double cave.\"",
+     "es": "«Macpela» puede significar «doble»; la Septuaginta traduce «la cueva doble»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.23.10",
+   "hebrew_sha256": "bb32307ee6ad5f5a1374ff45afbef61179b534d78dc4f18b2095af577ca837b9",
+   "translations": {
+    "ko": "그때 에브론은 헷 사람들 가운데 앉아 있었다. 헷 사람 에브론은 헷 사람들, 곧 자기 성문에 들어오는 모든 사람이 듣는 데서 아브라함에게 대답하였다.",
+    "en": "Now Ephron was sitting among the sons of Heth, and Ephron the Hittite answered Abraham in the hearing of the sons of Heth, of all who went in at the gate of his city, saying,",
+    "es": "Efrón estaba sentado entre los hijos de Het; y respondió Efrón el heteo a Abraham, a oídos de los hijos de Het, de todos los que entraban por la puerta de su ciudad, diciendo:"
+   },
+   "reason_ko": "וְעֶפְרוֹן יֹשֵׁב(분사, 배경) בְּתוֹךְ בְּנֵי־חֵת, וַיַּעַן … בְּאָזְנֵי בְנֵי־חֵת לְכֹל בָּאֵי שַׁעַר־עִירוֹ לֵאמֹר를 옮겼다. לְכֹל는 앞 구와 동격(곧 모든)으로 읽었다.",
+   "strongest_objection_ko": "לְכֹל를 동격이 아니라 덧붙임(\"과 모든\")으로 읽을 수도 있다.",
+   "current_opinion_ko": "세 언어를 동격으로 맞추었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.11",
+   "hebrew_sha256": "8247f68dee883bc19bb3db39c3c5e7b0e53b21303d2327ac96b80e155fad0df3",
+   "translations": {
+    "ko": "\"아닙니다, 내 주여, 내 말을 들으십시오. 그 밭을 당신에게 드립니다. 그 안에 있는 굴도 당신에게 드립니다. 내 백성의 자손들이 보는 앞에서 당신에게 드리니, 당신의 죽은 이를 장사하십시오.\"",
+    "en": "\"No, my lord, hear me: I give you the field, and I give you the cave that is in it. In the sight of the sons of my people I give it to you. Bury your dead.\"",
+    "es": "«No, señor mío, óyeme: te doy el campo, y te doy también la cueva que está en él; en presencia de los hijos de mi pueblo te la doy; sepulta a tu muerto»."
+   },
+   "reason_ko": "לֹא־אֲדֹנִי שְׁמָעֵנִי, הַשָּׂדֶה נָתַתִּי לָךְ, וְהַמְּעָרָה אֲשֶׁר־בּוֹ לְךָ נְתַתִּיהָ, לְעֵינֵי בְנֵי־עַמִּי נְתַתִּיהָ לָּךְ, קְבֹר מֵתֶךָ. 완료 נָתַתִּי 세 번은 선언적 완료(지금 준다)로 옮겼다.",
+   "strongest_objection_ko": "נָתַתִּי를 \"주겠다/준 것으로 하겠다\"로 읽어 협상의 제안으로 볼 수도 있다.",
+   "current_opinion_ko": "선언 완료로 현재형이 자연스럽다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"παρ᾿ ἐμοὶ γενοῦ, κύριε\"는 לֹא(\"아닙니다\") 대신 다른 말로 시작한다(לוּ 읽기와 맞을 수 있음, 확인하지 못함)."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "칠십인역은 \"아닙니다\" 대신 \"내 곁에 계십시오, 내 주여\"로 시작한다.",
+     "en": "The Septuagint begins instead \"Be with me, my lord.\"",
+     "es": "La Septuaginta comienza en cambio «Quédate conmigo, señor»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.23.12",
+   "hebrew_sha256": "bf2d33a4382ddceef9d3a843344db92b2c44929f5c0cc708c997f03e396f937f",
+   "translations": {
+    "ko": "아브라함이 그 땅 백성 앞에서 절하였다.",
+    "en": "Then Abraham bowed down before the people of the land.",
+    "es": "Y Abraham se inclinó delante del pueblo de la tierra."
+   },
+   "reason_ko": "וַיִּשְׁתַּחוּ אַבְרָהָם לִפְנֵי עַם הָאָרֶץ를 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.13",
+   "hebrew_sha256": "38859899f5e87919665f59bc23b6962e1e9cf0957fd81c80c9513762604d562d",
+   "translations": {
+    "ko": "그리고 그 땅 백성이 듣는 데서 에브론에게 말하였다. \"다만 당신이 좋으시다면, 부디 내 말을 들어 주십시오. 내가 그 밭 값을 드립니다. 나에게서 받으십시오. 그러면 내가 거기에 내 죽은 이를 장사하겠습니다.\"",
+    "en": "And he spoke to Ephron in the hearing of the people of the land, saying, \"But if you will, please hear me: I give the price of the field; take it from me, that I may bury my dead there.\"",
+    "es": "Y habló a Efrón a oídos del pueblo de la tierra, diciendo: «Antes bien, si te place, te ruego que me oigas: yo doy el precio del campo; tómalo de mí, y sepultaré allí a mi muerto»."
+   },
+   "reason_ko": "אַךְ אִם־אַתָּה לוּ שְׁמָעֵנִי(문법이 고르지 않은 정중 표현), נָתַתִּי כֶּסֶף הַשָּׂדֶה(선언 완료), קַח מִמֶּנִּי, וְאֶקְבְּרָה אֶת־מֵתִי שָׁמָּה를 옮겼다.",
+   "strongest_objection_ko": "אַךְ אִם־אַתָּה לוּ는 매끄럽지 않은 구문이다. ko \"당신이 좋으시다면\"과 en \"if you will\", es \"si te place\"는 같은 방향의 풀이이나 원문에 \"좋다/원하다\" 동사는 없다.",
+   "current_opinion_ko": "정중한 요청 관용으로 풀었다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"ἐπειδὴ πρὸς ἐμοῦ εἶ, ἄκουσόν μου\"는 다르게 풀었다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.14",
+   "hebrew_sha256": "b80bf0c2617a607dbedf3f89f4f996cc3b7e8e16332dbe2b6db3677da443ee27",
+   "translations": {
+    "ko": "에브론이 아브라함에게 대답하였다.",
+    "en": "Ephron answered Abraham, saying to him,",
+    "es": "Respondió Efrón a Abraham, diciéndole:"
+   },
+   "reason_ko": "וַיַּעַן עֶפְרוֹן אֶת־אַבְרָהָם לֵאמֹר לוֹ를 옮겼다(5절과 같은 꼴).",
+   "strongest_objection_ko": "ko에서 לֵאמֹר לוֹ가 드러나지 않는다.",
+   "current_opinion_ko": "한국어로는 \"대답하였다\"로 충분하다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.15",
+   "hebrew_sha256": "37a5aa309fddaee0d8cf47e87088ff61ccc711430f42e24de88031a8d99a5ff2",
+   "translations": {
+    "ko": "\"내 주여, 내 말을 들으십시오. 은 사백 세겔짜리 땅이 나와 당신 사이에 무슨 대수이겠습니까? 당신의 죽은 이를 장사하십시오.\"",
+    "en": "\"My lord, hear me: a piece of land worth four hundred shekels of silver, what is that between me and you? Bury your dead.\"",
+    "es": "«Señor mío, escúchame: una tierra de cuatrocientos siclos de plata, ¿qué es eso entre yo y tú? Sepulta, pues, a tu muerto»."
+   },
+   "reason_ko": "אֲדֹנִי שְׁמָעֵנִי, אֶרֶץ אַרְבַּע מֵאֹת שֶׁקֶל־כֶּסֶף, בֵּינִי וּבֵינְךָ מַה־הִוא, וְאֶת־מֵתְךָ קְבֹר를 옮겼다.",
+   "strongest_objection_ko": "이 말을 값의 제시(협상)로 볼지 거저 주겠다는 겸양으로 볼지는 해석이다. 16절에서 아브라함은 이 금액을 지불한다.",
+   "current_opinion_ko": "원문대로 두고 해석을 덧붙이지 않았다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"οὐχὶ κύριε, ἀκήκοα γάρ\"로 시작한다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.16",
+   "hebrew_sha256": "8977099912045abbe011086623bcf4aef52c6758865dfdd1d4238d3377ff59ab",
+   "translations": {
+    "ko": "아브라함이 에브론의 말을 듣고, 에브론이 헷 사람들이 듣는 데서 말한 은, 곧 상인에게 통용되는 은 사백 세겔을 에브론에게 달아 주었다.",
+    "en": "Abraham listened to Ephron, and Abraham weighed out for Ephron the silver that he had named in the hearing of the sons of Heth, four hundred shekels of silver, current with the merchant.",
+    "es": "Entonces Abraham escuchó a Efrón, y pesó Abraham a Efrón el dinero que dijo en presencia de los hijos de Het, cuatrocientos siclos de plata corriente para el mercader."
+   },
+   "reason_ko": "וַיִּשְׁמַע אַבְרָהָם אֶל־עֶפְרוֹן, וַיִּשְׁקֹל … אֶת־הַכֶּסֶף אֲשֶׁר דִּבֶּר בְּאָזְנֵי בְנֵי־חֵת, אַרְבַּע מֵאוֹת שֶׁקֶל כֶּסֶף עֹבֵר לַסֹּחֵר(상인에게 통하는)를 옮겼다.",
+   "strongest_objection_ko": "עֹבֵר לַסֹּחֵר의 정확한 뜻(무게 기준인지 품질인지)은 분명하지 않다.",
+   "current_opinion_ko": "\"상인에게 통용되는\"으로 세 언어를 맞추었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.17",
+   "hebrew_sha256": "55bd9e3d1d85ac85340f3780282fed8292fe86cf28dc844faf5da72f8a6dce21",
+   "translations": {
+    "ko": "그리하여 마므레 앞 막벨라에 있는 에브론의 밭, 곧 그 밭과 그 안에 있는 굴과, 밭 안에서 사방 경계 안에 있는 모든 나무가",
+    "en": "So the field of Ephron in Machpelah, which was facing Mamre, the field and the cave that was in it and all the trees that were in the field, throughout its whole area, was made over",
+    "es": "Y quedó el campo de Efrón que estaba en Macpela frente a Mamre, el campo y la cueva que estaba en él, y todos los árboles que había en el campo, en todos sus contornos alrededor,"
+   },
+   "reason_ko": "וַיָּקָם ׀ שְׂדֵה עֶפְרוֹן(확정되었다), אֲשֶׁר בַּמַּכְפֵּלָה אֲשֶׁר לִפְנֵי מַמְרֵא, הַשָּׂדֶה וְהַמְּעָרָה אֲשֶׁר־בּוֹ וְכָל־הָעֵץ אֲשֶׁר בַּשָּׂדֶה אֲשֶׁר בְּכָל־גְּבֻלוֹ סָבִיב를 옮겼다. 문장은 18절로 이어진다. ko는 동사 וַיָּקָם을 18절 끝으로 미뤘다.",
+   "strongest_objection_ko": "לִפְנֵי מַמְרֵא를 \"마므레 동쪽\"으로 옮길 수도 있다.",
+   "current_opinion_ko": "직역 \"앞\"으로 세 언어를 맞추었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.18",
+   "hebrew_sha256": "cbf7b327cf46575a06000fad923c7d10ea646e83433d0f10ee7e754c0a2eabbb",
+   "translations": {
+    "ko": "헷 사람들, 곧 자기 성문에 들어오는 모든 사람이 보는 앞에서 아브라함이 산 소유로 확정되었다.",
+    "en": "to Abraham as a purchased possession in the sight of the sons of Heth, before all who went in at the gate of his city.",
+    "es": "como propiedad adquirida de Abraham, en presencia de los hijos de Het, de todos los que entraban por la puerta de su ciudad."
+   },
+   "reason_ko": "לְאַבְרָהָם לְמִקְנָה(산 소유물), לְעֵינֵי בְנֵי־חֵת, בְּכֹל בָּאֵי שַׁעַר־עִירוֹ를 옮겼다. ko는 17절 וַיָּקָם을 여기서 \"확정되었다\"로 옮겼다.",
+   "strongest_objection_ko": "עִירוֹ(3인칭 남성 단수)의 \"그\"를 조상 이름 헷으로 읽을 수도 있다.",
+   "current_opinion_ko": "10절 문맥대로 에브론의 성으로 읽고, 10절과 같이 동격으로 맞추었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.19",
+   "hebrew_sha256": "ce0e43e02cb162d35c028629f7ac8a6908a4b49e121212cbf9b716def439e946",
+   "translations": {
+    "ko": "그 뒤에 아브라함은 자기 아내 사라를 가나안 땅 마므레(곧 헤브론) 앞에 있는 막벨라 밭의 굴에 장사하였다.",
+    "en": "After this, Abraham buried Sarah his wife in the cave of the field of Machpelah facing Mamre (that is, Hebron) in the land of Canaan.",
+    "es": "Después de esto sepultó Abraham a Sara su mujer en la cueva del campo de Macpela, frente a Mamre, que es Hebrón, en la tierra de Canaán."
+   },
+   "reason_ko": "וְאַחֲרֵי־כֵן קָבַר אַבְרָהָם אֶת־שָׂרָה אִשְׁתּוֹ אֶל־מְעָרַת שְׂדֵה הַמַּכְפֵּלָה עַל־פְּנֵי מַמְרֵא הִוא חֶבְרוֹן בְּאֶרֶץ כְּנָעַן을 옮겼다.",
+   "strongest_objection_ko": "הִוא חֶבְרוֹן이 마므레를 가리키는지 그 지역 전체를 가리키는지 분명하지 않다.",
+   "current_opinion_ko": "마므레와 동격으로 두었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.23.20",
+   "hebrew_sha256": "93730b0bfef2a3ea3d47cea361b54f502bec134d7ed63f64c08bcd67434546c1",
+   "translations": {
+    "ko": "이렇게 해서 그 밭과 그 안에 있는 굴이 헷 사람들에게서 아브라함에게로 넘어와 무덤 소유지로 확정되었다.",
+    "en": "The field and the cave that is in it were made over to Abraham as property for a burial place from the sons of Heth.",
+    "es": "Y quedaron el campo y la cueva que en él había para Abraham, como propiedad para sepultura, recibida de los hijos de Het."
+   },
+   "reason_ko": "וַיָּקָם הַשָּׂדֶה וְהַמְּעָרָה אֲשֶׁר־בּוֹ לְאַבְרָהָם לַאֲחֻזַּת־קָבֶר מֵאֵת בְּנֵי־חֵת를 옮겼다. 단수 동사 וַיָּקָם이 두 주어를 둔다.",
+   "strongest_objection_ko": "ko \"이렇게 해서\"는 원문에 없는 요약 접속이다.",
+   "current_opinion_ko": "17절 וַיָּקָם을 되받는 결말로 보아 최소 보충으로 두었다.",
+   "reconsider_if_ko": "직역 우선이면 뺀다.",
+   "footnote_candidates": []
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.23.2",
+    "question_ko": "칠십인역(Elpenor 판)은 \"ἐν τῷ κοιλώματι\"(골짜기에)를 더한다. 대본 차이인지 설명인지 판단하지 못했다."
+   },
+   {
+    "verses": "Gen.23.5-6, Gen.23.11, Gen.23.14-15",
+    "question_ko": "לוֹ(그에게)와 לוּ(부디)·לֹא(아니)의 혼동 가능성. 칠십인역은 11절을 \"παρ᾿ ἐμοὶ γενοῦ, κύριε\", 15절을 \"οὐχὶ κύριε\"로 시작한다. 히브리 사본 증거는 확인하지 못했다."
+   },
+   {
+    "verses": "Gen.23.6",
+    "question_ko": "נְשִׂיא אֱלֹהִים을 칠십인역은 \"βασιλεὺς παρὰ Θεοῦ\"로 옮긴다. 번역 문제이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T02:11:00.958161+00:00",
+    "excerpt": "Gen.23.5 וַיַּעֲנ֧וּ בְנֵי־חֵ֛ת אֶת־אַבְרָהָ֖ם לֵאמֹ֥ר לֽוֹ׃",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Genesis 23, part 1 (Elpenor / ellopos.net; edition not named on the page)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/23.asp?pg=1",
+    "accessed_utc": "2026-12-10T04:00:00Z",
+    "excerpt": "23:2 \"ἐν πόλει ᾿Αρβόκ, ἥ ἐστιν ἐν τῷ κοιλώματι (αὕτη ἐστὶ Χεβρών)\"; 23:6 \"ἄκουσον δὲ ἡμῶν. βασιλεὺς παρὰ Θεοῦ σὺ εἶ ἐν ἡμῖν\"; 23:9 \"τὸ σπήλαιον τὸ διπλοῦν\"",
+    "via": "web-fetch subagent in this session"
+   },
+   {
+    "name": "Septuagint Genesis 23, part 2 (Elpenor / ellopos.net)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/23.asp?pg=2",
+    "accessed_utc": "2026-12-10T04:00:00Z",
+    "excerpt": "23:11 \"παρ᾿ ἐμοὶ γενοῦ, κύριε, καὶ ἄκουσόν μου\"; 23:13 \"ἐπειδὴ πρὸς ἐμοῦ εἶ, ἄκουσόν μου\"; 23:15 \"οὐχὶ κύριε, ἀκήκοα γάρ, γῆ τετρακοσίων διδράχμων ἀργυρίου\"",
+    "via": "web-fetch subagent in this session"
+   }
+  ],
+  "assessment_ko": "의미를 크게 바꾸는 히브리 자음 이형은 확인하지 못했다. 5·6·11·14·15절의 לוֹ/לוּ/לֹא 문제는 칠십인역이 달리 읽은 흔적일 수 있으나 증거가 부족하여 각주 후보로만 둔다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. Elpenor 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진은 보지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "23:6 칠십인역 \"주여 없음\" 주장이 발췌로 입증 안 됨",
+    "23:2 각주 ko \"아르보\" vs Arbok",
+    "23:2 es \"vino\" 방향 불일치",
+    "23:13 נָתַתִּי 시제 불일치",
+    "23:16 ko לְעֶפְרֹן 누락",
+    "23:16 לַסֹּחֵר 단수/복수 불일치",
+    "23:17 es \"y\" 추가·סָבִיב 누락",
+    "23:17 en \"with\"",
+    "23:18 לְמִקְנָה \"산 소유\"가 본문에 없음",
+    "23:9 es \"justo precio\"",
+    "23:9 reason לִּי 철자, 23:18 반론·의견 불일치",
+    "baseline WLC 4.20, 23:12 es 구두점"
+   ],
+   "fixed": [
+    "23:6 주장 삭제, 발췌 범위 미확인으로 명시",
+    "23:2 ko \"아르복\"",
+    "23:2 es \"entró\"",
+    "23:13 ko \"드립니다\", es \"doy\"",
+    "23:16 ko \"에브론에게\"",
+    "23:16 세 언어 \"상인에게 통용되는\"",
+    "23:17 es 수정",
+    "23:17 en \"and\"",
+    "23:18 \"산 소유/purchased/adquirida\"",
+    "23:9 es \"precio completo\"",
+    "23:9 철자 수정, 23:18 에브론으로 판단 명시",
+    "23:12 es 마침표. baseline은 WORKER.md 지정 표기라 유지"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "23:2 ko 두 목적 부정사가 갈라짐",
+    "23:2 각주 지명 불일치",
+    "23:4·8·13 es \"muerta\" vs 6·11·15 \"muerto\"(분사는 남성)",
+    "23:6 칠십인역 근거(A와 같음)",
+    "23:6 각주 \"위대한/mighty\" 불일치",
+    "23:9 각주 ko 단정",
+    "23:11 각주 ko 어색·\"내 주여\" 누락",
+    "23:13 시제(A와 같음)",
+    "23:17 es \"y\"(A와 같음)",
+    "23:18 반론에 답하지 않음",
+    "23:19 ko 어순 모호",
+    "23:20 en \"by\" 행위자처럼"
+   ],
+   "fixed": [
+    "23:2 ko \"애곡하고 울려고\"",
+    "23:2 A와 같이",
+    "es를 모두 \"muerto\"로",
+    "23:6 A와 같이",
+    "23:6 각주 \"강력한\"",
+    "23:9 \"풀이되기도 한다\"",
+    "23:11 각주 수정",
+    "23:13 A와 같이",
+    "23:17 A와 같이",
+    "23:18 A와 같이",
+    "23:19 ko \"마므레(곧 헤브론) 앞\"",
+    "23:20 en \"from\""
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
