@@ -1,0 +1,422 @@
+{
+ "unit_id": "gen.25.19-34",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T12:06:27Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.25.19-34.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다(용어 일관성을 위해 이 작업자의 25:12-18 준비 자료 \"계보\" 역어만 확인했다). 본문 근거로는 공개 칠십인역 사이트(Elpenor, 25장 2·3쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 인용은 그 보고의 낱말 단위 인용이며 원 페이지와 대조하지 않았다. 이름 음역은 관례를 따랐다. 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.25.19",
+   "hebrew_sha256": "48c84fc0c5901e9b483bbc0ee22ea1ee7b77dfe70a1344c2ba111868dd046c73",
+   "translations": {
+    "ko": "이것은 아브라함의 아들 이삭의 계보이다. 아브라함이 이삭을 낳았다.",
+    "en": "These are the generations of Isaac, Abraham's son. Abraham fathered Isaac.",
+    "es": "Estas son las generaciones de Isaac hijo de Abraham. Abraham engendró a Isaac."
+   },
+   "reason_ko": "וְאֵלֶּה תּוֹלְדֹת יִצְחָק בֶּן־אַבְרָהָם / אַבְרָהָם הוֹלִיד(히필 완료) אֶת־יִצְחָק. 25:12와 같은 \"계보\"를 썼다.",
+   "strongest_objection_ko": "둘째 문장이 첫 문장과 같은 정보를 반복해 군더더기로 보일 수 있으나 원문의 반복이므로 줄이지 않았다.",
+   "current_opinion_ko": "두 절을 모두 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.20",
+   "hebrew_sha256": "d57accccb152c1baa4705853ee5ae11f5e22b8222ac4bf177206de524fb4e0f3",
+   "translations": {
+    "ko": "이삭은 마흔 살에 리브가를 아내로 맞았다. 리브가는 밧단아람 출신 아람 사람 브두엘의 딸이요, 아람 사람 라반의 누이였다.",
+    "en": "Isaac was forty years old when he took Rebekah, the daughter of Bethuel the Aramean of Paddan-aram, the sister of Laban the Aramean, to be his wife.",
+    "es": "Isaac tenía cuarenta años cuando tomó por mujer a Rebeca, hija de Betuel el arameo de Padán-aram, hermana de Labán el arameo."
+   },
+   "reason_ko": "וַיְהִי יִצְחָק בֶּן־אַרְבָּעִים שָׁנָה בְּקַחְתּוֹ אֶת־רִבְקָה ... לוֹ לְאִשָּׁה. 브두엘 수식어 הָאֲרַמִּי מִפַּדַּן אֲרָם, 리브가 동격 אֲחוֹת לָבָן הָאֲרַמִּי를 모두 옮겼다.",
+   "strongest_objection_ko": "מִפַּדַּן אֲרָם(밧단아람 출신/~에서)이 브두엘을 꾸미는지, 이삭이 리브가를 \"밧단아람에서\" 데려왔다는 뜻인지 열려 있다.",
+   "current_opinion_ko": "어순상 브두엘의 출신을 말하는 것으로 보아 \"출신\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "en/es는 한 문장, ko는 두 문장으로 나누었다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.21",
+   "hebrew_sha256": "3b8d72937d6119f8aecdda6ba254db370c13b9c11c891ef7b86391f2d40957af",
+   "translations": {
+    "ko": "이삭은 자기 아내가 아이를 낳지 못하므로 아내를 위하여 여호와께 간구하였다. 여호와께서 그의 간구를 들어주셔서 그의 아내 리브가가 임신하였다.",
+    "en": "Isaac pleaded with YHWH on behalf of his wife, because she was barren; and YHWH granted his plea, and Rebekah his wife conceived.",
+    "es": "Isaac suplicó a YHWH por su mujer, porque era estéril; y YHWH le concedió su súplica, y Rebeca su mujer concibió."
+   },
+   "reason_ko": "וַיֶּעְתַּר(간구했다) ... לַיהוָה לְנֹכַח אִשְׁתּוֹ(아내를 위하여/아내 앞에서) כִּי עֲקָרָה הִוא, וַיֵּעָתֶר לוֹ יְהוָה(니팔: 간구를 들어주셨다), וַתַּהַר רִבְקָה אִשְׁתּוֹ.",
+   "strongest_objection_ko": "לְנֹכַח는 본래 \"맞은편/앞\"이므로 \"아내를 마주하여(아내 곁에서)\"로 읽을 수도 있다. ko는 이유절 순서를 앞으로 옮겼다.",
+   "current_opinion_ko": "\"~을 위하여\"를 본문에, 문자적 의미를 각주 후보로 둔다. 칠십인역 보고도 περί(~에 관하여)이다(보조 에이전트 보고, 원 페이지 미대조).",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "ko는 כִּי 이유절을 앞에 두었다(뜻 같음)."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "직역하면 \"자기 아내 앞에서/맞은편에서\".",
+     "en": "Literally \"in front of his wife.\"",
+     "es": "Literalmente «delante de su mujer»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.22",
+   "hebrew_sha256": "b660738882a6171af443a90c44b70dec1312cc12b8715ebfb26c28bc3b28a4f9",
+   "translations": {
+    "ko": "그런데 아이들이 그의 안에서 서로 부딪쳤다. 그러자 그가 말하였다. \"이렇다면 내가 왜 이러한가?\" 그래서 그는 여호와께 물으러 갔다.",
+    "en": "The children struggled together within her, and she said, \"If it is so, why am I like this?\" So she went to inquire of YHWH.",
+    "es": "Los hijos luchaban dentro de ella, y ella dijo: «Si es así, ¿por qué estoy yo así?». Y fue a consultar a YHWH."
+   },
+   "reason_ko": "וַיִּתְרֹצֲצוּ(히트폴렐: 서로 짓누르다/부딪치다) הַבָּנִים בְּקִרְבָּהּ, וַתֹּאמֶר אִם־כֵּן לָמָּה זֶּה אָנֹכִי, וַתֵּלֶךְ לִדְרֹשׁ אֶת־יְהוָה.",
+   "strongest_objection_ko": "אִם־כֵּן לָמָּה זֶּה אָנֹכִי는 생략이 많은 말이라 \"그렇다면 내가 왜 살아야 하나\", \"그렇다면 이것이 나에게 무슨 일인가\" 등으로도 읽힌다. ko \"그\"는 리브가를 가리키나 여성임이 드러나지 않는다.",
+   "current_opinion_ko": "생략을 메우지 않고 문자에 가깝게 두고 다른 풀이를 각주 후보로 둔다. 칠십인역 보고는 \"이렇게 될 것이라면 왜 이것이 나에게\"로 풀어 쓴다(보조 에이전트 보고, 원 페이지 미대조).",
+   "reconsider_if_ko": "편집 원칙이 의미 보충을 허용하면 본문을 \"내가 왜 이런 일을 겪는가\"로 바꾼다.",
+   "hard_points_ko": [
+    "ko \"그\"를 \"리브가\"로 밝힐지 편집 판단 필요."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그렇다면 내가 왜 살아야 하는가?\" 또는 \"그렇다면 이것이 나에게 무슨 소용인가?\"",
+     "en": "Or \"If so, why do I live?\" or \"If so, what use is this to me?\"",
+     "es": "O «Si es así, ¿para qué vivo?» o «Si es así, ¿de qué me sirve esto?»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.23",
+   "hebrew_sha256": "d642f064961a73e133401a145d626c8e2697cda0c8d851fda6b1cb6c10b6d3ea",
+   "translations": {
+    "ko": "여호와께서 그에게 말씀하셨다. \"두 민족이 네 태 안에 있고, 두 백성이 네 몸에서 나와 갈라질 것이다. 한 백성이 다른 백성보다 강하고, 큰 자가 작은 자를 섬길 것이다.\"",
+    "en": "YHWH said to her, \"Two nations are in your womb, and two peoples from your body shall be divided; one people shall be stronger than the other people, and the older shall serve the younger.\"",
+    "es": "YHWH le dijo: «Dos naciones hay en tu vientre, y dos pueblos de tus entrañas se dividirán; un pueblo será más fuerte que el otro pueblo, y el mayor servirá al menor»."
+   },
+   "reason_ko": "운문 네 행: שְׁנֵי גוֹיִם בְּבִטְנֵךְ / וּשְׁנֵי לְאֻמִּים מִמֵּעַיִךְ יִפָּרֵדוּ(니팔 미완료) / וּלְאֹם מִלְאֹם יֶאֱמָץ / וְרַב יַעֲבֹד צָעִיר. ko \"큰 자/작은 자\"는 רַב/צָעִיר의 폭(나이·크기)을 함께 살리려 했고, en/es는 older/younger, mayor/menor로 했다.",
+   "strongest_objection_ko": "וְרַב יַעֲבֹד צָעִיר에는 목적 표지 אֶת가 없어 רַב를 목적어로 보고 \"큰 자를 작은 자가 섬길 것이다\"(목적어-동사-주어)로도 읽을 수 있다. 또 רַב는 \"나이 많은\"보다 \"큰/많은\"이 기본 뜻이다.",
+   "current_opinion_ko": "주어-동사-목적어 순서가 자연스러운 히브리 어순이고 칠십인역 보고도 ὁ μείζων δουλεύσει τῷ ἐλάσσονι(큰 자가 작은 자를 섬김)이므로 본문에 둔다(보조 에이전트 보고, 원 페이지 미대조). 반대 읽기는 각주 후보로 둔다.",
+   "reconsider_if_ko": "문법 연구가 목적어 전치 읽기를 더 지지하면 각주와 바꾼다.",
+   "hard_points_ko": [
+    "complex_markup: Ketiv גיים, Qere גוֹיִם(\"민족들\"). 패킷 raw_xml에 x-ketiv/x-qere로 표시되어 있다. 두 형태는 같은 낱말(1471)의 철자 차이이며 번역은 Qere 모음으로 읽었다. 뜻은 같으나 평탄화하지 않고 여기 명시한다.",
+    "en/es \"older/mayor\"와 ko \"큰 자\"의 결이 조금 다르다: ko가 원문 낱말에 더 가깝다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"큰 자를 작은 자가 섬길 것이다\"(어순만으로는 누가 누구를 섬기는지 완전히 정해지지 않는다).",
+     "en": "Or \"the younger shall serve the older\" (the word order alone does not fully settle who serves whom).",
+     "es": "O «al mayor servirá el menor» (el orden de las palabras por sí solo no decide del todo quién sirve a quién)."
+    },
+    {
+     "ko": "본문(Ketiv)의 철자는 גיים, 읽기(Qere)는 גוֹיִם이다. 뜻은 같다.",
+     "en": "The written text (Ketiv) spells גיים; the reading (Qere) is גוֹיִם. The meaning is the same.",
+     "es": "El texto escrito (Ketiv) tiene גיים; la lectura (Qere) es גוֹיִם. El sentido es el mismo."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.24",
+   "hebrew_sha256": "77085b5a9dd1c38845ab66f9df687f8b044c0ab2d4f9202d0006a84f7bcff425",
+   "translations": {
+    "ko": "해산할 날이 찼을 때 보니, 그의 태 안에 쌍둥이가 있었다.",
+    "en": "When her days to give birth were fulfilled, behold, there were twins in her womb.",
+    "es": "Cuando se cumplieron sus días para dar a luz, he aquí que había mellizos en su vientre."
+   },
+   "reason_ko": "וַיִּמְלְאוּ יָמֶיהָ לָלֶדֶת וְהִנֵּה תוֹמִם בְּבִטְנָהּ.",
+   "strongest_objection_ko": "ko는 יָמֶיהָ의 \"그의(그녀의)\"를 생략했다. 문맥상 분명하다.",
+   "current_opinion_ko": "ko에서 소유 표시를 생략해도 의미 손실이 없다고 본다.",
+   "reconsider_if_ko": "편집에서 \"그의 해산할 날\"을 원하면 넣는다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.25",
+   "hebrew_sha256": "11e870680e9060c4c0921fd1492c0ead2f321c8af21a27130e2bcd1c369f7fde",
+   "translations": {
+    "ko": "먼저 나온 아이는 붉었고 온몸이 털옷 같았다. 사람들은 그의 이름을 에서라고 불렀다.",
+    "en": "The first came out red, all of him like a hairy cloak, and they named him Esau.",
+    "es": "Salió el primero, rojizo, todo él como un manto de pelo, y le pusieron por nombre Esaú."
+   },
+   "reason_ko": "וַיֵּצֵא הָרִאשׁוֹן אַדְמוֹנִי כֻּלּוֹ כְּאַדֶּרֶת שֵׂעָר, וַיִּקְרְאוּ(복수) שְׁמוֹ עֵשָׂו.",
+   "strongest_objection_ko": "אַדְמוֹנִי는 \"붉은(불그스름한)\" 피부나 머리털을 말할 수 있다. 복수 \"그들이 불렀다\"는 부정 주어(사람들이)로 보았다. ko \"아이는\"과 \"사람들은\"은 보충어이다.",
+   "current_opinion_ko": "אַדְמוֹנִי(붉은)는 30절 אָדֹם·에돔과의 말놀이로 보이나 본문에 설명을 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "ko \"털옷\"은 אַדֶּרֶת שֵׂעָר(털 겉옷)을 줄인 말이다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.26",
+   "hebrew_sha256": "8f36cf79178ed12088c11a0332ffb95350ed9def01737d5f3e35fb6d65ebeece",
+   "translations": {
+    "ko": "그 뒤에 그의 아우가 나왔는데, 그의 손이 에서의 발꿈치를 잡고 있었다. 그의 이름을 야곱이라고 하였다. 리브가가 그들을 낳았을 때 이삭은 예순 살이었다.",
+    "en": "After that his brother came out, his hand grasping Esau's heel, and he was named Jacob. Isaac was sixty years old when she bore them.",
+    "es": "Después salió su hermano, con la mano asida al talón de Esaú, y se le llamó Jacob. Isaac tenía sesenta años cuando ella los dio a luz."
+   },
+   "reason_ko": "וְאַחֲרֵי־כֵן יָצָא אָחִיו וְיָדוֹ אֹחֶזֶת בַּעֲקֵב עֵשָׂו, וַיִּקְרָא(단수) שְׁמוֹ יַעֲקֹב, וְיִצְחָק בֶּן־שִׁשִּׁים שָׁנָה בְּלֶדֶת אֹתָם(부정사, 주어 없음).",
+   "strongest_objection_ko": "וַיִּקְרָא는 남성 단수(\"그가 불렀다\")라 이삭이 이름을 지었다고 읽을 수도 있다. en/es 수동, ko 무주어로 주어를 정하지 않았다. 또 ko \"리브가가\"는 부정사 בְּלֶדֶת의 주어를 보충한 것이다.",
+   "current_opinion_ko": "주어를 단정하지 않는 번역이 원문의 모호성을 보존한다. עָקֵב(발꿈치)와 יַעֲקֹב의 말놀이는 각주 후보로 둔다.",
+   "reconsider_if_ko": "편집에서 3인칭 단수를 살리려면 \"그는(이삭이) 이름을 야곱이라 하였다\"로 바꾼다.",
+   "hard_points_ko": [
+    "ko \"리브가가\" vs en/es \"she/ella\": 같은 보충의 정도 차이."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"야곱\"은 히브리어 \"발꿈치(아켑)\"와 소리가 비슷하다.",
+     "en": "\"Jacob\" sounds like the Hebrew for \"heel\" (ʿaqeb).",
+     "es": "«Jacob» suena como la palabra hebrea para «talón» (ʿaqeb)."
+    },
+    {
+     "ko": "직역하면 \"그가 그의 이름을 야곱이라 불렀다\".",
+     "en": "Literally \"he called his name Jacob.\"",
+     "es": "Literalmente «él llamó su nombre Jacob»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.27",
+   "hebrew_sha256": "c3a195500c982caa1bb62690586258c5ac5498a6fa0f507729fb09a142df5906",
+   "translations": {
+    "ko": "아이들이 자라서, 에서는 사냥에 능한 들사람이 되었고, 야곱은 장막에 머무는 온순한 사람이었다.",
+    "en": "The boys grew up, and Esau became a skillful hunter, a man of the field, while Jacob was a quiet man, dwelling in tents.",
+    "es": "Los muchachos crecieron, y Esaú fue diestro en la caza, hombre del campo; Jacob, en cambio, era hombre tranquilo, que habitaba en tiendas."
+   },
+   "reason_ko": "וַיִּגְדְּלוּ הַנְּעָרִים, וַיְהִי עֵשָׂו אִישׁ יֹדֵעַ צַיִד אִישׁ שָׂדֶה, וְיַעֲקֹב אִישׁ תָּם יֹשֵׁב אֹהָלִים.",
+   "strongest_objection_ko": "תָּם은 다른 곳에서 \"흠 없는/온전한\"을 뜻하는 경우가 많다. \"온순한/quiet\"은 에서와의 대조에서 나온 문맥적 풀이이다. 칠십인역 보고는 ἄπλαστος(꾸밈없는)이고 \"장막\" 대신 \"집에 사는\"을 쓴다(보조 에이전트 보고, 원 페이지 미대조).",
+   "current_opinion_ko": "대조 문맥에 따라 \"온순한/quiet/tranquilo\"를 본문에, \"흠 없는/온전한\"을 각주 후보로 둔다. 판단이 쉽지 않은 곳이다.",
+   "reconsider_if_ko": "편집 원칙이 תָּם의 통일 역어(\"온전한\")를 정하면 본문과 각주를 바꾼다.",
+   "hard_points_ko": [
+    "원문에서 야곱 쪽은 명사문이므로 ko \"사람이었다\", en/es \"was/era\"로 옮겼다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"흠 없는(온전한) 사람\".",
+     "en": "Or \"a blameless (whole) man.\"",
+     "es": "O «hombre íntegro»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.28",
+   "hebrew_sha256": "0ffe7115e4b932549dc8b1960a8be4264529f1ec55d46205e7b1ec94719c9b48",
+   "translations": {
+    "ko": "이삭은 사냥한 고기를 즐겨 먹었으므로 에서를 사랑하였고, 리브가는 야곱을 사랑하였다.",
+    "en": "Isaac loved Esau, because game was in his mouth, but Rebekah loved Jacob.",
+    "es": "Isaac amaba a Esaú, porque la caza estaba en su boca; pero Rebeca amaba a Jacob."
+   },
+   "reason_ko": "וַיֶּאֱהַב יִצְחָק אֶת־עֵשָׂו כִּי־צַיִד בְּפִיו, וְרִבְקָה אֹהֶבֶת(분사: 계속 사랑했다) אֶת־יַעֲקֹב.",
+   "strongest_objection_ko": "ko는 כִּי־צַיִד בְּפִיו(사냥한 것이 그의 입에)를 \"즐겨 먹었다\"로 풀었고 en/es는 직역했다. \"그의 입\"이 이삭인지 에서인지도 문법만으로는 열려 있다. 리브가의 분사(지속)는 세 언어 모두 과거 진행으로만 반영했다.",
+   "current_opinion_ko": "이삭이 먹었다는 읽기가 가장 자연스럽다. 칠십인역 보고도 \"그의 사냥감이 그에게 음식이었다\"로 풀어 쓴다(보조 에이전트 보고, 원 페이지 미대조). ko는 풀이, 직역은 각주 후보로 둔다.",
+   "reconsider_if_ko": "편집에서 세 언어를 같은 방식(직역 또는 풀이)으로 맞추라고 하면 따른다.",
+   "hard_points_ko": [
+    "ko/en/es 번역 방식 불일치(풀이 vs 직역)를 의도적으로 남겼다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "직역하면 \"사냥한 것이 그의 입에 있었으므로\"(ko 본문은 풀이, en/es 본문은 직역이라 각주도 반대 방향이다).",
+     "en": "That is, he liked to eat game (the en/es text is literal; the ko text paraphrases, so the footnotes run in opposite directions).",
+     "es": "Es decir, le gustaba comer de la caza (el texto en/es es literal; el ko es paráfrasis, por eso las notas van en sentido opuesto)."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.29",
+   "hebrew_sha256": "88e13d3bc61e55af31dca82b521b1e8c7c156e4efc354a23f8eb15add683f415",
+   "translations": {
+    "ko": "한번은 야곱이 죽을 끓이고 있을 때, 에서가 들에서 돌아왔는데 몹시 지쳐 있었다.",
+    "en": "Once Jacob was cooking stew, and Esau came in from the field, and he was exhausted.",
+    "es": "Una vez Jacob guisaba un potaje, y Esaú volvió del campo, y estaba agotado."
+   },
+   "reason_ko": "וַיָּזֶד יַעֲקֹב נָזִיד(같은 어근: 끓인 것을 끓였다), וַיָּבֹא עֵשָׂו מִן־הַשָּׂדֶה וְהוּא עָיֵף.",
+   "strongest_objection_ko": "\"한번은/Once\"은 원문에 없다. וַיָּזֶד는 단순 서사형이다. ko \"몹시\"도 보충이다.",
+   "current_opinion_ko": "새 장면 시작을 표시하려고 넣었다. 빼도 무방하다.",
+   "reconsider_if_ko": "편집에서 보충어를 빼라고 하면 \"야곱이 죽을 끓였다. 에서가 들에서 돌아왔는데 지쳐 있었다\"로 한다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.30",
+   "hebrew_sha256": "9fbfa19551938b44c826adcd21672e0d8f737fe0aa20f83899241bb415820f7d",
+   "translations": {
+    "ko": "에서가 야곱에게 말하였다. \"제발 그 붉은 것, 그 붉은 것을 내가 삼키게 해 다오. 내가 지쳤다.\" 그래서 그의 이름을 에돔이라고 하였다.",
+    "en": "And Esau said to Jacob, \"Let me gulp some of that red stuff, that red stuff, for I am exhausted!\" Therefore his name was called Edom.",
+    "es": "Y Esaú dijo a Jacob: «Déjame tragar de ese guiso rojo, de ese rojo, porque estoy agotado». Por eso se le llamó Edom."
+   },
+   "reason_ko": "הַלְעִיטֵנִי נָא(히필 명령+1인칭: 나를 삼키게 하라) מִן־הָאָדֹם הָאָדֹם הַזֶּה כִּי עָיֵף אָנֹכִי, עַל־כֵּן קָרָא(단수) שְׁמוֹ אֱדוֹם. אָדֹם 반복을 살렸다.",
+   "strongest_objection_ko": "ko는 מִן(~중에서 조금)을 생략했다. es \"guiso\"는 원문에 없는 보충이다. קָרָא는 남성 단수로 부정 주어이다.",
+   "current_opinion_ko": "말놀이(אָדֹם/אֱדוֹם)가 핵심이라 반복을 유지한다. 칠십인역 보고는 이름 짓기를 수동태로 옮긴다(보조 에이전트 보고, 원 페이지 미대조).",
+   "reconsider_if_ko": "편집에서 ko에 \"좀\"(מִן)을 넣으라 하면 넣는다.",
+   "hard_points_ko": [
+    "es \"guiso rojo\"는 보충. en/ko는 \"red stuff/붉은 것\"."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"에돔\"은 \"붉다\"는 뜻의 히브리어와 소리가 비슷하다.",
+     "en": "\"Edom\" sounds like the Hebrew for \"red.\"",
+     "es": "«Edom» suena como la palabra hebrea para «rojo»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.31",
+   "hebrew_sha256": "bbf939b131013afbe3cc142245a61d818d7ddf9415f6efc5a7f7836745348878",
+   "translations": {
+    "ko": "야곱이 말하였다. \"지금 당장 형의 장자권을 나에게 파시오.\"",
+    "en": "Jacob said, \"Sell me your birthright right now.\"",
+    "es": "Jacob dijo: «Véndeme ahora mismo tu primogenitura»."
+   },
+   "reason_ko": "מִכְרָה(강조 명령) כַיּוֹם אֶת־בְּכֹרָתְךָ לִי. כַיּוֹם은 \"오늘/지금 곧/먼저\"로 쓰인다.",
+   "strongest_objection_ko": "כַיּוֹם을 \"오늘\"이나 \"먼저\"로 옮길 수도 있다. ko \"형의\"는 בְּכֹרָתְךָ(너의)를 관계에 맞춘 풀이이다.",
+   "current_opinion_ko": "כַיּוֹם 하나를 두 번 옮기지 않도록 \"지금 당장/right now/ahora mismo\"로 한다(33절과 같게).",
+   "reconsider_if_ko": "편집에서 \"오늘\"을 원하면 바꾼다. 칠십인역 보고는 σήμερον(오늘)이다(보조 에이전트 보고, 원 페이지 미대조).",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.32",
+   "hebrew_sha256": "9b85307506989bcc55fbc2a1b1f6057d866f282dca7f58477d34294280f1b258",
+   "translations": {
+    "ko": "에서가 말하였다. \"보아라, 나는 죽게 되었다. 그러니 장자권이 나에게 무슨 소용이 있겠느냐?\"",
+    "en": "Esau said, \"Look, I am about to die; so what use is a birthright to me?\"",
+    "es": "Esaú dijo: «Mira, estoy a punto de morir; ¿de qué me sirve, pues, la primogenitura?»."
+   },
+   "reason_ko": "הִנֵּה אָנֹכִי הוֹלֵךְ לָמוּת(죽으러 가고 있다), וְלָמָּה־זֶּה לִי בְּכֹרָה.",
+   "strongest_objection_ko": "הוֹלֵךְ לָמוּת은 과장(배고파 죽겠다)으로도, 사냥꾼의 일상적 죽음 위험으로도 읽힌다. זֶּה는 의문 강조사라 \"이 장자권\"으로 옮기지 않았다.",
+   "current_opinion_ko": "문자에 가까운 \"죽게 되었다\"로 두어 두 읽기를 모두 열어 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.33",
+   "hebrew_sha256": "72d6df82ed5fdec8912b4589e36ad64c7e6a7757743473b90e76ef5b995bd7d3",
+   "translations": {
+    "ko": "야곱이 말하였다. \"지금 당장 나에게 맹세하시오.\" 에서가 그에게 맹세하고 자기 장자권을 야곱에게 팔았다.",
+    "en": "Jacob said, \"Swear to me right now.\" So he swore to him and sold his birthright to Jacob.",
+    "es": "Jacob dijo: «Júrame ahora mismo». Y él se lo juró, y vendió su primogenitura a Jacob."
+   },
+   "reason_ko": "הִשָּׁבְעָה לִּי כַּיּוֹם, וַיִּשָּׁבַע לוֹ וַיִּמְכֹּר אֶת־בְּכֹרָתוֹ לְיַעֲקֹב.",
+   "strongest_objection_ko": "ko는 둘째 문장 주어를 \"에서가\"로 밝혔고 en/es는 대명사로 두었다.",
+   "current_opinion_ko": "31절과 같이 כַּיּוֹם을 \"지금 당장\"으로 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.34",
+   "hebrew_sha256": "27e5a8fbb35dfb0c86b7d3c29bc7d2d8c53aca4251efcdc295a024b54273c012",
+   "translations": {
+    "ko": "야곱이 에서에게 빵과 렌즈콩죽을 주니, 에서는 먹고 마시고 일어나 갔다. 에서는 장자권을 업신여겼다.",
+    "en": "Then Jacob gave Esau bread and lentil stew, and he ate and drank, and rose and went his way. So Esau despised the birthright.",
+    "es": "Entonces Jacob dio a Esaú pan y guiso de lentejas; y él comió y bebió, se levantó y se fue. Y Esaú menospreció la primogenitura."
+   },
+   "reason_ko": "וְיַעֲקֹב נָתַן לְעֵשָׂו לֶחֶם וּנְזִיד עֲדָשִׁים, וַיֹּאכַל וַיֵּשְׁתְּ וַיָּקָם וַיֵּלַךְ, וַיִּבֶז עֵשָׂו אֶת־הַבְּכֹרָה. 다섯 동사를 모두 옮겼다.",
+   "strongest_objection_ko": "עֲדָשִׁים은 \"렌즈콩\"이다. 한국 독자에게는 관용적 \"팥죽\"이 익숙하지만 부정확하다.",
+   "current_opinion_ko": "정확성을 위해 \"렌즈콩죽\"으로 한다. 마지막 וַיִּבֶז는 단순 연속형이라 ko는 연결어 없이, en \"So\", es \"Y\"로 두었다(en \"So\"는 약한 서사 연결어).",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.25.23",
+    "question_ko": "Ketiv גיים / Qere גוֹיִם: 철자 차이로 뜻은 같다. 마지막 행의 주어·목적어 해석은 이형이 아니라 문법 문제이다."
+   },
+   {
+    "verses": "Gen.25.26",
+    "question_ko": "WLC וַיִּקְרָא(그가 불렀다, 단수). 25절은 복수 וַיִּקְרְאוּ. 다른 증거(사마리아 오경 등)에서 수(數)가 다른지 확인하지 못했다. 칠십인역 보고는 3인칭 단수 ἐκάλεσε."
+   },
+   {
+    "verses": "Gen.25.27",
+    "question_ko": "칠십인역 보고는 יֹשֵׁב אֹהָלִים을 οἰκῶν οἰκίαν(집에 사는), תָּם을 ἄπλαστος로 옮긴다. 대본 차이라기보다 번역 선택으로 보인다."
+   },
+   {
+    "verses": "Gen.25.30",
+    "question_ko": "WLC קָרָא(능동 단수)에 대해 칠십인역 보고는 ἐκλήθη(수동). 부정 주어를 수동으로 옮긴 것으로 보인다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T12:03:56.213129+00:00",
+    "excerpt": "Gen.25.23 <w type=\"x-ketiv\">גיים</w> … <rdg type=\"x-qere\"><w>גוֹיִם֙</w></rdg>",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Genesis 25, parts 2-3 (Elpenor / ellopos.net; edition not named on the page)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/25.asp?pg=2 ; https://www.ellopos.net/elpenor/physis/septuagint-genesis/25.asp?pg=3",
+    "accessed_utc": "2026-12-10T12:06:27Z (approximate: run time)",
+    "excerpt": "25:21 περὶ Ρεβέκκας; 25:22 εἰ οὕτω μοι μέλλει γίνεσθαι, ἵνα τί μοι τοῦτο; 25:23 ὁ μείζων δουλεύσει τῷ ἐλάσσονι; 25:26 ἐκάλεσε τὸ ὄνομα αὐτοῦ Ἰακώβ; 25:27 ἄνθρωπος ἄπλαστος … οἰκῶν οἰκίαν; 25:28 ἡ θήρα αὐτοῦ βρῶσις αὐτῷ; 25:30 ἐκλήθη τὸ ὄνομα αὐτοῦ Ἐδώμ; 25:31/33 σήμερον (보조 에이전트 보고, 원 페이지 미대조)",
+    "via": "web-fetch subagent in this session",
+    "note_ko": "패킷 밖 간접 보고: 보조 에이전트가 페이지를 읽고 전한 낱말 단위 인용이며 원 페이지와 대조하지 않았다. 본문 선택의 근거가 아니라 참고로만 쓴다."
+   }
+  ],
+  "assessment_ko": "의미를 바꾸는 히브리 자음 이형은 확인하지 못했다. 23절 Ketiv/Qere는 철자 차이이다. 23절 마지막 행, 22절 생략문, 27절 תָּם, 26절 이름 짓는 주어는 해석 문제로 각주 후보에 둔다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. Elpenor 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않으며, 인용은 보조 에이전트 보고로서 원 페이지와 대조하지 않았다. 레닌그라드 사본 사진은 보지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:23 ko 반대 읽기·objection이 본문과 같은 뜻으로 잘못 적힘, en 각주 모호",
+    "25:28 각주 ko/en/es 내용 불일치",
+    "25:26 칠십인역 주장이 발췌에 없음",
+    "baseline \"WLC 4.20\" 패킷에 없음",
+    "25:34 \"이렇게/Thus/Así\" 모두 보충",
+    "25:22 es \"para qué\", 각주 en/ko 불일치",
+    "method_ko \"도시에\" 표현",
+    "self_review 비어 있음"
+   ],
+   "fixed": [
+    "25:23 \"큰 자를 작은 자가 섬길 것이다\", en 각주 \"the younger shall serve the older\"",
+    "25:28 각주에 언어별 방향 차이 명시",
+    "25:26 발췌에 ἐκάλεσε 추가",
+    "baseline은 WORKER.md 6단계 지정 표기라 유지",
+    "25:34 ko 연결어 삭제, en \"So\", es \"Y\"",
+    "25:22 es \"por qué\", en 각주 \"what use is this to me\"",
+    "\"준비 자료(dossier)\"로",
+    "이 기록으로 채움"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:23 반대 읽기 거꾸로(A와 같음)",
+    "25:32 en \"this birthright\"가 노트와 어긋남",
+    "25:27 ko \"되었다\"가 야곱 명사문에도 걸림",
+    "25:20 ko \"사는\" 보충",
+    "25:26 ko \"그래서\" 보충",
+    "25:34 결과 연결어(A와 같음)",
+    "25:22 ko \"태 속에서\"가 בְּקִרְבָּהּ보다 좁음",
+    "칠십인역 간접 보고를 증거로 과하게 씀",
+    "baseline·self_review·method 표현(A와 같음)"
+   ],
+   "fixed": [
+    "A와 같이",
+    "en \"what use is a birthright to me\"",
+    "ko \"사람이었다\", hard point 수정",
+    "ko \"출신\"",
+    "\"그래서\" 삭제",
+    "A와 같이",
+    "ko \"그의 안에서\"",
+    "witnesses_opened 항목에 간접 보고·참고용임을 note_ko로 명시(기존 형식 유지)",
+    "A와 같이"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
