@@ -1,6 +1,6 @@
 # Genesis 12
 
-Hansam Yang · Original Bible · v0.4.55
+Hansam Yang · Original Bible · v0.4.56
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -46,6 +46,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): מולדת를 혈연 집단('친족')이 아니라 '태어난 곳·고향'으로 읽어 앞 항 '땅'을 구체화하는 표현으로 해석할 여지가 남아 있으며, 현대 히브리어·괴팅겐 비평장치와 독립 사본 원영상 전면 대조가 이루어지지 않아 본문과 어휘 선택 모두 잠정적이라는 점이다.
 
+Previous v0.4.55
+
+The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
+
 ## 2 · HYB.GEN.012.002
 
 Hebrew display (MT/WLC): וְאֶֽעֶשְׂךָ֙ לְג֣וֹי גָּד֔וֹל וַאֲבָ֣רֶכְךָ֔ וַאֲגַדְּלָ֖ה שְׁמֶ֑ךָ וֶהְיֵ֖ה בְּרָכָֽה׃
@@ -79,6 +83,10 @@ Final opinion (Korean original): 찬성 이유: 1인칭 약속 동사 셋과 마
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 고정 모음의 명령형과 약속 결과 읽기를 구별했다. 명령형을 본문에, Swete의 미래 수혜 표현을 각주에 둔다. 둘의 의미가 완전히 같다고 하지 않는다.
 
 Counterargument (Korean): Swete 19쪽이 미래 수혜 표현(ἔσῃ εὐλογητός)을 제시하고, 히브리어 통사론에서도 앞선 1인칭 약속에 이어지는 명령형 והיה를 결과('그리하여 너는 복을 받은 이/복이 될 것이다')로 읽는 해석이 유력하다는 점이다.
+
+Previous v0.4.55
+
+“I will make you a great nation, bless you, and make your name great. Be a blessing.”
 
 ## 3 · HYB.GEN.012.003
 
@@ -114,6 +122,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 직접 확인한 Swete 19쪽(τοὺς καταρωμένους)과 사마리아오경 학술 전사(ומקלליך)가 함께 복수를 지지하여 고정 히브리어 단수(ומקללך)와 대립한다는 점과, 니팔 נברכו를 재귀·중간태('너를 들어 스스로 복을 빌 것이다')로 해석하는 견해가 유력하다는 점이다.
 
+Previous v0.4.55
+
+“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
+
 ## 4 · HYB.GEN.012.004
 
 Hebrew display (MT/WLC): וַיֵּ֣לֶךְ אַבְרָ֗ם כַּאֲשֶׁ֨ר דִּבֶּ֤ר אֵלָיו֙ יְהוָ֔ה וַיֵּ֥לֶךְ אִתּ֖וֹ ל֑וֹט וְאַבְרָ֗ם בֶּן־חָמֵ֤שׁ שָׁנִים֙ וְשִׁבְעִ֣ים שָׁנָ֔ה בְּצֵאת֖וֹ מֵחָרָֽן׃
@@ -145,6 +157,10 @@ Abram went as the LORD had told him, and Lot went with him. Abram was seventy-fi
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 두 사람의 이동과 출발 나이75를 모두 보존했다. 데라의 수명과 조화하려는 계산을 본문에 추가하지 않는다. 뜻을 바꿀 특정 이문을 확인하지 못한 것과 전면 대조 완료를 구별한다.
 
 Counterargument (Korean): 고정 WLC 전자전사만으로 본절의 모든 고대 사본·역본 증인 일치를 확정할 수 없으며, 현대 히브리어·괴팅겐 비평장치와 독립 사본 원영상 대조가 미완료라는 점이다.
+
+Previous v0.4.55
+
+Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
 
 ## 5 · HYB.GEN.012.005
 
@@ -180,6 +196,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): הנפש אשר עשו의 문자적 표현('만든 생명들')과 해석적 범위(종속 가솔·개종자·노예 등)가 본절 어휘만으로 완전히 좁혀지지 않으며, 현대 비평장치와 독립 그리스어·히브리어 사본 원영상 미열람으로 인해 Elpenor 표시문의 도착절 부재 배경을 전승 전체에서 최종 확인하지 못했다는 점이다.
 
+Previous v0.4.55
+
+Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
+
 ## 6 · HYB.GEN.012.006
 
 Hebrew display (MT/WLC): וַיַּעֲבֹ֤ר אַבְרָם֙ בָּאָ֔רֶץ עַ֚ד מְק֣וֹם שְׁכֶ֔ם עַ֖ד אֵל֣וֹן מוֹרֶ֑ה וְהַֽכְּנַעֲנִ֖י אָ֥ז בָּאָֽרֶץ׃
@@ -214,6 +234,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): Swete 1901 1권 19쪽이 δρῦν τὴν ὑψηλήν('높은 참나무')을 제시하고 사마리아오경 학술 전사가 מורא로 적는 만큼, 본문에서 אֵלוֹן을 중립적 '큰 나무'로, מוֹרֶה를 음차 고유명사 '모레'로 고정한 선택은 구체적 수종('상수리나무/테레빈나무') 및 신탁·교훈적 어의 해석 가능성을 약화시킬 수 있다. 현대 히브리어·괴팅겐 비평장치와 사본 원영상 대조가 미완료이므로 이 선택은 잠정적이다.
 
+Previous v0.4.55
+
+Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
+
 ## 7 · HYB.GEN.012.007
 
 Hebrew display (MT/WLC): וַיֵּרָ֤א יְהוָה֙ אֶל־אַבְרָ֔ם וַיֹּ֕אמֶר לְזַ֨רְעֲךָ֔ אֶתֵּ֖ן אֶת־הָאָ֣רֶץ הַזֹּ֑את וַיִּ֤בֶן שָׁם֙ מִזְבֵּ֔חַ לַיהוָ֖ה הַנִּרְאֶ֥ה אֵלָֽיו׃
@@ -245,6 +269,10 @@ The LORD appeared to Abram and said, “I will give this land to your offspring.
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 나타남·땅 약속·자손·제단·나타나신 분의 관계를 보존했다. 자손을 한 개인이나 현대 국경으로 한정하지 않는다. 주어 아브람 명시는 지시관계의 자연스러운 번역이다.
 
 Counterargument (Korean): 고정 히브리어 וַיִּבֶן은 이름 없이 3인칭 남성 단수 주어만 가지므로 '아브람은 / Abram'으로 주어를 명시한 번역은 원문 표면 구조를 넘어선 해석적 보충이라는 반론이 가능하며, זֶרַע 역시 '씨(seed)' 직역을 요구할 수 있다. 또한 고정 WLC는 최초 원문 확정이 아니며 현대 비평장치와 12:7 관련 사본 원영상은 직접 대조하지 못했다.
+
+Previous v0.4.55
+
+The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
 
 ## 8 · HYB.GEN.012.008
 
@@ -280,6 +308,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): אהלה의 철자·케티브·케레와 관련해 고정 XML의 q 주석 방향 및 실제 BHS·현대 히브리어·괴팅겐 비평장치를 직접 검증하지 못했고, 사마리아 전사 역시 사본 원영상 직접 판독이 아니므로 문법·전승 판단은 잠정적이다. 아울러 בְּשֵׁם יְהוָה를 단순 '이름을 불렀다'가 아니라 '여호와의 이름으로 예배했다/선포했다'로 번역해야 한다는 이견도 있다.
 
+Previous v0.4.55
+
+From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
+
 ## 9 · HYB.GEN.012.009
 
 Hebrew display (MT/WLC): וַיִּסַּ֣ע אַבְרָ֔ם הָל֥וֹךְ וְנָס֖וֹעַ הַנֶּֽגְבָּה׃
@@ -314,6 +346,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): הַנֶּגְבָּה를 고유 지명 '네게브'가 아닌 순수 방위 '남쪽'으로 옮겨야 한다는 반론과, 직접 열람한 Swete 1901 1권 19쪽의 ἐν τῇ ἐρήμῳ('광야에서')가 별도의 히브리어 Vorlage 차이를 반영할 가능성이 경합하지만, 현대 비평장치를 열람하지 못해 양쪽을 최종 판별할 수 없다.
 
+Previous v0.4.55
+
+Abram continued his journey toward the Negeb.
+
 ## 10 · HYB.GEN.012.010
 
 Hebrew display (MT/WLC): וַיְהִ֥י רָעָ֖ב בָּאָ֑רֶץ וַיֵּ֨רֶד אַבְרָ֤ם מִצְרַ֨יְמָה֙ לָג֣וּר שָׁ֔ם כִּֽי־כָבֵ֥ד הָרָעָ֖ב בָּאָֽרֶץ׃
@@ -345,6 +381,10 @@ There was a famine in the land. Abram went down to Egypt to stay there for a tim
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 심한 기근이 체류 목적 이집트행의 원인임을 보존했다. 얼마 동안은 잠정 거류 뜻이며 확정 기간이나 체류 후 결과를 만들어 넣지 않는다.
 
 Counterargument (Korean): 고정 히브리어 끝부분 כִּי־כָבֵד הָרָעָב בָּאָרֶץ의 בָּאָרֶץ('그 땅에')가 영어 채택 본문에는 포함되어 있으나 한국어와 스페인어 채택 본문에는 누락되어 3개 언어 간 일관성과 원문 반복 구조 보존이 깨져 있다. 또한 고정 WLC는 최초 원문 확정이 아니며, Swete 1901·사마리아 전사의 12:10 세부 및 현대 비평장치·사본 원영상은 직접 대조하지 못했다.
+
+Previous v0.4.55
+
+There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
 
 ## 11 · HYB.GEN.012.011
 
@@ -378,6 +418,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 원문 요소(הִנֵּה־נָא, מַרְאֶה, הִקְרִיב לָבוֹא)의 누락 외에도, יָדַעְתִּי를 현재 상태(‘알고 있소’)가 아니라 새로운 깨달음(‘이제야 알았소’)으로 읽는 문법적 대안이 존재하며, 현대 비평장치와 독립 사본 원영상을 열람하지 못해 본문 전승의 변이 가능성을 확정할 수 없다.
 
+Previous v0.4.55
+
+When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
+
 ## 12 · HYB.GEN.012.012
 
 Hebrew display (MT/WLC): וְהָיָ֗ה כִּֽי־יִרְא֤וּ אֹתָךְ֙ הַמִּצְרִ֔ים וְאָמְר֖וּ אִשְׁתּ֣וֹ זֹ֑את וְהָרְג֥וּ אֹתִ֖י וְאֹתָ֥ךְ יְחַיּֽוּ׃
@@ -409,6 +453,10 @@ Final opinion (Korean original): 찬성 이유: 채택 본문은 히브리어 �
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 죽임과 살림의 목적어 대조를 보존한다. 이집트인의 행위를 객관 확정한 것이 아니라 아브람의 예상이라는 화자를 분명히 유지한다.
 
 Counterargument (Korean): יְחַיּוּ(피엘)와 אִשְׁתּוֹ זֹאת의 번역에서 ‘그의 아내’ 대신 ‘저 사람의 아내’로 옮긴 한국어 표현이나 영어의 교차 어순(‘나를 … 당신은’) 약화가 논점이 될 수 있으며, 현대 비평장치와 독립 사본 원영상 미열람으로 인해 사본 간 미세 변이 여부는 확인되지 않았다.
+
+Previous v0.4.55
+
+“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
 
 ## 13 · HYB.GEN.012.013
 
@@ -442,6 +490,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): יִיטַב־לִי를 ‘내가 잘되다’ 대신 ‘좋은 대우를 받다’로 좁혀 옮겨 행위자의 대우를 덧붙인 해석과, 한국어 끝부분의 ‘해 주시오’ 보충, 그리고 현대 비평장치 및 고대 사본 원영상 미열람이 가장 강한 반론이다.
 
+Previous v0.4.55
+
+“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
+
 ## 14 · HYB.GEN.012.014
 
 Hebrew display (MT/WLC): וַיְהִ֕י כְּב֥וֹא אַבְרָ֖ם מִצְרָ֑יְמָה וַיִּרְא֤וּ הַמִּצְרִים֙ אֶת־הָ֣אִשָּׁ֔ה כִּֽי־יָפָ֥ה הִ֖וא מְאֹֽד׃
@@ -473,6 +525,10 @@ When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 입국 후 외모를 보는 진술과 매우라는 강도를 보존했다. 사래의 연령이나 도덕적 평가는 더하지 않는다.
 
 Counterargument (Korean): 선제 구문의 어순을 그대로 나누어 직역하지 않고 합친 점, 스페인어의 지시사(‘aquella’) 사용, 그리고 현대 비평장치와 독립 사본 원영상을 직접 대조하지 못했다는 점이 가장 강한 반론이다.
+
+Previous v0.4.55
+
+When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
 
 ## 15 · HYB.GEN.012.015
 
@@ -508,6 +564,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): ‘데려가졌다’는 한국어 수동 표현이 어색하고 19절과 연결해 왕실 후궁 편입의 함의를 더 분명히 드러내야 한다는 해석이 가능하며, 현대 히브리어·괴팅겐 비평장치와 독립 사본 원영상(사마리아 원사본 사진 포함)을 직접 대조하지 못한 점이 잠정성의 근거가 된다.
 
+Previous v0.4.55
+
+Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
+
 ## 16 · HYB.GEN.012.016
 
 Hebrew display (MT/WLC): וּלְאַבְרָ֥ם הֵיטִ֖יב בַּעֲבוּרָ֑הּ וַֽיְהִי־ל֤וֹ צֹאן־וּבָקָר֙ וַחֲמֹרִ֔ים וַעֲבָדִים֙ וּשְׁפָחֹ֔ת וַאֲתֹנֹ֖ת וּגְמַלִּֽים׃
@@ -541,6 +601,10 @@ Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 문맥상 파라오 주어를 명시했다. 일곱 항목과 순서를 유지하고 영어·스페인어는 노예 신분을 드러낸다. 양 떼 표현이 원어의 염소를 포함하는 작은 가축 범주를 좁힐 수 있다는 반론은 남는다. 그리스어 노새와 사마리아 추가·순서 차이를 각주에 보존한다.
 
 Counterargument (Korean): 고정 히브리어는 암나귀(אֲתֹנֹת)를 포함한 일곱 항목 순서를 제시하나, 직접 열람한 Swete 1901 p.20 주본문은 대응 자리에 ἡμίονοι('노새들')를 두고 하단 한정장치에도 변이 약호(παῖδες 관련 상첨가 등)가 있으며, 직접 읽은 CACCHT 사마리아 학술 전사는 מקנה כבד מאד('매우 많은 가축')를 추가하고 종과 나귀의 배열을 달리한다. 또한 고정 WLC와 모델들(Gemini·Claude)의 일치는 최초 원문 확정의 근거가 될 수 없고, 사마리아 전사 역시 Chester Beatty 751의 원영상 판독이 아니며 Elpenor 판의 보고를 그리스어 전체 전승으로 일반화할 수도 없다.
+
+Previous v0.4.55
+
+Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
 
 ## 17 · HYB.GEN.012.017
 
@@ -576,6 +640,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 직접 열람한 Swete 1901 p.20 주본문은 주어를 여호와가 아닌 ὁ θεός('하나님')로 제시하고 재앙에도 형용사를 하나 더 덧붙여 '크고 심한'으로 전한다. 고정 히브리어와 사마리아 학술 전사의 신명 일치가 후대 전승에서 일어난 것인지, 반대로 그리스어가 신명을 대체·확대 번역한 것인지 결정할 현대 히브리어·괴팅겐 비평장치와 사본 원영상을 직접 검토하지 못했으므로 고정 히브리어 선택은 잠정적일 수밖에 없다.
 
+Previous v0.4.55
+
+The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
+
 ## 18 · HYB.GEN.012.018
 
 Hebrew display (MT/WLC): וַיִּקְרָ֤א פַרְעֹה֙ לְאַבְרָ֔ם וַיֹּ֕אמֶר מַה־זֹּ֖את עָשִׂ֣יתָ לִּ֑י לָ֚מָּה לֹא־הִגַּ֣דְתָּ לִּ֔י כִּ֥י אִשְׁתְּךָ֖ הִֽוא׃
@@ -607,6 +675,10 @@ Pharaoh summoned Abram and said, “What is this you have done to me? Why did yo
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: 파라오의 소환과 비난 질문 두 개를 보존한다. 그가 사래의 신분을 알게 된 경로를 새로 쓰지 않는다.
 
 Counterargument (Korean): 고정 WLC 전사는 최초 원문 확정이 아니며 모델들 간의 합의 역시 증인 근거가 될 수 없다. 직접 열람한 자료가 Swete 1901(pp.19–20) 인쇄판 스캔과 CACCHT 사마리아 학술 전사(Chester Beatty 751 기반)로 한정되어 있고 현대 히브리어·괴팅겐 비평장치 및 독립 사본 원영상을 전수 대조하지 않았으므로, 확인되지 않은 미세 변이가 존재할 가능성을 완전히 배제할 수는 없다. 또한 한국어 '어찌하여 내게 이런 일을 했느냐'는 히브리어 직역('네가 내게 한 이것이 무엇이냐')보다 의역에 가깝다.
+
+Previous v0.4.55
+
+Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
 
 ## 19 · HYB.GEN.012.019
 
@@ -642,6 +714,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 문법적으로 וָאֶקַּח אֹתָהּ לִי לְאִשָּׁה를 결과 종속절 대신 독립된 과거 서술('그리하여 내가 그녀를 내 아내로 삼았다')이나 미완 시도('삼으려 했다')로 읽을 수 있다는 해석상 반론이 존재한다. 아울러 한국어 번역에서 원문의 וְעַתָּה('그리고 이제')와 לִי('내게')가 명시적 어휘 대신 담화 표지('자,')와 문맥으로 흡수된 점, 그리고 현대 히브리어·괴팅겐 비평장치 및 원사본 영상이 미열람 상태라는 점이 한계로 남는다.
 
+Previous v0.4.55
+
+“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
+
 ## 20 · HYB.GEN.012.020
 
 Hebrew display (MT/WLC): וַיְצַ֥ו עָלָ֛יו פַּרְעֹ֖ה אֲנָשִׁ֑ים וַֽיְשַׁלְּח֥וּ אֹת֛וֹ וְאֶת־אִשְׁתּ֖וֹ וְאֶת־כָּל־אֲשֶׁר־לֽוֹ׃
@@ -676,13 +752,17 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 직접 열람한 Swete 1901 p.20 주본문('καὶ Λὼτ μετ᾽ αὐτοῦ', '그리고 롯도 그와 함께')과 직접 읽은 CACCHT 사마리아 오경 학술 전사('ולוט עמו')가 동일하게 롯의 동행을 덧붙인다. 서로 다른 계통으로 취급되는 두 전통이 일치한다는 점은 고정 히브리어의 단일 누락 가능성을 제기하는 강력한 반론이며, Swete의 συμπροπέμψαι('함께 호송했다') 역시 단순 추방과 어조가 다르다.
 
+Previous v0.4.55
+
+Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 12:1–20 (en), research pilot v0.4.55. https://yangs777.github.io/hansam-bible/en/genesis-12/
+Hansam Yang. Original Bible: Genesis 12:1–20 (en), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/en/genesis-12/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
