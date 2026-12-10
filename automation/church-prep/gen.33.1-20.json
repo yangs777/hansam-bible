@@ -1,0 +1,443 @@
+{
+ "unit_id": "gen.33.1-20",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T20:27:32Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.33.1-20.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. en/es는 기존 역본 문투를 피해 독자적 문장으로 쓰려 했다. 역어 일관성을 위해 이 작업자의 30-32장 준비 자료 역어(여종, 진영, 예물, 내 주/주의 종, 얼굴)에 맞추었으므로 그 자료로부터 독립적이지는 않다. 4절 complex_markup(특별한 점들, 케티브/케레 주)은 hard_points와 각주 후보에 명시했다. 칠십인역은 공개 페이지 하나(ebible.org 그리스어 본문 33장)를 열었다. 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.33.1",
+   "hebrew_sha256": "b9c426eba12e1ab638804c7c56a4459b1bd04ad3ba716e17abab3ded9c19d9ee",
+   "translations": {
+    "ko": "야곱이 눈을 들어 보니, 에서가 사백 명을 거느리고 오고 있었다. 그래서 야곱은 아이들을 레아와 라헬과 두 여종에게 나누어 맡겼다.",
+    "en": "Jacob raised his eyes and looked: there was Esau approaching, with four hundred men. So he divided the children among Leah, Rachel and the two slave women.",
+    "es": "Jacob alzó la vista y vio que Esaú venía, y con él cuatrocientos hombres. Entonces repartió a los niños entre Lea, Raquel y las dos esclavas."
+   },
+   "reason_ko": "וַיִּשָּׂא יַעֲקֹב עֵינָיו וַיַּרְא וְהִנֵּה עֵשָׂו בָּא וְעִמּוֹ אַרְבַּע מֵאוֹת אִישׁ וַיַּחַץ אֶת־הַיְלָדִים עַל־לֵאָה וְעַל־רָחֵל וְעַל שְׁתֵּי הַשְּׁפָחוֹת. וְהִנֵּה를 \"보니/there was/vio que\"로. שִׁפְחָה는 32장과 같이 \"여종\". חצה는 32:8 진영을 \"나눈\" 동사와 같다.",
+   "strongest_objection_ko": "ko \"맡겼다\"는 עַל(\"~에게\")을 풀었다.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.2",
+   "hebrew_sha256": "ba78d0c6eaef4d62f4f6cad9e73a95a2977842e7dc5dd6fffb4ee8bca77a692a",
+   "translations": {
+    "ko": "그는 여종들과 그들의 아이들을 맨 앞에, 레아와 그의 아이들을 그 뒤에, 라헬과 요셉을 맨 뒤에 두었다.",
+    "en": "He put the slave women and their children in front, Leah and her children behind them, and Rachel and Joseph at the very back.",
+    "es": "Puso delante a las esclavas con sus niños, detrás a Lea con los suyos, y al final de todos a Raquel y a José."
+   },
+   "reason_ko": "וַיָּשֶׂם אֶת־הַשְּׁפָחוֹת וְאֶת־יַלְדֵיהֶן רִאשֹׁנָה וְאֶת־לֵאָה וִילָדֶיהָ אַחֲרֹנִים וְאֶת־רָחֵל וְאֶת־יוֹסֵף אַחֲרֹנִים. אַחֲרֹנִים이 두 번 나오는데 문맥상 첫째는 \"뒤에\", 둘째는 \"맨 뒤에\"로 구별했다.",
+   "strongest_objection_ko": "같은 낱말을 다르게 옮겼다.",
+   "current_opinion_ko": "배열 순서를 분명히 하려는 처리.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.3",
+   "hebrew_sha256": "cf112c336cb8dd5d017009b715d911362f990fc875a926462e4f460357b79dae",
+   "translations": {
+    "ko": "그리고 그 자신은 그들 앞으로 건너가, 형에게 가까이 이르기까지 일곱 번 땅에 엎드려 절하였다.",
+    "en": "Jacob himself crossed over in front of them and bowed to the ground seven times, until he reached his brother.",
+    "es": "Él mismo pasó al frente de ellos y se inclinó hasta el suelo siete veces, hasta llegar a su hermano."
+   },
+   "reason_ko": "וְהוּא עָבַר לִפְנֵיהֶם וַיִּשְׁתַּחוּ אַרְצָה שֶׁבַע פְּעָמִים עַד־גִּשְׁתּוֹ עַד־אָחִיו. 주어 앞세운 וְהוּא(\"그 자신은\")로 대조. עָבַר \"건너가다\"(32장의 건너다 주제와 같은 동사).",
+   "strongest_objection_ko": "en \"Jacob\"은 대명사 보충.",
+   "current_opinion_ko": "뜻은 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.4",
+   "hebrew_sha256": "1305fe73740b783127dc6d899d017cd31995c9b3ed1d675c681d8dfdfdcf8351",
+   "translations": {
+    "ko": "에서가 달려와 그를 맞아 껴안고, 그의 목을 끌어안고 그에게 입을 맞추었다. 그리고 두 사람은 울었다.",
+    "en": "Esau came running to meet him; he hugged him, flung himself on his neck and kissed him, and the two of them wept.",
+    "es": "Esaú salió corriendo a recibirlo; lo estrechó en sus brazos, se le colgó del cuello y lo besó, y los dos lloraron."
+   },
+   "reason_ko": "וַיָּרָץ עֵשָׂו לִקְרָאתוֹ וַיְחַבְּקֵהוּ וַיִּפֹּל עַל־צַוָּארָו וַיִּשָּׁקֵהוּ וַיִּבְכּוּ. 다섯 동사를 모두 살렸다. 마지막 동사는 복수(\"두 사람은\").",
+   "strongest_objection_ko": "complex_markup: וַיִּשָּׁקֵהוּ(\"입을 맞추었다\") 글자 위에 특별한 점들(puncta extraordinaria)이 찍혀 있다. OSHB는 이를 U+05C4로 표기하고 주(n=\"4\")를 단다. 또 צַוָּארָו 뒤에 \"BHS와 달리 L을 따라 케티브/케레를 버리거나 더했다\"는 주(n=\"q\")가 있다(צַוָּארָו의 철자 문제로 보이나 주는 대상 낱말을 밝히지 않는다).",
+   "current_opinion_ko": "점들은 번역에 반영할 수 없으므로 각주 후보로 밝히고, 본문은 점 찍힌 낱말을 그대로 \"입을 맞추었다\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 본문에는 \"입을 맞추었다\"라는 낱말 위에 특별한 점들이 찍혀 있다. 그 뜻은 알려져 있지 않다.",
+     "en": "In the Hebrew text the word \"kissed him\" carries special dots above its letters. Their purpose is unknown.",
+     "es": "En el texto hebreo la palabra «lo besó» lleva puntos especiales sobre sus letras. Se desconoce su propósito."
+    }
+   ],
+   "hard_points_ko": [
+    "complex_markup Gen.33.4: puncta extraordinaria on וַׄיִּׄשָּׁׄקֵ֑ׄהׄוּׄ (OSHB note n=\"4\", marks U+05C4) — not flattened, recorded and footnoted.",
+    "complex_markup Gen.33.4: OSHB note n=\"q\" after צַוָּארָו (\"We have abandoned or added a ketib/qere relative to BHS ... agree with L against BHS\"). The packet text shows one form צַוָּארָו; no Qere/Ketiv pair is given, so nothing is flattened here. Translation unaffected."
+   ]
+  },
+  {
+   "id": "Gen.33.5",
+   "hebrew_sha256": "3ccfe39c01385e77e06b812aac6db75b24b38a1473ed90cc00e077bb1aafe131",
+   "translations": {
+    "ko": "에서가 눈을 들어 여인들과 아이들을 보고 \"너와 함께 있는 이 사람들은 누구냐?\" 하고 물으니, 야곱이 \"하나님께서 주의 종에게 은혜로 주신 아이들입니다\" 하고 대답하였다.",
+    "en": "Esau raised his eyes, took in the women and the children, and said, \"Who are these that belong to you?\" Jacob said, \"They are the children God has favored your servant with.\"",
+    "es": "Esaú alzó los ojos, vio a las mujeres y a los niños y preguntó: «¿Quiénes son estos que traes?». Jacob respondió: «Son los niños con que Dios ha favorecido a tu siervo»."
+   },
+   "reason_ko": "וַיִּשָּׂא אֶת־עֵינָיו וַיַּרְא אֶת־הַנָּשִׁים וְאֶת־הַיְלָדִים וַיֹּאמֶר מִי־אֵלֶּה לָּךְ וַיֹּאמַר הַיְלָדִים אֲשֶׁר־חָנַן אֱלֹהִים אֶת־עַבְדֶּךָ. 첫 동사의 주어(에서)와 둘째 화자(야곱)는 문맥 보충. חָנַן \"은혜로 주다\".",
+   "strongest_objection_ko": "화자 보충은 문맥 추론이다.",
+   "current_opinion_ko": "뜻은 같다. ko 존대: 에서는 반말, 야곱은 \"주의 종\" 존대.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.6",
+   "hebrew_sha256": "afd718a4347d39954179aa034c97c342e29877dc52a3ba46b081c2bfbe96dec6",
+   "translations": {
+    "ko": "그러자 여종들이 그들의 아이들과 함께 나아와 절하였다.",
+    "en": "Then the slave women came forward with their children and bowed down.",
+    "es": "Entonces se acercaron las esclavas con sus niños y se inclinaron."
+   },
+   "reason_ko": "וַתִּגַּשְׁןָ הַשְּׁפָחוֹת הֵנָּה וְיַלְדֵיהֶן וַתִּשְׁתַּחֲוֶיןָ. 여성 복수 동사 두 개. הֵנָּה(\"그들이\")는 강조 대명사로 보았다.",
+   "strongest_objection_ko": "הֵנָּה를 \"이리로\"(부사)로 읽는 견해도 있으나, 패킷 형태 정보는 대명사(HPp3fp)이다.",
+   "current_opinion_ko": "번역에는 차이가 거의 없다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.7",
+   "hebrew_sha256": "b814c7399c33f926f051fb8141d6adebc3d5c6397bc8863132ed4826ec85e147",
+   "translations": {
+    "ko": "레아도 그의 아이들과 함께 나아와 절하였다. 그 뒤에 요셉과 라헬이 나아와 절하였다.",
+    "en": "Leah too came forward with her children, and they bowed down. After that Joseph and Rachel came forward and bowed down.",
+    "es": "También Lea se acercó con sus niños, y se inclinaron; después se acercaron José y Raquel, y se inclinaron."
+   },
+   "reason_ko": "וַתִּגַּשׁ גַּם־לֵאָה וִילָדֶיהָ וַיִּשְׁתַּחֲווּ וְאַחַר נִגַּשׁ יוֹסֵף וְרָחֵל וַיִּשְׁתַּחֲווּ. גַּם을 \"레아도/too/También\"으로. 히브리어 순서(요셉 → 라헬)를 유지했다(2절과 반대).",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.8",
+   "hebrew_sha256": "05876dfaf609d5f0746d984bb4cb5a4b9af162ff822f9930aaf96b098f033ed0",
+   "translations": {
+    "ko": "에서가 \"네가 거느린 이 모든 진영은 다 무엇이냐? 내가 만난 것 말이다\" 하고 물으니, 야곱이 \"내 주의 눈에 은혜를 입으려는 것입니다\" 하고 대답하였다.",
+    "en": "\"What is all this camp of yours that I ran into?\" Esau asked. \"It is meant to win favor in my lord's eyes,\" Jacob answered.",
+    "es": "Esaú preguntó: «¿Qué significa todo este campamento tuyo con el que me he encontrado?». Jacob respondió: «Es para hallar gracia ante los ojos de mi señor»."
+   },
+   "reason_ko": "וַיֹּאמֶר מִי לְךָ כָּל־הַמַּחֲנֶה הַזֶּה אֲשֶׁר פָּגָשְׁתִּי וַיֹּאמֶר לִמְצֹא־חֵן בְּעֵינֵי אֲדֹנִי. מַחֲנֶה는 32장과 같이 \"진영\"(예물 떼를 가리킴). מִי לְךָ(\"네게 누구냐\")를 \"무엇이냐\"로 풀었다. 화자는 문맥 보충.",
+   "strongest_objection_ko": "\"진영\" 대신 \"떼/무리\"가 자연스럽지만 32장 진영 말놀이가 사라진다.",
+   "current_opinion_ko": "\"진영\"을 유지한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.9",
+   "hebrew_sha256": "51305d2c97919f61f020a07d164f4b415c8915aaacc594299911bc652b76f81e",
+   "translations": {
+    "ko": "에서가 말하였다. \"아우야, 나에게는 넉넉히 있다. 네 것은 네가 가져라.\"",
+    "en": "Esau said, \"I have plenty, my brother. Let what is yours stay yours.\"",
+    "es": "Esaú dijo: «Tengo de sobra, hermano mío; que lo tuyo sea para ti»."
+   },
+   "reason_ko": "וַיֹּאמֶר עֵשָׂו יֶשׁ־לִי רָב אָחִי יְהִי לְךָ אֲשֶׁר־לָךְ. אָחִי(\"내 아우/brother\")를 부름말로.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.10",
+   "hebrew_sha256": "e308833509109735b746824d6199c9c2b5e7b2e6292d25824d3b93ba555a839c",
+   "translations": {
+    "ko": "야곱이 말하였다. \"아닙니다, 제발. 제가 정말 형님의 눈에 은혜를 입었다면, 제 손에서 제 예물을 받아 주십시오. 제가 형님의 얼굴을 뵈니 하나님의 얼굴을 뵙는 것 같았고, 형님께서는 저를 반가이 받아 주셨습니다.",
+    "en": "Jacob said, \"Please, no. If I have indeed found favor in your eyes, take my present from my hand—for seeing your face has been like seeing the face of God, and you have received me gladly.",
+    "es": "Jacob dijo: «No, te lo ruego; si de veras he hallado gracia ante tus ojos, recibe de mi mano mi regalo, pues ver tu rostro ha sido como ver el rostro de Dios, y tú me has acogido con agrado."
+   },
+   "reason_ko": "וַיֹּאמֶר יַעֲקֹב אַל־נָא אִם־נָא מָצָאתִי חֵן בְּעֵינֶיךָ וְלָקַחְתָּ מִנְחָתִי מִיָּדִי כִּי עַל־כֵּן רָאִיתִי פָנֶיךָ כִּרְאֹת פְּנֵי אֱלֹהִים וַתִּרְצֵנִי. נָא 두 번을 \"제발/Please/te lo ruego\"와 \"정말/indeed/de veras\"로 살렸다. מִנְחָה는 32장과 같이 \"예물\". \"얼굴\"(פָּנִים)은 32:21·31의 말놀이를 잇는다. ko 2인칭 존대는 \"형님\"으로 했다(8절 אֲדֹנִי는 \"내 주\").",
+   "strongest_objection_ko": "כִּי עַל־כֵּן(\"왜냐하면 그러므로\")의 정확한 연결이 어렵다. \"그래서 제가 형님의 얼굴을 뵈었습니다\"(목적)로 읽을 수도 있다.",
+   "current_opinion_ko": "비교 구문(\"~같았다\")으로 옮겼다.",
+   "reconsider_if_ko": "편집 지침이 2인칭을 ko에서도 \"내 주\"로 통일하기로 하면.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.11",
+   "hebrew_sha256": "bdab2439b12d0bf40fe935d1d1eea71b2024145ff97b0cb1aaba22b7b37d746b",
+   "translations": {
+    "ko": "형님께 가져온 제 축복을 받아 주십시오. 하나님께서 제게 은혜를 베푸셔서 저에게는 모든 것이 있습니다.\" 야곱이 이렇게 간청하니 에서가 받았다.",
+    "en": "Please accept my blessing that has been brought to you, for God has been gracious to me, and I have everything.\" He kept urging him, and Esau took it.",
+    "es": "Recibe, por favor, mi bendición que te ha sido traída, porque Dios me ha favorecido y lo tengo todo». Y le insistió tanto que Esaú la aceptó."
+   },
+   "reason_ko": "קַח־נָא אֶת־בִּרְכָתִי אֲשֶׁר הֻבָאת לָךְ כִּי־חַנַּנִי אֱלֹהִים וְכִי יֶשׁ־לִי־כֹל וַיִּפְצַר־בּוֹ וַיִּקָּח. בְּרָכָה를 \"선물\"로 풀지 않고 \"축복\"으로 직역해 27장(빼앗은 축복)과의 연결을 살렸다. הֻבָאת(호팔 \"가져와진\")를 en/es는 수동으로, ko는 능동으로 옮겼다.",
+   "strongest_objection_ko": "\"축복을 받아 주십시오\"는 어색하다. 뜻은 \"선물\"이다.",
+   "current_opinion_ko": "직역하고 뜻은 각주 후보로 둔다.",
+   "reconsider_if_ko": "편집 지침이 본문에서 풀기로 하면 \"선물\".",
+   "footnote_candidates": [
+    {
+     "ko": "\"축복\"은 여기서 선물을 가리킨다. 야곱이 에서의 축복을 가로챈 27장 이야기와 이어진다.",
+     "en": "\"Blessing\" here means a gift; it recalls the blessing Jacob took from Esau in chapter 27.",
+     "es": "«Bendición» aquí significa regalo; recuerda la bendición que Jacob le quitó a Esaú en el capítulo 27."
+    }
+   ]
+  },
+  {
+   "id": "Gen.33.12",
+   "hebrew_sha256": "f7406100e87b39008343748683d8d5ad59877e563234452907a6927c1a8da626",
+   "translations": {
+    "ko": "에서가 말하였다. \"자, 길을 떠나자. 내가 너와 나란히 가겠다.\"",
+    "en": "Then Esau said, \"Let us set out and be on our way; I will go alongside you.\"",
+    "es": "Esaú dijo: «Pongámonos en marcha y vámonos; yo iré a tu lado»."
+   },
+   "reason_ko": "וַיֹּאמֶר נִסְעָה וְנֵלֵכָה וְאֵלְכָה לְנֶגְדֶּךָ. 청유형 두 개(נִסְעָה, נֵלֵכָה). וְאֵלְכָה는 청유형 모양이나 OSHB는 미완료(HVqi1cs)로 표시. לְנֶגְדֶּךָ를 \"나란히/alongside/a tu lado\"로 보았다. 화자(에서)는 보충.",
+   "strongest_objection_ko": "לְנֶגְדֶּךָ를 \"네 앞에서\"(앞장서서)로 옮길 수도 있다. 14절 야곱의 대답(\"내 주께서는 앞서 가십시오\")은 그 해석과도 맞는다.",
+   "current_opinion_ko": "\"나란히\"로 두고 재검토 여지를 남긴다.",
+   "reconsider_if_ko": "편집 단계에서 \"앞장서서\"를 택하면.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.13",
+   "hebrew_sha256": "4e4396398573956ed2932f29d9cb3b11edf80169bc3ca25eff6c274d624303d3",
+   "translations": {
+    "ko": "야곱이 그에게 말하였다. \"내 주께서도 아시다시피 아이들은 연약하고, 제가 돌보는 양 떼와 소 떼는 새끼에게 젖을 먹이고 있습니다. 하루만 무리하게 몰아도 양 떼가 다 죽을 것입니다.",
+    "en": "Jacob answered him, \"My lord is aware that the children are tender, and that the sheep and cattle in my care are nursing. Push them hard for one day, and every animal of the flock will die.",
+    "es": "Jacob le respondió: «Bien sabe mi señor que los niños son delicados y que tengo a mi cargo ovejas y vacas que están criando; si se las fuerza a andar un solo día, morirá todo el rebaño."
+   },
+   "reason_ko": "וַיֹּאמֶר אֵלָיו אֲדֹנִי יֹדֵעַ כִּי־הַיְלָדִים רַכִּים וְהַצֹּאן וְהַבָּקָר עָלוֹת עָלָי וּדְפָקוּם יוֹם אֶחָד וָמֵתוּ כָּל־הַצֹּאן. עָלוֹת(\"젖 먹이는\")과 עָלָי(\"내게 딸린\")의 소리 반복. וּדְפָקוּם(3복 \"그들을 몰면\")은 부정 주어로 보아 조건으로 옮겼다.",
+   "strongest_objection_ko": "ko 화자 \"야곱이\"는 보충. כָּל־הַצֹּאן은 양 떼만인지 가축 전체인지 열려 있다.",
+   "current_opinion_ko": "문자대로 \"양 떼/flock/rebaño\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.14",
+   "hebrew_sha256": "8cf4edde56d770ff40a6c3deae7c09e54e1e76bb16b90cca7ff7341b8c18289b",
+   "translations": {
+    "ko": "내 주께서는 자기 종보다 앞서 건너가십시오. 저는 제 앞에 가는 가축의 걸음과 아이들의 걸음에 맞추어 천천히 가다가, 세일로 가서 내 주께 이르겠습니다.\"",
+    "en": "Please, let my lord cross over ahead of his servant, while I make my way gently, as fast as the animals in front of me can walk and as the children can walk, until I reach my lord in Seir.\"",
+    "es": "Adelántese mi señor, por favor, a su siervo; yo avanzaré con calma, tan deprisa como pueda andar el ganado que va delante de mí y como puedan andar los niños, hasta reunirme con mi señor en Seír»."
+   },
+   "reason_ko": "יַעֲבָר־נָא אֲדֹנִי לִפְנֵי עַבְדּוֹ וַאֲנִי אֶתְנָהֲלָה לְאִטִּי לְרֶגֶל הַמְּלָאכָה אֲשֶׁר־לְפָנַי וּלְרֶגֶל הַיְלָדִים עַד אֲשֶׁר־אָבֹא אֶל־אֲדֹנִי שֵׂעִירָה. מְלָאכָה(\"일/재산\")는 여기서 가축. לְרֶגֶל(\"~의 발에 맞추어\") 두 번을 살렸다. 3인칭 존대(\"내 주/종\")를 유지했다.",
+   "strongest_objection_ko": "ko \"건너가십시오\"와 en \"cross over\"는 עבר를 살렸지만 es \"Adelántese\"는 약하다.",
+   "current_opinion_ko": "es는 자연스러움을 택했다. 편집 단계에서 검토.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup 아님: OSHB note n=\"c\" after אֶתְנָהֲלָה (accent of L read differently from BHS). Recorded; no translation effect."
+   ]
+  },
+  {
+   "id": "Gen.33.15",
+   "hebrew_sha256": "bf8d8f58519782c5639227d9484aee43b536f8074e7f2fd4e4d65eb3e09022ec",
+   "translations": {
+    "ko": "에서가 \"그러면 내가 데리고 온 사람들 가운데 몇을 너와 함께 남겨 두게 해 다오\" 하자, 야곱이 \"그럴 까닭이 있겠습니까? 내 주의 눈에 은혜를 입게만 해 주십시오\" 하였다.",
+    "en": "Esau said, \"Then let me leave with you some of the people who are with me.\" Jacob replied, \"Why do that? Only let me find favor in my lord's eyes.\"",
+    "es": "Esaú dijo: «Permíteme dejarte parte de la gente que viene conmigo». Pero él respondió: «¿Para qué? Que solo halle yo gracia ante los ojos de mi señor»."
+   },
+   "reason_ko": "וַיֹּאמֶר עֵשָׂו אַצִּיגָה־נָּא עִמְּךָ מִן־הָעָם אֲשֶׁר אִתִּי וַיֹּאמֶר לָמָּה זֶּה אֶמְצָא־חֵן בְּעֵינֵי אֲדֹנִי. אֶמְצָא־חֵן은 바람(\"입게 해 주십시오\")으로 보았다.",
+   "strongest_objection_ko": "ko \"그러면\"은 보충. 열어 본 칠십인역은 \"주의 앞에서 은혜를 입은 것으로 족합니다\"(ἱκανὸν ὅτι εὗρον χάριν)로 옮긴다.",
+   "current_opinion_ko": "바람 해석을 유지한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.16",
+   "hebrew_sha256": "108c65bcb0ee2edabdfabbe6e735d28e8263c94d7eb1f60edd4798c46022f3cc",
+   "translations": {
+    "ko": "그날 에서는 세일로 가는 자기 길로 돌아갔다.",
+    "en": "So that day Esau turned back on his way to Seir.",
+    "es": "Aquel mismo día Esaú regresó por su camino a Seír."
+   },
+   "reason_ko": "וַיָּשָׁב בַּיּוֹם הַהוּא עֵשָׂו לְדַרְכּוֹ שֵׂעִירָה.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.33.17",
+   "hebrew_sha256": "ff43bac0a1ea604bed9943511adbf3dbf5c2fd7d96f48c6e169e15bc4aa10f75",
+   "translations": {
+    "ko": "그러나 야곱은 숙곳으로 옮겨 가서, 자기를 위해 집을 짓고 가축을 위해 초막들을 만들었다. 그래서 그곳을 숙곳이라고 부른다.",
+    "en": "Jacob, however, moved on to Succoth. There he built himself a house and made shelters for his livestock; that is why the place is called Succoth.",
+    "es": "Jacob, en cambio, se trasladó a Sucot; allí se construyó una casa e hizo cobertizos para su ganado. Por eso el lugar se llama Sucot."
+   },
+   "reason_ko": "וְיַעֲקֹב נָסַע סֻכֹּתָה וַיִּבֶן לוֹ בָּיִת וּלְמִקְנֵהוּ עָשָׂה סֻכֹּת עַל־כֵּן קָרָא שֵׁם־הַמָּקוֹם סֻכּוֹת. 주어 앞세운 구문으로 16절 에서와 대조. קָרָא(3ms)는 부정 주어로 보아 현재 일반(\"부른다\")으로 옮겼다.",
+   "strongest_objection_ko": "קָרָא의 주어를 야곱으로 볼 수도 있다. \"거기서\"(en/es There/allí)는 보충.",
+   "current_opinion_ko": "지명 풀이로 본다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"숙곳\"은 \"초막들, 오두막들\"이라는 뜻이다.",
+     "en": "Succoth means \"shelters\" or \"booths.\"",
+     "es": "Sucot significa «cobertizos» o «cabañas»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.33.18",
+   "hebrew_sha256": "bd9f589a803560a7ea42fc8105499258196d60da2765e03f2af9bdc8c952074f",
+   "translations": {
+    "ko": "야곱은 밧단아람에서 돌아오는 길에, 가나안 땅에 있는 세겜 성에 무사히 이르러 그 성 앞에 진을 쳤다.",
+    "en": "Coming from Paddan-aram, Jacob arrived safe and sound at the city of Shechem in the land of Canaan, and camped in front of the city.",
+    "es": "Al volver de Padán-aram, Jacob llegó sano y salvo a la ciudad de Siquem, en la tierra de Canaán, y acampó frente a la ciudad."
+   },
+   "reason_ko": "וַיָּבֹא יַעֲקֹב שָׁלֵם עִיר שְׁכֶם אֲשֶׁר בְּאֶרֶץ כְּנַעַן בְּבֹאוֹ מִפַּדַּן אֲרָם וַיִּחַן אֶת־פְּנֵי הָעִיר. שָׁלֵם을 형용사(\"온전히, 무사히\")로 보았다. 28:21 \"평안히 돌아오면\"의 성취로 읽힌다.",
+   "strongest_objection_ko": "שָׁלֵם을 지명 \"살렘\"으로 읽어 \"세겜의 성읍 살렘에 이르렀다\"로 옮길 수도 있다. 열어 본 칠십인역이 그렇게 읽는다(εἰς Σαλὴμ, πόλιν Σηκίμων).",
+   "current_opinion_ko": "형용사로 옮기고 지명 해석은 각주 후보로 둔다.",
+   "reconsider_if_ko": "편집 지침이 고대 역본 해석을 본문에 택하면.",
+   "footnote_candidates": [
+    {
+     "ko": "\"무사히\"로 옮긴 말(샬렘)을 지명으로 보아 \"세겜의 성읍 살렘에 이르렀다\"로 읽을 수도 있다. 칠십인역이 그렇게 읽는다.",
+     "en": "The word rendered \"safe and sound\" (shalem) can also be read as a place name: \"came to Salem, a city of Shechem.\" The Septuagint reads it so.",
+     "es": "La palabra traducida «sano y salvo» (shalem) puede leerse también como topónimo: «llegó a Salem, ciudad de Siquem». Así lo entiende la Septuaginta."
+    }
+   ]
+  },
+  {
+   "id": "Gen.33.19",
+   "hebrew_sha256": "6847f028dcfba2edaa9c7ce98fa0036af2b8d66afbebda27e66f0afe6ab88474",
+   "translations": {
+    "ko": "그리고 그는 자기가 장막을 친 들판 땅을 세겜의 아버지 하몰의 아들들에게서 백 크시타를 주고 샀다.",
+    "en": "He bought the plot of open ground where he had pitched his tent from the sons of Hamor, Shechem's father, for a hundred kesitah.",
+    "es": "Compró a los hijos de Jamor, padre de Siquem, la parcela de campo donde había plantado su tienda, por cien kesitas."
+   },
+   "reason_ko": "וַיִּקֶן אֶת־חֶלְקַת הַשָּׂדֶה אֲשֶׁר נָטָה־שָׁם אָהֳלוֹ מִיַּד בְּנֵי־חֲמוֹר אֲבִי שְׁכֶם בְּמֵאָה קְשִׂיטָה. קְשִׂיטָה는 값을 알 수 없는 단위라 음역했다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"어린양 백 마리\"(ἑκατὸν ἀμνῶν)로 옮긴다.",
+   "current_opinion_ko": "음역하고 각주 후보로 설명한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"크시타\"는 값을 알 수 없는 옛 화폐 또는 무게 단위이다. 칠십인역은 \"어린양 백 마리\"로 옮겼다.",
+     "en": "The kesitah was an ancient unit of money or weight whose value is unknown. The Septuagint has \"a hundred lambs.\"",
+     "es": "La kesita era una antigua unidad monetaria o de peso cuyo valor se desconoce. La Septuaginta dice «cien corderos»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.33.20",
+   "hebrew_sha256": "c506e10bee03e4ea2c1ac6c81b5d14865845a8b2375ff8531e212f1405b3556b",
+   "translations": {
+    "ko": "그는 거기에 제단을 세우고 그것을 엘엘로헤이스라엘이라 불렀다.",
+    "en": "There he set up an altar and called it El-Elohe-Israel.",
+    "es": "Allí levantó un altar, al que dio el nombre de El-Elohé-Israel."
+   },
+   "reason_ko": "וַיַּצֶּב־שָׁם מִזְבֵּחַ וַיִּקְרָא־לוֹ אֵל אֱלֹהֵי יִשְׂרָאֵל. נצב 히필 \"세우다\". 이름은 음역하고 뜻은 각주 후보.",
+   "strongest_objection_ko": "לוֹ(\"그것에게\")를 \"그분께\"로 읽어 \"엘, 이스라엘의 하나님을 불렀다\"(예배)로 옮길 수도 있다. 열어 본 칠십인역이 그렇게 읽는다(ἐπεκαλέσατο τὸν Θεὸν Ἰσραήλ).",
+   "current_opinion_ko": "제단 이름으로 본다(출 17:15 제단 이름 짓기와 같은 형식).",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"엘엘로헤이스라엘\"은 \"하나님, 이스라엘의 하나님\"이라는 뜻이다. 칠십인역은 \"이스라엘의 하나님을 불렀다\"로 옮겼다.",
+     "en": "El-Elohe-Israel means \"God, the God of Israel.\" The Septuagint reads \"he called on the God of Israel.\"",
+     "es": "El-Elohé-Israel significa «Dios, el Dios de Israel». La Septuaginta dice «invocó al Dios de Israel»."
+    }
+   ]
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.33.4",
+    "question_ko": "וַיִּשָּׁקֵהוּ 위의 특별한 점들(puncta extraordinaria, OSHB n=\"4\"). 마소라 전승의 표시로 뜻은 확실하지 않다. 같은 절 צַוָּארָו 뒤 OSHB n=\"q\": 케티브/케레를 BHS와 달리 L에 따라 처리했다는 주(대상 낱말 불명시). 패킷 본문은 한 형태만 있어 평탄화할 쌍이 없다. 열어 본 칠십인역은 κατεφίλησεν αὐτόν으로 입맞춤을 그대로 옮기고 \"둘 다 울었다\"(ἀμφότεροι)를 쓴다."
+   },
+   {
+    "verses": "Gen.33.18",
+    "question_ko": "שָׁלֵם: 형용사(\"무사히\") 대 지명(\"살렘\"). 열어 본 칠십인역은 지명(Σαλὴμ, πόλιν Σηκίμων). 본문은 형용사, 지명은 각주 후보."
+   },
+   {
+    "verses": "Gen.33.19-20",
+    "question_ko": "칠십인역: 19절 \"어린양 백 마리\", 20절 \"이스라엘의 하나님을 불렀다\". 해석·번역 차이로 보며 각주 후보에 기록."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T20:22:48.387835+00:00",
+    "excerpt": "Gen.33.4 צַוָּארָ֖/ו + note n=\"q\" \"We have abandoned or added a ketib/qere relative to BHS. In doing this we agree with L against BHS.\"; וַׄ/יִּׄשָּׁׄקֵ֑ׄ/הׄוּׄ + note n=\"4\" \"Puncta extraordinaria…\"",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Genesis 33 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/GEN33.htm",
+    "accessed_utc": "2026-12-10T20:22:57Z",
+    "excerpt": "4 καὶ κατεφίλησεν αὐτόν· καὶ ἔκλαυσαν ἀμφότεροι ; 15 ἱκανὸν ὅτι εὗρον χάριν ἐναντίον σου, κύριε ; 18 Καὶ ἦλθεν Ἰακὼβ εἰς Σαλὴμ, πόλιν Σηκίμων ; 19 παρὰ Ἐμμὼρ πατρὸς Συχὲμ, ἑκατὸν ἀμνῶν ; 20 καὶ ἐπεκαλέσατο τὸν Θεὸν Ἰσραήλ"
+   }
+  ],
+  "assessment_ko": "4절 complex_markup은 마소라 표시(점)와 편집 주석이며 자음 이형이 아니다. 18·19·20절의 칠십인역 차이는 해석으로 보아 각주 후보로 둔다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치(4절 케티브/케레 처리 포함), 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 ebible.org의 한 판본(Brenton 그리스어 본문)만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "33:4 각주 \"옛 해석자 논의\" 출처 없음",
+    "33:4 칠십인역 인용 κατεφίλησεν 기억과 다름(재확인)",
+    "33:14 OSHB 주 n=\"c\" 누락",
+    "33:15 en ESV와 비슷",
+    "33:15 ko 청유 약화",
+    "33:3 en/es עַד 뜻 바뀜",
+    "33:19 각주 언어 간 불일치",
+    "33:5·8·15 en 화자 보충 불일치",
+    "33:10 ko 호칭(형님/내 주) 불일치",
+    "self_review 비어 있음"
+   ],
+   "fixed": [
+    "문장 삭제(세 언어)",
+    "내려받은 페이지 본문에 \"καὶ κατεφίλησεν αὐτόν\"이 그대로 있음을 확인, 유지(미수정)",
+    "hard_points에 기록",
+    "\"Why do that? Only let me…\"",
+    "\"남겨 두게 해 다오\"",
+    "en \"until he reached\", es \"hasta llegar\"",
+    "en/es \"money or weight\"",
+    "en도 \"Jacob\"",
+    "재검토 조건으로 이미 기록, 유지(미수정)",
+    "이 기록으로 채움"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "33:10 둘째 נָא 누락(근거 설명과 불일치)",
+    "33:12 וְאֵלְכָה 형태 설명",
+    "33:6 הֵנָּה 부사 읽기는 형태 정보와 다름",
+    "33:15 ko 청유, es \"hombres\"",
+    "33:8 לְךָ ko/es 누락",
+    "33:11 es \"tengo de todo\", en 주어 모호",
+    "33:4 \"그러나\" 첨가, 각주 출처",
+    "33:17 각주 ko/en/es 차이",
+    "33:16 ko \"제 길로\"",
+    "33:14 OSHB 주 n=\"c\", ko \"자기 종\"",
+    "33:13·20 es, 33:15 en, 33:11 es 역본 유사"
+   ],
+   "fixed": [
+    "\"정말/indeed/de veras\" 추가",
+    "OSHB 미완료 표시를 적음",
+    "반론에 형태 정보 명시",
+    "A와 같이; es \"gente\"",
+    "ko \"네가 거느린\", es \"tuyo\"",
+    "es \"lo tengo todo\", en \"Esau took it\"",
+    "대조어 삭제; 각주 A와 같이",
+    "ko \"초막들, 오두막들\"",
+    "\"자기 길로\"",
+    "A와 같이; \"자기 종보다\"",
+    "13·20·11 es 새로 씀, 15 en A와 같이"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
