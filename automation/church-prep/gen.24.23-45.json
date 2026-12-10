@@ -1,0 +1,513 @@
+{
+ "unit_id": "gen.24.23-45",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T05:00:00Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.24.23-45.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트(Elpenor, 24장 3~5쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 발췌는 그 보고 그대로이다. 33절 케티브/크레와 36절 OSHB 주석을 hard_points에 명시했다. 이 도시에(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.24.23",
+   "hebrew_sha256": "469c1caad77ac5791fa7b6540303265796442621d3bda68d6251063a4f045dae",
+   "translations": {
+    "ko": "그리고 물었다. \"당신은 누구의 딸입니까? 부디 나에게 말해 주십시오. 당신 아버지의 집에 우리가 묵을 곳이 있습니까?\"",
+    "en": "and said, \"Whose daughter are you? Please tell me, is there room in your father's house for us to spend the night?\"",
+    "es": "y dijo: «¿De quién eres hija? Te ruego que me lo digas: ¿hay en casa de tu padre lugar donde posemos?»."
+   },
+   "reason_ko": "בַּת־מִי אַתְּ, הַגִּידִי נָא לִי, הֲיֵשׁ בֵּית־אָבִיךְ מָקוֹם לָנוּ לָלִין을 옮겼다. 22절의 וַיִּקַּח에서 이어지는 와우 연속이다.",
+   "strongest_objection_ko": "ko \"물었다\"는 וַיֹּאמֶר(말하였다)를 풀었다.",
+   "current_opinion_ko": "질문이므로 뜻이 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.24",
+   "hebrew_sha256": "0f5a06da90102e537a6ea83c33a1401aa7738cf56e5cf247c3b6732553df6856",
+   "translations": {
+    "ko": "그 여자가 그에게 말하였다. \"나는 밀가가 나홀에게 낳아 준 아들 브두엘의 딸입니다.\"",
+    "en": "She said to him, \"I am the daughter of Bethuel the son of Milcah, whom she bore to Nahor.\"",
+    "es": "Ella le respondió: «Soy hija de Betuel, hijo de Milca, a quien ella dio a luz para Nacor»."
+   },
+   "reason_ko": "בַּת־בְּתוּאֵל אָנֹכִי, בֶּן־מִלְכָּה אֲשֶׁר יָלְדָה לְנָחוֹר를 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.25",
+   "hebrew_sha256": "45fad2c29a64a33be3a86a3edb3ac24f271bfc7030be3407d22647e803b6af74",
+   "translations": {
+    "ko": "그 여자가 또 그에게 말하였다. \"우리에게는 짚도 사료도 넉넉하고, 묵을 곳도 있습니다.\"",
+    "en": "She added, \"We have plenty of both straw and fodder, and also room to spend the night.\"",
+    "es": "Y añadió: «Tenemos paja y forraje en abundancia, y también lugar para posar»."
+   },
+   "reason_ko": "גַּם־תֶּבֶן גַּם־מִסְפּוֹא רַב עִמָּנוּ, גַּם־מָקוֹם לָלוּן. 세 번의 גַּם을 살렸다.",
+   "strongest_objection_ko": "רַב이 사료에만 걸리는지 짚과 사료 둘 다에 걸리는지 모호하다.",
+   "current_opinion_ko": "둘 다에 걸어 세 언어를 맞추었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.26",
+   "hebrew_sha256": "d99b630975c08a71133d80a864c35466de4e7f92c01b05e77eda31495301ec23",
+   "translations": {
+    "ko": "그 사람이 머리를 숙여 여호와께 경배하였다.",
+    "en": "The man bowed his head and worshiped YHWH",
+    "es": "El hombre entonces se inclinó y adoró a YHWH,"
+   },
+   "reason_ko": "וַיִּקֹּד(머리 숙이다) הָאִישׁ וַיִּשְׁתַּחוּ לַיהוָה를 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.27",
+   "hebrew_sha256": "2a3fe463d691467d01b7401a9d39594f02d5d462979cad0f51a387a07eab5ca9",
+   "translations": {
+    "ko": "그리고 말하였다. \"내 주인 아브라함의 하나님 여호와께서는 복되시도다. 그분께서 내 주인에게 그의 인애와 진실을 거두지 않으셨습니다. 나로 말하면, 여호와께서 길에서 나를 내 주인의 형제들의 집으로 인도하셨습니다.\"",
+    "en": "and said, \"Blessed be YHWH, the God of my master Abraham, who has not forsaken his steadfast love and his faithfulness toward my master. As for me, YHWH has led me in the way to the house of my master's kinsmen.\"",
+    "es": "y dijo: «Bendito sea YHWH, Dios de mi señor Abraham, que no apartó de mi señor su misericordia y su verdad; y a mí, YHWH me guió en el camino a casa de los hermanos de mi señor»."
+   },
+   "reason_ko": "בָּרוּךְ יְהוָה, אֲשֶׁר לֹא־עָזַב חַסְדּוֹ וַאֲמִתּוֹ מֵעִם אֲדֹנִי, אָנֹכִי בַּדֶּרֶךְ נָחַנִי יְהוָה(대명사 앞세움), בֵּית אֲחֵי אֲדֹנִי를 옮겼다.",
+   "strongest_objection_ko": "אֲחֵי(형제들)를 en은 \"kinsmen\"으로 넓혔다. ko \"복되시도다\"는 수동 분사 בָּרוּךְ를 기원으로 옮겼다. חֶסֶד 역어가 세 언어에서 다르다(12절과 같은 문제).",
+   "current_opinion_ko": "חֶסֶד는 언어마다 관례 역어를 쓴다. \"형제들\"은 친족을 뜻하므로 en \"kinsmen\"도 허용된다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"ὃς οὐκ ἐγκατέλιπε τὴν δικαιοσύνην αὐτοῦ καὶ τὴν ἀλήθειαν … ἐμέ τε εὐώδωκε Κύριος\"는 חֶסֶד를 \"의\"로, נָחַנִי를 \"형통하게 하다\"로 옮긴다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"인애\"(헤세드)는 약속에 따른 신실한 사랑을 뜻한다.",
+     "en": "\"Steadfast love\" renders hesed, loyal kindness grounded in commitment.",
+     "es": "«Misericordia» traduce hésed, bondad leal y fiel conforme a un compromiso."
+    }
+   ]
+  },
+  {
+   "id": "Gen.24.28",
+   "hebrew_sha256": "c520569c2ff2dc58f3aef8fd7201868f7fa797ef1fbca19be6b60b0b74b6ba30",
+   "translations": {
+    "ko": "그 소녀가 달려가 어머니의 집에 이 일들을 알렸다.",
+    "en": "Then the young woman ran and told her mother's household about these things.",
+    "es": "Y la joven corrió e hizo saber en casa de su madre estas cosas."
+   },
+   "reason_ko": "וַתָּרָץ הַנַּעֲרָ וַתַּגֵּד לְבֵית אִמָּהּ כַּדְּבָרִים הָאֵלֶּה(이 말들대로)를 옮겼다.",
+   "strongest_objection_ko": "כַּדְּבָרִים은 \"이 말들대로\"로, 전한 내용이 앞의 말과 같다는 뜻이다.",
+   "current_opinion_ko": "\"이 일들을\"로 풀었다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "הַנַּעֲרָ: 자음 נער에 여성 모음(형태 정보 여성). 14·16절과 같은 고정 크레로 보이나 패킷 밖 일반 지식이다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.29",
+   "hebrew_sha256": "27c2688ed9fb4b063e509ff73f44da992ef9cfaa943034615b8cb3bf4a97db12",
+   "translations": {
+    "ko": "리브가에게는 라반이라는 오라버니가 있었다. 라반이 밖으로, 샘에 있는 그 사람에게 달려 나갔다.",
+    "en": "Rebekah had a brother whose name was Laban. Laban ran out toward the man, to the spring.",
+    "es": "Rebeca tenía un hermano que se llamaba Labán, el cual corrió afuera hacia el hombre, a la fuente."
+   },
+   "reason_ko": "וּלְרִבְקָה אָח וּשְׁמוֹ לָבָן, וַיָּרָץ לָבָן אֶל־הָאִישׁ הַחוּצָה אֶל־הָעָיִן을 옮겼다.",
+   "strongest_objection_ko": "30절에서 라반이 반지를 본 뒤 달려간 것으로 나오므로 29절 끝은 미리 말한 것이다.",
+   "current_opinion_ko": "원문 순서대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.30",
+   "hebrew_sha256": "4cd6a593414cbd8d71a9fd418d2eceb5bbab2f154c1de867e0466a3116ed7bd1",
+   "translations": {
+    "ko": "라반은 누이의 팔에 있는 고리와 팔찌를 보고, 또 \"그 사람이 나에게 이렇게 말하였어요\" 하는 누이 리브가의 말을 듣고는 그 사람에게 갔다. 보라, 그 사람은 샘 곁 낙타들 옆에 서 있었다.",
+    "en": "As soon as he saw the ring and the bracelets on his sister's arms, and heard the words of Rebekah his sister, \"Thus the man spoke to me,\" he went to the man. And behold, he was standing by the camels at the spring.",
+    "es": "Y cuando vio el anillo y los brazaletes en los brazos de su hermana, y oyó las palabras de Rebeca su hermana, que decía: «Así me habló aquel hombre», vino a él; y he aquí que estaba junto a los camellos, junto a la fuente."
+   },
+   "reason_ko": "וַיְהִי ׀ כִּרְאֹת אֶת־הַנֶּזֶם וְאֶת־הַצְּמִדִים עַל־יְדֵי אֲחֹתוֹ, וּכְשָׁמְעוֹ … לֵאמֹר כֹּה־דִבֶּר אֵלַי הָאִישׁ, וַיָּבֹא אֶל־הָאִישׁ, וְהִנֵּה עֹמֵד עַל־הַגְּמַלִּים עַל־הָעָיִן을 옮겼다. 22절과 같이 נֶזֶם을 \"고리\", יָדַיִם을 en/es \"arms\"로 두었다.",
+   "strongest_objection_ko": "יְדֵי는 \"손\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "22절과 맞추어 \"팔\"로 두었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.31",
+   "hebrew_sha256": "86186c214ea6aac5c0b9e9ddde524841e0b570c01770e05edf863ac26b371fe9",
+   "translations": {
+    "ko": "라반이 말하였다. \"여호와께 복 받은 분이여, 들어오십시오. 왜 밖에 서 계십니까? 제가 집도 치워 놓았고 낙타들을 둘 곳도 마련해 두었습니다.\"",
+    "en": "He said, \"Come in, O blessed of YHWH. Why do you stand outside? For I have prepared the house and a place for the camels.\"",
+    "es": "Y le dijo: «Ven, bendito de YHWH; ¿por qué estás fuera? Yo he preparado la casa, y el lugar para los camellos»."
+   },
+   "reason_ko": "בּוֹא בְּרוּךְ יְהוָה(여호와의 복 받은 자, 호격), לָמָּה תַעֲמֹד בַּחוּץ, וְאָנֹכִי פִּנִּיתִי הַבַּיִת וּמָקוֹם לַגְּמַלִּים를 옮겼다.",
+   "strongest_objection_ko": "en \"For\"는 원문 וְ(그리고 내가)를 이유로 풀었다. ko \"마련해 두었습니다\"는 פִּנִּיתִי가 \"집\"과 \"장소\" 둘 다에 걸리는 것을 두 동사로 나눴다.",
+   "current_opinion_ko": "뜻이 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.32",
+   "hebrew_sha256": "169236ed35dad1d33df8da8cd8ba29f0333e38204b5c011648b7060a90b2e12d",
+   "translations": {
+    "ko": "그 사람이 집으로 들어갔다. 그가 낙타들의 짐을 풀고 낙타들에게 짚과 사료를 주고, 그의 발과 그와 함께 온 사람들의 발을 씻을 물을 주었다.",
+    "en": "So the man came into the house, and he unloaded the camels and gave straw and fodder to the camels, and water to wash his feet and the feet of the men who were with him.",
+    "es": "Entonces el hombre vino a casa; y él desató los camellos y les dio paja y forraje, y agua para lavar los pies de él y los pies de los hombres que con él venían."
+   },
+   "reason_ko": "וַיָּבֹא הָאִישׁ הַבַּיְתָה, וַיְפַתַּח הַגְּמַלִּים, וַיִּתֵּן תֶּבֶן וּמִסְפּוֹא לַגְּמַלִּים, וּמַיִם לִרְחֹץ רַגְלָיו וְרַגְלֵי הָאֲנָשִׁים אֲשֶׁר אִתּוֹ를 옮겼다. וַיְפַתַּח·וַיִּתֵּן의 주어는 명시되지 않았다.",
+   "strongest_objection_ko": "주어가 명시되지 않아 라반으로도, 종 자신으로도 읽힌다.",
+   "current_opinion_ko": "세 언어 모두 \"그가\"로 두어 해석을 덧붙이지 않았다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.33",
+   "hebrew_sha256": "9bb5f42d4b84794d6e062756d384c92ca01d71843dae30101b243f6217994355",
+   "translations": {
+    "ko": "그 앞에 먹을 것이 차려졌다. 그러나 그는 \"제 말을 하기 전에는 먹지 않겠습니다\" 하고 말하였다. 그가 \"말씀하십시오\" 하였다.",
+    "en": "Then food was set before him to eat. But he said, \"I will not eat until I have told my errand.\" He said, \"Speak on.\"",
+    "es": "Y fue puesta delante de él comida; mas él dijo: «No comeré hasta que haya dicho mi mensaje». Y él le dijo: «Habla»."
+   },
+   "reason_ko": "케티브 ויישם(lemma 3455, OSHB 태그 VQw3ms: 칼 수동 와우 연속)과 크레 וַיּוּשַׂם(lemma 7760, 호팔 \"차려졌다\")이 있다. 둘 다 수동이다. 번역은 크레를 따랐다. לֹא אֹכַל עַד אִם־דִּבַּרְתִּי דְּבָרָי, וַיֹּאמֶר דַּבֵּר를 옮겼다.",
+   "strongest_objection_ko": "케티브 자음을 능동(\"그가 차렸다\")으로 모음을 달아 읽을 수도 있으나 이는 패킷 밖 해석이다.",
+   "current_opinion_ko": "크레를 본문으로 두고, 케티브가 다른 어근(3455)으로 적혀 있음을 각주로 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "complex_markup Qere/Ketiv: 케티브 ו/יישם (lemma 3455, HC/VQw3ms), 크레 וַ/יּוּשַׂ֤ם (lemma 7760 a, HC/VHw3ms). 평평하게 하나로 합치지 않고 크레를 본문, 케티브를 각주로 밝힌다.",
+    "칠십인역(Elpenor 판, 판본 미확인) \"παρέθηκεν αὐτοῖς ἄρτους φαγεῖν … καὶ εἶπαν· λάλησον\"은 능동·복수로 옮긴다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"차려졌다\"는 읽도록 표시된 형태(크레)를 따른 것이다. 적힌 자음(케티브)은 다른 철자로 되어 있으나 뜻은 비슷하다.",
+     "en": "\"Was set\" follows the form marked for reading (Qere); the written consonants (Ketiv) have a different spelling with a similar sense.",
+     "es": "«Fue puesta» sigue la forma marcada para leer (qere); las consonantes escritas (ketiv) tienen otra grafía con sentido semejante."
+    }
+   ]
+  },
+  {
+   "id": "Gen.24.34",
+   "hebrew_sha256": "a556d4f98663a3fd7ea9b995f08dd758ccd3c023a586e06528237ae371eafd46",
+   "translations": {
+    "ko": "그가 말하였다. \"나는 아브라함의 종입니다.",
+    "en": "So he said, \"I am Abraham's servant.",
+    "es": "Entonces dijo: «Yo soy criado de Abraham."
+   },
+   "reason_ko": "וַיֹּאמַר עֶבֶד אַבְרָהָם אָנֹכִי를 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.35",
+   "hebrew_sha256": "7ae8da3fc58ea8b062cf061d6a9c7f41df9636fbec10651fef388829e0b1c97e",
+   "translations": {
+    "ko": "여호와께서 내 주인에게 큰 복을 주셔서 그가 크게 되었습니다. 여호와께서 그에게 양 떼와 소 떼, 은과 금, 남종과 여종, 낙타와 나귀를 주셨습니다.",
+    "en": "YHWH has greatly blessed my master, and he has become great; and YHWH has given him flocks and herds, silver and gold, male servants and female servants, camels and donkeys.",
+    "es": "YHWH ha bendecido mucho a mi señor, y él se ha engrandecido; y YHWH le ha dado ovejas y vacas, plata y oro, siervos y siervas, camellos y asnos."
+   },
+   "reason_ko": "וַיהוָה בֵּרַךְ אֶת־אֲדֹנִי מְאֹד, וַיִּגְדָּל, וַיִּתֶּן־לוֹ 여덟 항목을 옮겼다. וַעֲבָדִם은 결여 철자(עֲבָדִים)이다.",
+   "strongest_objection_ko": "세 언어 모두 둘째 \"여호와께서\"를 주어로 보충했다(원문은 주어 생략).",
+   "current_opinion_ko": "바로 앞 \"그가 크게 되었다\"와 주어가 혼동되지 않게 보충했다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.36",
+   "hebrew_sha256": "ccd1732b0762ad43d561cb1767d120981b4f4376aa984e02a14c6f62e4dcc38f",
+   "translations": {
+    "ko": "내 주인의 아내 사라가 늙어서 내 주인에게 아들을 낳아 주었습니다. 내 주인은 자기의 모든 것을 그 아들에게 주었습니다.",
+    "en": "And Sarah my master's wife bore a son to my master when she was old, and he has given him all that he has.",
+    "es": "Y Sara, mujer de mi señor, dio a luz en su vejez un hijo a mi señor, quien le ha dado a él todo cuanto tiene."
+   },
+   "reason_ko": "וַתֵּלֶד שָׂרָה אֵשֶׁת אֲדֹנִי בֵן לַאדֹנִי, אַחֲרֵי זִקְנָתָהּ(그 여자의 늙음 뒤에), וַיִּתֶּן־לּוֹ אֶת־כָּל־אֲשֶׁר־לוֹ를 옮겼다.",
+   "strongest_objection_ko": "ko \"내 주인은\"과 \"그 아들에게\"는 대명사를 풀었다. 원문은 \"그가 그에게 그의 모든 것을 주었다\"이다.",
+   "current_opinion_ko": "문맥상 주는 이는 아브라함, 받는 이는 아들이다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "complex_markup: 패킷 원시 XML에서 OSHB 주석 \"BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form…\"은 וַיִּתֶּן־לּ֖/וֹ 바로 뒤에 있다(다게쉬 있는 לּוֹ로 보이나 대상 낱말은 패킷만으로 확정하지 못함). WLC 꼴을 고치지 않고 그대로 옮겼다.",
+    "칠십인역(Elpenor 판, 판본 미확인) \"μετὰ τὸ γηράσαι αὐτόν\"은 \"그(남자)가 늙은 뒤에\"로 옮겨 접미사가 다르다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"늙어서\"는 사라의 늙음을 가리킨다. 칠십인역은 \"그(아브라함)가 늙은 뒤에\"라고 한다.",
+     "en": "\"When she was old\" refers to Sarah; the Septuagint has \"after he had grown old.\"",
+     "es": "«En su vejez» se refiere a Sara; la Septuaginta dice «después de que él envejeció»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.24.37",
+   "hebrew_sha256": "4a4b88f12d850c94021e2c64bedd23989d1e87e71a5a78e074806dba62be8524",
+   "translations": {
+    "ko": "내 주인이 나에게 맹세를 시키며 말하였습니다. '너는 내가 살고 있는 땅의 가나안 사람들의 딸들 가운데서 내 아들의 아내를 데려오지 마라.",
+    "en": "My master made me swear, saying, 'You shall not take a wife for my son from the daughters of the Canaanites, in whose land I dwell,",
+    "es": "Y mi señor me hizo jurar, diciendo: \"No tomarás mujer para mi hijo de las hijas de los cananeos, en cuya tierra habito;"
+   },
+   "reason_ko": "וַיַּשְׁבִּעֵנִי אֲדֹנִי לֵאמֹר, לֹא־תִקַּח אִשָּׁה לִבְנִי מִבְּנוֹת הַכְּנַעֲנִי אֲשֶׁר אָנֹכִי יֹשֵׁב בְּאַרְצוֹ를 옮겼다.",
+   "strongest_objection_ko": "ko 인용 부호를 홑따옴표로 두었다(종의 말 안의 인용).",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.38",
+   "hebrew_sha256": "256bbeffef0def37acf11b0d51c2b0b162627a59f5b39ea2ed7d8bcd5d743242",
+   "translations": {
+    "ko": "오직 너는 내 아버지의 집, 내 친족에게로 가서 내 아들의 아내를 데려와야 한다.'",
+    "en": "but you shall go to my father's house and to my clan and take a wife for my son.'",
+    "es": "sino que irás a la casa de mi padre y a mi parentela, y tomarás mujer para mi hijo\"."
+   },
+   "reason_ko": "אִם־לֹא(맹세 문형: 오직 ~하라) אֶל־בֵּית־אָבִי תֵּלֵךְ וְאֶל־מִשְׁפַּחְתִּי, וְלָקַחְתָּ אִשָּׁה לִבְנִי를 옮겼다.",
+   "strongest_objection_ko": "אִם־לֹא를 \"~하지 않으면 (화가 있다)\"으로 직역할 수 있다.",
+   "current_opinion_ko": "맹세 문형의 긍정 강조로 풀었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.39",
+   "hebrew_sha256": "045ad817f50f0a59dcade59b6acd63e6c2a6c2ce1eb4a263573ff1b3c70ca11a",
+   "translations": {
+    "ko": "내가 내 주인에게 '아마 그 여자가 나를 따라오지 않을지도 모릅니다' 하고 말하였더니,",
+    "en": "I said to my master, 'Perhaps the woman will not follow me.'",
+    "es": "Y yo dije a mi señor: \"Quizá la mujer no vendrá en pos de mí\"."
+   },
+   "reason_ko": "וָאֹמַר אֶל־אֲדֹנִי, אֻלַי לֹא־תֵלֵךְ הָאִשָּׁה אַחֲרָי를 옮겼다. אֻלַי는 5절 אוּלַי의 결여 철자이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.40",
+   "hebrew_sha256": "0da1f2d738779ed37df740ad85413df3553a58b2118c42493a8f572ae89c3a18",
+   "translations": {
+    "ko": "그가 나에게 말하였습니다. '내가 그 앞에서 걸어온 여호와께서 그의 천사를 너와 함께 보내셔서 네 길을 형통하게 하실 것이니, 너는 내 친족, 내 아버지의 집에서 내 아들의 아내를 데려올 것이다.",
+    "en": "He said to me, 'YHWH, before whom I have walked, will send his angel with you and prosper your way. You shall take a wife for my son from my clan and from my father's house.",
+    "es": "Entonces él me respondió: \"YHWH, en cuya presencia he andado, enviará su ángel contigo y prosperará tu camino; y tomarás para mi hijo mujer de mi parentela y de la casa de mi padre."
+   },
+   "reason_ko": "יְהוָה אֲשֶׁר־הִתְהַלַּכְתִּי לְפָנָיו, יִשְׁלַח מַלְאָכוֹ אִתָּךְ, וְהִצְלִיחַ דַּרְכֶּךָ, וְלָקַחְתָּ … מִמִּשְׁפַּחְתִּי וּמִבֵּית אָבִי를 옮겼다.",
+   "strongest_objection_ko": "40절 אִתָּךְ와 41절 לָךְ의 접미사는 패킷 형태 정보상 2fs(Sp2fs, 여성)이다. 듣는 이는 남성 종이어서 이례적이다.",
+   "current_opinion_ko": "원인은 확정하지 못했다. 문맥대로 남성 청자 \"너\"로 옮겼고 번역 뜻에는 영향이 없다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.41",
+   "hebrew_sha256": "86e66d2f56af715c679a4aedf992b0ae8e31a072cfce92b5295959ffc96c827d",
+   "translations": {
+    "ko": "네가 내 친족에게 가면 너는 내 맹세에서 벗어난다. 그들이 그 여자를 너에게 내주지 않더라도 너는 내 맹세에서 벗어난다.'",
+    "en": "Then you will be free from my oath, when you come to my clan. And if they will not give her to you, you will be free from my oath.'",
+    "es": "Entonces quedarás libre de mi juramento, cuando hayas llegado a mi parentela; y si no te la dieren, quedarás libre de mi juramento\"."
+   },
+   "reason_ko": "אָז תִּנָּקֶה מֵאָלָתִי, כִּי תָבוֹא אֶל־מִשְׁפַּחְתִּי, וְאִם־לֹא יִתְּנוּ לָךְ, וְהָיִיתָ נָקִי מֵאָלָתִי를 옮겼다. אָלָה는 \"저주 맹세\"이다.",
+   "strongest_objection_ko": "ko는 אָז(\"그때\")를 옮기지 않고 어순을 바꾸었다. ko/en/es 모두 יִתְּנוּ의 목적어(그 여자)를 보충했다. לָךְ는 형태 정보상 2fs이다(40절 참조).",
+   "current_opinion_ko": "목적어 보충은 문맥상 필요하다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"맹세\"로 옮긴 말(알라)은 어기면 저주를 받는 맹세를 뜻한다.",
+     "en": "\"Oath\" renders alah, an oath sworn under a curse.",
+     "es": "«Juramento» traduce alá, juramento bajo maldición."
+    }
+   ]
+  },
+  {
+   "id": "Gen.24.42",
+   "hebrew_sha256": "8c5778517dc64889b11a976d5b23f5cf8abafb96959698067eeaaf80628baf6f",
+   "translations": {
+    "ko": "오늘 내가 샘에 와서 말하였습니다. '내 주인 아브라함의 하나님 여호와여, 주께서 제가 가고 있는 길을 정말 형통하게 하고 계시다면,",
+    "en": "I came today to the spring and said, 'O YHWH, the God of my master Abraham, if indeed you are prospering the way on which I am going,",
+    "es": "Llegué, pues, hoy a la fuente, y dije: \"YHWH, Dios de mi señor Abraham, si de veras prosperas mi camino por el cual ando,"
+   },
+   "reason_ko": "וָאָבֹא הַיּוֹם אֶל־הָעָיִן, וָאֹמַר, יְהוָה אֱלֹהֵי אֲדֹנִי אַבְרָהָם, אִם־יֶשְׁךָ־נָּא מַצְלִיחַ דַּרְכִּי אֲשֶׁר אָנֹכִי הֹלֵךְ עָלֶיהָ를 옮겼다.",
+   "strongest_objection_ko": "ko \"정말\"은 נָא를 강조로 풀었다.",
+   "current_opinion_ko": "조건문의 נָא를 살린 것이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.43",
+   "hebrew_sha256": "a522e9f859aa79f3ca383c88763a6a685b31872e93f9746245a96969d420b055",
+   "translations": {
+    "ko": "보십시오, 내가 물 샘 곁에 서 있습니다. 물을 길으러 나오는 젊은 여자에게 내가 「부디 당신 물동이의 물을 조금 마시게 해 주시오」 하고 말할 때,",
+    "en": "behold, I am standing by the spring of water. Let the young woman who comes out to draw water, to whom I shall say, 'Please give me a little water from your jar to drink,'",
+    "es": "he aquí yo estoy junto a la fuente de agua; sea que la doncella que saliere por agua, a la cual dijere: \"Dame de beber, te ruego, un poco de agua de tu cántaro\","
+   },
+   "reason_ko": "הִנֵּה אָנֹכִי נִצָּב עַל־עֵין הַמָּיִם, וְהָיָה הָעַלְמָה הַיֹּצֵאת לִשְׁאֹב, וְאָמַרְתִּי אֵלֶיהָ הַשְׁקִינִי־נָא מְעַט־מַיִם מִכַּדֵּךְ를 옮겼다. 14절 נַעֲרָ 대신 עַלְמָה(젊은 여자)를 쓴다.",
+   "strongest_objection_ko": "עַלְמָה를 \"처녀\"로 옮기는 전통이 있다. 칠십인역도 \"παρθένος\"이다.",
+   "current_opinion_ko": "낱말 자체는 혼인 연령의 젊은 여자를 뜻하므로 \"젊은 여자\"로 두고 다른 역어는 각주로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"ἡ παρθένος\"; 또 \"αἱ θυγατέρες τῶν ἀνθρώπων τῆς πόλεως ἐκπορεύονται ἀντλῆσαι ὕδωρ\"를 더한다(13절과 조화)."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"젊은 여자\"(알마)는 \"처녀\"로도 옮긴다. 칠십인역은 \"처녀\"라고 한다.",
+     "en": "\"Young woman\" (almah) is also rendered \"virgin\"; the Septuagint has \"virgin.\"",
+     "es": "«Doncella» (almá) también se traduce «virgen»; la Septuaginta dice «virgen»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.24.44",
+   "hebrew_sha256": "e8a55fbb832f1c75e917d80d89b222a75af88f05582d8eebb714af10f7e11436",
+   "translations": {
+    "ko": "그 여자가 나에게 「당신도 마시고, 당신의 낙타들을 위해서도 내가 물을 길어 오겠습니다」 하면, 그 여자가 바로 여호와께서 내 주인의 아들을 위하여 정하신 여자이게 해 주십시오.'",
+    "en": "and who shall say to me, 'You drink too, and I will draw for your camels also,' let her be the woman whom YHWH has appointed for my master's son.'",
+    "es": "y ella me respondiere: \"Bebe tú también, y también para tus camellos sacaré agua\", sea ésta la mujer que destinó YHWH para el hijo de mi señor\"."
+   },
+   "reason_ko": "וְאָמְרָה אֵלַי גַּם־אַתָּה שְׁתֵה וְגַם לִגְמַלֶּיךָ אֶשְׁאָב, הִוא הָאִשָּׁה אֲשֶׁר־הֹכִיחַ יְהוָה לְבֶן־אֲדֹנִי를 옮겼다. 14절과 같이 הֹכִיחַ를 \"정하다\"로 두었다.",
+   "strongest_objection_ko": "הִוא הָאִשָּׁה는 명사절(\"그 여자가 … 여자이다\")이다. ko/en/es는 43절 וְהָיָה에 맞추어 기원(\"이게 해 주십시오\")으로 옮겼다.",
+   "current_opinion_ko": "43절 וְהָיָה 구문과 이어지는 결론으로 본다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인)은 끝에 \"καὶ ἐν τούτῳ γνώσομαι, ὅτι πεποίηκας ἔλεος τῷ κυρίῳ μου ῾Αβραάμ\"을 더한다(14절과 조화)."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.24.45",
+   "hebrew_sha256": "ac30953a35193fe92a28a3e81386faa885b352c08b93ccb1eed0bc7b158c7a20",
+   "translations": {
+    "ko": "내가 마음속으로 말을 다 마치기도 전에, 보라, 리브가가 물동이를 어깨에 메고 나오고 있었습니다. 그 여자가 샘으로 내려가 물을 길었습니다. 내가 그 여자에게 「부디 나에게 마시게 해 주시오」 하고 말하였더니,",
+    "en": "Before I had finished speaking in my heart, behold, Rebekah was coming out with her water jar on her shoulder, and she went down to the spring and drew water. I said to her, \"Please let me drink.\"",
+    "es": "Antes que acabase de hablar en mi corazón, he aquí Rebeca, que salía con su cántaro sobre su hombro; y descendió a la fuente, y sacó agua; y le dije: «Te ruego que me des de beber»."
+   },
+   "reason_ko": "אֲנִי טֶרֶם אֲכַלֶּה לְדַבֵּר אֶל־לִבִּי, וְהִנֵּה רִבְקָה יֹצֵאת וְכַדָּהּ עַל־שִׁכְמָהּ, וַתֵּרֶד הָעַיְנָה וַתִּשְׁאָב, וָאֹמַר אֵלֶיהָ הַשְׁקִינִי נָא를 옮겼다.",
+   "strongest_objection_ko": "분사 יֹצֵאת를 진행으로 옮겼다.",
+   "current_opinion_ko": "15절처럼 진행으로 맞추었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.24.33",
+    "question_ko": "케티브 ויישם / 크레 וַיּוּשַׂם(수동). 칠십인역(Elpenor 판) \"παρέθηκεν\"은 능동이다. 뜻(음식이 차려짐)은 크게 다르지 않다."
+   },
+   {
+    "verses": "Gen.24.36",
+    "question_ko": "OSHB/BHS 주석은 וַיִּתֶּן־לּוֹ 뒤에 있다(대상 미확정). 이와 별도로 זִקְנָתָהּ(그 여자의 늙음)를 칠십인역은 \"μετὰ τὸ γηράσαι αὐτόν\"(그가 늙은 뒤)로 접미사가 다르다. 대본 차이인지 판단하지 못했다."
+   },
+   {
+    "verses": "Gen.24.43-44",
+    "question_ko": "칠십인역은 43절에 \"성 사람들의 딸들\"을, 44절 끝에 \"이것으로 … 알겠다\"를 더한다. 14절과의 조화로 보인다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T02:21:09.034123+00:00",
+    "excerpt": "Gen.24.33 <w type=\"x-ketiv\">ו/יישם</w> … <rdg type=\"x-qere\">וַ/יּוּשַׂ֤ם</rdg>; Gen.24.36 note placed after וַ/יִּתֶּן־לּ֖/וֹ: \"BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form…\"",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Genesis 24, part 3 (Elpenor / ellopos.net; edition not named on the page)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/24.asp?pg=3",
+    "accessed_utc": "2026-12-10T05:00:00Z (approximate: run time)",
+    "excerpt": "24:27 \"ὃς οὐκ ἐγκατέλιπε τὴν δικαιοσύνην αὐτοῦ καὶ τὴν ἀλήθειαν … ἐμέ τε εὐώδωκε Κύριος\"",
+    "via": "web-fetch subagent in this session"
+   },
+   {
+    "name": "Septuagint Genesis 24, part 4 (Elpenor / ellopos.net)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/24.asp?pg=4",
+    "accessed_utc": "2026-12-10T05:00:00Z (approximate: run time)",
+    "excerpt": "24:33 \"καὶ παρέθηκεν αὐτοῖς ἄρτους φαγεῖν … καὶ εἶπαν· λάλησον.\"; 24:36 \"μετὰ τὸ γηράσαι αὐτόν\"",
+    "via": "web-fetch subagent in this session"
+   },
+   {
+    "name": "Septuagint Genesis 24, part 5 (Elpenor / ellopos.net)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/24.asp?pg=5",
+    "accessed_utc": "2026-12-10T05:00:00Z (approximate: run time)",
+    "excerpt": "24:43 \"καὶ αἱ θυγατέρες τῶν ἀνθρώπων τῆς πόλεως ἐκπορεύονται ἀντλῆσαι ὕδωρ, καὶ ἔσται ἡ παρθένος\"; 24:44 \"καὶ ἐν τούτῳ γνώσομαι, ὅτι πεποίηκας ἔλεος τῷ κυρίῳ μου ῾Αβραάμ.\"",
+    "via": "web-fetch subagent in this session"
+   }
+  ],
+  "assessment_ko": "33절은 크레를 본문, 케티브를 각주로 둔다. 36절 접미사 차이는 칠십인역 대본 차이 후보이나 증거가 부족하여 각주로만 둔다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. Elpenor 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진(33·36절 포함)은 보지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "24:36 OSHB 주석 위치를 זִקְנָתָהּ로 잘못 적음(실제는 וַיִּתֶּן־לּוֹ 뒤)",
+    "24:39 ko \"어떻게 합니까?\" 추가",
+    "24:44 en/es גַּם־אַתָּה 누락",
+    "24:32 ko \"그 사람과\"가 주어 중립 정책과 어긋남",
+    "24:25 반론·의견 모순",
+    "24:41 목적어 보충을 ko에만 적음",
+    "24:40·41 2fs 설명 근거 없음, 41절 누락",
+    "24:42 분사 시제·נָא 역어 불일치, ko \"이\"",
+    "24:29 ko \"바깥 샘\" 수식 오류",
+    "24:38·40·41 מִשְׁפַּחְתִּי 역어 불일치",
+    "24:24 es 문법",
+    "칠십인역 pg=3 항목 없음, en/es 중첩 인용부호"
+   ],
+   "fixed": [
+    "24:36 위치 수정, 접미사 문제 분리",
+    "24:39 ko 평서 가정",
+    "24:44 en \"You drink too\", es \"Bebe tú también\"",
+    "24:32 ko \"그의 발과\"",
+    "24:25 반론 수정, en \"also room\"",
+    "24:41 세 언어 보충으로 기록",
+    "24:40·41 \"원인 미확정\"",
+    "24:42 세 언어 \"정말/indeed/de veras\" + 진행",
+    "24:29 ko 수정",
+    "ko \"친족\", es \"parentela\"",
+    "24:24 es 수정",
+    "pg=3 항목 분리, 37~44절 en/es 인용부호 수정"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "24:33 케티브 형태 VQw3ms는 칼 수동인데 능동으로 설명",
+    "24:36 주석 위치(A와 같음)",
+    "24:24 es 뜻 오류",
+    "24:39 ko 질문 추가(A와 같음)",
+    "24:35 en/es 둘째 주어가 주인으로 읽힘",
+    "24:40·41 휴지형 근거 없음(A와 같음)",
+    "24:27 ko \"찬양합니다\" 서법 불일치",
+    "24:25 모순·en 셋째 גַּם 누락",
+    "24:44 גַּם 누락(A와 같음)",
+    "24:42 נָא·분사(A와 같음)",
+    "칠십인역 pg=3 출처 불일치",
+    "24:41 보충 기록(A와 같음)"
+   ],
+   "fixed": [
+    "24:33 케티브/크레 모두 수동으로 바로잡고 능동 읽기는 패킷 밖 해석으로 명시, 각주 수정",
+    "24:36 A와 같이",
+    "24:24 es 수정",
+    "24:39 A와 같이",
+    "24:35 en/es에 YHWH 주어 보충",
+    "24:40·41 A와 같이",
+    "24:27 ko \"복되시도다\"",
+    "24:25 A와 같이",
+    "24:44 A와 같이",
+    "24:42 A와 같이",
+    "pg=3 항목 분리",
+    "24:41 A와 같이"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
