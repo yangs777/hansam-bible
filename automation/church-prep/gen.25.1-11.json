@@ -1,0 +1,294 @@
+{
+ "unit_id": "gen.25.1-11",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T05:50:00Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.25.1-11.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트(Elpenor, 25장 1쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 발췌는 그 보고 그대로이다. 이름 음역은 관례를 따랐다. 이 도시에(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.25.1",
+   "hebrew_sha256": "0c0ed1fa8c6fc23036a7fc913391989ce21b46a7fc7045f43908764861bfcd37",
+   "translations": {
+    "ko": "아브라함이 다시 아내를 맞았는데, 그 여자의 이름은 그두라였다.",
+    "en": "Abraham took another wife, whose name was Keturah.",
+    "es": "Abraham tomó otra mujer, cuyo nombre era Cetura."
+   },
+   "reason_ko": "וַיֹּסֶף אַבְרָהָם וַיִּקַּח אִשָּׁה(다시 했다+맞았다: 반복 관용), וּשְׁמָהּ קְטוּרָה를 옮겼다.",
+   "strongest_objection_ko": "וַיֹּסֶף를 \"또/다시\"로 옮겼다. 사라 생전의 일인지 사후의 일인지는 원문이 밝히지 않는다.",
+   "current_opinion_ko": "연대를 덧붙이지 않았다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.2",
+   "hebrew_sha256": "c499997996724482c5abfbabab54f8fdc2603fca3ea2e8a0dae6d5091c53af94",
+   "translations": {
+    "ko": "그 여자는 그에게 시므란과 욕산과 므단과 미디안과 이스박과 수아를 낳아 주었다.",
+    "en": "She bore him Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah.",
+    "es": "Ella le dio a luz a Zimrán, Jocsán, Medán, Madián, Isbac y Súa."
+   },
+   "reason_ko": "וַתֵּלֶד לוֹ 여섯 이름을 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.3",
+   "hebrew_sha256": "a22e44663212f99c6c56f4dc0a9a08033c799fabf7905704381366cbeb4c0710",
+   "translations": {
+    "ko": "욕산은 스바와 드단을 낳았고, 드단의 자손은 앗수림과 르두심과 르움밈이었다.",
+    "en": "Jokshan fathered Sheba and Dedan. The sons of Dedan were Asshurim, Letushim, and Leummim.",
+    "es": "Jocsán engendró a Seba y a Dedán; y los hijos de Dedán fueron Asurim, Letusim y Leumim."
+   },
+   "reason_ko": "וְיָקְשָׁן יָלַד אֶת־שְׁבָא וְאֶת־דְּדָן, וּבְנֵי דְדָן הָיוּ אַשּׁוּרִם וּלְטוּשִׁים וּלְאֻמִּים(형태 정보상 고유명사)을 옮겼다.",
+   "strongest_objection_ko": "복수 어미 -ים은 족속 이름일 수 있다.",
+   "current_opinion_ko": "세 언어 모두 음역으로 맞추었다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인)은 \"τὸν Θαιμὰν\"과 \"Ραγουὴλ καὶ Ναβδεὴλ\"을 더한다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "칠십인역(Elpenor 판, 판본 미확인)은 욕산의 아들로 테만(Θαιμάν)을, 드단의 아들로 라구엘(Ραγουήλ)과 나브데엘(Ναβδεήλ)을 더한다.",
+     "en": "The Septuagint (Elpenor text, edition unidentified) adds Thaiman among Jokshan's sons and Raguel and Nabdeel among Dedan's sons.",
+     "es": "La Septuaginta (texto de Elpenor, edición no identificada) añade a Taimán entre los hijos de Jocsán, y a Ragüel y Nabdeel entre los de Dedán."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.4",
+   "hebrew_sha256": "d37a5f47ea171fa5a5b4d75e7307319d19bf38f0f0ead8c8d001e89724252618",
+   "translations": {
+    "ko": "미디안의 아들은 에바와 에벨과 하녹과 아비다와 엘다아였다. 이들은 모두 그두라의 아들들이었다.",
+    "en": "The sons of Midian were Ephah, Epher, Hanoch, Abida, and Eldaah. All these were the sons of Keturah.",
+    "es": "Y los hijos de Madián: Efa, Efer, Hanoc, Abida y Elda. Todos estos fueron hijos de Cetura."
+   },
+   "reason_ko": "וּבְנֵי מִדְיָן 다섯 이름, כָּל־אֵלֶּה בְּנֵי קְטוּרָה를 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.5",
+   "hebrew_sha256": "85f53cc39e5181e002ee6a89e4d5c9a01e28d230b8908953b4efb616fd26ec8a",
+   "translations": {
+    "ko": "아브라함은 자기의 모든 것을 이삭에게 주었다.",
+    "en": "Abraham gave all he had to Isaac.",
+    "es": "Y Abraham dio todo cuanto tenía a Isaac."
+   },
+   "reason_ko": "וַיִּתֵּן אַבְרָהָם אֶת־כָּל־אֲשֶׁר־לוֹ לְיִצְחָק을 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.6",
+   "hebrew_sha256": "112a9d43b9439b39c77bceb38a724687940107865dd84a5c44772c2f4ac024c6",
+   "translations": {
+    "ko": "그러나 아브라함은 자기 첩들의 아들들에게는 선물을 주어, 자기가 아직 살아 있을 때 그들을 자기 아들 이삭에게서 떠나 동쪽, 곧 동방 땅으로 보냈다.",
+    "en": "But to the sons of his concubines Abraham gave gifts, and while he was still living he sent them away from his son Isaac, eastward to the east country.",
+    "es": "Pero a los hijos de sus concubinas dio Abraham dones, y, mientras Abraham aún vivía, los envió lejos de Isaac su hijo, hacia el oriente, a la tierra oriental."
+   },
+   "reason_ko": "וְלִבְנֵי הַפִּילַגְשִׁים אֲשֶׁר לְאַבְרָהָם(목적어 앞세움), נָתַן אַבְרָהָם מַתָּנֹת, וַיְשַׁלְּחֵם מֵעַל יִצְחָק בְּנוֹ בְּעוֹדֶנּוּ חַי, קֵדְמָה אֶל־אֶרֶץ קֶדֶם을 옮겼다. \"그러나\"는 5절과의 대비(목적어 앞세움)를 드러낸다.",
+   "strongest_objection_ko": "הַפִּילַגְשִׁים이 누구인지 원문은 밝히지 않는다. \"그러나\"는 원문의 וְ와 목적어를 앞세운 어순에서 읽어 낸 대비 해석이다.",
+   "current_opinion_ko": "목적어를 앞세운 대비 구문이라 최소 보충으로 두었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.7",
+   "hebrew_sha256": "57d1ae7eab6d4f9121c79aa104af11adafc720a8536cec4a50bdc1d273b1776d",
+   "translations": {
+    "ko": "아브라함이 산 햇수는 모두 백일흔다섯 해였다.",
+    "en": "These are the days of the years of Abraham's life, which he lived: a hundred and seventy-five years.",
+    "es": "Y estos fueron los días de los años de la vida de Abraham que vivió: ciento setenta y cinco años."
+   },
+   "reason_ko": "וְאֵלֶּה יְמֵי שְׁנֵי־חַיֵּי אַבְרָהָם אֲשֶׁר־חָי, מְאַת שָׁנָה וְשִׁבְעִים שָׁנָה וְחָמֵשׁ שָׁנִים을 옮겼다.",
+   "strongest_objection_ko": "ko는 \"이것이 … 날들이다\"라는 구조를 줄였다. en/es는 직역이다.",
+   "current_opinion_ko": "ko는 \"산\"(חָי)을 살리고 구조만 줄였다. 뜻은 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.8",
+   "hebrew_sha256": "731daba4cfa652956588c73c386115bd5219e1af99a132a2938e7cb619b47187",
+   "translations": {
+    "ko": "아브라함은 숨을 거두고, 좋은 노년에 늙고 만족하여 죽어 자기 백성에게로 거두어졌다.",
+    "en": "Abraham breathed his last and died in a good old age, an old man and satisfied, and was gathered to his people.",
+    "es": "Y exhaló el espíritu, y murió Abraham en buena vejez, anciano y satisfecho, y fue reunido con su pueblo."
+   },
+   "reason_ko": "וַיִּגְוַע וַיָּמָת אַבְרָהָם בְּשֵׂיבָה טוֹבָה זָקֵן וְשָׂבֵעַ, וַיֵּאָסֵף אֶל־עַמָּיו(니팔: 모아지다·거두어지다)를 옮겼다. WLC는 שָׂבֵעַ 뒤에 \"날들\"(יָמִים)이 없다.",
+   "strongest_objection_ko": "וַיֵּאָסֵף(거두어졌다)는 죽음을 가리키는 관용 표현이다.",
+   "current_opinion_ko": "세 언어 모두 수동으로 두었다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"πρεσβύτης καὶ πλήρης ἡμερῶν\"은 \"날들이 가득한\"으로 \"날들\"을 더한다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "칠십인역은 \"늙고 날수가 가득하여\"라고 한다.",
+     "en": "The Septuagint has \"old and full of days.\"",
+     "es": "La Septuaginta dice «anciano y lleno de días»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.9",
+   "hebrew_sha256": "39b932530f3ccc1d1a442efcf6dd79246f4b5675825018a2608ab910e0a86ede",
+   "translations": {
+    "ko": "그의 아들들인 이삭과 이스마엘이 그를 마므레 앞, 헷 사람 소할의 아들 에브론의 밭에 있는 막벨라 굴에 장사하였다.",
+    "en": "Isaac and Ishmael his sons buried him in the cave of Machpelah, in the field of Ephron the son of Zohar the Hittite, facing Mamre,",
+    "es": "Y lo sepultaron Isaac e Ismael sus hijos en la cueva de Macpela, en la heredad de Efrón hijo de Zohar heteo, que está frente a Mamre,"
+   },
+   "reason_ko": "וַיִּקְבְּרוּ אֹתוֹ יִצְחָק וְיִשְׁמָעֵאל בָּנָיו, אֶל־מְעָרַת הַמַּכְפֵּלָה, אֶל־שְׂדֵה עֶפְרֹן בֶּן־צֹחַר הַחִתִּי, אֲשֶׁר עַל־פְּנֵי מַמְרֵא를 옮겼다.",
+   "strongest_objection_ko": "עַל־פְּנֵי는 방향(동쪽)으로 풀이되기도 하나 이는 패킷 밖 해석이다.",
+   "current_opinion_ko": "히브리어 עַל־פְּנֵי(얼굴 위/앞)를 따라 \"앞/facing/frente a\"로 맞추었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.10",
+   "hebrew_sha256": "1d02483446634908ff22ac9fce53cdef469cd94bd4e17ba81ee2462a4f980abc",
+   "translations": {
+    "ko": "그 밭은 아브라함이 헷의 자손들에게서 산 밭이다. 거기에 아브라함이 그의 아내 사라와 함께 장사되었다.",
+    "en": "the field that Abraham purchased from the sons of Heth. There Abraham was buried, with Sarah his wife.",
+    "es": "heredad que compró Abraham de los hijos de Het; allí fue sepultado Abraham, y Sara su mujer."
+   },
+   "reason_ko": "הַשָּׂדֶה אֲשֶׁר־קָנָה אַבְרָהָם מֵאֵת בְּנֵי־חֵת, שָׁמָּה קֻבַּר(푸알 단수) אַבְרָהָם וְשָׂרָה אִשְׁתּוֹ를 옮겼다.",
+   "strongest_objection_ko": "קֻבַּר는 단수 수동이라 첫 주어 아브라함에 맞는다.",
+   "current_opinion_ko": "세 언어 모두 아브라함을 주어로 두고 사라를 덧붙였다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.11",
+   "hebrew_sha256": "bb571d08b29d37996fa74fe30438af1304a5a777c25dccbf86b5d1b30474c100",
+   "translations": {
+    "ko": "아브라함이 죽은 뒤에 하나님이 그의 아들 이삭에게 복을 주셨다. 이삭은 브엘라해로이 근처에서 살았다.",
+    "en": "After the death of Abraham, God blessed Isaac his son. And Isaac settled near Beer-lahai-roi.",
+    "es": "Después de la muerte de Abraham, Dios bendijo a Isaac su hijo; y habitó Isaac junto a Beer-lajai-roí."
+   },
+   "reason_ko": "וַיְהִי אַחֲרֵי מוֹת אַבְרָהָם, וַיְבָרֶךְ אֱלֹהִים אֶת־יִצְחָק בְּנוֹ, וַיֵּשֶׁב יִצְחָק עִם־בְּאֵר לַחַי רֹאִי(곁에)를 옮겼다.",
+   "strongest_objection_ko": "עִם은 \"~와 함께/곁에\"이다.",
+   "current_opinion_ko": "\"근처/near/junto a\"로 맞추었다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"παρὰ τὸ φρέαρ τῆς ὁράσεως\"(환상의 우물 곁)."
+   ],
+   "footnote_candidates": []
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.25.3",
+    "question_ko": "칠십인역(Elpenor 판)은 \"Θαιμὰν\"과 \"Ραγουὴλ καὶ Ναβδεὴλ\"을 더한다. 족보 확장으로 보이나 대본 차이인지 판단하지 못했다."
+   },
+   {
+    "verses": "Gen.25.8",
+    "question_ko": "WLC וְשָׂבֵעַ(만족하여) 뒤에 \"날들\"이 없다. 칠십인역 \"πλήρης ἡμερῶν\"은 \"날들\"을 더한다. 히브리 사본 증거는 확인하지 못했다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T02:31:34.243376+00:00",
+    "excerpt": "Gen.25.8 בְּשֵׂיבָ֥ה טוֹבָ֖ה זָקֵ֣ן וְשָׂבֵ֑עַ",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Genesis 25, part 1 (Elpenor / ellopos.net; edition not named on the page)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/25.asp?pg=1",
+    "accessed_utc": "2026-12-10T05:50:00Z (approximate: run time)",
+    "excerpt": "25:3 \"Ἰεζὰν δὲ ἐγέννησε καὶ τὸν Θαιμὰν τὸν Σαβὰ καὶ τὸν Δεδάν· υἱοὶ δὲ Δεδὰν ἐγένοντο Ραγουὴλ καὶ Ναβδεὴλ καὶ ᾿Ασσουριεὶμ καὶ Λατουσιεὶμ καὶ Λαωμείμ.\" (보조 에이전트 보고, 원 페이지 미대조); 25:8 \"πρεσβύτης καὶ πλήρης ἡμερῶν\"; 25:11 \"παρὰ τὸ φρέαρ τῆς ὁράσεως\"",
+    "via": "web-fetch subagent in this session"
+   }
+  ],
+  "assessment_ko": "의미를 크게 바꾸는 히브리 자음 이형은 확인하지 못했다. 8절 \"날들\"과 3절 추가 이름은 각주 후보로 둔다. 소유자 규칙(2026-11-27, WORKER.md 6단계)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경(8절 \"날들\" 여부 포함), 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. Elpenor 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진은 보지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:2 es \"Zimram\" 철자",
+    "25:3 reason \"족속 이름\" 단정(형태 정보는 고유명사)",
+    "25:3 칠십인역 발췌가 일부라 \"더한다\" 판단 불가",
+    "25:4 בְּנֵי 역어 불일치",
+    "25:6 \"원문에 없는 접속사\" 설명 오류(וְ 있음)",
+    "25:7 ko \"산\" 누락, \"누린\" 뉘앙스",
+    "25:8 ko \"좋은 나이\"로 שֵׂיבָה 약화",
+    "25:8 es \"fue unido\"",
+    "25:9 \"23장처럼\"·\"동쪽\" 근거 없음",
+    "25:10 노트 모순, ko 주어 구조",
+    "25:10 ko \"헷 사람들\" 구별",
+    "baseline WLC 4.20, 칠십인역 미대조"
+   ],
+   "fixed": [
+    "25:2 es \"Zimrán\"",
+    "25:3 reason 수정",
+    "25:3 보조 에이전트 보고의 전체 절을 발췌에 넣음(앗수림 등도 있음 → \"더한다\" 유지), 미대조 표시",
+    "25:4 세 언어 \"아들들/sons/hijos\"",
+    "25:6 설명 수정",
+    "25:7 ko \"산 햇수는 모두\"",
+    "25:8 ko \"좋은 노년에\"",
+    "25:8 es \"fue reunido con\"",
+    "25:9 근거를 히브리어로, \"동쪽\"은 패킷 밖 해석으로",
+    "25:10 노트 정리, ko \"사라와 함께\"",
+    "25:10 ko \"헷의 자손들\"",
+    "baseline은 WORKER.md 지정 표기라 유지"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:6 접속사 설명(A와 같음)",
+    "25:6 es \"él\"이 이삭으로 읽힘",
+    "25:7 ko(A와 같음)",
+    "25:8 ko·es(A와 같음)",
+    "25:8 reason \"모여 들어가다\" 능동처럼 읽힘",
+    "25:9 ko \"아들\"이 이삭에게만 걸림",
+    "25:9 \"23장처럼\"(A와 같음)",
+    "25:10 모순(A와 같음)",
+    "25:3 각주 이름 표기 방식 불일치",
+    "25:3 각주 근거 일부·판본 미확인",
+    "25:11 וַיְהִי 처리 불일치"
+   ],
+   "fixed": [
+    "25:6 A와 같이",
+    "25:6 es \"mientras Abraham aún vivía\"",
+    "25:7·8 A와 같이",
+    "25:8 reason 수정",
+    "25:9 ko \"아들들인\"",
+    "25:9·10 A와 같이",
+    "25:3 각주를 그리스식 이름(원어 병기)으로 통일",
+    "25:3 각주에 판본 미확인 표시",
+    "25:11 es \"Y sucedió\" 삭제"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
