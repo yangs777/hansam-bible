@@ -1,0 +1,509 @@
+{
+ "unit_id": "gen.30.1-22",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T12:42:54Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.30.1-22.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. en/es는 기존 역본 문투를 피해 독자적 문장으로 썼다. 역어 일관성을 위해 이 작업자의 29장 준비 자료(שִׁפְחָה, 완곡어 \"들어가다\") 역어에 맞추었으므로 그 자료로부터 독립적이지는 않다. 본문 근거로는 공개 칠십인역 사이트(Elpenor, 30장 1-3쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 인용은 그 보고의 낱말 단위 인용이며 원 페이지와 대조하지 않았다. 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.30.1",
+   "hebrew_sha256": "3482fca5cadeeac1e1409d50e035610f84dd2c2454b4bd1aab920536c80e6dc1",
+   "translations": {
+    "ko": "라헬은 자기가 야곱에게 아이를 낳아 주지 못하는 것을 보고 언니를 시샘하였다. 라헬이 야곱에게 말하였다. \"내게 아이들을 주세요. 그렇지 않으면 나는 죽어요.\"",
+    "en": "Rachel saw that she was bearing Jacob no children, and she grew jealous of her sister. She said to Jacob, \"Give me children, or else I am a dead woman.\"",
+    "es": "Raquel, al ver que no le daba hijos a Jacob, sintió celos de su hermana y le dijo a Jacob: «Dame hijos; si no, me muero»."
+   },
+   "reason_ko": "וַתֵּרֶא רָחֵל כִּי לֹא יָלְדָה לְיַעֲקֹב וַתְּקַנֵּא רָחֵל בַּאֲחֹתָהּ וַתֹּאמֶר אֶל־יַעֲקֹב הָבָה־לִּי בָנִים וְאִם־אַיִן מֵתָה אָנֹכִי.",
+   "strongest_objection_ko": "בָנִים은 \"아들들\"이자 \"자녀\"이다. מֵתָה אָנֹכִי(분사)는 \"죽은 목숨이다/죽겠다\".",
+   "current_opinion_ko": "세 언어 모두 넓은 뜻(아이들/children/hijos)으로 맞췄다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.2",
+   "hebrew_sha256": "baeb77480302416bac283b694cce5525d0742b69c2af834f7231416212cfa83b",
+   "translations": {
+    "ko": "야곱은 라헬에게 화를 내며 말하였다. \"당신의 태에 아이를 주지 않으신 분은 하나님이신데, 내가 하나님을 대신하기라도 한단 말이오?\"",
+    "en": "Jacob's anger flared against Rachel. \"Do I stand in God's stead?\" he said. \"It is he who has denied you the fruit of the womb.\"",
+    "es": "Jacob se enfureció con Raquel y le dijo: «¿Acaso ocupo yo el lugar de Dios, que es quien te ha negado el fruto del vientre?»."
+   },
+   "reason_ko": "וַיִּחַר־אַף יַעֲקֹב בְּרָחֵל וַיֹּאמֶר הֲתַחַת אֱלֹהִים אָנֹכִי אֲשֶׁר־מָנַע מִמֵּךְ פְּרִי־בָטֶן.",
+   "strongest_objection_ko": "ko는 관계절(태의 열매를 막으신)을 앞으로 옮겼다. פְּרִי־בָטֶן(태의 열매)을 en은 \"bearing children\"으로 풀었다.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.3",
+   "hebrew_sha256": "26723e986b3d50d05e3eb969fa31fccd016c1d147a4de36203324d8f928f480b",
+   "translations": {
+    "ko": "라헬이 말하였다. \"여기 내 여종 빌하가 있으니 그에게 들어가세요. 그가 내 무릎 위에서 아이를 낳으면, 나도 그를 통해 자식을 얻게 될 거예요.\"",
+    "en": "She said, \"Here is my servant Bilhah. Go in to her, so that she may give birth on my knees and I too may be built up through her.\"",
+    "es": "Ella dijo: «Aquí tienes a mi sierva Bilhá; llégate a ella, para que dé a luz sobre mis rodillas y así también yo tenga familia por medio de ella»."
+   },
+   "reason_ko": "הִנֵּה אֲמָתִי בִלְהָה בֹּא אֵלֶיהָ וְתֵלֵד עַל־בִּרְכַּי וְאִבָּנֶה(니팔: 세워지다) גַם־אָנֹכִי מִמֶּנָּה. אָמָה는 שִׁפְחָה와 다른 낱말이라 ko \"여종\", en \"servant\", es \"sierva\"로 했다.",
+   "strongest_objection_ko": "\"무릎 위에서 낳다\"는 입양·인정의 관습 표현으로 보이나 원문은 설명하지 않는다. וְאִבָּנֶה(내가 세워지리라)는 בֵּן(아들)과 말놀이이다. ko \"자식을 얻게\", es \"tenga familia\"는 풀이, en \"be built up\"은 직역이다.",
+   "current_opinion_ko": "직역을 각주 후보로 둔다. 성적 표현은 완곡어(\"들어가다/go in to/llegarse a\")만 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "직역하면 \"나도 그를 통해 세워지리라\". \"세워지다\"는 \"아들\"과 소리가 비슷하다.",
+     "en": "Literally \"be built up\"; the verb echoes the word for \"son.\"",
+     "es": "Literalmente «ser edificada»; el verbo evoca la palabra «hijo»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.30.4",
+   "hebrew_sha256": "057d084e61670d10c3caed88059d057c014323fd081dd2dd50900530a670cc38",
+   "translations": {
+    "ko": "라헬은 자기 여종 빌하를 야곱에게 아내로 주었고, 야곱은 그에게 들어갔다.",
+    "en": "So she gave him her slave woman Bilhah as a wife, and Jacob went in to her.",
+    "es": "Así que le dio por mujer a su esclava Bilhá, y Jacob se llegó a ella."
+   },
+   "reason_ko": "וַתִּתֶּן־לוֹ אֶת־בִּלְהָה שִׁפְחָתָהּ לְאִשָּׁה וַיָּבֹא אֵלֶיהָ יַעֲקֹב. 이 절은 שִׁפְחָה이다(\"여종/slave woman/esclava\").",
+   "strongest_objection_ko": "ko는 3절 אָמָה와 4절 שִׁפְחָה를 모두 \"여종\"으로 옮겨 구별이 사라졌다. לְאִשָּׁה는 \"아내\" 또는 \"첩의 지위\"로 읽힐 수 있다.",
+   "current_opinion_ko": "ko에서 두 낱말 구별은 각주 없이 둔다(뜻 차이 작음).",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.5",
+   "hebrew_sha256": "9de1336ca8d233797ea5317893ec31be544ae709ed992d6d77ba3f968bd12bf2",
+   "translations": {
+    "ko": "빌하가 임신하여 야곱에게 아들을 낳아 주었다.",
+    "en": "Bilhah conceived and bore Jacob a son.",
+    "es": "Bilhá quedó encinta y le dio a Jacob un hijo."
+   },
+   "reason_ko": "וַתַּהַר בִּלְהָה וַתֵּלֶד לְיַעֲקֹב בֵּן.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.6",
+   "hebrew_sha256": "d734a1a93febc3e4f9d84f378bafa9f4707bf8c8eed6e6b693990594b1991c46",
+   "translations": {
+    "ko": "라헬이 말하였다. \"하나님께서 내 억울함을 풀어 주시고 내 소리도 들으셔서 내게 아들을 주셨다.\" 그래서 그 이름을 단이라 하였다.",
+    "en": "Then Rachel said, \"God has judged in my favor; he has heard my plea and given me a son.\" For that reason she named him Dan.",
+    "es": "Raquel dijo: «Dios me ha hecho justicia; ha escuchado mi voz y me ha dado un hijo». Por eso lo llamó Dan."
+   },
+   "reason_ko": "דָּנַנִּי אֱלֹהִים וְגַם שָׁמַע בְּקֹלִי וַיִּתֶּן־לִי בֵּן עַל־כֵּן קָרְאָה שְׁמוֹ דָּן. דִּין(재판하다)/דָּן 말놀이.",
+   "strongest_objection_ko": "דָּנַנִּי는 \"나를 재판하셨다/내 사정을 판결하셨다\"이다. ko \"억울함을 풀어 주시고\"는 풀이이다.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"단\"은 \"판결하다\"와 소리가 비슷하다.",
+     "en": "\"Dan\" echoes \"judged.\"",
+     "es": "«Dan» evoca «juzgar»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.30.7",
+   "hebrew_sha256": "53cc6a4591bf589b4fdcbd705e477ddc38263e0f71e3e9f1412d04689aae0a83",
+   "translations": {
+    "ko": "라헬의 여종 빌하가 또 임신하여 야곱에게 둘째 아들을 낳아 주었다.",
+    "en": "Bilhah, Rachel's slave woman, conceived again and bore Jacob a second son.",
+    "es": "Bilhá, la esclava de Raquel, volvió a quedar encinta y le dio a Jacob un segundo hijo."
+   },
+   "reason_ko": "וַתַּהַר עוֹד וַתֵּלֶד בִּלְהָה שִׁפְחַת רָחֵל בֵּן שֵׁנִי לְיַעֲקֹב.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.8",
+   "hebrew_sha256": "8e4832b108ab4169d1566b6dc714a56fae5cb895ce03c28f495ab1032e1c6cc7",
+   "translations": {
+    "ko": "라헬이 말하였다. \"내가 언니와 하나님의 씨름을 겨루어 이기기도 했다.\" 그래서 그 이름을 납달리라 하였다.",
+    "en": "Rachel said, \"I have wrestled God's wrestlings with my sister, and I have prevailed.\" So she named him Naphtali.",
+    "es": "Raquel dijo: «He luchado las luchas de Dios con mi hermana, y he vencido». Y lo llamó Neftalí."
+   },
+   "reason_ko": "נַפְתּוּלֵי אֱלֹהִים נִפְתַּלְתִּי עִם־אֲחֹתִי גַּם־יָכֹלְתִּי וַתִּקְרָא שְׁמוֹ נַפְתָּלִי. פתל(비틀다/씨름하다)/נַפְתָּלִי 말놀이.",
+   "strongest_objection_ko": "נַפְתּוּלֵי אֱלֹהִים은 \"하나님의 씨름\"(하나님과 관련된 씨름)일 수도, 최상급 \"엄청난 씨름\"일 수도 있다. 칠십인역 보고는 \"하나님이 나를 도우셨다\"로 다르다(보조 에이전트 보고, 원 페이지 미대조, 참고용). גַּם־יָכֹלְתִּי의 גַּם은 \"~도/정말\"이다.",
+   "current_opinion_ko": "세 언어를 직역(\"하나님의 씨름/God's wrestlings/luchas de Dios\")으로 맞추고 최상급을 각주 후보로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"엄청난 씨름\"(\"하나님의\"가 최상급을 나타내는 표현일 수 있다).",
+     "en": "Or \"mighty struggles\" (\"of God\" may express a superlative).",
+     "es": "O «luchas enormes» («de Dios» puede expresar un superlativo)."
+    },
+    {
+     "ko": "\"납달리\"는 \"씨름하다\"와 소리가 비슷하다.",
+     "en": "\"Naphtali\" echoes \"struggled.\"",
+     "es": "«Neftalí» evoca «luchar»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.30.9",
+   "hebrew_sha256": "41b488900d657644e6d882cae7943139235057eaf660582d35d84ffe2fb81cf6",
+   "translations": {
+    "ko": "레아는 자기가 아이 낳기를 멈춘 것을 보고 자기 여종 실바를 데려다가 야곱에게 아내로 주었다.",
+    "en": "When Leah saw that she had stopped bearing, she took her slave woman Zilpah and gave her to Jacob as a wife.",
+    "es": "Lea, al ver que había dejado de tener hijos, tomó a su esclava Zilpa y se la dio a Jacob por mujer."
+   },
+   "reason_ko": "וַתֵּרֶא לֵאָה כִּי עָמְדָה מִלֶּדֶת וַתִּקַּח אֶת־זִלְפָּה שִׁפְחָתָהּ וַתִּתֵּן אֹתָהּ לְיַעֲקֹב לְאִשָּׁה. 29:35 \"멈추었다\"와 같은 표현이다(패킷 밖, 29장 준비 자료 참고).",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.10",
+   "hebrew_sha256": "38fae6c09118f46ffc82f1a614a063d352ddad89127a3e276e3892d07bf8a71e",
+   "translations": {
+    "ko": "레아의 여종 실바가 야곱에게 아들을 낳아 주었다.",
+    "en": "Zilpah, Leah's slave woman, bore Jacob a son.",
+    "es": "Zilpa, la esclava de Lea, le dio a Jacob un hijo."
+   },
+   "reason_ko": "וַתֵּלֶד זִלְפָּה שִׁפְחַת לֵאָה לְיַעֲקֹב בֵּן.",
+   "strongest_objection_ko": "5절과 달리 \"임신하여\"(וַתַּהַר)가 없다. 세 언어 모두 원문대로 넣지 않았다.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.11",
+   "hebrew_sha256": "7985067ce4abfd3ee24f4d3bbc845f70278edcabfb95e7d09f1a006670763733",
+   "translations": {
+    "ko": "레아가 말하였다. \"행운이 왔구나!\" 그래서 그 이름을 갓이라 하였다.",
+    "en": "Leah said, \"Good fortune has come!\" and she named him Gad.",
+    "es": "Lea dijo: «¡Llegó la buena suerte!». Y lo llamó Gad."
+   },
+   "reason_ko": "וַתֹּאמֶר לֵאָה בגד(Ketiv) / בָּא גָד(Qere: 행운이 왔다) וַתִּקְרָא אֶת־שְׁמוֹ גָּד. 번역은 Qere를 따랐다.",
+   "strongest_objection_ko": "Ketiv בגד는 한 낱말 \"행운으로/다행히\"(בְּגָד)로 읽힌다. 칠십인역 보고 ἐν τύχῃ(행운으로)는 Ketiv 쪽 읽기와 맞는다(보조 에이전트 보고, 원 페이지 미대조, 참고용). גָּד는 \"행운\" 또는 행운의 신 이름일 수 있으나 원문은 밝히지 않는다.",
+   "current_opinion_ko": "Qere를 본문에, Ketiv를 각주 후보로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "complex_markup: Ketiv בגד(한 낱말, OSHB 분석 ב+גד), Qere בָּא גָד(두 낱말, \"행운이 왔다\"). 패킷 raw_xml에 x-ketiv/x-qere로 표시되어 있다. 번역은 Qere를 따랐다. 뜻이 조금 다르므로(\"행운으로!\"/\"행운이 왔다!\") 평탄화하지 않고 여기와 각주 후보에 명시한다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "본문(Ketiv)은 \"행운으로!\"로 읽히고, 읽기(Qere)는 \"행운이 왔다!\"이다.",
+     "en": "The written text (Ketiv) reads \"With good fortune!\"; the reading (Qere) is \"Good fortune has come!\"",
+     "es": "El texto escrito (Ketiv) dice «¡Con buena suerte!»; la lectura (Qere) es «¡Llegó la buena suerte!»."
+    },
+    {
+     "ko": "\"갓\"은 \"행운\"과 소리가 같다.",
+     "en": "\"Gad\" echoes \"fortune.\"",
+     "es": "«Gad» evoca «fortuna»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.30.12",
+   "hebrew_sha256": "a3efe968575ad0e6a6aa372f1cd7bbca55fb5a61f21c2f54121cdc1b1340c21b",
+   "translations": {
+    "ko": "레아의 여종 실바가 야곱에게 둘째 아들을 낳아 주었다.",
+    "en": "Zilpah, Leah's slave woman, bore Jacob a second son.",
+    "es": "Zilpa, la esclava de Lea, le dio a Jacob un segundo hijo."
+   },
+   "reason_ko": "וַתֵּלֶד זִלְפָּה שִׁפְחַת לֵאָה בֵּן שֵׁנִי לְיַעֲקֹב.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.13",
+   "hebrew_sha256": "4d54f528bce45526b3396fa2aaf4e29811a76dab42511e24d7015df306290c2c",
+   "translations": {
+    "ko": "레아가 말하였다. \"나는 행복하다! 여인들이 나를 행복하다 할 것이기 때문이다.\" 그래서 그 이름을 아셀이라 하였다.",
+    "en": "Leah said, \"What happiness is mine! For women will count me happy.\" So she named him Asher.",
+    "es": "Lea dijo: «¡Qué dicha la mía!, porque las mujeres me llamarán dichosa». Y lo llamó Aser."
+   },
+   "reason_ko": "בְּאָשְׁרִי כִּי אִשְּׁרוּנִי בָּנוֹת וַתִּקְרָא אֶת־שְׁמוֹ אָשֵׁר. אשר(행복하다 하다)/אָשֵׁר 말놀이.",
+   "strongest_objection_ko": "בְּאָשְׁרִי는 \"나의 행복으로/행복하구나\"이다. אִשְּׁרוּנִי는 완료형이나 미래(예언적 완료)로 읽었다. בָּנוֹת(딸들)을 \"여인들\"로 했다.",
+   "current_opinion_ko": "כִּי를 세 언어 모두 이유로 살렸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"아셀\"은 \"행복\"과 소리가 비슷하다.",
+     "en": "\"Asher\" echoes \"happy.\"",
+     "es": "«Aser» evoca «dicha»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.30.14",
+   "hebrew_sha256": "c3772db93b55adb726a302a11d51f5ecb5d941dba1ce3c557b31636360f458a9",
+   "translations": {
+    "ko": "밀을 거둘 무렵 르우벤이 들에 나갔다가 합환채를 발견하여 자기 어머니 레아에게 가져왔다. 라헬이 레아에게 말하였다. \"언니 아들의 합환채를 좀 나에게 주세요.\"",
+    "en": "In the days of the wheat harvest Reuben went out and came upon mandrakes in the field and brought them to his mother Leah. Rachel said to Leah, \"Do give me some of your son's mandrakes.\"",
+    "es": "En tiempo de la siega del trigo, Rubén salió y encontró mandrágoras en el campo, y se las llevó a su madre Lea. Raquel le dijo a Lea: «Dame, por favor, algunas de las mandrágoras de tu hijo»."
+   },
+   "reason_ko": "וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר־חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה וַיָּבֵא אֹתָם אֶל־לֵאָה אִמּוֹ וַתֹּאמֶר רָחֵל אֶל־לֵאָה תְּנִי־נָא לִי מִדּוּדָאֵי בְּנֵךְ.",
+   "strongest_objection_ko": "דּוּדָאִים은 \"합환채(맨드레이크)\"로, 다산과 연결된 식물로 여겨졌다는 해석이 있으나 원문은 설명하지 않는다. ko \"언니\"는 호칭 보충이다. 패킷 형태 정보 Sp2fs(בְּנֵךְ)는 레아에게 하는 말로 실제 여성이다.",
+   "current_opinion_ko": "각주 후보로 식물 이름만 설명한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"합환채\"(히브리어 두다임)는 전통적으로 맨드레이크(가지과 식물)로 본다.",
+     "en": "Hebrew dudaim, traditionally identified as mandrakes (a plant of the nightshade family).",
+     "es": "En hebreo dudaím, tradicionalmente identificadas con la mandrágora (planta de las solanáceas)."
+    }
+   ]
+  },
+  {
+   "id": "Gen.30.15",
+   "hebrew_sha256": "625936af291f729c913334b26b62060243c34f982e8309116de8beb7bfd196cb",
+   "translations": {
+    "ko": "레아가 라헬에게 말하였다. \"네가 내 남편을 빼앗은 것도 모자라 내 아들의 합환채까지 빼앗으려 하느냐?\" 라헬이 말하였다. \"그러면 언니 아들의 합환채를 받는 대신 오늘 밤에는 그이가 언니와 함께 자게 해요.\"",
+    "en": "Leah said to her, \"Is it a small thing that you took my husband, that you would take my son's mandrakes as well?\" Rachel said, \"Very well, he may lie with you tonight, and the mandrakes of your son will be the price.\"",
+    "es": "Lea le contestó: «¿Te parece poco haberme quitado a mi marido, que ahora quieres quitarme también las mandrágoras de mi hijo?». Raquel respondió: «Está bien: que esta noche duerma contigo, a cambio de las mandrágoras de tu hijo»."
+   },
+   "reason_ko": "הַמְעַט קַחְתֵּךְ אֶת־אִישִׁי וְלָקַחַת גַּם אֶת־דּוּדָאֵי בְּנִי / לָכֵן יִשְׁכַּב עִמָּךְ הַלַּיְלָה תַּחַת דּוּדָאֵי בְנֵךְ.",
+   "strongest_objection_ko": "שָׁכַב עִם(함께 눕다)은 동침의 직설적 표현이나 원문 이상으로 구체화하지 않았다. ko \"그이가\", \"언니\"는 보충이다.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.16",
+   "hebrew_sha256": "5f15713b6812ac946076665afd3369aff5e595dbc82d0938aafcb6f2723aecf4",
+   "translations": {
+    "ko": "저녁에 야곱이 들에서 돌아오자 레아가 그를 맞으러 나가서 말하였다. \"내게로 오셔야 해요. 내 아들의 합환채로 내가 분명히 당신을 삯 주고 얻었어요.\" 그날 밤 야곱은 레아와 함께 잤다.",
+    "en": "Jacob came in from the field in the evening, and Leah went out to meet him and said, \"It is to me you must come, for I have hired you outright with my son's mandrakes.\" And he lay with her that night.",
+    "es": "Cuando Jacob volvió del campo al atardecer, Lea salió a su encuentro y le dijo: «Tienes que venir conmigo, porque te he contratado, y bien pagado, con las mandrágoras de mi hijo». Y él durmió con ella aquella noche."
+   },
+   "reason_ko": "וַיָּבֹא יַעֲקֹב מִן־הַשָּׂדֶה בָּעֶרֶב וַתֵּצֵא לֵאָה לִקְרָאתוֹ וַתֹּאמֶר אֵלַי תָּבוֹא כִּי שָׂכֹר שְׂכַרְתִּיךָ(부정사 절대형 강조: 분명히 삯을 치렀다) בְּדוּדָאֵי בְּנִי וַיִּשְׁכַּב עִמָּהּ בַּלַּיְלָה הוּא.",
+   "strongest_objection_ko": "שָׂכַר(삯을 치르다/고용하다)는 18절 שָׂכָר(삯)·יִשָּׂשכָר와 말놀이이다. 이 연결은 ko(삯)에서 가장 잘 드러난다.",
+   "current_opinion_ko": "부정사 절대형 강조는 ko \"분명히\", en \"outright\", es \"y bien pagado\"로 살렸다. en/es는 18절 \"wage/paga\"와 어근 연결이 약하다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.17",
+   "hebrew_sha256": "1be0ecb98216a101de5509b57a011668c05b0cd2919f95950477556c52703e20",
+   "translations": {
+    "ko": "하나님께서 레아의 말을 들으셨다. 레아가 임신하여 야곱에게 다섯째 아들을 낳아 주었다.",
+    "en": "God listened to Leah, and she conceived and bore Jacob a fifth son.",
+    "es": "Dios escuchó a Lea, y ella quedó encinta y le dio a Jacob un quinto hijo."
+   },
+   "reason_ko": "וַיִּשְׁמַע אֱלֹהִים אֶל־לֵאָה וַתַּהַר וַתֵּלֶד לְיַעֲקֹב בֵּן חֲמִישִׁי.",
+   "strongest_objection_ko": "\"들으셨다\"(שָׁמַע אֶל)의 대상은 레아이다. 무엇을 들으셨는지 원문은 말하지 않는다.",
+   "current_opinion_ko": "ko \"레아의 말을\"은 최소한의 보충이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.18",
+   "hebrew_sha256": "20a319d7660f8ca531129bcb905b25cafab608ef43e154b5c0a36870c66c2f7a",
+   "translations": {
+    "ko": "레아가 말하였다. \"내가 내 여종을 남편에게 주었더니 하나님께서 내게 삯을 주셨구나.\" 그래서 그 이름을 잇사갈이라 하였다.",
+    "en": "Leah said, \"God has given me my wage, because I gave my slave woman to my husband.\" So she named him Issachar.",
+    "es": "Lea dijo: «Dios me ha dado mi paga, porque le di mi esclava a mi marido». Y lo llamó Isacar."
+   },
+   "reason_ko": "נָתַן אֱלֹהִים שְׂכָרִי אֲשֶׁר־נָתַתִּי שִׁפְחָתִי לְאִישִׁי וַתִּקְרָא שְׁמוֹ יִשָּׂשכָר. שָׂכָר(삯)/יִשָּׂשכָר 말놀이.",
+   "strongest_objection_ko": "אֲשֶׁר는 이유(\"~했으므로\")로 읽었다. 16절 \"삯을 치렀다\"와의 연결도 있다(이중 말놀이).",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "יִשָּׂשכָר는 둘째 שׂ를 읽지 않는 영구 Qere로 알려져 있으나 패킷에는 Ketiv/Qere 표시가 없다(패킷 밖 지식, 참고)."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"잇사갈\"은 \"삯\"과 소리가 비슷하다.",
+     "en": "\"Issachar\" echoes \"wage.\"",
+     "es": "«Isacar» evoca «paga»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.30.19",
+   "hebrew_sha256": "0c0e8f7ea0f7ca95f7ad6a46ae639fa41013591a75461c20aacbf534e44f91fa",
+   "translations": {
+    "ko": "레아가 또 임신하여 야곱에게 여섯째 아들을 낳아 주었다.",
+    "en": "Leah conceived again and bore Jacob a sixth son.",
+    "es": "Lea volvió a quedar encinta y le dio a Jacob un sexto hijo."
+   },
+   "reason_ko": "וַתַּהַר עוֹד לֵאָה וַתֵּלֶד בֵּן־שִׁשִּׁי לְּיַעֲקֹב.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "complex_markup: 절 끝 לְּיַעֲקֹב(라메드에 다게쉬) 뒤에 OSHB 주 n=\"1\" \"BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\"가 있다. 이 주가 라메드의 다게쉬를 가리킨다는 것은 위치에서 나온 추론이다. 번역에는 영향이 없다. 평탄화하지 않고 여기 명시한다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.20",
+   "hebrew_sha256": "9328ba021e595867e1c9963618ea5eb18df624a3fe51b774ab8a2d4d985fb234",
+   "translations": {
+    "ko": "레아가 말하였다. \"하나님께서 내게 좋은 선물을 주셨다. 내가 남편에게 아들을 여섯이나 낳아 주었으니 이번에는 남편이 나를 존중하겠지.\" 그래서 그 이름을 스불론이라 하였다.",
+    "en": "Leah said, \"God has presented me with a fine gift. This time my husband will honor me, for I have given him six sons.\" So she named him Zebulun.",
+    "es": "Lea dijo: «Dios me ha hecho un buen regalo. Esta vez mi marido me honrará, porque le he dado seis hijos». Y lo llamó Zabulón."
+   },
+   "reason_ko": "זְבָדַנִי אֱלֹהִים אֹתִי זֵבֶד טוֹב הַפַּעַם יִזְבְּלֵנִי אִישִׁי כִּי־יָלַדְתִּי לוֹ שִׁשָּׁה בָנִים וַתִּקְרָא אֶת־שְׁמוֹ זְבֻלוּן. זבד(선물하다)와 זבל(높이다/함께 살다) 두 어근이 זְבֻלוּן과 말놀이를 이룬다.",
+   "strongest_objection_ko": "יִזְבְּלֵנִי는 드문 동사로 \"존중하다/높이다\" 또는 \"나와 함께 살다\"로 추정된다. 칠십인역 보고는 αἱρετιεῖ(택하리라)(보조 에이전트 보고, 원 페이지 미대조, 참고용). ko는 문장 순서를 바꾸었다.",
+   "current_opinion_ko": "\"존중하다/honor/honrará\"를 본문에, \"함께 살다\"를 각주 후보로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"남편이 나와 함께 살겠지\".",
+     "en": "Or \"my husband will dwell with me.\"",
+     "es": "O «mi marido vivirá conmigo»."
+    },
+    {
+     "ko": "\"스불론\"은 \"선물\", \"존중하다(함께 살다)\"와 소리가 비슷하다.",
+     "en": "\"Zebulun\" echoes \"gift\" and \"honor (dwell with).\"",
+     "es": "«Zabulón» evoca «regalo» y «honrar (habitar con)»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.30.21",
+   "hebrew_sha256": "84eb87e3684aeea59e2fa61ad4ce6538306ed69fb5a2f5e5d9955acc875df5da",
+   "translations": {
+    "ko": "그 뒤에 레아는 딸을 낳고 그 이름을 디나라 하였다.",
+    "en": "Afterward she bore a daughter and named her Dinah.",
+    "es": "Después dio a luz una hija, y la llamó Dina."
+   },
+   "reason_ko": "וְאַחַר יָלְדָה בַּת וַתִּקְרָא אֶת־שְׁמָהּ דִּינָה. 이름 풀이가 없다.",
+   "strongest_objection_ko": "ko \"레아는\"은 주어 보충이다.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.30.22",
+   "hebrew_sha256": "b2e3f5e0664b1435d4429d0cf2d05d8b86cca7ea6b4475ad3d0e0c634aa97908",
+   "translations": {
+    "ko": "하나님께서 라헬을 기억하셨다. 하나님께서 라헬의 말을 들으시고 그의 태를 열어 주셨다.",
+    "en": "Then God remembered Rachel; God listened to her and opened her womb.",
+    "es": "Entonces Dios se acordó de Raquel; Dios la escuchó y abrió su vientre."
+   },
+   "reason_ko": "וַיִּזְכֹּר אֱלֹהִים אֶת־רָחֵל וַיִּשְׁמַע אֵלֶיהָ אֱלֹהִים וַיִּפְתַּח אֶת־רַחְמָהּ.",
+   "strongest_objection_ko": "17절과 같다.",
+   "current_opinion_ko": "17절과 같은 보충.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.30.11",
+    "question_ko": "Ketiv בגד(\"행운으로\") / Qere בָּ֣א גָ֑ד(\"행운이 왔다\"). 칠십인역 보고 ἐν τύχῃ(보조 에이전트 보고, 원 페이지 미대조, 참고용)는 Ketiv 쪽과 맞는다. 뜻 차이가 작게 있다."
+   },
+   {
+    "verses": "Gen.30.19",
+    "question_ko": "(이형 아님, 표기 주석) לְּיַעֲקֹב 뒤 OSHB 주 n=\"1\". 다게쉬를 가리킨다는 것은 위치 추론. 번역에 영향 없음."
+   },
+   {
+    "verses": "Gen.30.8",
+    "question_ko": "칠십인역 보고는 \"하나님이 나를 도우셨다\"류의 표현(보고된 철자 συναντελάβετό μου ὁ Θεός, 부분 인용)으로 히브리 \"하나님의 씨름\"과 다르다고 한다(보조 에이전트 보고, 원 페이지 미대조, 참고용; 철자·뒤 구절 대응 미확인). 판단 보류."
+   }
+  ],
+  "lxx_rendering_notes_ko": [
+   "30:13 μακαριοῦσί με αἱ γυναῖκες, 30:18 ὅ ἐστι μισθός(설명 추가), 30:20 αἱρετιεῖ(택하리라): 번역 선택·설명으로 보인다(보조 에이전트 보고, 원 페이지 미대조, 참고용)."
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T12:40:33.455700+00:00",
+    "excerpt": "Gen.30.11 <w type=\"x-ketiv\">ב/גד</w> … <rdg type=\"x-qere\">בָּ֣א גָ֑ד</rdg>; Gen.30.19 לְּ/יַעֲקֹֽב + note n=\"1\"",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Genesis 30, parts 1-3 (Elpenor / ellopos.net; edition not named on the page)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/30.asp?pg=1 ; https://www.ellopos.net/elpenor/physis/septuagint-genesis/30.asp?pg=2 ; https://www.ellopos.net/elpenor/physis/septuagint-genesis/30.asp?pg=3",
+    "accessed_utc": "2026-12-10T12:42:54Z (approximate: run time)",
+    "excerpt": "30:3 ἐπὶ τῶν γονάτων μου … τεκνοποιήσομαι κἀγὼ ἐξ αὐτῆς; 30:8 συναντελάβετό μου ὁ Θεός; 30:11 ἐν τύχῃ; 30:14 μῆλα μανδραγορῶν … θερισμοῦ πυρῶν; 30:20 αἱρετιεῖ με ὁ ἀνήρ μου",
+    "via": "web-fetch subagent in this session",
+    "note_ko": "패킷 밖 간접 보고: 보조 에이전트가 페이지를 읽고 전한 낱말 단위 인용이며 원 페이지와 대조하지 않았다. 본문 선택의 근거가 아니라 참고로만 쓴다."
+   }
+  ],
+  "assessment_ko": "자음 이형은 확인하지 못했다. 11절 Ketiv/Qere는 뜻 차이가 작게 있어 각주 후보로 둔다. 8·20절은 해석 문제로 각주 후보에 둔다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC(Qere 읽기)를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. Elpenor 페이지는 판본 이름을 밝히지 않으며 인용은 원 페이지와 대조하지 않았다. 레닌그라드 사본 사진은 보지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "30:11 ko \"복\" vs 각주 \"행운\"",
+    "30:11 \"갓=행운\" 단정",
+    "30:13 en NIV와 거의 같음, כִּי 노트",
+    "30:15 en NIV·ESV와 가까움, \"But\" 보충",
+    "30:16 en NIV 문형",
+    "30:20 en ESV와 가까움, הַפַּעַם 약함",
+    "30:14 en ESV·NIV와 같음, 각주 단정",
+    "30:16 es 강조 누락",
+    "30:8 ko \"마침내\" 보충",
+    "30:8 칠십인역 부분 인용·철자 의심",
+    "30:1 폭 차이, ko \"그래서\"",
+    "30:2 en 관계절 모호, ESV와 가까움"
+   ],
+   "fixed": [
+    "\"행운이 왔구나!\"",
+    "\"소리가 같다/echoes/evoca\"",
+    "en·es·ko 새로 씀, כִּי 살림",
+    "en 새로 씀",
+    "en 새로 씀",
+    "en \"This time …\" 새로 씀",
+    "en 새로 씀, 각주 \"전통적으로 … 본다\"",
+    "es \"y bien pagado\"",
+    "\"이기기도 했다\", 노트",
+    "판단 보류로 낮춤",
+    "\"children\", ko \"그래서\" 삭제",
+    "en 새로 씀"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "30:11 ko \"복\"(A와 같음)",
+    "30:13 כִּי 노트(A와 같음)",
+    "30:16 \"hired\" 18절 연결 과장",
+    "30:16 es 강조(A와 같음)",
+    "30:14 ko \"가져온\" 보충, נָא",
+    "30:8 \"마침내\"(A와 같음)",
+    "30:20 en \"Now\"(A와 같음)",
+    "30:9 패킷 밖 참조 미표시",
+    "variant_questions 칠십인역 단서 누락",
+    "30:11 Ketiv 각주 ko/en 불일치",
+    "self_review 비어 있음"
+   ],
+   "fixed": [
+    "A와 같이",
+    "A와 같이",
+    "노트를 ko 중심으로 한정",
+    "A와 같이",
+    "ko \"언니 아들의 합환채를 좀\"",
+    "A와 같이",
+    "A와 같이",
+    "\"패킷 밖\" 표시",
+    "단서 추가",
+    "ko \"행운으로!\"",
+    "이 기록으로 채움"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
