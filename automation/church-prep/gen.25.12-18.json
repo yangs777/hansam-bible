@@ -1,0 +1,264 @@
+{
+ "unit_id": "gen.25.12-18",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T12:02:13Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.25.12-18.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다(용어 일관성을 위해 이 작업자의 이전 준비 자료 16:12·21장·25:8의 역어만 확인했다). 본문 근거로는 공개 칠십인역 사이트(Elpenor, 25장 2쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 발췌는 그 보고의 낱말 단위 인용이다. 이름 음역은 관례를 따랐다. 이 도시에는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.25.12",
+   "hebrew_sha256": "6a400e563026fd0e075b2be8bd367da84eb02a453d6eb7d683f769a09f930c81",
+   "translations": {
+    "ko": "이것은 아브라함의 아들 이스마엘의 계보이다. 그는 사라의 여종인 이집트 사람 하갈이 아브라함에게 낳아 준 아들이다.",
+    "en": "These are the generations of Ishmael, Abraham's son, whom Hagar the Egyptian, Sarah's slave woman, bore to Abraham.",
+    "es": "Estas son las generaciones de Ismael hijo de Abraham, a quien Agar la egipcia, esclava de Sara, le dio a luz a Abraham."
+   },
+   "reason_ko": "וְאֵלֶּה תֹּלְדֹת(이것은 ~의 계보), יִשְׁמָעֵאל בֶּן־אַבְרָהָם, 관계절 אֲשֶׁר יָלְדָה הָגָר הַמִּצְרִית שִׁפְחַת שָׂרָה לְאַבְרָהָם(사라의 여종 이집트 사람 하갈이 아브라함에게 낳은)을 모두 옮겼다. ko는 긴 관계절을 둘째 문장으로 나누었다.",
+   "strongest_objection_ko": "תֹּלְדֹת를 \"계보\"로 하면 뒤따르는 수명·죽음 기사(17절)까지 포괄하는 \"내력\"의 뜻이 약해진다.",
+   "current_opinion_ko": "족보 단락이므로 \"계보/generations/generaciones\"가 적절하다고 본다.",
+   "reconsider_if_ko": "편집 원칙에서 תֹּלְדֹת의 통일 역어가 따로 정해지면 그에 맞춘다.",
+   "hard_points_ko": [
+    "שִׁפְחָה는 이 작업자의 16장·21장 준비 자료와 같이 ko \"여종\", en \"slave woman\", es \"esclava\"로 맞췄다(21:13 준비 자료 확인)."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.13",
+   "hebrew_sha256": "8c92318c06ecde8d6411f0a200f92bba891900ff25723b2697bebcf427a33df3",
+   "translations": {
+    "ko": "이스마엘의 아들들의 이름은 그 이름과 계보대로 이러하다. 이스마엘의 맏아들은 느바욧이고, 그다음은 게달과 앗브엘과 밉삼과",
+    "en": "And these are the names of the sons of Ishmael, by their names, according to their generations: Nebaioth, the firstborn of Ishmael; and Kedar, Adbeel, Mibsam,",
+    "es": "Y estos son los nombres de los hijos de Ismael, por sus nombres, según sus generaciones: Nebaiot, el primogénito de Ismael; y Cedar, Adbeel, Mibsam,"
+   },
+   "reason_ko": "בִּשְׁמֹתָם לְתוֹלְדֹתָם(그 이름대로, 그 계보대로), בְּכֹר יִשְׁמָעֵאל נְבָיֹת 뒤에 네 이름이 וְ로 이어진다. 열거가 16절까지 이어지므로 문장을 닫지 않았다.",
+   "strongest_objection_ko": "ko \"그다음은\"은 원문에 없는 말이다. 다만 맏아들 표시 뒤 열거를 자연스럽게 잇기 위한 연결어이며 순서 외의 정보는 더하지 않는다.",
+   "current_opinion_ko": "열두 이름이 13-15절에 걸친 한 목록이므로 세 언어 모두 쉼표로 이어 15절에서 닫는다.",
+   "reconsider_if_ko": "절 단위 독립 문장이 편집 규칙으로 요구되면 13절 끝을 마침표로 바꾼다.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor, 판본 미확인)은 앗브엘을 Ναβδεήλ, 밉삼을 Μασσάμ로 적는다(보조 에이전트 보고). 음역 차이로 보며 본문은 WLC를 따른다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.14",
+   "hebrew_sha256": "f8ad708f8fa2b0b9830f708acb4877ac8ef3074c386ae86b8f8317b0d71f9acf",
+   "translations": {
+    "ko": "미스마와 두마와 맛사와",
+    "en": "Mishma, Dumah, Massa,",
+    "es": "Misma, Duma, Masá,"
+   },
+   "reason_ko": "וּמִשְׁמָע וְדוּמָה וּמַשָּׂא: 세 고유명사, 모두 접속사 וְ.",
+   "strongest_objection_ko": "מַשָּׂא는 다른 곳에서 \"짐/신탁\"이라는 일반명사로도 쓰이지만 여기 형태 정보는 고유명사(Np)이다.",
+   "current_opinion_ko": "이름으로 음역한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.15",
+   "hebrew_sha256": "3536ed317bb7a35522b1c8408e77be54792a634a365b76adc69be151beb7be0c",
+   "translations": {
+    "ko": "하닷과 데마와 여둘과 나비스와 게드마이다.",
+    "en": "Hadad, Tema, Jetur, Naphish, and Kedemah.",
+    "es": "Hadad, Tema, Jetur, Nafis y Cedema."
+   },
+   "reason_ko": "חֲדַד וְתֵימָא יְטוּר נָפִישׁ וָקֵדְמָה: 다섯 이름. 하닷·여둘·나비스 앞에는 접속사가 없으나(아시데톤) 목록이므로 번역에서 차이가 나지 않는다.",
+   "strongest_objection_ko": "칠십인역(Elpenor 판, 보조 에이전트 보고, 원 페이지 미대조)은 하닷 자리에 Χοδδάν을 둔다. 이 형태가 어떤 히브리 읽기를 반영하는지는 이 자료로 판단할 수 없다.",
+   "current_opinion_ko": "WLC חֲדַד를 본문에 두고 칠십인역 형태는 각주 후보로 둔다.",
+   "reconsider_if_ko": "히브리 사본·사마리아 오경·역대상 1:30 병행에서 다른 자음 읽기가 확인되면 각주를 그 근거로 고친다.",
+   "hard_points_ko": [
+    "접속사 유무(아시데톤)는 번역에 반영하지 않았다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "칠십인역(Elpenor 판, 판본 미확인, 미대조)은 \"하닷\" 자리에 \"코단(Χοδδάν)\"이라고 적는다.",
+     "en": "The Septuagint (Elpenor text, edition unidentified; not yet checked against the page) has \"Choddan\" (Χοδδάν) in place of Hadad.",
+     "es": "La Septuaginta (texto de Elpenor, edición no identificada; sin cotejar) tiene «Codán» (Χοδδάν) en lugar de Hadad."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.16",
+   "hebrew_sha256": "57b1d6a441198c5b0b636344ec1c32ff05e0b0d1a41c1709f84147120cd4c349",
+   "translations": {
+    "ko": "이들이 이스마엘의 아들들이며, 이것이 그들의 마을과 진영에 따른 그들의 이름이니, 자기 부족을 따른 열두 족장이다.",
+    "en": "These are the sons of Ishmael, and these are their names, by their villages and by their encampments: twelve chieftains according to their tribes.",
+    "es": "Estos son los hijos de Ismael, y estos son sus nombres, por sus aldeas y por sus campamentos: doce jefes según sus tribus."
+   },
+   "reason_ko": "אֵלֶּה הֵם בְּנֵי יִשְׁמָעֵאל, וְאֵלֶּה שְׁמֹתָם, בְּחַצְרֵיהֶם וּבְטִירֹתָם(그들의 마을들과 진영들에서/따라), שְׁנֵים־עָשָׂר נְשִׂיאִם לְאֻמֹּתָם(그들의 부족/민족대로 열두 족장)를 옮겼다.",
+   "strongest_objection_ko": "טִירָה는 \"진영/둘러친 거처\" 외에 \"성채\"로도 옮겨진다. אֻמָּה를 \"부족\"으로 할지 \"민족\"으로 할지도 열려 있다(칠십인역 보고는 ἔθνη). 칠십인역 보고는 두 장소어를 σκηναί(장막), ἐπαύλεις(거처)로 옮긴다.",
+   "current_opinion_ko": "유목 집단 문맥에서 \"진영/encampments/campamentos\", אֻמָּה는 \"부족/tribes/tribus\", נְשִׂיא는 \"족장/chieftains/jefes\"로 둔다. ko는 동사를 보충하지 않고 동격으로 옮겼다.",
+   "reconsider_if_ko": "편집 원칙이 אֻמָּה를 다른 곳에서 \"민족\"으로 통일하면 그에 맞춘다.",
+   "hard_points_ko": [
+    "נְשִׂיאִם는 17:20 약속과 같은 낱말이다(패킷 밖 문맥 언급, 번역에는 반영하지 않음)."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"진영\"은 \"성채\" 또는 \"둘러친 거처\"로도 옮길 수 있다.",
+     "en": "Or \"strongholds\" or \"walled camps.\"",
+     "es": "O «fortalezas» o «recintos cercados»."
+    },
+    {
+     "ko": "\"부족\"은 \"민족\"으로도 옮길 수 있다.",
+     "en": "Or \"peoples.\"",
+     "es": "O «pueblos»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.25.17",
+   "hebrew_sha256": "571db5018b4dd1feb33417ff2dbc66f99509e00e54267dbe7e1b971a1b18449c",
+   "translations": {
+    "ko": "이스마엘이 산 햇수는 백삼십칠 년이었다. 그는 숨을 거두고 죽어 자기 백성에게로 거두어졌다.",
+    "en": "These are the years of the life of Ishmael: one hundred and thirty-seven years. He breathed his last and died, and was gathered to his people.",
+    "es": "Estos son los años de la vida de Ismael: ciento treinta y siete años. Expiró y murió, y fue reunido con su pueblo."
+   },
+   "reason_ko": "וְאֵלֶּה שְׁנֵי חַיֵּי יִשְׁמָעֵאל, מְאַת שָׁנָה וּשְׁלֹשִׁים שָׁנָה וְשֶׁבַע שָׁנִים(137년), וַיִּגְוַע וַיָּמָת וַיֵּאָסֶף אֶל־עַמָּיו(숨을 거두고 죽어 백성에게로 모여졌다: 니팔 수동). 25:8의 같은 표현은 이 작업자의 25:1-11 준비 자료 역어와 맞췄다(그 파일 확인).",
+   "strongest_objection_ko": "ko \"거두어졌다\"는 수동(니팔)을 살리지만 \"모아졌다\"는 낱말 뜻(אסף, 모으다)이 덜 드러난다.",
+   "current_opinion_ko": "25:8 준비 자료의 역어(\"거두어졌다\")와 맞춘다. 편집에서 8절과 함께 바꿀 수 있다.",
+   "reconsider_if_ko": "8절 역어가 \"조상에게 모아졌다\" 식으로 바뀌면 같이 바꾼다.",
+   "hard_points_ko": [
+    "ko는 \"이것이 ~의 햇수이다\" 구문을 \"산 햇수는 ~이었다\"로 풀었다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.25.18",
+   "hebrew_sha256": "f27f3775ba4dc1cb1e532978e8073c50d9b84f17d4fb8db164283c1a02a38afb",
+   "translations": {
+    "ko": "그들은 하윌라에서부터 술까지 살았는데, 술은 앗수르로 가는 길에 있는 이집트 맞은편이다. 그는 자기 모든 형제들의 맞은편에 자리 잡았다.",
+    "en": "They dwelt from Havilah to Shur, which is opposite Egypt as you go toward Asshur. He settled over against all his brothers.",
+    "es": "Habitaron desde Havila hasta Shur, que está frente a Egipto, en dirección a Asur. Él se estableció frente a todos sus hermanos."
+   },
+   "reason_ko": "וַיִּשְׁכְּנוּ(그들이 살았다, 복수) מֵחֲוִילָה עַד־שׁוּר, אֲשֶׁר עַל־פְּנֵי מִצְרַיִם, בֹּאֲכָה אַשּׁוּרָה(네가 앗수르 쪽으로 갈 때), עַל־פְּנֵי כָל־אֶחָיו נָפָל(그는 모든 형제들 맞은편에 떨어졌다/자리 잡았다, 단수). 복수 주어는 앞의 아들들(자손), 단수는 이스마엘로 보았다.",
+   "strongest_objection_ko": "נָפַל은 기본 뜻이 \"떨어지다/쓰러지다\"이므로 \"맞서 덤벼들었다(적대)\" 또는 \"(죽어) 쓰러졌다\"로 읽을 수도 있다. 관계절 אֲשֶׁר가 술만 가리키는지 하윌라-술 지역 전체를 가리키는지도 열려 있다.",
+   "current_opinion_ko": "16:12(이 작업자의 준비 자료: \"형제들의 맞은편에 살 것이다\")의 성취로 읽는 것이 자연스럽다고 보아 \"자리 잡았다\"를 택하고 다른 읽기를 각주 후보로 둔다. 칠십인역 보고(미대조)도 κατῴκησε(살았다)이다.",
+   "reconsider_if_ko": "문맥 연구가 적대적 의미를 지지하면 본문과 각주를 바꾼다.",
+   "hard_points_ko": [
+    "복수(וַיִּשְׁכְּנוּ)에서 단수(נָפָל)로 바뀌는 주어를 세 언어 모두 They/He로 구별했다.",
+    "בֹּאֲכָה는 2인칭 부정사(\"네가 갈 때\")로 관용적 방향 표현이다.",
+    "אַשּׁוּרָה(고유명사+방향 접미)는 후대 제국 \"앗시리아\"인지 지역·부족 이름(아수르/앗수림)인지 열려 있어 en/es도 음역 Asshur/Asur로 두었다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그는 자기 모든 형제들에게 맞서 덤벼들었다\". \"자리 잡았다\"로 옮긴 히브리어는 본래 \"떨어지다/쓰러지다\"라는 뜻이다.",
+     "en": "Or \"he attacked all his brothers\"; the Hebrew verb basically means \"fell.\"",
+     "es": "O «atacó a todos sus hermanos»; el verbo hebreo significa básicamente «cayó»."
+    }
+   ]
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.25.15",
+    "question_ko": "WLC חֲדַד(하닷)에 대해 칠십인역(Elpenor 판, 미대조)은 Χοδδάν. 어떤 히브리 읽기를 반영하는지 판단하지 못했다."
+   },
+   {
+    "verses": "Gen.25.13",
+    "question_ko": "칠십인역(Elpenor 판)의 Ναβδεήλ(앗브엘), Μασσάμ(밉삼)은 음역 차이로 보이며 의미 변화는 없다."
+   },
+   {
+    "verses": "Gen.25.18",
+    "question_ko": "נָפָל에 대해 칠십인역은 κατῴκησε(살았다). 대본 차이가 아니라 의역일 수 있다. 의미(정착/적대)는 해석 문제로 각주 후보에 둔다."
+   },
+   {
+    "verses": "Gen.25.16",
+    "question_ko": "칠십인역 보고는 בְּחַצְרֵיהֶם וּבְטִירֹתָם를 σκηναί·ἐπαύλεις, לְאֻמֹּתָם를 κατὰ ἔθνη로 옮긴다. 대본 차이로 보지 않으며 역어 선택 문제로 남긴다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T12:00:21.976940+00:00",
+    "excerpt": "Gen.25.15 חֲדַ֣ד וְתֵימָ֔א יְט֥וּר נָפִ֖ישׁ וָקֵֽדְמָה",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Genesis 25, part 2 (Elpenor / ellopos.net; edition not named on the page)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/25.asp?pg=2",
+    "accessed_utc": "2026-12-10T12:02:13Z (approximate: run time)",
+    "excerpt": "25:13 Ναβαιώθ, Κηδὰρ, Ναβδεὴλ, Μασσὰμ; 25:15 Χοδδὰν, Θαιμὰν, Ἰετοὺρ, Ναφὲς, Κεδμά; 25:16 ἐν ταῖς σκηναῖς αὐτῶν καὶ ἐν ταῖς ἐπαύλεσιν αὐτῶν … δώδεκα ἄρχοντες κατὰ ἔθνη αὐτῶν; 25:18 κατὰ πρόσωπον πάντων τῶν ἀδελφῶν αὐτοῦ κατῴκησε (보조 에이전트 보고, 원 페이지 미대조)",
+    "via": "web-fetch subagent in this session"
+   }
+  ],
+  "assessment_ko": "의미를 크게 바꾸는 히브리 자음 이형은 확인하지 못했다. 15절 하닷/코단, 18절 נָפָל의 뜻은 각주 후보로 둔다. 소유자 규칙(2026-11-27, WORKER.md 6단계)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 역대상 1:29-31 병행 본문을 이번 실행에서 열지 않았다. Elpenor 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진은 보지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:12 es \"dio a Abraham\"이 \"낳다\"를 잃음",
+    "25:12 שִׁפְחָה en/es 역어 불일치",
+    "25:17 25:8 일관성 주장이 방법 설명과 어긋남",
+    "25:18 각주의 칠십인역 인용 미대조",
+    "25:15 하달(ד/ר) 추측 근거 없음, 각주 미대조",
+    "25:18 en/es \"Assyria\"는 해석",
+    "25:18 ko \"그의 자손은\" 주어 보충",
+    "25:16 칠십인역 σκηναί 미논의, 족장/chieftains/príncipes 불일치",
+    "baseline \"WLC 4.20\" 패킷에 없음"
+   ],
+   "fixed": [
+    "25:12 es \"le dio a luz a Abraham\"",
+    "25:12 es \"esclava\"(21:13 준비 자료와 같게), hard point 기록",
+    "method에 25:8 확인 명시",
+    "25:18 각주에서 칠십인역 문장 삭제",
+    "25:15 추측 삭제, 각주에 미대조 표시",
+    "25:18 en \"Asshur\", es \"Asur\", hard point 추가",
+    "25:18 ko \"그들은\"",
+    "25:16 variant question 추가, es \"jefes\"",
+    "baseline은 WORKER.md 6단계 지정 표기라 유지"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:12 es \"dio a Abraham\"(A와 같음)",
+    "25:18 Assyria(A와 같음)",
+    "25:18 각주 칠십인역 미대조(A와 같음)",
+    "25:18 ko 주어(A와 같음)",
+    "25:16 ko \"되었다\" 동사 보충",
+    "25:16 נְשִׂיאִם en/es 불일치",
+    "25:16 אֻמָּה vs 칠십인역 ἔθνη",
+    "25:15 하닷도 접속사 없음",
+    "25:15 하달 추측 근거 없음",
+    "baseline 4.20(A와 같음)",
+    "이전 준비 자료와의 일관성 주장 검증 불가"
+   ],
+   "fixed": [
+    "A와 같이",
+    "A와 같이",
+    "A와 같이",
+    "A와 같이",
+    "25:16 ko 동격 \"…열두 족장이다\"",
+    "es \"jefes\"",
+    "\"민족/peoples\" 각주 후보 추가",
+    "25:15 reason 수정",
+    "A와 같이",
+    "유지(WORKER.md 지정)",
+    "작업자 이전 준비 자료를 실제로 확인했음을 본문에 표시. 편집 시 재확인 필요"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
