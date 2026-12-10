@@ -1,0 +1,448 @@
+{
+ "unit_id": "gen.32.1-17",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T20:17:36Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.32.1-17.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. en/es는 기존 역본 문투를 피해 독자적 문장으로 쓰려 했다. 역어 일관성을 위해 이 작업자의 30·31장 준비 자료 역어(친족, 남종/여종, 손주들)에 맞추었으므로 그 자료로부터 독립적이지는 않다. 절 번호는 히브리어(WLC) 번호를 쓴다. 이 단위 모든 절의 complex_markup은 OSHB의 KJV 절 대응 주석이며, 16절에는 형태 주석이 하나 더 있다. 칠십인역은 공개 페이지 하나(ebible.org 그리스어 본문 32장)를 열었다. 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.32.1",
+   "hebrew_sha256": "16eb16222d2dfa377b338e0f5482eb270ce1290786040a468ed3e498ddccea45",
+   "translations": {
+    "ko": "라반은 아침 일찍 일어나 손주들과 딸들에게 입 맞추고 그들에게 복을 빌어 주었다. 그러고 나서 라반은 길을 떠나 자기 곳으로 돌아갔다.",
+    "en": "Laban got up at dawn, kissed his grandchildren and his daughters, and gave them his blessing. Then Laban left and returned to his own place.",
+    "es": "Labán se levantó de madrugada, besó a sus nietos y a sus hijas y los bendijo. Luego partió y volvió a su lugar."
+   },
+   "reason_ko": "וַיַּשְׁכֵּם לָבָן בַּבֹּקֶר וַיְנַשֵּׁק לְבָנָיו וְלִבְנוֹתָיו וַיְבָרֶךְ אֶתְהֶם וַיֵּלֶךְ וַיָּשָׁב לָבָן לִמְקֹמוֹ. בָּנָיו(\"그의 아들들\")는 31:28과 같이 손주들. 다섯 동사를 모두 살렸다. 히브리어 절 번호 32:1은 한국어·영어 성경의 31:55이다.",
+   "strongest_objection_ko": "\"손주들\"은 해석이다(직역 \"아들들\").",
+   "current_opinion_ko": "31:28과 같은 처리. 절 번호 차이는 각주 후보로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 성경의 32:1은 한국어·영어 성경 대부분에서 31:55이다. 이 장의 히브리어 절 번호는 그 성경들보다 하나씩 크다.",
+     "en": "Hebrew 32:1 is 31:55 in most English Bibles; through this chapter the Hebrew verse numbers run one higher.",
+     "es": "El 32:1 hebreo corresponde al 31:55 en muchas Biblias; en este capítulo la numeración hebrea va un versículo por delante."
+    },
+    {
+     "ko": "히브리어는 \"그의 아들들\"이다. 여기서는 라반의 손주들을 가리킨다.",
+     "en": "Hebrew \"his sons,\" here meaning Laban's grandchildren.",
+     "es": "En hebreo «sus hijos», aquí con el sentido de los nietos de Labán."
+    }
+   ],
+   "hard_points_ko": [
+    "complex_markup Gen.32.1: OSHB verse-mapping note \"KJV:Gen.31.55\" (Hebrew numbering kept; English/Korean Bibles number this verse 31:55)."
+   ]
+  },
+  {
+   "id": "Gen.32.2",
+   "hebrew_sha256": "68c8057afab56b45e24f2dd1c1dce3a2dd8b324c89226d445c93c60e3e8bc6d7",
+   "translations": {
+    "ko": "한편 야곱은 제 길을 가는데, 하나님의 천사들이 그와 마주쳤다.",
+    "en": "As Jacob went on his way, angels of God came upon him.",
+    "es": "Mientras Jacob seguía su camino, se toparon con él ángeles de Dios."
+   },
+   "reason_ko": "וְיַעֲקֹב הָלַךְ לְדַרְכּוֹ וַיִּפְגְּעוּ־בוֹ מַלְאֲכֵי אֱלֹהִים. 주어 앞세운 완료형으로 1절 라반과 대조된다(ko \"한편 야곱은\"). פגע ב \"마주치다\".",
+   "strongest_objection_ko": "מַלְאָךְ은 4절에서 야곱이 보낸 \"심부름꾼들\"과 같은 낱말이다. \"천사\"와 \"심부름꾼\"으로 나누면 말놀이가 가려진다. 열어 본 칠십인역은 \"눈을 들어 하나님의 진영이 진 친 것을 보았다\"를 더한다.",
+   "current_opinion_ko": "관례대로 나누어 옮기고 같은 낱말임을 각주 후보로 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"천사들\"과 4, 7절의 \"심부름꾼들\"은 히브리어로 같은 낱말(말아크)이다.",
+     "en": "\"Angels\" here and \"messengers\" in vv. 4, 7 translate the same Hebrew word (mal'akh).",
+     "es": "«Ángeles» aquí y «mensajeros» en los vv. 4, 7 traducen la misma palabra hebrea (mal'aj)."
+    }
+   ],
+   "hard_points_ko": [
+    "complex_markup Gen.32.2: OSHB verse-mapping note \"KJV:Gen.32.1\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:1)."
+   ]
+  },
+  {
+   "id": "Gen.32.3",
+   "hebrew_sha256": "7f2da159a8a722043afde5585a79c29b81cbd33172b96c9ecfd93c97eb0232e5",
+   "translations": {
+    "ko": "야곱은 그들을 보고 \"이것은 하나님의 진영이다\" 하고 말하였다. 그래서 그곳 이름을 마하나임이라 하였다.",
+    "en": "On seeing them Jacob said, \"This is the camp of God,\" and he gave that place the name Mahanaim.",
+    "es": "Cuando los vio, Jacob dijo: «Este es el campamento de Dios», y puso a aquel lugar el nombre de Majanáyim."
+   },
+   "reason_ko": "וַיֹּאמֶר יַעֲקֹב כַּאֲשֶׁר רָאָם מַחֲנֵה אֱלֹהִים זֶה וַיִּקְרָא שֵׁם־הַמָּקוֹם הַהוּא מַחֲנָיִם. מַחֲנַיִם(OSHB는 고유명사 HNp로만 표시)은 쌍수형 \"두 진영\"처럼 들려 8·11절의 \"두 진영\"과 이어진다.",
+   "strongest_objection_ko": "ko \"그래서\"는 보충.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"마하나임\"은 쌍수형처럼 \"두 진영\"으로 들린다(8, 11절 참조).",
+     "en": "Mahanaim sounds like \"two camps,\" a dual form (see vv. 8, 11).",
+     "es": "Majanáyim suena a «dos campamentos», forma dual (véanse vv. 8, 11)."
+    }
+   ],
+   "hard_points_ko": [
+    "complex_markup Gen.32.3: OSHB verse-mapping note \"KJV:Gen.32.2\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:2)."
+   ]
+  },
+  {
+   "id": "Gen.32.4",
+   "hebrew_sha256": "99d10fbd0a8fee2a2c3c80b8ea9532a1ff6790903ea8144412cb2a1b08308061",
+   "translations": {
+    "ko": "야곱은 세일 땅 에돔 들에 있는 형 에서에게 자기보다 앞서 심부름꾼들을 보냈다.",
+    "en": "Jacob sent messengers on ahead to his brother Esau, to the land of Seir, the open country of Edom.",
+    "es": "Jacob envió mensajeros por delante a su hermano Esaú, a la tierra de Seír, al campo de Edom."
+   },
+   "reason_ko": "וַיִּשְׁלַח יַעֲקֹב מַלְאָכִים לְפָנָיו אֶל־עֵשָׂו אָחִיו אַרְצָה שֵׂעִיר שְׂדֵה אֱדוֹם. שְׂדֵה אֱדוֹם은 세일 땅의 동격 설명.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.4: OSHB verse-mapping note \"KJV:Gen.32.3\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:3)."
+   ]
+  },
+  {
+   "id": "Gen.32.5",
+   "hebrew_sha256": "2e4461b70c2ca8814b095de3f4a4e3d7817a84efc4e43a89c708608e249405d7",
+   "translations": {
+    "ko": "그는 그들에게 이렇게 명령하였다. \"너희는 내 주 에서에게 이렇게 말하여라. '주의 종 야곱이 이렇게 말합니다. 제가 라반에게 몸 붙여 살며 지금까지 머물렀습니다.",
+    "en": "He gave them this order: \"This is what you are to say to my lord Esau: 'Your servant Jacob says this: I have lived as a sojourner with Laban and stayed on until now.",
+    "es": "Les dio esta orden: «Así le diréis a mi señor Esaú: “Esto dice tu siervo Jacob: He vivido como forastero con Labán y me he quedado hasta ahora."
+   },
+   "reason_ko": "וַיְצַו אֹתָם לֵאמֹר כֹּה תֹאמְרוּן לַאדֹנִי לְעֵשָׂו כֹּה אָמַר עַבְדְּךָ יַעֲקֹב עִם־לָבָן גַּרְתִּי וָאֵחַר עַד־עָתָּה. \"내 주/주의 종\"의 존대 관계를 세 언어 모두 살렸다. גּוּר \"나그네로 살다\", אחר \"지체하다/머물다\". 말은 6절까지 이어진다.",
+   "strongest_objection_ko": "תֹאמְרוּן의 눈(-ūn) 어미는 강조형이나 번역에 따로 드러내지 않았다.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.5: OSHB verse-mapping note \"KJV:Gen.32.4\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:4)."
+   ]
+  },
+  {
+   "id": "Gen.32.6",
+   "hebrew_sha256": "9e3518c326faa7a3d89e80d68e62d9defe3e4f3562d8b4c2e3c2c79ef8151b1a",
+   "translations": {
+    "ko": "제게는 소와 나귀와 양 떼와 남종과 여종이 있습니다. 내 주께 이것을 알려 드려 주의 눈에 은혜를 입으려고 이렇게 사람을 보냅니다.'\"",
+    "en": "I have oxen and donkeys, flocks, male and female slaves; and I am sending word to tell my lord, in hope of finding favor in your eyes.'\"",
+    "es": "Tengo bueyes y asnos, ovejas, esclavos y esclavas; y mando aviso a mi señor, para hallar gracia ante tus ojos”»."
+   },
+   "reason_ko": "וַיְהִי־לִי שׁוֹר וַחֲמוֹר צֹאן וְעֶבֶד וְשִׁפְחָה וָאֶשְׁלְחָה לְהַגִּיד לַאדֹנִי לִמְצֹא־חֵן בְּעֵינֶיךָ. 단수 명사들은 집합 의미. וָאֶשְׁלְחָה(서신 문체의 와익톨)를 현재(\"보냅니다\")로 옮겼다. en/es는 \"내 주\"(3인칭)와 \"주의 눈\"(2인칭) 혼용을 따랐고, ko는 둘 다 \"주\"라 전환이 드러나지 않는다.",
+   "strongest_objection_ko": "וַיְהִי־לִי를 \"생겼습니다\"(획득)로 옮길 수도 있다.",
+   "current_opinion_ko": "소유 상태로 옮겼다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.6: OSHB verse-mapping note \"KJV:Gen.32.5\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:5)."
+   ]
+  },
+  {
+   "id": "Gen.32.7",
+   "hebrew_sha256": "c12c021c65fc7f9e10dc710354bf2f867c52f2f2a19e5e262d28d9f56c950cd1",
+   "translations": {
+    "ko": "심부름꾼들이 야곱에게 돌아와 말하였다. \"저희가 주인의 형 에서에게 갔었습니다. 그도 주인을 맞으러 오고 있는데, 그와 함께 사백 명이 있습니다.\"",
+    "en": "The messengers came back to Jacob and reported, \"We went to your brother Esau, and he too is coming to meet you, with four hundred men.\"",
+    "es": "Los mensajeros volvieron a Jacob y le dijeron: «Fuimos a ver a tu hermano Esaú, y él también viene a tu encuentro, y trae consigo cuatrocientos hombres»."
+   },
+   "reason_ko": "וַיָּשֻׁבוּ הַמַּלְאָכִים אֶל־יַעֲקֹב לֵאמֹר בָּאנוּ אֶל־אָחִיךָ אֶל־עֵשָׂו וְגַם הֹלֵךְ לִקְרָאתְךָ וְאַרְבַּע־מֵאוֹת אִישׁ עִמּוֹ. וְגַם(\"그도/too/también\")을 살렸다. \"주인\"은 ko 존대를 위한 호칭 보충(히브리어 \"네 형\").",
+   "strongest_objection_ko": "ko \"주인의\"는 히브리어 2인칭 접미사를 존칭으로 바꾼 것이다.",
+   "current_opinion_ko": "ko 존대 체계상 자연스럽다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.7: OSHB verse-mapping note \"KJV:Gen.32.6\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:6)."
+   ]
+  },
+  {
+   "id": "Gen.32.8",
+   "hebrew_sha256": "490d44da1a5045a411305c0ad50fd231acda775ee0cad4bf6d20315cbb03abe6",
+   "translations": {
+    "ko": "야곱은 몹시 두렵고 마음이 괴로웠다. 그는 자기와 함께 있는 사람들과 양 떼와 소 떼와 낙타들을 두 진영으로 나누었다.",
+    "en": "Jacob was badly frightened and hard pressed. He split the people who were with him—and the flocks, the cattle and the camels—into two camps.",
+    "es": "Jacob se llenó de temor y se vio en aprietos; repartió en dos campamentos a la gente que lo acompañaba, y también las ovejas, las vacas y los camellos."
+   },
+   "reason_ko": "וַיִּירָא יַעֲקֹב מְאֹד וַיֵּצֶר לוֹ וַיַּחַץ אֶת־הָעָם אֲשֶׁר־אִתּוֹ וְאֶת־הַצֹּאן וְאֶת־הַבָּקָר וְהַגְּמַלִּים לִשְׁנֵי מַחֲנוֹת. וַיֵּצֶר לוֹ(\"그에게 좁아졌다\")는 \"괴롭다/궁지에 몰리다\". 낙타 앞에는 אֶת가 없지만 같은 목적어 목록이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.8: OSHB verse-mapping note \"KJV:Gen.32.7\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:7)."
+   ]
+  },
+  {
+   "id": "Gen.32.9",
+   "hebrew_sha256": "cf1d6abaa6a0c0064f9d415976accb4f359ddcbdba462018e08f5eaa42789517",
+   "translations": {
+    "ko": "그는 \"에서가 한 진영에 와서 그것을 치면, 남은 진영은 피할 수 있을 것이다\" 하고 말하였다.",
+    "en": "\"Should Esau come at the one camp and strike it,\" he said, \"the camp that is left will be able to escape.\"",
+    "es": "Y dijo: «Si Esaú llega a uno de los campamentos y lo destruye, el campamento que quede podrá escapar»."
+   },
+   "reason_ko": "וַיֹּאמֶר אִם־יָבוֹא עֵשָׂו אֶל־הַמַּחֲנֶה הָאַחַת וְהִכָּהוּ וְהָיָה הַמַּחֲנֶה הַנִּשְׁאָר לִפְלֵיטָה. מַחֲנֶה가 여성(הָאַחַת)과 남성(הַנִּשְׁאָר)으로 함께 쓰인다. לִפְלֵיטָה \"피난/살아남음이 되다\".",
+   "strongest_objection_ko": "וַיֹּאמֶר를 \"속으로 생각하였다\"로 옮길 수도 있다.",
+   "current_opinion_ko": "세 언어 모두 \"말하였다\"로 직역했다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.9: OSHB verse-mapping note \"KJV:Gen.32.8\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:8).",
+    "מַחֲנֶה 성 혼용(여성 הָאַחַת / 남성 הַנִּשְׁאָר): 번역 영향 없음."
+   ]
+  },
+  {
+   "id": "Gen.32.10",
+   "hebrew_sha256": "2a7c90ef283eadb120c0971d9be236c2c19959fc57841eecdb947bb659540c2e",
+   "translations": {
+    "ko": "야곱이 말하였다. \"내 아버지 아브라함의 하나님, 내 아버지 이삭의 하나님, 제게 '네 땅, 네 친족에게로 돌아가거라. 내가 너를 잘되게 하겠다' 하고 말씀하신 여호와여!",
+    "en": "Then Jacob said, \"God of my father Abraham, God of my father Isaac—YHWH, you who said to me, 'Return to your land and your kin, and I will treat you well'—",
+    "es": "Y Jacob dijo: «Dios de mi padre Abraham y Dios de mi padre Isaac, YHWH, que me dijiste: “Vuelve a tu tierra y a tu parentela, y yo te haré bien”:"
+   },
+   "reason_ko": "וַיֹּאמֶר יַעֲקֹב אֱלֹהֵי אָבִי אַבְרָהָם וֵאלֹהֵי אָבִי יִצְחָק יְהוָה הָאֹמֵר אֵלַי שׁוּב לְאַרְצְךָ וּלְמוֹלַדְתְּךָ וְאֵיטִיבָה עִמָּךְ. 부름말 셋을 모두 살렸다. מוֹלֶדֶת는 31:3과 같이 \"친족\". אָבִי אַבְרָהָם은 직역(\"내 아버지 아브라함\")했다.",
+   "strongest_objection_ko": "ko는 끝에 감탄 부름(\"여호와여!\")으로 문장을 닫고 11절에서 새 문장을 시작한다. en/es는 대시·쌍점으로 11절에 이어진다.",
+   "current_opinion_ko": "기도의 부름말 구조는 언어마다 다르게 처리할 수밖에 없다. 말은 13절까지 이어진다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.10: OSHB verse-mapping note \"KJV:Gen.32.9\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:9)."
+   ]
+  },
+  {
+   "id": "Gen.32.11",
+   "hebrew_sha256": "d8d042ee9aa81a1594433210e5edfb06046ac26eb9503e1911b122cac86b2666",
+   "translations": {
+    "ko": "저는 주께서 주의 종에게 베푸신 모든 인애와 모든 신실하심을 감당하기에 너무 작습니다. 저는 지팡이 하나만 가지고 이 요단 강을 건넜는데, 이제는 두 진영을 이루게 되었습니다.",
+    "en": "I am too small for all the loyal acts and all the faithfulness you have performed for your servant—for I crossed this Jordan with nothing but my staff, and now I have grown into two camps.",
+    "es": "Soy demasiado pequeño para todas las bondades y toda la fidelidad que has mostrado a tu siervo; pues con solo mi cayado crucé este Jordán, y ahora he llegado a formar dos campamentos."
+   },
+   "reason_ko": "קָטֹנְתִּי מִכֹּל הַחֲסָדִים וּמִכָּל־הָאֱמֶת אֲשֶׁר עָשִׂיתָ אֶת־עַבְדֶּךָ כִּי בְמַקְלִי עָבַרְתִּי אֶת־הַיַּרְדֵּן הַזֶּה וְעַתָּה הָיִיתִי לִשְׁנֵי מַחֲנוֹת. קָטֹנְתִּי מִן(\"~보다 작다\")은 \"감당하기에 너무 작다\". 복수 חֲסָדִים은 \"모든 인애/loyal acts/bondades\".",
+   "strongest_objection_ko": "ko는 כִּי를 따로 드러내지 않고 \"~는데\"로 이었다.",
+   "current_opinion_ko": "세 언어 모두 \"작다\"는 비유를 살렸다(en \"too small for\").",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.11: OSHB verse-mapping note \"KJV:Gen.32.10\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:10)."
+   ]
+  },
+  {
+   "id": "Gen.32.12",
+   "hebrew_sha256": "ad9b18a78d24747fd633d772e6c05c8d5db481c3e234f20672779557db9552d5",
+   "translations": {
+    "ko": "제발 제 형의 손에서, 에서의 손에서 저를 건져 주십시오. 그가 와서 저를 치고 자식들과 함께 어미들까지 칠까 봐 저는 그가 두렵습니다.",
+    "en": "Rescue me, please, from the hand of my brother, from the hand of Esau, for I am afraid of him—that he will come and strike me down, mothers together with children.",
+    "es": "Líbrame, te ruego, de la mano de mi hermano, de la mano de Esaú, porque le tengo miedo: no sea que venga y me hiera a mí, a las madres junto con los hijos."
+   },
+   "reason_ko": "הַצִּילֵנִי נָא מִיַּד אָחִי מִיַּד עֵשָׂו כִּי־יָרֵא אָנֹכִי אֹתוֹ פֶּן־יָבוֹא וְהִכַּנִי אֵם עַל־בָּנִים. נָא를 \"제발/please/te ruego\"로. אֵם עַל־בָּנִים(\"자식들 위의 어미\")은 모두를 몰살한다는 관용구.",
+   "strongest_objection_ko": "단수 אֵם(\"어미\")을 복수로 옮겼다. 직역은 각주 후보로 둔다.",
+   "current_opinion_ko": "관용구의 뜻을 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "직역하면 \"자식들 위에 어미를\"이다. 어미와 자식을 가리지 않고 모두 죽인다는 표현이다.",
+     "en": "Literally \"mother upon children,\" an expression for slaughter that spares no one.",
+     "es": "Literalmente «madre sobre hijos», expresión de una matanza que no perdona a nadie."
+    }
+   ],
+   "hard_points_ko": [
+    "complex_markup Gen.32.12: OSHB verse-mapping note \"KJV:Gen.32.11\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:11)."
+   ]
+  },
+  {
+   "id": "Gen.32.13",
+   "hebrew_sha256": "21999f2bf6cd376c2a0c4f1ded9e540ed3e56c130040bc271fda1f5943cfdf94",
+   "translations": {
+    "ko": "그러나 주께서는 '내가 반드시 너를 잘되게 하고, 네 자손을 너무 많아서 셀 수 없는 바다의 모래처럼 되게 하겠다' 하고 말씀하셨습니다.\"",
+    "en": "Yet you yourself said, 'I will surely treat you well, and make your offspring like the sand of the sea, too many to be counted.'\"",
+    "es": "Tú mismo dijiste: “Ciertamente te haré bien, y haré tu descendencia como la arena del mar, que por su abundancia no se puede contar”»."
+   },
+   "reason_ko": "וְאַתָּה אָמַרְתָּ הֵיטֵב אֵיטִיב עִמָּךְ וְשַׂמְתִּי אֶת־זַרְעֲךָ כְּחוֹל הַיָּם אֲשֶׁר לֹא־יִסָּפֵר מֵרֹב. 강조 대명사 וְאַתָּה(\"주께서는/you yourself/Tú mismo\")와 부정사 절대형 강조(הֵיטֵב אֵיטִיב \"반드시\")를 살렸다.",
+   "strongest_objection_ko": "ko \"주께서는\"이 강조 대명사의 힘을 충분히 드러내는지 편집 판단.",
+   "current_opinion_ko": "확정. 기도는 여기서 닫는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.13: OSHB verse-mapping note \"KJV:Gen.32.12\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:12)."
+   ]
+  },
+  {
+   "id": "Gen.32.14",
+   "hebrew_sha256": "8f73b2dd1702052a4614476d35e6084ecf7a7f0036250b23ce6a6680a5d84c16",
+   "translations": {
+    "ko": "그날 밤 야곱은 거기서 묵었다. 그리고 자기 손에 들어온 것 가운데서 형 에서에게 줄 예물을 떼어 냈다. 그것은 곧",
+    "en": "He lodged there that night, and from what had come into his hand he took a present for his brother Esau:",
+    "es": "Pernoctó allí esa noche y, de lo que había llegado a sus manos, apartó un regalo para su hermano Esaú:"
+   },
+   "reason_ko": "וַיָּלֶן שָׁם בַּלַּיְלָה הַהוּא וַיִּקַּח מִן־הַבָּא בְיָדוֹ מִנְחָה לְעֵשָׂו אָחִיו. מִן־הַבָּא בְיָדוֹ(\"그의 손에 들어온 것 가운데서\"). מִנְחָה \"예물/선물/present/regalo\"(공물의 뜻도 있음). 목록은 15-16절(ko는 \"그것은 곧\"으로 목록에 이었다).",
+   "strongest_objection_ko": "מִנְחָה를 \"공물\"로 옮기면 아우가 형에게 복종을 표하는 뉘앙스가 드러난다.",
+   "current_opinion_ko": "\"예물/present/regalo\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.14: OSHB verse-mapping note \"KJV:Gen.32.13\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:13)."
+   ]
+  },
+  {
+   "id": "Gen.32.15",
+   "hebrew_sha256": "dd5d28f85740cfb37f19e5bc76693762eb8d843647441747b689175e5bcc5063",
+   "translations": {
+    "ko": "암염소 이백 마리와 숫염소 스무 마리, 암양 이백 마리와 숫양 스무 마리,",
+    "en": "two hundred she-goats and twenty he-goats, two hundred ewes and twenty rams,",
+    "es": "doscientas cabras y veinte machos cabríos, doscientas ovejas y veinte carneros,"
+   },
+   "reason_ko": "עִזִּים מָאתַיִם וּתְיָשִׁים עֶשְׂרִים רְחֵלִים מָאתַיִם וְאֵילִים עֶשְׂרִים. תַּיִשׁ \"숫염소\"(31:10의 עַתּוּד와 다른 낱말이나 ko/es는 같은 역어).",
+   "strongest_objection_ko": "en \"he-goats\"와 31:10 \"male goats\"로 다른 낱말을 구별했지만 ko/es는 구별하지 않는다.",
+   "current_opinion_ko": "목록이라 문제 작다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.15: OSHB verse-mapping note \"KJV:Gen.32.14\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:14)."
+   ]
+  },
+  {
+   "id": "Gen.32.16",
+   "hebrew_sha256": "5920876dffd63717bee9e624820ed5f10deef3a6f2ba4de5dffa1a7c95b95df0",
+   "translations": {
+    "ko": "젖 먹이는 낙타 서른 마리와 그 새끼들, 암소 마흔 마리와 황소 열 마리, 암나귀 스무 마리와 어린 수나귀 열 마리였다.",
+    "en": "thirty nursing camels with their young, forty cows and ten bulls, twenty she-donkeys and ten young male donkeys.",
+    "es": "treinta camellas que amamantaban, con sus crías, cuarenta vacas y diez toros, veinte asnas y diez pollinos."
+   },
+   "reason_ko": "גְּמַלִּים מֵינִיקוֹת וּבְנֵיהֶם שְׁלֹשִׁים פָּרוֹת אַרְבָּעִים וּפָרִים עֲשָׂרָה אֲתֹנֹת עֶשְׂרִים וַעְיָרִם עֲשָׂרָה. \"서른\"은 젖 먹이는 낙타에 걸린다고 보았다. עַיִר \"어린 수나귀\".",
+   "strongest_objection_ko": "\"서른\"이 낙타와 새끼를 합한 수일 수도 있다. complex_markup: OSHB는 וַעְיָרִם 뒤에 \"BHS가 레닌그라드 사본을 충실히 따른 형태\"라는 주(n=\"1\")를 단다. 주는 무엇이 문제인지 말하지 않는다. 와우 아래 파타흐+아인 아래 쉐와라는 드문 모음 표기 때문으로 추정한다(추정).",
+   "current_opinion_ko": "형태를 그대로 기록하고 번역은 \"어린 수나귀\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"서른\"은 젖 먹이는 낙타와 그 새끼들을 합한 수로도 읽을 수 있다.",
+     "en": "\"Thirty\" may count the camels and their young together.",
+     "es": "«Treinta» puede contar juntas a las camellas y sus crías."
+    }
+   ],
+   "hard_points_ko": [
+    "complex_markup Gen.32.16: OSHB verse-mapping note \"KJV:Gen.32.15\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:15).",
+    "complex_markup Gen.32.16: OSHB note n=\"1\" after וַעְיָרִם (form kept as in L/BHS; what is questionable is not stated — inferred to be the vocalization). Not flattened; no translation effect."
+   ]
+  },
+  {
+   "id": "Gen.32.17",
+   "hebrew_sha256": "72b43afa4f740387c6b5b16d935b5cb4af7dd7e78faf38e8743115c7ec36c46d",
+   "translations": {
+    "ko": "그는 그것들을 떼마다 따로 나누어 자기 종들에게 맡기고, 종들에게 말하였다. \"나보다 앞서 건너가거라. 떼와 떼 사이에 거리를 두어라.\"",
+    "en": "He put them in the charge of his servants, each herd on its own, and told his servants, \"Go across ahead of me, and keep a gap between one herd and the next.\"",
+    "es": "Confió cada manada por separado a sus siervos y les dijo: «Cruzad delante de mí y guardad un trecho entre una manada y la siguiente»."
+   },
+   "reason_ko": "וַיִּתֵּן בְּיַד־עֲבָדָיו עֵדֶר עֵדֶר לְבַדּוֹ וַיֹּאמֶר אֶל־עֲבָדָיו עִבְרוּ לְפָנַי וְרֶוַח תָּשִׂימוּ בֵּין עֵדֶר וּבֵין עֵדֶר. 배분 반복 עֵדֶר עֵדֶר(\"떼마다\")를 살렸다. עִבְרוּ \"건너가라\".",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "es \"Cruzad\"로 עִבְרוּ의 \"건너다\"를 살렸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": [
+    "complex_markup Gen.32.17: OSHB verse-mapping note \"KJV:Gen.32.16\" (Hebrew numbering kept; English/Korean Bibles number this verse 32:16)."
+   ]
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.32.1-17",
+    "question_ko": "(이형 아님, 절 번호) OSHB 주 \"KJV:Gen.31.55, 32.1…\": 히브리어 32:1 = 영어·한국어 31:55, 이후 하나씩 밀림. 히브리어 번호를 유지하고 32:1에 각주 후보."
+   },
+   {
+    "verses": "Gen.32.16",
+    "question_ko": "(이형 아님, 표기) וַעְיָרִם 뒤 OSHB n=\"1\"(L/BHS 형태 유지). 무엇이 문제인지는 주에 없고 모음 표기로 추정. 번역 영향 없음."
+   },
+   {
+    "verses": "Gen.32.2",
+    "question_ko": "열어 본 칠십인역은 \"눈을 들어 하나님의 진영이 진 친 것을 보았다\"를 더한다. 확장으로 보며 본문은 MT."
+   },
+   {
+    "verses": "Gen.32.11",
+    "question_ko": "열어 본 칠십인역은 קָטֹנְתִּי מִכֹּל을 \"모든 의로움…이 내게 족하다\"(Ἱκανούσθω μοι)로 옮긴다. 번역상 해석 차이로 보며 본문은 MT."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T20:12:59.593057+00:00",
+    "excerpt": "Gen.32.1 <note>KJV:Gen.31.55</note> וַ/יַּשְׁכֵּ֨ם לָבָ֜ן ; Gen.32.16 וַ/עְיָרִ֖ם + note n=\"1\" \"BHS has been faithful to the Leningrad Codex…\"",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Genesis 32 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/GEN32.htm",
+    "accessed_utc": "2026-12-10T20:13:15Z",
+    "excerpt": "1 Ἀναστὰς δὲ Λάβαν τὸ πρωῒ, κατεφίλησε τοὺς υἱοὺς καὶ τὰς θυγατέρας αὐτοῦ ; 2 καὶ ἀναβλέψας εἶδε παρεμβολὴν Θεοῦ παρεμβεβληκυῖαν· καὶ συνήντησαν αὐτῷ οἱ Ἄγγελοι τοῦ Θεοῦ ; 3 Παρεμβολαί ; 11 Ἱκανούσθω μοι ἀπὸ πάσης δικαιοσύνης ; 12 καὶ μητέρα ἐπὶ τέκνοις ; 16 ὄνους εἴκοσι, καὶ πώλους δέκα"
+   }
+  ],
+  "assessment_ko": "complex_markup은 모두 절 대응·표기 주석이며 자음 이형이 아니다. 열어 본 칠십인역의 차이(2절 확장, 11절 해석)는 기록만 한다. 이 판본은 히브리어와 같은 절 번호(32:1 = 라반 떠남)를 쓴다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 ebible.org의 한 판본(Brenton 그리스어 본문)만 보았고 그 사본 근거는 확인하지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "32:14 en/es NIV·ESV·RV60과 겹침, ko \"골랐다\"",
+    "32:11 en NIV와 비슷, \"작다\" 비유 잃음",
+    "32:7 en \"He himself\" 뜻 불일치",
+    "32:15-16 ko 주어 없음",
+    "32:15 es 목록이 RV60과 같음(기록만)",
+    "32:8·9 es RV60 표현과 겹침",
+    "32:17 es \"Id\" 약함",
+    "32:13 ko 대조 וְ 누락",
+    "baseline \"WLC 4.20\" 근거",
+    "32:10 여호와/YHWH 표기 차이"
+   ],
+   "fixed": [
+    "en/es 새로 씀, ko \"떼어 냈다\"",
+    "en \"too small for…\"",
+    "en \"he too\"",
+    "14절 ko 끝 \"그것은 곧\"",
+    "목록이라 유지(미수정)",
+    "es \"se llenó de temor y se vio en aprietos\", \"llega … y lo destruye\"",
+    "\"Cruzad\"",
+    "\"그러나 주께서는\"",
+    "WORKER.md 지정 표기라 유지(미수정)",
+    "WORKER.md 규칙(ko 여호와, en/es YHWH)이라 유지(미수정)"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "32:7 en וְגַם 처리",
+    "32:2 각주에 7절 누락",
+    "32:2 ko \"도\" 첨가",
+    "32:16 \"서른\" 범위 각주 필요",
+    "32:17 es עִבְרוּ 약함",
+    "32:3 es NVI 틀과 비슷",
+    "32:12·13 es RV60 문투와 가까움",
+    "32:6 reason_ko가 ko에 맞지 않음",
+    "baseline 판 번호 근거",
+    "32:3 마하나임 쌍수 단정"
+   ],
+   "fixed": [
+    "A와 같이",
+    "ko/en/es \"4, 7절\"",
+    "\"한편 야곱은\"",
+    "각주 후보 추가",
+    "A와 같이",
+    "es \"Cuando los vio … puso … el nombre\"",
+    "직역상 유지, 편집 단계 확인 과제(미수정)",
+    "reason_ko 고침",
+    "A와 같이(미수정)",
+    "\"쌍수형처럼 들린다\"로 완화"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
