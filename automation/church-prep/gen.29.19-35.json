@@ -1,0 +1,412 @@
+{
+ "unit_id": "gen.29.19-35",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T12:38:29Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.29.19-35.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 앞 단위 검토에서 en/es가 기존 역본(ESV, Reina-Valera) 문투를 닮는다는 지적이 있었으므로 en/es를 처음부터 독자적 문장으로 썼다. 역어 일관성을 위해 이 작업자의 16·21·25-29장 준비 자료 역어에 맞추었으므로 그 자료로부터 독립적이지는 않다. 본문 근거로는 공개 칠십인역 사이트(Elpenor, 29장 2·3쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 인용은 그 보고의 낱말 단위 인용이며 원 페이지와 대조하지 않았다. 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.29.19",
+   "hebrew_sha256": "c68d9112ed8ce822ed9b59765714d17fbfd199252cee4630b7918d5bc8e0c180",
+   "translations": {
+    "ko": "라반이 말하였다. \"그 아이를 다른 사람에게 주는 것보다 너에게 주는 것이 낫다. 나와 함께 지내거라.\"",
+    "en": "Laban said, \"Better that I give her to you than give her to some other man. Stay here with me.\"",
+    "es": "Labán respondió: «Mejor dártela a ti que dársela a otro hombre. Quédate conmigo»."
+   },
+   "reason_ko": "טוֹב תִּתִּי אֹתָהּ לָךְ מִתִּתִּי אֹתָהּ לְאִישׁ אַחֵר שְׁבָה עִמָּדִי. 비교 מִן(~보다)을 살렸다.",
+   "strongest_objection_ko": "라반의 대답은 \"주겠다\"고 분명히 약속하지 않는 비교문이다(뒤의 속임과 관련). 패킷 형태 정보는 לָךְ를 Sp2fs로 표시하나 휴지형 남성으로 읽었다. ko \"그 아이\"는 אֹתָהּ(그녀를)의 풀이이다.",
+   "current_opinion_ko": "약속이 모호한 원문 구조를 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.29.20",
+   "hebrew_sha256": "fbf4b6a632296afb645ab197d7b019f54ee86a288f411fe0b7422ab2ade05539",
+   "translations": {
+    "ko": "야곱은 라헬을 얻으려고 칠 년 동안 섬겼다. 그는 라헬을 사랑하였으므로 그 칠 년이 그에게는 며칠처럼 여겨졌다.",
+    "en": "So Jacob worked seven years to win Rachel, and because he loved her they felt to him like only a few days.",
+    "es": "Jacob trabajó siete años por Raquel, y, por lo mucho que la amaba, le parecieron solo unos pocos días."
+   },
+   "reason_ko": "וַיַּעֲבֹד יַעֲקֹב בְּרָחֵל(라헬을 대가로) שֶׁבַע שָׁנִים וַיִּהְיוּ בְעֵינָיו כְּיָמִים אֲחָדִים בְּאַהֲבָתוֹ אֹתָהּ.",
+   "strongest_objection_ko": "es \"por lo mucho\"는 정도를 보충했다. יָמִים אֲחָדִים은 \"며칠\"이다(27:44 같은 표현, 패킷 밖).",
+   "current_opinion_ko": "עבד는 이 단위에서 ko \"섬기다\", en \"work\", es \"trabajar\"로 통일했다(29:18과 같음).",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.29.21",
+   "hebrew_sha256": "2700f9fb8bb3ff1731f4ad14fa02a9f1ff99d88a20e85a177ab76fb1d81b538c",
+   "translations": {
+    "ko": "야곱이 라반에게 말하였다. \"제 기한이 찼으니 제 아내를 주십시오. 제가 그에게 들어가겠습니다.\"",
+    "en": "Then Jacob said to Laban, \"Give me my wife—my days are fulfilled—and let me go in to her.\"",
+    "es": "Luego Jacob le dijo a Labán: «Ya se cumplió mi plazo; dame a mi esposa para que me llegue a ella»."
+   },
+   "reason_ko": "הָבָה אֶת־אִשְׁתִּי כִּי מָלְאוּ יָמָי וְאָבוֹאָה אֵלֶיהָ. \"들어가다\"(בּוֹא אֶל)는 혼인 관계를 맺는다는 완곡 표현으로, 원문 이상으로 구체화하지 않았다.",
+   "strongest_objection_ko": "es \"me una a ella\"는 완곡어를 다른 완곡어로 옮긴 것이다. ko·en은 직역 완곡어를 유지했다.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.29.22",
+   "hebrew_sha256": "d10165933f879251802a1caf07cfe8a4e7f4b54153598b625feece8d1ab7f78f",
+   "translations": {
+    "ko": "라반은 그곳 사람들을 다 불러 모아 잔치를 베풀었다.",
+    "en": "Laban gathered all the people of the place and held a feast.",
+    "es": "Labán reunió a toda la gente del lugar y ofreció un banquete."
+   },
+   "reason_ko": "וַיֶּאֱסֹף לָבָן אֶת־כָּל־אַנְשֵׁי הַמָּקוֹם וַיַּעַשׂ מִשְׁתֶּה. מִשְׁתֶּה는 \"술자리/잔치\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.29.23",
+   "hebrew_sha256": "a0757637acdd5c1ccb7f365843b0fcc21e7884da1fc9af13e9c3c2fdbc9d264b",
+   "translations": {
+    "ko": "그런데 저녁이 되자 라반은 자기 딸 레아를 데려다가 야곱에게 들여보냈고, 야곱은 그에게 들어갔다.",
+    "en": "That evening, though, Laban took Leah his daughter, led her in to Jacob, and Jacob went in to her.",
+    "es": "Pero al llegar la noche tomó a su hija Lea y se la llevó a Jacob, y él se llegó a ella."
+   },
+   "reason_ko": "וַיְהִי בָעֶרֶב וַיִּקַּח אֶת־לֵאָה בִתּוֹ וַיָּבֵא אֹתָהּ אֵלָיו וַיָּבֹא אֵלֶיהָ.",
+   "strongest_objection_ko": "ko \"그런데\", en \"But\", es \"Pero\"는 보충이다.",
+   "current_opinion_ko": "21절과 같은 완곡어(\"들어갔다/went in to\")로 맞췄다. es는 \"se unió a ella\".",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.29.24",
+   "hebrew_sha256": "9c8277923f901790a1b86a84eaa306eb5b3f5001e2e7ba5caa2ffc553d67f981",
+   "translations": {
+    "ko": "라반은 자기 여종 실바를 딸 레아에게 여종으로 주었다.",
+    "en": "Laban also gave his slave woman Zilpah to his daughter Leah as her slave woman.",
+    "es": "Labán le dio también a su hija Lea su esclava Zilpa, para que fuera su esclava."
+   },
+   "reason_ko": "וַיִּתֵּן לָבָן לָהּ אֶת־זִלְפָּה שִׁפְחָתוֹ לְלֵאָה בִתּוֹ שִׁפְחָה. שִׁפְחָה는 이 작업자의 16·21·25장 준비 자료와 같이 ko \"여종\", en \"slave woman\", es \"esclava\".",
+   "strongest_objection_ko": "en/es \"also/también\"은 보충이다.",
+   "current_opinion_ko": "두 שִׁפְחָה를 같은 역어로 맞췄다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.29.25",
+   "hebrew_sha256": "0161b5f7ea7d5dcd174bb57efb37bc805d252b5134173246767aad49df1b0670",
+   "translations": {
+    "ko": "아침이 되어 보니 레아였다. 야곱이 라반에게 말하였다. \"외삼촌께서 어찌 제게 이러실 수 있습니까? 제가 라헬을 얻으려고 외삼촌을 섬긴 것이 아닙니까? 어찌하여 저를 속이셨습니까?\"",
+    "en": "In the morning, there she was—Leah! Jacob said to Laban, \"What have you done to me? Was it not for Rachel that I worked for you? Why have you deceived me?\"",
+    "es": "A la mañana, resultó que era Lea. Y Jacob le dijo a Labán: «¿Qué me has hecho? ¿No trabajé contigo por Raquel? ¿Por qué me has engañado?»."
+   },
+   "reason_ko": "וַיְהִי בַבֹּקֶר וְהִנֵּה־הִוא לֵאָה וַיֹּאמֶר אֶל־לָבָן מַה־זֹּאת עָשִׂיתָ לִּי הֲלֹא בְרָחֵל עָבַדְתִּי עִמָּךְ וְלָמָּה רִמִּיתָנִי. רִמָּה(속이다)는 27:35 מִרְמָה(속임수)와 같은 어근이다.",
+   "strongest_objection_ko": "ko \"어찌 제게 이러실 수 있습니까\"는 מַה־זֹּאת עָשִׂיתָ לִּי의 풀이이고, \"외삼촌께서/외삼촌을\"은 2인칭을 친족 호칭으로 바꾼 보충이다. 패킷 형태 정보는 עִמָּךְ를 Sp2fs로 표시하나 휴지형 남성으로 읽었다.",
+   "current_opinion_ko": "27장과의 어근 연결은 각주 후보로 둔다(27:35, 패킷 밖).",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"속이다\"는 27:35의 \"속임수\"와 같은 어근의 말이다.",
+     "en": "\"Deceived\" is from the same root as \"deceit\" in 27:35.",
+     "es": "«Engañado» viene de la misma raíz que «engaño» en 27:35."
+    }
+   ]
+  },
+  {
+   "id": "Gen.29.26",
+   "hebrew_sha256": "b23dbceba23d396f78420e3a00eb79efd6c7ebcde514793be868c08a14893bd0",
+   "translations": {
+    "ko": "라반이 말하였다. \"우리 고장에서는 작은딸을 맏딸보다 먼저 시집보내는 법이 없다.",
+    "en": "Laban said, \"In our place it is not done—giving the younger before the firstborn.",
+    "es": "Labán contestó: «En nuestra tierra no se acostumbra dar a la menor antes que a la primogénita."
+   },
+   "reason_ko": "לֹא־יֵעָשֶׂה כֵן בִּמְקוֹמֵנוּ לָתֵת הַצְּעִירָה לִפְנֵי הַבְּכִירָה. הַצְּעִירָה/הַבְּכִירָה는 25:23 צָעִיר, 25:31 בְּכֹרָה와 소리·뜻이 닿는다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "ko \"맏딸\"로 בְּכִירָה와 16절 גְּדֹלָה를 구별했다(16절은 앞 단위, 패킷 밖). 라반의 말은 27절까지 이어진다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.29.27",
+   "hebrew_sha256": "a77cbd09fa80198790ba19ffa4d04364579d6ab1f11e7354ec10c0b91d99beef",
+   "translations": {
+    "ko": "이 아이와의 이레를 채워라. 그러면 저 아이도 너에게 주어질 것이다. 그 대신 너는 나를 또 칠 년 동안 섬겨야 한다.\"",
+    "en": "Finish this one's week, and the other one will be given to you as well, in return for working for me another seven years.\"",
+    "es": "Cumple la semana de esta, y se te dará también la otra, a cambio de que trabajes conmigo otros siete años»."
+   },
+   "reason_ko": "מַלֵּא שְׁבֻעַ זֹאת וְנִתְּנָה(1인칭 복수 또는 니팔 3인칭 여성 단수) לְךָ גַּם־אֶת־זֹאת בַּעֲבֹדָה אֲשֶׁר תַּעֲבֹד עִמָּדִי עוֹד שֶׁבַע־שָׁנִים אֲחֵרוֹת.",
+   "strongest_objection_ko": "וְנִתְּנָה는 1인칭 복수 칼형(\"우리가 주겠다\")으로도 읽힌다. שְׁבֻעַ(이레)는 혼인 잔치 일주일로 보인다.",
+   "current_opinion_ko": "패킷 형태 정보(니팔 3인칭 여성 단수)를 따라 세 언어를 수동으로 맞췄다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"우리가 저 아이도 너에게 주겠다\".",
+     "en": "Or \"we will give you the other one too.\"",
+     "es": "O «te daremos también a la otra»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.29.28",
+   "hebrew_sha256": "ad09fe1c7ab490c09d3720bdb8b19af07c1fd2a701e4d1baf218f86c4ef82e06",
+   "translations": {
+    "ko": "야곱은 그대로 하여 레아와의 이레를 채웠다. 그러자 라반은 자기 딸 라헬을 야곱에게 아내로 주었다.",
+    "en": "Jacob did so: he finished Leah's week, and Laban gave him his daughter Rachel as his wife.",
+    "es": "Jacob lo hizo así: cumplió la semana de esta, y Labán le dio por esposa a su hija Raquel."
+   },
+   "reason_ko": "וַיַּעַשׂ יַעֲקֹב כֵּן וַיְמַלֵּא שְׁבֻעַ זֹאת וַיִּתֶּן־לוֹ אֶת־רָחֵל בִּתּוֹ לוֹ לְאִשָּׁה.",
+   "strongest_objection_ko": "ko·en \"레아와의/Leah's\"는 זֹאת(이 여자)를 이름으로 밝힌 보충이다. 세 언어 모두 \"라반은/Laban/Labán\"을 주어로 보충했다.",
+   "current_opinion_ko": "es는 27절과 같은 \"la semana de esta\".",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.29.29",
+   "hebrew_sha256": "2ba7d8adc6ebc4f22b4ca4031bfd0e619b1eb3e9c4b1731349e89785f1d5431c",
+   "translations": {
+    "ko": "라반은 자기 여종 빌하를 딸 라헬에게 여종으로 주었다.",
+    "en": "Laban gave his slave woman Bilhah to his daughter Rachel to be her slave woman.",
+    "es": "Labán le dio a su hija Raquel su esclava Bilhá, para que fuera su esclava."
+   },
+   "reason_ko": "וַיִּתֵּן לָבָן לְרָחֵל בִּתּוֹ אֶת־בִּלְהָה שִׁפְחָתוֹ לָהּ לְשִׁפְחָה.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "24절과 같은 역어.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.29.30",
+   "hebrew_sha256": "c6b0abef53bcee124e84247c9f04fd451675c62afd5a4d560e8d89b428510136",
+   "translations": {
+    "ko": "야곱은 라헬에게도 들어갔다. 그는 레아보다 라헬을 더 사랑하였다. 그리고 다시 칠 년 동안 라반을 섬겼다.",
+    "en": "Jacob went in to Rachel too, and he loved Rachel more than Leah. And he worked for Laban seven more years.",
+    "es": "Jacob se llegó también a Raquel, y la amó más que a Lea; y trabajó para Labán siete años más."
+   },
+   "reason_ko": "וַיָּבֹא גַּם אֶל־רָחֵל וַיֶּאֱהַב גַּם־אֶת־רָחֵל מִלֵּאָה וַיַּעֲבֹד עִמּוֹ עוֹד שֶׁבַע־שָׁנִים אֲחֵרוֹת.",
+   "strongest_objection_ko": "둘째 גַּם(또한)과 מִלֵּאָה(레아보다)를 \"레아보다 라헬을 더\"로 옮겼다. 세 언어 모두 עִמּוֹ(그와 함께)를 \"라반을/for Laban/para Labán\"으로 풀었다.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.29.31",
+   "hebrew_sha256": "e1040e9ccb0cedec393c6eadaa143a1b947ff2317a41a10dd5db5b0f301adb11",
+   "translations": {
+    "ko": "여호와께서는 레아가 사랑받지 못하는 것을 보시고 그의 태를 열어 주셨다. 그러나 라헬은 아이를 낳지 못하였다.",
+    "en": "When YHWH saw that Leah was unloved, he opened her womb; Rachel, however, remained childless.",
+    "es": "Cuando YHWH vio que Lea no era amada, abrió su vientre; Raquel, en cambio, era estéril."
+   },
+   "reason_ko": "וַיַּרְא יְהוָה כִּי־שְׂנוּאָה לֵאָה וַיִּפְתַּח אֶת־רַחְמָהּ וְרָחֵל עֲקָרָה.",
+   "strongest_objection_ko": "שְׂנוּאָה는 직역하면 \"미움받는\"이다. 30절 비교 문맥에서 \"사랑받지 못하는\"으로 읽었다. 칠십인역 보고 ἐμισεῖτο(미움받았다)(보조 에이전트 보고, 원 페이지 미대조, 참고용).",
+   "current_opinion_ko": "\"사랑받지 못하는\"을 본문에, 직역을 각주 후보로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "직역하면 \"미움받는\".",
+     "en": "Literally \"hated.\"",
+     "es": "Literalmente «aborrecida»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.29.32",
+   "hebrew_sha256": "681fb113b91c986bc5568856c84e7b0b7f47a34e3b026a2716617305b85c873e",
+   "translations": {
+    "ko": "레아가 임신하여 아들을 낳고 그 이름을 르우벤이라 하였다. 그가 말하기를 \"여호와께서 나의 괴로움을 보셨으니, 이제는 내 남편이 나를 사랑할 것이다\" 하였기 때문이다.",
+    "en": "Leah conceived and bore a son, and she named him Reuben, for she said, \"YHWH has looked on my misery; surely now my husband will love me.\"",
+    "es": "Lea quedó encinta y tuvo un hijo, y le puso por nombre Rubén, pues se dijo: «YHWH se ha fijado en mi humillación; ahora mi marido me querrá»."
+   },
+   "reason_ko": "וַתַּהַר לֵאָה וַתֵּלֶד בֵּן וַתִּקְרָא שְׁמוֹ רְאוּבֵן כִּי אָמְרָה כִּי־רָאָה יְהוָה בְּעָנְיִי כִּי עַתָּה יֶאֱהָבַנִי אִישִׁי.",
+   "strongest_objection_ko": "이름 풀이는 רְאוּ בֵן(보라, 아들)과 רָאָה ... בְּעָנְיִי(나의 괴로움을 보셨다)의 소리 연결이다. 칠십인역 보고는 \"내게 아들을 주셨다\"를 더한다(보조 에이전트 보고, 원 페이지 미대조, 참고용).",
+   "current_opinion_ko": "이름 풀이를 각주 후보로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"르우벤\"은 \"보라, 아들이다\"로 들리며, \"(여호와께서) 보셨다\"와 소리가 닿는다.",
+     "en": "\"Reuben\" sounds like \"See, a son!\" and echoes \"(YHWH) has seen.\"",
+     "es": "«Rubén» suena como «¡Miren, un hijo!» y evoca «(YHWH) ha visto»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.29.33",
+   "hebrew_sha256": "c69623524c347bd551876a2f5611ed37ab5848184afb40cb2fd59c9a8168cee8",
+   "translations": {
+    "ko": "레아가 또 임신하여 아들을 낳고 말하였다. \"여호와께서 내가 사랑받지 못한다는 것을 들으시고 이 아들도 내게 주셨구나.\" 그래서 그 이름을 시므온이라 하였다.",
+    "en": "She became pregnant again and had a son, and she said, \"YHWH heard that I was unloved, and so he gave me this son too.\" She named him Simeon.",
+    "es": "Otra vez quedó encinta y tuvo un hijo, y dijo: «YHWH escuchó que yo no era amada, y por eso me dio también a este». Y lo llamó Simeón."
+   },
+   "reason_ko": "וַתַּהַר עוֹד וַתֵּלֶד בֵּן וַתֹּאמֶר כִּי־שָׁמַע יְהוָה כִּי־שְׂנוּאָה אָנֹכִי וַיִּתֶּן־לִי גַּם־אֶת־זֶה וַתִּקְרָא שְׁמוֹ שִׁמְעוֹן. שָׁמַע(들으셨다)/שִׁמְעוֹן의 말놀이.",
+   "strongest_objection_ko": "שְׂנוּאָה는 31절과 같이 옮겼다. 첫 כִּי는 이유(\"~하셔서\")로도, 단언(\"참으로\")으로도 읽힌다.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"시므온\"은 \"들으셨다\"와 소리가 비슷하다.",
+     "en": "\"Simeon\" echoes \"has heard.\"",
+     "es": "«Simeón» evoca «ha oído»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.29.34",
+   "hebrew_sha256": "692bb9242281ac21ca68848c510eeb53b878e12dd4da7ea983ccf5b131214e74",
+   "translations": {
+    "ko": "레아가 또 임신하여 아들을 낳고 말하였다. \"이제 이번에는 내 남편이 나에게 붙어 있겠지. 내가 그에게 아들을 셋이나 낳아 주었으니.\" 그래서 그 이름을 레위라 하였다.",
+    "en": "Again she conceived and bore a son, and said, \"This time at last my husband will be joined to me, since I have borne him three sons.\" Therefore he was named Levi.",
+    "es": "Concibió otra vez, dio a luz un hijo y dijo: «Ahora, esta vez, mi marido se apegará a mí, porque le he dado tres hijos». Por eso se le puso el nombre de Leví."
+   },
+   "reason_ko": "וַתַּהַר עוֹד וַתֵּלֶד בֵּן וַתֹּאמֶר עַתָּה הַפַּעַם יִלָּוֶה אִישִׁי אֵלַי כִּי־יָלַדְתִּי לוֹ שְׁלֹשָׁה בָנִים עַל־כֵּן קָרָא(남성 단수) שְׁמוֹ לֵוִי. לָוָה(붙다)/לֵוִי의 말놀이.",
+   "strongest_objection_ko": "קָרָא는 남성 단수(\"그가 불렀다\")로, 32·33·35절의 여성형과 다르다. 야곱이 이름을 지었다는 뜻일 수도, 비인칭일 수도 있다. ko는 주어 없이, en/es는 수동으로 옮겼다. 칠십인역 보고는 ἐκάλεσε(3인칭 단수, 성 표시 없음)(보조 에이전트 보고, 원 페이지 미대조, 참고용).",
+   "current_opinion_ko": "원문 남성형을 감추지 않도록 주어 없는 표현을 쓰고 각주 후보를 둔다. לָוָה는 \"붙다/be joined/apegarse\"로, עַתָּה הַפַּעַם은 \"이제 이번에는/at last/ahora, esta vez\"로 맞췄다. es에서 성적 완곡어(21·23·30절 \"llegarse a\")와 구별했다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "32-35절 가운데 이 절만 \"이름을 불렀다\"의 주어가 남성형이다(곧 \"그가 불렀다\").",
+     "en": "Unlike vv. 32, 33 and 35, the verb \"called\" here is masculine (\"he called\").",
+     "es": "A diferencia de los vv. 32, 33 y 35, aquí el verbo «llamó» es masculino («él llamó»)."
+    },
+    {
+     "ko": "\"레위\"는 \"붙다\"와 소리가 비슷하다.",
+     "en": "\"Levi\" echoes \"be joined.\"",
+     "es": "«Leví» evoca «apegarse»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.29.35",
+   "hebrew_sha256": "ded01cda9d9135d10fa53dc11eed1d1052825d5ac35afa523c10958d9089c726",
+   "translations": {
+    "ko": "레아가 또 임신하여 아들을 낳고 말하였다. \"이번에는 내가 여호와를 찬양하리라.\" 그래서 그 이름을 유다라 하였다. 그 뒤로 레아는 아이 낳기를 멈추었다.",
+    "en": "She conceived once more and bore a son, and said, \"This time I will praise YHWH.\" So she named him Judah. Then she stopped having children.",
+    "es": "Concibió de nuevo, dio a luz un hijo y dijo: «Esta vez alabaré a YHWH». Por eso lo llamó Judá. Y dejó de tener hijos."
+   },
+   "reason_ko": "וַתַּהַר עוֹד וַתֵּלֶד בֵּן וַתֹּאמֶר הַפַּעַם אוֹדֶה אֶת־יְהוָה עַל־כֵּן קָרְאָה שְׁמוֹ יְהוּדָה וַתַּעֲמֹד מִלֶּדֶת. אוֹדֶה(찬양하리라)/יְהוּדָה의 말놀이.",
+   "strongest_objection_ko": "ko \"그 뒤로\"는 보충이다. \"멈추었다\"는 영구 불임이 아니라 한동안 그쳤다는 뜻일 수 있다(30장, 패킷 밖).",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"유다\"는 \"찬양하다\"와 소리가 비슷하다.",
+     "en": "\"Judah\" echoes \"praise.\"",
+     "es": "«Judá» evoca «alabar»."
+    }
+   ]
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.29.32",
+    "question_ko": "칠십인역 보고는 이름 풀이에 \"내게 아들을 주셨다(ἔδωκέ μοι υἱόν)\"를 더한다. 히브리 대본 차이인지 확인하지 못했다."
+   },
+   {
+    "verses": "Gen.29.34",
+    "question_ko": "WLC קָרָא(남성 단수)에 대해 칠십인역 보고 ἐκάλεσε는 성을 표시하지 않는다. 사마리아 오경 등에서 여성형 קראה가 있는지 확인하지 못했다."
+   }
+  ],
+  "lxx_rendering_notes_ko": [
+   "29:22 ἐποίησε γάμον(혼인 잔치), 29:27 συντέλεσον … τὰ ἕβδομα, 29:31 ἐμισεῖτο: 번역 선택으로 보인다(보조 에이전트 보고, 원 페이지 미대조, 참고용)."
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T12:36:27.422594+00:00",
+    "excerpt": "Gen.29.27 וְנִתְּנָ֨ה (morph HC/VNq3fs); Gen.29.34 עַל־כֵּ֥ן קָרָֽא־שְׁמ֖וֹ לֵוִֽי (HVqp3ms)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Genesis 29, parts 2-3 (Elpenor / ellopos.net; edition not named on the page)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/29.asp?pg=2 ; https://www.ellopos.net/elpenor/physis/septuagint-genesis/29.asp?pg=3",
+    "accessed_utc": "2026-12-10T12:38:29Z (approximate: run time)",
+    "excerpt": "29:20 ὡς ἡμέραι ὀλίγαι; 29:22 ἐποίησε γάμον; 29:27 συντέλεσον οὖν τὰ ἕβδομα ταύτης; 29:31 ἐμισεῖτο Λεία; 29:32 εἶδέ μου Κύριος τὴν ταπείνωσιν, καὶ ἔδωκέ μοι υἱόν; 29:34 ἐκάλεσε τὸ ὄνομα αὐτοῦ Λευεί; 29:35 ἔστη τοῦ τίκτειν",
+    "via": "web-fetch subagent in this session",
+    "note_ko": "패킷 밖 간접 보고: 보조 에이전트가 페이지를 읽고 전한 낱말 단위 인용이며 원 페이지와 대조하지 않았다. 본문 선택의 근거가 아니라 참고로만 쓴다."
+   }
+  ],
+  "assessment_ko": "자음 이형은 확인하지 못했다. 34절 남성 קָרָא는 원문대로 두고 각주 후보에 밝힌다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경(34절 포함), 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. Elpenor 페이지는 판본 이름을 밝히지 않으며 인용은 원 페이지와 대조하지 않았다. 레닌그라드 사본 사진은 보지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "21절 en ESV와 거의 같음",
+    "23·30·33절 en ESV 구조와 비슷",
+    "32·33절 es NVI와 비슷",
+    "34절 es \"unirse\"가 성적 완곡어와 겹침",
+    "34절 ko/en 뜻 세기 불일치",
+    "34절 각주 \"이 절에서만\" 과장",
+    "34절 ko/es עַתָּה 누락",
+    "31절 노트와 번역 불일치",
+    "28절 es \"aquella\"",
+    "20절 ko 대조 보충",
+    "עבד ko 역어 불일치",
+    "출처 표시는 적절"
+   ],
+   "fixed": [
+    "en 어순·표현 새로 씀",
+    "새로 씀",
+    "새로 씀",
+    "21·23·30절 \"llegarse a\", 34절 \"apegarse\"",
+    "ko \"붙어 있겠지\"",
+    "\"32-35절 가운데 이 절만\"",
+    "\"이제 이번에는/Ahora, esta vez\"",
+    "노트 수정",
+    "\"la semana de esta\"",
+    "\"섬겼다. 그는…\"",
+    "ko \"섬기다\" 통일",
+    "유지"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "31절 노트 불일치(A와 같음)",
+    "31절 무의미한 노트",
+    "34절 각주 범위(A와 같음)",
+    "34절 עַתָּה(A와 같음)",
+    "25절 ko 호칭 보충 미기록",
+    "28절 보충 기록 불완전, en \"agreed\", ko \"도\"",
+    "30절 보충 기록 ko만",
+    "עבד 역어 불일치(A와 같음), en 27절 \"serving\"",
+    "20절 ko 접속어(A와 같음)",
+    "baseline \"WLC 4.20\" 패킷 밖",
+    "패킷 밖 교차 참조 미표시",
+    "self_review 비어 있음"
+   ],
+   "fixed": [
+    "A와 같이",
+    "삭제",
+    "A와 같이",
+    "A와 같이",
+    "기록",
+    "en \"did so\", ko \"라헬을\", 기록",
+    "세 언어 보충으로 기록",
+    "en \"working for me\"",
+    "A와 같이",
+    "WORKER.md 지정 표기라 유지",
+    "\"패킷 밖\" 표시",
+    "이 기록으로 채움"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
