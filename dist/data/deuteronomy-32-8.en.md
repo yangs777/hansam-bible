@@ -1,6 +1,6 @@
 # Deuteronomy 32:8
 
-Hansam Yang · Original Bible · v0.4.49
+Hansam Yang · Original Bible · v0.4.55
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -236,7 +236,31 @@ Previous v0.4.48
 
 When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
 
+Previous v0.4.49
+
+When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
+
 Previous v0.4.5
+
+When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
+
+Previous v0.4.50
+
+When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
+
+Previous v0.4.51
+
+When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
+
+Previous v0.4.52
+
+When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
+
+Previous v0.4.53
+
+When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
+
+Previous v0.4.54
 
 When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
 
@@ -278,7 +302,7 @@ Benei adam literally means sons of humankind; humankind conveys the collective s
 
 ## Citation
 
-Hansam Yang. Original Bible: Deuteronomy 32:8 (en), research pilot v0.4.49. https://yangs777.github.io/hansam-bible/en/deuteronomy-32-8/
+Hansam Yang. Original Bible: Deuteronomy 32:8 (en), research pilot v0.4.55. https://yangs777.github.io/hansam-bible/en/deuteronomy-32-8/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
