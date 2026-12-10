@@ -1,0 +1,331 @@
+{
+ "unit_id": "gen.35.16-29",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T20:43:46Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.35.16-29.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. en/es는 기존 역본 문투를 피해 독자적 문장으로 쓰려 했다. 역어 일관성을 위해 이 작업자의 앞 장 준비 자료 역어(기둥, 여종, 나그네로 살다)에 맞추었다. 21절(케티브/케레 주)과 22절(이중 강세 표기)의 complex_markup은 평탄화하지 않고 명시했다. 22절 르우벤 사건은 본문 낱말 이상의 묘사를 더하지 않았다. 칠십인역은 35:1-15 단위에서 받은 같은 공개 페이지를 썼다. 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.35.16",
+   "hebrew_sha256": "8ea0ec5b3327159d5a93ea4cdf0fb4a01bb11746663d257891fb9e92d2a6c3f8",
+   "translations": {
+    "ko": "그들이 벧엘을 떠나, 에브랏에 이르기까지 아직 한참을 더 가야 하는 곳에 있을 때에 라헬이 해산하였는데, 해산이 몹시 힘들었다.",
+    "en": "They moved on from Bethel, and when a stretch of country still lay between them and Ephrath, Rachel gave birth—and the birth went hard with her.",
+    "es": "Partieron de Betel, y cuando aún faltaba un trecho para llegar a Efrata, Raquel dio a luz, y tuvo un parto muy difícil."
+   },
+   "reason_ko": "וַיִּסְעוּ מִבֵּית אֵל וַיְהִי־עוֹד כִּבְרַת־הָאָרֶץ לָבוֹא אֶפְרָתָה וַתֵּלֶד רָחֵל וַתְּקַשׁ בְּלִדְתָּהּ. כִּבְרַת־הָאָרֶץ는 거리 단위(정확한 길이 불명)라 \"한참/a stretch/un trecho\"로 옮겼다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 21절 내용(게델 망대 너머에 장막을 침)을 이 절 앞에 두고, כִּבְרַת를 지명처럼 음역한다(Χαβραθὰ).",
+   "current_opinion_ko": "MT 순서를 따른다. 칠십인역 배열은 textual_basis에 기록.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.35.17",
+   "hebrew_sha256": "dd10350dbdd9251ac1d15768c00fde41c2e4936aac98510618c4d614120431b0",
+   "translations": {
+    "ko": "라헬이 해산하느라 몹시 힘들어할 때에, 산파가 그에게 말하였다. \"두려워하지 마십시오. 이번에도 당신에게 아들입니다.\"",
+    "en": "As she struggled in the birth, the midwife said to her, \"Don't be afraid—this one too is a son for you.\"",
+    "es": "Mientras sufría en el parto, la partera le dijo: «No temas, que también este es un hijo para ti»."
+   },
+   "reason_ko": "וַיְהִי בְהַקְשֹׁתָהּ בְּלִדְתָּהּ וַתֹּאמֶר לָהּ הַמְיַלֶּדֶת אַל־תִּירְאִי כִּי־גַם־זֶה לָךְ בֵּן. גַם(\"이번에도/too/también\")은 30:24 \"아들 하나를 더\"의 바람을 떠올리게 할 수 있다(해석).",
+   "strongest_objection_ko": "ko \"라헬이\"는 보충.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.35.18",
+   "hebrew_sha256": "ea311eb17b4e2262ae2a35de3b513223eba3f5e62769da175987181c8a87473b",
+   "translations": {
+    "ko": "라헬은 숨이 떠나갈 때에—그는 죽어 가고 있었다—아이의 이름을 베노니라 하였다. 그러나 그의 아버지는 그를 베냐민이라 불렀다.",
+    "en": "With her breath leaving her—she was dying—she gave him the name Ben-oni, but his father called him Benjamin.",
+    "es": "Al írsele el alma, pues se moría, le puso por nombre Ben-oní; pero su padre lo llamó Benjamín."
+   },
+   "reason_ko": "וַיְהִי בְּצֵאת נַפְשָׁהּ כִּי מֵתָה וַתִּקְרָא שְׁמוֹ בֶּן־אוֹנִי וְאָבִיו קָרָא־לוֹ בִנְיָמִין. כִּי מֵתָה(삽입 설명)를 대시로 살렸다. 두 이름은 음역하고 뜻은 각주 후보.",
+   "strongest_objection_ko": "בֶּן־אוֹנִי의 אוֹן은 \"슬픔/고통\" 또는 \"힘\"으로 읽힐 수 있다.",
+   "current_opinion_ko": "각주에 두 뜻을 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"베노니\"는 \"내 슬픔의 아들\"(또는 \"내 힘의 아들\"), \"베냐민\"은 \"오른손의 아들\"(또는 \"남쪽의 아들\")이라는 뜻으로 볼 수 있다.",
+     "en": "Ben-oni can mean \"son of my sorrow\" (or \"son of my strength\"); Benjamin, \"son of the right hand\" (or \"son of the south\").",
+     "es": "Ben-oní puede significar «hijo de mi dolor» (o «hijo de mi fuerza»); Benjamín, «hijo de la mano derecha» (o «hijo del sur»)."
+    }
+   ]
+  },
+  {
+   "id": "Gen.35.19",
+   "hebrew_sha256": "b62c8e1e660c889b89bce9c53c6656e8805cffe24c60b1516d5bdb2c4cca6f87",
+   "translations": {
+    "ko": "라헬은 죽어 에브랏, 곧 베들레헴으로 가는 길에 묻혔다.",
+    "en": "Rachel died, and she was buried beside the road to Ephrath (now Bethlehem).",
+    "es": "Raquel murió y la enterraron junto al camino a Efrata, es decir, Belén."
+   },
+   "reason_ko": "וַתָּמָת רָחֵל וַתִּקָּבֵר בְּדֶרֶךְ אֶפְרָתָה הִוא בֵּית לָחֶם. הִוא בֵּית לָחֶם은 해설자의 지명 설명.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.35.20",
+   "hebrew_sha256": "0bd56934a241c49630ccfa9a6f5b9acc105557d5bc688235da88a88c73577d25",
+   "translations": {
+    "ko": "야곱이 라헬의 무덤 위에 기둥을 세웠는데, 그것이 오늘날까지 라헬의 무덤 기둥이다.",
+    "en": "Jacob raised a standing stone on her grave; that stone marks Rachel's grave until today.",
+    "es": "Jacob erigió un pilar sobre su sepultura; es el pilar de la tumba de Raquel hasta hoy."
+   },
+   "reason_ko": "וַיַּצֵּב יַעֲקֹב מַצֵּבָה עַל־קְבֻרָתָהּ הִוא מַצֶּבֶת קְבֻרַת־רָחֵל עַד־הַיּוֹם. מַצֵּבָה는 앞 장들과 같이 \"기둥\". en은 이 절에서 \"standing stone\"으로 풀었다(앞 장 \"pillar\"와 같은 낱말).",
+   "strongest_objection_ko": "ko \"라헬의\"(첫째)는 대명사 보충.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.35.21",
+   "hebrew_sha256": "c4aaf0411f60951ca48e404800e4048266db30235d2d041c06c36a20e2c69902",
+   "translations": {
+    "ko": "이스라엘은 다시 길을 떠나 믹달에델 너머에 장막을 쳤다.",
+    "en": "Israel moved on and pitched his tent beyond Migdal-eder.",
+    "es": "Israel siguió su camino y plantó su tienda más allá de Migdal-Éder."
+   },
+   "reason_ko": "וַיִּסַּע יִשְׂרָאֵל וַיֵּט אָהֳלֹה מֵהָלְאָה לְמִגְדַּל־עֵדֶר. 서술에서 처음으로 야곱을 \"이스라엘\"로 부른다(22절도).",
+   "strongest_objection_ko": "complex_markup: 본문 형태는 אָהֳלֹה(-ōh, 옛 3인칭 남성 접미사, 형태 정보 Sp3ms)이다. OSHB 주(n=\"q\")는 \"BHS와 달리 L에 따라 케티브/케레를 버렸거나 더했다\"고만 하며, 패킷에는 따로 케레 형태가 주어지지 않는다(일반 철자 אָהֳלוֹ는 패킷 밖 지식). 열어 본 칠십인역은 16절 첫머리에 \"게델 망대 너머에 장막을 쳤다\"를 둔다(칠십인역 21절 자리는 페이지에서 확인되지 않음).",
+   "current_opinion_ko": "본문 형태를 기록하고, 형태 정보대로 \"그의 장막\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"믹달에델\"은 \"양 떼의 망대\"라는 뜻이다.",
+     "en": "Migdal-eder means \"tower of the flock.\"",
+     "es": "Migdal-Éder significa «torre del rebaño»."
+    }
+   ],
+   "hard_points_ko": [
+    "complex_markup Gen.35.21: written אָהֳלֹה (archaic 3ms suffix, morph Sp3ms); OSHB note n=\"q\" says ketib/qere was abandoned or added with L against BHS; no separate qere form is given in the packet. Not flattened."
+   ]
+  },
+  {
+   "id": "Gen.35.22",
+   "hebrew_sha256": "849023662c230a62d983ae90920e5141d4b645ea95a39817775153c4c846ba7a",
+   "translations": {
+    "ko": "이스라엘이 그 땅에 머물러 살 때에, 르우벤이 가서 자기 아버지의 첩 빌하와 동침하였다. 이스라엘이 그 일을 들었다. 야곱의 아들들은 열둘이었다.",
+    "en": "During Israel's stay in that region, Reuben went and slept with Bilhah, his father's concubine; and Israel heard. The sons of Jacob were twelve.",
+    "es": "Mientras Israel habitaba en aquella tierra, Rubén fue y se acostó con Bilhá, concubina de su padre, e Israel se enteró. Los hijos de Jacob fueron doce."
+   },
+   "reason_ko": "וַיְהִי בִּשְׁכֹּן יִשְׂרָאֵל בָּאָרֶץ הַהִוא וַיֵּלֶךְ רְאוּבֵן וַיִּשְׁכַּב אֶת־בִּלְהָה פִּילֶגֶשׁ אָבִיו וַיִּשְׁמַע יִשְׂרָאֵל וַיִּהְיוּ בְנֵי־יַעֲקֹב שְׁנֵים עָשָׂר. 사건 서술은 \"이스라엘이 들었다\"에서 갑자기 끝나고 열두 아들 목록이 시작된다. 이 단절을 문장 구분으로 살렸고, 반응을 덧붙이지 않았다.",
+   "strongest_objection_ko": "complex_markup: OSHB는 둘째 강세 체계를 rdg(type=\"x-accent\")로 준다(וַיִּשְׁכַּ֕ב, בִּלְהָ֖ה, אָבִ֑יו, יִשְׂרָאֵֽל). 둘째 체계에서 יִשְׂרָאֵל에 실룩으로 보이는 강세가 와서 절 끝처럼 읽힐 수 있다(추론). 또 패킷 XML은 יִשְׂרָאֵל 뒤 절 가운데에 단락 표시 פ(seg type=\"x-pe\")를 둔다. 열어 본 칠십인역은 \"그리고 그의 눈에 악하게 보였다\"를 더한다.",
+   "current_opinion_ko": "WLC 본문(첫 강세 체계)을 따라 한 절로 옮기고, 둘째 강세 체계와 칠십인역 추가는 hard_points·textual_basis·각주 후보에 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 본문은 \"이스라엘이 그 일을 들었다\" 뒤, 절 한가운데에 단락 표시를 두며, 이 절에 두 가지 강세 표기를 전한다. 그중 하나는 거기서 절을 끝내는 것으로 읽힌다. 칠십인역은 그 뒤에 \"그리고 그 일이 그의 눈에 악하게 보였다\"를 더한다.",
+     "en": "The Hebrew text places a paragraph mark in the middle of this verse, after \"and Israel heard,\" and preserves two accentuations of it; one appears to end a verse there. The Septuagint adds after it, \"and it seemed evil in his sight.\"",
+     "es": "El texto hebreo pone una marca de párrafo en medio de este versículo, después de «e Israel se enteró», y conserva dos acentuaciones; una parece terminar ahí el versículo. La Septuaginta añade a continuación «y le pareció malo a sus ojos»."
+    }
+   ],
+   "hard_points_ko": [
+    "complex_markup Gen.35.22: double accentuation — OSHB gives alternative accents as <rdg type=\"x-accent\"> for וַיִּשְׁכַּב, בִּלְהָה, אָבִיו, יִשְׂרָאֵל; packet XML also has a mid-verse paragraph mark <seg type=\"x-pe\">פ</seg> after יִשְׂרָאֵל. Not flattened: translation follows the WLC text accents; the alternative division and the mark are recorded and footnoted. Not checked against Leningrad Codex photographs."
+   ]
+  },
+  {
+   "id": "Gen.35.23",
+   "hebrew_sha256": "2f8b8ededd088c9e646e5df445608bf4669f85f637d8677f2cfd179d32694875",
+   "translations": {
+    "ko": "레아의 아들들은 야곱의 맏아들 르우벤과, 시므온과 레위와 유다와 잇사갈과 스불론이다.",
+    "en": "The sons of Leah: Reuben, Jacob's firstborn, Simeon, Levi, Judah, Issachar and Zebulun.",
+    "es": "Hijos de Lea: Rubén, el primogénito de Jacob, Simeón, Leví, Judá, Isacar y Zabulón."
+   },
+   "reason_ko": "בְּנֵי לֵאָה בְּכוֹר יַעֲקֹב רְאוּבֵן וְשִׁמְעוֹן וְלֵוִי וִיהוּדָה וְיִשָּׂשכָר וּזְבוּלֻן. 명사문 목록. יִשָּׂשכָר는 읽지 않는 ש가 있는 전통 철자(번역 영향 없음).",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.35.24",
+   "hebrew_sha256": "6aa0a8673b0f753290de9072f61c14452d870c10e104634783f43c8d86e53ce0",
+   "translations": {
+    "ko": "라헬의 아들들은 요셉과 베냐민이다.",
+    "en": "The sons of Rachel: Joseph and Benjamin.",
+    "es": "Hijos de Raquel: José y Benjamín."
+   },
+   "reason_ko": "בְּנֵי רָחֵל יוֹסֵף וּבִנְיָמִן.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.35.25",
+   "hebrew_sha256": "d427422333e979eb0f227d84f4fcebfba25f1678affce0ca34eb2c8faf499405",
+   "translations": {
+    "ko": "라헬의 여종 빌하의 아들들은 단과 납달리이다.",
+    "en": "The sons of Bilhah, Rachel's slave woman: Dan and Naphtali.",
+    "es": "Hijos de Bilhá, esclava de Raquel: Dan y Neftalí."
+   },
+   "reason_ko": "וּבְנֵי בִלְהָה שִׁפְחַת רָחֵל דָּן וְנַפְתָּלִי. שִׁפְחָה는 앞 장들과 같이 \"여종\".",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.35.26",
+   "hebrew_sha256": "1990d123304a512ea59062b8449289efefddd36b81e753fb2fcc45b3082c1a1d",
+   "translations": {
+    "ko": "레아의 여종 실바의 아들들은 갓과 아셀이다. 이들은 밧단아람에서 야곱에게 태어난 아들들이다.",
+    "en": "The sons of Zilpah, Leah's slave woman: Gad and Asher. These are the sons of Jacob who were born to him in Paddan-aram.",
+    "es": "Hijos de Zilpá, esclava de Lea: Gad y Aser. Estos son los hijos de Jacob que le nacieron en Padán-aram."
+   },
+   "reason_ko": "וּבְנֵי זִלְפָּה שִׁפְחַת לֵאָה גָּד וְאָשֵׁר אֵלֶּה בְּנֵי יַעֲקֹב אֲשֶׁר יֻלַּד־לוֹ בְּפַדַּן אֲרָם. יֻלַּד(VPp3ms 단수)가 복수 선행사와 수가 맞지 않는다. 뜻대로 복수로 옮겼다.",
+   "strongest_objection_ko": "베냐민은 16-18절에서 가나안 땅에서 태어났는데 요약은 \"밧단아람에서\"라고 한다. 본문의 일반화를 그대로 두었다.",
+   "current_opinion_ko": "해석을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.35.27",
+   "hebrew_sha256": "501d51f8bbb641f4d1fef35a5c2dddb8bc1af2a2cc186481a57e01bae20645a3",
+   "translations": {
+    "ko": "야곱은 마므레, 곧 헤브론인 기럇아르바로 자기 아버지 이삭에게 갔다. 그곳은 아브라함과 이삭이 나그네로 살던 곳이다.",
+    "en": "Jacob came to his father Isaac at Mamre, at Kiriath-arba—that is, Hebron—where Abraham and Isaac had lived as sojourners.",
+    "es": "Jacob llegó a donde estaba su padre Isaac, a Mamré, en Quiriat-arbá, que es Hebrón, donde habían residido como forasteros Abraham e Isaac."
+   },
+   "reason_ko": "וַיָּבֹא יַעֲקֹב אֶל־יִצְחָק אָבִיו מַמְרֵא קִרְיַת הָאַרְבַּע הִוא חֶבְרוֹן אֲשֶׁר־גָּר־שָׁם אַבְרָהָם וְיִצְחָק. קִרְיַת הָאַרְבַּע(관사 있는 형태)는 \"기럇아르바\"로 음역.",
+   "strongest_objection_ko": "히브리어 어순은 마므레 → 기럇아르바 → \"그것은 헤브론\". ko는 \"헤브론인 기럇아르바\"로 동격 관계를 맞추었다.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.35.28",
+   "hebrew_sha256": "1ea7bd4c4b5597eb152ff06fb1cbb6651018873ed1963960f05ea5d23af84d27",
+   "translations": {
+    "ko": "이삭의 날수는 백팔십 년이었다.",
+    "en": "Isaac's days came to a hundred and eighty years.",
+    "es": "Los días de Isaac fueron ciento ochenta años."
+   },
+   "reason_ko": "וַיִּהְיוּ יְמֵי יִצְחָק מְאַת שָׁנָה וּשְׁמֹנִים שָׁנָה. \"백 년과 팔십 년\"을 합쳐 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "확정.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.35.29",
+   "hebrew_sha256": "23ce50ac18010cd1da64464c1c02bc31c42a121bc13979a6d242a264ceba23b5",
+   "translations": {
+    "ko": "이삭은 숨을 거두고 죽어, 늙고 나이가 차서 자기 백성에게로 모여 갔다. 그의 아들 에서와 야곱이 그를 장사하였다.",
+    "en": "Isaac expired and died and was gathered to his people, aged and sated with years; Esau and Jacob, his sons, buried him.",
+    "es": "Isaac expiró y murió, y fue reunido con los suyos, anciano y colmado de días; y lo sepultaron sus hijos Esaú y Jacob."
+   },
+   "reason_ko": "וַיִּגְוַע יִצְחָק וַיָּמָת וַיֵּאָסֶף אֶל־עַמָּיו זָקֵן וּשְׂבַע יָמִים וַיִּקְבְּרוּ אֹתוֹ עֵשָׂו וְיַעֲקֹב בָּנָיו. וַיֵּאָסֶף אֶל־עַמָּיו(\"자기 백성에게 모아졌다\")는 죽음의 관용구. 에서를 먼저 적은 순서를 유지했다.",
+   "strongest_objection_ko": "\"자기 백성에게로 모여 갔다\"는 직역이며 죽음의 관용구다.",
+   "current_opinion_ko": "관용구 처리.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.35.21",
+    "question_ko": "(케티브/케레) 본문 형태 אָהֳלֹה, OSHB n=\"q\": L을 따라 BHS와 다르게 케티브/케레를 처리(패킷에 별도 케레 형태 없음). 뜻은 \"그의 장막\". 열어 본 칠십인역은 16절 첫머리에 같은 내용을 둔다(ἐπέκεινα τοῦ πύργου Γαδέρ)."
+   },
+   {
+    "verses": "Gen.35.22",
+    "question_ko": "(이중 강세·단락) OSHB rdg type=\"x-accent\"로 둘째 강세 체계가 주어지고, 패킷 XML은 יִשְׂרָאֵל 뒤 절 가운데에 פ(x-pe) 단락 표시를 둔다. 열어 본 칠십인역은 \"그리고 그의 눈에 악하게 보였다\"(καὶ πονηρὸν ἐφάνη ἐναντίον αὐτοῦ)를 더한다. 본문은 WLC 첫 강세 체계, 나머지는 각주 후보."
+   },
+   {
+    "verses": "Gen.35.16",
+    "question_ko": "열어 본 칠십인역은 כִּבְרַת를 Χαβραθὰ로 음역해 지명처럼 다룬다. 본문은 MT(거리 표현)."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T20:40:20.111542+00:00",
+    "excerpt": "Gen.35.21 אָֽהֳלֹ֔/ה + note n=\"q\" \"We have abandoned or added a ketib/qere relative to BHS…\"; Gen.35.22 <catchWord>יִשְׂרָאֵ֑ל</catchWord><rdg type=\"x-accent\">יִשְׂרָאֵֽל</rdg>",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Genesis 35 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/GEN35.htm",
+    "accessed_utc": "2026-12-10T20:36:27Z",
+    "excerpt": "16 Ἀπάρας δὲ Ἰακὼβ ἐκ Βαιθὴλ, ἔπηξε τὴν σκηνὴν αὐτοῦ ἐπέκεινα τοῦ πύργου Γαδέρ· ἐγένετο δὲ ἡνίκα ἤγγισεν εἰς Χαβραθὰ ; 18 υἱὸς ὀδύνης μου ; 22 καὶ ἤκουσεν Ἰσραὴλ, καὶ πονηρὸν ἐφάνη ἐναντίον αὐτοῦ",
+    "via": "same download as unit gen.35.1-15 (one fetch, reused)"
+   }
+  ],
+  "assessment_ko": "21·22절 complex_markup은 케티브/케레와 이중 강세 표기로, 자음 본문을 바꾸지 않는다. 칠십인역의 21절 위치 이동과 22절 추가는 기록하고 22절은 각주 후보로 둔다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 22절 가운데 단락 표시는 패킷 XML에 있으나 사본 사진으로는 확인하지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "35:22 패킷 XML에 절 중간 פ(x-pe)가 있는데 \"확인할 수 없다\"고 씀",
+    "35:21 케레 형태 단정(패킷에 없음)",
+    "35:22 둘째 강세 \"절 끝\"은 추론",
+    "35:22 en ESV와 거의 같음",
+    "35:17 ko לָךְ 누락, 30:24 단정",
+    "35:27 ko 동격 흐림",
+    "35:29 ko/en/es 불일치, en ESV 문형",
+    "35:19 es RV60, 35:20 en KJV 유사"
+   ],
+   "fixed": [
+    "access_gaps 수정, hard_points·variant_questions·각주에 기록",
+    "\"패킷에 별도 케레 없음\"으로 고침",
+    "\"읽힐 수 있다(추론)\"",
+    "en 새로 씀",
+    "\"당신에게\", \"떠올리게 할 수 있다(해석)\"",
+    "ko 고침",
+    "ko \"자기 백성에게로 모여 갔다\", en 새로 씀",
+    "19 en/es, 20 en 새로 씀"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "35:22 x-pe 표시와 access_gaps 모순",
+    "35:21 케레 근거 없음",
+    "35:21 칠십인역 \"옮긴다\" 주장 발췌 초과",
+    "35:27 ko 동격 오류",
+    "35:29 불일치, 18/29 ko \"숨을 거두다\" 중복",
+    "35:22 각주 es 약함",
+    "35:19·22·29 en, 19 es 역본 유사",
+    "35:23 en \"then\", 26절 설명"
+   ],
+   "fixed": [
+    "A와 같이",
+    "A와 같이",
+    "\"16절 첫머리에 둔다(21절 자리 미확인)\"",
+    "A와 같이",
+    "A와 같이; 18절 \"숨이 떠나갈 때에\"",
+    "\"le pareció malo a sus ojos\"",
+    "A와 같이",
+    "\"then\" 삭제, 수 불일치로 설명"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
