@@ -1,0 +1,501 @@
+{
+ "unit_id": "gen.28.1-22",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T12:29:56Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.28.1-22.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았으나, 역어 일관성을 위해 이 작업자의 12:3, 17:1, 18:18, 25-27장 준비 자료 역어에 맞추었으므로 그 자료로부터 독립적이지는 않다. 본문 근거로는 공개 칠십인역 사이트(Elpenor, 28장 1·2쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 인용은 그 보고의 낱말 단위 인용이며 원 페이지와 대조하지 않았다. 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다. es는 자체 검토에서 기존 스페인어 역본(Reina-Valera 계열) 문투와 너무 비슷하다는 지적을 받아 현대 스페인어로 새로 썼다.",
+ "verses": [
+  {
+   "id": "Gen.28.1",
+   "hebrew_sha256": "5b896369b1331f867781876460e6ed4004c6ca54b1b45e94037fab973f2c2d9f",
+   "translations": {
+    "ko": "이삭이 야곱을 불러 그에게 복을 빌어 주고, 그에게 명령하여 말하였다. \"너는 가나안 사람의 딸들 가운데서 아내를 맞지 마라.",
+    "en": "Then Isaac called Jacob and blessed him and commanded him, \"You must not take a wife from the daughters of Canaan.",
+    "es": "Isaac llamó a Jacob, lo bendijo y le dio esta orden: «No tomes esposa de entre las hijas de Canaán."
+   },
+   "reason_ko": "וַיִּקְרָא יִצְחָק אֶל־יַעֲקֹב וַיְבָרֶךְ אֹתוֹ וַיְצַוֵּהוּ וַיֹּאמֶר לוֹ לֹא־תִקַּח אִשָּׁה מִבְּנוֹת כְּנָעַן. 이삭의 말은 4절까지 이어진다.",
+   "strongest_objection_ko": "ko \"가나안 사람의 딸들\"과 en/es \"daughters of Canaan/hijas de Canaán\"은 בְּנוֹת כְּנַעַן을 서로 다른 방식으로 옮겼다(27:46 \"헷 사람의 딸들\"과 같은 원칙). ko \"복을 빌어 주고\"는 בֵּרַךְ의 풀이이다.",
+   "current_opinion_ko": "ko는 27:46과 같은 원칙을 유지한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.2",
+   "hebrew_sha256": "6876eaef463c03c08822ac647795dd84896a1b7b4c06a5a91c42dcb2f49d29c2",
+   "translations": {
+    "ko": "일어나 밧단아람으로 가서, 네 외할아버지 브두엘의 집으로 가거라. 거기서 네 외삼촌 라반의 딸들 가운데서 아내를 맞아라.",
+    "en": "Arise, go to Paddan-aram, to the house of Bethuel your mother's father, and take as your wife from there one of the daughters of Laban your mother's brother.",
+    "es": "Levántate, vete a Padán-aram, a la casa de Betuel, el padre de tu madre, y toma allí esposa de entre las hijas de Labán, el hermano de tu madre."
+   },
+   "reason_ko": "קוּם לֵךְ פַּדֶּנָה אֲרָם בֵּיתָה בְתוּאֵל אֲבִי אִמֶּךָ וְקַח־לְךָ מִשָּׁם אִשָּׁה מִבְּנוֹת לָבָן אֲחִי אִמֶּךָ. 25:20 \"밧단아람\"과 같다.",
+   "strongest_objection_ko": "ko \"외할아버지/외삼촌\"은 אֲבִי אִמֶּךָ(네 어머니의 아버지), אֲחִי אִמֶּךָ(네 어머니의 오라비)를 한국어 친족어로 바꾼 것이다. en/es는 직역이다.",
+   "current_opinion_ko": "한국어로 자연스럽고 뜻이 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.3",
+   "hebrew_sha256": "a6115765d439b25a8b786e01a981aaa3dd2b4b365001dbf6bead920e2d294673",
+   "translations": {
+    "ko": "엘 샤다이께서 네게 복을 주시고, 너를 번성하게 하시고 많게 하셔서, 네가 여러 민족의 무리가 되게 하시기를 바란다.",
+    "en": "May El Shaddai bless you and make you fruitful and multiply you, that you may become a company of peoples.",
+    "es": "Que El Shaddai te bendiga, te haga fecundo y te multiplique, para que llegues a ser una asamblea de pueblos."
+   },
+   "reason_ko": "וְאֵל שַׁדַּי יְבָרֵךְ אֹתְךָ וְיַפְרְךָ וְיַרְבֶּךָ וְהָיִיתָ לִקְהַל עַמִּים. 17:1 준비 자료와 같이 \"엘 샤다이\"로 음역했다.",
+   "strongest_objection_ko": "קְהַל עַמִּים(백성들의 회중)을 ko \"여러 민족의 무리\", en \"company of peoples\"로 옮겼다. עַמִּים은 27:29에서 \"민족들\"로 했다.",
+   "current_opinion_ko": "17:1 각주(엘 샤다이 뜻)를 이 절에도 둔다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역 보고는 ὁ δὲ Θεός μου(나의 하나님)(보조 에이전트 보고, 원 페이지 미대조, 참고용)."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "엘 샤다이: 전통적으로 \"전능한 하나님\"으로 옮긴다. 낱말의 어원과 정확한 뜻은 확실하지 않다.",
+     "en": "El Shaddai: traditionally rendered \"God Almighty\"; the origin and exact meaning of the name are uncertain.",
+     "es": "El Shaddai: tradicionalmente «Dios Todopoderoso»; el origen y el sentido exacto del nombre son inciertos."
+    }
+   ]
+  },
+  {
+   "id": "Gen.28.4",
+   "hebrew_sha256": "2a8b83e9a0ed4158de04a911fa89b87c916f248efbc5eb9c382fe25f79875df1",
+   "translations": {
+    "ko": "또 아브라함에게 주신 복을 너와 네 씨에게 함께 주셔서, 하나님께서 아브라함에게 주신 땅, 곧 네가 나그네로 사는 땅을 네가 차지하게 하시기를 바란다.\"",
+    "en": "May he give the blessing of Abraham to you and to your offspring with you, that you may take possession of the land of your sojournings, which God gave to Abraham.\"",
+    "es": "Que te dé la bendición de Abraham, a ti y a tu descendencia contigo, para que poseas la tierra donde vives como forastero, la que Dios dio a Abraham»."
+   },
+   "reason_ko": "וְיִתֶּן־לְךָ אֶת־בִּרְכַּת אַבְרָהָם לְךָ וּלְזַרְעֲךָ אִתָּךְ לְרִשְׁתְּךָ אֶת־אֶרֶץ מְגֻרֶיךָ אֲשֶׁר־נָתַן אֱלֹהִים לְאַבְרָהָם.",
+   "strongest_objection_ko": "ko \"아브라함에게 주신 복\"은 בִּרְכַּת אַבְרָהָם(아브라함의 복)을 풀었다. 패킷 형태 정보는 אִתָּךְ를 Sp2fs로 표시하지만 야곱에게 하는 말로 휴지형 남성으로 읽었다.",
+   "current_opinion_ko": "없음.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.5",
+   "hebrew_sha256": "6eff79ae0c3f40d3addbad8a6caf2aef27dfe27c0df10c31eda9801e37f52cab",
+   "translations": {
+    "ko": "이삭이 야곱을 보내니, 야곱은 밧단아람으로 가서 아람 사람 브두엘의 아들 라반에게 갔다. 라반은 야곱과 에서의 어머니 리브가의 오라버니였다.",
+    "en": "Thus Isaac sent Jacob away. And he went to Paddan-aram, to Laban, the son of Bethuel the Aramean, the brother of Rebekah, Jacob's and Esau's mother.",
+    "es": "Así Isaac despidió a Jacob, y este se fue a Padán-aram, a Labán, hijo de Betuel el arameo, hermano de Rebeca, la madre de Jacob y de Esaú."
+   },
+   "reason_ko": "וַיִּשְׁלַח יִצְחָק אֶת־יַעֲקֹב וַיֵּלֶךְ פַּדֶּנָה אֲרָם אֶל־לָבָן בֶּן־בְּתוּאֵל הָאֲרַמִּי אֲחִי רִבְקָה אֵם יַעֲקֹב וְעֵשָׂו.",
+   "strongest_objection_ko": "ko는 긴 동격구를 둘째 문장으로 나눴다. \"아람 사람\"이 브두엘을 꾸미는지 라반을 꾸미는지 열려 있다(25:20에서는 둘 다 \"아람 사람\").",
+   "current_opinion_ko": "어순상 브두엘을 꾸민다고 본다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.6",
+   "hebrew_sha256": "5c25b5ee50f4e412a6c0c61ac89530939b1a2029394a497769d44245a0896b61",
+   "translations": {
+    "ko": "에서는 이삭이 야곱에게 복을 빌어 주고 그를 밧단아람으로 보내어 거기서 아내를 맞게 한 것과, 복을 빌어 주면서 그에게 \"가나안 사람의 딸들 가운데서 아내를 맞지 마라\" 하고 명령한 것을 보았다.",
+    "en": "Now Esau saw that Isaac had blessed Jacob and sent him away to Paddan-aram to take a wife from there, and that as he blessed him he commanded him, \"You must not take a wife from the daughters of Canaan,\"",
+    "es": "Esaú vio que Isaac había bendecido a Jacob y lo había enviado a Padán-aram para tomar esposa allí, y que al bendecirlo le había ordenado: «No tomes esposa de entre las hijas de Canaán»,"
+   },
+   "reason_ko": "וַיַּרְא עֵשָׂו כִּי־בֵרַךְ יִצְחָק אֶת־יַעֲקֹב וְשִׁלַּח אֹתוֹ ... לָקַחַת־לוֹ מִשָּׁם אִשָּׁה בְּבָרֲכוֹ אֹתוֹ וַיְצַו עָלָיו לֵאמֹר לֹא־תִקַּח אִשָּׁה מִבְּנוֹת כְּנָעַן. 6-9절은 한 흐름의 서사이다.",
+   "strongest_objection_ko": "ko는 6절에서 문장을 닫았고 en/es는 7절로 이어진다.",
+   "current_opinion_ko": "절 경계에서 ko 문장 종결을 허용한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.7",
+   "hebrew_sha256": "065bd88022187d966c152fe63d572f6e90b1a11382c18111832c462bbd56b615",
+   "translations": {
+    "ko": "또 야곱이 아버지와 어머니의 말을 듣고 밧단아람으로 간 것도 보았다.",
+    "en": "and that Jacob had obeyed his father and his mother and gone to Paddan-aram.",
+    "es": "y que Jacob había obedecido a su padre y a su madre y se había ido a Padán-aram."
+   },
+   "reason_ko": "וַיִּשְׁמַע יַעֲקֹב אֶל־אָבִיו וְאֶל־אִמּוֹ וַיֵּלֶךְ פַּדֶּנָה אֲרָם.",
+   "strongest_objection_ko": "원문은 독립 서사형(וַיִּשְׁמַע)인데 세 언어 모두 6절 \"보았다\"의 내용으로 이었다. ko \"보았다\"는 보충이다.",
+   "current_opinion_ko": "6절 כִּי절의 연장으로 읽는 것이 문맥상 자연스럽다.",
+   "reconsider_if_ko": "편집에서 독립문을 원하면 \"야곱은 … 밧단아람으로 갔다.\"로 한다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.8",
+   "hebrew_sha256": "5a51ed6b8dc776edd73c2c1cbfcd0c0df67120c44db0c3ba859cd69451f10f98",
+   "translations": {
+    "ko": "에서는 가나안 사람의 딸들이 자기 아버지 이삭의 눈에 좋지 않게 보인다는 것을 보았다.",
+    "en": "So when Esau saw that the daughters of Canaan did not please Isaac his father,",
+    "es": "Esaú vio también que las hijas de Canaán no eran del agrado de su padre Isaac."
+   },
+   "reason_ko": "וַיַּרְא עֵשָׂו כִּי רָעוֹת בְּנוֹת כְּנָעַן בְּעֵינֵי יִצְחָק אָבִיו.",
+   "strongest_objection_ko": "רָעוֹת(나쁜)를 ko \"좋지 않게\", en \"did not please\", es \"no eran del agrado\"로 약하게 옮겼다.",
+   "current_opinion_ko": "세 언어 모두 וַיַּרְא를 \"보았다/saw/vio\"로 6절과 맞췄다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.9",
+   "hebrew_sha256": "d13846c7270fae371a5461b3954c91b5e3d1d399aea43a276634b9734394bf6c",
+   "translations": {
+    "ko": "그래서 에서는 이스마엘에게 가서, 이미 있던 아내들 외에 아브라함의 아들 이스마엘의 딸이요 느바욧의 누이인 마할랏을 아내로 맞았다.",
+    "en": "Esau went to Ishmael and took as his wife, besides the wives he had, Mahalath the daughter of Ishmael, Abraham's son, the sister of Nebaioth.",
+    "es": "Entonces Esaú fue a Ismael y, además de las esposas que ya tenía, tomó por esposa a Mahalat, hija de Ismael hijo de Abraham, hermana de Nebaiot."
+   },
+   "reason_ko": "וַיֵּלֶךְ עֵשָׂו אֶל־יִשְׁמָעֵאל וַיִּקַּח אֶת־מָחֲלַת בַּת־יִשְׁמָעֵאל בֶּן־אַבְרָהָם אֲחוֹת נְבָיוֹת עַל־נָשָׁיו לוֹ לְאִשָּׁה. 25:13 \"느바욧\"과 같다.",
+   "strongest_objection_ko": "\"이스마엘에게 갔다\"는 이스마엘 개인(25:17에서 죽음)인지 이스마엘 집안인지 열려 있다. ko \"그래서\"는 인과 보충이다.",
+   "current_opinion_ko": "원문대로 \"이스마엘에게\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역 보고는 Μαελέθ(보조 에이전트 보고, 원 페이지 미대조, 참고용)."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.10",
+   "hebrew_sha256": "444750166f1e49f342e6af1d368e9a1e7d49b80cd0c8101179f3685a1ce47555",
+   "translations": {
+    "ko": "야곱은 브엘세바를 떠나 하란 쪽으로 갔다.",
+    "en": "Jacob left Beersheba and went toward Haran.",
+    "es": "Jacob salió de Beerseba y se dirigió hacia Harán."
+   },
+   "reason_ko": "וַיֵּצֵא יַעֲקֹב מִבְּאֵר שָׁבַע וַיֵּלֶךְ חָרָנָה(방향 접미: 하란 쪽으로).",
+   "strongest_objection_ko": "방향 접미 חָרָנָה는 도착을 말하지 않는다.",
+   "current_opinion_ko": "세 언어 모두 \"쪽으로/toward/hacia\"로 맞췄다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.11",
+   "hebrew_sha256": "a03c0d2e93b9c3a24f0b7f8184a2d34164d80b2ebb930421a77a2627c30a9977",
+   "translations": {
+    "ko": "그가 어떤 곳에 이르렀을 때 해가 져서 거기서 밤을 지내게 되었다. 그는 그곳의 돌 하나를 가져다가 머리맡에 두고 그곳에 누워 잤다.",
+    "en": "And he came to a certain place and stayed there that night, because the sun had set. Taking one of the stones of the place, he put it at his head and lay down in that place to sleep.",
+    "es": "Llegó a cierto lugar y pasó allí la noche, porque ya se había puesto el sol. Tomó una de las piedras del lugar, la colocó junto a su cabeza y se acostó a dormir en aquel lugar."
+   },
+   "reason_ko": "וַיִּפְגַּע בַּמָּקוֹם(그 곳에 마주쳤다) וַיָּלֶן שָׁם כִּי־בָא הַשֶּׁמֶשׁ וַיִּקַּח מֵאַבְנֵי הַמָּקוֹם וַיָּשֶׂם מְרַאֲשֹׁתָיו וַיִּשְׁכַּב בַּמָּקוֹם הַהוּא.",
+   "strongest_objection_ko": "בַּמָּקוֹם은 정관사가 있어 \"그 곳\"(뒤의 성소)을 미리 가리킬 수 있다. מֵאַבְנֵי(돌들 가운데서)는 \"돌 하나\"로 풀었다(18절 \"그 돌\"과 맞춤). מְרַאֲשֹׁתָיו는 \"머리맡\"(머리 옆)이다.",
+   "current_opinion_ko": "세 언어 모두 \"머리맡/at his head/junto a su cabeza\". 정관사는 각주 후보로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "직역하면 \"그 곳\". 뒤에 성소가 될 곳을 미리 가리킬 수 있다.",
+     "en": "Literally \"the place,\" possibly anticipating the sanctuary.",
+     "es": "Literalmente «el lugar», quizá anticipando el santuario."
+    }
+   ]
+  },
+  {
+   "id": "Gen.28.12",
+   "hebrew_sha256": "b35ac4be40540ef12a583087bc49f3372f98a5b6ba0c35529db8d3eba0e381b4",
+   "translations": {
+    "ko": "그가 꿈을 꾸었는데, 보니 땅에 층계가 세워져 있고 그 꼭대기는 하늘에 닿아 있었다. 또 보니 하나님의 천사들이 그 위로 오르락내리락하고 있었다.",
+    "en": "And he dreamed, and behold, there was a stairway set up on the earth, and its top reached to heaven; and behold, the angels of God were ascending and descending on it!",
+    "es": "Y tuvo un sueño: vio una escalinata apoyada en la tierra, cuya parte superior llegaba hasta el cielo, y vio que los ángeles de Dios subían y bajaban por ella."
+   },
+   "reason_ko": "וַיַּחֲלֹם וְהִנֵּה סֻלָּם מֻצָּב אַרְצָה וְרֹאשׁוֹ מַגִּיעַ הַשָּׁמָיְמָה וְהִנֵּה מַלְאֲכֵי אֱלֹהִים עֹלִים וְיֹרְדִים בּוֹ. 두 번의 וְהִנֵּה를 ko \"보니/또 보니\"로 살렸다.",
+   "strongest_objection_ko": "סֻלָּם은 여기에만 나오는 낱말로 \"사다리\" 또는 \"층계(돌계단)\"이다. בּוֹ는 \"그 위에서\" 또는 \"그(야곱)에게\"로도 읽힌다.",
+   "current_opinion_ko": "\"층계/stairway/escalera\"를 본문에, \"사다리\"를 각주 후보로 둔다. מַלְאָךְ은 이 작업자의 19:1·21:17·22:11 준비 자료와 같이 \"천사\".",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역 보고는 κλῖμαξ(사다리)(보조 에이전트 보고, 원 페이지 미대조, 참고용)."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"사다리\".",
+     "en": "Or \"ladder.\"",
+     "es": "O «escala»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.28.13",
+   "hebrew_sha256": "ebbda7f7bcb948c88bda5f923daac6acc449cdadb501c7f9ced99afa328e1539",
+   "translations": {
+    "ko": "또 보니 여호와께서 그 위에 서서 말씀하셨다. \"나는 여호와, 네 아버지 아브라함의 하나님이요 이삭의 하나님이다. 네가 누워 있는 땅을 내가 너와 네 씨에게 주겠다.",
+    "en": "And behold, YHWH stood above it and said, \"I am YHWH, the God of Abraham your father and the God of Isaac. The land on which you lie I will give to you and to your offspring.",
+    "es": "Y vio que YHWH estaba de pie sobre ella, y le dijo: «Yo soy YHWH, el Dios de Abraham tu padre y el Dios de Isaac. La tierra sobre la que estás acostado te la daré a ti y a tu descendencia."
+   },
+   "reason_ko": "וְהִנֵּה יְהוָה נִצָּב עָלָיו וַיֹּאמַר אֲנִי יְהוָה אֱלֹהֵי אַבְרָהָם אָבִיךָ וֵאלֹהֵי יִצְחָק הָאָרֶץ אֲשֶׁר אַתָּה שֹׁכֵב עָלֶיהָ לְךָ אֶתְּנֶנָּה וּלְזַרְעֶךָ. 말씀은 15절까지 이어진다.",
+   "strongest_objection_ko": "עָלָיו는 \"그(층계) 위에\" 또는 \"그(야곱) 곁에\"로 읽힌다. 칠십인역 보고의 ἐπ᾿ αὐτῆς(여성형: 사다리 위)는 עָלָיו를 옮긴 것으로 \"그 위에\" 쪽이며, 덧붙인 말은 μὴ φοβοῦ(두려워하지 마라)뿐이다(보조 에이전트 보고, 원 페이지 미대조, 참고용).",
+   "current_opinion_ko": "\"그 위에\"를 본문에, \"그 곁에\"를 각주 후보로 둔다. ko는 \"네 아버지 아브라함\"으로 직역했다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그의 곁에 서서\".",
+     "en": "Or \"stood beside him.\"",
+     "es": "O «estaba junto a él»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.28.14",
+   "hebrew_sha256": "ffcf8280974e70b2a8fbcf6c3b997192f5c8277c231c7c99d19fc5bcf4839c6b",
+   "translations": {
+    "ko": "네 씨가 땅의 티끌처럼 많아져서, 네가 서쪽과 동쪽과 북쪽과 남쪽으로 퍼져 나갈 것이다. 땅의 모든 족속이 너와 네 씨로 말미암아 복을 받을 것이다.",
+    "en": "Your offspring shall be like the dust of the earth, and you shall spread abroad to the west and to the east and to the north and to the south, and in you and your offspring shall all the families of the earth be blessed.",
+    "es": "Tu descendencia será como el polvo de la tierra; te extenderás hacia el oeste y hacia el este, hacia el norte y hacia el sur, y en ti y en tu descendencia serán benditas todas las familias de la tierra."
+   },
+   "reason_ko": "וְהָיָה זַרְעֲךָ כַּעֲפַר הָאָרֶץ וּפָרַצְתָּ יָמָּה וָקֵדְמָה וְצָפֹנָה וָנֶגְבָּה וְנִבְרֲכוּ(니팔) בְךָ כָּל־מִשְׁפְּחֹת הָאֲדָמָה וּבְזַרְעֶךָ. 12:3 준비 자료(니팔, \"복을 받을 것이다\", 족속)와 맞췄다.",
+   "strongest_objection_ko": "니팔 וְנִבְרֲכוּ는 수동 외에 재귀(\"스스로 복을 빌 것이다\")로도 읽힌다. ko는 \"많아져서\"를 보충했다(원문은 \"티끌 같을 것이다\").",
+   "current_opinion_ko": "12:3과 같이 수동을 본문에, 재귀를 각주 후보로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역 보고는 ἄμμος(모래)로 \"티끌\"과 다르다(보조 에이전트 보고, 원 페이지 미대조, 참고용)."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"너와 네 씨를 들어 스스로 복을 빌 것이다\".",
+     "en": "Or \"shall bless themselves by you and your offspring.\"",
+     "es": "O «se bendecirán en ti y en tu descendencia»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.28.15",
+   "hebrew_sha256": "5cc5b7958f83f447d28f355ae3c8eef411781f473e1819b53266179d37482c53",
+   "translations": {
+    "ko": "보아라, 내가 너와 함께 있어 네가 어디로 가든지 너를 지키고, 너를 이 땅으로 다시 데려오겠다. 내가 너에게 말한 것을 다 이룰 때까지 너를 떠나지 않을 것이기 때문이다.\"",
+    "en": "Behold, I am with you and will keep you wherever you go, and will bring you back to this land. For I will not leave you until I have done what I have spoken to you.\"",
+    "es": "Mira, yo estoy contigo; te protegeré dondequiera que vayas y te haré volver a esta tierra, porque no te abandonaré hasta haber cumplido lo que te he dicho»."
+   },
+   "reason_ko": "וְהִנֵּה אָנֹכִי עִמָּךְ וּשְׁמַרְתִּיךָ בְּכֹל אֲשֶׁר־תֵּלֵךְ וַהֲשִׁבֹתִיךָ אֶל־הָאֲדָמָה הַזֹּאת כִּי לֹא אֶעֱזָבְךָ עַד אֲשֶׁר אִם־עָשִׂיתִי אֵת אֲשֶׁר־דִּבַּרְתִּי לָךְ.",
+   "strongest_objection_ko": "패킷 형태 정보는 עִמָּךְ와 לָךְ를 Sp2fs로 표시하지만 야곱에게 하는 말로 휴지형 남성으로 읽었다. \"~까지 떠나지 않겠다\"가 그 뒤에는 떠난다는 뜻은 아니다.",
+   "current_opinion_ko": "כִּי를 세 언어 모두 살렸다. דִּבַּרְתִּי는 \"말한/spoken/dicho\"로 맞췄다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.16",
+   "hebrew_sha256": "6143a15af420a810ce8c9ac216e8792f59e6c1e9fcf9d50a11f4bd1dcc3a7e78",
+   "translations": {
+    "ko": "야곱이 잠에서 깨어 말하였다. \"참으로 여호와께서 이곳에 계시는데, 나는 알지 못하였구나.\"",
+    "en": "Then Jacob awoke from his sleep and said, \"Surely YHWH is in this place, and I did not know it.\"",
+    "es": "Cuando Jacob despertó de su sueño, dijo: «Verdaderamente YHWH está en este lugar, y yo no lo sabía»."
+   },
+   "reason_ko": "וַיִּיקַץ יַעֲקֹב מִשְּׁנָתוֹ וַיֹּאמֶר אָכֵן יֵשׁ יְהוָה בַּמָּקוֹם הַזֶּה וְאָנֹכִי לֹא יָדָעְתִּי. 강조 대명사 וְאָנֹכִי를 ko \"나는\"으로 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "강조 대명사를 ko \"나는\"으로 살렸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.17",
+   "hebrew_sha256": "7b9d86b9f66cfc1c97e2b7b55fb62c7f815ac2241bfc17a8ebfbab19224ee824",
+   "translations": {
+    "ko": "그는 두려워하며 말하였다. \"이곳은 얼마나 두려운 곳인가! 이곳은 다름 아닌 하나님의 집이요, 이곳은 하늘의 문이다.\"",
+    "en": "And he was afraid and said, \"How fearsome is this place! This is none other than the house of God, and this is the gate of heaven.\"",
+    "es": "Sintió temor y dijo: «¡Qué temible es este lugar! Esto no es otra cosa que la casa de Dios; esta es la puerta del cielo»."
+   },
+   "reason_ko": "וַיִּירָא וַיֹּאמַר מַה־נּוֹרָא הַמָּקוֹם הַזֶּה אֵין זֶה כִּי אִם־בֵּית אֱלֹהִים וְזֶה שַׁעַר הַשָּׁמָיִם. 동사 יָרֵא와 분사 נוֹרָא가 같은 어근이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "אֵין זֶה כִּי אִם를 \"다름 아닌/none other than/no es otra cosa que\"로 했다. 어근 연결(두려워하다/두려운)을 ko \"두려워하며/두려운\", en \"afraid/fearsome\", es \"temor/temible\"로 살렸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.18",
+   "hebrew_sha256": "4575be311dc95e8b226ac9187adbc67eadbc9ed60219f9151c2cb02a797defaa",
+   "translations": {
+    "ko": "야곱은 아침 일찍 일어나 머리맡에 두었던 돌을 가져다가 기둥으로 세우고 그 꼭대기에 기름을 부었다.",
+    "en": "So early in the morning Jacob took the stone that he had put at his head and set it up for a pillar and poured oil on its top.",
+    "es": "Jacob se levantó temprano por la mañana, tomó la piedra que había colocado junto a su cabeza, la erigió como pilar y derramó aceite sobre su parte superior."
+   },
+   "reason_ko": "וַיַּשְׁכֵּם יַעֲקֹב בַּבֹּקֶר וַיִּקַּח אֶת־הָאֶבֶן אֲשֶׁר־שָׂם מְרַאֲשֹׁתָיו וַיָּשֶׂם אֹתָהּ מַצֵּבָה וַיִּצֹק שֶׁמֶן עַל־רֹאשָׁהּ.",
+   "strongest_objection_ko": "רֹאשׁ(머리/꼭대기)가 12절 \"꼭대기\"와 같은 낱말이다.",
+   "current_opinion_ko": "מַצֵּבָה를 \"기둥/pillar/pilar\"로, רֹאשׁ를 12절과 같은 \"꼭대기/top/parte superior\"로 맞췄다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.19",
+   "hebrew_sha256": "eaed4f62320f08dee6b9180ee06ba2516063a2313741c7a491ec0a1e1230a79a",
+   "translations": {
+    "ko": "그는 그곳의 이름을 벧엘이라고 하였다. 그러나 그 성읍의 원래 이름은 루스였다.",
+    "en": "He called the name of that place Bethel, but the name of the city was Luz at the first.",
+    "es": "Llamó a aquel lugar Betel; pero antes la ciudad se llamaba Luz."
+   },
+   "reason_ko": "וַיִּקְרָא אֶת־שֵׁם־הַמָּקוֹם הַהוּא בֵּית־אֵל וְאוּלָם(그러나) לוּז שֵׁם־הָעִיר לָרִאשֹׁנָה.",
+   "strongest_objection_ko": "칠십인역 보고는 וְאוּלָם לוּז를 한 이름 Οὐλαμλούζ로 읽는다(보조 에이전트 보고, 원 페이지 미대조, 참고용). 의미가 바뀌는 읽기이다. 벧엘은 \"하나님의 집\"으로 17절과 말놀이이다.",
+   "current_opinion_ko": "WLC(\"그러나 … 루스\")를 따르고 칠십인역 읽기는 각주 후보로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "이 절의 칠십인역 각주 후보는 보조 에이전트의 간접 보고(Elpenor, 판본 미상, 원 페이지 미대조)에 근거하므로 이름 있는 칠십인역 판본으로 대조하기 전에는 게재하지 않는다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"벧엘\"은 \"하나님의 집\"이라는 뜻이다.",
+     "en": "Bethel means \"house of God.\"",
+     "es": "Bet-el significa «casa de Dios»."
+    },
+    {
+     "ko": "칠십인역(보고된 본문)은 \"그러나 루스\"를 한 이름 \"울람루스\"로 읽는다.",
+     "en": "The Septuagint (as reported) reads \"but Luz\" as one name, \"Oulamluz.\"",
+     "es": "La Septuaginta (según se informa) lee «pero Luz» como un solo nombre, «Ulamluz»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.28.20",
+   "hebrew_sha256": "f60f8ba5f617ebaa3f8a44713d0df294bd1b8bce11dfd7f071d0e4b4e9e0aa72",
+   "translations": {
+    "ko": "야곱이 서원하며 말하였다. \"만일 하나님께서 나와 함께 계셔서, 내가 가는 이 길에서 나를 지켜 주시고, 먹을 양식과 입을 옷을 주셔서,",
+    "en": "Then Jacob made a vow, saying, \"If God will be with me and will keep me in this way that I go, and will give me bread to eat and clothing to wear,",
+    "es": "Entonces Jacob hizo un voto: «Si Dios está conmigo y me protege en este camino por el que voy, y me da pan para comer y ropa para vestir,"
+   },
+   "reason_ko": "וַיִּדַּר יַעֲקֹב נֶדֶר לֵאמֹר אִם־יִהְיֶה אֱלֹהִים עִמָּדִי וּשְׁמָרַנִי בַּדֶּרֶךְ הַזֶּה אֲשֶׁר אָנֹכִי הוֹלֵךְ וְנָתַן־לִי לֶחֶם לֶאֱכֹל וּבֶגֶד לִלְבֹּשׁ. 조건문(אִם)이 21절로 이어진다.",
+   "strongest_objection_ko": "칠십인역 보고는 \"주 하나님(Κύριος ὁ Θεός)\"(보조 에이전트 보고, 원 페이지 미대조, 참고용).",
+   "current_opinion_ko": "ko에 \"만일\"을 넣어 조건을 분명히 했다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.28.21",
+   "hebrew_sha256": "7e55d4aae79b45f8e8319e59ef4aa1a3bbdfac3248b235bcc71cd19bd942f989",
+   "translations": {
+    "ko": "내가 무사히 내 아버지 집으로 돌아오게 되면, 여호와께서 나의 하나님이 되실 것이요,",
+    "en": "and I come again to my father's house in peace, then YHWH shall be my God,",
+    "es": "y vuelvo sano y salvo a la casa de mi padre, entonces YHWH será mi Dios,"
+   },
+   "reason_ko": "וְשַׁבְתִּי בְשָׁלוֹם אֶל־בֵּית אָבִי וְהָיָה יְהוָה לִי לֵאלֹהִים.",
+   "strongest_objection_ko": "조건절이 어디서 끝나는지 열려 있다. וְהָיָה יְהוָה לִי לֵאלֹהִים을 조건의 마지막 항목(\"여호와께서 내 하나님이 되시면\")으로 보면 귀결은 22절부터이다.",
+   "current_opinion_ko": "21b를 귀결로 두고 다른 읽기를 각주 후보로 둔다. 판단이 어려운 곳이다.",
+   "reconsider_if_ko": "문법 연구가 21b를 조건절로 더 지지하면 본문과 각주를 바꾼다.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"…돌아오게 되고 여호와께서 나의 하나님이 되시면\"(조건의 일부로 읽고 22절부터 서원의 내용으로 본다).",
+     "en": "Or \"…in peace, and YHWH will be my God\" as part of the condition, the vow proper beginning in v. 22.",
+     "es": "O «…en paz, y YHWH será mi Dios» como parte de la condición, comenzando el voto propiamente en el v. 22."
+    }
+   ]
+  },
+  {
+   "id": "Gen.28.22",
+   "hebrew_sha256": "06fe1bdfc5c6b78dd2bb984ba9a7854e3d6f473b5da40edc8c174b9474afba69",
+   "translations": {
+    "ko": "제가 기둥으로 세운 이 돌은 하나님의 집이 될 것이며, 주께서 제게 주시는 모든 것에서 제가 반드시 십분의 일을 주께 드리겠습니다.\"",
+    "en": "and this stone, which I have set up for a pillar, shall be God's house. And of all that you give me I will surely give a tenth to you.\"",
+    "es": "y esta piedra que he erigido como pilar será casa de Dios; y de todo lo que me des, sin falta te daré la décima parte»."
+   },
+   "reason_ko": "וְהָאֶבֶן הַזֹּאת אֲשֶׁר־שַׂמְתִּי מַצֵּבָה יִהְיֶה בֵּית אֱלֹהִים וְכֹל אֲשֶׁר תִּתֶּן־לִי עַשֵּׂר אֲעַשְּׂרֶנּוּ(부정사 절대형 강조) לָךְ.",
+   "strongest_objection_ko": "후반부에서 3인칭(하나님)이 2인칭(\"당신이 주시는\", לָךְ)으로 바뀐다. 패킷 형태 정보는 לָךְ를 Sp2fs로 표시하나 휴지형으로 읽었다.",
+   "current_opinion_ko": "ko도 후반부를 2인칭 \"주께서/주께\"로 하여 전환을 살렸다. 20-21절은 하나님을 3인칭으로 말하는 서원 조건이라 평서체로 두고, 22절은 하나님께 직접 드리는 말이므로 높임으로 했다. 부정사 절대형 강조는 \"반드시/surely/sin falta\".",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.28.13",
+    "question_ko": "칠십인역 보고는 μὴ φοβοῦ(두려워하지 마라)를 더한다. 히브리 대본 차이인지 확인하지 못했다."
+   },
+   {
+    "verses": "Gen.28.19",
+    "question_ko": "WLC וְאוּלָם לוּז(그러나 루스, 두 낱말)를 칠십인역 보고는 접속사 אוּלָם까지 이름에 넣어 한 이름 Οὐλαμλούζ로 읽는다."
+   },
+   {
+    "verses": "Gen.28.20",
+    "question_ko": "WLC אֱלֹהִים에 대해 칠십인역 보고는 Κύριος ὁ Θεός. 신명 표기 차이로, 히브리 대본 차이인지 확인하지 못했다."
+   }
+  ],
+  "lxx_rendering_notes_ko": [
+   "28:3 ὁ Θεός μου(엘 샤다이), 28:12 κλῖμαξ, 28:13 ἐπεστήρικτο ἐπ᾿ αὐτῆς, 28:14 ἄμμος·ἐνευλογηθήσονται, 28:21 ἔσται Κύριός μοι εἰς Θεόν: 번역 선택으로 보인다(보조 에이전트 보고, 원 페이지 미대조, 참고용)."
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T12:27:06.305401+00:00",
+    "excerpt": "Gen.28.19 וְאוּלָ֛ם ל֥וּז שֵׁם־הָעִ֖יר לָרִאשֹׁנָֽה; Gen.28.21 וְהָיָ֧ה יְהוָ֛ה לִ֖י לֵאלֹהִֽים",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Genesis 28, parts 1-2 (Elpenor / ellopos.net; edition not named on the page)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/28.asp?pg=1 ; https://www.ellopos.net/elpenor/physis/septuagint-genesis/28.asp?pg=2",
+    "accessed_utc": "2026-12-10T12:29:56Z (approximate: run time)",
+    "excerpt": "28:3 ὁ δὲ Θεός μου; 28:9 Μαελέθ; 28:12 κλῖμαξ ἐστηριγμένη ἐν τῇ γῇ; 28:13 ἐπεστήρικτο ἐπ᾿ αὐτῆς … μὴ φοβοῦ; 28:14 ὡς ἡ ἄμμος τῆς γῆς … ἐνευλογηθήσονται; 28:19 Οὐλαμλοὺζ; 28:20 ἐὰν ᾖ Κύριος ὁ Θεὸς μετ᾿ ἐμοῦ",
+    "via": "web-fetch subagent in this session",
+    "note_ko": "패킷 밖 간접 보고: 보조 에이전트가 페이지를 읽고 전한 낱말 단위 인용이며 원 페이지와 대조하지 않았다. 본문 선택의 근거가 아니라 참고로만 쓴다."
+   }
+  ],
+  "assessment_ko": "자음 이형은 확인하지 못했다. 19절 두 낱말을 한 이름으로 읽은 칠십인역(울람루스)는 각주 후보로 두되 칠십인역 대조 전에는 게재하지 않는다. 21절 조건/귀결 경계는 해석 문제로 각주 후보에 둔다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. Elpenor 페이지는 판본 이름을 밝히지 않으며 인용은 원 페이지와 대조하지 않았다. 레닌그라드 사본 사진은 보지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "es 전반이 Reina-Valera 1960 문투와 거의 같음(저작권·독립성 문제)",
+    "28:13 ἐπ᾿ αὐτῆς를 추가어로 잘못 기술",
+    "28:4 지난 초안 기준 objection",
+    "28:8 지난 초안 기준 objection",
+    "28:16 reason \"내가\" vs 본문 \"나는\"",
+    "28:15 ko כִּי 생략",
+    "28:1/6 es 명령형 불일치",
+    "28:11 es 목적어 없음",
+    "28:13 ko \"이 땅\" 보충",
+    "28:19 \"낱말 나누기\" 기술 부정확",
+    "28:4 en 느낌표",
+    "28:3 es \"hasta que\""
+   ],
+   "fixed": [
+    "es 22절 전체를 현대 스페인어로 새로 씀, method_ko에 기록",
+    "μὴ φοβοῦ만 추가어로, ἐπ᾿ αὐτῆς는 \"그 위에\" 근거로",
+    "정리",
+    "정리",
+    "reason 수정",
+    "ko \"…않을 것이기 때문이다\"",
+    "새 es에서 둘 다 \"No tomes\"",
+    "새 es \"una de las piedras … la colocó\"",
+    "\"네가 누워 있는 땅\"",
+    "\"두 낱말을 한 이름으로 읽음\"으로",
+    "마침표",
+    "새 es \"para que llegues\""
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "28:22 ko 높임 혼용",
+    "28:22 es 강조 누락",
+    "28:13 칠십인역 추가어 과장(A와 같음)",
+    "28:13 ko \"이 땅\"(A와 같음)",
+    "28:16(A와 같음)",
+    "28:15 en \"promised\" 해석, ko כִּי",
+    "28:11 es(A와 같음)",
+    "28:18 es \"꼭대기\" 연결 상실",
+    "28:17 en 어근 연결 상실",
+    "28:8·11 지난 초안 기준 노트",
+    "28:19 기술·각주 단정",
+    "28:1/6 ko 역어 불일치"
+   ],
+   "fixed": [
+    "22절 \"제가\"로 통일, 20-21 평서체 이유 기록",
+    "es \"sin falta te daré\"",
+    "A와 같이",
+    "A와 같이",
+    "A와 같이",
+    "en \"spoken\", ko 이유절",
+    "A와 같이",
+    "새 es \"parte superior\"(12·18), en \"on its top\"",
+    "en \"fearsome\"",
+    "정리",
+    "A와 같이, 각주에 \"보고된 본문\" 표시(게재 금지 유지)",
+    "6절 ko도 \"복을 빌어 주고\""
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
