@@ -1,0 +1,458 @@
+{
+ "unit_id": "gen.26.1-18",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T12:10:57Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.26.1-18.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다(용어 일관성을 위해 이 작업자의 12:10, 20:2·9, 21:25·32, 22:18 준비 자료 역어만 확인했다). 본문 근거로는 공개 칠십인역 사이트(Elpenor, 26장 1·2쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 인용은 그 보고의 낱말 단위 인용이며 원 페이지와 대조하지 않았다. 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.26.1",
+   "hebrew_sha256": "9a72c180e5647565004fee60dde4df977a6a4818a1b7900a1f2e130fa6b028cd",
+   "translations": {
+    "ko": "아브라함 때에 있었던 첫 번째 기근 말고도 그 땅에 또 기근이 들었다. 이삭은 그랄로, 블레셋 사람들의 왕 아비멜렉에게 갔다.",
+    "en": "Now there was a famine in the land, besides the former famine that had been in the days of Abraham. And Isaac went to Gerar, to Abimelech king of the Philistines.",
+    "es": "Hubo hambre en la tierra, además de la primera hambre que hubo en los días de Abraham; e Isaac fue a Guerar, a Abimelec, rey de los filisteos."
+   },
+   "reason_ko": "וַיְהִי רָעָב בָּאָרֶץ מִלְּבַד הָרָעָב הָרִאשׁוֹן אֲשֶׁר הָיָה בִּימֵי אַבְרָהָם / וַיֵּלֶךְ יִצְחָק אֶל־אֲבִימֶּלֶךְ מֶלֶךְ־פְּלִשְׁתִּים גְּרָרָה(방향 접미).",
+   "strongest_objection_ko": "en \"former\"는 הָרִאשׁוֹן(첫째)를 약간 풀었다(칠십인역 보고 τοῦ πρότερον도 \"이전의\"이나 그것이 선택 근거는 아니다). 이름 표기는 이 작업자의 20·21장 준비 자료와 같다.",
+   "current_opinion_ko": "ko·es는 \"첫 번째/primera\", en은 자연스러움을 위해 \"former\"로 둔다.",
+   "reconsider_if_ko": "편집에서 en도 \"first\"로 맞추라 하면 따른다.",
+   "hard_points_ko": [
+    "complex_markup: 패킷 raw_xml에서 אֲבִימֶּלֶךְ 바로 뒤에 OSHB 주(note n=\"1\") \"BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\"가 붙어 있다. 곧 이 형태의 타당성에 의문이 있을 수 있으나 L·BHS 형태를 유지했다는 뜻이다. 이름과 번역은 달라지지 않는다. 평탄화하지 않고 여기 명시한다. 이 주가 멤의 다게쉬를 가리킨다는 것은 위치에서 나온 추론이다(패킷 형태 정보는 이를 말하지 않는다)."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.2",
+   "hebrew_sha256": "08ebf9a805786ba6cf8c751e043313991d3d94cd2bbafb894fc8cead7ef25876",
+   "translations": {
+    "ko": "여호와께서 이삭에게 나타나 말씀하셨다. \"이집트로 내려가지 마라. 내가 너에게 말할 땅에 머물러 살아라.\"",
+    "en": "YHWH appeared to him and said, \"Do not go down to Egypt; dwell in the land of which I will tell you.\"",
+    "es": "YHWH se le apareció y le dijo: «No desciendas a Egipto; habita en la tierra que yo te diga»."
+   },
+   "reason_ko": "וַיֵּרָא אֵלָיו יְהוָה וַיֹּאמֶר אַל־תֵּרֵד מִצְרָיְמָה שְׁכֹן בָּאָרֶץ אֲשֶׁר אֹמַר אֵלֶיךָ.",
+   "strongest_objection_ko": "אֹמַר는 미완료라 \"말할\"(미래)로도 \"말하는\"으로도 읽힌다. ko \"이삭에게\"는 אֵלָיו(그에게)를 이름으로 밝힌 것이다.",
+   "current_opinion_ko": "세 언어 모두 미래(말할/will tell/diga)로 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.3",
+   "hebrew_sha256": "613c854c2d399c3d288170255be4ed0c1de95c0439c305251d44a835c8c1e86e",
+   "translations": {
+    "ko": "이 땅에 나그네로 머물러라. 내가 너와 함께 있어 너에게 복을 주겠다. 이 모든 지역을 내가 너와 네 씨에게 줄 것이며, 네 아버지 아브라함에게 맹세한 그 맹세를 이루겠다.",
+    "en": "Sojourn in this land, and I will be with you and will bless you, for to you and to your offspring I will give all these lands, and I will establish the oath that I swore to Abraham your father.",
+    "es": "Reside como forastero en esta tierra, y yo estaré contigo y te bendeciré; porque a ti y a tu descendencia daré todas estas tierras, y confirmaré el juramento que hice a Abraham tu padre."
+   },
+   "reason_ko": "גּוּר בָּאָרֶץ הַזֹּאת וְאֶהְיֶה עִמְּךָ וַאֲבָרְכֶךָּ / כִּי־לְךָ וּלְזַרְעֲךָ אֶתֵּן אֶת־כָּל־הָאֲרָצֹת הָאֵל(드문 지시사 형태) / וַהֲקִמֹתִי אֶת־הַשְּׁבֻעָה אֲשֶׁר נִשְׁבַּעְתִּי לְאַבְרָהָם אָבִיךָ.",
+   "strongest_objection_ko": "כִּי가 앞 약속의 이유인지 강조(참으로)인지 열려 있다. \"이 모든 지역\"(ko)은 복수 הָאֲרָצֹת를 살렸지만 \"땅\"보다 행정 구역처럼 들릴 수 있다. זֶרַע는 22:18 준비 자료처럼 \"씨\"로 했다.",
+   "current_opinion_ko": "ko는 כִּי를 강조로 보아 따로 옮기지 않고 두 약속을 미래로 나란히 두었다(en/es \"for/porque\"는 이유). 복수는 \"이 모든 지역\"으로 했다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "הָאֵל은 הָאֵלֶּה의 짧은 형태이다(형태 정보 Pdxcp)."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.4",
+   "hebrew_sha256": "6880016b0f5d850806dee72dd390af033a57a198feaba1b3ede960849d948ef8",
+   "translations": {
+    "ko": "내가 네 씨를 하늘의 별처럼 많게 하고, 이 모든 지역을 네 씨에게 주겠다. 땅의 모든 민족이 네 씨로 말미암아 스스로 복을 빌 것이다.",
+    "en": "I will multiply your offspring as the stars of heaven and will give to your offspring all these lands. And in your offspring all the nations of the earth shall bless themselves,",
+    "es": "Multiplicaré tu descendencia como las estrellas del cielo, y daré a tu descendencia todas estas tierras; y en tu descendencia se bendecirán todas las naciones de la tierra,"
+   },
+   "reason_ko": "וְהִרְבֵּיתִי ... כְּכוֹכְבֵי הַשָּׁמַיִם, וְנָתַתִּי לְזַרְעֲךָ אֵת כָּל־הָאֲרָצֹת הָאֵל, וְהִתְבָּרֲכוּ(히트파엘) בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָרֶץ. 22:18 준비 자료와 같이 히트파엘을 재귀(\"스스로 복을 빌다\")로 옮겼다.",
+   "strongest_objection_ko": "히트파엘 וְהִתְבָּרֲכוּ는 \"복을 받을 것이다\"(수동)로도 읽힌다. 칠십인역 보고는 미래 수동 εὐλογηθήσονται(보조 에이전트 보고, 원 페이지 미대조, 참고용). en/es는 5절로 이어지도록 쉼표로 끝냈으나 ko는 마침표로 끝냈다.",
+   "current_opinion_ko": "22:18과 같은 원칙으로 재귀를 본문에, 수동을 각주 후보로 둔다.",
+   "reconsider_if_ko": "편집에서 12:3·18:18·22:18·26:4의 통일 역어를 정하면 따른다.",
+   "hard_points_ko": [
+    "ko는 5절과 문장을 나누었다(en/es는 이어짐)."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"복을 받을 것이다\".",
+     "en": "Or \"shall be blessed.\"",
+     "es": "O «serán benditas»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.26.5",
+   "hebrew_sha256": "3dc8dcd68a4a7dd6c85cfa5ec9fe640ec90e58a29653be527fb00a4973a268b8",
+   "translations": {
+    "ko": "이는 아브라함이 내 목소리에 순종하고, 내가 맡긴 것과 내 계명과 내 규례와 내 법도를 지켰기 때문이다.\"",
+    "en": "because Abraham obeyed my voice and kept my charge, my commandments, my statutes, and my laws.\"",
+    "es": "por cuanto Abraham obedeció mi voz y guardó mi encargo, mis mandamientos, mis estatutos y mis leyes»."
+   },
+   "reason_ko": "עֵקֶב אֲשֶׁר־שָׁמַע אַבְרָהָם בְּקֹלִי וַיִּשְׁמֹר מִשְׁמַרְתִּי מִצְוֺתַי חֻקּוֹתַי וְתוֹרֹתָי. 네 명사(מִשְׁמֶרֶת, מִצְוָה, חֻקָּה, תּוֹרָה)를 서로 다른 말로 모두 옮겼다.",
+   "strongest_objection_ko": "מִשְׁמַרְתִּי를 \"내가 맡긴 것\"으로 풀었는데 \"내 직무/지킬 것\"으로도 옮긴다. 또 תּוֹרֹת를 \"법도\"로 하면 후대 율법 용어와 겹친다. 네 명사의 역어는 레위기·신명기와 통일되어야 한다.",
+   "current_opinion_ko": "창세기 문맥에서는 일반적 \"지시/가르침\"일 수 있으나 네 낱말 목록의 무게를 살려 그대로 둔다.",
+   "reconsider_if_ko": "편집에서 오경 용어표가 정해지면 바꾼다.",
+   "hard_points_ko": [
+    "칠십인역 보고의 네 낱말 역어는 προστάγματα, ἐντολάς, δικαιώματα, νόμιμα이다(보조 에이전트 보고, 원 페이지 미대조, 참고용)."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.6",
+   "hebrew_sha256": "83b9f2709c683b66c868bb48b90035c421069a0814740a2451dcee6fbec4329b",
+   "translations": {
+    "ko": "이삭은 그랄에 머물러 살았다.",
+    "en": "So Isaac dwelt in Gerar.",
+    "es": "Isaac, pues, habitó en Guerar."
+   },
+   "reason_ko": "וַיֵּשֶׁב יִצְחָק בִּגְרָר.",
+   "strongest_objection_ko": "en \"So\", es \"pues\"는 원문에 없는 약한 연결어이다.",
+   "current_opinion_ko": "2절 명령의 이행을 보이는 서사 연결로 둔다.",
+   "reconsider_if_ko": "편집에서 빼라 하면 뺀다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.7",
+   "hebrew_sha256": "e33d9fc9da66e66f9101bcc570ee187e4f776ba689a07f8c1d1f23ee69c8fec0",
+   "translations": {
+    "ko": "그곳 사람들이 그의 아내에 대하여 묻자 이삭은 \"그 여자는 내 누이입니다\" 하고 말하였다. 그는 \"내 아내입니다\"라고 말하기를 두려워하였다. 그곳 사람들이 리브가 때문에 자기를 죽일까 해서였다. 리브가가 보기에 아름다웠기 때문이다.",
+    "en": "When the men of the place asked about his wife, he said, \"She is my sister,\" for he feared to say, \"My wife,\" thinking, \"lest the men of the place kill me because of Rebekah,\" because she was beautiful in appearance.",
+    "es": "Los hombres del lugar le preguntaron por su mujer, y él dijo: «Es mi hermana», porque tuvo miedo de decir: «Es mi mujer», pensando: «No sea que los hombres del lugar me maten por causa de Rebeca», porque ella era de hermosa apariencia."
+   },
+   "reason_ko": "וַיִּשְׁאֲלוּ אַנְשֵׁי הַמָּקוֹם לְאִשְׁתּוֹ וַיֹּאמֶר אֲחֹתִי הִוא / כִּי יָרֵא לֵאמֹר אִשְׁתִּי / פֶּן־יַהַרְגֻנִי(1인칭 접미: 나를) אַנְשֵׁי הַמָּקוֹם עַל־רִבְקָה / כִּי־טוֹבַת מַרְאֶה הִיא.",
+   "strongest_objection_ko": "פֶּן־יַהַרְגֻנִי의 1인칭 \"나를\"은 이삭의 속생각 인용이다. en/es는 \"thinking\"으로 인용을 살렸고 ko는 간접화(\"자기를\")했다. ko \"내 아내입니다\"의 \"입니다\"는 보충이다.",
+   "current_opinion_ko": "세 언어 모두 절은 빠짐없다. ko는 긴 문장을 나눴다.",
+   "reconsider_if_ko": "편집에서 ko도 직접 인용(\"…나를 죽일까 해서\")으로 하라 하면 바꾼다.",
+   "hard_points_ko": [
+    "en/es 원문 인용 표지 \"thinking/pensando\"는 보충이다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.8",
+   "hebrew_sha256": "9230aaa84bc2b42cbad758cffacbd94f745ddca8933dfb5db1de1ba922c00323",
+   "translations": {
+    "ko": "그가 그곳에서 지낸 지 오래되었을 때, 블레셋 사람들의 왕 아비멜렉이 창문으로 내려다보다가, 이삭이 자기 아내 리브가와 다정하게 장난하는 것을 보았다.",
+    "en": "When he had been there a long time, Abimelech king of the Philistines looked out through the window and saw—behold, Isaac was playing with Rebekah his wife.",
+    "es": "Sucedió que, después de estar allí mucho tiempo, Abimelec, rey de los filisteos, miró por la ventana y vio, y he aquí, Isaac jugaba con Rebeca su mujer."
+   },
+   "reason_ko": "וַיְהִי כִּי אָרְכוּ־לוֹ שָׁם הַיָּמִים, וַיַּשְׁקֵף ... בְּעַד הַחַלּוֹן, וַיַּרְא וְהִנֵּה יִצְחָק מְצַחֵק(피엘 분사) אֵת רִבְקָה אִשְׁתּוֹ.",
+   "strongest_objection_ko": "מְצַחֵק는 \"웃기다/놀다/희롱하다\"로 폭이 넓고 이삭(יִצְחָק) 이름과의 말놀이이다. 문맥상 부부 사이의 친밀한 행동으로 아내임이 드러난 장면이지만 원문은 그 이상을 구체적으로 말하지 않는다.",
+   "current_opinion_ko": "원문 수준에 맞춰 \"다정하게 장난하다/playing with/jugaba con\"으로 두고, 말놀이를 각주 후보로 둔다. 칠십인역 보고 παίζοντα(놀고 있는)(참고용).",
+   "reconsider_if_ko": "편집에서 부부 사이 행동임을 더 분명히 하라 하면 \"친밀하게\" 정도로만 보탠다.",
+   "hard_points_ko": [
+    "ko \"다정하게\"는 문맥에서 나온 보충이다.",
+    "ko는 וְהִנֵּה를 옮기지 않았다(en \"behold\", es \"he aquí\")."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "직역하면 \"(아내와) 웃으며 놀고 있었다\". \"이삭\"이라는 이름과 소리가 비슷한 말이다.",
+     "en": "Literally \"laughing/playing with\"; the verb echoes the name Isaac.",
+     "es": "Literalmente «reía/jugaba con»; el verbo evoca el nombre de Isaac."
+    }
+   ]
+  },
+  {
+   "id": "Gen.26.9",
+   "hebrew_sha256": "4b97d328149ffaec69b04811b62d45c9a46c3744be710c961aae8f6dd8b9d4fb",
+   "translations": {
+    "ko": "아비멜렉이 이삭을 불러 말하였다. \"보시오, 그 여자는 분명 당신의 아내요. 그런데 어찌하여 '그는 내 누이입니다' 하고 말하였소?\" 이삭이 그에게 말하였다. \"그 여자 때문에 내가 죽을까 하고 생각하였기 때문입니다.\"",
+    "en": "So Abimelech called Isaac and said, \"Behold, she is surely your wife. How then did you say, 'She is my sister'?\" Isaac said to him, \"Because I thought, 'Lest I die because of her.'\"",
+    "es": "Entonces Abimelec llamó a Isaac y dijo: «He aquí, ciertamente es tu mujer. ¿Cómo, pues, dijiste: “Es mi hermana”?». E Isaac le respondió: «Porque pensé: “No sea que muera por causa de ella”»."
+   },
+   "reason_ko": "וַיִּקְרָא ... וַיֹּאמֶר אַךְ הִנֵּה אִשְׁתְּךָ הִוא וְאֵיךְ אָמַרְתָּ אֲחֹתִי הִוא, וַיֹּאמֶר אֵלָיו יִצְחָק כִּי אָמַרְתִּי פֶּן־אָמוּת עָלֶיהָ.",
+   "strongest_objection_ko": "אָמַרְתִּי는 \"내가 말했다\"로도 읽힌다. \"생각했다\"는 속말로 본 해석이다.",
+   "current_opinion_ko": "세 언어 모두 \"생각하였다/thought/pensé\"로 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.10",
+   "hebrew_sha256": "ad79a38bb2574eb73d0e09172637d51ad8518e80468f1ac016f63c7467f76dd6",
+   "translations": {
+    "ko": "아비멜렉이 말하였다. \"당신이 우리에게 이 무슨 짓을 하였소? 백성 가운데 누군가가 하마터면 당신 아내와 동침할 뻔하였고, 그러면 당신이 우리에게 죄책을 지울 뻔하였소.\"",
+    "en": "Abimelech said, \"What is this you have done to us? One of the people almost lay with your wife, and you would have brought guilt upon us.\"",
+    "es": "Abimelec dijo: «¿Qué es esto que nos has hecho? Por poco alguno del pueblo se habría acostado con tu mujer, y habrías traído culpa sobre nosotros»."
+   },
+   "reason_ko": "מַה־זֹּאת עָשִׂיתָ לָּנוּ / כִּמְעַט שָׁכַב אַחַד הָעָם אֶת־אִשְׁתֶּךָ / וְהֵבֵאתָ עָלֵינוּ אָשָׁם.",
+   "strongest_objection_ko": "כִּמְעַט + 완료는 \"하마터면 ~할 뻔했다\" 또는 \"쉽게 ~할 수 있었다\"이다. 칠십인역 보고는 \"내 친족 가운데 누군가(τις ἐκ τοῦ γένους μου)\"로 주어가 다르다(보조 에이전트 보고, 원 페이지 미대조, 참고용). אָשָׁם은 \"죄/죄책\".",
+   "current_opinion_ko": "WLC אַחַד הָעָם을 본문에, 칠십인역 주어 차이는 각주 후보로 둔다. 다만 간접 보고라 편집 전 대조가 필요하다.",
+   "reconsider_if_ko": "칠십인역 대조에서 보고가 틀리면 각주 후보를 지운다.",
+   "hard_points_ko": [
+    "ko \"그러면 ~뻔하였소\"는 וְהֵבֵאתָ(완료 연속)의 가정 뜻을 살린 풀이이다.",
+    "이 절의 칠십인역 각주 후보는 보조 에이전트의 간접 보고(Elpenor, 판본 미상, 원 페이지 미대조)에 근거하므로 이름 있는 칠십인역 판본으로 대조하기 전에는 게재하지 않는다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "칠십인역은 \"백성 가운데 누군가\" 대신 \"내 친족 가운데 누군가\"라고 한다.",
+     "en": "The Septuagint has \"one of my kindred\" instead of \"one of the people.\"",
+     "es": "La Septuaginta dice «alguno de mi linaje» en lugar de «alguno del pueblo»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.26.11",
+   "hebrew_sha256": "173dd4215c103cc3f9d75ebb23f68f6cf27275e21e6401348ed39ced65a45b44",
+   "translations": {
+    "ko": "아비멜렉이 모든 백성에게 명령하였다. \"이 사람이나 그의 아내를 건드리는 자는 반드시 죽임을 당할 것이다.\"",
+    "en": "So Abimelech commanded all the people, saying, \"Whoever touches this man or his wife shall surely be put to death.\"",
+    "es": "Entonces Abimelec mandó a todo el pueblo, diciendo: «El que toque a este hombre o a su mujer, será muerto sin falta»."
+   },
+   "reason_ko": "וַיְצַו ... אֶת־כָּל־הָעָם לֵאמֹר הַנֹּגֵעַ בָּאִישׁ הַזֶּה וּבְאִשְׁתּוֹ מוֹת יוּמָת(부정사 절대형+호팔: 반드시 죽임을 당하다).",
+   "strongest_objection_ko": "וּ(그리고)를 세 언어 모두 \"이나/or/o\"로 옮겼다. 둘 중 하나라도 건드리면 해당된다는 뜻으로 보았다.",
+   "current_opinion_ko": "es를 수동 \"será muerto\"로 고쳐 호팔을 살렸다. 세 언어 모두 \"이나/or/o\".",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.12",
+   "hebrew_sha256": "23a745fd0bda7c30adb6656e9477c721413d649f4c0aa957372655372155f178",
+   "translations": {
+    "ko": "이삭이 그 땅에 씨를 뿌려 그해에 백 배를 거두었다. 여호와께서 그에게 복을 주셨다.",
+    "en": "Isaac sowed in that land and reaped in that year a hundredfold. YHWH blessed him,",
+    "es": "Isaac sembró en aquella tierra, y cosechó aquel año ciento por uno; y YHWH lo bendijo,"
+   },
+   "reason_ko": "וַיִּזְרַע יִצְחָק בָּאָרֶץ הַהִוא וַיִּמְצָא בַּשָּׁנָה הַהִוא מֵאָה שְׁעָרִים וַיְבָרֲכֵהוּ יְהוָה.",
+   "strongest_objection_ko": "שְׁעָרִים(분량/배)은 드문 뜻이다. 칠십인역 보고는 ἑκατοστεύουσαν κριθήν(백 배의 보리)로, 같은 자음을 שְׂעֹרִים(보리)로 읽은 것으로 보인다(보조 에이전트 보고, 원 페이지 미대조, 참고용). וַיִּמְצָא는 \"얻었다/거두었다\".",
+   "current_opinion_ko": "WLC 모음(שְׁעָרִים, \"배/분량\")을 본문에, 보리 읽기를 각주 후보로 둔다.",
+   "reconsider_if_ko": "히브리 사본이나 다른 고대 역본이 보리 읽기를 지지하면 각주를 강화한다.",
+   "hard_points_ko": [
+    "en/es는 13절로 이어지도록 쉼표로 끝냈다.",
+    "이 절의 칠십인역 각주 후보는 보조 에이전트의 간접 보고(Elpenor, 판본 미상, 원 페이지 미대조)에 근거하므로 이름 있는 칠십인역 판본으로 대조하기 전에는 게재하지 않는다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "칠십인역은 \"백 배의 보리\"로 읽는다(같은 자음을 \"보리\"로 읽은 것으로 보인다).",
+     "en": "The Septuagint reads \"a hundredfold of barley\" (apparently reading the same consonants as \"barley\").",
+     "es": "La Septuaginta lee «cebada al ciento por uno» (al parecer leyendo las mismas consonantes como «cebada»)."
+    }
+   ]
+  },
+  {
+   "id": "Gen.26.13",
+   "hebrew_sha256": "54a7b34192eb718b2bdca17d330b640066f7bc84cea859a370c109c74897a0ec",
+   "translations": {
+    "ko": "그 사람은 커졌다. 점점 더 커져서 마침내 매우 큰 사람이 되었다.",
+    "en": "and the man became great, and went on growing greater until he became very great.",
+    "es": "y el hombre se engrandeció, y fue engrandeciéndose más y más hasta que llegó a ser muy grande."
+   },
+   "reason_ko": "וַיִּגְדַּל הָאִישׁ וַיֵּלֶךְ הָלוֹךְ וְגָדֵל עַד כִּי־גָדַל מְאֹד. גדל를 세 번 반복한다.",
+   "strongest_objection_ko": "גָּדַל(크다)을 직역하면 한국어로 어색하다. 14절 재산 목록으로 보아 \"부유해지다\"의 뜻이다.",
+   "current_opinion_ko": "세 언어 모두 반복을 살려 직역하고 \"부유해짐\"의 뜻은 세 언어 공통 각주 후보로 둔다.",
+   "reconsider_if_ko": "편집에서 ko 가독성을 위해 \"부유해졌다\"를 원하면 본문과 각주를 바꾼다.",
+   "footnote_candidates": [
+    {
+     "ko": "곧 매우 부유해졌다는 뜻이다.",
+     "en": "That is, he became very wealthy.",
+     "es": "Es decir, llegó a ser muy rico."
+    }
+   ]
+  },
+  {
+   "id": "Gen.26.14",
+   "hebrew_sha256": "9c4aca2803d422e6758ec1a69e20b1f40132fc21af5382cdcbf1a4127e857cec",
+   "translations": {
+    "ko": "그에게 양 떼와 소 떼와 많은 종들이 있었으므로, 블레셋 사람들이 그를 시기하였다.",
+    "en": "He had possessions of flocks and herds and many servants, so that the Philistines envied him.",
+    "es": "Tenía hatos de ovejas y hatos de vacas y mucha servidumbre, por lo que los filisteos le tuvieron envidia."
+   },
+   "reason_ko": "וַיְהִי־לוֹ מִקְנֵה־צֹאן וּמִקְנֵה בָקָר וַעֲבֻדָּה רַבָּה, וַיְקַנְאוּ אֹתוֹ פְּלִשְׁתִּים.",
+   "strongest_objection_ko": "עֲבֻדָּה는 드문 낱말로 \"종들(가솔)\" 또는 \"일/경작\"으로 읽힌다. 칠십인역 보고는 γεώργια πολλά(많은 경작지)(보조 에이전트 보고, 원 페이지 미대조, 참고용). ko \"~므로\", en \"so that\"은 וַ 연속형을 인과로 푼 것이다.",
+   "current_opinion_ko": "집합 명사 \"종들/servants/servidumbre\"를 본문에, \"경작/농사\"를 각주 후보로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"많은 농토(경작지)\".",
+     "en": "Or \"much farmland.\"",
+     "es": "O «muchas tierras de labranza»."
+    }
+   ],
+   "hard_points_ko": [
+    "세 언어 모두 וַ를 인과(\"~므로/so that/por lo que\")로 풀었다."
+   ]
+  },
+  {
+   "id": "Gen.26.15",
+   "hebrew_sha256": "3a8152f5b177e0028899f60416db6663ab4ae3fc9ef8fe6189581c0306844650",
+   "translations": {
+    "ko": "블레셋 사람들은 이삭의 아버지 아브라함 시대에 그의 아버지의 종들이 판 모든 우물을 막고 흙으로 메워 버렸다.",
+    "en": "Now all the wells that his father's servants had dug in the days of Abraham his father, the Philistines had stopped up and filled with earth.",
+    "es": "Todos los pozos que habían cavado los siervos de su padre en los días de Abraham su padre, los filisteos los habían cegado y llenado de tierra."
+   },
+   "reason_ko": "וְכָל־הַבְּאֵרֹת אֲשֶׁר חָפְרוּ עַבְדֵי אָבִיו בִּימֵי אַבְרָהָם אָבִיו סִתְּמוּם פְּלִשְׁתִּים וַיְמַלְאוּם עָפָר. 목적어 전치(우물들을 먼저 둠)를 en/es는 살렸다.",
+   "strongest_objection_ko": "en/es 대과거(had stopped)는 이 행동이 앞서 일어났다는 해석이다. ko는 단순 과거이다. ko \"이삭의\"는 보충이다.",
+   "current_opinion_ko": "וְ+목적어 전치 구문은 배경 정보로 볼 수 있어 en/es 대과거를 허용한다. ko는 \"막아 버렸었다\"로 맞추는 것도 가능하다.",
+   "reconsider_if_ko": "편집에서 시제 처리를 통일하면 따른다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.16",
+   "hebrew_sha256": "5494d4ac1e150d9ea240abcfd56f8f472d3d0da72d794595f358a43246ba1526",
+   "translations": {
+    "ko": "아비멜렉이 이삭에게 말하였다. \"우리를 떠나시오. 당신이 우리보다 훨씬 강해졌으니 말이오.\"",
+    "en": "And Abimelech said to Isaac, \"Go away from us, for you have become much mightier than we.\"",
+    "es": "Y Abimelec dijo a Isaac: «Apártate de nosotros, porque te has hecho mucho más poderoso que nosotros»."
+   },
+   "reason_ko": "לֵךְ מֵעִמָּנוּ כִּי־עָצַמְתָּ־מִמֶּנּוּ מְאֹד.",
+   "strongest_objection_ko": "עָצַם은 \"강하다\"와 \"수가 많다\"를 함께 뜻한다.",
+   "current_opinion_ko": "ko에 이유를 드러냈다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.17",
+   "hebrew_sha256": "0a6a31ec37e6a18f7c3f047c7e636792556c67d46e34a1990e418cdabf97f825",
+   "translations": {
+    "ko": "이삭은 그곳을 떠나 그랄 골짜기에 장막을 치고 거기에 머물러 살았다.",
+    "en": "So Isaac departed from there and encamped in the Valley of Gerar and settled there.",
+    "es": "Isaac se fue de allí, acampó en el valle de Guerar y habitó allí."
+   },
+   "reason_ko": "וַיֵּלֶךְ מִשָּׁם יִצְחָק וַיִּחַן בְּנַחַל־גְּרָר וַיֵּשֶׁב שָׁם.",
+   "strongest_objection_ko": "נַחַל은 \"골짜기\" 또는 \"(마른) 시내/와디\"이다. ko \"장막을 치고\"는 וַיִּחַן(진을 치다)의 풀이이다.",
+   "current_opinion_ko": "\"골짜기\"를 본문에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.26.18",
+   "hebrew_sha256": "7f53b09710170539b76f8d3cef412451d5f3e82958957bb63533e109acc847e9",
+   "translations": {
+    "ko": "이삭은 그의 아버지 아브라함 시대에 팠던 물 나는 우물들, 곧 아브라함이 죽은 뒤에 블레셋 사람들이 막아 버린 우물들을 다시 팠다. 그리고 그의 아버지가 붙였던 이름대로 그 우물들의 이름을 붙였다.",
+    "en": "And Isaac dug again the wells of water that had been dug in the days of Abraham his father, which the Philistines had stopped up after the death of Abraham. And he gave them the names that his father had given them.",
+    "es": "E Isaac volvió a cavar los pozos de agua que habían cavado en los días de Abraham su padre, y que los filisteos habían cegado después de la muerte de Abraham; y les puso los mismos nombres que su padre les había puesto."
+   },
+   "reason_ko": "וַיָּשָׁב יִצְחָק וַיַּחְפֹּר(다시 팠다: 반복 관용) אֶת־בְּאֵרֹת הַמַּיִם אֲשֶׁר חָפְרוּ(그들이 팠던) בִּימֵי אַבְרָהָם אָבִיו וַיְסַתְּמוּם פְּלִשְׁתִּים אַחֲרֵי מוֹת אַבְרָהָם וַיִּקְרָא לָהֶן שֵׁמוֹת כַּשֵּׁמֹת אֲשֶׁר־קָרָא לָהֶן אָבִיו.",
+   "strongest_objection_ko": "חָפְרוּ의 주어는 표시되지 않았다(\"그들이 판\"). en \"had been dug\"는 수동으로 풀었다. 칠십인역 보고는 \"아버지 아브라함의 종들이 판\"으로 주어를 밝힌다(보조 에이전트 보고, 원 페이지 미대조, 참고용). 15절과 같은 주어를 보충한 것일 수 있다.",
+   "current_opinion_ko": "WLC를 따라 주어 없이 옮기고 칠십인역 주어 보충은 각주 후보로 둔다. ko는 \"물 나는 우물\"(21:25 준비 자료와 같게).",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "15절은 우물을 막은 시점을 말하지 않고, 18절은 \"아브라함이 죽은 뒤\"로 그 시점을 밝힌다.",
+    "이 절의 칠십인역 각주 후보는 보조 에이전트의 간접 보고(Elpenor, 판본 미상, 원 페이지 미대조)에 근거하므로 이름 있는 칠십인역 판본으로 대조하기 전에는 게재하지 않는다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "칠십인역은 \"그의 아버지 아브라함의 종들이 판\"이라고 주어를 밝힌다.",
+     "en": "The Septuagint specifies \"which the servants of Abraham his father had dug.\"",
+     "es": "La Septuaginta especifica «que habían cavado los siervos de Abraham su padre»."
+    }
+   ]
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.26.1",
+    "question_ko": "(이형 아님, 표기 주석) אֲבִימֶּלֶךְ 뒤의 OSHB 주는 L·BHS 형태를 유지했다고 밝힌다. 다게쉬를 가리킨다는 것은 위치에서 나온 추론이다. 이름과 뜻은 같다."
+   },
+   {
+    "verses": "Gen.26.10",
+    "question_ko": "WLC אַחַד הָעָם(백성 중 하나)에 대해 칠십인역 보고는 τις ἐκ τοῦ γένους μου(내 친족 중 하나). 대본 차이인지 의역인지 판단하지 못했다."
+   },
+   {
+    "verses": "Gen.26.12",
+    "question_ko": "WLC שְׁעָרִים(배/분량)에 대해 칠십인역 보고는 κριθήν(보리) — 같은 자음을 שְׂעֹרִים로 읽었을 가능성. 의미가 바뀌는 모음 해석 차이이다."
+   },
+   {
+    "verses": "Gen.26.14",
+    "question_ko": "עֲבֻדָּה(종들/일)를 칠십인역 보고는 γεώργια(경작지)로 옮긴다. 낱말 해석 차이로 보인다."
+   },
+   {
+    "verses": "Gen.26.18",
+    "question_ko": "WLC חָפְרוּ(주어 없음)에 대해 칠십인역 보고는 οἱ παῖδες Ἀβραάμ(아브라함의 종들)을 밝힌다. 15절에 맞춘 보충일 수 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T12:08:15.153269+00:00",
+    "excerpt": "Gen.26.1 אֲבִימֶּ֥לֶךְ + note n=\"1\" \"BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\"; Gen.26.12 מֵאָ֣ה שְׁעָרִ֑ים",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Genesis 26, parts 1-2 (Elpenor / ellopos.net; edition not named on the page)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/26.asp?pg=1 ; https://www.ellopos.net/elpenor/physis/septuagint-genesis/26.asp?pg=2",
+    "accessed_utc": "2026-12-10T12:10:57Z (approximate: run time)",
+    "excerpt": "26:1 χωρὶς τοῦ λιμοῦ τοῦ πρότερον; 26:4 εὐλογηθήσονται; 26:5 προστάγματα, ἐντολάς, δικαιώματα, νόμιμα; 26:8 παίζοντα; 26:10 μικροῦ ἐκοιμήθη τις ἐκ τοῦ γένους μου; 26:12 ἑκατοστεύουσαν κριθήν; 26:14 γεώργια πολλά; 26:18 ἃ ὤρυξαν οἱ παῖδες Ἀβραὰμ τοῦ πατρὸς αὐτοῦ",
+    "via": "web-fetch subagent in this session",
+    "note_ko": "패킷 밖 간접 보고: 보조 에이전트가 페이지를 읽고 전한 낱말 단위 인용이며 원 페이지와 대조하지 않았다. 본문 선택의 근거가 아니라 참고로만 쓴다."
+   }
+  ],
+  "assessment_ko": "자음 이형은 확인하지 못했다. 12절 שְׁעָרִים/보리는 같은 자음의 모음 해석 차이로 각주 후보에 둔다. 10절·18절 칠십인역 주어 차이도 대조가 필요한 각주 후보이다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC를 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. Elpenor 페이지는 판본 이름을 밝히지 않으며 인용은 원 페이지와 대조하지 않았다. 레닌그라드 사본 사진은 보지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "26:3 ko 목적절로 바뀜",
+    "26:7 ko 마지막 이유절 상실",
+    "26:5 칠십인역 \"순서\" 차이 근거 없음, 발췌에 없음",
+    "26:13 본문·각주 방향 언어별 반대",
+    "칠십인역 각주 후보(10·12·14·18)가 미대조 간접 보고에 근거, 각주 문구에 내부 표시",
+    "26:14 es 인과 불일치",
+    "26:8 es도 וְהִנֵּה 생략",
+    "26:11 ko \"과\" vs en/es \"or\"",
+    "26:1 ko 그랄이 왕을 꾸밈(방향 접미 무시)",
+    "26:1 다게쉬 연결은 추론, 이형 목록에 둔 것",
+    "26:1 칠십인역 발췌 미사용"
+   ],
+   "fixed": [
+    "ko 두 미래 약속으로",
+    "\"…아름다웠기 때문이다\"",
+    "\"순서\" 삭제, 발췌에 26:5 추가",
+    "세 언어 직역 본문 + 공통 각주(부유)",
+    "각주 문구에서 내부 표시 제거, 해당 절 hard_points에 \"대조 전 게재 금지\" 명시(10·12·18). 14절 각주는 낱말 뜻 대안이라 유지",
+    "es \"por lo que\"",
+    "es \"he aquí\" 추가",
+    "ko \"이나\"",
+    "ko \"그랄로, …아비멜렉에게\"",
+    "추론임 명시, \"이형 아님, 표기 주석\" 표시",
+    "objection에서 언급(선택 근거 아님)"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "26:8 ko \"애무\" 과도한 성적 표현",
+    "26:8 es וְהִנֵּה 생략(A와 같음)",
+    "26:7 이유절(A와 같음)",
+    "26:7 ko \"그는\" 대명사 혼동",
+    "26:10 en \"might easily\" vs ko/es \"하마터면\"",
+    "26:13 본문 불일치(A와 같음)",
+    "26:18 15절과의 시점 비교 오류",
+    "26:3 목적절(A와 같음)",
+    "26:11 es \"condenado\" 법정 판결 의미 추가",
+    "칠십인역 간접 보고를 witnesses_opened에 둔 것"
+   ],
+   "fixed": [
+    "ko \"다정하게 장난하는\", en \"playing with\", es \"jugaba con\"",
+    "A와 같이",
+    "A와 같이",
+    "ko \"이삭은 '그 여자는 내 누이입니다'\"",
+    "en \"almost lay\"",
+    "A와 같이",
+    "hard point 수정",
+    "A와 같이",
+    "es \"será muerto sin falta\"",
+    "기존 형식 유지, note_ko로 간접 보고·참고용 명시, 게재 금지 표시"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
