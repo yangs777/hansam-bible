@@ -1,0 +1,578 @@
+{
+ "unit_id": "gen.22.1-24",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-5 (Opus 5.5) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-10T03:30:00Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/gen.22.1-24.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+   "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보만 보고 독립적으로 번역했다. 다른 AI 기록이나 현대 성경 번역은 참고하지 않았다. 본문 근거로는 공개 칠십인역 사이트(Elpenor, 22장 1~3쪽)만 웹 가져오기 보조 에이전트를 통해 읽었고, 발췌는 그 보고 그대로이다. 신학적 해석(예표 등)을 덧붙이지 않았다. 12절 complex_markup은 표시하고 납작하게 고치지 않았다. 이 도시에(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "verses": [
+  {
+   "id": "Gen.22.1",
+   "hebrew_sha256": "0bfc8e6490a14510b9093f27ac964bf3b72e2cad94693796b1278d466990f55a",
+   "translations": {
+    "ko": "이 일들이 있은 뒤에 하나님이 아브라함을 시험하셨다. 하나님이 그에게 \"아브라함아\" 하고 부르시자 그가 \"제가 여기 있습니다\" 하고 대답하였다.",
+    "en": "After these things God tested Abraham and said to him, \"Abraham!\" And he said, \"Here I am.\"",
+    "es": "Después de estas cosas, Dios probó a Abraham y le dijo: «¡Abraham!». Y él respondió: «Aquí estoy»."
+   },
+   "reason_ko": "וַיְהִי אַחַר הַדְּבָרִים הָאֵלֶּה, 주어를 앞세운 완료 וְהָאֱלֹהִים נִסָּה(시험하다), 호칭 אַבְרָהָם, 응답 הִנֵּנִי를 옮겼다.",
+   "strongest_objection_ko": "ko에서 וַיֹּאמֶר אֵלָיו(그에게 말하였다)를 \"부르시자\"로 바꾸었다.",
+   "current_opinion_ko": "호칭 하나만 말한 것이므로 \"부르다\"로 뜻이 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"시험하셨다\"는 \"시험해 보셨다\"로도 옮길 수 있다.",
+     "en": "\"Tested\" may also be rendered \"put to the test.\"",
+     "es": "«Probó» puede traducirse también «puso a prueba»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.22.2",
+   "hebrew_sha256": "2dbd1717c8368d2660acef476199255fb5c5e2853476adc9912559929c7f4834",
+   "translations": {
+    "ko": "하나님이 말씀하셨다. \"네 아들, 네가 사랑하는 네 외아들 이삭을 데리고 모리아 땅으로 가거라. 거기서 내가 너에게 일러 줄 산들 가운데 한 산 위에서 그를 번제물로 바쳐라.\"",
+    "en": "He said, \"Take your son, your only son, whom you love, Isaac, and go to the land of Moriah, and offer him there as a burnt offering on one of the mountains of which I shall tell you.\"",
+    "es": "Y dijo: «Toma a tu hijo, a tu único, al que amas, a Isaac, y vete a la tierra de Moriah, y ofrécelo allí en holocausto sobre uno de los montes que yo te diré»."
+   },
+   "reason_ko": "קַח־נָא(정중한 명령), 네 겹 목적어 אֶת־בִּנְךָ אֶת־יְחִידְךָ אֲשֶׁר־אָהַבְתָּ אֶת־יִצְחָק, וְלֶךְ־לְךָ(12:1과 같은 꼴), אֶרֶץ הַמֹּרִיָּה, וְהַעֲלֵהוּ … לְעֹלָה(올려 바치다, 번제), עַל אַחַד הֶהָרִים אֲשֶׁר אֹמַר אֵלֶיךָ를 옮겼다.",
+   "strongest_objection_ko": "ko는 목적어 순서를 \"네 아들, 네가 사랑하는 네 외아들 이삭\"으로 바꾸어 원문의 점층(아들 → 외아들 → 사랑하는 → 이삭)이 흐려졌다. נָא(부디)도 옮기지 않았다.",
+   "current_opinion_ko": "ko 문장 구조상 관계절을 앞에 둘 수밖에 없다. 점층은 en/es에서 보존했다.",
+   "reconsider_if_ko": "점층 보존이 우선이면 ko \"네 아들, 네 외아들, 네가 사랑하는 아들, 이삭을\"로 나열한다.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"λαβὲ τὸν υἱόν σου τὸν ἀγαπητόν … εἰς τὴν γῆν τὴν ὑψηλὴν … εἰς ὁλοκάρπωσιν\"은 יְחִידְךָ를 \"사랑하는\", 모리아를 \"높은 땅\"으로 옮긴다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"외아들\"로 옮긴 말(예히드)은 \"하나뿐인\"이라는 뜻이다. 칠십인역은 이 낱말을 \"사랑하는\"으로 옮긴다.",
+     "en": "\"Only son\" renders yachid, \"one and only\"; the Septuagint renders this word \"beloved.\"",
+     "es": "«Único» traduce yajid, «el único, el solo»; la Septuaginta traduce esta palabra «amado»."
+    },
+    {
+     "ko": "칠십인역은 \"모리아 땅\"을 \"높은 땅\"으로 옮긴다.",
+     "en": "The Septuagint renders \"the land of Moriah\" as \"the high land.\"",
+     "es": "La Septuaginta traduce «la tierra de Moriah» como «la tierra alta»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.22.3",
+   "hebrew_sha256": "2d5671761bbacad530c0c81eaaa210c06f6cfa56ff369779c3137c823ca80750",
+   "translations": {
+    "ko": "아브라함이 아침 일찍 일어나 나귀에 안장을 얹고, 젊은 종 둘과 아들 이삭을 데리고 번제에 쓸 장작을 쪼갠 다음, 일어나 하나님이 자기에게 말씀하신 곳으로 갔다.",
+    "en": "So Abraham rose early in the morning, saddled his donkey, and took his two young men with him, and Isaac his son; and he split the wood for the burnt offering, and arose and went to the place of which God had told him.",
+    "es": "Abraham se levantó muy de mañana, ensilló su asno y tomó consigo a sus dos criados y a Isaac su hijo; partió la leña para el holocausto, y se levantó y fue al lugar que Dios le había dicho."
+   },
+   "reason_ko": "וַיַּשְׁכֵּם … בַּבֹּקֶר, וַיַּחֲבֹשׁ אֶת־חֲמֹרוֹ, וַיִּקַּח אֶת־שְׁנֵי נְעָרָיו אִתּוֹ וְאֵת יִצְחָק בְּנוֹ, וַיְבַקַּע עֲצֵי עֹלָה, וַיָּקָם וַיֵּלֶךְ, אֶל־הַמָּקוֹם אֲשֶׁר־אָמַר־לוֹ הָאֱלֹהִים의 동사 연쇄를 모두 살렸다.",
+   "strongest_objection_ko": "ko \"다음\"은 순서를 덧붙인다. 원문은 와우 연속의 단순 나열이다. ko는 אִתּוֹ(\"자기와 함께\")를 \"데리고\"에 녹였다.",
+   "current_opinion_ko": "와우 연속은 순차 사건이므로 \"다음\"은 허용된다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.4",
+   "hebrew_sha256": "a7b8b6edb8917b1033ebfb2fd5e48577273bd0416cdfadc350df8433aade91a8",
+   "translations": {
+    "ko": "사흘째 되는 날 아브라함이 눈을 들어 멀리서 그곳을 보았다.",
+    "en": "On the third day Abraham lifted up his eyes and saw the place from afar.",
+    "es": "Al tercer día alzó Abraham los ojos y vio el lugar de lejos."
+   },
+   "reason_ko": "בַּיּוֹם הַשְּׁלִישִׁי, וַיִּשָּׂא … אֶת־עֵינָיו, וַיַּרְא אֶת־הַמָּקוֹם מֵרָחֹק을 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.5",
+   "hebrew_sha256": "fc643820d292fa78e4622af7640df37c6fb8e3b33c3cd6b1e2042f3a65002cc5",
+   "translations": {
+    "ko": "아브라함이 젊은 종들에게 말하였다. \"너희는 나귀와 함께 여기 머물러 있어라. 나와 그 아이는 저기까지 가서 경배하고 너희에게 돌아오겠다.\"",
+    "en": "Then Abraham said to his young men, \"Stay here with the donkey; I and the boy will go over there and worship, and we will come back to you.\"",
+    "es": "Entonces dijo Abraham a sus criados: «Quedaos aquí con el asno; yo y el muchacho iremos hasta allá, adoraremos y volveremos a vosotros»."
+   },
+   "reason_ko": "שְׁבוּ־לָכֶם פֹּה עִם־הַחֲמוֹר, וַאֲנִי וְהַנַּעַר נֵלְכָה עַד־כֹּה, נֵלְכָה·וְנָשׁוּבָה(1인칭 복수 청유형)와 וְנִשְׁתַּחֲוֶה(1인칭 복수 미완료)를 옮겼다. \"우리가 돌아오겠다\"의 복수를 세 언어 모두 살렸다.",
+   "strongest_objection_ko": "청유형을 \"가자\"로 옮길 수도 있다.",
+   "current_opinion_ko": "의지 표현 \"~겠다\"로 옮겼다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "וְנָשׁוּבָה(우리가 돌아오리라)의 복수는 본문 그대로 옮기고 해석을 덧붙이지 않았다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.6",
+   "hebrew_sha256": "87e0cd376029a1606f7253b746f3df2886de5806d8f3c4279110102036b27292",
+   "translations": {
+    "ko": "아브라함은 번제에 쓸 장작을 가져다 아들 이삭에게 지우고, 자기 손에는 불과 칼을 들었다. 그리고 두 사람이 함께 걸어갔다.",
+    "en": "Abraham took the wood of the burnt offering and laid it on Isaac his son, and he took in his hand the fire and the knife. So the two of them went on together.",
+    "es": "Tomó Abraham la leña del holocausto y la puso sobre Isaac su hijo, y él tomó en su mano el fuego y el cuchillo; y fueron los dos juntos."
+   },
+   "reason_ko": "וַיִּקַּח … אֶת־עֲצֵי הָעֹלָה, וַיָּשֶׂם עַל־יִצְחָק בְּנוֹ, וַיִּקַּח בְּיָדוֹ אֶת־הָאֵשׁ וְאֶת־הַמַּאֲכֶלֶת, וַיֵּלְכוּ שְׁנֵיהֶם יַחְדָּו를 옮겼다. 8절과 같은 후렴이다.",
+   "strongest_objection_ko": "ko \"지우고\"는 וַיָּשֶׂם(올려놓다)을 \"짊어지게 하다\"로 푼 것이다.",
+   "current_opinion_ko": "뜻이 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.7",
+   "hebrew_sha256": "fd15f3c34bd6d76804bfd7a2ef6d682e7c5192ade99fe3c9eb14cbbe75ca09f2",
+   "translations": {
+    "ko": "이삭이 자기 아버지 아브라함에게 말하였다. \"내 아버지!\" 아브라함이 \"내가 여기 있다, 내 아들아\" 하고 대답하였다. 이삭이 말하였다. \"불과 장작은 여기 있는데, 번제로 드릴 어린양은 어디 있습니까?\"",
+    "en": "And Isaac said to Abraham his father, \"My father!\" And he said, \"Here I am, my son.\" He said, \"Behold, the fire and the wood, but where is the lamb for a burnt offering?\"",
+    "es": "Y dijo Isaac a Abraham su padre: «¡Padre mío!». Y él respondió: «Aquí estoy, hijo mío». Y dijo: «He aquí el fuego y la leña; pero ¿dónde está el cordero para el holocausto?»."
+   },
+   "reason_ko": "וַיֹּאמֶר 네 번의 화자 전환, אָבִי, הִנֶּנִּי בְנִי, הִנֵּה הָאֵשׁ וְהָעֵצִים, וְאַיֵּה הַשֶּׂה לְעֹלָה를 옮겼다. ko는 화자 이름을 넣어 전환을 분명히 했다(원문에 이름 없음).",
+   "strongest_objection_ko": "הִנֶּנִּי를 아버지 말투로 \"그래\"처럼 옮길 수도 있으나 1·11절과 같은 낱말이다.",
+   "current_opinion_ko": "1·11절과 맞추어 \"여기 있다\"로 두었다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "הַשֶּׂה: 양이나 염소의 새끼 한 마리. \"어린양\"은 관례적 번역이다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.8",
+   "hebrew_sha256": "1bba293f936d27fc7170a129d6fae0588a49eca7c884105a10269ef91da7f8ec",
+   "translations": {
+    "ko": "아브라함이 말하였다. \"내 아들아, 번제로 드릴 어린양은 하나님이 자기를 위하여 마련하실 것이다.\" 그리고 두 사람이 함께 걸어갔다.",
+    "en": "Abraham said, \"God will provide for himself the lamb for a burnt offering, my son.\" So the two of them went on together.",
+    "es": "Abraham respondió: «Dios se proveerá el cordero para el holocausto, hijo mío». Y siguieron los dos juntos."
+   },
+   "reason_ko": "אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה לְעֹלָה בְּנִי. רָאָה(보다)+לְ는 \"마련하다/돌보다\"의 뜻으로 읽었다. 14절 이름 풀이와 이어진다. בְּנִי는 호격이다.",
+   "strongest_objection_ko": "יִרְאֶה를 직역 \"보실 것이다\"로 두어야 14절 언어유희가 산다. 또 בְּנִי를 \"어린양, 곧 내 아들\"(동격)로 읽는 해석도 문법상 가능하다.",
+   "current_opinion_ko": "마련한다는 뜻이 문맥에 맞는다. 직역과 동격 읽기는 각주로 둔다. ko \"자기를 위하여\"는 לּוֹ를 옮긴 것이다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"ὁ Θεὸς ὄψεται ἑαυτῷ πρόβατον εἰς ὁλοκάρπωσιν, τέκνον\"은 \"보다\" 동사를 그대로 쓴다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"마련하실 것이다\"는 직역하면 \"보실 것이다\"이다(14절 참조).",
+     "en": "\"Will provide\" is literally \"will see\" (compare v. 14).",
+     "es": "«Se proveerá» es literalmente «verá» (compárese el v. 14)."
+    },
+    {
+     "ko": "\"내 아들아\"는 \"어린양, 곧 내 아들\"로도 읽힌다.",
+     "en": "\"My son\" may also be read in apposition: \"the lamb, namely my son.\"",
+     "es": "«Hijo mío» puede leerse también en aposición: «el cordero, es decir, mi hijo»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.22.9",
+   "hebrew_sha256": "4c12cba1e17212dbfc05feaf4b13861c88082b1b37c10a1eb5e51d75a1e42df8",
+   "translations": {
+    "ko": "그들이 하나님이 아브라함에게 말씀하신 곳에 이르렀다. 아브라함은 거기에 제단을 쌓고 장작을 벌여 놓은 다음, 아들 이삭을 묶어 제단 위 장작 위에 올려놓았다.",
+    "en": "When they came to the place of which God had told him, Abraham built the altar there and laid the wood in order and bound Isaac his son and laid him on the altar, on top of the wood.",
+    "es": "Cuando llegaron al lugar que Dios le había dicho, edificó allí Abraham el altar, compuso la leña, ató a Isaac su hijo y lo puso sobre el altar, encima de la leña."
+   },
+   "reason_ko": "וַיָּבֹאוּ, וַיִּבֶן … אֶת־הַמִּזְבֵּחַ(관사), וַיַּעֲרֹךְ אֶת־הָעֵצִים, וַיַּעֲקֹד(묶다), וַיָּשֶׂם אֹתוֹ עַל־הַמִּזְבֵּחַ מִמַּעַל לָעֵצִים을 옮겼다. ko \"아브라함에게\"는 לוֹ(그에게)를 이름으로 푼 것이다.",
+   "strongest_objection_ko": "ko \"다음\"은 원문에 없다. ko \"제단\"은 관사(그 제단)를 드러내지 않는다.",
+   "current_opinion_ko": "한국어에서 관사는 생략이 자연스럽다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.10",
+   "hebrew_sha256": "1ac2e51ba0cdd604348544405ab3b4a6a11fb623d8abb8fca111fbb01bd567a0",
+   "translations": {
+    "ko": "아브라함이 손을 뻗어 자기 아들을 잡으려고(도살하려고) 칼을 집었다.",
+    "en": "Then Abraham stretched out his hand and took the knife to slaughter his son.",
+    "es": "Y extendió Abraham su mano y tomó el cuchillo para degollar a su hijo."
+   },
+   "reason_ko": "וַיִּשְׁלַח … אֶת־יָדוֹ, וַיִּקַּח אֶת־הַמַּאֲכֶלֶת, לִשְׁחֹט(제물로 잡다) אֶת־בְּנוֹ를 옮겼다.",
+   "strongest_objection_ko": "ko는 어순을 바꾸어 목적절을 칼을 집는 동작 앞에 두었다.",
+   "current_opinion_ko": "목적 부정사를 \"~하려고\"로 살렸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.11",
+   "hebrew_sha256": "5a465a871e118f1cf13b732b24b9e40853caffd293f53eadf01ef1a91438d8d5",
+   "translations": {
+    "ko": "그때 여호와의 천사가 하늘에서 그를 불러 말하였다. \"아브라함아, 아브라함아!\" 그가 대답하였다. \"제가 여기 있습니다.\"",
+    "en": "But the angel of YHWH called to him from heaven and said, \"Abraham, Abraham!\" And he said, \"Here I am.\"",
+    "es": "Pero el ángel de YHWH lo llamó desde el cielo y dijo: «¡Abraham, Abraham!». Y él respondió: «Aquí estoy»."
+   },
+   "reason_ko": "וַיִּקְרָא אֵלָיו מַלְאַךְ יְהוָה מִן־הַשָּׁמַיִם, 이중 호칭 אַבְרָהָם ׀ אַבְרָהָם(사이에 파섹), הִנֵּנִי를 옮겼다. 이 장에서 처음 יְהוָה가 나온다.",
+   "strongest_objection_ko": "en/es \"But/Pero\"와 ko \"그때\"는 원문의 단순 와우를 역접·시점으로 옮겼다.",
+   "current_opinion_ko": "극적 전환을 드러내는 최소 보충이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"천사\"는 \"사자(使者)\"로도 옮길 수 있다.",
+     "en": "\"Angel\" may also be rendered \"messenger.\"",
+     "es": "«Ángel» puede traducirse también «mensajero»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.22.12",
+   "hebrew_sha256": "b7edcf855925a2a0cf7e52792d8853892b9db3552711162a566a30fba5bfab29",
+   "translations": {
+    "ko": "그가 말하였다. \"그 아이에게 손을 뻗지 마라. 그에게 아무것도 하지 마라. 이제 나는 네가 하나님을 두려워하는 줄을 안다. 네가 네 아들, 네 외아들을 나에게서 아끼지 않았기 때문이다.\"",
+    "en": "He said, \"Do not stretch out your hand against the boy or do anything to him, for now I know that you fear God, seeing you have not withheld your son, your only son, from me.\"",
+    "es": "Y dijo: «No extiendas tu mano sobre el muchacho ni le hagas nada, porque ya sé que temes a Dios, pues no me has rehusado a tu hijo, tu único»."
+   },
+   "reason_ko": "אַל־תִּשְׁלַח יָדְךָ אֶל־הַנַּעַר, וְאַל־תַּעַשׂ לוֹ מְאוּמָּה, כִּי ׀ עַתָּה יָדַעְתִּי כִּי־יְרֵא אֱלֹהִים אַתָּה, וְלֹא חָשַׂכְתָּ … מִמֶּנִּי를 옮겼다. \"나에게서\"(מִמֶּנִּי)로 보아 천사가 하나님의 일인칭으로 말한다.",
+   "strongest_objection_ko": "ko는 앞의 כִּי(\"이는\")를 따로 옮기지 않았다. וְלֹא חָשַׂכְתָּ는 이유가 아니라 \"그리고 아끼지 않았다\"는 병렬로도 읽힌다.",
+   "current_opinion_ko": "원문 어순을 따르고 둘째 절을 근거로 읽었다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "complex_markup: 패킷 원시 XML에 OSHB 주석 \"BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form…\"이 붙어 있다. 해당 낱말은 מְא֑וּמָּה(끝음절 מָּה에 다게쉬가 있는 특이한 꼴)로 보인다. 뜻(\"아무것\")은 바뀌지 않는다. 납작하게 고치지 않고 WLC 꼴을 그대로 둔다.",
+    "칠십인역(Elpenor 판, 판본 미확인) \"οὐκ ἐφείσω τοῦ υἱοῦ σου τοῦ ἀγαπητοῦ δι᾿ ἐμέ\"는 \"외아들\"을 \"사랑하는\"으로, מִמֶּנִּי를 \"나 때문에\"로 옮긴다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.13",
+   "hebrew_sha256": "af98f093820b7de52801a8e0637ae595ca6cd5cb1658c29325f2e476d0e78875",
+   "translations": {
+    "ko": "아브라함이 눈을 들어 보니, 뒤쪽에 숫양이 덤불에 뿔이 걸려 있었다. 아브라함이 가서 그 숫양을 잡아다가 아들 대신 번제물로 바쳤다.",
+    "en": "And Abraham lifted up his eyes and looked, and behold, behind was a ram, caught in a thicket by its horns. And Abraham went and took the ram and offered it up as a burnt offering instead of his son.",
+    "es": "Entonces alzó Abraham sus ojos y miró, y he aquí detrás un carnero trabado en un zarzal por sus cuernos; y fue Abraham, tomó el carnero y lo ofreció en holocausto en lugar de su hijo."
+   },
+   "reason_ko": "וַיִּשָּׂא … אֶת־עֵינָיו וַיַּרְא וְהִנֵּה־אַיִל אַחַר נֶאֱחַז בַּסְּבַךְ בְּקַרְנָיו, וַיֵּלֶךְ, וַיִּקַּח אֶת־הָאַיִל, וַיַּעֲלֵהוּ לְעֹלָה תַּחַת בְּנוֹ를 옮겼다. אַחַר는 \"뒤에\"로 읽었다.",
+   "strongest_objection_ko": "칠십인역 \"κριὸς εἷς\"는 אַחַר(뒤에) 대신 אֶחָד(한 마리)로 읽은 것과 맞을 수 있다. 히브리 사본 증거는 확인하지 못했다.",
+   "current_opinion_ko": "WLC(אַחַר)를 따르고 칠십인역 읽기를 각주로 둔다.",
+   "reconsider_if_ko": "히브리 사본 증거로 אֶחָד 읽기가 더 유력해지면 본문과 각주를 맞바꾼다.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"καὶ ἰδοὺ κριὸς εἷς κατεχόμενος ἐν φυτῷ Σαβὲκ τῶν κεράτων\"은 אֶחָד 읽기와 맞고 סְבַךְ를 음역한다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"뒤쪽\"은 히브리어 본문의 \"아하르\"를 따른 것이다. 칠십인역은 \"숫양 한 마리\"로 옮긴다. 히브리어 \"에하드\"로 읽었을 수 있다.",
+     "en": "\"Behind\" follows the Hebrew achar; the Septuagint has \"one ram,\" possibly reading Hebrew echad.",
+     "es": "«Detrás» sigue el hebreo ajar; la Septuaginta dice «un carnero», quizá leyendo el hebreo ejad."
+    }
+   ]
+  },
+  {
+   "id": "Gen.22.14",
+   "hebrew_sha256": "e0580ede51f4d3de4c9ff000b057ab8c011ce93ebe8f23e1ee3ef9e3e0ef1a65",
+   "translations": {
+    "ko": "아브라함이 그곳의 이름을 \"여호와께서 보실 것이다\"라고 불렀다. 그래서 오늘날에도 \"여호와의 산에서 보일 것이다\" 하는 말이 있다.",
+    "en": "So Abraham called the name of that place \"YHWH Will See,\" so that it is said to this day, \"On the mount of YHWH it shall be seen.\"",
+    "es": "Y llamó Abraham el nombre de aquel lugar «YHWH verá», por lo cual se dice hoy: «En el monte de YHWH será visto»."
+   },
+   "reason_ko": "וַיִּקְרָא … שֵׁם־הַמָּקוֹם הַהוּא יְהוָה ׀ יִרְאֶה, אֲשֶׁר יֵאָמֵר הַיּוֹם, בְּהַר יְהוָה יֵרָאֶה(니팔: 보이다/나타나다)를 옮겼다. 8절의 יִרְאֶה와 같은 어근이다.",
+   "strongest_objection_ko": "한국 교회에 익숙한 음역 \"여호와 이레\"와 \"마련하다\" 뜻을 본문에 둘 수도 있다. יֵרָאֶה는 \"그가(여호와가) 나타나실 것이다\"로도 읽힌다.",
+   "current_opinion_ko": "세 언어를 \"보다/보이다\"로 맞추고 다른 뜻은 각주로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"Κύριος εἶδεν … ἐν τῷ ὄρει Κύριος ὤφθη\"는 이름을 과거로, 속담을 \"주께서 나타나셨다\"로 옮긴다.",
+    "crux: 8·14절 רָאָה의 \"보다/마련하다/나타나다\" 언어유희."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"여호와께서 보실 것이다\"(히브리어 \"여호와 이레\")는 \"여호와께서 마련하신다\"라는 뜻으로도 읽힌다.",
+     "en": "\"YHWH Will See\" can also mean \"YHWH will provide.\"",
+     "es": "«YHWH verá» puede significar también «YHWH proveerá»."
+    },
+    {
+     "ko": "\"보일 것이다\"는 \"여호와께서 나타나실 것이다\"로도 읽힌다.",
+     "en": "\"It shall be seen\" may also be read \"he (YHWH) shall appear.\"",
+     "es": "«Será visto» puede leerse también «él (YHWH) se aparecerá»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.22.15",
+   "hebrew_sha256": "7bf354da000a87f17f98ca5937874f01e6396e0ea529358a24f310a7b4a14067",
+   "translations": {
+    "ko": "여호와의 천사가 하늘에서 두 번째로 아브라함을 불렀다.",
+    "en": "And the angel of YHWH called to Abraham a second time from heaven",
+    "es": "Llamó el ángel de YHWH a Abraham por segunda vez desde el cielo,"
+   },
+   "reason_ko": "וַיִּקְרָא מַלְאַךְ יְהוָה אֶל־אַבְרָהָם שֵׁנִית מִן־הַשָּׁמָיִם을 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.16",
+   "hebrew_sha256": "ec5c24ceff7ff75531bc0979f72793bbbfa61b5e709fc2dbef9af4d8354978f4",
+   "translations": {
+    "ko": "그리고 말하였다. \"여호와의 말이다. 내가 나를 두고 맹세한다. 네가 이 일을 하여 네 아들, 네 외아들을 아끼지 않았으니,",
+    "en": "and said, \"By myself I have sworn, declares YHWH, because you have done this thing and have not withheld your son, your only son,",
+    "es": "y dijo: «Por mí mismo he jurado, dice YHWH, que por cuanto has hecho esto y no has rehusado a tu hijo, tu único,"
+   },
+   "reason_ko": "בִּי נִשְׁבַּעְתִּי(나를 두고 맹세하였다), נְאֻם־יְהוָה(여호와의 말씀), כִּי יַעַן אֲשֶׁר … וְלֹא חָשַׂכְתָּ를 옮겼다. 문장은 17절로 이어진다.",
+   "strongest_objection_ko": "ko \"맹세한다\"는 완료 נִשְׁבַּעְתִּי를 현재로 옮겼다(맹세 선언의 수행 완료). en/es는 완료로 두었다.",
+   "current_opinion_ko": "수행 완료는 현재로 옮겨도 뜻이 같다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"κατ᾿ ἐμαυτοῦ ὤμοσα, λέγει Κύριος … δι᾿ ἐμέ\"는 끝에 \"나 때문에\"를 더한다(12절 참조)."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.17",
+   "hebrew_sha256": "36aad357219c46d2940cde0f3af5465dd11db9a09adf79ae1d9eb2a42175badd",
+   "translations": {
+    "ko": "내가 반드시 너에게 복을 주고, 네 씨를 하늘의 별처럼, 바닷가의 모래처럼 크게 불어나게 하겠다. 네 씨는 원수들의 성문을 차지할 것이다.",
+    "en": "I will surely bless you, and I will surely multiply your offspring as the stars of heaven and as the sand that is on the seashore. And your offspring shall possess the gate of his enemies,",
+    "es": "de cierto te bendeciré, y multiplicaré en gran manera tu descendencia como las estrellas del cielo y como la arena que está a la orilla del mar; y tu descendencia poseerá la puerta de sus enemigos;"
+   },
+   "reason_ko": "כִּי־בָרֵךְ אֲבָרֶכְךָ, וְהַרְבָּה אַרְבֶּה(부정사 절대형 강조 두 번), כְּכוֹכְבֵי הַשָּׁמַיִם וְכַחוֹל אֲשֶׁר עַל־שְׂפַת הַיָּם, וְיִרַשׁ זַרְעֲךָ אֵת שַׁעַר אֹיְבָיו(단수 접미사 \"그의 원수\")를 옮겼다.",
+   "strongest_objection_ko": "en \"his enemies\"는 단수 접미사를 살렸으나 ko \"원수들의\", es \"sus\"는 소유자의 수를 드러내지 않는다. ko는 맹세 내용 도입 כִּי를 \"반드시\"로 드러냈다.",
+   "current_opinion_ko": "집합명사 זֶרַע를 받는 단수 접미사이다. 개인/집단 해석 차이는 각주로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"원수들\"의 소유 접미사는 단수(그의 원수들)이다. \"네 씨\"를 한 사람으로도, 집단으로도 읽을 수 있다.",
+     "en": "\"His enemies\": the suffix is singular, so \"offspring\" may be read as one person or as a collective.",
+     "es": "«Sus enemigos»: el sufijo es singular («de él»), así que «descendencia» puede entenderse como una persona o como colectivo."
+    }
+   ]
+  },
+  {
+   "id": "Gen.22.18",
+   "hebrew_sha256": "a7052bc6f72b6380589eeabc820e413c191ec10aaf622abd1aa3aa1a31da2bb9",
+   "translations": {
+    "ko": "네가 내 목소리에 순종하였으므로 땅의 모든 민족이 네 씨로 말미암아 스스로 복을 빌 것이다.\"",
+    "en": "and in your offspring shall all the nations of the earth bless themselves, because you have obeyed my voice.\"",
+    "es": "y en tu descendencia se bendecirán todas las naciones de la tierra, por cuanto obedeciste a mi voz»."
+   },
+   "reason_ko": "וְהִתְבָּרֲכוּ(히트파엘, 재귀/상호) בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָרֶץ, עֵקֶב אֲשֶׁר שָׁמַעְתָּ בְּקֹלִי를 옮겼다. ko는 이유절을 앞에 두었다.",
+   "strongest_objection_ko": "הִתְבָּרֲכוּ를 수동 \"복을 받을 것이다\"로 옮기는 전통이 있다(칠십인역 \"ἐνευλογηθήσονται\"). es \"se bendecirán\"은 재귀·수동 둘 다 된다.",
+   "current_opinion_ko": "히트파엘 형태를 따라 재귀로 두고 수동 읽기는 각주로 둔다.",
+   "reconsider_if_ko": "같은 약속의 니팔형(12:3 등)과의 관계를 검토해 수동이 우세하면 본문을 바꾼다.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"καὶ ἐνευλογηθήσονται ἐν τῷ σπέρματί σου πάντα τὰ ἔθνη τῆς γῆς\"는 수동이다."
+   ],
+   "footnote_candidates": [
+    {
+     "ko": "\"스스로 복을 빌 것이다\"는 \"복을 받을 것이다\"로도 옮길 수 있다.",
+     "en": "\"Bless themselves\" may also be rendered \"be blessed.\"",
+     "es": "«Se bendecirán» puede entenderse también como «serán bendecidas»."
+    }
+   ]
+  },
+  {
+   "id": "Gen.22.19",
+   "hebrew_sha256": "5ad67bf85e85b7eaee6b3c1fdfe2eb5b8991d9d565a8564ef003abc2e77a24c1",
+   "translations": {
+    "ko": "아브라함이 젊은 종들에게로 돌아왔다. 그들은 일어나 함께 브엘세바로 갔다. 아브라함은 브엘세바에서 살았다.",
+    "en": "So Abraham returned to his young men, and they arose and went together to Beersheba. And Abraham lived at Beersheba.",
+    "es": "Y volvió Abraham a sus criados, y se levantaron y se fueron juntos a Beerseba; y habitó Abraham en Beerseba."
+   },
+   "reason_ko": "וַיָּשָׁב אַבְרָהָם אֶל־נְעָרָיו, וַיָּקֻמוּ וַיֵּלְכוּ יַחְדָּו אֶל־בְּאֵר שָׁבַע, וַיֵּשֶׁב אַבְרָהָם בִּבְאֵר שָׁבַע를 옮겼다. 이삭은 원문에 언급되지 않으므로 넣지 않았다.",
+   "strongest_objection_ko": "동사 단수 וַיָּשָׁב에 이삭이 빠진 점을 해석으로 메우지 않았다.",
+   "current_opinion_ko": "원문대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.20",
+   "hebrew_sha256": "c763a8a359a55bef9ea76c60ad3fea92bd15ed28016496f2a93a090be3347d6c",
+   "translations": {
+    "ko": "이 일들이 있은 뒤에 아브라함에게 이런 소식이 전해졌다. \"보십시오, 밀가도 당신의 형제 나홀에게 아들들을 낳았습니다.",
+    "en": "Now after these things it was told to Abraham, \"Behold, Milcah also has borne sons to your brother Nahor:",
+    "es": "Después de estas cosas fue dada noticia a Abraham, diciendo: «He aquí que también Milca ha dado a luz hijos a tu hermano Nacor:"
+   },
+   "reason_ko": "וַיְהִי אַחֲרֵי הַדְּבָרִים הָאֵלֶּה, וַיֻּגַּד(호팔, 전해졌다) לְאַבְרָהָם לֵאמֹר, הִנֵּה יָלְדָה מִלְכָּה גַם־הִוא בָּנִים לְנָחוֹר אָחִיךָ를 옮겼다.",
+   "strongest_objection_ko": "בָּנִים을 \"자녀들\"로 옮길 수도 있으나 이어지는 명단이 모두 아들 이름이다(23절 리브가는 손녀).",
+   "current_opinion_ko": "\"아들들\"로 두었다. אָח는 \"형제\"로 두어 손위·손아래를 정하지 않았다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.21",
+   "hebrew_sha256": "b3f67ee73b8fccb3a2e904cda75403b24e3078d895946632db8b59517e3af588",
+   "translations": {
+    "ko": "맏아들 우스와 그 형제 부스와 아람의 아버지 그므엘과",
+    "en": "Uz his firstborn, Buz his brother, Kemuel the father of Aram,",
+    "es": "Uz su primogénito, Buz su hermano, Quemuel padre de Aram,"
+   },
+   "reason_ko": "אֶת־עוּץ בְּכֹרוֹ, וְאֶת־בּוּז אָחִיו, וְאֶת־קְמוּאֵל אֲבִי אֲרָם을 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": [
+    "칠십인역(Elpenor 판, 판본 미확인) \"τὸν Καμουὴλ πατέρα Σύρων\"은 אֲרָם을 민족 이름(시리아 사람들)으로 옮긴다."
+   ],
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.22",
+   "hebrew_sha256": "bbfb1960879ce19775dc72c63dc1f9f3e5233752aee663463611a3d2f59e3686",
+   "translations": {
+    "ko": "게셋과 하소와 빌다스와 이들랍과 브두엘입니다.\"",
+    "en": "Chesed, Hazo, Pildash, Jidlaph, and Bethuel.\"",
+    "es": "Quesed, Hazo, Pildas, Jidlaf y Betuel»."
+   },
+   "reason_ko": "וְאֶת־כֶּשֶׂד וְאֶת־חֲזוֹ וְאֶת־פִּלְדָּשׁ וְאֶת־יִדְלָף וְאֵת בְּתוּאֵל 다섯 이름을 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "직역.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.23",
+   "hebrew_sha256": "5e396b8ab7701e3842584d1ec5db2e511fa5f4f5d44fe02e0150835f74a87767",
+   "translations": {
+    "ko": "브두엘은 리브가를 낳았다. 이 여덟은 밀가가 아브라함의 형제 나홀에게 낳아 준 이들이다.",
+    "en": "Bethuel fathered Rebekah. These eight Milcah bore to Nahor, Abraham's brother.",
+    "es": "Y Betuel engendró a Rebeca. Estos ocho dio a luz Milca a Nacor, hermano de Abraham."
+   },
+   "reason_ko": "וּבְתוּאֵל יָלַד אֶת־רִבְקָה, שְׁמֹנָה אֵלֶּה יָלְדָה מִלְכָּה לְנָחוֹר אֲחִי אַבְרָהָם을 옮겼다.",
+   "strongest_objection_ko": "וּבְתוּאֵל יָלַד는 남성 동사로 \"낳게 하다(아버지가 되다)\"의 뜻이다.",
+   "current_opinion_ko": "ko \"낳았다\"는 아버지에게도 쓰는 한국어 표현이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Gen.22.24",
+   "hebrew_sha256": "53595400ca14f34587deb29ddca6907eba1e73b895e7298fd2ddac6f05e856f1",
+   "translations": {
+    "ko": "나홀의 첩은 이름이 르우마인데, 그도 데바와 가함과 다하스와 마아가를 낳았다.",
+    "en": "Moreover, his concubine, whose name was Reumah, also bore Tebah, Gaham, Tahash, and Maacah.",
+    "es": "Y su concubina, que se llamaba Reúma, dio a luz también a Teba, Gaham, Tahas y Maaca."
+   },
+   "reason_ko": "וּפִילַגְשׁוֹ וּשְׁמָהּ רְאוּמָה, וַתֵּלֶד גַּם־הִוא אֶת־טֶבַח וְאֶת־גַּחַם וְאֶת־תַּחַשׁ וְאֶת־מַעֲכָה를 옮겼다.",
+   "strongest_objection_ko": "ko \"나홀의\"는 접미사(그의)를 이름으로 푼 것이다.",
+   "current_opinion_ko": "뜻을 분명히 하려고 이름을 넣었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ],
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Gen.22.2, Gen.22.12, Gen.22.16",
+    "question_ko": "יְחִידְךָ를 칠십인역(Elpenor 판)은 \"τὸν ἀγαπητόν\"(사랑하는)으로 옮기고, 2절 모리아를 \"τὴν γῆν τὴν ὑψηλὴν\"으로 옮긴다. 번역 선택인지 대본 차이인지 판단하지 못했다."
+   },
+   {
+    "verses": "Gen.22.12",
+    "question_ko": "OSHB 주석: BHS가 레닌그라드 사본의 의심스러운 꼴을 그대로 따랐다고 적는다. 낱말은 מְא֑וּמָּה로 보인다. 뜻은 바뀌지 않는다."
+   },
+   {
+    "verses": "Gen.22.13",
+    "question_ko": "אַחַר(뒤에) 대 אֶחָד(하나). 칠십인역 \"κριὸς εἷς\"는 אֶחָד 읽기와 맞는다. 히브리 사본 증거는 열지 못했다. ד/ר 혼동이 가능한 자음 차이로, 의미가 바뀐다."
+   },
+   {
+    "verses": "Gen.22.14",
+    "question_ko": "칠십인역 \"Κύριος εἶδεν … Κύριος ὤφθη\"는 이름 부분을 과거(εἶδεν, 미완료 יִרְאֶה와 다름)로 옮기고, 속담 부분은 Κύριος를 주어로 읽는다(ὤφθη는 니팔 יֵרָאֶה와 같은 태). 번역 방식의 문제로 보인다."
+   },
+   {
+    "verses": "Gen.22.16",
+    "question_ko": "칠십인역은 끝에 \"δι᾿ ἐμέ\"를 더한다(12절과 조화)."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+    "accessed_utc": "2026-12-10T02:05:07.062678+00:00",
+    "excerpt": "Gen.22.12 note: \"BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS.\"",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Genesis 22, part 1 (Elpenor / ellopos.net; edition not named on the page)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/22.asp?pg=1",
+    "accessed_utc": "2026-12-10T03:30:00Z",
+    "excerpt": "22:2 \"λαβὲ τὸν υἱόν σου τὸν ἀγαπητόν, ὃν ἠγάπησας, τὸν ᾿Ισαάκ, καὶ πορεύθητι εἰς τὴν γῆν τὴν ὑψηλὴν\"; 22:8 \"ὁ Θεὸς ὄψεται ἑαυτῷ πρόβατον εἰς ὁλοκάρπωσιν, τέκνον.\"",
+    "via": "web-fetch subagent in this session"
+   },
+   {
+    "name": "Septuagint Genesis 22, part 2 (Elpenor / ellopos.net)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/22.asp?pg=2",
+    "accessed_utc": "2026-12-10T03:30:00Z",
+    "excerpt": "22:12 \"οὐκ ἐφείσω τοῦ υἱοῦ σου τοῦ ἀγαπητοῦ δι᾿ ἐμέ.\"; 22:16 \"καὶ οὐκ ἐφείσω τοῦ υἱοῦ σου τοῦ ἀγαπητοῦ δι᾿ ἐμέ,\"; 22:13 \"καὶ ἰδοὺ κριὸς εἷς κατεχόμενος ἐν φυτῷ Σαβὲκ τῶν κεράτων\"; 22:14 \"Κύριος εἶδεν, ἵνα εἴπωσι σήμερον, ἐν τῷ ὄρει Κύριος ὤφθη.\"; 22:16 \"κατ᾿ ἐμαυτοῦ ὤμοσα, λέγει Κύριος\"",
+    "via": "web-fetch subagent in this session"
+   },
+   {
+    "name": "Septuagint Genesis 22, part 3 (Elpenor / ellopos.net)",
+    "url": "https://www.ellopos.net/elpenor/physis/septuagint-genesis/22.asp?pg=3",
+    "accessed_utc": "2026-12-10T03:30:00Z",
+    "excerpt": "22:18 \"καὶ ἐνευλογηθήσονται ἐν τῷ σπέρματί σου πάντα τὰ ἔθνη τῆς γῆς\"; 22:21 \"τὸν Καμουὴλ πατέρα Σύρων\"",
+    "via": "web-fetch subagent in this session"
+   }
+  ],
+  "assessment_ko": "13절 אַחַר/אֶחָד는 의미를 바꾸는 자음 차이 후보이다. 소유자 규칙(2026-11-27)에 따라 본문은 WLC(אַחַר)를 따르고 칠십인역 읽기를 각주 후보로 둔다. 8·14절 רָאָה 언어유희와 18절 히트파엘의 태는 번역 문제로 각주에 둔다. 12절 OSHB 주석은 뜻을 바꾸지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치(13절 אחד 읽기의 히브리 사본 증거 포함), Göttingen 칠십인역 장치, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타를 이번 실행에서 열지 않았다. Elpenor 페이지는 판본 이름을 밝히지 않으므로 Rahlfs/Göttingen과 같다고 가정하지 않는다. 레닌그라드 사본 사진(12절 꼴 포함)은 보지 않았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "22:20 en \"children\" vs ko \"아들들\"",
+    "22:8 ko \"친히\"와 en/es \"for himself\" 불일치",
+    "22:8 동격 읽기 각주 약속했으나 없음",
+    "22:16 δι᾿ ἐμέ 발췌 근거 없음",
+    "22:13 אֶחָד 전통 단정",
+    "22:14 variant 설명(모음 차이) 부정확",
+    "22:14 시제·접속 ko/en/es 불일치",
+    "22:3 \"two of his\" 뜻 추가",
+    "22:5 청유형/미완료 구분 안 함",
+    "22:12 다게쉬 위치 모호, ko \"나에게\" מִמֶּנִּי 흐림",
+    "22:10 ko \"잡다\" 중복·모호",
+    "baseline WLC 4.20 패킷 밖"
+   ],
+   "fixed": [
+    "22:20 en \"sons\"",
+    "22:8 ko \"자기를 위하여\"",
+    "22:8 동격 각주 추가",
+    "22:16 보조 에이전트 보고의 16절 원문을 발췌에 추가",
+    "22:13 반론·각주를 \"맞을 수 있다, 히브리 증거 미확인\"으로",
+    "22:14 variant 설명 수정",
+    "22:14 ko \"보실 것이다\", en \"so that\"",
+    "22:3 en/es \"his two\"",
+    "22:5 reason 구분",
+    "22:12 \"끝음절 מָּה\", ko \"나에게서\"",
+    "22:10 ko 목적절로 수정",
+    "baseline은 WORKER.md 지정 표기라 유지"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "22:16 δι᾿ ἐμέ 근거(A와 같음)",
+    "22:13 단정(A와 같음)",
+    "22:8 동격 각주 누락(A와 같음)",
+    "22:14 접속 ko/en/es 불일치",
+    "22:1 각주 대안이 언어마다 다름",
+    "22:2 es 각주 어색",
+    "22:2 각주가 어느 낱말 번역인지 불명",
+    "22:12 ko·en \"대다/lay\"가 10절·es와 불일치",
+    "22:17 문장 끝 구두점 불일치",
+    "22:17 ko 맹세 도입 כִּי 누락",
+    "22:21 ko \"아우\"가 20절 원칙과 불일치",
+    "self_review 비어 있음(검토 시점 초안)"
+   ],
+   "fixed": [
+    "22:16·13·8 A와 같이",
+    "22:14 en \"so that\", ko/es 결과 접속 유지",
+    "22:1 각주 통일",
+    "22:2 es 각주 수정",
+    "22:2 각주를 \"예히드 낱말\"로 명시",
+    "22:12 ko \"뻗지\", en \"stretch out\"; 10절 en도 \"stretched out\"",
+    "22:17 es 세미콜론",
+    "22:17 ko \"반드시\"",
+    "22:21 ko \"형제\"",
+    "self_review를 이 기록으로 채움"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다."
+}
