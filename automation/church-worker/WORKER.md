@@ -25,7 +25,7 @@ than yangs777/hansam-bible; invent witnesses, collation, other models' answers o
 1. Lock. If `%USERPROFILE%\.hansam-church-worker.lock` exists and is younger than 3 hours, another
    run is live: exit at once without writing anything. Otherwise write the current UTC time into it.
    Delete it when the run ends (also after an error).
-2. Sync. `git fetch origin` then `git checkout church-worker` and `git merge --no-edit origin/main`
+2. Sync. `git fetch origin` then `git checkout church-worker`, `git merge --ff-only origin/church-worker` (home may update rules there; re-read this file if it changed), and `git merge --no-edit origin/main`
    (main brings newly adopted verses). On a merge conflict: `git merge --abort`, write a BLOCKED
    report (step 9) and stop.
 3. Quota. If the app exposes a usage tool (for example get_usage), read it. Stop (status
