@@ -1,6 +1,6 @@
 # Números 6:24–26
 
-Hansam Yang · Original Bible · v0.4.59
+Hansam Yang · Original Bible · v0.4.60
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -267,6 +267,10 @@ Previous v0.4.57
 Que YHWH te bendiga y te guarde.
 
 Previous v0.4.58
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.59
 
 Que YHWH te bendiga y te guarde.
 
@@ -544,6 +548,10 @@ Previous v0.4.58
 
 Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
 
+Previous v0.4.59
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
 Previous v0.4.6
 
 Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
@@ -818,6 +826,10 @@ Previous v0.4.58
 
 Que YHWH alce su rostro hacia ti y te dé paz.
 
+Previous v0.4.59
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
 Previous v0.4.6
 
 Que YHWH alce su rostro hacia ti y te dé paz.
@@ -844,7 +856,7 @@ La comparación con inscripciones como Ketef Hinnom queda pendiente de una revis
 
 ## Citation
 
-Hansam Yang. Original Bible: Numbers 6:24–26 (es), research pilot v0.4.59. https://yangs777.github.io/hansam-bible/es/numbers-6-24-26/
+Hansam Yang. Original Bible: Numbers 6:24–26 (es), research pilot v0.4.60. https://yangs777.github.io/hansam-bible/es/numbers-6-24-26/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

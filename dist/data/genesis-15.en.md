@@ -1,6 +1,6 @@
 # Genesis 15
 
-Hansam Yang · Original Bible · v0.4.59
+Hansam Yang · Original Bible · v0.4.60
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -46,6 +46,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): 첫째, אָנֹכִי מָגֵן לָךְ שְׂכָרְךָ הַרְבֵּה מְאֹד를 두 문장으로 나누지 않고 '나는 너의 방패요, 너의 매우 큰 상이다'처럼 앞 명사문의 동격 술어로 읽는 구문 해석이 가능하다. 둘째, מָגֵן לָךְ를 '네게 방패(a shield to you)' 대신 '너의 방패(your shield)'로 옮겨 소유 대명사를 다소 앞당겼다. 셋째, 사마리아 학술 전사가 1인칭 동사적 읽기(ארבה)를 제시하므로 현대 비평장치 확인 전까지 전승 방향은 미결정 상태다.
 
+Previous v0.4.59
+
+After these things, the word of the LORD came to Abram in a vision: “Do not be afraid, Abram. I am your shield; your reward will be very great.”
+
 ## 2 · HYB.GEN.015.002
 
 Hebrew display (MT/WLC): וַיֹּ֣אמֶר אַבְרָ֗ם אֲדֹנָ֤י יֱהוִה֙ מַה־תִּתֶּן־לִ֔י וְאָנֹכִ֖י הוֹלֵ֣ךְ עֲרִירִ֑י וּבֶן־מֶ֣שֶׁק בֵּיתִ֔י ה֖וּא דַּמֶּ֥שֶׂק אֱלִיעֶֽזֶר׃
@@ -79,6 +83,10 @@ Abram said, “Lord GOD, what will you give me? I remain childless, and the one 
 Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검토: Gemini 초기안과 기존 Claude 한국어·영어를 대조했다. 고정 히브리어와 실제 읽은 Swete·사마리아 전사를 대조. בן משק는 뜻이 불확실해 집안 관리인으로도 옮긴다. 본문은 3절의 상속 문맥을 따라 집안을 물려받을 사람으로 풀었다. Swete23쪽·Elpenor는 집에서 난 여종 마섹의 아들이라는 읽기를 보인다. 다마스쿠스와 엘리에셀의 연결도 난구이나 고정 히브리어와 사마리아 학술 전사를 따라 지명·인명으로 보존한다. 현대 장치·독립 원사본 대조 없이 마섹이라는 인물이나 다른 히브리어 저본을 확정하지 않는다. Gemini·Claude 번역의 차이는 독립 사본 증거로 세지 않는다. Gemini 실제 최종의견과 반론을 읽고 두 언어·원문·각주를 다시 대조했다. 제시한 수정을 수용한다. 편집 결정: Gemini의 관리인·각주 보완은 수용했다. 다메섹으로 변경하라는 제안은 거절했다. 다마스쿠스는 고정 지명 자체를 바꾸는 이문이 아니며 기존14:15의 표기 일관성을 유지한다.
 
 Counterargument (Korean): בֶּן־מֶשֶׁק בֵּיתִי를 '관리인(steward)'으로 옮길 경우 3절의 '저를 상속하게 됩니다(יוֹרֵשׁ אֹתִי)'와의 문맥적 연결이 일시적으로 약해 보일 수 있다. 또한 דַּמֶּשֶׂק אֱלִיעֶזֶר에 '의/of'를 보충해 '다메섹의 엘리에셀 / Eliezer of Damascus'로 옮기는 것도 전치사 없는 원문 어순을 관용적으로 매끄럽게 만든 해석이다.
+
+Previous v0.4.59
+
+Abram said, “Lord GOD, what will you give me? I remain childless, and the steward of my household is Eliezer of Damascus.”
 
 ## 3 · HYB.GEN.015.003
 
@@ -114,6 +122,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): בֶן־בֵּיתִי를 '집안 사람 / member of my household'으로 일반화하면 고대 가내 출생 종(칠십인역 ὁ δὲ οἰκογενής μου)의 법적 신분 뉘앙스가 약화될 수 있다. 또한 한국어 본문의 '아브람이 또 말했다'는 원문에 없는 '또'를 보충해 영어('Abram said')와 미세한 어휘 차이가 있다.
 
+Previous v0.4.59
+
+Abram said, “Look, you have given me no offspring, and look, a member of my household will inherit from me.”
+
 ## 4 · HYB.GEN.015.004
 
 Hebrew display (MT/WLC): וְהִנֵּ֨ה דְבַר־יְהוָ֤ה אֵלָיו֙ לֵאמֹ֔ר לֹ֥א יִֽירָשְׁךָ֖ זֶ֑ה כִּי־אִם֙ אֲשֶׁ֣ר יֵצֵ֣א מִמֵּעֶ֔יךָ ה֖וּא יִֽירָשֶֽׁךָ׃
@@ -147,6 +159,10 @@ Then the word of the LORD came to him: “This man will not be your heir. One wh
 Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검토: Gemini 초기안과 기존 Claude 한국어·영어를 대조했다. 고정 히브리어와 실제 읽은 Swete·사마리아 전사를 대조. ממעיך 신체에서 나올 자. 후손 약속을 아내 이름으로 확장하지 않음. Gemini·Claude 번역의 차이는 독립 사본 증거로 세지 않는다. Gemini 실제 최종의견과 반론을 읽고 두 언어·원문·각주를 다시 대조했다. 제시한 수정을 수용한다.
 
 Counterargument (Korean): הִנֵּה를 서사 문두에 '보라 / Look'으로 직역하면 한국어 서사 흐름에서는 다소 부자연스러울 수 있으며, מִמֵּעֶיךָ(내장·허리)를 '몸 / body'으로 옮기면 생식적·혈연적 구체성이 다소 일반화된다.
+
+Previous v0.4.59
+
+Look, the word of the LORD came to him: “This man will not be your heir; only one who comes from your own body—he will be your heir.”
 
 ## 5 · HYB.GEN.015.005
 
@@ -182,6 +198,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): 한국어에서 주어를 생략하고 '그를 밖으로 데리고 나가 말씀하셨다'로 두어도 동사의 존칭('-셨다') 때문에 문맥상 주어가 하나님임이 여전히 드러난다. 또한 אִם־תּוּכַל을 '셀 수 있다면' 같은 문자적 조건절로 두는 것보다 '네가 셀 수 있겠느냐' 같은 수사적 도전으로 읽는 해석도 유력하다.
 
+Previous v0.4.59
+
+He brought him outside and said, “Look now up at the sky, and count the stars, if you can count them.” Then he said to him, “So shall your offspring be.”
+
 ## 6 · HYB.GEN.015.006
 
 Hebrew display (MT/WLC): וְהֶאֱמִ֖ן בַּֽיהוָ֑ה וַיַּחְשְׁבֶ֥הָ לּ֖וֹ צְדָקָֽה׃
@@ -215,6 +235,10 @@ Abram trusted the LORD, and the LORD reckoned it to him as righteousness.
 Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검토: Gemini 초기안과 기존 Claude 한국어·영어를 대조했다. 고정 히브리어와 실제 읽은 Swete·사마리아 전사를 대조. 히브리어 둘째 동사는 주어를 이름으로 밝히지 않는다. 아브람이 여호와의 약속을 의로운 일로 여겼다는 해석도 가능하다. 본문은 믿음 뒤에 이어지는 평가를 여호와의 평가로 잠정 이해하여 주어를 명시했다. Swete23쪽·Elpenor는 하나님을 믿었다와 그에게 의로 여겨졌다는 수동형을 쓴다. 이는 선택 해석과 부합하지만 히브리어 주어를 독립적으로 확정하지는 않는다. 현대 장치·인간 전문가 검수는 미완료다. Gemini·Claude 번역의 차이는 독립 사본 증거로 세지 않는다. Gemini 실제 최종의견과 반론을 읽고 두 언어·원문·각주를 다시 대조했다. 제시한 수정을 수용한다. 편집 결정: 여겨 주셨다를 여기셨다로 수정하고 주어 보충·선행적 신뢰 대안을 수용했다. 형태 명명은 접속 와우가 붙은 완료형으로 기술하여 특정 시제 분석을 과도하게 확정하지 않는다.
 
 Counterargument (Korean): 히브리어 본문에는 ‘아브람’도 두 번째 ‘여호와’도 등장하지 않는다. 문법적으로는 둘째 동사 וַיַּחְשְׁבֶהָ의 주어 역시 아브람이어서 ‘아브람이 그것(약속 또는 하나님의 신실함)을 여호와께 의로 여겼다’로 읽는 해석이 가능하며, 선택안은 두 주어를 본문에 모두 이름 짓고 한국어에 ‘여겨 주셨다’까지 추가하여 원문의 주어 미명시 구조와 וְהֶאֱמִן(weqatal)의 상(지속·이미 믿어 온 상태)을 과도하게 닫아 버릴 위험이 있다. Swete 23쪽·Elpenor의 수동형(ἐλογίσθη αὐτῷ εἰς δικαιοσύνην)은 선택 해석과 부합하나 그리스어 역본이 히브리어 원문의 주어를 독립적으로 확정하지는 못한다.
+
+Previous v0.4.59
+
+Abram trusted the LORD, and the LORD reckoned it to him as righteousness.
 
 ## 7 · HYB.GEN.015.007
 
@@ -250,6 +274,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): Swete 23쪽·Elpenor 그리스어 본문은 신명 대신 θεός(‘하나님’), 지명 우르 대신 χώρας Χαλδαίων(‘갈대아인의 땅’)을 읽어 히브리어 본문(여호와·우르)과 다르며, 후대 유대 전승 일부는 אוּר를 지명이 아닌 ‘불’(אור)로 해석하기도 한다. 현대 비평장치를 직접 열람하지 못해 그리스어 차이의 발생 경위(신학적·지리적 의역인지 상이한 히브리어 저본 반영인지)를 확정할 수 없다.
 
+Previous v0.4.59
+
+He said to him, “I am the LORD, who brought you out of Ur of the Chaldeans to give you this land to possess.”
+
 ## 8 · HYB.GEN.015.008
 
 Hebrew display (MT/WLC): וַיֹּאמַ֑ר אֲדֹנָ֣י יֱהוִ֔ה בַּמָּ֥ה אֵדַ֖ע כִּ֥י אִֽירָשֶֽׁנָּה׃
@@ -281,6 +309,10 @@ He said, “Lord GOD, how can I know that I will possess it?”
 Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검토: Gemini 초기안과 기존 Claude 한국어·영어를 대조했다. 고정 히브리어와 실제 읽은 Swete·사마리아 전사를 대조. במה 앎의 표지 요청. 불신이라고 본문에 추가하지 않음. Gemini·Claude 번역의 차이는 독립 사본 증거로 세지 않는다. Gemini 실제 최종의견과 반론을 읽고 두 언어·원문·각주를 다시 대조했다. 본문과 각주를 유지한다.
 
 Counterargument (Korean): 한국어 ‘이 땅을’은 원문 접미사 -נָּה(‘그것을’)를 문맥상 선행사(7절 הָאָרֶץ)로 명시한 보충이고, 영어 ‘how can I know’는 원문 의문사 בַּמָּה(‘무엇으로’, 수단·표지)를 다소 일반적인 ‘how’로 넓혀 옮긴다. 또한 אֵדַע와 אִירָשֶׁנָּה의 미완료형에 대한 양태(‘알 수 있겠습니까’ vs ‘알겠습니까’) 선택이 포함되어 있다.
+
+Previous v0.4.59
+
+He said, “Lord GOD, how can I know that I will possess it?”
 
 ## 9 · HYB.GEN.015.009
 
@@ -316,6 +348,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): 푸알 분사 מְשֻׁלֶּשֶׁת/מְשֻׁלָּשׁ는 3년 된 성숙한 동물 외에 ‘각 세 마리씩’(특히 고대 역본·타르굼 전승 계열에서 논의되는 해석)이나 ‘세 겹/세 부분’으로도 해석될 여지가 있고, גוֹזָל은 어휘 자체로는 특정 종(‘집비둘기’)이 아닌 일반 ‘어린 새’이다. 또한 ‘한 마리’를 빼면 한국어 단수 명사만으로도 단수 의미가 통하지만 독자가 관용상 수를 모호하게 느낄 수 있다는 반론도 가능하다(단, 문맥상 다음 절 ‘가운데를 갈라’ 및 각주로 충분히 보완된다).
 
+Previous v0.4.59
+
+He said to him, “Bring me a three-year-old heifer, a three-year-old female goat, a three-year-old ram, a turtledove, and a young pigeon.”
+
 ## 10 · HYB.GEN.015.010
 
 Hebrew display (MT/WLC): וַיִּֽקַּֽח־ל֣וֹ אֶת־כָּל־אֵ֗לֶּה וַיְבַתֵּ֤ר אֹתָם֙ בַּתָּ֔וֶךְ וַיִּתֵּ֥ן אִישׁ־בִּתְר֖וֹ לִקְרַ֣את רֵעֵ֑הוּ וְאֶת־הַצִפֹּ֖ר לֹ֥א בָתָֽר׃
@@ -349,6 +385,10 @@ Abram brought him all these, split them down the middle, and laid each half oppo
 Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검토: Gemini 초기안과 기존 Claude 한국어·영어를 대조했다. 고정 히브리어와 실제 읽은 Swete·사마리아 전사를 대조. 히브리어 새는 단수 총칭으로 읽어 두 새를 가르지 않았다고 옮겼다. 사마리아 학술 전사는 새들을 복수로 쓰고, 가운데 대신 בתור를 두며 각 반쪽 앞에 את를 둔다. Swete23쪽·Elpenor도 새들을 복수로 옮긴다. 두 새가 앞절에 제시되므로 고정 히브리어 단수는 총칭으로 방어 가능하다. הצפר 뒤 전사자의 BHS/레닌그라드 형태 주석은 표시문 밖에 그대로 보존하며 그 주장이나 모든 모음의 독립 검증으로 세지 않는다. 현대 장치는 미열람이다. Gemini·Claude 번역의 차이는 독립 사본 증거로 세지 않는다. Gemini 영어 for himself는 9절 나를 위해 가져오라와 어긋나므로 따르지 않고 Claude의 그분을 위해를 반영. Gemini 실제 최종의견과 반론을 읽고 두 언어·원문·각주를 다시 대조했다. 제시한 수정을 수용한다.
 
 Counterargument (Korean): 첫째, 히브리어 וַיִּקַּח־לוֹ에는 ‘아브람’이라는 주어 이름이 없고, לוֹ는 ‘그분(여호와)을 위해’가 아니라 재귀·이해관계 여격 ‘자기를 위해’(for himself, LXX αὑτῷ/αὐτῷ 해석 분기 포함)로 읽는 해석도 문법적으로 유력하다. 둘째, 고정 히브리어 הַצִפֹּר는 형태상 단수여서 ‘그 새’로 직역할 수도 있으나 두 새가 앞절에 제시되었으므로 집합 단수로 이해하지 않으면 오독을 낳는다. 선택안 각주는 새의 단복수·사마리아·LXX 차이만 다루고 주어 미명시와 לוֹ의 대안 해석을 빠뜨렸다.
+
+Previous v0.4.59
+
+Abram took all these for him, split them down the middle, and laid each half opposite the other. But he did not split the birds.
 
 ## 11 · HYB.GEN.015.011
 
@@ -384,6 +424,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): 자음 본문 וישב는 모음 전승 이전 단계에서 어근 ישׁב('함께 앉았다')이나 שׁוב('돌려보냈다')과 자음상 겹치며, 실제 열람한 70인역(Swete 23쪽·Elpenor)도 'συνεκάθησεν αὐτοῖς'(그것들과 함께 앉았다) 및 'ἐπὶ τὰ διχοτομήματα αὐτῶν' 추가 읽기를 증언한다. 따라서 마소라 모음 독법이 최초 원문임을 확정할 수 없고, 70인역의 읽기가 다른 히브리어 저본에서 왔는지 다른 모음 해석에서 왔는지 현대 장치와 고대 원사본 없이는 단정할 수 없다.
 
+Previous v0.4.59
+
+Birds of prey came down on the carcasses, and Abram drove them away.
+
 ## 12 · HYB.GEN.015.012
 
 Hebrew display (MT/WLC): וַיְהִ֤י הַשֶּׁ֨מֶשׁ֙ לָב֔וֹא וְתַרְדֵּמָ֖ה נָפְלָ֣ה עַל־אַבְרָ֑ם וְהִנֵּ֥ה אֵימָ֛ה חֲשֵׁכָ֥ה גְדֹלָ֖ה נֹפֶ֥לֶת עָלָֽיו׃
@@ -417,6 +461,10 @@ As the sun was about to set, a deep sleep fell on Abram, and a terror of great d
 Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검토: Gemini 초기안과 기존 Claude 한국어·영어를 대조했다. 고정 히브리어와 실제 읽은 Swete·사마리아 전사를 대조. 두려움 곧 짙은 어둠이라는 동격 해석과 두려움과 어둠이라는 병렬 해석이 가능하다. 본문은 무서운 짙은 어둠이라는 결합으로 읽으며 Swete23쪽·Elpenor의 어둡고 큰 두려움도 비교했다. 번역적 해석 차이를 자음 이문으로 단정하지 않는다. 현대 장치·전문가 검수는 미완료다. Gemini·Claude 번역의 차이는 독립 사본 증거로 세지 않는다. Gemini 실제 최종의견과 반론을 읽고 두 언어·원문·각주를 다시 대조했다. 제시한 수정을 수용한다. 편집 결정: 두 명사 병렬과 큰 어둠·보라·깊은잠 주어 보완을 수용한다. 영어 병렬 주어에는 복수 were를 쓰고 한국어는 덮쳐 왔다로 자연스럽게 옮긴다. 동격 대안은 각주에 유지.
 
 Counterargument (Korean): 무접속 여성 단수 연쇄 אֵימָה חֲשֵׁכָה גְדֹלָה는 독립 두 명사의 병렬('두려움과 큰 어둠')뿐 아니라 동격('두려움, 곧 큰 어둠')이나 수식 결합('어둡고 큰 두려움', Swete 23쪽·Elpenor의 'φόβος σκοτεινὸς μέγας'와 상응)으로도 충분히 읽힐 수 있으므로, 본문에서 병렬 접속사('과 / and')를 넣는 것 역시 하나의 구문 선택에 해당한다는 반론이 성립한다.
+
+Previous v0.4.59
+
+As the sun was about to set, a deep sleep fell on Abram, and behold, dread and great darkness were falling upon him.
 
 ## 13 · HYB.GEN.015.013
 
@@ -452,6 +500,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): 한 절 안에 놓인 두 병렬 동사 וַעֲבָדוּם וְעִנּוּ אֹתָם의 주어를 인위적으로 갈라 읽는 것보다, Gemini 초기안 및 70인역(Swete 23쪽·Elpenor의 'δουλώσουσιν αὐτοὺς καὶ κακώσουσιν αὐτούς')처럼 앞 동사도 이방인이 자손을 종으로 부리는 것으로 주어를 통일해 읽는 편이 인접 문맥상 더 자연스럽다는 반론이 강하다. 또한 본문의 '그곳 사람들을 / its people'은 원문의 목적어 대명사 '-ם'을 문맥상 명시화한 보충어이다.
 
+Previous v0.4.59
+
+He said to Abram, “Know for certain that your offspring will be strangers in a land not their own and will serve its people, who will oppress them, for four hundred years.
+
 ## 14 · HYB.GEN.015.014
 
 Hebrew display (MT/WLC): וְגַ֧ם אֶת־הַגּ֛וֹי אֲשֶׁ֥ר יַעֲבֹ֖דוּ דָּ֣ן אָנֹ֑כִי וְאַחֲרֵי־כֵ֥ן יֵצְא֖וּ בִּרְכֻ֥שׁ גָּדֽוֹל׃
@@ -485,6 +537,10 @@ But I will also judge the nation they serve, and afterward they will come out wi
 Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검토: Gemini 초기안과 기존 Claude 한국어·영어를 대조했다. 고정 히브리어와 실제 읽은 Swete·사마리아 전사를 대조. Swete23쪽·Elpenor는 나올 것이다에 이곳으로를 더한다. 고정 히브리어와 사마리아 학술 전사에는 이 지시어가 없어 더하지 않았다. רכוש는 재산으로 옮긴다. 번역상 설명인지 저본 차이인지 현대 장치 미열람으로 판정하지 않는다. Gemini·Claude 번역의 차이는 독립 사본 증거로 세지 않는다. Gemini 실제 최종의견과 반론을 읽고 두 언어·원문·각주를 다시 대조했다. 제시한 수정을 수용한다. 편집 결정: 본문 어휘와 기간 범위 보완은 수용한다. 절마다 따옴표를 닫으라는 제안은 거절한다.13절에서 시작한 발화가16절에서 끝나는 장 전체의 연속 인용이므로13절 시작·16절 종료를 유지한다. 분할 패킷에16절이 없다는 사실은 인용 미완결의 근거가 아니다.
 
 Counterargument (Korean): 접속어 וְגַם의 기본 의미는 '그리고 또한(And also)'이므로, '그러나 / But'으로 옮기는 것은 앞선 13절 고난 예언과의 문맥적 대조를 강조한 해석적 선택이라는 반론이 가능하다. 또한 '그들은'을 명사 없이 대명사로 두면 앞 절 끝의 '네 자손'과 '그 민족' 중 선행사 지시가 1차 독서에서 살짝 겹칠 여지가 있다.
+
+Previous v0.4.59
+
+But I will also judge the nation that they will serve, and afterward they will come out with great possessions.
 
 ## 15 · HYB.GEN.015.015
 
@@ -520,6 +576,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): 70인역(Swete 24쪽·Elpenor)이 '묻힐 것이다(תִּקָּבֵר)' 대신 분사 'τραφεὶς ἐν γήρᾳ καλῷ'(좋은 노년에 양육되어/지내다가)를 두는데, 이는 단순한 번역 의역일 수도 있으나 유사 자음 어근이나 그리스어 전승 내 철자 변이(ταφείς '묻혀서' vs τραφείς '양육되어') 가능성까지 포함하므로 현대 비평장치와 고대 사본 대조 없이는 차이의 기원을 확정할 수 없다. 또한 שֵׂיבָה טוֹבָה의 직역은 '좋은 백발'이어서 '좋은 노년'은 관용적 의역이다.
 
+Previous v0.4.59
+
+As for you, you will go to your ancestors in peace and be buried at a good old age.
+
 ## 16 · HYB.GEN.015.016
 
 Hebrew display (MT/WLC): וְד֥וֹר רְבִיעִ֖י יָשׁ֣וּבוּ הֵ֑נָּה כִּ֧י לֹא־שָׁלֵ֛ם עֲוֺ֥ן הָאֱמֹרִ֖י עַד־הֵֽנָּה׃
@@ -553,6 +613,10 @@ In the fourth generation they will return here, for the iniquity of the Amorites
 Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검토: Gemini 초기안과 기존 Claude 한국어·영어를 대조했다. 고정 히브리어와 실제 읽은 Swete·사마리아 전사를 대조. 히브리어 마소라 본문은 그들이 돌아올 것이다라는 복수이며 사마리아 학술 전사는 그 네 번째 세대가 돌아올 것이다라는 단수를 둔다. Swete24쪽·Elpenor는 네 번째 세대에 돌아올 것이다로 옮긴다. 본문은 고정 히브리어 복수와 세대 표현을 유지한다. 세대의 길이를 백 년으로 산술 확정하지 않는다. 아모리 사람의 죄악이라는 집합 단수와 그리스어 복수 죄들의 차이도 있으나 민족 전체의 본질 규정으로 확대하지 않는다. 현대 장치는 미열람이다. Gemini·Claude 번역의 차이는 독립 사본 증거로 세지 않는다. Gemini 실제 최종의견과 반론을 읽고 두 언어·원문·각주를 다시 대조했다. 제시한 수정을 수용한다.
 
 Counterargument (Korean): 사마리아 학술 전사는 동사를 단수(그 네 번째 세대가 돌아올 것이다)로 두며, 13절 '사백 년'과 맞추어 דּוֹר를 약 백 년의 생애 주기로 해석하는 전통도 유력하다. 또한 칠십인역(Swete 24쪽·Elpenor)은 죄악을 복수 '죄들'(αἱ ἁμαρτίαι)로 옮기고, 본문 시작 접속사 וְ('그리고')가 한국어·영어 번역에서 생략되었다.
+
+Previous v0.4.59
+
+In the fourth generation they will return here, for the iniquity of the Amorites is not yet complete.”
 
 ## 17 · HYB.GEN.015.017
 
@@ -588,6 +652,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): Swete 24쪽·Elpenor(칠십인역)는 '짙은 어둠' 자리에 '불꽃이 생겼다'(φλὸξ ἐγένετο)를 두고 횃불과 관계사·통과 동사를 여성 복수로 둔다. 또한 히브리어 עָבַר가 3인칭 남성 단수이므로 문법적으로 앞선 화덕까지 포함하지 않고 바로 앞의 단수 남성 명사 '횃불'(לַפִּיד אֵשׁ)만 주어였을 가능성이 있다.
 
+Previous v0.4.59
+
+When the sun had set and darkness had fallen, behold, a smoking oven and a flaming torch passed between these pieces.
+
 ## 18 · HYB.GEN.015.018
 
 Hebrew display (MT/WLC): בַּיּ֣וֹם הַה֗וּא כָּרַ֧ת יְהוָ֛ה אֶת־אַבְרָ֖ם בְּרִ֣ית לֵאמֹ֑ר לְזַרְעֲךָ֗ נָתַ֨תִּי֙ אֶת־הָאָ֣רֶץ הַזֹּ֔את מִנְּהַ֣ר מִצְרַ֔יִם עַד־הַנָּהָ֥ר הַגָּדֹ֖ל נְהַר־פְּרָֽת׃
@@ -621,6 +689,10 @@ On that day the LORD made a covenant with Abram, saying, “I give this land to 
 Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검토: Gemini 초기안과 기존 Claude 한국어·영어를 대조했다. 고정 히브리어와 실제 읽은 Swete·사마리아 전사를 대조. נתתי는 문자적으로 내가 주었다이며 수여를 확언하는 완료형으로 읽어 준다로 옮겼다. 이미 주었다도 가능하고 Swete24쪽·Elpenor는 주겠다라는 미래형이다. 고정 히브리어 형태를 버리지 않고 언약 발화의 수행적 기능을 살렸다. 이집트의 강은 나일강/그 지류 혹은 경계 수로라는 해석이 있으나 특정하지 않았다. 그리스어와 히브리어 모두 강으로 쓰며 현대 장치·지리 판정은 미완료다. Gemini·Claude 번역의 차이는 독립 사본 증거로 세지 않는다. Gemini 실제 최종의견과 반론을 읽고 두 언어·원문·각주를 다시 대조했다. 제시한 수정을 수용한다. 편집 결정: 강 경계를 주는 땅에 명확히 연결하라는 지적을 반영해 한국어 어순을 다듬는다.18–21절은 연속 인용이며 각 절의 문장 경계를 기계적으로 일치시키지 않는다.
 
 Counterargument (Korean): 히브리어 완료형 נָתַתִּי를 과거('이미 주었다', Gemini 초기안)나 미래 확약(칠십인역 δώσω '주겠다')으로 옮기지 않고 현재형으로 옮긴 것은 수행적 해석을 택한 것이며, 영어의 'the LORD'는 기존Claude의 'YHWH'와 신명 표기 방식이 다르다. 또한 19–21절의 목적어 목록이 재산·영토 수여 문맥에서 18절의 '준다'에 직접 이어진다고 볼 경우 18절 끝 마침표가 연결을 약화시킬 수 있다.
+
+Previous v0.4.59
+
+On that day the LORD made a covenant with Abram, saying, “I give this land to your offspring, from the river of Egypt to the great river, the river Euphrates:
 
 ## 19 · HYB.GEN.015.019
 
@@ -656,6 +728,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): 히브리어에 '땅'(אֶרֶץ)이 없더라도 18절의 '이 땅'과 경계 표현 뒤에 곧바로 אֶת־가 붙은 열 민족이 이어지므로 문맥상 '그들의 땅'이라는 환유로 이해하는 독해(독립GPT·선택안)가 더 자연스러우며, '땅'을 빼면 민족 자체를 주는 것처럼 들릴 위험이 있다는 반론이 있다.
 
+Previous v0.4.59
+
+the land of the Kenites, the Kenizzites, the Kadmonites,
+
 ## 20 · HYB.GEN.015.020
 
 Hebrew display (MT/WLC): וְאֶת־הַחִתִּ֥י וְאֶת־הַפְּרִזִּ֖י וְאֶת־הָרְפָאִֽים׃
@@ -689,6 +765,10 @@ the Hittites, the Perizzites, the Rephaim,
 Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검토: Gemini 초기안과 기존 Claude 한국어·영어를 대조했다. 고정 히브리어와 실제 읽은 Swete·사마리아 전사를 대조. 르바는 민족명 르바임의 기존 음역이다. 거인들이라는 해석도 있으나 Swete24쪽·Elpenor와 고정 히브리어처럼 이름으로 둔다. 체격·고고학적 집단을 확정하지 않는다. 현대 장치·인간 검수는 미완료다. Gemini·Claude 번역의 차이는 독립 사본 증거로 세지 않는다. Gemini 실제 최종의견과 반론을 읽고 두 언어·원문·각주를 다시 대조했다. 본문과 각주를 유지한다.
 
 Counterargument (Korean): 한국어 '르바 사람'은 복수형 הָרְפָאִים의 수 표시를 직접 드러내지 않으며(Gemini 초기안은 '르바임 족속'), 문헌 전승에서 르바임을 전설적 거인족으로 옮기는 전통과 19–21절 어딘가에 히위 족속이 들어가는 타 전승의 압력이 존재한다.
+
+Previous v0.4.59
+
+the Hittites, the Perizzites, the Rephaim,
 
 ## 21 · HYB.GEN.015.021
 
@@ -724,13 +804,17 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 
 Counterargument (Korean): 칠십인역(Swete 24쪽·Elpenor)과 사마리아 학술 전사가 서로 다른 위치에나마 공통으로 '히위 사람'을 포함하고 있어, 마소라 10민족 본문이 후대 필사 누락일 가능성이라는 실질적 본문 비평 반론이 남는다. 또한 한국어에서 '여부스 사람이다'로 끝내면 앞절의 '땅'과의 연결이 생략되어 문장이 다소 압축적으로 보일 수 있다.
 
+Previous v0.4.59
+
+the Amorites, the Canaanites, the Girgashites, and the Jebusites.”
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 15:1–21 (en), research pilot v0.4.59. https://yangs777.github.io/hansam-bible/en/genesis-15/
+Hansam Yang. Original Bible: Genesis 15:1–21 (en), research pilot v0.4.60. https://yangs777.github.io/hansam-bible/en/genesis-15/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

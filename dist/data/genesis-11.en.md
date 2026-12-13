@@ -1,6 +1,6 @@
 # Genesis 11
 
-Hansam Yang · Original Bible · v0.4.59
+Hansam Yang · Original Bible · v0.4.60
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -72,6 +72,10 @@ Previous v0.4.58
 
 All the people of the earth had one language and the same words.
 
+Previous v0.4.59
+
+All the people of the earth had one language and the same words.
+
 ## 2 · HYB.GEN.011.002
 
 Hebrew display (MT/WLC): וַֽיְהִ֖י בְּנָסְעָ֣ם מִקֶּ֑דֶם וַֽיִּמְצְא֥וּ בִקְעָ֛ה בְּאֶ֥רֶץ שִׁנְעָ֖ר וַיֵּ֥שְׁבוּ שָֽׁם׃
@@ -132,6 +136,10 @@ Previous v0.4.58
 
 As they journeyed from the east, they found a plain in the land of Shinar and settled there.
 
+Previous v0.4.59
+
+As they journeyed from the east, they found a plain in the land of Shinar and settled there.
+
 ## 3 · HYB.GEN.011.003
 
 Hebrew display (MT/WLC): וַיֹּאמְר֞וּ אִ֣ישׁ אֶל־רֵעֵ֗הוּ הָ֚בָה נִלְבְּנָ֣ה לְבֵנִ֔ים וְנִשְׂרְפָ֖ה לִשְׂרֵפָ֑ה וַתְּהִ֨י לָהֶ֤ם הַלְּבֵנָה֙ לְאָ֔בֶן וְהַ֣חֵמָ֔ר הָיָ֥ה לָהֶ֖ם לַחֹֽמֶר׃
@@ -185,6 +193,10 @@ Previous v0.4.57
 They said to one another, “Come, let us make bricks and fire them thoroughly.” They used brick in place of stone and bitumen in place of mortar.
 
 Previous v0.4.58
+
+They said to one another, “Come, let us make bricks and fire them thoroughly.” They used brick in place of stone and bitumen in place of mortar.
+
+Previous v0.4.59
 
 They said to one another, “Come, let us make bricks and fire them thoroughly.” They used brick in place of stone and bitumen in place of mortar.
 
@@ -244,6 +256,10 @@ Previous v0.4.58
 
 They said, “Come, let us build ourselves a city and a tower with its top in the heavens, and make a name for ourselves, so that we will not be scattered over the face of the whole earth.”
 
+Previous v0.4.59
+
+They said, “Come, let us build ourselves a city and a tower with its top in the heavens, and make a name for ourselves, so that we will not be scattered over the face of the whole earth.”
+
 ## 5 · HYB.GEN.011.005
 
 Hebrew display (MT/WLC): וַיֵּ֣רֶד יְהוָ֔ה לִרְאֹ֥ת אֶת־הָעִ֖יר וְאֶת־הַמִּגְדָּ֑ל אֲשֶׁ֥ר בָּנ֖וּ בְּנֵ֥י הָאָדָֽם׃
@@ -297,6 +313,10 @@ Previous v0.4.57
 The LORD came down to see the city and the tower that the people had built.
 
 Previous v0.4.58
+
+The LORD came down to see the city and the tower that the people had built.
+
+Previous v0.4.59
 
 The LORD came down to see the city and the tower that the people had built.
 
@@ -356,6 +376,10 @@ Previous v0.4.58
 
 The LORD said, “Look, they are one people and all have one language, and this is what they have begun to do. Now nothing they plan to do will be beyond their reach.
 
+Previous v0.4.59
+
+The LORD said, “Look, they are one people and all have one language, and this is what they have begun to do. Now nothing they plan to do will be beyond their reach.
+
 ## 7 · HYB.GEN.011.007
 
 Hebrew display (MT/WLC): הָ֚בָה נֵֽרְדָ֔ה וְנָבְלָ֥ה שָׁ֖ם שְׂפָתָ֑ם אֲשֶׁר֙ לֹ֣א יִשְׁמְע֔וּ אִ֖ישׁ שְׂפַ֥ת רֵעֵֽהוּ׃
@@ -409,6 +433,10 @@ Previous v0.4.57
 Come, let us go down and confuse their language there, so that they will not understand one another’s speech.”
 
 Previous v0.4.58
+
+Come, let us go down and confuse their language there, so that they will not understand one another’s speech.”
+
+Previous v0.4.59
 
 Come, let us go down and confuse their language there, so that they will not understand one another’s speech.”
 
@@ -468,6 +496,10 @@ Previous v0.4.58
 
 The LORD scattered them from there over the face of the whole earth, and they stopped building the city.
 
+Previous v0.4.59
+
+The LORD scattered them from there over the face of the whole earth, and they stopped building the city.
+
 ## 9 · HYB.GEN.011.009
 
 Hebrew display (MT/WLC): עַל־כֵּ֞ן קָרָ֤א שְׁמָהּ֙ בָּבֶ֔ל כִּי־שָׁ֛ם בָּלַ֥ל יְהוָ֖ה שְׂפַ֣ת כָּל־הָאָ֑רֶץ וּמִשָּׁם֙ הֱפִיצָ֣ם יְהוָ֔ה עַל־פְּנֵ֖י כָּל־הָאָֽרֶץ׃
@@ -521,6 +553,10 @@ Previous v0.4.57
 That is why it was called Babel, because there the LORD confused the language of the whole earth, and from there the LORD scattered them over the face of the whole earth.
 
 Previous v0.4.58
+
+That is why it was called Babel, because there the LORD confused the language of the whole earth, and from there the LORD scattered them over the face of the whole earth.
+
+Previous v0.4.59
 
 That is why it was called Babel, because there the LORD confused the language of the whole earth, and from there the LORD scattered them over the face of the whole earth.
 
@@ -580,6 +616,10 @@ Previous v0.4.58
 
 This is the family history of Shem. Shem was one hundred years old when he fathered Arpachshad, two years after the flood.
 
+Previous v0.4.59
+
+This is the family history of Shem. Shem was one hundred years old when he fathered Arpachshad, two years after the flood.
+
 ## 11 · HYB.GEN.011.011
 
 Hebrew display (MT/WLC): וַֽיְחִי־שֵׁ֗ם אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־אַרְפַּכְשָׁ֔ד חֲמֵ֥שׁ מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -633,6 +673,10 @@ Previous v0.4.57
 After fathering Arpachshad, Shem lived five hundred years and fathered sons and daughters.
 
 Previous v0.4.58
+
+After fathering Arpachshad, Shem lived five hundred years and fathered sons and daughters.
+
+Previous v0.4.59
 
 After fathering Arpachshad, Shem lived five hundred years and fathered sons and daughters.
 
@@ -692,6 +736,10 @@ Previous v0.4.58
 
 Arpachshad was thirty-five years old when he fathered Shelah.
 
+Previous v0.4.59
+
+Arpachshad was thirty-five years old when he fathered Shelah.
+
 ## 13 · HYB.GEN.011.013
 
 Hebrew display (MT/WLC): וַֽיְחִ֣י אַרְפַּכְשַׁ֗ד אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שֶׁ֔לַח שָׁלֹ֣שׁ שָׁנִ֔ים וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -741,6 +789,10 @@ Previous v0.4.57
 After fathering Shelah, Arpachshad lived four hundred three years and fathered sons and daughters.
 
 Previous v0.4.58
+
+After fathering Shelah, Arpachshad lived four hundred three years and fathered sons and daughters.
+
+Previous v0.4.59
 
 After fathering Shelah, Arpachshad lived four hundred three years and fathered sons and daughters.
 
@@ -796,6 +848,10 @@ Previous v0.4.58
 
 Shelah was thirty years old when he fathered Eber.
 
+Previous v0.4.59
+
+Shelah was thirty years old when he fathered Eber.
+
 ## 15 · HYB.GEN.011.015
 
 Hebrew display (MT/WLC): וַֽיְחִי־שֶׁ֗לַח אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־עֵ֔בֶר שָׁלֹ֣שׁ שָׁנִ֔ים וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -845,6 +901,10 @@ Previous v0.4.57
 After fathering Eber, Shelah lived four hundred three years and fathered sons and daughters.
 
 Previous v0.4.58
+
+After fathering Eber, Shelah lived four hundred three years and fathered sons and daughters.
+
+Previous v0.4.59
 
 After fathering Eber, Shelah lived four hundred three years and fathered sons and daughters.
 
@@ -900,6 +960,10 @@ Previous v0.4.58
 
 Eber was thirty-four years old when he fathered Peleg.
 
+Previous v0.4.59
+
+Eber was thirty-four years old when he fathered Peleg.
+
 ## 17 · HYB.GEN.011.017
 
 Hebrew display (MT/WLC): וַֽיְחִי־עֵ֗בֶר אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־פֶּ֔לֶג שְׁלֹשִׁ֣ים שָׁנָ֔ה וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -949,6 +1013,10 @@ Previous v0.4.57
 After fathering Peleg, Eber lived four hundred thirty years and fathered sons and daughters.
 
 Previous v0.4.58
+
+After fathering Peleg, Eber lived four hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.59
 
 After fathering Peleg, Eber lived four hundred thirty years and fathered sons and daughters.
 
@@ -1004,6 +1072,10 @@ Previous v0.4.58
 
 Peleg was thirty years old when he fathered Reu.
 
+Previous v0.4.59
+
+Peleg was thirty years old when he fathered Reu.
+
 ## 19 · HYB.GEN.011.019
 
 Hebrew display (MT/WLC): וַֽיְחִי־פֶ֗לֶג אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־רְע֔וּ תֵּ֥שַׁע שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -1053,6 +1125,10 @@ Previous v0.4.57
 After fathering Reu, Peleg lived two hundred nine years and fathered sons and daughters.
 
 Previous v0.4.58
+
+After fathering Reu, Peleg lived two hundred nine years and fathered sons and daughters.
+
+Previous v0.4.59
 
 After fathering Reu, Peleg lived two hundred nine years and fathered sons and daughters.
 
@@ -1108,6 +1184,10 @@ Previous v0.4.58
 
 Reu was thirty-two years old when he fathered Serug.
 
+Previous v0.4.59
+
+Reu was thirty-two years old when he fathered Serug.
+
 ## 21 · HYB.GEN.011.021
 
 Hebrew display (MT/WLC): וַיְחִ֣י רְע֗וּ אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שְׂר֔וּג שֶׁ֥בַע שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -1157,6 +1237,10 @@ Previous v0.4.57
 After fathering Serug, Reu lived two hundred seven years and fathered sons and daughters.
 
 Previous v0.4.58
+
+After fathering Serug, Reu lived two hundred seven years and fathered sons and daughters.
+
+Previous v0.4.59
 
 After fathering Serug, Reu lived two hundred seven years and fathered sons and daughters.
 
@@ -1212,6 +1296,10 @@ Previous v0.4.58
 
 Serug was thirty years old when he fathered Nahor.
 
+Previous v0.4.59
+
+Serug was thirty years old when he fathered Nahor.
+
 ## 23 · HYB.GEN.011.023
 
 Hebrew display (MT/WLC): וַיְחִ֣י שְׂר֗וּג אַחֲרֵ֛י הוֹלִיד֥וֹ אֶת־נָח֖וֹר מָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -1257,6 +1345,10 @@ Previous v0.4.57
 After fathering Nahor, Serug lived two hundred years and fathered sons and daughters.
 
 Previous v0.4.58
+
+After fathering Nahor, Serug lived two hundred years and fathered sons and daughters.
+
+Previous v0.4.59
 
 After fathering Nahor, Serug lived two hundred years and fathered sons and daughters.
 
@@ -1308,6 +1400,10 @@ Previous v0.4.58
 
 Nahor was twenty-nine years old when he fathered Terah.
 
+Previous v0.4.59
+
+Nahor was twenty-nine years old when he fathered Terah.
+
 ## 25 · HYB.GEN.011.025
 
 Hebrew display (MT/WLC): וַיְחִ֣י נָח֗וֹר אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־תֶּ֔רַח תְּשַֽׁע־עֶשְׂרֵ֥ה שָׁנָ֖ה וּמְאַ֣ת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -1353,6 +1449,10 @@ Previous v0.4.57
 After fathering Terah, Nahor lived one hundred nineteen years and fathered sons and daughters.
 
 Previous v0.4.58
+
+After fathering Terah, Nahor lived one hundred nineteen years and fathered sons and daughters.
+
+Previous v0.4.59
 
 After fathering Terah, Nahor lived one hundred nineteen years and fathered sons and daughters.
 
@@ -1404,6 +1504,10 @@ Previous v0.4.58
 
 Terah lived seventy years and fathered Abram, Nahor, and Haran.
 
+Previous v0.4.59
+
+Terah lived seventy years and fathered Abram, Nahor, and Haran.
+
 ## 27 · HYB.GEN.011.027
 
 Hebrew display (MT/WLC): וְאֵ֨לֶּה֙ תּוֹלְדֹ֣ת תֶּ֔רַח תֶּ֚רַח הוֹלִ֣יד אֶת־אַבְרָ֔ם אֶת־נָח֖וֹר וְאֶת־הָרָ֑ן וְהָרָ֖ן הוֹלִ֥יד אֶת־לֽוֹט׃
@@ -1447,6 +1551,10 @@ Previous v0.4.57
 These are the generations of Terah: Terah fathered Abram, Nahor, and Haran, and Haran fathered Lot.
 
 Previous v0.4.58
+
+These are the generations of Terah: Terah fathered Abram, Nahor, and Haran, and Haran fathered Lot.
+
+Previous v0.4.59
 
 These are the generations of Terah: Terah fathered Abram, Nahor, and Haran, and Haran fathered Lot.
 
@@ -1498,6 +1606,10 @@ Previous v0.4.58
 
 Haran died while his father Terah was still alive, in the land of his birth, in Ur of the Chaldeans.
 
+Previous v0.4.59
+
+Haran died while his father Terah was still alive, in the land of his birth, in Ur of the Chaldeans.
+
 ## 29 · HYB.GEN.011.029
 
 Hebrew display (MT/WLC): וַיִּקַּ֨ח אַבְרָ֧ם וְנָח֛וֹר לָהֶ֖ם נָשִׁ֑ים שֵׁ֤ם אֵֽשֶׁת־אַבְרָם֙ שָׂרָ֔י וְשֵׁ֤ם אֵֽשֶׁת־נָחוֹר֙ מִלְכָּ֔ה בַּת־הָרָ֥ן אֲבִֽי־מִלְכָּ֖ה וַֽאֲבִ֥י יִסְכָּֽה׃
@@ -1544,6 +1656,10 @@ Previous v0.4.58
 
 Abram and Nahor took wives for themselves. Abram’s wife was named Sarai, and Nahor’s wife was named Milcah, the daughter of Haran, who was the father of Milcah and Iscah.
 
+Previous v0.4.59
+
+Abram and Nahor took wives for themselves. Abram’s wife was named Sarai, and Nahor’s wife was named Milcah, the daughter of Haran, who was the father of Milcah and Iscah.
+
 ## 30 · HYB.GEN.011.030
 
 Hebrew display (MT/WLC): וַתְּהִ֥י שָׂרַ֖י עֲקָרָ֑ה אֵ֥ין לָ֖הּ וָלָֽד׃
@@ -1587,6 +1703,10 @@ Previous v0.4.57
 Sarai was unable to conceive; she had no child.
 
 Previous v0.4.58
+
+Sarai was unable to conceive; she had no child.
+
+Previous v0.4.59
 
 Sarai was unable to conceive; she had no child.
 
@@ -1638,6 +1758,10 @@ Previous v0.4.58
 
 Terah took his son Abram, his grandson Lot son of Haran, and his daughter-in-law Sarai, the wife of his son Abram. They left Ur of the Chaldeans together to go to the land of Canaan, but when they reached Haran, they settled there.
 
+Previous v0.4.59
+
+Terah took his son Abram, his grandson Lot son of Haran, and his daughter-in-law Sarai, the wife of his son Abram. They left Ur of the Chaldeans together to go to the land of Canaan, but when they reached Haran, they settled there.
+
 ## 32 · HYB.GEN.011.032
 
 Hebrew display (MT/WLC): וַיִּהְי֣וּ יְמֵי־תֶ֔רַח חָמֵ֥שׁ שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיָּ֥מָת תֶּ֖רַח בְּחָרָֽן׃
@@ -1686,13 +1810,17 @@ Previous v0.4.58
 
 Terah lived a total of two hundred five years and died in Haran.
 
+Previous v0.4.59
+
+Terah lived a total of two hundred five years and died in Haran.
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 11:1–32 (en), research pilot v0.4.59. https://yangs777.github.io/hansam-bible/en/genesis-11/
+Hansam Yang. Original Bible: Genesis 11:1–32 (en), research pilot v0.4.60. https://yangs777.github.io/hansam-bible/en/genesis-11/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
