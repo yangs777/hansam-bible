@@ -1,6 +1,6 @@
 # Traducción al español en pausa: consulte la versión en inglés.
 
-Hansam Yang · Original Bible · v0.4.58
+Hansam Yang · Original Bible · v0.4.59
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -50,6 +50,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 2 · HYB.GEN.014.002
 
 Hebrew display (MT/WLC): עָשׂ֣וּ מִלְחָמָ֗ה אֶת־בֶּ֨רַע֙ מֶ֣לֶךְ סְדֹ֔ם וְאֶת־בִּרְשַׁ֖ע מֶ֣לֶךְ עֲמֹרָ֑ה שִׁנְאָ֣ב ׀ מֶ֣לֶךְ אַדְמָ֗ה וְשֶׁמְאֵ֨בֶר֙ מֶ֣לֶךְ צביים וּמֶ֥לֶךְ בֶּ֖לַע הִיא־צֹֽעַר׃
@@ -85,6 +89,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 Counterargument (Korean): 이름 없는 벨라 왕을 포함한 다섯 왕. 스보임 케티브·케레를 표시문 밖에서 구별할 필요.
 
 Previous v0.4.57
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.58
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -126,6 +134,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 4 · HYB.GEN.014.004
 
 Hebrew display (MT/WLC): שְׁתֵּ֤ים עֶשְׂרֵה֙ שָׁנָ֔ה עָבְד֖וּ אֶת־כְּדָרְלָעֹ֑מֶר וּשְׁלֹשׁ־עֶשְׂרֵ֥ה שָׁנָ֖ה מָרָֽדוּ׃
@@ -161,6 +173,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 Counterargument (Korean): 십이 년의 복속과 십삼 년째를 문맥상 구별. 히브리어 십삼 년을 기간으로 읽을 여지도 있다.
 
 Previous v0.4.57
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.58
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -202,6 +218,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 6 · HYB.GEN.014.006
 
 Hebrew display (MT/WLC): וְאֶת־הַחֹרִ֖י בְּהַרְרָ֣ם שֵׂעִ֑יר עַ֚ד אֵ֣יל פָּארָ֔ן אֲשֶׁ֖ר עַל־הַמִּדְבָּֽר׃
@@ -237,6 +257,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 Counterargument (Korean): 6절은 5절 동사의 목적어 계속. 엘바란을 수목명으로 번역하는 대안 가능.
 
 Previous v0.4.57
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.58
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -278,6 +302,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 8 · HYB.GEN.014.008
 
 Hebrew display (MT/WLC): וַיֵּצֵ֨א מֶֽלֶךְ־סְדֹ֜ם וּמֶ֣לֶךְ עֲמֹרָ֗ה וּמֶ֤לֶךְ אַדְמָה֙ וּמֶ֣לֶךְ צביים וּמֶ֥לֶךְ בֶּ֖לַע הִוא־צֹ֑עַר וַיַּֽעַרְכ֤וּ אִתָּם֙ מִלְחָמָ֔ה בְּעֵ֖מֶק הַשִּׂדִּֽים׃
@@ -313,6 +341,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 Counterargument (Korean): 9절에서 상대 네 왕 명시. 주어 다섯과 상대 넷을 뒤집지 않는다.
 
 Previous v0.4.57
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.58
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -354,6 +386,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 10 · HYB.GEN.014.010
 
 Hebrew display (MT/WLC): וְעֵ֣מֶק הַשִׂדִּ֗ים בֶּֽאֱרֹ֤ת בֶּאֱרֹת֙ חֵמָ֔ר וַיָּנֻ֛סוּ מֶֽלֶךְ־סְדֹ֥ם וַעֲמֹרָ֖ה וַיִּפְּלוּ־שָׁ֑מָּה וְהַנִּשְׁאָרִ֖ים הֶ֥רָה נָּֽסוּ׃
@@ -389,6 +425,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 Counterargument (Korean): 반복 구덩이의 다수를 표현. 빠짐을 사망으로 단정하지 않아 17절 소돔 왕과 억지 조화하지 않는다.
 
 Previous v0.4.57
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.58
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -430,6 +470,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 12 · HYB.GEN.014.012
 
 Hebrew display (MT/WLC): וַיִּקְח֨וּ אֶת־ל֧וֹט וְאֶת־רְכֻשׁ֛וֹ בֶּן־אֲחִ֥י אַבְרָ֖ם וַיֵּלֵ֑כוּ וְה֥וּא יֹשֵׁ֖ב בִּסְדֹֽם׃
@@ -465,6 +509,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 Counterargument (Korean): 형제의 아들을 조카로 옮기며 친족관계 보존.
 
 Previous v0.4.57
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.58
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -506,6 +554,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 14 · HYB.GEN.014.014
 
 Hebrew display (MT/WLC): וַיִּשְׁמַ֣ע אַבְרָ֔ם כִּ֥י נִשְׁבָּ֖ה אָחִ֑יו וַיָּ֨רֶק אֶת־חֲנִיכָ֜יו יְלִידֵ֣י בֵית֗וֹ שְׁמֹנָ֤ה עָשָׂר֙ וּשְׁלֹ֣שׁ מֵא֔וֹת וַיִּרְדֹּ֖ף עַד־דָּֽן׃
@@ -541,6 +593,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 Counterargument (Korean): 형제는 롯의 친족 호칭. וירק 소집/무장/끌어냄 및 חניך 훈련의 어휘 불확실. 318 숫자.
 
 Previous v0.4.57
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.58
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -582,6 +638,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 16 · HYB.GEN.014.016
 
 Hebrew display (MT/WLC): וַיָּ֕שֶׁב אֵ֖ת כָּל־הָרְכֻ֑שׁ וְגַם֩ אֶת־ל֨וֹט אָחִ֤יו וּרְכֻשׁוֹ֙ הֵשִׁ֔יב וְגַ֥ם אֶת־הַנָּשִׁ֖ים וְאֶת־הָעָֽם׃
@@ -617,6 +677,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 Counterargument (Korean): 회복 동사와 반복도 포함. נשים와 עם을 원문의 병렬로 보존.
 
 Previous v0.4.57
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.58
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -658,6 +722,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 18 · HYB.GEN.014.018
 
 Hebrew display (MT/WLC): וּמַלְכִּי־צֶ֨דֶק֙ מֶ֣לֶךְ שָׁלֵ֔ם הוֹצִ֖יא לֶ֣חֶם וָיָ֑יִן וְה֥וּא כֹהֵ֖ן לְאֵ֥ל עֶלְיֽוֹן׃
@@ -693,6 +761,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 Counterargument (Korean): 엘 엘리온 호칭 번역. 살렘을 예루살렘으로 확정하지 않고 의식·성찬 해석을 본문에 넣지 않는다.
 
 Previous v0.4.57
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.58
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -734,6 +806,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 20 · HYB.GEN.014.020
 
 Hebrew display (MT/WLC): וּבָרוּךְ֙ אֵ֣ל עֶלְי֔וֹן אֲשֶׁר־מִגֵּ֥ן צָרֶ֖יךָ בְּיָדֶ֑ךָ וַיִּתֶּן־ל֥וֹ מַעֲשֵׂ֖ר מִכֹּֽל׃
@@ -769,6 +845,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 Counterargument (Korean): 찬송의 하나님과 사람 축복 구별. 마지막 주어 원문 생략, 문맥상 아브람·받는 이 멜기세덱 선택은 각주에 공개. 전리품이라고 한정하지 않는다.
 
 Previous v0.4.57
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.58
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -810,6 +890,10 @@ Previous v0.4.57
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 22 · HYB.GEN.014.022
 
 Hebrew display (MT/WLC): וַיֹּ֥אמֶר אַבְרָ֖ם אֶל־מֶ֣לֶךְ סְדֹ֑ם הֲרִימֹ֨תִי יָדִ֤י אֶל־יְהוָה֙ אֵ֣ל עֶלְי֔וֹן קֹנֵ֖ה שָׁמַ֥יִם וָאָֽרֶץ׃
@@ -843,6 +927,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini의 완료형·수행적 맹세와 창조/소유 반론을 검토했다. 19절 문체와 일치하는 지으신·maker를 유지하되 소유하신도 유력함을 각주에 남긴다. Gemini가 기억으로만 거론한 신명 차이를 직접 읽은 Swete·Elpenor·사마리아 전사로 구체화했다. Swete의 신명 부재와 Elpenor의 주님을 구별한다. 한국어 현재형 맹세는 수행적 기능이고 영어 완료형은 원문 형태 보존이며 선행 맹세의 정확한 시점을 확정하지 않는다. 실제 Gemini 최종의견의 반론과 제안을 읽고 히브리어·직접 열람한 근거·두 언어·각주를 다시 대조했다. 제시한 수정을 수용한다.
 
 Counterargument (Korean): 히브리어 완료형 הֲרִימֹתִי를 ko에서 수행적 현재(‘맹세하오’)로 옮기고 en에서는 완료형(‘I have raised’)으로 두어 두 언어의 시제 인상이 갈리며, ‘손을 들었다’가 가리키는 맹세가 발화 순간의 맹세인지 앞선 맹세의 인용인지 단정할 수 없다. 또한 קֹנֵה의 기본 어휘 영역은 ‘얻다·소유하다’이므로 ‘소유하신(possessor)’이 더 1차적이고, 신명 자리 역시 Swete(Κύριον 부재)와 사마리아 학술 전사(ה אלהים)가 달라 יְהוָה를 최초 원문으로 확정할 수 없다. 손을 들었다만 직역하면 맹세 기능이 흐려진다. 맹세 명시는 해석적 명확화이며 소유하신도 유력하다. 신명 부재 이문 주장은 실제 증인 확인이 필요.
+
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 23 · HYB.GEN.014.023
 
@@ -878,6 +966,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): אִם 반복의 원형은 조건형 맹세 관용구이므로 단순 부정 확언으로 옮기면 생략된 자기 저주의 수사적 무게가 약해지며, וְלֹא תֹאמַר 역시 원문 형태는 부정을 동반한 미래 서술(‘그리고 그대는 말하지 않을 것이오’)이므로 목적절 처리가 해석적 개입에 해당한다. 또한 사마리아 학술 전사의 대명사 אנכי 및 동사 철자 차이와 OSHB의 לָךְ 여성형 주석에 대한 현대 비평장치의 형태·철자 판정은 미열람 상태다. 목적 관계는 וְלֹא תֹאמַר의 문맥적 해석이다. לָךְ 여성형 주석은 남성 왕에게 하는 발화와 구별해 보존한다.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 24 · HYB.GEN.014.024
 
 Hebrew display (MT/WLC): בִּלְעָדַ֗י רַ֚ק אֲשֶׁ֣ר אָֽכְל֣וּ הַנְּעָרִ֔ים וְחֵ֨לֶק֙ הָֽאֲנָשִׁ֔ים אֲשֶׁ֥ר הָלְכ֖וּ אִתִּ֑י עָנֵר֙ אֶשְׁכֹּ֣ל וּמַמְרֵ֔א הֵ֖ם יִקְח֥וּ חֶלְקָֽם׃
@@ -912,13 +1004,17 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): בִּלְעָדַי 뒤의 두 항목을 모두 앞선 거절의 예외로 묶으면, וְחֵלֶק הָאֲנָשִׁים 이하를 독립된 화제(제시어)로 끊어 ‘오직 젊은이들이 먹은 것뿐이고, 나와 함께 간 사람들의 몫으로 말하자면 아넬·에스골·마므레 그들이 자기 몫을 취할 것이다’로 읽는 구문 분석이 본문에서 가려진다. 또한 יִקְחוּ는 자음상 미완료형과 같아 단순 미래(‘그들이 자기 몫을 받을 것이다’)로 읽을 여지가 있고, 이름 순서·철자(에스골·아우난·마므레 및 ענרם)의 전승 선후는 Swete 하단 약호의 원사본과 현대 장치 미열람으로 미확정이다. 예외가 개인 몫 거절과 생략적으로 연결된다. 동맹의 몫까지 포기한 것으로 옮기지 않는다. 이름은 앞선 절과 통일 필요.
 
+Previous v0.4.58
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## Notes
 
 Traducción al español en pausa: consulte la versión en inglés.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 14:1–24 (es), research pilot v0.4.58. https://yangs777.github.io/hansam-bible/es/genesis-14/
+Hansam Yang. Original Bible: Genesis 14:1–24 (es), research pilot v0.4.59. https://yangs777.github.io/hansam-bible/es/genesis-14/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
