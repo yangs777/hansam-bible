@@ -5,6 +5,14 @@ import update_log
 import editorial_text
 
 R = pathlib.Path(__file__).resolve().parents[1]
+# 2026-12-12 owner: focus on Korean and English; new Spanish translation is paused.
+# Existing Spanish text is kept. A decision may omit 'es'; adopt fills this marker instead.
+ES_PAUSED = 'Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.'
+def fill_paused_spanish(d):
+    if not str(d['translations'].get('es','')).strip():
+        d['translations']['es'] = ES_PAUSED; d['es_paused'] = True
+    for note in d.get('footnotes',[]):
+        if not str(note.get('es','')).strip(): note['es'] = ES_PAUSED
 def read(path): return json.loads(path.read_text(encoding='utf-8'))
 def save(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -44,6 +52,7 @@ def adopt(decision_file, version):
         raise ValueError('Supply exactly one selection for every current verse')
     for d in selected.values():
         if d['version']!=version: raise ValueError('Per-verse version mismatch')
+        fill_paused_spanish(d)
         if set(d['translations']) != {'ko','en','es'} or any(not x.strip() for x in d['translations'].values()):
             raise ValueError('A current best translation is required in every language')
         if not d.get('reason_ko') or not d.get('basis'): raise ValueError('Decision needs reason and basis')

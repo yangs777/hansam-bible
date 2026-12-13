@@ -1,6 +1,6 @@
 # Génesis 12
 
-Hansam Yang · Original Bible · v0.4.56
+Hansam Yang · Original Bible · v0.4.57
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -50,6 +50,10 @@ Previous v0.4.55
 
 El SEÑOR dijo a Abram: «Deja tu tierra, tu parentela y la casa de tu padre, y ve a la tierra que te mostraré».
 
+Previous v0.4.56
+
+El SEÑOR dijo a Abram: «Deja tu tierra, tu parentela y la casa de tu padre, y ve a la tierra que te mostraré».
+
 ## 2 · HYB.GEN.012.002
 
 Hebrew display (MT/WLC): וְאֶֽעֶשְׂךָ֙ לְג֣וֹי גָּד֔וֹל וַאֲבָ֣רֶכְךָ֔ וַאֲגַדְּלָ֖ה שְׁמֶ֑ךָ וֶהְיֵ֖ה בְּרָכָֽה׃
@@ -85,6 +89,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): Swete 19쪽이 미래 수혜 표현(ἔσῃ εὐλογητός)을 제시하고, 히브리어 통사론에서도 앞선 1인칭 약속에 이어지는 명령형 והיה를 결과('그리하여 너는 복을 받은 이/복이 될 것이다')로 읽는 해석이 유력하다는 점이다.
 
 Previous v0.4.55
+
+«Haré de ti una gran nación, te bendeciré y engrandeceré tu nombre. Sé una bendición».
+
+Previous v0.4.56
 
 «Haré de ti una gran nación, te bendeciré y engrandeceré tu nombre. Sé una bendición».
 
@@ -126,6 +134,10 @@ Previous v0.4.55
 
 «Bendeciré a quienes te bendigan, y a quien te desprecie lo maldeciré. Todas las familias de la tierra serán bendecidas por medio de ti».
 
+Previous v0.4.56
+
+«Bendeciré a quienes te bendigan, y a quien te desprecie lo maldeciré. Todas las familias de la tierra serán bendecidas por medio de ti».
+
 ## 4 · HYB.GEN.012.004
 
 Hebrew display (MT/WLC): וַיֵּ֣לֶךְ אַבְרָ֗ם כַּאֲשֶׁ֨ר דִּבֶּ֤ר אֵלָיו֙ יְהוָ֔ה וַיֵּ֥לֶךְ אִתּ֖וֹ ל֑וֹט וְאַבְרָ֗ם בֶּן־חָמֵ֤שׁ שָׁנִים֙ וְשִׁבְעִ֣ים שָׁנָ֔ה בְּצֵאת֖וֹ מֵחָרָֽן׃
@@ -159,6 +171,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 고정 WLC 전자전사만으로 본절의 모든 고대 사본·역본 증인 일치를 확정할 수 없으며, 현대 히브리어·괴팅겐 비평장치와 독립 사본 원영상 대조가 미완료라는 점이다.
 
 Previous v0.4.55
+
+Abram partió tal como el SEÑOR le había dicho, y Lot fue con él. Abram tenía setenta y cinco años cuando salió de Jarán.
+
+Previous v0.4.56
 
 Abram partió tal como el SEÑOR le había dicho, y Lot fue con él. Abram tenía setenta y cinco años cuando salió de Jarán.
 
@@ -200,6 +216,10 @@ Previous v0.4.55
 
 Abram tomó a su esposa Saray, a su sobrino Lot, todos los bienes que habían reunido y a las personas que habían adquirido en Jarán. Salieron hacia la tierra de Canaán y llegaron allí.
 
+Previous v0.4.56
+
+Abram tomó a su esposa Saray, a su sobrino Lot, todos los bienes que habían reunido y a las personas que habían adquirido en Jarán. Salieron hacia la tierra de Canaán y llegaron allí.
+
 ## 6 · HYB.GEN.012.006
 
 Hebrew display (MT/WLC): וַיַּעֲבֹ֤ר אַבְרָם֙ בָּאָ֔רֶץ עַ֚ד מְק֣וֹם שְׁכֶ֔ם עַ֖ד אֵל֣וֹן מוֹרֶ֑ה וְהַֽכְּנַעֲנִ֖י אָ֥ז בָּאָֽרֶץ׃
@@ -238,6 +258,10 @@ Previous v0.4.55
 
 Abram atravesó aquella tierra hasta el lugar de Siquén, hasta el gran árbol de Moré. En aquel tiempo los cananeos estaban en la tierra.
 
+Previous v0.4.56
+
+Abram atravesó aquella tierra hasta el lugar de Siquén, hasta el gran árbol de Moré. En aquel tiempo los cananeos estaban en la tierra.
+
 ## 7 · HYB.GEN.012.007
 
 Hebrew display (MT/WLC): וַיֵּרָ֤א יְהוָה֙ אֶל־אַבְרָ֔ם וַיֹּ֕אמֶר לְזַ֨רְעֲךָ֔ אֶתֵּ֖ן אֶת־הָאָ֣רֶץ הַזֹּ֑את וַיִּ֤בֶן שָׁם֙ מִזְבֵּ֔חַ לַיהוָ֖ה הַנִּרְאֶ֥ה אֵלָֽיו׃
@@ -271,6 +295,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 고정 히브리어 וַיִּבֶן은 이름 없이 3인칭 남성 단수 주어만 가지므로 '아브람은 / Abram'으로 주어를 명시한 번역은 원문 표면 구조를 넘어선 해석적 보충이라는 반론이 가능하며, זֶרַע 역시 '씨(seed)' 직역을 요구할 수 있다. 또한 고정 WLC는 최초 원문 확정이 아니며 현대 비평장치와 12:7 관련 사본 원영상은 직접 대조하지 못했다.
 
 Previous v0.4.55
+
+El SEÑOR se apareció a Abram y dijo: «Daré esta tierra a tu descendencia». Abram edificó allí un altar al SEÑOR, que se le había aparecido.
+
+Previous v0.4.56
 
 El SEÑOR se apareció a Abram y dijo: «Daré esta tierra a tu descendencia». Abram edificó allí un altar al SEÑOR, que se le había aparecido.
 
@@ -312,6 +340,10 @@ Previous v0.4.55
 
 Desde allí se trasladó a la región montañosa al este de Betel y plantó su tienda, con Betel al oeste y Ay al este. Edificó allí un altar al SEÑOR e invocó el nombre del SEÑOR.
 
+Previous v0.4.56
+
+Desde allí se trasladó a la región montañosa al este de Betel y plantó su tienda, con Betel al oeste y Ay al este. Edificó allí un altar al SEÑOR e invocó el nombre del SEÑOR.
+
 ## 9 · HYB.GEN.012.009
 
 Hebrew display (MT/WLC): וַיִּסַּ֣ע אַבְרָ֔ם הָל֥וֹךְ וְנָס֖וֹעַ הַנֶּֽגְבָּה׃
@@ -347,6 +379,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): הַנֶּגְבָּה를 고유 지명 '네게브'가 아닌 순수 방위 '남쪽'으로 옮겨야 한다는 반론과, 직접 열람한 Swete 1901 1권 19쪽의 ἐν τῇ ἐρήμῳ('광야에서')가 별도의 히브리어 Vorlage 차이를 반영할 가능성이 경합하지만, 현대 비평장치를 열람하지 못해 양쪽을 최종 판별할 수 없다.
 
 Previous v0.4.55
+
+Abram continuó su viaje hacia el Négueb.
+
+Previous v0.4.56
 
 Abram continuó su viaje hacia el Négueb.
 
@@ -386,6 +422,10 @@ Previous v0.4.55
 
 Hubo hambre en aquella tierra. Abram bajó a Egipto para residir allí por un tiempo, porque el hambre era muy grave en la tierra.
 
+Previous v0.4.56
+
+Hubo hambre en aquella tierra. Abram bajó a Egipto para residir allí por un tiempo, porque el hambre era muy grave en la tierra.
+
 ## 11 · HYB.GEN.012.011
 
 Hebrew display (MT/WLC): וַיְהִ֕י כַּאֲשֶׁ֥ר הִקְרִ֖יב לָב֣וֹא מִצְרָ֑יְמָה וַיֹּ֨אמֶר֙ אֶל־שָׂרַ֣י אִשְׁתּ֔וֹ הִנֵּה־נָ֣א יָדַ֔עְתִּי כִּ֛י אִשָּׁ֥ה יְפַת־מַרְאֶ֖ה אָֽתְּ׃
@@ -419,6 +459,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 원문 요소(הִנֵּה־נָא, מַרְאֶה, הִקְרִיב לָבוֹא)의 누락 외에도, יָדַעְתִּי를 현재 상태(‘알고 있소’)가 아니라 새로운 깨달음(‘이제야 알았소’)으로 읽는 문법적 대안이 존재하며, 현대 비평장치와 독립 사본 원영상을 열람하지 못해 본문 전승의 변이 가능성을 확정할 수 없다.
 
 Previous v0.4.55
+
+Cuando estuvo cerca de entrar en Egipto, dijo a su esposa Saray: «Mira, sé que eres una mujer de hermoso aspecto».
+
+Previous v0.4.56
 
 Cuando estuvo cerca de entrar en Egipto, dijo a su esposa Saray: «Mira, sé que eres una mujer de hermoso aspecto».
 
@@ -458,6 +502,10 @@ Previous v0.4.55
 
 «Cuando los egipcios te vean, dirán: “Esta es su esposa”. Entonces me matarán a mí, pero a ti te dejarán con vida».
 
+Previous v0.4.56
+
+«Cuando los egipcios te vean, dirán: “Esta es su esposa”. Entonces me matarán a mí, pero a ti te dejarán con vida».
+
 ## 13 · HYB.GEN.012.013
 
 Hebrew display (MT/WLC): אִמְרִי־נָ֖א אֲחֹ֣תִי אָ֑תְּ לְמַ֨עַן֙ יִֽיטַב־לִ֣י בַעֲבוּרֵ֔ךְ וְחָיְתָ֥ה נַפְשִׁ֖י בִּגְלָלֵֽךְ׃
@@ -494,6 +542,10 @@ Previous v0.4.55
 
 «Di, por favor, que eres mi hermana, para que me traten bien gracias a ti y se conserve mi vida por causa tuya».
 
+Previous v0.4.56
+
+«Di, por favor, que eres mi hermana, para que me traten bien gracias a ti y se conserve mi vida por causa tuya».
+
 ## 14 · HYB.GEN.012.014
 
 Hebrew display (MT/WLC): וַיְהִ֕י כְּב֥וֹא אַבְרָ֖ם מִצְרָ֑יְמָה וַיִּרְא֤וּ הַמִּצְרִים֙ אֶת־הָ֣אִשָּׁ֔ה כִּֽי־יָפָ֥ה הִ֖וא מְאֹֽד׃
@@ -527,6 +579,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 선제 구문의 어순을 그대로 나누어 직역하지 않고 합친 점, 스페인어의 지시사(‘aquella’) 사용, 그리고 현대 비평장치와 독립 사본 원영상을 직접 대조하지 못했다는 점이 가장 강한 반론이다.
 
 Previous v0.4.55
+
+Cuando Abram entró en Egipto, los egipcios vieron que aquella mujer era muy hermosa.
+
+Previous v0.4.56
 
 Cuando Abram entró en Egipto, los egipcios vieron que aquella mujer era muy hermosa.
 
@@ -568,6 +624,10 @@ Previous v0.4.55
 
 Los funcionarios del faraón la vieron y la elogiaron ante él, y la mujer fue llevada a la casa del faraón.
 
+Previous v0.4.56
+
+Los funcionarios del faraón la vieron y la elogiaron ante él, y la mujer fue llevada a la casa del faraón.
+
 ## 16 · HYB.GEN.012.016
 
 Hebrew display (MT/WLC): וּלְאַבְרָ֥ם הֵיטִ֖יב בַּעֲבוּרָ֑הּ וַֽיְהִי־ל֤וֹ צֹאן־וּבָקָר֙ וַחֲמֹרִ֔ים וַעֲבָדִים֙ וּשְׁפָחֹ֔ת וַאֲתֹנֹ֖ת וּגְמַלִּֽים׃
@@ -603,6 +663,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 고정 히브리어는 암나귀(אֲתֹנֹת)를 포함한 일곱 항목 순서를 제시하나, 직접 열람한 Swete 1901 p.20 주본문은 대응 자리에 ἡμίονοι('노새들')를 두고 하단 한정장치에도 변이 약호(παῖδες 관련 상첨가 등)가 있으며, 직접 읽은 CACCHT 사마리아 학술 전사는 מקנה כבד מאד('매우 많은 가축')를 추가하고 종과 나귀의 배열을 달리한다. 또한 고정 WLC와 모델들(Gemini·Claude)의 일치는 최초 원문 확정의 근거가 될 수 없고, 사마리아 전사 역시 Chester Beatty 751의 원영상 판독이 아니며 Elpenor 판의 보고를 그리스어 전체 전승으로 일반화할 수도 없다.
 
 Previous v0.4.55
+
+El faraón trató bien a Abram por causa de ella, y Abram llegó a tener rebaños, ganado vacuno, asnos, esclavos y esclavas, asnas y camellos.
+
+Previous v0.4.56
 
 El faraón trató bien a Abram por causa de ella, y Abram llegó a tener rebaños, ganado vacuno, asnos, esclavos y esclavas, asnas y camellos.
 
@@ -644,6 +708,10 @@ Previous v0.4.55
 
 El SEÑOR hirió al faraón y a su casa con graves plagas por causa de Saray, esposa de Abram.
 
+Previous v0.4.56
+
+El SEÑOR hirió al faraón y a su casa con graves plagas por causa de Saray, esposa de Abram.
+
 ## 18 · HYB.GEN.012.018
 
 Hebrew display (MT/WLC): וַיִּקְרָ֤א פַרְעֹה֙ לְאַבְרָ֔ם וַיֹּ֕אמֶר מַה־זֹּ֖את עָשִׂ֣יתָ לִּ֑י לָ֚מָּה לֹא־הִגַּ֣דְתָּ לִּ֔י כִּ֥י אִשְׁתְּךָ֖ הִֽוא׃
@@ -677,6 +745,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 고정 WLC 전사는 최초 원문 확정이 아니며 모델들 간의 합의 역시 증인 근거가 될 수 없다. 직접 열람한 자료가 Swete 1901(pp.19–20) 인쇄판 스캔과 CACCHT 사마리아 학술 전사(Chester Beatty 751 기반)로 한정되어 있고 현대 히브리어·괴팅겐 비평장치 및 독립 사본 원영상을 전수 대조하지 않았으므로, 확인되지 않은 미세 변이가 존재할 가능성을 완전히 배제할 수는 없다. 또한 한국어 '어찌하여 내게 이런 일을 했느냐'는 히브리어 직역('네가 내게 한 이것이 무엇이냐')보다 의역에 가깝다.
 
 Previous v0.4.55
+
+El faraón llamó a Abram y dijo: «¿Qué es esto que me has hecho? ¿Por qué no me dijiste que era tu esposa?».
+
+Previous v0.4.56
 
 El faraón llamó a Abram y dijo: «¿Qué es esto que me has hecho? ¿Por qué no me dijiste que era tu esposa?».
 
@@ -718,6 +790,10 @@ Previous v0.4.55
 
 «¿Por qué dijiste: “Es mi hermana”, de modo que la tomé por esposa? Ahora, aquí tienes a tu esposa. Tómala y vete».
 
+Previous v0.4.56
+
+«¿Por qué dijiste: “Es mi hermana”, de modo que la tomé por esposa? Ahora, aquí tienes a tu esposa. Tómala y vete».
+
 ## 20 · HYB.GEN.012.020
 
 Hebrew display (MT/WLC): וַיְצַ֥ו עָלָ֛יו פַּרְעֹ֖ה אֲנָשִׁ֑ים וַֽיְשַׁלְּח֥וּ אֹת֛וֹ וְאֶת־אִשְׁתּ֖וֹ וְאֶת־כָּל־אֲשֶׁר־לֽוֹ׃
@@ -756,13 +832,17 @@ Previous v0.4.55
 
 El faraón dio órdenes a unos hombres acerca de Abram, y ellos lo despidieron con su esposa y todo lo que tenía.
 
+Previous v0.4.56
+
+El faraón dio órdenes a unos hombres acerca de Abram, y ellos lo despidieron con su esposa y todo lo que tenía.
+
 ## Notes
 
 La selección es provisional; no establece la redacción más antigua ni una revisión especializada completa.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 12:1–20 (es), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/es/genesis-12/
+Hansam Yang. Original Bible: Genesis 12:1–20 (es), research pilot v0.4.57. https://yangs777.github.io/hansam-bible/es/genesis-12/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

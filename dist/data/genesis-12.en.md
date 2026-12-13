@@ -1,6 +1,6 @@
 # Genesis 12
 
-Hansam Yang · Original Bible · v0.4.56
+Hansam Yang · Original Bible · v0.4.57
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -50,6 +50,10 @@ Previous v0.4.55
 
 The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
 
+Previous v0.4.56
+
+The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
+
 ## 2 · HYB.GEN.012.002
 
 Hebrew display (MT/WLC): וְאֶֽעֶשְׂךָ֙ לְג֣וֹי גָּד֔וֹל וַאֲבָ֣רֶכְךָ֔ וַאֲגַדְּלָ֖ה שְׁמֶ֑ךָ וֶהְיֵ֖ה בְּרָכָֽה׃
@@ -85,6 +89,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): Swete 19쪽이 미래 수혜 표현(ἔσῃ εὐλογητός)을 제시하고, 히브리어 통사론에서도 앞선 1인칭 약속에 이어지는 명령형 והיה를 결과('그리하여 너는 복을 받은 이/복이 될 것이다')로 읽는 해석이 유력하다는 점이다.
 
 Previous v0.4.55
+
+“I will make you a great nation, bless you, and make your name great. Be a blessing.”
+
+Previous v0.4.56
 
 “I will make you a great nation, bless you, and make your name great. Be a blessing.”
 
@@ -126,6 +134,10 @@ Previous v0.4.55
 
 “I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
 
+Previous v0.4.56
+
+“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
+
 ## 4 · HYB.GEN.012.004
 
 Hebrew display (MT/WLC): וַיֵּ֣לֶךְ אַבְרָ֗ם כַּאֲשֶׁ֨ר דִּבֶּ֤ר אֵלָיו֙ יְהוָ֔ה וַיֵּ֥לֶךְ אִתּ֖וֹ ל֑וֹט וְאַבְרָ֗ם בֶּן־חָמֵ֤שׁ שָׁנִים֙ וְשִׁבְעִ֣ים שָׁנָ֔ה בְּצֵאת֖וֹ מֵחָרָֽן׃
@@ -159,6 +171,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 고정 WLC 전자전사만으로 본절의 모든 고대 사본·역본 증인 일치를 확정할 수 없으며, 현대 히브리어·괴팅겐 비평장치와 독립 사본 원영상 대조가 미완료라는 점이다.
 
 Previous v0.4.55
+
+Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
+
+Previous v0.4.56
 
 Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
 
@@ -200,6 +216,10 @@ Previous v0.4.55
 
 Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
 
+Previous v0.4.56
+
+Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
+
 ## 6 · HYB.GEN.012.006
 
 Hebrew display (MT/WLC): וַיַּעֲבֹ֤ר אַבְרָם֙ בָּאָ֔רֶץ עַ֚ד מְק֣וֹם שְׁכֶ֔ם עַ֖ד אֵל֣וֹן מוֹרֶ֑ה וְהַֽכְּנַעֲנִ֖י אָ֥ז בָּאָֽרֶץ׃
@@ -238,6 +258,10 @@ Previous v0.4.55
 
 Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
 
+Previous v0.4.56
+
+Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
+
 ## 7 · HYB.GEN.012.007
 
 Hebrew display (MT/WLC): וַיֵּרָ֤א יְהוָה֙ אֶל־אַבְרָ֔ם וַיֹּ֕אמֶר לְזַ֨רְעֲךָ֔ אֶתֵּ֖ן אֶת־הָאָ֣רֶץ הַזֹּ֑את וַיִּ֤בֶן שָׁם֙ מִזְבֵּ֔חַ לַיהוָ֖ה הַנִּרְאֶ֥ה אֵלָֽיו׃
@@ -271,6 +295,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 고정 히브리어 וַיִּבֶן은 이름 없이 3인칭 남성 단수 주어만 가지므로 '아브람은 / Abram'으로 주어를 명시한 번역은 원문 표면 구조를 넘어선 해석적 보충이라는 반론이 가능하며, זֶרַע 역시 '씨(seed)' 직역을 요구할 수 있다. 또한 고정 WLC는 최초 원문 확정이 아니며 현대 비평장치와 12:7 관련 사본 원영상은 직접 대조하지 못했다.
 
 Previous v0.4.55
+
+The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
+
+Previous v0.4.56
 
 The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
 
@@ -312,6 +340,10 @@ Previous v0.4.55
 
 From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
 
+Previous v0.4.56
+
+From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
+
 ## 9 · HYB.GEN.012.009
 
 Hebrew display (MT/WLC): וַיִּסַּ֣ע אַבְרָ֔ם הָל֥וֹךְ וְנָס֖וֹעַ הַנֶּֽגְבָּה׃
@@ -347,6 +379,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): הַנֶּגְבָּה를 고유 지명 '네게브'가 아닌 순수 방위 '남쪽'으로 옮겨야 한다는 반론과, 직접 열람한 Swete 1901 1권 19쪽의 ἐν τῇ ἐρήμῳ('광야에서')가 별도의 히브리어 Vorlage 차이를 반영할 가능성이 경합하지만, 현대 비평장치를 열람하지 못해 양쪽을 최종 판별할 수 없다.
 
 Previous v0.4.55
+
+Abram continued his journey toward the Negeb.
+
+Previous v0.4.56
 
 Abram continued his journey toward the Negeb.
 
@@ -386,6 +422,10 @@ Previous v0.4.55
 
 There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
 
+Previous v0.4.56
+
+There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
+
 ## 11 · HYB.GEN.012.011
 
 Hebrew display (MT/WLC): וַיְהִ֕י כַּאֲשֶׁ֥ר הִקְרִ֖יב לָב֣וֹא מִצְרָ֑יְמָה וַיֹּ֨אמֶר֙ אֶל־שָׂרַ֣י אִשְׁתּ֔וֹ הִנֵּה־נָ֣א יָדַ֔עְתִּי כִּ֛י אִשָּׁ֥ה יְפַת־מַרְאֶ֖ה אָֽתְּ׃
@@ -419,6 +459,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 원문 요소(הִנֵּה־נָא, מַרְאֶה, הִקְרִיב לָבוֹא)의 누락 외에도, יָדַעְתִּי를 현재 상태(‘알고 있소’)가 아니라 새로운 깨달음(‘이제야 알았소’)으로 읽는 문법적 대안이 존재하며, 현대 비평장치와 독립 사본 원영상을 열람하지 못해 본문 전승의 변이 가능성을 확정할 수 없다.
 
 Previous v0.4.55
+
+When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
+
+Previous v0.4.56
 
 When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
 
@@ -458,6 +502,10 @@ Previous v0.4.55
 
 “When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
 
+Previous v0.4.56
+
+“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
+
 ## 13 · HYB.GEN.012.013
 
 Hebrew display (MT/WLC): אִמְרִי־נָ֖א אֲחֹ֣תִי אָ֑תְּ לְמַ֨עַן֙ יִֽיטַב־לִ֣י בַעֲבוּרֵ֔ךְ וְחָיְתָ֥ה נַפְשִׁ֖י בִּגְלָלֵֽךְ׃
@@ -494,6 +542,10 @@ Previous v0.4.55
 
 “Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
 
+Previous v0.4.56
+
+“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
+
 ## 14 · HYB.GEN.012.014
 
 Hebrew display (MT/WLC): וַיְהִ֕י כְּב֥וֹא אַבְרָ֖ם מִצְרָ֑יְמָה וַיִּרְא֤וּ הַמִּצְרִים֙ אֶת־הָ֣אִשָּׁ֔ה כִּֽי־יָפָ֥ה הִ֖וא מְאֹֽד׃
@@ -527,6 +579,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 선제 구문의 어순을 그대로 나누어 직역하지 않고 합친 점, 스페인어의 지시사(‘aquella’) 사용, 그리고 현대 비평장치와 독립 사본 원영상을 직접 대조하지 못했다는 점이 가장 강한 반론이다.
 
 Previous v0.4.55
+
+When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
+
+Previous v0.4.56
 
 When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
 
@@ -568,6 +624,10 @@ Previous v0.4.55
 
 Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
 
+Previous v0.4.56
+
+Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
+
 ## 16 · HYB.GEN.012.016
 
 Hebrew display (MT/WLC): וּלְאַבְרָ֥ם הֵיטִ֖יב בַּעֲבוּרָ֑הּ וַֽיְהִי־ל֤וֹ צֹאן־וּבָקָר֙ וַחֲמֹרִ֔ים וַעֲבָדִים֙ וּשְׁפָחֹ֔ת וַאֲתֹנֹ֖ת וּגְמַלִּֽים׃
@@ -603,6 +663,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 고정 히브리어는 암나귀(אֲתֹנֹת)를 포함한 일곱 항목 순서를 제시하나, 직접 열람한 Swete 1901 p.20 주본문은 대응 자리에 ἡμίονοι('노새들')를 두고 하단 한정장치에도 변이 약호(παῖδες 관련 상첨가 등)가 있으며, 직접 읽은 CACCHT 사마리아 학술 전사는 מקנה כבד מאד('매우 많은 가축')를 추가하고 종과 나귀의 배열을 달리한다. 또한 고정 WLC와 모델들(Gemini·Claude)의 일치는 최초 원문 확정의 근거가 될 수 없고, 사마리아 전사 역시 Chester Beatty 751의 원영상 판독이 아니며 Elpenor 판의 보고를 그리스어 전체 전승으로 일반화할 수도 없다.
 
 Previous v0.4.55
+
+Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
+
+Previous v0.4.56
 
 Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
 
@@ -644,6 +708,10 @@ Previous v0.4.55
 
 The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
 
+Previous v0.4.56
+
+The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
+
 ## 18 · HYB.GEN.012.018
 
 Hebrew display (MT/WLC): וַיִּקְרָ֤א פַרְעֹה֙ לְאַבְרָ֔ם וַיֹּ֕אמֶר מַה־זֹּ֖את עָשִׂ֣יתָ לִּ֑י לָ֚מָּה לֹא־הִגַּ֣דְתָּ לִּ֔י כִּ֥י אִשְׁתְּךָ֖ הִֽוא׃
@@ -677,6 +745,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 고정 WLC 전사는 최초 원문 확정이 아니며 모델들 간의 합의 역시 증인 근거가 될 수 없다. 직접 열람한 자료가 Swete 1901(pp.19–20) 인쇄판 스캔과 CACCHT 사마리아 학술 전사(Chester Beatty 751 기반)로 한정되어 있고 현대 히브리어·괴팅겐 비평장치 및 독립 사본 원영상을 전수 대조하지 않았으므로, 확인되지 않은 미세 변이가 존재할 가능성을 완전히 배제할 수는 없다. 또한 한국어 '어찌하여 내게 이런 일을 했느냐'는 히브리어 직역('네가 내게 한 이것이 무엇이냐')보다 의역에 가깝다.
 
 Previous v0.4.55
+
+Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
+
+Previous v0.4.56
 
 Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
 
@@ -718,6 +790,10 @@ Previous v0.4.55
 
 “Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
 
+Previous v0.4.56
+
+“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
+
 ## 20 · HYB.GEN.012.020
 
 Hebrew display (MT/WLC): וַיְצַ֥ו עָלָ֛יו פַּרְעֹ֖ה אֲנָשִׁ֑ים וַֽיְשַׁלְּח֥וּ אֹת֛וֹ וְאֶת־אִשְׁתּ֖וֹ וְאֶת־כָּל־אֲשֶׁר־לֽוֹ׃
@@ -756,13 +832,17 @@ Previous v0.4.55
 
 Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
 
+Previous v0.4.56
+
+Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 12:1–20 (en), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/en/genesis-12/
+Hansam Yang. Original Bible: Genesis 12:1–20 (en), research pilot v0.4.57. https://yangs777.github.io/hansam-bible/en/genesis-12/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
