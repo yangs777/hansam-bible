@@ -1,12 +1,12 @@
 # Genesis 14
 
-Hansam Yang · Original Bible · v0.4.57
+Hansam Yang · Original Bible · v0.4.58
 
 AI-assisted translation draft · specialist and native-language review pending
 
 This is a research draft. It does not claim discovery of an autograph or a complete reconstruction of the earliest text.
 
-Read the war of four kings against five, Lot’s rescue and Melchizedek’s blessing in verses 1–21. Alternative readings and selection reasons appear in verse footnotes.
+Read all of Genesis 14:1–24: war, Lot’s rescue, Melchizedek’s blessing and Abram’s refusal. Alternative readings and selection reasons appear in verse footnotes.
 
 Basis: WLC4.20/OSHB 고정 전자전사를 잠정 저본으로 사용. GPT·Gemini 한국어·영어 독립 초기안과 실제 최종 교차·난구 검토, 기존 Claude, church PC worker 대조. Swete1901 I21–23쪽 스캔·한정장치와 CACCHT SP7.5.0 학술 전사를 직접 읽고 다른 읽기·선택 사유를 절 각주에 보존. 현대 장치·독립 사본 원영상 전면 대조·인간 전문가 검수 미완료. 최초 원문 확정 아님.
 
@@ -46,6 +46,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 고임은 고유명사로 잠정 음역. 민족들의 왕이라는 해석도 가능. 네 왕을 다음 절 주어로 연결한다.
 
+Previous v0.4.57
+
+In the days of Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of Goiim,
+
 ## 2 · HYB.GEN.014.002
 
 Hebrew display (MT/WLC): עָשׂ֣וּ מִלְחָמָ֗ה אֶת־בֶּ֨רַע֙ מֶ֣לֶךְ סְדֹ֔ם וְאֶת־בִּרְשַׁ֖ע מֶ֣לֶךְ עֲמֹרָ֑ה שִׁנְאָ֣ב ׀ מֶ֣לֶךְ אַדְמָ֗ה וְשֶׁמְאֵ֨בֶר֙ מֶ֣לֶךְ צביים וּמֶ֥לֶךְ בֶּ֖לַע הִיא־צֹֽעַר׃
@@ -79,6 +83,10 @@ They made war against Bera king of Sodom, Birsha king of Gomorrah, Shinab king o
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini 독립 초기안과 기존 Claude 교회 검토를 실제 대조한 GPT 편집 의견: 이름 없는 벨라 왕을 포함한 다섯 왕. 스보임 케티브·케레를 표시문 밖에서 구별할 필요. 스보임의 고정 전사는 케티브 צביים와 케레 צְבוֹיִים를 구별한다. 표시문은 케티브를 보존하고 번역은 같은 지명을 가리키는 케레를 따른다. 전사자 주석은 L의 자음을 BHS와 다르게 읽었다고만 하며 어느 자음인지는 밝히지 않는다. Swete21쪽의 왕 이름들과 사마리아 학술 전사의 שמ אבד 등은 철자가 다르다. 음역 차이인지 다른 이름 전승인지 결정할 장치를 못 보아 고정 히브리어의 이름을 유지한다. 실제 Gemini 최종의견을 읽고 원문·숫자·명령·각주의 다른 읽기와 공백을 다시 확인했다. 제시된 최소 수정을 수용한다.
 
 Counterargument (Korean): 이름 없는 벨라 왕을 포함한 다섯 왕. 스보임 케티브·케레를 표시문 밖에서 구별할 필요.
+
+Previous v0.4.57
+
+they made war against Bera king of Sodom, Birsha king of Gomorrah, Shinab king of Admah, Shemeber king of Zeboiim, and the king of Bela, that is, Zoar.
 
 ## 3 · HYB.GEN.014.003
 
@@ -114,6 +122,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 이들은 가까운 다섯 왕으로 이해. 골짜기와 소금바다의 서술상 대응이며 지질 연대 추정은 덧붙이지 않는다.
 
+Previous v0.4.57
+
+All these joined forces in the Valley of Siddim, that is, the Salt Sea.
+
 ## 4 · HYB.GEN.014.004
 
 Hebrew display (MT/WLC): שְׁתֵּ֤ים עֶשְׂרֵה֙ שָׁנָ֔ה עָבְד֖וּ אֶת־כְּדָרְלָעֹ֑מֶר וּשְׁלֹשׁ־עֶשְׂרֵ֥ה שָׁנָ֖ה מָרָֽדוּ׃
@@ -147,6 +159,10 @@ For twelve years they had served Chedorlaomer, but in the thirteenth year they r
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini 독립 초기안과 기존 Claude 교회 검토를 실제 대조한 GPT 편집 의견: 십이 년의 복속과 십삼 년째를 문맥상 구별. 히브리어 십삼 년을 기간으로 읽을 여지도 있다. 히브리어의 십삼 년은 십삼 년 동안으로도 읽을 여지가 있다. Swete21쪽은 십삼 년째, 사마리아 학술 전사는 전치사 ב를 명시한다. 뒤의 십사 년째와 이어지는 연대 때문에 십삼 년째를 선호한다. 전승 방향은 미확정이다. 실제 Gemini 최종의견을 읽고 원문·숫자·명령·각주의 다른 읽기와 공백을 다시 확인했다. 본문과 각주를 유지한다.
 
 Counterargument (Korean): 십이 년의 복속과 십삼 년째를 문맥상 구별. 히브리어 십삼 년을 기간으로 읽을 여지도 있다.
+
+Previous v0.4.57
+
+For twelve years they had served Chedorlaomer, but in the thirteenth year they rebelled.
 
 ## 5 · HYB.GEN.014.005
 
@@ -182,6 +198,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 수심을 대명사나 거인으로 치환하지 않고 민족명으로 유지. 지명과 민족명 불확실.
 
+Previous v0.4.57
+
+In the fourteenth year Chedorlaomer and the kings with him came and defeated the Rephaim at Ashteroth-karnaim, the Zuzim at Ham, and the Emim at Shaveh-kiriathaim,
+
 ## 6 · HYB.GEN.014.006
 
 Hebrew display (MT/WLC): וְאֶת־הַחֹרִ֖י בְּהַרְרָ֣ם שֵׂעִ֑יר עַ֚ד אֵ֣יל פָּארָ֔ן אֲשֶׁ֖ר עַל־הַמִּדְבָּֽר׃
@@ -215,6 +235,10 @@ and the Horites in their hill country of Seir, as far as El-paran, which is besi
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini 독립 초기안과 기존 Claude 교회 검토를 실제 대조한 GPT 편집 의견: 6절은 5절 동사의 목적어 계속. 엘바란을 수목명으로 번역하는 대안 가능. 엘바란은 바란의 테레빈스나무로도 해석할 수 있고 Swete22쪽이 그렇게 옮긴다. 사마리아 전사도 איל פראן을 보존한다. 지명 목록 문맥을 따라 음역을 택하지만 수목에서 유래한 지명 가능성은 남는다. 히브리어의 그들의 산지라는 소유 표현도 보존한다. 실제 Gemini 최종의견을 읽고 원문·숫자·명령·각주의 다른 읽기와 공백을 다시 확인했다. 제시된 최소 수정을 수용한다.
 
 Counterargument (Korean): 6절은 5절 동사의 목적어 계속. 엘바란을 수목명으로 번역하는 대안 가능.
+
+Previous v0.4.57
+
+and the Horites in their hill country of Seir, as far as El-paran, which is beside the wilderness.
 
 ## 7 · HYB.GEN.014.007
 
@@ -250,6 +274,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 들판을 친다는 환유. 후대 민족명 사용의 역사성은 번역에서 해결하지 않는다.
 
+Previous v0.4.57
+
+Then they turned back and came to En-mishpat, that is, Kadesh, and defeated all the territory of the Amalekites, as well as the Amorites living at Hazazon-tamar.
+
 ## 8 · HYB.GEN.014.008
 
 Hebrew display (MT/WLC): וַיֵּצֵ֨א מֶֽלֶךְ־סְדֹ֜ם וּמֶ֣לֶךְ עֲמֹרָ֗ה וּמֶ֤לֶךְ אַדְמָה֙ וּמֶ֣לֶךְ צביים וּמֶ֥לֶךְ בֶּ֖לַע הִוא־צֹ֑עַר וַיַּֽעַרְכ֤וּ אִתָּם֙ מִלְחָמָ֔ה בְּעֵ֖מֶק הַשִּׂדִּֽים׃
@@ -283,6 +311,10 @@ The kings of Sodom, Gomorrah, Admah, Zeboiim, and Bela, that is, Zoar, came out 
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini 독립 초기안과 기존 Claude 교회 검토를 실제 대조한 GPT 편집 의견: 9절에서 상대 네 왕 명시. 주어 다섯과 상대 넷을 뒤집지 않는다. 스보임의 케티브는 צביים, 케레는 צְבוֹיִם이다. 표시문에는 케티브를 두고 같은 지명의 케레 음가를 따른다. Swete22쪽의 짠 골짜기 대신 고정 히브리어와 사마리아 전사의 싯딤 지명을 유지한다. 다른 이름 철자의 전승 방향은 미확정이다. 실제 Gemini 최종의견을 읽고 원문·숫자·명령·각주의 다른 읽기와 공백을 다시 확인했다. 본문과 각주를 유지한다.
 
 Counterargument (Korean): 9절에서 상대 네 왕 명시. 주어 다섯과 상대 넷을 뒤집지 않는다.
+
+Previous v0.4.57
+
+The kings of Sodom, Gomorrah, Admah, Zeboiim, and Bela, that is, Zoar, came out and drew up their battle lines against them in the Valley of Siddim,
 
 ## 9 · HYB.GEN.014.009
 
@@ -318,6 +350,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 8절 목적어의 계속임을 한국어에서는 문장으로 풀었다.
 
+Previous v0.4.57
+
+against Chedorlaomer king of Elam, Tidal king of Goiim, Amraphel king of Shinar, and Arioch king of Ellasar: four kings against five.
+
 ## 10 · HYB.GEN.014.010
 
 Hebrew display (MT/WLC): וְעֵ֣מֶק הַשִׂדִּ֗ים בֶּֽאֱרֹ֤ת בֶּאֱרֹת֙ חֵמָ֔ר וַיָּנֻ֛סוּ מֶֽלֶךְ־סְדֹ֥ם וַעֲמֹרָ֖ה וַיִּפְּלוּ־שָׁ֑מָּה וְהַנִּשְׁאָרִ֖ים הֶ֥רָה נָּֽסוּ׃
@@ -351,6 +387,10 @@ The Valley of Siddim was full of bitumen pits. The kings of Sodom and Gomorrah f
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini 독립 초기안과 기존 Claude 교회 검토를 실제 대조한 GPT 편집 의견: 반복 구덩이의 다수를 표현. 빠짐을 사망으로 단정하지 않아 17절 소돔 왕과 억지 조화하지 않는다. 빠지다는 쓰러지다·패배하다로도 읽힐 수 있다. 고정 히브리어와 Swete22쪽은 거기에 떨어졌다고 할 뿐 죽었다고 하지 않는다. 구덩이 문맥 때문에 빠졌다로 옮기되 17절 왕의 재등장을 설명하려 탈출·후계자 이야기를 보충하지 않는다. 사마리아 전사는 소돔 왕과 고모라 왕을 각각 명시한다. 실제 Gemini 최종의견을 읽고 원문·숫자·명령·각주의 다른 읽기와 공백을 다시 확인했다. 본문과 각주를 유지한다.
 
 Counterargument (Korean): 반복 구덩이의 다수를 표현. 빠짐을 사망으로 단정하지 않아 17절 소돔 왕과 억지 조화하지 않는다.
+
+Previous v0.4.57
+
+The Valley of Siddim was full of bitumen pits. The kings of Sodom and Gomorrah fled and fell into them, while the rest fled to the hill country.
 
 ## 11 · HYB.GEN.014.011
 
@@ -386,6 +426,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 승리한 네 왕이 약탈 주체. 재산과 식량을 보존.
 
+Previous v0.4.57
+
+They took all the possessions of Sodom and Gomorrah and all their food, and went away.
+
 ## 12 · HYB.GEN.014.012
 
 Hebrew display (MT/WLC): וַיִּקְח֨וּ אֶת־ל֧וֹט וְאֶת־רְכֻשׁ֛וֹ בֶּן־אֲחִ֥י אַבְרָ֖ם וַיֵּלֵ֑כוּ וְה֥וּא יֹשֵׁ֖ב בִּסְדֹֽם׃
@@ -419,6 +463,10 @@ They also took Lot, Abram’s nephew, and his possessions, and went away; he was
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini 독립 초기안과 기존 Claude 교회 검토를 실제 대조한 GPT 편집 의견: 형제의 아들을 조카로 옮기며 친족관계 보존. 사마리아 학술 전사는 롯의 모든 재산이라고 모든을 더하고 떠나다 동사를 단수로 쓴다. Swete22쪽은 소유물을 짐으로 옮긴다. 고정 본문의 재산과 복수 동사를 유지하며 롯의 소돔 거주를 배경으로 보존한다. 추가·단축의 전승 방향은 결정하지 못했다. 실제 Gemini 최종의견을 읽고 원문·숫자·명령·각주의 다른 읽기와 공백을 다시 확인했다. 본문과 각주를 유지한다.
 
 Counterargument (Korean): 형제의 아들을 조카로 옮기며 친족관계 보존.
+
+Previous v0.4.57
+
+They also took Lot, Abram’s nephew, and his possessions, and went away; he was living in Sodom.
 
 ## 13 · HYB.GEN.014.013
 
@@ -454,6 +502,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 도망자를 특정 인물로 꾸미지 않는다. אלני 수종 불확실·복수. 세 형제가 동맹 주체.
 
+Previous v0.4.57
+
+A survivor came and told Abram the Hebrew. He was living by the great trees of Mamre the Amorite, brother of Eshcol and Aner; these men were allies of Abram.
+
 ## 14 · HYB.GEN.014.014
 
 Hebrew display (MT/WLC): וַיִּשְׁמַ֣ע אַבְרָ֔ם כִּ֥י נִשְׁבָּ֖ה אָחִ֑יו וַיָּ֨רֶק אֶת־חֲנִיכָ֜יו יְלִידֵ֣י בֵית֗וֹ שְׁמֹנָ֤ה עָשָׂר֙ וּשְׁלֹ֣שׁ מֵא֔וֹת וַיִּרְדֹּ֖ף עַד־דָּֽן׃
@@ -487,6 +539,10 @@ When Abram heard that his kinsman had been taken captive, he mustered his traine
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini 독립 초기안과 기존 Claude 교회 검토를 실제 대조한 GPT 편집 의견: 형제는 롯의 친족 호칭. וירק 소집/무장/끌어냄 및 חניך 훈련의 어휘 불확실. 318 숫자. 소집했다는 히브리어 וירק의 군사 동원 문맥에 따른 잠정 풀이이며 무장시켰다·이끌어 냈다도 가능하다. 사마리아 학술 전사는 וידק, Swete22쪽은 세었다라고 하며 그리스어에는 훈련받은이라는 대응어가 명시되지 않는다. 실제 이 차이는 기록하지만 다른 동사를 원래 저본으로 단정할 장치가 없어 고정 히브리어와 훈련받은 자·집에서 태어남·318명을 유지한다. 실제 Gemini 최종의견을 읽고 원문·숫자·명령·각주의 다른 읽기와 공백을 다시 확인했다. 본문과 각주를 유지한다.
 
 Counterargument (Korean): 형제는 롯의 친족 호칭. וירק 소집/무장/끌어냄 및 חניך 훈련의 어휘 불확실. 318 숫자.
+
+Previous v0.4.57
+
+When Abram heard that his kinsman had been taken captive, he mustered his trained men, born in his household, three hundred and eighteen of them, and pursued as far as Dan.
 
 ## 15 · HYB.GEN.014.015
 
@@ -522,6 +578,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 왼쪽을 동쪽을 향한 방위 기준의 북쪽으로 풀이. 분할의 목적을 과도한 전술로 재구성하지 않는다.
 
+Previous v0.4.57
+
+At night he and his servants divided their forces against them, defeated them, and pursued them as far as Hobah, north of Damascus.
+
 ## 16 · HYB.GEN.014.016
 
 Hebrew display (MT/WLC): וַיָּ֕שֶׁב אֵ֖ת כָּל־הָרְכֻ֑שׁ וְגַם֩ אֶת־ל֨וֹט אָחִ֤יו וּרְכֻשׁוֹ֙ הֵשִׁ֔יב וְגַ֥ם אֶת־הַנָּשִׁ֖ים וְאֶת־הָעָֽם׃
@@ -555,6 +615,10 @@ He brought back all the possessions, and also brought back his kinsman Lot and h
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini 독립 초기안과 기존 Claude 교회 검토를 실제 대조한 GPT 편집 의견: 회복 동사와 반복도 포함. נשים와 עם을 원문의 병렬로 보존. Swete22쪽은 처음의 재산을 말들로, 롯의 재산을 짐으로 옮긴다. 고정 히브리어와 사마리아 전사는 모두 רכוש를 쓰므로 같은 재산 어휘를 유지한다. 그리스어가 좁혀 옮긴 것인지 다른 저본인지 결정할 장치는 미열람이다. 실제 Gemini 최종의견을 읽고 원문·숫자·명령·각주의 다른 읽기와 공백을 다시 확인했다. 본문과 각주를 유지한다.
 
 Counterargument (Korean): 회복 동사와 반복도 포함. נשים와 עם을 원문의 병렬로 보존.
+
+Previous v0.4.57
+
+He brought back all the possessions, and also brought back his kinsman Lot and his possessions, as well as the women and the people.
 
 ## 17 · HYB.GEN.014.017
 
@@ -590,6 +654,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 치다를 죽이다로 좁히지 않는다. 왕의 골짜기 지리 동정 미확정.
 
+Previous v0.4.57
+
+After Abram returned from defeating Chedorlaomer and the kings with him, the king of Sodom came out to meet him in the Valley of Shaveh, that is, the King’s Valley.
+
 ## 18 · HYB.GEN.014.018
 
 Hebrew display (MT/WLC): וּמַלְכִּי־צֶ֨דֶק֙ מֶ֣לֶךְ שָׁלֵ֔ם הוֹצִ֖יא לֶ֣חֶם וָיָ֑יִן וְה֥וּא כֹהֵ֖ן לְאֵ֥ל עֶלְיֽוֹן׃
@@ -623,6 +691,10 @@ Melchizedek king of Salem brought out bread and wine. He was a priest of God Mos
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini 독립 초기안과 기존 Claude 교회 검토를 실제 대조한 GPT 편집 의견: 엘 엘리온 호칭 번역. 살렘을 예루살렘으로 확정하지 않고 의식·성찬 해석을 본문에 넣지 않는다. 지극히 높으신 하나님은 אל עליון을 칭호로 옮긴 것이다. 엘 엘리온이라는 음역도 가능하다. Swete22쪽과 사마리아 학술 전사도 대응 칭호를 보존하므로 뜻을 번역했다. 살렘의 지리 동정과 빵·포도주의 후대 의식적 해석은 본문에 넣지 않는다. 실제 Gemini 최종의견을 읽고 원문·숫자·명령·각주의 다른 읽기와 공백을 다시 확인했다. 본문과 각주를 유지한다.
 
 Counterargument (Korean): 엘 엘리온 호칭 번역. 살렘을 예루살렘으로 확정하지 않고 의식·성찬 해석을 본문에 넣지 않는다.
+
+Previous v0.4.57
+
+Melchizedek king of Salem brought out bread and wine. He was a priest of God Most High.
 
 ## 19 · HYB.GEN.014.019
 
@@ -658,6 +730,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): קנה의 만들다/소유하다 경쟁. 본문 maker를 잠정 선호하되 소유자를 각주에 남겨야 한다.
 
+Previous v0.4.57
+
+He blessed Abram and said, “Blessed be Abram by God Most High, maker of heaven and earth!
+
 ## 20 · HYB.GEN.014.020
 
 Hebrew display (MT/WLC): וּבָרוּךְ֙ אֵ֣ל עֶלְי֔וֹן אֲשֶׁר־מִגֵּ֥ן צָרֶ֖יךָ בְּיָדֶ֑ךָ וַיִּתֶּן־ל֥וֹ מַעֲשֵׂ֖ר מִכֹּֽל׃
@@ -691,6 +767,10 @@ And blessed be God Most High, who delivered your foes into your hand!” Abram g
 Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini 독립 초기안과 기존 Claude 교회 검토를 실제 대조한 GPT 편집 의견: 찬송의 하나님과 사람 축복 구별. 마지막 주어 원문 생략, 문맥상 아브람·받는 이 멜기세덱 선택은 각주에 공개. 전리품이라고 한정하지 않는다. 고정 히브리어·사마리아 학술 전사와 Swete23쪽은 십분의 일을 준 이의 이름을 명시하지 않는다. 기존 교회 워커가 실제 읽은 Elpenor 14장3쪽은 아브람을 명시하며 이번에도 확인했다. 두 그리스어 표시문을 같은 읽기로 뭉뚱그리지 않는다. 전리품을 되찾은 아브람과 제사장의 축복이라는 흐름 때문에 아브람이 멜기세덱에게 준 것으로 본문에 밝혔다. 직전 주어인 멜기세덱이 주었다는 해석도 문법상 가능하나 문맥상 덜 유력하다. 이름 보충은 해석이며 최초 읽기 확정이 아니다. 현대 장치·창세기 외전 원영상은 미열람이다. 실제 Gemini 최종의견을 읽고 원문·숫자·명령·각주의 다른 읽기와 공백을 다시 확인했다. 제시된 최소 수정을 수용한다.
 
 Counterargument (Korean): 찬송의 하나님과 사람 축복 구별. 마지막 주어 원문 생략, 문맥상 아브람·받는 이 멜기세덱 선택은 각주에 공개. 전리품이라고 한정하지 않는다.
+
+Previous v0.4.57
+
+And blessed be God Most High, who delivered your foes into your hand!” Abram gave Melchizedek a tenth of everything.
 
 ## 21 · HYB.GEN.014.021
 
@@ -726,13 +806,119 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): נפש 집합적 사람들, 영혼으로 이분법화하지 않는다.
 
+Previous v0.4.57
+
+The king of Sodom said to Abram, “Give me the people, and take the possessions for yourself.”
+
+## 22 · HYB.GEN.014.022
+
+Hebrew display (MT/WLC): וַיֹּ֥אמֶר אַבְרָ֖ם אֶל־מֶ֣לֶךְ סְדֹ֑ם הֲרִימֹ֨תִי יָדִ֤י אֶל־יְהוָה֙ אֵ֣ל עֶלְי֔וֹן קֹנֵ֖ה שָׁמַ֥יִם וָאָֽרֶץ׃
+
+Abram said to the king of Sodom, “I have raised my hand to the LORD, God Most High, maker of heaven and earth:
+
+Footnote 22: Hebrew has “I have raised my hand,” understood as an oath. Swete1901 I p.23 has a future stretching out (ἐκτενῶ) and, without Lord (Κύριον), only the title “God Most High,” whereas Elpenor includes Lord (Κύριον). The inspected Samaritan scholarly transcription instead has “the God” (ה אלהים). We provisionally retain the LORD from the same Masoretic tradition (pinned Hebrew, also seen in Leningrad8r). קנה can mean possessor; maker is provisionally preferred for consistency with v.19 and the Greek creation verb. Greek does not establish a different Hebrew original. Modern apparatuses, the Genesis Apocryphon images and the Samaritan manuscript image remain uninspected; the direction of textual change is unresolved.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.14.22
+
+### Current best selected translation
+
+הֲרִימֹתִי 완료형과 손을 든 맹세 관용구. 신명과 엘 엘리온은 동격으로 이해. 19절과 일관되게 קנה를 지으신으로 잠정 선택.
+
+#### Claude, church PC worker
+
+Abram said to the king of Sodom, "I raise my hand to YHWH, God Most High, Creator of heaven and earth,
+
+Final opinion (Korean original): 수행적 완료(말하는 순간 맹세)는 세 언어 모두 현재형이 자연스럽다. 직역은 각주 후보로 둔다. 마소라 본문의 יהוה를 유지한다.
+
+#### gemini-4-hydrogen-high
+
+And Abram said to the king of Sodom, "I have raised my hand to the LORD, God Most High, Creator of heaven and earth."
+
+Final opinion (Korean original): 선택안의 ko·en 본문은 유지하고 각주만 소폭 보완한다. 첫째, הֲרִימֹתִי(완료 1인칭 공단)에 대해 기존 Claude는 ko·en 모두 수행적 현재로 옮겼고 Gemini는 ko를 고어투 완료형(‘맹세하였노라’)으로 옮겼으나, 선택안처럼 ko는 현대 문체·하오체에 맞춰 수행적 기능(‘손을 들어 맹세하오’)으로 풀고 en은 원문 시제 형태(‘I have raised my hand’)를 보존하는 절충이 설득력 있다. 둘째, קֹנֵה는 Gemini가 지적한 대로 ‘소유주’ 의미도 유력하나 19절과의 문체 일관성과 패킷에 기록된 Swete 1901 I 23쪽의 창조 동사(ἔκτισε)를 참고해 ‘지으신 / maker’를 잠정 유지하되 ‘소유하신 / possessor’ 대안을 각주에 남긴다. 셋째, 신명 יְהוָה는 편집자가 패킷에서 직접 확인한 바 Swete 1901 I 23쪽(πρὸς τὸν θεὸν τὸν ὕψιστον)에는 Κύριον이 없고, Elpenor(πρὸς Κύριον τὸν Θεὸν τὸν ὕψιστον)에는 있으며, 사마리아 학술 전사는 ‘ה אלהים’을 보존한다. Gemini 초기안은 기억으로만 이문을 거론해 근거가 약했고 기존 Claude도 Swete의 Κύριον 부재를 대조하지 못했다. 선택안처럼 보류 없이 고정 WLC·레닌그라드 8r의 ‘여호와 / the LORD’를 잠정 채택하되, 각주에서 Swete가 ‘하나님’만 두는 것이 아니라 Κύριον 없이 ‘지극히 높으신 하나님’ 호칭을 둔다는 점과, 레닌그라드 8r이 WLC와 같은 마소라 전통(독립 증인 아님)임을 명확히 수정한다. 장치·원영상 미열람 공백은 그대로 유지한다.
+
+#### gpt-6.1-sol
+
+Abram said to the king of Sodom, “I have raised my hand to the LORD, God Most High, maker of heaven and earth:
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini의 완료형·수행적 맹세와 창조/소유 반론을 검토했다. 19절 문체와 일치하는 지으신·maker를 유지하되 소유하신도 유력함을 각주에 남긴다. Gemini가 기억으로만 거론한 신명 차이를 직접 읽은 Swete·Elpenor·사마리아 전사로 구체화했다. Swete의 신명 부재와 Elpenor의 주님을 구별한다. 한국어 현재형 맹세는 수행적 기능이고 영어 완료형은 원문 형태 보존이며 선행 맹세의 정확한 시점을 확정하지 않는다. 실제 Gemini 최종의견의 반론과 제안을 읽고 히브리어·직접 열람한 근거·두 언어·각주를 다시 대조했다. 제시한 수정을 수용한다.
+
+Counterargument (Korean): 히브리어 완료형 הֲרִימֹתִי를 ko에서 수행적 현재(‘맹세하오’)로 옮기고 en에서는 완료형(‘I have raised’)으로 두어 두 언어의 시제 인상이 갈리며, ‘손을 들었다’가 가리키는 맹세가 발화 순간의 맹세인지 앞선 맹세의 인용인지 단정할 수 없다. 또한 קֹנֵה의 기본 어휘 영역은 ‘얻다·소유하다’이므로 ‘소유하신(possessor)’이 더 1차적이고, 신명 자리 역시 Swete(Κύριον 부재)와 사마리아 학술 전사(ה אלהים)가 달라 יְהוָה를 최초 원문으로 확정할 수 없다. 손을 들었다만 직역하면 맹세 기능이 흐려진다. 맹세 명시는 해석적 명확화이며 소유하신도 유력하다. 신명 부재 이문 주장은 실제 증인 확인이 필요.
+
+## 23 · HYB.GEN.014.023
+
+Hebrew display (MT/WLC): אִם־מִחוּט֙ וְעַ֣ד שְׂרֽוֹךְ־נַ֔עַל וְאִם־אֶקַּ֖ח מִכָּל־אֲשֶׁר־לָ֑ךְ וְלֹ֣א תֹאמַ֔ר אֲנִ֖י הֶעֱשַׁ֥רְתִּי אֶת־אַבְרָֽם׃
+
+I will take nothing that belongs to you, not even a thread or a sandal strap, so that you cannot say, ‘I made Abram rich.’
+
+Footnote 23: Repeated אם introduces a negative oath, rendered as a refusal to take anything. Swete1901 I p.23 and Elpenor preserve the thread-to-sandal-strap expression and a purpose clause. The Samaritan transcription differs in the pronoun אנכי and verbal spelling, without an established change in the meaning “made rich” here. “And you will not say” is also possible; the context of refusal and the Greek purpose clause favor the selected wording. OSHB’s feminine-form annotation for לָךְ is preserved separately from the address to the male king. Modern apparatus assessment of these forms remains uninspected.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.14.23
+
+### Current best selected translation
+
+אם 반복은 맹세의 부정 확언. 작은 물건도 받지 않는 총칭을 보존한다.
+
+#### Claude, church PC worker
+
+that I will take nothing, not a thread or a sandal strap, nothing that is yours, so that you may not say, 'I have made Abram rich.'
+
+Final opinion (Korean original): 맹세의 동기를 밝히는 흐름상 목적으로 읽는 것이 자연스럽다. en/es도 "so that / para que"로 같게 옮겼다.
+
+#### gemini-4-hydrogen-high
+
+"I will certainly not take a thread or a sandal strap, or anything that is yours, lest you say, 'I have made Abram rich.'"
+
+Final opinion (Korean original): 선택안의 ko·en 본문은 유지하고 ko 각주의 어색한 표현만 수정한다. 반복된 אִם … וְאִם을 부정 맹세 확언(‘아무것도 받지 않겠소 / I will take nothing’)으로 처리하고, ‘실 한 오라기나 신발 끈 하나라도’로 최소 가치물 총칭을 살린 점은 GPT·Gemini·기존 Claude 모두 궤를 같이한다. Gemini의 고어투(‘아니하리니’, ‘네게’)와 기존 Claude의 합쇼체(‘않겠습니다’) 및 절 단위 따옴표 닫기와 달리, 선택안은 현대 문체와 그대·하오체(‘그대의’, ‘받지 않겠소’, ‘것이오’)를 일관되게 지켰다. וְלֹא תֹאמַר의 목적 해석(‘말하지 못하게 하려는 것이오 / so that you cannot say’) 역시 Swete 1901 I 23쪽과 Elpenor의 목적절 보존과 부합하며, 직역(‘그리고 그대는 말하지 않을 것이오’) 대안도 각주에 보존됐다. OSHB의 לָךְ 여성형(Sp2fs) 주석에 대해서는 Gemini처럼 단정적으로 ‘태깅 오차’라 쓰지 않고 형태 주석과 남성 왕 발화 문맥을 구별해 기록한 선택안의 신중함이 타당하다. 다만 선택안 ko 각주의 ‘이번에 더 부유하게 만들었다는 뜻의 실질 차이는’ 부분은 본문 번역(‘부자로 만들었다’)·en 각주(‘made rich’)와 어긋나고 보고서 말투가 섞여 있으므로 ‘부자로 만들었다’로 교정하고 Swete 판본 표기를 통일한다.
+
+#### gpt-6.1-sol
+
+I will take nothing that belongs to you, not even a thread or a sandal strap, so that you cannot say, ‘I made Abram rich.’
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini와 기존 Claude는 부정 맹세·목적 관계를 지지한다. 형식적 저주 문구는 보충하지 않는다. Gemini가 형태 태깅 오류라고 단정한 부분은 채택하지 않고 형태주석과 문맥을 구별한다고만 기록한다. 그대·하오체는 앞선 대화와 일치한다. 실제 Gemini 최종의견의 반론과 제안을 읽고 히브리어·직접 열람한 근거·두 언어·각주를 다시 대조했다. 제시한 수정을 수용한다.
+
+Counterargument (Korean): אִם 반복의 원형은 조건형 맹세 관용구이므로 단순 부정 확언으로 옮기면 생략된 자기 저주의 수사적 무게가 약해지며, וְלֹא תֹאמַר 역시 원문 형태는 부정을 동반한 미래 서술(‘그리고 그대는 말하지 않을 것이오’)이므로 목적절 처리가 해석적 개입에 해당한다. 또한 사마리아 학술 전사의 대명사 אנכי 및 동사 철자 차이와 OSHB의 לָךְ 여성형 주석에 대한 현대 비평장치의 형태·철자 판정은 미열람 상태다. 목적 관계는 וְלֹא תֹאמַר의 문맥적 해석이다. לָךְ 여성형 주석은 남성 왕에게 하는 발화와 구별해 보존한다.
+
+## 24 · HYB.GEN.014.024
+
+Hebrew display (MT/WLC): בִּלְעָדַ֗י רַ֚ק אֲשֶׁ֣ר אָֽכְל֣וּ הַנְּעָרִ֔ים וְחֵ֨לֶק֙ הָֽאֲנָשִׁ֔ים אֲשֶׁ֥ר הָלְכ֖וּ אִתִּ֑י עָנֵר֙ אֶשְׁכֹּ֣ל וּמַמְרֵ֔א הֵ֖ם יִקְח֥וּ חֶלְקָֽם׃
+
+I will accept nothing for myself, except what the young men have eaten and the share of the men who went with me—Aner, Eshcol, and Mamre. Let them take their share.”
+
+Footnote 24: בלעדי is taken as a personal refusal; רק introduces exceptions for what has already been eaten and the allies’ share. Swete1901 I p.23 and Elpenor order the names Eshcol, Aunan, Mamre (with spelling sigla in Swete’s apparatus); the Samaritan transcription spells the first name ענרם. The same Masoretic tradition (pinned Hebrew and Leningrad8r) supports retaining Aner, Eshcol, Mamre. Modern apparatuses, the Samaritan manuscript image, and the individual manuscripts behind Swete’s sigla needed to assess these forms and their direction remain uninspected. “They will take” is possible, but the Hebrew jussive in this context favors permission: “Let them take their share.” The allies’ share can be parsed as a second exception beside what was eaten, or as a separate topic for the following clause. The selected wording preserves both as outside Abram’s personal refusal.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.14.24
+
+### Current best selected translation
+
+בלעדי의 개인 거절과 רק 이하 예외를 구별. 젊은이들이 먹은 것과 동맹자들의 몫을 보존.
+
+#### Claude, church PC worker
+
+I will take nothing but what the young men have eaten, and the share of the men who went with me: Aner, Eshcol, and Mamre. Let them take their share."
+
+Final opinion (Korean original): בִּלְעָדַי는 앞 절 맹세를 이어 "나는 갖지 않는다, 다만…"을 뜻한다. ko "다만 … 예외입니다"로 그 뜻을 담았다. 이름 순서는 마소라 본문을 따른다.
+
+#### gemini-4-hydrogen-high
+
+"Nothing for me—only what the young men have already eaten, and the share of the men who went with me: Aner, Eshcol, and Mamre—let them take their share."
+
+Final opinion (Korean original): ko 본문 한 조사(‘그들은’→‘그들이’)와 각주 표현을 다듬는다. Gemini 초기안은 ‘내 몫은 제외하고’라 해 아브람이 자기 몫이 있는 듯한 오해를 낳고 동맹들의 ‘몫’ 명사도 탈락시켰으며, 기존 Claude는 ko에서 בִּלְעָדַי의 개인 거절 뜻을 거의 생략해 스스로 반론을 제기했다. 반면 선택안은 ‘나는 아무것도 받지 않겠소’로 개인 거절을 명확히 살리고, ‘젊은이들이 이미 먹은 것(완료형 אָכְלוּ)’과 ‘동맹들의 몫’ 두 예외를 나란히 묶어 이미 소비된 식량과 동맹 몫을 혼동하지 않았다. 다만 ko 끝문장 ‘그들은 자기 몫을 받게 하시오.’는 사역형 ‘받게 하시오’와 어울리는 주어 조사 ‘그들이’가 문법적으로 더 자연스럽고 기존 Claude·Gemini의 조사 선택(‘그들이’)과도 합치하므로 수정한다. 이름 표기·순서는 고정 히브리어와 레닌그라드 8r의 ‘아넬·에스골·마므레’를 유지하되 Swete 1901 I 23쪽과 Elpenor의 ‘에스골·아우난·마므레’ 순서, Swete 하단 이름 철자 약호, 사마리아 전사의 ‘ענרם’ 철자를 각주에 보존한다. 지시형 יִקְחוּ의 허용 명령(‘받게 하시오’) 대 단순 미래(‘받을 것이다’), 그리고 동맹 몫의 두 예외 연결 대 뒤 문장 별도 주제 구문 대안도 각주에 균형 있게 담되 마소라 동일 전통 명시와 판본 표기만 정돈한다.
+
+#### gpt-6.1-sol
+
+I will accept nothing for myself, except what the young men have eaten and the share of the men who went with me—Aner, Eshcol, and Mamre. Let them take their share.”
+
+Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: Gemini의 한국어 내 몫은 제외하고 오직...뿐이며는 생략 연결이 불명확하다. GPT의 나는 아무것도 받지 않겠소와 두 예외를 유지하고, 이미 소비된 것과 동맹 몫을 혼동하지 않는다. 별도 주제 구문 대안을 각주에 추가한다. 기존 Claude의 한국어에 개인 거절이 약하다는 자체 반론도 보완됐다. 이름은 고정 히브리어와 앞선13절 표기를 유지하고 그리스어 순서·사마리아 철자를 각주에 둔다. 실제 Gemini 최종의견의 반론과 제안을 읽고 히브리어·직접 열람한 근거·두 언어·각주를 다시 대조했다. 제시한 수정을 수용한다.
+
+Counterargument (Korean): בִּלְעָדַי 뒤의 두 항목을 모두 앞선 거절의 예외로 묶으면, וְחֵלֶק הָאֲנָשִׁים 이하를 독립된 화제(제시어)로 끊어 ‘오직 젊은이들이 먹은 것뿐이고, 나와 함께 간 사람들의 몫으로 말하자면 아넬·에스골·마므레 그들이 자기 몫을 취할 것이다’로 읽는 구문 분석이 본문에서 가려진다. 또한 יִקְחוּ는 자음상 미완료형과 같아 단순 미래(‘그들이 자기 몫을 받을 것이다’)로 읽을 여지가 있고, 이름 순서·철자(에스골·아우난·마므레 및 ענרם)의 전승 선후는 Swete 하단 약호의 원사본과 현대 장치 미열람으로 미확정이다. 예외가 개인 몫 거절과 생략적으로 연결된다. 동맹의 몫까지 포기한 것으로 옮기지 않는다. 이름은 앞선 절과 통일 필요.
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 14:1–21 (en), research pilot v0.4.57. https://yangs777.github.io/hansam-bible/en/genesis-14/
+Hansam Yang. Original Bible: Genesis 14:1–24 (en), research pilot v0.4.58. https://yangs777.github.io/hansam-bible/en/genesis-14/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

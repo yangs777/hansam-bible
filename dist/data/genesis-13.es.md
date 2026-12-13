@@ -1,6 +1,6 @@
 # Génesis 13
 
-Hansam Yang · Original Bible · v0.4.57
+Hansam Yang · Original Bible · v0.4.58
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -50,6 +50,10 @@ Previous v0.4.56
 
 Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
 
+Previous v0.4.57
+
+Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
+
 ## 2 · HYB.GEN.013.002
 
 Hebrew display (MT/WLC): וְאַבְרָ֖ם כָּבֵ֣ד מְאֹ֑ד בַּמִּקְנֶ֕ה בַּכֶּ֖סֶף וּבַזָּהָֽב׃
@@ -83,6 +87,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): כָּבֵד의 문자적 의미('무겁다')가 12:10의 기근 묘사(כָּבֵד הָרָעָב)와 같은 어근으로 연결되므로 '매우 많았다/very rich/muy rico'로 옮기면 서사 내 어휘 공명이 가려진다는 반론이 있다. 또한 문두 접속사 וְ와 주어 선행이 만드는 배경 전환('한편 아브람은')이 한국어 본문에 명시되지 않았다.
 
 Previous v0.4.56
+
+Abram era muy rico en ganado, plata y oro.
+
+Previous v0.4.57
 
 Abram era muy rico en ganado, plata y oro.
 
@@ -124,6 +132,10 @@ Previous v0.4.56
 
 Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
 
+Previous v0.4.57
+
+Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
+
 ## 4 · HYB.GEN.013.004
 
 Hebrew display (MT/WLC): אֶל־מְקוֹם֙ הַמִּזְבֵּ֔חַ אֲשֶׁר־עָ֥שָׂה שָׁ֖ם בָּרִאשֹׁנָ֑ה וַיִּקְרָ֥א שָׁ֛ם אַבְרָ֖ם בְּשֵׁ֥ם יְהוָֽה׃
@@ -159,6 +171,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): אֶל־מְקוֹם은 3절의 동사 וַיֵּלֶךְ에 매이는 전치사구이므로 한국어·영어·스페인어에서 독립 문장('그곳은 ... 곳이었다 / It was the place / Era el lugar')으로 분리하면 원문의 긴 접속 호흡이 끊어진다. 또한 한국어 '쌓았던'은 히브리어 עָשָׂה('만들다', en 'made', es 'hecho')와 12:7–8의 בָּנָה('쌓다') 구별을 지운다는 반론이 가능하며, Swete 20쪽의 '천막(τὴν σκηνήν)' 읽기는 3절과의 문맥 조화인지 다른 저본인지 미확정이다.
 
 Previous v0.4.56
+
+Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
+
+Previous v0.4.57
 
 Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
 
@@ -200,6 +216,10 @@ Previous v0.4.56
 
 Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
 
+Previous v0.4.57
+
+Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
+
 ## 6 · HYB.GEN.013.006
 
 Hebrew display (MT/WLC): וְלֹא־נָשָׂ֥א אֹתָ֛ם הָאָ֖רֶץ לָשֶׁ֣בֶת יַחְדָּ֑ו כִּֽי־הָיָ֤ה רְכוּשָׁם֙ רָ֔ב וְלֹ֥א יָֽכְל֖וּ לָשֶׁ֥בֶת יַחְדָּֽו׃
@@ -236,6 +256,10 @@ Previous v0.4.56
 
 La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
 
+Previous v0.4.57
+
+La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
+
 ## 7 · HYB.GEN.013.007
 
 Hebrew display (MT/WLC): וַֽיְהִי־רִ֗יב בֵּ֚ין רֹעֵ֣י מִקְנֵֽה־אַבְרָ֔ם וּבֵ֖ין רֹעֵ֣י מִקְנֵה־ל֑וֹט וְהַֽכְּנַעֲנִי֙ וְהַפְּרִזִּ֔י אָ֖ז יֹשֵׁ֥ב בָּאָֽרֶץ׃
@@ -269,6 +293,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 원문의 집합 단수 명사(הַכְּנַעֲנִי, הַפְּרִזִּי)와 단수 분사(יֹשֵׁב)를 한·영·스 모두 복수 민족 명사('사람들', 'Canaanites/Perizzites', 'cananeos/ferezeos')로 옮겨 원문의 집합 단수 문체를 드러내지 못했고, 스페인어는 בָּאָרֶץ('그 땅에')를 지시형 'aquella tierra'로 조금 구체화했다. 또한 הַפְּרִזִּי를 민족명이 아닌 '성벽 없는 마을 거주민'으로 보는 해석 가능성도 존재한다.
 
 Previous v0.4.56
+
+Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
+
+Previous v0.4.57
 
 Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
 
@@ -310,6 +338,10 @@ Previous v0.4.56
 
 Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
 
+Previous v0.4.57
+
+Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
+
 ## 9 · HYB.GEN.013.009
 
 Hebrew display (MT/WLC): הֲלֹ֤א כָל־הָאָ֨רֶץ֙ לְפָנֶ֔יךָ הִפָּ֥רֶד נָ֖א מֵעָלָ֑י אִם־הַשְּׂמֹ֣אל וְאֵימִ֔נָה וְאִם־הַיָּמִ֖ין וְאַשְׂמְאִֽילָה׃
@@ -343,6 +375,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 원문 הִפָּרֶד נָא מֵעָלָי는 2인칭 남성 단수 니팔 명령형('나에게서 갈라서라')이며 영어('Please separate from me')와 스페인어('Sepárate de mí, por favor')도 2인칭 명령법을 유지했는데, 한국어만 1인칭 복수 청유형('부디 나와 갈라서자')으로 옮겨 문법적 인칭·법과 3개 언어 간 어조 일치가 어긋난다. 또한 조건절의 동사 생략 구문에 '가면/go/vas'를 보충한 점에 대해 '택하면'이 더 중립적이라는 반론이 가능하다.
 
 Previous v0.4.56
+
+«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
+
+Previous v0.4.57
 
 «¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
 
@@ -384,6 +420,10 @@ Previous v0.4.56
 
 Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
 
+Previous v0.4.57
+
+Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
+
 ## 11 · HYB.GEN.013.011
 
 Hebrew display (MT/WLC): וַיִּבְחַר־ל֣וֹ ל֗וֹט אֵ֚ת כָּל־כִּכַּ֣ר הַיַּרְדֵּ֔ן וַיִּסַּ֥ע ל֖וֹט מִקֶּ֑דֶם וַיִּפָּ֣רְד֔וּ אִ֖ישׁ מֵעַ֥ל אָחִֽיו׃
@@ -419,6 +459,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 가장 강한 반론은 מִקֶּדֶם의 형태적 직역과 고대 그리스어 역본의 일치다. 전치사 מִן의 기본 의미(‘~로부터’)에 따르면 ‘동쪽에서’로 읽히며, 편집자가 직접 열람한 Swete 1901 21쪽 역시 ἀπὸ ἀνατολῶν(‘동쪽에서’)으로 옮긴다. 또한 ‘서로 갈라졌다’는 원문의 상호 분리 관용구 אִישׁ מֵעַל אָחִיו(‘각 사람 그 형제로부터’)의 ‘형제’ 어휘를 생략해 친족·유대 해체 어조가 다소 약화되며, ‘요르단’·‘들판’ 역어는 문맥적 선택이지 유일한 어휘 대응은 아니다.
 
 Previous v0.4.56
+
+Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
+
+Previous v0.4.57
 
 Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
 
@@ -460,6 +504,10 @@ Previous v0.4.56
 
 Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
 
+Previous v0.4.57
+
+Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
+
 ## 13 · HYB.GEN.013.013
 
 Hebrew display (MT/WLC): וְאַנְשֵׁ֣י סְדֹ֔ם רָעִ֖ים וְחַטָּאִ֑ים לַיהוָ֖ה מְאֹֽד׃
@@ -495,6 +543,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 첫째, 히브리어 אַנְשֵׁי(‘~의 사람들/남자들’)를 ‘사람들/people/habitantes’로 포괄 번역하고 명사·형용사적 형태인 חַטָּאִים(‘죄인들’)을 영어·스페인어에서 동사구(‘sinned greatly’ / ‘pecaban gravemente’)로 풀어 직역성이 낮아졌다는 반론이 있다. 둘째, WLC 본문에서 아트나흐 악센트가 חַטָּאִים에 놓여 לַיהוָה מְאֹד가 뒤따르므로, ‘매우(מְאֹד)’가 ‘죄인들’뿐 아니라 앞의 ‘악하고(רָעִים)’까지 함께 수식한다는 구문 해석(‘매우 악하고 여호와께 큰 죄인이었다’)도 유력하다. 셋째, Swete 21쪽이 신명 대신 ‘하나님 앞에서’를 쓰는 점 역시 대안 전승 또는 역자 치환 가능성을 남긴다.
 
 Previous v0.4.56
+
+Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
+
+Previous v0.4.57
 
 Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
 
@@ -536,6 +588,10 @@ Previous v0.4.56
 
 Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
 
+Previous v0.4.57
+
+Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
+
 ## 15 · HYB.GEN.013.015
 
 Hebrew display (MT/WLC): כִּ֧י אֶת־כָּל־הָאָ֛רֶץ אֲשֶׁר־אַתָּ֥ה רֹאֶ֖ה לְךָ֣ אֶתְּנֶ֑נָּה וּֽלְזַרְעֲךָ֖ עַד־עוֹלָֽם׃
@@ -571,6 +627,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): עַד־עוֹלָם은 절대적·형이상학적 무한 시간뿐 아니라 ‘기한이 명시되지 않은 영속적·항구적 기간’을 가리키므로, 땅 약속 문맥에서는 ‘영원히 / forever / para siempre’보다 ‘영구히’ 또는 ‘대대로’가 원어의 어휘 범위에 더 부합한다는 반론이 가장 강하다. 또한 각주가 의미 범위 대안을 밝히면서도 BHS·BHQ·Göttingen 등 현대 비평장치와 사해사본·타르굼·페쉬타·사마리아 원사본 사진 미열람 공백을 절 단위 각주 안에 더 명시해야 한다는 지적이 가능하다.
 
 Previous v0.4.56
+
+«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
+
+Previous v0.4.57
 
 «Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
 
@@ -612,6 +672,10 @@ Previous v0.4.56
 
 «Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
 
+Previous v0.4.57
+
+«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
+
 ## 17 · HYB.GEN.013.017
 
 Hebrew display (MT/WLC): ק֚וּם הִתְהַלֵּ֣ךְ בָּאָ֔רֶץ לְאָרְכָּ֖הּ וּלְרָחְבָּ֑הּ כִּ֥י לְךָ֖ אֶתְּנֶֽנָּה׃
@@ -647,6 +711,10 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 Counterargument (Korean): 명령형 קוּם을 독립 동작 ‘일어나’가 아니라 후속 명령 הִתְהַלֵּךְ를 재촉하는 보조 어구로 보아야 한다는 반론과, 3인칭 여성 접미사(-נָּה)가 가리키는 대상을 한국어가 ‘그것을’ 대신 ‘이 땅을’로 반복하여 원문 대명사 지시와 조금 다르다는 반론이 있다. 본문 전승 면에서는 Swete 21쪽의 긴 읽기(‘네 자손에게 영원히’ 추가)가 15절에서의 2차 확장이 아니라 오히려 히브리어 전승에서 동어 탈락 등으로 짧아지기 전의 더 이른 형태일 수 있다는 반론이 가장 강하며, 편집자 기록상 Swete 하단 한정장치에 추가 없음(D 약호) 보고가 있으나 해당 원사본 대조와 현대 비평장치 열람이 이루어지지 않아 전승 방향을 확정할 수 없다.
 
 Previous v0.4.56
+
+«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
+
+Previous v0.4.57
 
 «Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
 
@@ -688,13 +756,17 @@ Previous v0.4.56
 
 Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
 
+Previous v0.4.57
+
+Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
+
 ## Notes
 
 La selección es provisional; no establece la redacción más antigua ni una revisión especializada completa.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 13:1–18 (es), research pilot v0.4.57. https://yangs777.github.io/hansam-bible/es/genesis-13/
+Hansam Yang. Original Bible: Genesis 13:1–18 (es), research pilot v0.4.58. https://yangs777.github.io/hansam-bible/es/genesis-13/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
