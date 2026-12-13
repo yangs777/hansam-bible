@@ -110,3 +110,15 @@ summary{word-break:keep-all}
   .passage-info,.project-details,.recent-update{display:none}
 }
 .fn-ref{font-size:11px;line-height:0;margin-left:2px}.fn-ref a{color:var(--wine);text-decoration:none}.verse-footnote{font-size:13px;line-height:1.7;color:var(--muted);margin:8px 0 0;padding-top:8px;border-top:1px solid var(--line)}.verse-footnote sup{color:var(--wine)}.verse-footnote:target{color:var(--ink)}
+/* 2026-12-13 reading/research modes, chapter navigation, common caveats, mobile cards */
+.chapter-nav{display:flex;justify-content:space-between;gap:12px;margin:18px 0 6px;font-size:14px}.chapter-nav a{flex:1;text-decoration:none;border:1px solid var(--line);padding:12px 14px;min-height:44px}.chapter-nav .chapter-next{text-align:right}.chapter-nav-bottom{margin:30px 0}
+.view-mode{display:inline-flex;border:1px solid var(--ink);margin:14px 0 4px}.view-mode button{border:0;background:transparent;padding:9px 18px;min-height:40px;cursor:pointer;font-size:13px}.view-mode button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.verse-jump{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;font-size:13px;align-items:center}.verse-jump span{color:var(--muted);margin-right:4px}.verse-jump a{text-decoration:none;border:1px solid var(--line);min-width:36px;min-height:36px;display:inline-flex;align-items:center;justify-content:center}
+.common-caveats{background:#eae1cd;border-left:3px solid #a68b52;padding:10px 16px;margin:18px 0;font-size:13px}.common-caveats li{margin-bottom:6px}
+.fn-hint{display:none;font-size:12px;color:var(--muted);margin:10px 0 0}
+.mode-read .model-review,.mode-read .selection-label,.mode-read .passage-notes{display:none}
+.mode-read .verse-footnote{display:none}.mode-read .verse-footnote:target,.mode-read .verse-footnote.fn-open{display:block}
+.mode-read .fn-hint{display:block}
+@media(max-width:580px){.chapter-nav{flex-direction:column}.chapter-nav .chapter-next{text-align:left}
+.review-scroll{overflow:visible}.review-scroll table{min-width:0;table-layout:auto}.review-scroll thead{display:none}.review-scroll table,.review-scroll tbody,.review-scroll tr,.review-scroll th,.review-scroll td{display:block;width:auto!important}.review-scroll tr{border:1px solid var(--line);margin-bottom:12px;background:var(--paper)}.review-scroll th,.review-scroll td{border:0;border-bottom:1px solid var(--line)}.review-scroll td[data-label]::before{content:attr(data-label);display:block;font-size:10px;color:var(--muted);margin-bottom:4px}}
+@media print{.view-mode,.chapter-nav,.verse-jump,.fn-hint{display:none}.mode-read .verse-footnote{display:block}}

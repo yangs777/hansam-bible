@@ -54,8 +54,8 @@ def render(trace,lang,version=None):
     for p in trace['model_proposals']:
         opinion=trace['model_final_opinions'].get(p['model'],{})
         final=opinion.get('final_opinion_ko',p['current_opinion_ko'])
-        rows.append('<tr><th scope="row">'+esc(p['model'])+'</th><td>'+esc(proposal_translation(p,lang))+
-                    '</td><td lang="ko">'+esc(final)+'</td></tr>')
+        rows.append('<tr><th scope="row">'+esc(p['model'])+'</th><td data-label="'+labels[4]+'">'+esc(proposal_translation(p,lang))+
+                    '</td><td lang="ko" data-label="'+labels[5]+'">'+esc(final)+'</td></tr>')
     rationale=s.get('reason',{}).get(lang,s['reason_ko'])
     body='<p><strong>'+labels[2]+'</strong>: '+esc(rationale)+'</p>'
     body+='<div class="review-scroll"><table><thead><tr>'+''.join('<th>'+x+'</th>' for x in labels[3:6])+'</tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'

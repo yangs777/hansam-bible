@@ -113,7 +113,9 @@ for lang in ('ko','en','es'):
         for v in p['verses']:
             for i,note in enumerate(v.get('footnotes',[]),1):
                 assert f'id="fn-v{v["number"]}-{i}"' in s and f'href="#fn-v{v["number"]}-{i}"' in s
-                assert html_escape(note[lang]) in s
+                # 2026-12-13: sentences shared by 3+ footnotes are shown once in the common-caveats box.
+                shown=[x.strip() for x in re.split(r'(?<=[.!?。])\s+',note[lang]) if x.strip()]
+                assert all(html_escape(x) in s for x in shown),f'footnote text missing: {v["id"]} {lang}'
         assert s.count('class="verse-footnote"')==sum(len(v.get('footnotes',[])) for v in p['verses'])
         assert 'ORIGINAL BIBLE' in s and 'gemini-' in s and 'gpt-6.1-sol' in s
         assert any(x in s for x in ('review pending','검수 전','pendiente de revisión'))
