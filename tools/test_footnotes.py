@@ -38,7 +38,11 @@ class FootnoteTests(unittest.TestCase):
                     anchor = 'fn-v%d-%d' % (verse['number'], index)
                     self.assertIn('href="#%s"' % anchor, before_details)
                     self.assertIn('id="%s"' % anchor, before_details)
-                    self.assertIn(escape(note[lang]), before_details)
+                    # 2026-12-13 owner (11 #463): sentences shared by 3+ footnotes on a page move to one
+                    # common-caveats box at the top; every other sentence stays under its verse.
+                    common = page.split('<details class="common-caveats">', 1)[1].split('</details>', 1)[0] if 'common-caveats' in page else ''
+                    for sentence in [x.strip() for x in re.split(r'(?<=[.!?。])\s+', note[lang]) if x.strip()]:
+                        self.assertTrue(escape(sentence) in before_details or escape(sentence) in common, sentence)
                 self.assertIn(escape(verse[lang]) + '<sup class="fn-ref">', before_details)
                 markdown = (R / 'dist/data' / (passage['slug'] + '.' + lang + '.md')).read_text(encoding='utf-8')
                 self.assertIn(verse['footnotes'][0][lang], markdown)
