@@ -1,6 +1,6 @@
 # Traducción al español en pausa: consulte la versión en inglés.
 
-Hansam Yang · Original Bible · v0.4.61
+Hansam Yang · Original Bible · v0.4.62
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -50,6 +50,10 @@ Previous v0.4.60
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 2 · HYB.GEN.016.002
 
 Hebrew display (MT/WLC): וַתֹּ֨אמֶר שָׂרַ֜י אֶל־אַבְרָ֗ם הִנֵּה־נָ֞א עֲצָרַ֤נִי יְהוָה֙ מִלֶּ֔דֶת בֹּא־נָא֙ אֶל־שִׁפְחָתִ֔י אוּלַ֥י אִבָּנֶ֖ה מִמֶּ֑נָּה וַיִּשְׁמַ֥ע אַבְרָ֖ם לְק֥וֹל שָׂרָֽי׃
@@ -83,6 +87,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 기존 Claude, church PC worker를 고정 히브리어·직접 읽은 근거에 대조했다. אִבָּנֶה 니팔은 세워지다의 가문 은유. 성관계 관용어와 출산에 관한 사래의 발언을 화자 귀속으로 보존. 직접 열람 근거와 대안·접근공백은 해당 절 각주와 본문근거 기록에 보존한다. Gemini가 모음차이에 의미 영향이 없다고 단정한 것은 근거 부족으로 제외. 세워지다만의 불투명함을 집안 은유로 풀고 불확실성 유지. GPT 실제 최종의견: Gemini 실제 최종반론과 원문·두언어·각주를 다시 대조했다. 기존 본문과 각주 유지. 제시된 반론은 한정적 의역·미열람 장치의 한계로 기록하며 원문복원·최초성·인간검수 완료로 확대하지 않는다.
 
 Counterargument (Korean): 자녀를 얻다는 자연스러우나 건축 은유가 사라진다. OSHB 모음 비교 주석은 독립 비평장치 열람이 아니다.
+
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 3 · HYB.GEN.016.003
 
@@ -118,6 +126,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): as his wife는 가능하나 사래와 동등한 법적 지위를 확정하지 않는다.
 
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 4 · HYB.GEN.016.004
 
 Hebrew display (MT/WLC): וַיָּבֹ֥א אֶל־הָגָ֖ר וַתַּ֑הַר וַתֵּ֨רֶא֙ כִּ֣י הָרָ֔תָה וַתֵּקַ֥ל גְּבִרְתָּ֖הּ בְּעֵינֶֽיהָ׃
@@ -151,6 +163,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 기존 Claude, church PC worker를 고정 히브리어·직접 읽은 근거에 대조했다. ותקל의 문법 주어는 여주인, 관점 주체는 하갈. 한국어는 능동 관용 표현으로 옮긴다. 직접 열람 근거와 대안·접근공백은 해당 절 각주와 본문근거 기록에 보존한다. GPT 실제 최종의견: Gemini 실제 최종반론과 원문·두언어·각주를 다시 대조했다. 기존 본문과 각주 유지. 제시된 반론은 한정적 의역·미열람 장치의 한계로 기록하며 원문복원·최초성·인간검수 완료로 확대하지 않는다.
 
 Counterargument (Korean): 하갈의 멸시는 서술되지만 구체적 행동이나 임신 자체의 도덕평가는 보충하지 않는다.
+
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 5 · HYB.GEN.016.005
 
@@ -186,6 +202,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 하갈의 폭력을 단정하지 않는다. 마지막 대명사의 특별점은 원문 표시를 보존해야 한다.
 
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 6 · HYB.GEN.016.006
 
 Hebrew display (MT/WLC): וַיֹּ֨אמֶר אַבְרָ֜ם אֶל־שָׂרַ֗י הִנֵּ֤ה שִׁפְחָתֵךְ֙ בְּיָדֵ֔ךְ עֲשִׂי־לָ֖הּ הַטּ֣וֹב בְּעֵינָ֑יִךְ וַתְּעַנֶּ֣הָ שָׂרַ֔י וַתִּבְרַ֖ח מִפָּנֶֽיהָ׃
@@ -219,6 +239,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 기존 Claude, church PC worker를 고정 히브리어·직접 읽은 근거에 대조했다. ענה 피엘의 가혹함을 살려 단순 꾸짖음으로 약화하지 않는다. 직접 열람 근거와 대안·접근공백은 해당 절 각주와 본문근거 기록에 보존한다. GPT 실제 최종의견: Gemini 실제 최종반론과 원문·두언어·각주를 다시 대조했다. 기존 본문과 각주 유지. 제시된 반론은 한정적 의역·미열람 장치의 한계로 기록하며 원문복원·최초성·인간검수 완료로 확대하지 않는다.
 
 Counterargument (Korean): 처리 권한을 돌려준 발언이지 서술자의 학대 승인으로 일반화하지 않는다.
+
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 7 · HYB.GEN.016.007
 
@@ -254,6 +278,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 천사는 전통적으로 가능하지만 인물의 존재론을 보충하지 않는다. 수르의 현대 위치 미확정.
 
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 8 · HYB.GEN.016.008
 
 Hebrew display (MT/WLC): וַיֹּאמַ֗ר הָגָ֞ר שִׁפְחַ֥ת שָׂרַ֛י אֵֽי־מִזֶּ֥ה בָ֖את וְאָ֣נָה תֵלֵ֑כִי וַתֹּ֕אמֶר מִפְּנֵי֙ שָׂרַ֣י גְּבִרְתִּ֔י אָנֹכִ֖י בֹּרַֽחַת׃
@@ -287,6 +315,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 기존 Claude, church PC worker를 고정 히브리어·직접 읽은 근거에 대조했다. 현재분사 도주 중과 질문의 출발·행선 구분. 직접 열람 근거와 대안·접근공백은 해당 절 각주와 본문근거 기록에 보존한다. 질문의 목회적 목적을 문법 사실로 단정하지 않는다. GPT 실제 최종의견: Gemini 실제 최종반론과 원문·두언어·각주를 다시 대조했다. 기존 본문과 각주 유지. 제시된 반론은 한정적 의역·미열람 장치의 한계로 기록하며 원문복원·최초성·인간검수 완료로 확대하지 않는다.
 
 Counterargument (Korean): 히브리어는 말한 주체 대명사이고 앞절 사자가 선행사다.
+
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 9 · HYB.GEN.016.009
 
@@ -322,6 +354,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 고난을 감수하라는 대안도 가능하며 모든 피해자에게 일반 명령으로 확장하지 않는다.
 
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 10 · HYB.GEN.016.010
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר לָהּ֙ מַלְאַ֣ךְ יְהוָ֔ה הַרְבָּ֥ה אַרְבֶּ֖ה אֶת־זַרְעֵ֑ךְ וְלֹ֥א יִסָּפֵ֖ר מֵרֹֽב׃
@@ -355,6 +391,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 기존 Claude, church PC worker를 고정 히브리어·직접 읽은 근거에 대조했다. 부정사절대형 강세와 1인칭 약속 보존. זרע 집합은 자손. 직접 열람 근거와 대안·접근공백은 해당 절 각주와 본문근거 기록에 보존한다. GPT 실제 최종의견: Gemini 실제 최종반론과 원문·두언어·각주를 다시 대조했다. Gemini 제시 본문수정 수용:10절 도입 공식의 하갈에게 복원·또 삭제,11절 이미 임신 중인 현재 상태 명시.
 
 Counterargument (Korean): 메신저와 화자의 관계에 관한 신학적 결론은 번역에 추가하지 않는다.
+
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 11 · HYB.GEN.016.011
 
@@ -390,6 +430,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): heard your cry는 자연스럽지만 외침이라는 목적어를 보충한다.
 
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 12 · HYB.GEN.016.012
 
 Hebrew display (MT/WLC): וְה֤וּא יִהְיֶה֙ פֶּ֣רֶא אָדָ֔ם יָד֣וֹ בַכֹּ֔ל וְיַ֥ד כֹּ֖ל בּ֑וֹ וְעַל־פְּנֵ֥י כָל־אֶחָ֖יו יִשְׁכֹּֽן׃
@@ -423,6 +467,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 기존 Claude, church PC worker를 고정 히브리어·직접 읽은 근거에 대조했다. פרא אדם 동물 은유 및 손 대구, על פני 공간 의미를 우선. 직접 열람 근거와 대안·접근공백은 해당 절 각주와 본문근거 기록에 보존한다. GPT 실제 최종의견: Gemini 실제 최종반론과 원문·두언어·각주를 다시 대조했다. 기존 본문과 각주 유지. 제시된 반론은 한정적 의역·미열람 장치의 한계로 기록하며 원문복원·최초성·인간검수 완료로 확대하지 않는다.
 
 Counterargument (Korean): 마지막 구는 대적하여/동쪽에라는 해석도 가능. 후대 민족 전체에 대한 성격 판정으로 일반화하지 않는다.
+
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 13 · HYB.GEN.016.013
 
@@ -458,6 +506,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 당신은 보임의 하나님/내가 나를 보는 분의 뒤를 보았는가/이전에도 보셨는가 대안 검토 필요. 최초원문 복원 주장 금지.
 
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 14 · HYB.GEN.016.014
 
 Hebrew display (MT/WLC): עַל־כֵּן֙ קָרָ֣א לַבְּאֵ֔ר בְּאֵ֥ר לַחַ֖י רֹאִ֑י הִנֵּ֥ה בֵין־קָדֵ֖שׁ וּבֵ֥ין בָּֽרֶד׃
@@ -491,6 +543,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 기존 Claude, church PC worker를 고정 히브리어·직접 읽은 근거에 대조했다. 3인칭 남성 단수 무주어 명명은 비인칭 수동. 지명은 음역하고 뜻은 각주에. 직접 열람 근거와 대안·접근공백은 해당 절 각주와 본문근거 기록에 보존한다. 기억상이 아닌 실제 SP קראה를 각주에 공개하고 본문은 무주체 קרא 유지. GPT 실제 최종의견: Gemini 실제 최종반론과 원문·두언어·각주를 다시 대조했다. Gemini 제시 각주수정 수용:14절 영어 의미번역을1인칭 인용으로 통일,16절 시간참조를 앞선3절로 명시.
 
 Counterargument (Korean): 하갈이 이름붙였다고 특정할 수 있지만 문법에 명시되지 않는다.
+
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 15 · HYB.GEN.016.015
 
@@ -526,6 +582,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 11절 하갈의 명명 지시와 15절 아브람 명명은 조화문을 보충하지 않는다.
 
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 16 · HYB.GEN.016.016
 
 Hebrew display (MT/WLC): וְאַבְרָ֕ם בֶּן־שְׁמֹנִ֥ים שָׁנָ֖ה וְשֵׁ֣שׁ שָׁנִ֑ים בְּלֶֽדֶת־הָגָ֥ר אֶת־יִשְׁמָעֵ֖אל לְאַבְרָֽם׃
@@ -560,13 +620,17 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 하갈의 나이를 추정하거나 후대 연대 체계로 보정하지 않는다.
 
+Previous v0.4.61
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## Notes
 
 Traducción al español en pausa: consulte la versión en inglés.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 16:1–16 (es), research pilot v0.4.61. https://yangs777.github.io/hansam-bible/es/genesis-16/
+Hansam Yang. Original Bible: Genesis 16:1–16 (es), research pilot v0.4.62. https://yangs777.github.io/hansam-bible/es/genesis-16/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
