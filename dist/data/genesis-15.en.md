@@ -1,6 +1,6 @@
 # Genesis 15
 
-Hansam Yang · Original Bible · v0.4.60
+Hansam Yang · Original Bible · v0.4.61
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -50,6 +50,10 @@ Previous v0.4.59
 
 After these things, the word of the LORD came to Abram in a vision: “Do not be afraid, Abram. I am your shield; your reward will be very great.”
 
+Previous v0.4.60
+
+After these things, the word of the LORD came to Abram in a vision: “Do not be afraid, Abram. I am your shield; your reward will be very great.”
+
 ## 2 · HYB.GEN.015.002
 
 Hebrew display (MT/WLC): וַיֹּ֣אמֶר אַבְרָ֗ם אֲדֹנָ֤י יֱהוִה֙ מַה־תִּתֶּן־לִ֔י וְאָנֹכִ֖י הוֹלֵ֣ךְ עֲרִירִ֑י וּבֶן־מֶ֣שֶׁק בֵּיתִ֔י ה֖וּא דַּמֶּ֥שֶׂק אֱלִיעֶֽזֶר׃
@@ -85,6 +89,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 Counterargument (Korean): בֶּן־מֶשֶׁק בֵּיתִי를 '관리인(steward)'으로 옮길 경우 3절의 '저를 상속하게 됩니다(יוֹרֵשׁ אֹתִי)'와의 문맥적 연결이 일시적으로 약해 보일 수 있다. 또한 דַּמֶּשֶׂק אֱלִיעֶזֶר에 '의/of'를 보충해 '다메섹의 엘리에셀 / Eliezer of Damascus'로 옮기는 것도 전치사 없는 원문 어순을 관용적으로 매끄럽게 만든 해석이다.
 
 Previous v0.4.59
+
+Abram said, “Lord GOD, what will you give me? I remain childless, and the steward of my household is Eliezer of Damascus.”
+
+Previous v0.4.60
 
 Abram said, “Lord GOD, what will you give me? I remain childless, and the steward of my household is Eliezer of Damascus.”
 
@@ -126,6 +134,10 @@ Previous v0.4.59
 
 Abram said, “Look, you have given me no offspring, and look, a member of my household will inherit from me.”
 
+Previous v0.4.60
+
+Abram said, “Look, you have given me no offspring, and look, a member of my household will inherit from me.”
+
 ## 4 · HYB.GEN.015.004
 
 Hebrew display (MT/WLC): וְהִנֵּ֨ה דְבַר־יְהוָ֤ה אֵלָיו֙ לֵאמֹ֔ר לֹ֥א יִֽירָשְׁךָ֖ זֶ֑ה כִּי־אִם֙ אֲשֶׁ֣ר יֵצֵ֣א מִמֵּעֶ֔יךָ ה֖וּא יִֽירָשֶֽׁךָ׃
@@ -161,6 +173,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 Counterargument (Korean): הִנֵּה를 서사 문두에 '보라 / Look'으로 직역하면 한국어 서사 흐름에서는 다소 부자연스러울 수 있으며, מִמֵּעֶיךָ(내장·허리)를 '몸 / body'으로 옮기면 생식적·혈연적 구체성이 다소 일반화된다.
 
 Previous v0.4.59
+
+Look, the word of the LORD came to him: “This man will not be your heir; only one who comes from your own body—he will be your heir.”
+
+Previous v0.4.60
 
 Look, the word of the LORD came to him: “This man will not be your heir; only one who comes from your own body—he will be your heir.”
 
@@ -202,6 +218,10 @@ Previous v0.4.59
 
 He brought him outside and said, “Look now up at the sky, and count the stars, if you can count them.” Then he said to him, “So shall your offspring be.”
 
+Previous v0.4.60
+
+He brought him outside and said, “Look now up at the sky, and count the stars, if you can count them.” Then he said to him, “So shall your offspring be.”
+
 ## 6 · HYB.GEN.015.006
 
 Hebrew display (MT/WLC): וְהֶאֱמִ֖ן בַּֽיהוָ֑ה וַיַּחְשְׁבֶ֥הָ לּ֖וֹ צְדָקָֽה׃
@@ -237,6 +257,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 Counterargument (Korean): 히브리어 본문에는 ‘아브람’도 두 번째 ‘여호와’도 등장하지 않는다. 문법적으로는 둘째 동사 וַיַּחְשְׁבֶהָ의 주어 역시 아브람이어서 ‘아브람이 그것(약속 또는 하나님의 신실함)을 여호와께 의로 여겼다’로 읽는 해석이 가능하며, 선택안은 두 주어를 본문에 모두 이름 짓고 한국어에 ‘여겨 주셨다’까지 추가하여 원문의 주어 미명시 구조와 וְהֶאֱמִן(weqatal)의 상(지속·이미 믿어 온 상태)을 과도하게 닫아 버릴 위험이 있다. Swete 23쪽·Elpenor의 수동형(ἐλογίσθη αὐτῷ εἰς δικαιοσύνην)은 선택 해석과 부합하나 그리스어 역본이 히브리어 원문의 주어를 독립적으로 확정하지는 못한다.
 
 Previous v0.4.59
+
+Abram trusted the LORD, and the LORD reckoned it to him as righteousness.
+
+Previous v0.4.60
 
 Abram trusted the LORD, and the LORD reckoned it to him as righteousness.
 
@@ -278,6 +302,10 @@ Previous v0.4.59
 
 He said to him, “I am the LORD, who brought you out of Ur of the Chaldeans to give you this land to possess.”
 
+Previous v0.4.60
+
+He said to him, “I am the LORD, who brought you out of Ur of the Chaldeans to give you this land to possess.”
+
 ## 8 · HYB.GEN.015.008
 
 Hebrew display (MT/WLC): וַיֹּאמַ֑ר אֲדֹנָ֣י יֱהוִ֔ה בַּמָּ֥ה אֵדַ֖ע כִּ֥י אִֽירָשֶֽׁנָּה׃
@@ -311,6 +339,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 Counterargument (Korean): 한국어 ‘이 땅을’은 원문 접미사 -נָּה(‘그것을’)를 문맥상 선행사(7절 הָאָרֶץ)로 명시한 보충이고, 영어 ‘how can I know’는 원문 의문사 בַּמָּה(‘무엇으로’, 수단·표지)를 다소 일반적인 ‘how’로 넓혀 옮긴다. 또한 אֵדַע와 אִירָשֶׁנָּה의 미완료형에 대한 양태(‘알 수 있겠습니까’ vs ‘알겠습니까’) 선택이 포함되어 있다.
 
 Previous v0.4.59
+
+He said, “Lord GOD, how can I know that I will possess it?”
+
+Previous v0.4.60
 
 He said, “Lord GOD, how can I know that I will possess it?”
 
@@ -352,6 +384,10 @@ Previous v0.4.59
 
 He said to him, “Bring me a three-year-old heifer, a three-year-old female goat, a three-year-old ram, a turtledove, and a young pigeon.”
 
+Previous v0.4.60
+
+He said to him, “Bring me a three-year-old heifer, a three-year-old female goat, a three-year-old ram, a turtledove, and a young pigeon.”
+
 ## 10 · HYB.GEN.015.010
 
 Hebrew display (MT/WLC): וַיִּֽקַּֽח־ל֣וֹ אֶת־כָּל־אֵ֗לֶּה וַיְבַתֵּ֤ר אֹתָם֙ בַּתָּ֔וֶךְ וַיִּתֵּ֥ן אִישׁ־בִּתְר֖וֹ לִקְרַ֣את רֵעֵ֑הוּ וְאֶת־הַצִפֹּ֖ר לֹ֥א בָתָֽר׃
@@ -387,6 +423,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 Counterargument (Korean): 첫째, 히브리어 וַיִּקַּח־לוֹ에는 ‘아브람’이라는 주어 이름이 없고, לוֹ는 ‘그분(여호와)을 위해’가 아니라 재귀·이해관계 여격 ‘자기를 위해’(for himself, LXX αὑτῷ/αὐτῷ 해석 분기 포함)로 읽는 해석도 문법적으로 유력하다. 둘째, 고정 히브리어 הַצִפֹּר는 형태상 단수여서 ‘그 새’로 직역할 수도 있으나 두 새가 앞절에 제시되었으므로 집합 단수로 이해하지 않으면 오독을 낳는다. 선택안 각주는 새의 단복수·사마리아·LXX 차이만 다루고 주어 미명시와 לוֹ의 대안 해석을 빠뜨렸다.
 
 Previous v0.4.59
+
+Abram took all these for him, split them down the middle, and laid each half opposite the other. But he did not split the birds.
+
+Previous v0.4.60
 
 Abram took all these for him, split them down the middle, and laid each half opposite the other. But he did not split the birds.
 
@@ -428,6 +468,10 @@ Previous v0.4.59
 
 Birds of prey came down on the carcasses, and Abram drove them away.
 
+Previous v0.4.60
+
+Birds of prey came down on the carcasses, and Abram drove them away.
+
 ## 12 · HYB.GEN.015.012
 
 Hebrew display (MT/WLC): וַיְהִ֤י הַשֶּׁ֨מֶשׁ֙ לָב֔וֹא וְתַרְדֵּמָ֖ה נָפְלָ֣ה עַל־אַבְרָ֑ם וְהִנֵּ֥ה אֵימָ֛ה חֲשֵׁכָ֥ה גְדֹלָ֖ה נֹפֶ֥לֶת עָלָֽיו׃
@@ -463,6 +507,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 Counterargument (Korean): 무접속 여성 단수 연쇄 אֵימָה חֲשֵׁכָה גְדֹלָה는 독립 두 명사의 병렬('두려움과 큰 어둠')뿐 아니라 동격('두려움, 곧 큰 어둠')이나 수식 결합('어둡고 큰 두려움', Swete 23쪽·Elpenor의 'φόβος σκοτεινὸς μέγας'와 상응)으로도 충분히 읽힐 수 있으므로, 본문에서 병렬 접속사('과 / and')를 넣는 것 역시 하나의 구문 선택에 해당한다는 반론이 성립한다.
 
 Previous v0.4.59
+
+As the sun was about to set, a deep sleep fell on Abram, and behold, dread and great darkness were falling upon him.
+
+Previous v0.4.60
 
 As the sun was about to set, a deep sleep fell on Abram, and behold, dread and great darkness were falling upon him.
 
@@ -504,6 +552,10 @@ Previous v0.4.59
 
 He said to Abram, “Know for certain that your offspring will be strangers in a land not their own and will serve its people, who will oppress them, for four hundred years.
 
+Previous v0.4.60
+
+He said to Abram, “Know for certain that your offspring will be strangers in a land not their own and will serve its people, who will oppress them, for four hundred years.
+
 ## 14 · HYB.GEN.015.014
 
 Hebrew display (MT/WLC): וְגַ֧ם אֶת־הַגּ֛וֹי אֲשֶׁ֥ר יַעֲבֹ֖דוּ דָּ֣ן אָנֹ֑כִי וְאַחֲרֵי־כֵ֥ן יֵצְא֖וּ בִּרְכֻ֥שׁ גָּדֽוֹל׃
@@ -539,6 +591,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 Counterargument (Korean): 접속어 וְגַם의 기본 의미는 '그리고 또한(And also)'이므로, '그러나 / But'으로 옮기는 것은 앞선 13절 고난 예언과의 문맥적 대조를 강조한 해석적 선택이라는 반론이 가능하다. 또한 '그들은'을 명사 없이 대명사로 두면 앞 절 끝의 '네 자손'과 '그 민족' 중 선행사 지시가 1차 독서에서 살짝 겹칠 여지가 있다.
 
 Previous v0.4.59
+
+But I will also judge the nation that they will serve, and afterward they will come out with great possessions.
+
+Previous v0.4.60
 
 But I will also judge the nation that they will serve, and afterward they will come out with great possessions.
 
@@ -580,6 +636,10 @@ Previous v0.4.59
 
 As for you, you will go to your ancestors in peace and be buried at a good old age.
 
+Previous v0.4.60
+
+As for you, you will go to your ancestors in peace and be buried at a good old age.
+
 ## 16 · HYB.GEN.015.016
 
 Hebrew display (MT/WLC): וְד֥וֹר רְבִיעִ֖י יָשׁ֣וּבוּ הֵ֑נָּה כִּ֧י לֹא־שָׁלֵ֛ם עֲוֺ֥ן הָאֱמֹרִ֖י עַד־הֵֽנָּה׃
@@ -615,6 +675,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 Counterargument (Korean): 사마리아 학술 전사는 동사를 단수(그 네 번째 세대가 돌아올 것이다)로 두며, 13절 '사백 년'과 맞추어 דּוֹר를 약 백 년의 생애 주기로 해석하는 전통도 유력하다. 또한 칠십인역(Swete 24쪽·Elpenor)은 죄악을 복수 '죄들'(αἱ ἁμαρτίαι)로 옮기고, 본문 시작 접속사 וְ('그리고')가 한국어·영어 번역에서 생략되었다.
 
 Previous v0.4.59
+
+In the fourth generation they will return here, for the iniquity of the Amorites is not yet complete.”
+
+Previous v0.4.60
 
 In the fourth generation they will return here, for the iniquity of the Amorites is not yet complete.”
 
@@ -656,6 +720,10 @@ Previous v0.4.59
 
 When the sun had set and darkness had fallen, behold, a smoking oven and a flaming torch passed between these pieces.
 
+Previous v0.4.60
+
+When the sun had set and darkness had fallen, behold, a smoking oven and a flaming torch passed between these pieces.
+
 ## 18 · HYB.GEN.015.018
 
 Hebrew display (MT/WLC): בַּיּ֣וֹם הַה֗וּא כָּרַ֧ת יְהוָ֛ה אֶת־אַבְרָ֖ם בְּרִ֣ית לֵאמֹ֑ר לְזַרְעֲךָ֗ נָתַ֨תִּי֙ אֶת־הָאָ֣רֶץ הַזֹּ֔את מִנְּהַ֣ר מִצְרַ֔יִם עַד־הַנָּהָ֥ר הַגָּדֹ֖ל נְהַר־פְּרָֽת׃
@@ -691,6 +759,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 Counterargument (Korean): 히브리어 완료형 נָתַתִּי를 과거('이미 주었다', Gemini 초기안)나 미래 확약(칠십인역 δώσω '주겠다')으로 옮기지 않고 현재형으로 옮긴 것은 수행적 해석을 택한 것이며, 영어의 'the LORD'는 기존Claude의 'YHWH'와 신명 표기 방식이 다르다. 또한 19–21절의 목적어 목록이 재산·영토 수여 문맥에서 18절의 '준다'에 직접 이어진다고 볼 경우 18절 끝 마침표가 연결을 약화시킬 수 있다.
 
 Previous v0.4.59
+
+On that day the LORD made a covenant with Abram, saying, “I give this land to your offspring, from the river of Egypt to the great river, the river Euphrates:
+
+Previous v0.4.60
 
 On that day the LORD made a covenant with Abram, saying, “I give this land to your offspring, from the river of Egypt to the great river, the river Euphrates:
 
@@ -732,6 +804,10 @@ Previous v0.4.59
 
 the land of the Kenites, the Kenizzites, the Kadmonites,
 
+Previous v0.4.60
+
+the land of the Kenites, the Kenizzites, the Kadmonites,
+
 ## 20 · HYB.GEN.015.020
 
 Hebrew display (MT/WLC): וְאֶת־הַחִתִּ֥י וְאֶת־הַפְּרִזִּ֖י וְאֶת־הָרְפָאִֽים׃
@@ -767,6 +843,10 @@ Final opinion (Korean original): GPT 실제 최종 의견: GPT 실제 교차검�
 Counterargument (Korean): 한국어 '르바 사람'은 복수형 הָרְפָאִים의 수 표시를 직접 드러내지 않으며(Gemini 초기안은 '르바임 족속'), 문헌 전승에서 르바임을 전설적 거인족으로 옮기는 전통과 19–21절 어딘가에 히위 족속이 들어가는 타 전승의 압력이 존재한다.
 
 Previous v0.4.59
+
+the Hittites, the Perizzites, the Rephaim,
+
+Previous v0.4.60
 
 the Hittites, the Perizzites, the Rephaim,
 
@@ -808,13 +888,17 @@ Previous v0.4.59
 
 the Amorites, the Canaanites, the Girgashites, and the Jebusites.”
 
+Previous v0.4.60
+
+the Amorites, the Canaanites, the Girgashites, and the Jebusites.”
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 15:1–21 (en), research pilot v0.4.60. https://yangs777.github.io/hansam-bible/en/genesis-15/
+Hansam Yang. Original Bible: Genesis 15:1–21 (en), research pilot v0.4.61. https://yangs777.github.io/hansam-bible/en/genesis-15/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
