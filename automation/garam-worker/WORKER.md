@@ -26,9 +26,14 @@ modern Bible translations before your draft is written: independence is the poin
    `git merge --ff-only origin/garam-worker` (home may update these rules; re-read this file if it changed),
    then `git merge --no-edit origin/main` (main brings newly adopted verses). On a conflict:
    `git merge --abort`, write a BLOCKED report (step 8) and stop.
-3. Quota. If Codex shows a usage-limit warning, or `/status` shows weekly or 5-hour usage >= 90%, stop
-   (status `paused_quota`, no report needed). Garam's own Claude video work is unaffected: do not touch
-   other folders or processes on this PC.
+3. Quota gate (owner 2026-12-16: "가람 코덱스를 사용할때 리셋 날짜를 염두 하는게 좋겠다. 금 토 일 혹은 월 아침에 리셋이면
+   맘대로 써도 되는데 그게 아니면 조심해야해서 그래"). Run `python tools/garam_gate.py`. It reads this PC's Codex rate
+   limits (weekly reset time included, no model call) and prints JSON. Exit 3 = no-go: set status.json `state`
+   `paused_quota` and `quota` to that JSON, commit + push status.json only, and stop (no report). If the gate
+   errors, write BLOCKED "gate unreadable: <error>" (step 8) and stop. Exit 0 = go for ONE unit. Meaning: when
+   Garam's weekly reset falls Fri 00:00 .. Mon 12:00 KST and we are on/after that Friday, it spends down to a 5%
+   reserve; otherwise it keeps at least 40% weekly for Garam and allows only a small daily slice. It never starts a
+   unit whose estimated cost does not fit. Never work around a no-go. Do not touch other folders or processes.
 4. Pick. `python tools/garam_next.py --claim` (skips done units and verses already adopted on main,
    resumes a stale claim, extends the queue chapter by chapter). It writes
    `automation/garam-prep/<unit>.packet.json` (pinned Hebrew, raw XML, morphology, hashes). Commit
@@ -52,10 +57,11 @@ modern Bible translations before your draft is written: independence is the poin
    `model` = `GPT, Garam PC Codex`, `model_identity` ({requested_model from ~/.codex/config.toml or the
    session, codex_version}), `recorded_at` (UTC), `independence_ko` (what you did not look at).
    `python tools/garam_check.py <unit>` must print PASS. Commit the file and push `garam-worker` only.
+   Then `python tools/garam_gate.py --record <unit> <verse count>` (stores the measured cost for the next estimate).
 8. Report. Write `automation/garam-worker/reports/<UTC yyyymmddTHHMMZ>.md`, exactly 3 lines:
-   `DONE <unit>` or `BLOCKED <reason>` / `quota: weekly X% 5h Y% (or unreadable)` /
+   `DONE <unit>` or `BLOCKED <reason>` / `quota: weekly X% 5h Y% reset <YYYY-MM-DD HH:MM KST> (<weekday>) mode <free|careful>` /
    `next: <unit> ; notes: <one short line>`. Update `automation/garam-worker/status.json`
-   (last_run_utc, state, units_done_total, last_unit, quota, handoff). Commit + push `garam-worker`.
+   (last_run_utc, state, units_done_total, last_unit, quota = the gate JSON, handoff). Commit + push `garam-worker`.
 
 Git identity for commits in this checkout: `git config user.name "Hansam Garam Worker"` (the home
 watcher alerts if that name ever appears on main).

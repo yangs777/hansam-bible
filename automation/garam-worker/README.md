@@ -16,6 +16,7 @@ on the home PC, Pages only from `main`. This branch is a mailbox and is never de
 | `queue.json` | Units from Gen 18 on; auto-extends chapter by chapter |
 | `status.json`, `reports/` | Mailbox read by the home watcher |
 | `tools/garam_next.py`, `tools/garam_check.py`, `tools/test_garam_worker.py` | Claim/packet, pre-commit check, tests |
+| `tools/garam_gate.py` | Quota gate: free only when Garam's weekly reset is Fri..Mon 12:00 KST (5% reserve), else keep 40% + daily slice |
 
 Home side:
 - Watcher (no Claude): `_orch_tools\no_claude_jobs\bible_church_poll.py --worker garam`, Windows task
