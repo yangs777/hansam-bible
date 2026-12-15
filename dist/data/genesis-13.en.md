@@ -1,6 +1,6 @@
 # Genesis 13
 
-Hansam Yang · Original Bible · v0.4.62
+Hansam Yang · Original Bible · v0.4.63
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -70,6 +70,10 @@ Previous v0.4.61
 
 Abram went up from Egypt to the Negeb with his wife and all he had, and Lot went with him.
 
+Previous v0.4.62
+
+Abram went up from Egypt to the Negeb with his wife and all he had, and Lot went with him.
+
 ## 2 · HYB.GEN.013.002
 
 Hebrew display (MT/WLC): וְאַבְרָ֖ם כָּבֵ֣ד מְאֹ֑ד בַּמִּקְנֶ֕ה בַּכֶּ֖סֶף וּבַזָּהָֽב׃
@@ -123,6 +127,10 @@ Previous v0.4.60
 Abram was very rich in livestock, silver, and gold.
 
 Previous v0.4.61
+
+Abram was very rich in livestock, silver, and gold.
+
+Previous v0.4.62
 
 Abram was very rich in livestock, silver, and gold.
 
@@ -184,6 +192,10 @@ Previous v0.4.61
 
 He traveled by stages from the Negeb to Bethel, to the place between Bethel and Ai where his tent had been at first.
 
+Previous v0.4.62
+
+He traveled by stages from the Negeb to Bethel, to the place between Bethel and Ai where his tent had been at first.
+
 ## 4 · HYB.GEN.013.004
 
 Hebrew display (MT/WLC): אֶל־מְקוֹם֙ הַמִּזְבֵּ֔חַ אֲשֶׁר־עָ֥שָׂה שָׁ֖ם בָּרִאשֹׁנָ֑ה וַיִּקְרָ֥א שָׁ֛ם אַבְרָ֖ם בְּשֵׁ֥ם יְהוָֽה׃
@@ -239,6 +251,10 @@ Previous v0.4.60
 It was the place where he had previously made an altar. There Abram called on the name of the LORD.
 
 Previous v0.4.61
+
+It was the place where he had previously made an altar. There Abram called on the name of the LORD.
+
+Previous v0.4.62
 
 It was the place where he had previously made an altar. There Abram called on the name of the LORD.
 
@@ -300,6 +316,10 @@ Previous v0.4.61
 
 Lot, who traveled with Abram, also had flocks of sheep and goats, herds of cattle, and tents.
 
+Previous v0.4.62
+
+Lot, who traveled with Abram, also had flocks of sheep and goats, herds of cattle, and tents.
+
 ## 6 · HYB.GEN.013.006
 
 Hebrew display (MT/WLC): וְלֹא־נָשָׂ֥א אֹתָ֛ם הָאָ֖רֶץ לָשֶׁ֣בֶת יַחְדָּ֑ו כִּֽי־הָיָ֤ה רְכוּשָׁם֙ רָ֔ב וְלֹ֥א יָֽכְל֖וּ לָשֶׁ֥בֶת יַחְדָּֽו׃
@@ -356,6 +376,10 @@ Previous v0.4.61
 
 The land could not support them living together, for their possessions were so great that they could not live together.
 
+Previous v0.4.62
+
+The land could not support them living together, for their possessions were so great that they could not live together.
+
 ## 7 · HYB.GEN.013.007
 
 Hebrew display (MT/WLC): וַֽיְהִי־רִ֗יב בֵּ֚ין רֹעֵ֣י מִקְנֵֽה־אַבְרָ֔ם וּבֵ֖ין רֹעֵ֣י מִקְנֵה־ל֑וֹט וְהַֽכְּנַעֲנִי֙ וְהַפְּרִזִּ֔י אָ֖ז יֹשֵׁ֥ב בָּאָֽרֶץ׃
@@ -409,6 +433,10 @@ Previous v0.4.60
 A dispute arose between the herders of Abram’s livestock and the herders of Lot’s livestock. At that time the Canaanites and the Perizzites were living in the land.
 
 Previous v0.4.61
+
+A dispute arose between the herders of Abram’s livestock and the herders of Lot’s livestock. At that time the Canaanites and the Perizzites were living in the land.
+
+Previous v0.4.62
 
 A dispute arose between the herders of Abram’s livestock and the herders of Lot’s livestock. At that time the Canaanites and the Perizzites were living in the land.
 
@@ -470,6 +498,10 @@ Previous v0.4.61
 
 Abram said to Lot, “Please let there be no dispute between you and me, or between my herders and yours, for we are kinsmen.”
 
+Previous v0.4.62
+
+Abram said to Lot, “Please let there be no dispute between you and me, or between my herders and yours, for we are kinsmen.”
+
 ## 9 · HYB.GEN.013.009
 
 Hebrew display (MT/WLC): הֲלֹ֤א כָל־הָאָ֨רֶץ֙ לְפָנֶ֔יךָ הִפָּ֥רֶד נָ֖א מֵעָלָ֑י אִם־הַשְּׂמֹ֣אל וְאֵימִ֔נָה וְאִם־הַיָּמִ֖ין וְאַשְׂמְאִֽילָה׃
@@ -523,6 +555,10 @@ Previous v0.4.60
 “Is not the whole land before you? Please separate from me. If you go left, I will go right; if you go right, I will go left.”
 
 Previous v0.4.61
+
+“Is not the whole land before you? Please separate from me. If you go left, I will go right; if you go right, I will go left.”
+
+Previous v0.4.62
 
 “Is not the whole land before you? Please separate from me. If you go left, I will go right; if you go right, I will go left.”
 
@@ -584,6 +620,10 @@ Previous v0.4.61
 
 Lot looked up and saw that the whole Jordan plain, as far as Zoar, was well watered, like the garden of the LORD, like the land of Egypt. This was before the LORD destroyed Sodom and Gomorrah.
 
+Previous v0.4.62
+
+Lot looked up and saw that the whole Jordan plain, as far as Zoar, was well watered, like the garden of the LORD, like the land of Egypt. This was before the LORD destroyed Sodom and Gomorrah.
+
 ## 11 · HYB.GEN.013.011
 
 Hebrew display (MT/WLC): וַיִּבְחַר־ל֣וֹ ל֗וֹט אֵ֚ת כָּל־כִּכַּ֣ר הַיַּרְדֵּ֔ן וַיִּסַּ֥ע ל֖וֹט מִקֶּ֑דֶם וַיִּפָּ֣רְד֔וּ אִ֖ישׁ מֵעַ֥ל אָחִֽיו׃
@@ -639,6 +679,10 @@ Previous v0.4.60
 Lot chose the whole Jordan plain for himself and moved eastward. Thus they separated from one another.
 
 Previous v0.4.61
+
+Lot chose the whole Jordan plain for himself and moved eastward. Thus they separated from one another.
+
+Previous v0.4.62
 
 Lot chose the whole Jordan plain for himself and moved eastward. Thus they separated from one another.
 
@@ -700,6 +744,10 @@ Previous v0.4.61
 
 Abram lived in the land of Canaan, while Lot lived among the towns of the plain and moved his tents as far as Sodom.
 
+Previous v0.4.62
+
+Abram lived in the land of Canaan, while Lot lived among the towns of the plain and moved his tents as far as Sodom.
+
 ## 13 · HYB.GEN.013.013
 
 Hebrew display (MT/WLC): וְאַנְשֵׁ֣י סְדֹ֔ם רָעִ֖ים וְחַטָּאִ֑ים לַיהוָ֖ה מְאֹֽד׃
@@ -755,6 +803,10 @@ Previous v0.4.60
 The people of Sodom were wicked and sinned greatly against the LORD.
 
 Previous v0.4.61
+
+The people of Sodom were wicked and sinned greatly against the LORD.
+
+Previous v0.4.62
 
 The people of Sodom were wicked and sinned greatly against the LORD.
 
@@ -816,6 +868,10 @@ Previous v0.4.61
 
 After Lot had separated from him, the LORD said to Abram, “Look up from where you are, and look north, south, east, and west.”
 
+Previous v0.4.62
+
+After Lot had separated from him, the LORD said to Abram, “Look up from where you are, and look north, south, east, and west.”
+
 ## 15 · HYB.GEN.013.015
 
 Hebrew display (MT/WLC): כִּ֧י אֶת־כָּל־הָאָ֛רֶץ אֲשֶׁר־אַתָּ֥ה רֹאֶ֖ה לְךָ֣ אֶתְּנֶ֑נָּה וּֽלְזַרְעֲךָ֖ עַד־עוֹלָֽם׃
@@ -871,6 +927,10 @@ Previous v0.4.60
 “For I will give all the land you see to you and your offspring forever.”
 
 Previous v0.4.61
+
+“For I will give all the land you see to you and your offspring forever.”
+
+Previous v0.4.62
 
 “For I will give all the land you see to you and your offspring forever.”
 
@@ -932,6 +992,10 @@ Previous v0.4.61
 
 “I will make your offspring like the dust of the earth. If anyone could count the dust of the earth, your offspring too could be counted.”
 
+Previous v0.4.62
+
+“I will make your offspring like the dust of the earth. If anyone could count the dust of the earth, your offspring too could be counted.”
+
 ## 17 · HYB.GEN.013.017
 
 Hebrew display (MT/WLC): ק֚וּם הִתְהַלֵּ֣ךְ בָּאָ֔רֶץ לְאָרְכָּ֖הּ וּלְרָחְבָּ֑הּ כִּ֥י לְךָ֖ אֶתְּנֶֽנָּה׃
@@ -987,6 +1051,10 @@ Previous v0.4.60
 “Rise and walk through the land, along its length and its breadth, for I will give it to you.”
 
 Previous v0.4.61
+
+“Rise and walk through the land, along its length and its breadth, for I will give it to you.”
+
+Previous v0.4.62
 
 “Rise and walk through the land, along its length and its breadth, for I will give it to you.”
 
@@ -1048,13 +1116,17 @@ Previous v0.4.61
 
 Abram moved his tents and came to live by the great trees of Mamre at Hebron. There he built an altar to the LORD.
 
+Previous v0.4.62
+
+Abram moved his tents and came to live by the great trees of Mamre at Hebron. There he built an altar to the LORD.
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 13:1–18 (en), research pilot v0.4.62. https://yangs777.github.io/hansam-bible/en/genesis-13/
+Hansam Yang. Original Bible: Genesis 13:1–18 (en), research pilot v0.4.63. https://yangs777.github.io/hansam-bible/en/genesis-13/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

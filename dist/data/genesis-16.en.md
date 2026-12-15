@@ -1,6 +1,6 @@
 # Genesis 16
 
-Hansam Yang · Original Bible · v0.4.62
+Hansam Yang · Original Bible · v0.4.63
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -54,6 +54,10 @@ Previous v0.4.61
 
 Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
 
+Previous v0.4.62
+
+Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
+
 ## 2 · HYB.GEN.016.002
 
 Hebrew display (MT/WLC): וַתֹּ֨אמֶר שָׂרַ֜י אֶל־אַבְרָ֗ם הִנֵּה־נָ֞א עֲצָרַ֤נִי יְהוָה֙ מִלֶּ֔דֶת בֹּא־נָא֙ אֶל־שִׁפְחָתִ֔י אוּלַ֥י אִבָּנֶ֖ה מִמֶּ֑נָּה וַיִּשְׁמַ֥ע אַבְרָ֖ם לְק֥וֹל שָׂרָֽי׃
@@ -89,6 +93,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 Counterargument (Korean): 자녀를 얻다는 자연스러우나 건축 은유가 사라진다. OSHB 모음 비교 주석은 독립 비평장치 열람이 아니다.
 
 Previous v0.4.61
+
+Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
+
+Previous v0.4.62
 
 Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
 
@@ -130,6 +138,10 @@ Previous v0.4.61
 
 After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
 
+Previous v0.4.62
+
+After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
+
 ## 4 · HYB.GEN.016.004
 
 Hebrew display (MT/WLC): וַיָּבֹ֥א אֶל־הָגָ֖ר וַתַּ֑הַר וַתֵּ֨רֶא֙ כִּ֣י הָרָ֔תָה וַתֵּקַ֥ל גְּבִרְתָּ֖הּ בְּעֵינֶֽיהָ׃
@@ -165,6 +177,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 Counterargument (Korean): 하갈의 멸시는 서술되지만 구체적 행동이나 임신 자체의 도덕평가는 보충하지 않는다.
 
 Previous v0.4.61
+
+He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
+
+Previous v0.4.62
 
 He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
 
@@ -206,6 +222,10 @@ Previous v0.4.61
 
 Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
 
+Previous v0.4.62
+
+Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
+
 ## 6 · HYB.GEN.016.006
 
 Hebrew display (MT/WLC): וַיֹּ֨אמֶר אַבְרָ֜ם אֶל־שָׂרַ֗י הִנֵּ֤ה שִׁפְחָתֵךְ֙ בְּיָדֵ֔ךְ עֲשִׂי־לָ֖הּ הַטּ֣וֹב בְּעֵינָ֑יִךְ וַתְּעַנֶּ֣הָ שָׂרַ֔י וַתִּבְרַ֖ח מִפָּנֶֽיהָ׃
@@ -241,6 +261,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 Counterargument (Korean): 처리 권한을 돌려준 발언이지 서술자의 학대 승인으로 일반화하지 않는다.
 
 Previous v0.4.61
+
+Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
+
+Previous v0.4.62
 
 Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
 
@@ -282,6 +306,10 @@ Previous v0.4.61
 
 The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
 
+Previous v0.4.62
+
+The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
+
 ## 8 · HYB.GEN.016.008
 
 Hebrew display (MT/WLC): וַיֹּאמַ֗ר הָגָ֞ר שִׁפְחַ֥ת שָׂרַ֛י אֵֽי־מִזֶּ֥ה בָ֖את וְאָ֣נָה תֵלֵ֑כִי וַתֹּ֕אמֶר מִפְּנֵי֙ שָׂרַ֣י גְּבִרְתִּ֔י אָנֹכִ֖י בֹּרַֽחַת׃
@@ -317,6 +345,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 Counterargument (Korean): 히브리어는 말한 주체 대명사이고 앞절 사자가 선행사다.
 
 Previous v0.4.61
+
+He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
+
+Previous v0.4.62
 
 He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
 
@@ -358,6 +390,10 @@ Previous v0.4.61
 
 The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
 
+Previous v0.4.62
+
+The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
+
 ## 10 · HYB.GEN.016.010
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר לָהּ֙ מַלְאַ֣ךְ יְהוָ֔ה הַרְבָּ֥ה אַרְבֶּ֖ה אֶת־זַרְעֵ֑ךְ וְלֹ֥א יִסָּפֵ֖ר מֵרֹֽב׃
@@ -393,6 +429,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 Counterargument (Korean): 메신저와 화자의 관계에 관한 신학적 결론은 번역에 추가하지 않는다.
 
 Previous v0.4.61
+
+The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
+
+Previous v0.4.62
 
 The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
 
@@ -434,6 +474,10 @@ Previous v0.4.61
 
 The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
 
+Previous v0.4.62
+
+The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
+
 ## 12 · HYB.GEN.016.012
 
 Hebrew display (MT/WLC): וְה֤וּא יִהְיֶה֙ פֶּ֣רֶא אָדָ֔ם יָד֣וֹ בַכֹּ֔ל וְיַ֥ד כֹּ֖ל בּ֑וֹ וְעַל־פְּנֵ֥י כָל־אֶחָ֖יו יִשְׁכֹּֽן׃
@@ -469,6 +513,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 Counterargument (Korean): 마지막 구는 대적하여/동쪽에라는 해석도 가능. 후대 민족 전체에 대한 성격 판정으로 일반화하지 않는다.
 
 Previous v0.4.61
+
+He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
+
+Previous v0.4.62
 
 He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
 
@@ -510,6 +558,10 @@ Previous v0.4.61
 
 She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
 
+Previous v0.4.62
+
+She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
+
 ## 14 · HYB.GEN.016.014
 
 Hebrew display (MT/WLC): עַל־כֵּן֙ קָרָ֣א לַבְּאֵ֔ר בְּאֵ֥ר לַחַ֖י רֹאִ֑י הִנֵּ֥ה בֵין־קָדֵ֖שׁ וּבֵ֥ין בָּֽרֶד׃
@@ -545,6 +597,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 Counterargument (Korean): 하갈이 이름붙였다고 특정할 수 있지만 문법에 명시되지 않는다.
 
 Previous v0.4.61
+
+Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
+
+Previous v0.4.62
 
 Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
 
@@ -586,6 +642,10 @@ Previous v0.4.61
 
 Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
 
+Previous v0.4.62
+
+Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
+
 ## 16 · HYB.GEN.016.016
 
 Hebrew display (MT/WLC): וְאַבְרָ֕ם בֶּן־שְׁמֹנִ֥ים שָׁנָ֖ה וְשֵׁ֣שׁ שָׁנִ֑ים בְּלֶֽדֶת־הָגָ֥ר אֶת־יִשְׁמָעֵ֖אל לְאַבְרָֽם׃
@@ -624,13 +684,17 @@ Previous v0.4.61
 
 Abram was eighty-six years old when Hagar bore Ishmael to Abram.
 
+Previous v0.4.62
+
+Abram was eighty-six years old when Hagar bore Ishmael to Abram.
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 16:1–16 (en), research pilot v0.4.62. https://yangs777.github.io/hansam-bible/en/genesis-16/
+Hansam Yang. Original Bible: Genesis 16:1–16 (en), research pilot v0.4.63. https://yangs777.github.io/hansam-bible/en/genesis-16/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

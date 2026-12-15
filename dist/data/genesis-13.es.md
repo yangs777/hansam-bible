@@ -1,6 +1,6 @@
 # Génesis 13
 
-Hansam Yang · Original Bible · v0.4.62
+Hansam Yang · Original Bible · v0.4.63
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -70,6 +70,10 @@ Previous v0.4.61
 
 Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
 
+Previous v0.4.62
+
+Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
+
 ## 2 · HYB.GEN.013.002
 
 Hebrew display (MT/WLC): וְאַבְרָ֖ם כָּבֵ֣ד מְאֹ֑ד בַּמִּקְנֶ֕ה בַּכֶּ֖סֶף וּבַזָּהָֽב׃
@@ -123,6 +127,10 @@ Previous v0.4.60
 Abram era muy rico en ganado, plata y oro.
 
 Previous v0.4.61
+
+Abram era muy rico en ganado, plata y oro.
+
+Previous v0.4.62
 
 Abram era muy rico en ganado, plata y oro.
 
@@ -184,6 +192,10 @@ Previous v0.4.61
 
 Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
 
+Previous v0.4.62
+
+Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
+
 ## 4 · HYB.GEN.013.004
 
 Hebrew display (MT/WLC): אֶל־מְקוֹם֙ הַמִּזְבֵּ֔חַ אֲשֶׁר־עָ֥שָׂה שָׁ֖ם בָּרִאשֹׁנָ֑ה וַיִּקְרָ֥א שָׁ֛ם אַבְרָ֖ם בְּשֵׁ֥ם יְהוָֽה׃
@@ -239,6 +251,10 @@ Previous v0.4.60
 Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
 
 Previous v0.4.61
+
+Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
+
+Previous v0.4.62
 
 Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
 
@@ -300,6 +316,10 @@ Previous v0.4.61
 
 Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
 
+Previous v0.4.62
+
+Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
+
 ## 6 · HYB.GEN.013.006
 
 Hebrew display (MT/WLC): וְלֹא־נָשָׂ֥א אֹתָ֛ם הָאָ֖רֶץ לָשֶׁ֣בֶת יַחְדָּ֑ו כִּֽי־הָיָ֤ה רְכוּשָׁם֙ רָ֔ב וְלֹ֥א יָֽכְל֖וּ לָשֶׁ֥בֶת יַחְדָּֽו׃
@@ -356,6 +376,10 @@ Previous v0.4.61
 
 La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
 
+Previous v0.4.62
+
+La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
+
 ## 7 · HYB.GEN.013.007
 
 Hebrew display (MT/WLC): וַֽיְהִי־רִ֗יב בֵּ֚ין רֹעֵ֣י מִקְנֵֽה־אַבְרָ֔ם וּבֵ֖ין רֹעֵ֣י מִקְנֵה־ל֑וֹט וְהַֽכְּנַעֲנִי֙ וְהַפְּרִזִּ֔י אָ֖ז יֹשֵׁ֥ב בָּאָֽרֶץ׃
@@ -409,6 +433,10 @@ Previous v0.4.60
 Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
 
 Previous v0.4.61
+
+Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
+
+Previous v0.4.62
 
 Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
 
@@ -470,6 +498,10 @@ Previous v0.4.61
 
 Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
 
+Previous v0.4.62
+
+Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
+
 ## 9 · HYB.GEN.013.009
 
 Hebrew display (MT/WLC): הֲלֹ֤א כָל־הָאָ֨רֶץ֙ לְפָנֶ֔יךָ הִפָּ֥רֶד נָ֖א מֵעָלָ֑י אִם־הַשְּׂמֹ֣אל וְאֵימִ֔נָה וְאִם־הַיָּמִ֖ין וְאַשְׂמְאִֽילָה׃
@@ -523,6 +555,10 @@ Previous v0.4.60
 «¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
 
 Previous v0.4.61
+
+«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
+
+Previous v0.4.62
 
 «¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
 
@@ -584,6 +620,10 @@ Previous v0.4.61
 
 Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
 
+Previous v0.4.62
+
+Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
+
 ## 11 · HYB.GEN.013.011
 
 Hebrew display (MT/WLC): וַיִּבְחַר־ל֣וֹ ל֗וֹט אֵ֚ת כָּל־כִּכַּ֣ר הַיַּרְדֵּ֔ן וַיִּסַּ֥ע ל֖וֹט מִקֶּ֑דֶם וַיִּפָּ֣רְד֔וּ אִ֖ישׁ מֵעַ֥ל אָחִֽיו׃
@@ -639,6 +679,10 @@ Previous v0.4.60
 Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
 
 Previous v0.4.61
+
+Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
+
+Previous v0.4.62
 
 Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
 
@@ -700,6 +744,10 @@ Previous v0.4.61
 
 Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
 
+Previous v0.4.62
+
+Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
+
 ## 13 · HYB.GEN.013.013
 
 Hebrew display (MT/WLC): וְאַנְשֵׁ֣י סְדֹ֔ם רָעִ֖ים וְחַטָּאִ֑ים לַיהוָ֖ה מְאֹֽד׃
@@ -755,6 +803,10 @@ Previous v0.4.60
 Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
 
 Previous v0.4.61
+
+Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
+
+Previous v0.4.62
 
 Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
 
@@ -816,6 +868,10 @@ Previous v0.4.61
 
 Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
 
+Previous v0.4.62
+
+Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
+
 ## 15 · HYB.GEN.013.015
 
 Hebrew display (MT/WLC): כִּ֧י אֶת־כָּל־הָאָ֛רֶץ אֲשֶׁר־אַתָּ֥ה רֹאֶ֖ה לְךָ֣ אֶתְּנֶ֑נָּה וּֽלְזַרְעֲךָ֖ עַד־עוֹלָֽם׃
@@ -871,6 +927,10 @@ Previous v0.4.60
 «Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
 
 Previous v0.4.61
+
+«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
+
+Previous v0.4.62
 
 «Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
 
@@ -932,6 +992,10 @@ Previous v0.4.61
 
 «Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
 
+Previous v0.4.62
+
+«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
+
 ## 17 · HYB.GEN.013.017
 
 Hebrew display (MT/WLC): ק֚וּם הִתְהַלֵּ֣ךְ בָּאָ֔רֶץ לְאָרְכָּ֖הּ וּלְרָחְבָּ֑הּ כִּ֥י לְךָ֖ אֶתְּנֶֽנָּה׃
@@ -987,6 +1051,10 @@ Previous v0.4.60
 «Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
 
 Previous v0.4.61
+
+«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
+
+Previous v0.4.62
 
 «Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
 
@@ -1048,13 +1116,17 @@ Previous v0.4.61
 
 Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
 
+Previous v0.4.62
+
+Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
+
 ## Notes
 
 La selección es provisional; no establece la redacción más antigua ni una revisión especializada completa.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 13:1–18 (es), research pilot v0.4.62. https://yangs777.github.io/hansam-bible/es/genesis-13/
+Hansam Yang. Original Bible: Genesis 13:1–18 (es), research pilot v0.4.63. https://yangs777.github.io/hansam-bible/es/genesis-13/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

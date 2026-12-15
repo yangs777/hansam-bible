@@ -1,6 +1,6 @@
 # Genesis 10:1–32
 
-Hansam Yang · Original Bible · v0.4.62
+Hansam Yang · Original Bible · v0.4.63
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -100,6 +100,10 @@ Previous v0.4.61
 
 These are the family lines of Noah’s sons, Shem, Ham and Japheth. Sons were born to them after the flood.
 
+Previous v0.4.62
+
+These are the family lines of Noah’s sons, Shem, Ham and Japheth. Sons were born to them after the flood.
+
 ## 2 · HYB.GEN.010.002
 
 Hebrew display (MT/WLC): בְּנֵ֣י יֶ֔פֶת גֹּ֣מֶר וּמָג֔וֹג וּמָדַ֖י וְיָוָ֣ן וְתֻבָ֑ל וּמֶ֖שֶׁךְ וְתִירָֽס׃
@@ -188,6 +192,10 @@ Previous v0.4.61
 
 The sons of Japheth were Gomer, Magog, Madai, Javan, Tubal, Meshech and Tiras.
 
+Previous v0.4.62
+
+The sons of Japheth were Gomer, Magog, Madai, Javan, Tubal, Meshech and Tiras.
+
 ## 3 · HYB.GEN.010.003
 
 Hebrew display (MT/WLC): וּבְנֵ֖י גֹּ֑מֶר אַשְׁכֲּנַ֥ז וְרִיפַ֖ת וְתֹגַרְמָֽה׃
@@ -271,6 +279,10 @@ Previous v0.4.60
 The sons of Gomer were Ashkenaz, Riphath and Togarmah.
 
 Previous v0.4.61
+
+The sons of Gomer were Ashkenaz, Riphath and Togarmah.
+
+Previous v0.4.62
 
 The sons of Gomer were Ashkenaz, Riphath and Togarmah.
 
@@ -362,6 +374,10 @@ Previous v0.4.61
 
 The sons of Javan were Elishah, Tarshish, Kittim and Dodanim.
 
+Previous v0.4.62
+
+The sons of Javan were Elishah, Tarshish, Kittim and Dodanim.
+
 ## 5 · HYB.GEN.010.005
 
 Hebrew display (MT/WLC): מֵ֠אֵלֶּה נִפְרְד֞וּ אִיֵּ֤י הַגּוֹיִם֙ בְּאַרְצֹתָ֔ם אִ֖ישׁ לִלְשֹׁנ֑וֹ לְמִשְׁפְּחֹתָ֖ם בְּגוֹיֵהֶֽם׃
@@ -447,6 +463,10 @@ Previous v0.4.60
 From these the coastland peoples spread out in their lands, each according to its language, by their clans within their nations.
 
 Previous v0.4.61
+
+From these the coastland peoples spread out in their lands, each according to its language, by their clans within their nations.
+
+Previous v0.4.62
 
 From these the coastland peoples spread out in their lands, each according to its language, by their clans within their nations.
 
@@ -538,6 +558,10 @@ Previous v0.4.61
 
 The sons of Ham were Cush, Mizraim, Put and Canaan.
 
+Previous v0.4.62
+
+The sons of Ham were Cush, Mizraim, Put and Canaan.
+
 ## 7 · HYB.GEN.010.007
 
 Hebrew display (MT/WLC): וּבְנֵ֣י כ֔וּשׁ סְבָא֙ וַֽחֲוִילָ֔ה וְסַבְתָּ֥ה וְרַעְמָ֖ה וְסַבְתְּכָ֑א וּבְנֵ֥י רַעְמָ֖ה שְׁבָ֥א וּדְדָֽן׃
@@ -626,6 +650,10 @@ Previous v0.4.61
 
 The sons of Cush were Seba, Havilah, Sabtah, Raamah and Sabteca. The sons of Raamah were Sheba and Dedan.
 
+Previous v0.4.62
+
+The sons of Cush were Seba, Havilah, Sabtah, Raamah and Sabteca. The sons of Raamah were Sheba and Dedan.
+
 ## 8 · HYB.GEN.010.008
 
 Hebrew display (MT/WLC): וְכ֖וּשׁ יָלַ֣ד אֶת־נִמְרֹ֑ד ה֣וּא הֵחֵ֔ל לִֽהְי֥וֹת גִּבֹּ֖ר בָּאָֽרֶץ׃
@@ -707,6 +735,10 @@ Previous v0.4.60
 Cush fathered Nimrod. He began to be a mighty man on the earth.
 
 Previous v0.4.61
+
+Cush fathered Nimrod. He began to be a mighty man on the earth.
+
+Previous v0.4.62
 
 Cush fathered Nimrod. He began to be a mighty man on the earth.
 
@@ -794,6 +826,10 @@ Previous v0.4.61
 
 He was a mighty hunter before YHWH. That is why it is said, “Like Nimrod, a mighty hunter before YHWH.”
 
+Previous v0.4.62
+
+He was a mighty hunter before YHWH. That is why it is said, “Like Nimrod, a mighty hunter before YHWH.”
+
 ## 10 · HYB.GEN.010.010
 
 Hebrew display (MT/WLC): וַתְּהִ֨י רֵאשִׁ֤ית מַמְלַכְתּוֹ֙ בָּבֶ֔ל וְאֶ֖רֶךְ וְאַכַּ֣ד וְכַלְנֵ֑ה בְּאֶ֖רֶץ שִׁנְעָֽר׃
@@ -875,6 +911,10 @@ Previous v0.4.60
 The beginning of his kingdom was Babel, Erech, Accad and Calneh, in the land of Shinar.
 
 Previous v0.4.61
+
+The beginning of his kingdom was Babel, Erech, Accad and Calneh, in the land of Shinar.
+
+Previous v0.4.62
 
 The beginning of his kingdom was Babel, Erech, Accad and Calneh, in the land of Shinar.
 
@@ -962,6 +1002,10 @@ Previous v0.4.61
 
 From that land Asshur went out and built Nineveh, Rehoboth-ir and Calah.
 
+Previous v0.4.62
+
+From that land Asshur went out and built Nineveh, Rehoboth-ir and Calah.
+
 ## 12 · HYB.GEN.010.012
 
 Hebrew display (MT/WLC): וְֽאֶת־רֶ֔סֶן בֵּ֥ין נִֽינְוֵ֖ה וּבֵ֣ין כָּ֑לַח הִ֖וא הָעִ֥יר הַגְּדֹלָֽה׃
@@ -1043,6 +1087,10 @@ Previous v0.4.60
 He also built Resen between Nineveh and Calah. This is the great city.
 
 Previous v0.4.61
+
+He also built Resen between Nineveh and Calah. This is the great city.
+
+Previous v0.4.62
 
 He also built Resen between Nineveh and Calah. This is the great city.
 
@@ -1130,6 +1178,10 @@ Previous v0.4.61
 
 Mizraim fathered the Ludim, Anamim, Lehabim and Naphtuhim.
 
+Previous v0.4.62
+
+Mizraim fathered the Ludim, Anamim, Lehabim and Naphtuhim.
+
 ## 14 · HYB.GEN.010.014
 
 Hebrew display (MT/WLC): וְֽאֶת־פַּתְרֻסִ֞ים וְאֶת־כַּסְלֻחִ֗ים אֲשֶׁ֨ר יָצְא֥וּ מִשָּׁ֛ם פְּלִשְׁתִּ֖ים וְאֶת־כַּפְתֹּרִֽים׃
@@ -1214,6 +1266,10 @@ Previous v0.4.61
 
 He also fathered the Pathrusim, the Casluhim—from whom the Philistines came—and the Caphtorim.
 
+Previous v0.4.62
+
+He also fathered the Pathrusim, the Casluhim—from whom the Philistines came—and the Caphtorim.
+
 ## 15 · HYB.GEN.010.015
 
 Hebrew display (MT/WLC): וּכְנַ֗עַן יָלַ֛ד אֶת־צִידֹ֥ן בְּכֹר֖וֹ וְאֶת־חֵֽת׃
@@ -1293,6 +1349,10 @@ Previous v0.4.60
 Canaan fathered Sidon his firstborn and Heth.
 
 Previous v0.4.61
+
+Canaan fathered Sidon his firstborn and Heth.
+
+Previous v0.4.62
 
 Canaan fathered Sidon his firstborn and Heth.
 
@@ -1380,6 +1440,10 @@ Previous v0.4.61
 
 He also fathered the Jebusite, the Amorite and the Girgashite.
 
+Previous v0.4.62
+
+He also fathered the Jebusite, the Amorite and the Girgashite.
+
 ## 17 · HYB.GEN.010.017
 
 Hebrew display (MT/WLC): וְאֶת־הַֽחִוִּ֥י וְאֶת־הַֽעַרְקִ֖י וְאֶת־הַסִּינִֽי׃
@@ -1464,6 +1528,10 @@ Previous v0.4.61
 
 He also fathered the Hivite, the Arkite and the Sinite.
 
+Previous v0.4.62
+
+He also fathered the Hivite, the Arkite and the Sinite.
+
 ## 18 · HYB.GEN.010.018
 
 Hebrew display (MT/WLC): וְאֶת־הָֽאַרְוָדִ֥י וְאֶת־הַצְּמָרִ֖י וְאֶת־הַֽחֲמָתִ֑י וְאַחַ֣ר נָפֹ֔צוּ מִשְׁפְּח֖וֹת הַֽכְּנַעֲנִֽי׃
@@ -1541,6 +1609,10 @@ Previous v0.4.60
 He also fathered the Arvadite, the Zemarite and the Hamathite. Afterward the clans of the Canaanites spread out.
 
 Previous v0.4.61
+
+He also fathered the Arvadite, the Zemarite and the Hamathite. Afterward the clans of the Canaanites spread out.
+
+Previous v0.4.62
 
 He also fathered the Arvadite, the Zemarite and the Hamathite. Afterward the clans of the Canaanites spread out.
 
@@ -1624,6 +1696,10 @@ Previous v0.4.61
 
 The territory of the Canaanites extended from Sidon toward Gerar as far as Gaza, and toward Sodom, Gomorrah, Admah and Zeboiim as far as Lasha.
 
+Previous v0.4.62
+
+The territory of the Canaanites extended from Sidon toward Gerar as far as Gaza, and toward Sodom, Gomorrah, Admah and Zeboiim as far as Lasha.
+
 ## 20 · HYB.GEN.010.020
 
 Hebrew display (MT/WLC): אֵ֣לֶּה בְנֵי־חָ֔ם לְמִשְׁפְּחֹתָ֖ם לִלְשֹֽׁנֹתָ֑ם בְּאַרְצֹתָ֖ם בְּגוֹיֵהֶֽם׃
@@ -1699,6 +1775,10 @@ Previous v0.4.60
 These are the descendants of Ham, by their clans and languages, in their lands and nations.
 
 Previous v0.4.61
+
+These are the descendants of Ham, by their clans and languages, in their lands and nations.
+
+Previous v0.4.62
 
 These are the descendants of Ham, by their clans and languages, in their lands and nations.
 
@@ -1782,6 +1862,10 @@ Previous v0.4.61
 
 Children were also born to Shem, the ancestor of all the descendants of Eber and the brother of Japheth the elder.
 
+Previous v0.4.62
+
+Children were also born to Shem, the ancestor of all the descendants of Eber and the brother of Japheth the elder.
+
 ## 22 · HYB.GEN.010.022
 
 Hebrew display (MT/WLC): בְּנֵ֥י שֵׁ֖ם עֵילָ֣ם וְאַשּׁ֑וּר וְאַרְפַּכְשַׁ֖ד וְל֥וּד וַֽאֲרָֽם׃
@@ -1859,6 +1943,10 @@ Previous v0.4.60
 The sons of Shem were Elam, Asshur, Arpachshad, Lud and Aram.
 
 Previous v0.4.61
+
+The sons of Shem were Elam, Asshur, Arpachshad, Lud and Aram.
+
+Previous v0.4.62
 
 The sons of Shem were Elam, Asshur, Arpachshad, Lud and Aram.
 
@@ -1942,6 +2030,10 @@ Previous v0.4.61
 
 The sons of Aram were Uz, Hul, Gether and Mash.
 
+Previous v0.4.62
+
+The sons of Aram were Uz, Hul, Gether and Mash.
+
 ## 24 · HYB.GEN.010.024
 
 Hebrew display (MT/WLC): וְאַרְפַּכְשַׁ֖ד יָלַ֣ד אֶת־שָׁ֑לַח וְשֶׁ֖לַח יָלַ֥ד אֶת־עֵֽבֶר׃
@@ -2019,6 +2111,10 @@ Previous v0.4.60
 Arpachshad fathered Shelah, and Shelah fathered Eber.
 
 Previous v0.4.61
+
+Arpachshad fathered Shelah, and Shelah fathered Eber.
+
+Previous v0.4.62
 
 Arpachshad fathered Shelah, and Shelah fathered Eber.
 
@@ -2102,6 +2198,10 @@ Previous v0.4.61
 
 Two sons were born to Eber. One was named Peleg, because in his days the earth was divided; his brother was named Joktan.
 
+Previous v0.4.62
+
+Two sons were born to Eber. One was named Peleg, because in his days the earth was divided; his brother was named Joktan.
+
 ## 26 · HYB.GEN.010.026
 
 Hebrew display (MT/WLC): וְיָקְטָ֣ן יָלַ֔ד אֶת־אַלְמוֹדָ֖ד וְאֶת־שָׁ֑לֶף וְאֶת־חֲצַרְמָ֖וֶת וְאֶת־יָֽרַח׃
@@ -2179,6 +2279,10 @@ Previous v0.4.60
 Joktan fathered Almodad, Sheleph, Hazarmaveth and Jerah.
 
 Previous v0.4.61
+
+Joktan fathered Almodad, Sheleph, Hazarmaveth and Jerah.
+
+Previous v0.4.62
 
 Joktan fathered Almodad, Sheleph, Hazarmaveth and Jerah.
 
@@ -2262,6 +2366,10 @@ Previous v0.4.61
 
 He also fathered Hadoram, Uzal and Diklah.
 
+Previous v0.4.62
+
+He also fathered Hadoram, Uzal and Diklah.
+
 ## 28 · HYB.GEN.010.028
 
 Hebrew display (MT/WLC): וְאֶת־עוֹבָ֥ל וְאֶת־אֲבִֽימָאֵ֖ל וְאֶת־שְׁבָֽא׃
@@ -2338,6 +2446,10 @@ Previous v0.4.61
 
 He also fathered Obal, Abimael and Sheba.
 
+Previous v0.4.62
+
+He also fathered Obal, Abimael and Sheba.
+
 ## 29 · HYB.GEN.010.029
 
 Hebrew display (MT/WLC): וְאֶת־אוֹפִ֥ר וְאֶת־חֲוִילָ֖ה וְאֶת־יוֹבָ֑ב כָּל־אֵ֖לֶּה בְּנֵ֥י יָקְטָֽן׃
@@ -2409,6 +2521,10 @@ Previous v0.4.60
 He also fathered Ophir, Havilah and Jobab. All these were the sons of Joktan.
 
 Previous v0.4.61
+
+He also fathered Ophir, Havilah and Jobab. All these were the sons of Joktan.
+
+Previous v0.4.62
 
 He also fathered Ophir, Havilah and Jobab. All these were the sons of Joktan.
 
@@ -2488,6 +2604,10 @@ Previous v0.4.61
 
 Their dwelling area extended from Mesha toward Sephar, the hill country of the east.
 
+Previous v0.4.62
+
+Their dwelling area extended from Mesha toward Sephar, the hill country of the east.
+
 ## 31 · HYB.GEN.010.031
 
 Hebrew display (MT/WLC): אֵ֣לֶּה בְנֵי־שֵׁ֔ם לְמִשְׁפְּחֹתָ֖ם לִלְשֹׁנֹתָ֑ם בְּאַרְצֹתָ֖ם לְגוֹיֵהֶֽם׃
@@ -2559,6 +2679,10 @@ Previous v0.4.60
 These are the descendants of Shem, according to their clans, languages and nations, in their lands.
 
 Previous v0.4.61
+
+These are the descendants of Shem, according to their clans, languages and nations, in their lands.
+
+Previous v0.4.62
 
 These are the descendants of Shem, according to their clans, languages and nations, in their lands.
 
@@ -2638,13 +2762,17 @@ Previous v0.4.61
 
 These are the clans of Noah’s sons, according to their genealogies, within their nations. From these the nations separated and spread out over the earth after the flood.
 
+Previous v0.4.62
+
+These are the clans of Noah’s sons, according to their genealogies, within their nations. From these the nations separated and spread out over the earth after the flood.
+
 ## Notes
 
 The selection is provisional. It establishes neither the earliest wording nor completed specialist review. Textual evidence, access gaps and actual model opinions are preserved.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 10:1–32 (en), research pilot v0.4.62. https://yangs777.github.io/hansam-bible/en/genesis-10/
+Hansam Yang. Original Bible: Genesis 10:1–32 (en), research pilot v0.4.63. https://yangs777.github.io/hansam-bible/en/genesis-10/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

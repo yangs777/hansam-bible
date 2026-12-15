@@ -1,6 +1,6 @@
 # Genesis 15
 
-Hansam Yang · Original Bible · v0.4.62
+Hansam Yang · Original Bible · v0.4.63
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -58,6 +58,10 @@ Previous v0.4.61
 
 After these things, the word of the LORD came to Abram in a vision: “Do not be afraid, Abram. I am your shield; your reward will be very great.”
 
+Previous v0.4.62
+
+After these things, the word of the LORD came to Abram in a vision: “Do not be afraid, Abram. I am your shield; your reward will be very great.”
+
 ## 2 · HYB.GEN.015.002
 
 Hebrew display (MT/WLC): וַיֹּ֣אמֶר אַבְרָ֗ם אֲדֹנָ֤י יֱהוִה֙ מַה־תִּתֶּן־לִ֔י וְאָנֹכִ֖י הוֹלֵ֣ךְ עֲרִירִ֑י וּבֶן־מֶ֣שֶׁק בֵּיתִ֔י ה֖וּא דַּמֶּ֥שֶׂק אֱלִיעֶֽזֶר׃
@@ -101,6 +105,10 @@ Previous v0.4.60
 Abram said, “Lord GOD, what will you give me? I remain childless, and the steward of my household is Eliezer of Damascus.”
 
 Previous v0.4.61
+
+Abram said, “Lord GOD, what will you give me? I remain childless, and the steward of my household is Eliezer of Damascus.”
+
+Previous v0.4.62
 
 Abram said, “Lord GOD, what will you give me? I remain childless, and the steward of my household is Eliezer of Damascus.”
 
@@ -150,6 +158,10 @@ Previous v0.4.61
 
 Abram said, “Look, you have given me no offspring, and look, a member of my household will inherit from me.”
 
+Previous v0.4.62
+
+Abram said, “Look, you have given me no offspring, and look, a member of my household will inherit from me.”
+
 ## 4 · HYB.GEN.015.004
 
 Hebrew display (MT/WLC): וְהִנֵּ֨ה דְבַר־יְהוָ֤ה אֵלָיו֙ לֵאמֹ֔ר לֹ֥א יִֽירָשְׁךָ֖ זֶ֑ה כִּי־אִם֙ אֲשֶׁ֣ר יֵצֵ֣א מִמֵּעֶ֔יךָ ה֖וּא יִֽירָשֶֽׁךָ׃
@@ -193,6 +205,10 @@ Previous v0.4.60
 Look, the word of the LORD came to him: “This man will not be your heir; only one who comes from your own body—he will be your heir.”
 
 Previous v0.4.61
+
+Look, the word of the LORD came to him: “This man will not be your heir; only one who comes from your own body—he will be your heir.”
+
+Previous v0.4.62
 
 Look, the word of the LORD came to him: “This man will not be your heir; only one who comes from your own body—he will be your heir.”
 
@@ -242,6 +258,10 @@ Previous v0.4.61
 
 He brought him outside and said, “Look now up at the sky, and count the stars, if you can count them.” Then he said to him, “So shall your offspring be.”
 
+Previous v0.4.62
+
+He brought him outside and said, “Look now up at the sky, and count the stars, if you can count them.” Then he said to him, “So shall your offspring be.”
+
 ## 6 · HYB.GEN.015.006
 
 Hebrew display (MT/WLC): וְהֶאֱמִ֖ן בַּֽיהוָ֑ה וַיַּחְשְׁבֶ֥הָ לּ֖וֹ צְדָקָֽה׃
@@ -285,6 +305,10 @@ Previous v0.4.60
 Abram trusted the LORD, and the LORD reckoned it to him as righteousness.
 
 Previous v0.4.61
+
+Abram trusted the LORD, and the LORD reckoned it to him as righteousness.
+
+Previous v0.4.62
 
 Abram trusted the LORD, and the LORD reckoned it to him as righteousness.
 
@@ -334,6 +358,10 @@ Previous v0.4.61
 
 He said to him, “I am the LORD, who brought you out of Ur of the Chaldeans to give you this land to possess.”
 
+Previous v0.4.62
+
+He said to him, “I am the LORD, who brought you out of Ur of the Chaldeans to give you this land to possess.”
+
 ## 8 · HYB.GEN.015.008
 
 Hebrew display (MT/WLC): וַיֹּאמַ֑ר אֲדֹנָ֣י יֱהוִ֔ה בַּמָּ֥ה אֵדַ֖ע כִּ֥י אִֽירָשֶֽׁנָּה׃
@@ -375,6 +403,10 @@ Previous v0.4.60
 He said, “Lord GOD, how can I know that I will possess it?”
 
 Previous v0.4.61
+
+He said, “Lord GOD, how can I know that I will possess it?”
+
+Previous v0.4.62
 
 He said, “Lord GOD, how can I know that I will possess it?”
 
@@ -424,6 +456,10 @@ Previous v0.4.61
 
 He said to him, “Bring me a three-year-old heifer, a three-year-old female goat, a three-year-old ram, a turtledove, and a young pigeon.”
 
+Previous v0.4.62
+
+He said to him, “Bring me a three-year-old heifer, a three-year-old female goat, a three-year-old ram, a turtledove, and a young pigeon.”
+
 ## 10 · HYB.GEN.015.010
 
 Hebrew display (MT/WLC): וַיִּֽקַּֽח־ל֣וֹ אֶת־כָּל־אֵ֗לֶּה וַיְבַתֵּ֤ר אֹתָם֙ בַּתָּ֔וֶךְ וַיִּתֵּ֥ן אִישׁ־בִּתְר֖וֹ לִקְרַ֣את רֵעֵ֑הוּ וְאֶת־הַצִפֹּ֖ר לֹ֥א בָתָֽר׃
@@ -467,6 +503,10 @@ Previous v0.4.60
 Abram took all these for him, split them down the middle, and laid each half opposite the other. But he did not split the birds.
 
 Previous v0.4.61
+
+Abram took all these for him, split them down the middle, and laid each half opposite the other. But he did not split the birds.
+
+Previous v0.4.62
 
 Abram took all these for him, split them down the middle, and laid each half opposite the other. But he did not split the birds.
 
@@ -516,6 +556,10 @@ Previous v0.4.61
 
 Birds of prey came down on the carcasses, and Abram drove them away.
 
+Previous v0.4.62
+
+Birds of prey came down on the carcasses, and Abram drove them away.
+
 ## 12 · HYB.GEN.015.012
 
 Hebrew display (MT/WLC): וַיְהִ֤י הַשֶּׁ֨מֶשׁ֙ לָב֔וֹא וְתַרְדֵּמָ֖ה נָפְלָ֣ה עַל־אַבְרָ֑ם וְהִנֵּ֥ה אֵימָ֛ה חֲשֵׁכָ֥ה גְדֹלָ֖ה נֹפֶ֥לֶת עָלָֽיו׃
@@ -559,6 +603,10 @@ Previous v0.4.60
 As the sun was about to set, a deep sleep fell on Abram, and behold, dread and great darkness were falling upon him.
 
 Previous v0.4.61
+
+As the sun was about to set, a deep sleep fell on Abram, and behold, dread and great darkness were falling upon him.
+
+Previous v0.4.62
 
 As the sun was about to set, a deep sleep fell on Abram, and behold, dread and great darkness were falling upon him.
 
@@ -608,6 +656,10 @@ Previous v0.4.61
 
 He said to Abram, “Know for certain that your offspring will be strangers in a land not their own and will serve its people, who will oppress them, for four hundred years.
 
+Previous v0.4.62
+
+He said to Abram, “Know for certain that your offspring will be strangers in a land not their own and will serve its people, who will oppress them, for four hundred years.
+
 ## 14 · HYB.GEN.015.014
 
 Hebrew display (MT/WLC): וְגַ֧ם אֶת־הַגּ֛וֹי אֲשֶׁ֥ר יַעֲבֹ֖דוּ דָּ֣ן אָנֹ֑כִי וְאַחֲרֵי־כֵ֥ן יֵצְא֖וּ בִּרְכֻ֥שׁ גָּדֽוֹל׃
@@ -651,6 +703,10 @@ Previous v0.4.60
 But I will also judge the nation that they will serve, and afterward they will come out with great possessions.
 
 Previous v0.4.61
+
+But I will also judge the nation that they will serve, and afterward they will come out with great possessions.
+
+Previous v0.4.62
 
 But I will also judge the nation that they will serve, and afterward they will come out with great possessions.
 
@@ -700,6 +756,10 @@ Previous v0.4.61
 
 As for you, you will go to your ancestors in peace and be buried at a good old age.
 
+Previous v0.4.62
+
+As for you, you will go to your ancestors in peace and be buried at a good old age.
+
 ## 16 · HYB.GEN.015.016
 
 Hebrew display (MT/WLC): וְד֥וֹר רְבִיעִ֖י יָשׁ֣וּבוּ הֵ֑נָּה כִּ֧י לֹא־שָׁלֵ֛ם עֲוֺ֥ן הָאֱמֹרִ֖י עַד־הֵֽנָּה׃
@@ -743,6 +803,10 @@ Previous v0.4.60
 In the fourth generation they will return here, for the iniquity of the Amorites is not yet complete.”
 
 Previous v0.4.61
+
+In the fourth generation they will return here, for the iniquity of the Amorites is not yet complete.”
+
+Previous v0.4.62
 
 In the fourth generation they will return here, for the iniquity of the Amorites is not yet complete.”
 
@@ -792,6 +856,10 @@ Previous v0.4.61
 
 When the sun had set and darkness had fallen, behold, a smoking oven and a flaming torch passed between these pieces.
 
+Previous v0.4.62
+
+When the sun had set and darkness had fallen, behold, a smoking oven and a flaming torch passed between these pieces.
+
 ## 18 · HYB.GEN.015.018
 
 Hebrew display (MT/WLC): בַּיּ֣וֹם הַה֗וּא כָּרַ֧ת יְהוָ֛ה אֶת־אַבְרָ֖ם בְּרִ֣ית לֵאמֹ֑ר לְזַרְעֲךָ֗ נָתַ֨תִּי֙ אֶת־הָאָ֣רֶץ הַזֹּ֔את מִנְּהַ֣ר מִצְרַ֔יִם עַד־הַנָּהָ֥ר הַגָּדֹ֖ל נְהַר־פְּרָֽת׃
@@ -835,6 +903,10 @@ Previous v0.4.60
 On that day the LORD made a covenant with Abram, saying, “I give this land to your offspring, from the river of Egypt to the great river, the river Euphrates:
 
 Previous v0.4.61
+
+On that day the LORD made a covenant with Abram, saying, “I give this land to your offspring, from the river of Egypt to the great river, the river Euphrates:
+
+Previous v0.4.62
 
 On that day the LORD made a covenant with Abram, saying, “I give this land to your offspring, from the river of Egypt to the great river, the river Euphrates:
 
@@ -884,6 +956,10 @@ Previous v0.4.61
 
 the land of the Kenites, the Kenizzites, the Kadmonites,
 
+Previous v0.4.62
+
+the land of the Kenites, the Kenizzites, the Kadmonites,
+
 ## 20 · HYB.GEN.015.020
 
 Hebrew display (MT/WLC): וְאֶת־הַחִתִּ֥י וְאֶת־הַפְּרִזִּ֖י וְאֶת־הָרְפָאִֽים׃
@@ -927,6 +1003,10 @@ Previous v0.4.60
 the Hittites, the Perizzites, the Rephaim,
 
 Previous v0.4.61
+
+the Hittites, the Perizzites, the Rephaim,
+
+Previous v0.4.62
 
 the Hittites, the Perizzites, the Rephaim,
 
@@ -976,13 +1056,17 @@ Previous v0.4.61
 
 the Amorites, the Canaanites, the Girgashites, and the Jebusites.”
 
+Previous v0.4.62
+
+the Amorites, the Canaanites, the Girgashites, and the Jebusites.”
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 15:1–21 (en), research pilot v0.4.62. https://yangs777.github.io/hansam-bible/en/genesis-15/
+Hansam Yang. Original Bible: Genesis 15:1–21 (en), research pilot v0.4.63. https://yangs777.github.io/hansam-bible/en/genesis-15/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
