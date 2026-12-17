@@ -1,6 +1,6 @@
 # Traducción al español en pausa: consulte la versión en inglés.
 
-Hansam Yang · Original Bible · v0.4.63
+Hansam Yang · Original Bible · v0.4.64
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -50,6 +50,10 @@ Previous v0.4.62
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 2 · HYB.GEN.017.002
 
 Hebrew display (MT/WLC): וְאֶתְּנָ֥ה בְרִיתִ֖י בֵּינִ֣י וּבֵינֶ֑ךָ וְאַרְבֶּ֥ה אוֹתְךָ֖ בִּמְאֹ֥ד מְאֹֽד׃
@@ -85,6 +89,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 독립초기안
 Counterargument (Korean): 자손은 문맥이나 명시 목적어는 너. 약속을 명령 이행의 자동 보상으로 단정하지 않음.
 
 Previous v0.4.62
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.63
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -126,6 +134,10 @@ Previous v0.4.62
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 4 · HYB.GEN.017.004
 
 Hebrew display (MT/WLC): אֲנִ֕י הִנֵּ֥ה בְרִיתִ֖י אִתָּ֑ךְ וְהָיִ֕יתָ לְאַ֖ב הֲמ֥וֹן גּוֹיִֽם׃
@@ -161,6 +173,10 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 독립초기안
 Counterargument (Korean): אתך 형태분석 여성 표시는 실제 수신자 남성을 바꾸는 증거가 아님. 현대 민족국가로 한정하지 않음.
 
 Previous v0.4.62
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.63
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -202,6 +218,10 @@ Previous v0.4.62
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 6 · HYB.GEN.017.006
 
 Hebrew display (MT/WLC): וְהִפְרֵתִ֤י אֹֽתְךָ֙ בִּמְאֹ֣ד מְאֹ֔ד וּנְתַתִּ֖יךָ לְגוֹיִ֑ם וּמְלָכִ֖ים מִמְּךָ֥ יֵצֵֽאוּ׃
@@ -235,6 +255,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 영어 각주 대안이 본문과 가까움을 밝히는 Gemini 수정수용. 한국어의 민족 기원 풀이는 출현동사 추가 이문이 아니라 נתן+ל 의미풀이임을 구별.
 
 Counterargument (Korean): 생물학적 출산만으로 민족이 됨을 한정하지 않는다.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 7 · HYB.GEN.017.007
 
@@ -270,6 +294,10 @@ Final opinion (Korean original): GPT 실제 최종의견: Swete25쪽에는 ἐμ
 
 Counterargument (Korean): עולם의 영속은 문맥적이며 현대 시간철학으로 확정하지 않는다.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 8 · HYB.GEN.017.008
 
 Hebrew display (MT/WLC): וְנָתַתִּ֣י לְ֠ךָ וּלְזַרְעֲךָ֨ אַחֲרֶ֜יךָ אֵ֣ת ׀ אֶ֣רֶץ מְגֻרֶ֗יךָ אֵ֚ת כָּל־אֶ֣רֶץ כְּנַ֔עַן לַאֲחֻזַּ֖ת עוֹלָ֑ם וְהָיִ֥יתִי לָהֶ֖ם לֵאלֹהִֽים׃
@@ -303,6 +331,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 거류와 소유·마지막 복수 유지. 복수 거류명사를 한국어 상태로 옮긴 점은 각주에서 설명.
 
 Counterargument (Korean): 소유 약속을 현행 국경·정책 판정으로 확대하지 않는다.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 9 · HYB.GEN.017.009
 
@@ -338,6 +370,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 요구문맥의 지켜
 
 Counterargument (Korean): 미완료형 미래도 가능하나 언약 요구 문맥을 따른다.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 10 · HYB.GEN.017.010
 
 Hebrew display (MT/WLC): זֹ֣את בְּרִיתִ֞י אֲשֶׁ֣ר תִּשְׁמְר֗וּ בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֥ין זַרְעֲךָ֖ אַחֲרֶ֑יךָ הִמּ֥וֹל לָכֶ֖ם כָּל־זָכָֽר׃
@@ -371,6 +407,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 너희/네 전환·내 언약 유지. 그리스어 세대 어구 추가는 대안각주. 서로 독립사본처럼 그리스어 두 전사를 세지 않음.
 
 Counterargument (Korean): 할례와 언약의 관계를 단순 비유나 현대 의료 권고로 환원하지 않는다.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 11 · HYB.GEN.017.011
 
@@ -406,6 +446,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 영어수동 수정과
 
 Counterargument (Korean): 한국어 수동은 수신자의 의무를 지우지 않으나 시술 주체는 특정하지 않는다.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 12 · HYB.GEN.017.012
 
 Hebrew display (MT/WLC): וּבֶן־שְׁמֹנַ֣ת יָמִ֗ים יִמּ֥וֹל לָכֶ֛ם כָּל־זָכָ֖ר לְדֹרֹתֵיכֶ֑ם יְלִ֣יד בָּ֔יִת וּמִקְנַת־כֶּ֨סֶף֙ מִכֹּ֣ל בֶּן־נֵכָ֔ר אֲשֶׁ֛ר לֹ֥א מִֽזַּרְעֲךָ֖ הֽוּא׃
@@ -439,6 +483,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 종은 문맥보충임을 각주명시. 여드레 의학적 근거는 원문에 없어 채택제외. 관계절 수식범위 반론 보존.
 
 Counterargument (Korean): 종은 문맥 보충. 관계절은 외국인 또는 구입대상의 설명으로 읽을 여지가 있다.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 13 · HYB.GEN.017.013
 
@@ -474,6 +522,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 살에 새겨져를 �
 
 Counterargument (Korean): 새겨져는 살에 있다는 뜻의 풀이로 별도 문신·새김행위를 뜻하지 않는다.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 14 · HYB.GEN.017.014
 
 Hebrew display (MT/WLC): וְעָרֵ֣ל ׀ זָכָ֗ר אֲשֶׁ֤ר לֹֽא־יִמּוֹל֙ אֶת־בְּשַׂ֣ר עָרְלָת֔וֹ וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵעַמֶּ֑יהָ אֶת־בְּרִיתִ֖י הֵפַֽר׃
@@ -507,6 +559,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: SP·그리스어 공동 여드레째 읽기가 유력반론임을 공개. 첨가방향 단정없이 고정저본 잠정선택,보류하지 않음. 끊김의 집행은 미확정.
 
 Counterargument (Korean): 끊김의 집행방식을 사형·추방으로 단정하지 않는다. 이문은 직접열람 후 각주.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 15 · HYB.GEN.017.015
 
@@ -542,6 +598,10 @@ Final opinion (Korean original): GPT 실제 최종의견: Swete26쪽 οὐ κλ�
 
 Counterargument (Korean): כי의 오히려/왜냐하면 가능, 원문에 이름어원 해설은 없다.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 16 · HYB.GEN.017.016
 
 Hebrew display (MT/WLC): וּבֵרַכְתִּ֣י אֹתָ֔הּ וְגַ֨ם נָתַ֧תִּי מִמֶּ֛נָּה לְךָ֖ בֵּ֑ן וּבֵֽרַכְתִּ֨יהָ֙ וְהָֽיְתָ֣ה לְגוֹיִ֔ם מַלְכֵ֥י עַמִּ֖ים מִמֶּ֥נָּה יִהְיֽוּ׃
@@ -575,6 +635,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: Gemini 최종수정 수용: ko/en을 여성지시와 민족들이 되다로 통일. 은유적 출산기원 풀이를 각주에 설명. SP의 혼합형을 전체남성으로 일반화하지 않음.
 
 Counterargument (Korean): 고대번역 대명사 차이는 실제열람 전 미검증. היו의 되다도 번역가능.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 17 · HYB.GEN.017.017
 
@@ -610,6 +674,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 비인칭 수동과 �
 
 Counterargument (Korean): 기쁨·불신 어느 정서를 웃음 동사만으로 확정하지 않는다.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 18 · HYB.GEN.017.018
 
 Hebrew display (MT/WLC): וַיֹּ֥אמֶר אַבְרָהָ֖ם אֶל־הָֽאֱלֹהִ֑ים ל֥וּ יִשְׁמָעֵ֖אל יִחְיֶ֥ה לְפָנֶֽיךָ׃
@@ -643,6 +711,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 주님은 2인칭 수신자에 대한 한국어 경칭풀이이며 히브리어 별도 신명 추가가 아님을 각주명시. 그리스어 명령형을 히브리어 원형 복원으로 과장하지 않음.
 
 Counterargument (Korean): 번영·축복은 문맥적 의역이며 이스마엘로 충분하다는 뜻을 본문에 넣지 않는다.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 19 · HYB.GEN.017.019
 
@@ -678,6 +750,10 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini 최종의 한�
 
 Counterargument (Korean): 아니다/그러나라는 교정 대답도 가능. 이삭 이름풀이가 여기 명시된 것은 아님.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 20 · HYB.GEN.017.020
 
 Hebrew display (MT/WLC): וּֽלְיִשְׁמָעֵ֘אל שְׁמַעְתִּיךָ֒ הִנֵּ֣ה ׀ בֵּרַ֣כְתִּי אֹת֗וֹ וְהִפְרֵיתִ֥י אֹת֛וֹ וְהִרְבֵּיתִ֥י אֹת֖וֹ בִּמְאֹ֣ד מְאֹ֑ד שְׁנֵים־עָשָׂ֤ר נְשִׂיאִם֙ יוֹלִ֔יד וּנְתַתִּ֖יו לְג֥וֹי גָּדֽוֹל׃
@@ -711,6 +787,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 열두우두머리 유지·그리스어 열두민족을 각주. XML주석은 이스마엘 뒤이며 정확한 문제 미확정. 완료를 선언·확정미래로 읽는 대안 보존.
 
 Counterargument (Korean): נשיאם 전사자 주석을 사본이문·새 모음으로 오인하지 않는다.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 21 · HYB.GEN.017.021
 
@@ -746,6 +826,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 정한때·내년 유�
 
 Counterargument (Korean): 그러나는 접속사와 화제전환을 문맥상 옮긴 것이며 접속사 자체의 단일 뜻은 아니다.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 22 · HYB.GEN.017.022
 
 Hebrew display (MT/WLC): וַיְכַ֖ל לְדַבֵּ֣ר אִתּ֑וֹ וַיַּ֣עַל אֱלֹהִ֔ים מֵעַ֖ל אַבְרָהָֽם׃
@@ -779,6 +863,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 올라감을 유지하되 하늘·구체적 상공위치 보충제외. 말마침의 주체 하나님·상대 아브라함으로 문맥연결.
 
 Counterargument (Korean): 하늘·승천의 구체적 경로는 본문에 덧붙이지 않는다.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 23 · HYB.GEN.017.023
 
@@ -814,6 +902,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 아브라함 문법상
 
 Counterargument (Korean): 아브라함의 문법상 행위자와 실제 시술을 분담했는지는 구별.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 24 · HYB.GEN.017.024
 
 Hebrew display (MT/WLC): וְאַ֨בְרָהָ֔ם בֶּן־תִּשְׁעִ֥ים וָתֵ֖שַׁע שָׁנָ֑ה בְּהִמֹּל֖וֹ בְּשַׂ֥ר עָרְלָתֽוֹ׃
@@ -847,6 +939,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 아흔아홉·수동·포피의 살 유지. 목적격표지/년수명사 변이로 다른나이·시술자를 추정하지 않음.
 
 Counterargument (Korean): 스스로 시행했는지 단독 시술자 누구인지 확정하지 않는다.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 25 · HYB.GEN.017.025
 
@@ -882,6 +978,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 열세살·아들·수
 
 Counterargument (Korean): 현대 연령계산과 의례 해설을 더하지 않는다.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 26 · HYB.GEN.017.026
 
 Hebrew display (MT/WLC): בְּעֶ֨צֶם֙ הַיּ֣וֹם הַזֶּ֔ה נִמּ֖וֹל אַבְרָהָ֑ם וְיִשְׁמָעֵ֖אל בְּנֽוֹ׃
@@ -915,6 +1015,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 같은날 강조·두사람 수동 유지. 사마리아 철자만으로 별도사건 만들지 않음.
 
 Counterargument (Korean): 반복을 불필요한 중복으로 삭제하지 않는다.
+
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 27 · HYB.GEN.017.027
 
@@ -950,13 +1054,17 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문 남자·함께�
 
 Counterargument (Korean): 고대 예속을 자유 고용 관계로 순화하지 않는다.
 
+Previous v0.4.63
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## Notes
 
 Traducción al español en pausa: consulte la versión en inglés.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 17:1–27 (es), research pilot v0.4.63. https://yangs777.github.io/hansam-bible/es/genesis-17/
+Hansam Yang. Original Bible: Genesis 17:1–27 (es), research pilot v0.4.64. https://yangs777.github.io/hansam-bible/es/genesis-17/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

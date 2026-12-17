@@ -1,0 +1,877 @@
+# Genesis 18
+
+Hansam Yang · Original Bible · v0.4.64
+
+AI-assisted translation draft · specialist and native-language review pending
+
+This is a research draft. It does not claim discovery of an autograph or a complete reconstruction of the earliest text.
+
+Genesis 18:1–25: Abraham welcomes visitors, Sarah receives the promise of a son, and intercession before judgment begins. This selection ends while the chapter’s conversation continues.
+
+Basis: WLC4.20/OSHB 고정전자전사 잠정저본. GPT·Gemini 한국어·영어 독립초기안·실제최종 교차·난구검토와 기존 Claude, church PC worker 대조. Swete1901 I26–28쪽 스캔·한정장치, 고정사마리아 학술전사·Elpenor 표시문 직접열람. 레닌그라드9v 핵심자음 한정확인은 같은저본 사본전통 대조. 경쟁읽기·선택사유·접근공백은 절각주. 현대장치·독립원사본 전면대조·인간전문가검수 미완료. 최초원문 확정 아님.
+
+Decision: Current best selected — revisable with stronger evidence
+
+## 1 · HYB.GEN.018.001
+
+Hebrew display (MT/WLC): וַיֵּרָ֤א אֵלָיו֙ יְהוָ֔ה בְּאֵלֹנֵ֖י מַמְרֵ֑א וְה֛וּא יֹשֵׁ֥ב פֶּֽתַח־הָאֹ֖הֶל כְּחֹ֥ם הַיּֽוֹם׃
+
+The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
+
+Footnote 1: We retain Hebrew’s LORD and plural trees, also found in the inspected Samaritan transcription. Swete p.26 and Elpenor have God and a singular oak. The species may be rendered oak or terebinth; noon interprets the heat of the day. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.1
+
+### Current best selected translation
+
+나타남과 앉아 있음의 배경, 복수 나무와 대명사를 보존.
+
+#### Claude, church PC worker
+
+YHWH appeared to him by the oaks of Mamre, while he was sitting at the entrance of the tent in the heat of the day.
+
+Final opinion (Korean original): ko "상수리나무", en "oaks", es "encinares"로 큰 나무를 뜻하는 일반 번역을 둔다. 마소라 본문 יהוה를 따른다.
+
+#### gemini-4-hydrogen-high
+
+And the LORD appeared to him by the oaks of Mamre, while he was sitting at the entrance of the tent in the heat of the day.
+
+Final opinion (Korean original): 고정 히브리어(WLC)의 יְהוָה('여호와'/'the LORD')와 복수 연계형 אֵלֹנֵי('상수리나무들'/'oaks')를 유지하고, 대명사 אֵלָיו·וְהוּא에 아브라함을 보충하지 않으며, כְּחֹם הַיּוֹם을 '한낮'으로 시간 고정하지 않고 '날이 더울 때 / in the heat of the day'로 옮긴 선정안이 타당하다. 직접 열람된 레닌그라드 사본 9r(이전 기록 재사용)과 사마리아 학술전사(CACCHT SP)의 복수형('알로니')이 고정 히브리어의 복수 나무와 부합하며, Swete 26쪽 및 Elpenor 그리스어의 '하나님(ὁ Θεός)·단수 나무(τῇ δρυΐ)' 이문과 수종(상수리나무/테레빈나무) 대안을 각주에 충실히 병기했고 미완료 검증 공백도 명시했다. 초기안의 '숲·군락'이나 '한낮' 단정도 배제되었다.
+
+#### gpt-6.1-sol
+
+The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
+
+Counterargument (Korean): 나무는 테레빈나무로도 옮긴다. 수종과 정확한 시각은 확정하지 않음.
+
+## 2 · HYB.GEN.018.002
+
+Hebrew display (MT/WLC): וַיִּשָּׂ֤א עֵינָיו֙ וַיַּ֔רְא וְהִנֵּה֙ שְׁלֹשָׁ֣ה אֲנָשִׁ֔ים נִצָּבִ֖ים עָלָ֑יו וַיַּ֗רְא וַיָּ֤רָץ לִקְרָאתָם֙ מִפֶּ֣תַח הָאֹ֔הֶל וַיִּשְׁתַּ֖חוּ אָֽרְצָה׃
+
+He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
+
+Footnote 2: “Near him” can also be “before him.” Bowing can express respectful greeting or worship; we do not add an identification or theological conclusion. The inspected Samaritan and Greek texts retain three men and running to meet them. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.2
+
+### Current best selected translation
+
+세 사람과 보았다는 반복, 가까운 위치와 환대 자세 보존.
+
+#### Claude, church PC worker
+
+He lifted up his eyes and looked, and behold, three men were standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed down to the ground.
+
+Final opinion (Korean original): 서 있는 사람에 대한 עַל은 "곁에/가까이"의 뜻으로 자연스럽다고 본다. 8절 עֹמֵד עֲלֵיהֶם도 같은 방식으로 옮긴다.
+
+#### gemini-4-hydrogen-high
+
+He lifted up his eyes and looked, and behold, three men were standing near him. When he saw them, he ran from the tent entrance to meet them and bowed down to the ground,
+
+Final opinion (Korean original): 두 번의 וַיַּרְא('보니' ... '보자')과 וְהִנֵּה의 인지 전환을 살리면서, נִצָּבִים עָלָיו를 후속 '달려 나가 맞음'과 모순되지 않게 '곁에 서 있었다 / standing near him'로 옮기고, שְׁלֹשָׁה אֲנָשִׁים과 וַיִּשְׁתַּחוּ אָרְצָה를 천사·경배로 미리 단정하지 않고 '세 사람'·'땅에 엎드려 절했다'로 열어 둔 선정안이 가장 균형 잡혀 있다. 직접 열람된 사마리아 전사와 그리스어(Swete·Elpenor)가 세 사람과 달려 맞이함을 보존함을 각주에 정확히 기록했고, 초기안의 과도한 공간 추론을 배제했다.
+
+#### gpt-6.1-sol
+
+He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
+
+Counterargument (Korean): עליו는 맞은편으로도 해석. 세 사람의 정체나 경배의 신학을 미리 확정하지 않는다.
+
+## 3 · HYB.GEN.018.003
+
+Hebrew display (MT/WLC): וַיֹּאמַ֑ר אֲדֹנָ֗י אִם־נָ֨א מָצָ֤אתִי חֵן֙ בְּעֵינֶ֔יךָ אַל־נָ֥א תַעֲבֹ֖ר מֵעַ֥ל עַבְדֶּֽךָ׃
+
+He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
+
+Footnote 3: We follow the pinned Adonai vowels and singular verb/suffixes with “My Lord”; a polite “my lord” to a spokesman is also possible. Inspected Samaritan transcription has plural your eyes, pass by and your servant, whereas Swete p.26 and Elpenor use the singular. We provisionally retain Hebrew’s coherent singular without deciding what Abraham already recognized. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional. The plural address alternative is “my lords,” consistent with the Samaritan plural forms.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.3
+
+### Current best selected translation
+
+고정 모음의 아도나이와 단수 수신자를 따르며 관용적 호의표현 보존.
+
+#### Claude, church PC worker
+
+He said, "My lord, if I have found favor in your eyes, please do not pass by your servant.
+
+Final opinion (Korean original): 아브라함이 아직 손님의 정체를 모르는 장면이고 이 절의 동사·접미사가 단수이므로, 본문은 존칭 호격 "내 주여 / My lord / Señor mío"로 두고 마소라 모음의 신적 칭호 독법과 복수 독법을 각주 후보로 둔다.
+
+#### gemini-4-hydrogen-high
+
+And he said, "My Lord, if now I have found favor in your sight, please do not pass by your servant.
+
+Final opinion (Korean original): 고정 히브리어(WLC)의 카메츠 모음 אֲדֹנָי와 후속 2인칭 남성 단수 동사·접미사(בְּעֵינֶיךָ·תַעֲבֹר·עַבְדֶּךָ)의 문법적 일관성을 따라 '주님 / My Lord'과 단수 호응을 채택하고, 3–5절 연결 인용 규칙에 맞추어 여는 따옴표만 둔 선정안이 잠정 기준으로 방어 가능하다. 직접 열람된 사마리아 학술전사의 복수형(בעיניכם·תעברו·עבדכם)과 Swete 26쪽·Elpenor의 단수 호응 차이를 각주에 정확히 병기했으며, '내 주여 / my lord'라는 세속 대표 호칭 해석도 열어 두었다.
+
+#### gpt-6.1-sol
+
+He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 복수 호칭 대안을 각주에 명시해 반론 보완.
+
+Counterargument (Korean): 모음 없는 자음은 나의 주인들이라는 독해도 가능. 손님 대표를 향한 공손한 단수 호칭 해석은 각주에서 검토.
+
+## 4 · HYB.GEN.018.004
+
+Hebrew display (MT/WLC): יֻקַּֽח־נָ֣א מְעַט־מַ֔יִם וְרַחֲצ֖וּ רַגְלֵיכֶ֑ם וְהִֽשָּׁעֲנ֖וּ תַּ֥חַת הָעֵֽץ׃
+
+Let a little water be brought; wash your feet and rest under the tree.
+
+Footnote 4: Hebrew has a passive request for water followed by a plural command to the guests to wash their feet. Swete p.26 and Elpenor instead say “let them wash your feet.” We retain the Hebrew imperative without identifying the water bearer. The tree here is singular. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.4
+
+### Current best selected translation
+
+물 수동 청유와 복수 수신자, 단수 나무 보존.
+
+#### Claude, church PC worker
+
+Let a little water be brought, and wash your feet, and rest yourselves under the tree.
+
+Final opinion (Korean original): ko는 공손한 청유로 자연스럽게 풀었다. en/es는 수동 지시형을 살렸다. es는 복수 명령(lavaos, recostaos)으로 복수 대상을 드러냈다.
+
+#### gemini-4-hydrogen-high
+
+Please let a little water be brought, and wash your feet, and rest yourselves under the tree;
+
+Final opinion (Korean original): יֻקַּח־נָא의 수동 청유(물 가져오는 주체를 본문에 추가하지 않음)와 3절 단수에서 전환된 복수 명령(וְרַחֲצוּ·וְהִשָּׁעֲנוּ), 그리고 1절 복수와 구별되는 단수 הָעֵץ를 모두 보존한 선정안이 타당하다. 초기안의 근거 없는 '종들을 시켜'나 '군락 속 특정 거목' 추정을 배제했고, 직접 열람된 Swete 26쪽·Elpenor의 3인칭 복수 명령('그들이 여러분의 발을 씻게 하라')과의 차이를 각주에 정확히 대조했다. 3–5절 연결 인용 규칙에 따라 따옴표 없이 이어진 점도 정확하다.
+
+#### gpt-6.1-sol
+
+Let a little water be brought; wash your feet and rest under the tree.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
+
+Counterargument (Korean): 기대어 쉬다로도 옮길 수 있으며 물을 누가 가져오는지는 명시되지 않음.
+
+## 5 · HYB.GEN.018.005
+
+Hebrew display (MT/WLC): וְאֶקְחָ֨ה פַת־לֶ֜חֶם וְסַעֲד֤וּ לִבְּכֶם֙ אַחַ֣ר תַּעֲבֹ֔רוּ כִּֽי־עַל־כֵּ֥ן עֲבַרְתֶּ֖ם עַֽל־עַבְדְּכֶ֑ם וַיֹּ֣אמְר֔וּ כֵּ֥ן תַּעֲשֶׂ֖ה כַּאֲשֶׁ֥ר דִּבַּֽרְתָּ׃
+
+Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
+
+Footnote 5: A morsel and sustaining the heart are rendered a little bread and refreshing yourselves. The reason clause may mean “for this you came”; we take it as hospitable wording without deciding their actual purpose. Swete pp.26–27 has eat and singular “he said,” while Elpenor Greek and Samaritan transcription retain Hebrew’s plural reply; the old apparatus also reports this difference. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.5
+
+### Current best selected translation
+
+빵 한 조각과 마음을 지탱함의 환대 관용구, 복수 대답과 단수 명령 보존.
+
+#### Claude, church PC worker
+
+And let me bring a morsel of bread, and refresh yourselves; after that you may pass on, since for this purpose you have come by your servant." They said, "Do so, as you have said."
+
+Final opinion (Korean original): en/es는 "for this purpose / para esto"로 직역하고 ko는 이유로 풀었다. 뜻 차이는 작다. 세 사람에게 하는 복수 존칭을 ko에서 드러내려고 "여러분"을 두었다. 3절에서 열린 아브라함의 말이 여기서 닫힌다.
+
+#### gemini-4-hydrogen-high
+
+and let me bring a morsel of bread, that you may refresh your hearts; afterward you may pass on, since it is for this reason that you have passed by your servant." And they said, "Do just as you have spoken."
+
+Final opinion (Korean original): פַת־לֶחֶם과 וְסַעֲדוּ לִבְּכֶם을 자연스러운 '빵을 조금·기운을 돋우다 / a little bread·refresh yourselves'로 옮기고, כִּי־עַל־כֵּן을 손님의 실제 방문 목적을 예단하지 않는 환대 이유절로 처리한 선정안이 적절하다. 3–5절 연결 인용에 맞추어 아브라함의 말을 닫고 손님들의 복수 대답(וַיֹּאמְרוּ)을 별도 인용으로 완결해 이번 범위의 발언을 정확히 닫았으며, 직접 열람된 Swete 26–27쪽의 '먹으라·단수 발화(εἶπεν)' 및 장치 보고(D 복수), Elpenor(εἶπαν)·사마리아 전사의 복수 대답을 각주에 정밀하게 대조했다.
+
+#### gpt-6.1-sol
+
+Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 원문의 복수 소유 접미사를 한국어에도 명시하는 최종반론을 수용.
+
+Counterargument (Korean): כי על כן은 바로 이를 위해라고도 옮김. 손님의 실제 방문 목적을 확정하지 않는 관용적 이유절 선택.
+
+## 6 · HYB.GEN.018.006
+
+Hebrew display (MT/WLC): וַיְמַהֵ֧ר אַבְרָהָ֛ם הָאֹ֖הֱלָה אֶל־שָׂרָ֑ה וַיֹּ֗אמֶר מַהֲרִ֞י שְׁלֹ֤שׁ סְאִים֙ קֶ֣מַח סֹ֔לֶת ל֖וּשִׁי וַעֲשִׂ֥י עֻגֽוֹת׃
+
+Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
+
+Footnote 6: We retain fine flour and remove the draft’s specification of wheat. Three seahs, kneading and making cakes are retained. Swete p.27 has three measures and ash-baked cakes; Greek alone does not warrant adding a cooking method or exact litre conversion to Hebrew. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.6
+
+### Current best selected translation
+
+서두름의 반복과 세 스아, 고운 가루와 반죽·만들기의 명령을 보존.
+
+#### Claude, church PC worker
+
+Abraham hurried into the tent to Sarah and said, "Quickly, three seahs of fine flour! Knead it and make cakes."
+
+Final opinion (Korean original): קֶמַח סֹלֶת은 "고운 가루로 된 밀가루" 하나의 개념으로 보아 합쳤다. ko "가져다가"는 목적어를 자연스럽게 잇기 위한 보충이다. ko "만드시오"는 남편이 아내에게 하는 하오체로 두었다.
+
+#### gemini-4-hydrogen-high
+
+So Abraham hurried into the tent to Sarah and said, "Quickly, knead three seahs of fine flour and make hearth cakes."
+
+Final opinion (Korean original): 선정안의 ko/en 본문과 각주를 잠정 채택에 동의한다. 3–5절의 '빵 한 조각' 제안과 연결되는 6절의 긴박한 환대 준비에서, 선정안은 Gemini 초기안·기존 Claude와 달리 GPT 초기안이 취한 곡종 무지정 방향을 수용하되 한국어 '밀가루'에서 '밀'을 덜어내어 '고운 가루'로 다듬었다. 이는 원어 קֶמַח סֹלֶת에 특정 곡종(밀)이 명시되지 않은 점을 지킨 적절한 절제다. 또한 Swete 27쪽이 전하는 세 분량과 재에 굽는 빵 표현을 직접 열람 근거로 확인하면서도, 그리스어 역본만을 근거로 고정 히브리어 본문에 없는 조리법이나 Gemini 초기안이 보류했던 현대 리터 환산을 본문에 섞지 않고 각주에 경쟁 맥락과 미완 과제로 남긴 처리가 타당하다.
+
+#### gpt-6.1-sol
+
+Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 특정 곡종과 리터·조리법 보충은 제외하고 가루·세 스아 유지. 가져다는 생략구문 풀이.
+
+Counterargument (Korean): 밀가루의 곡종은 원어 명시가 약함. 둥근 빵/납작한 빵도 가능하나 굽는 방식·정확한 리터 환산은 추가하지 않음.
+
+## 7 · HYB.GEN.018.007
+
+Hebrew display (MT/WLC): וְאֶל־הַבָּקָ֖ר רָ֣ץ אַבְרָהָ֑ם וַיִּקַּ֨ח בֶּן־בָּקָ֜ר רַ֤ךְ וָטוֹב֙ וַיִּתֵּ֣ן אֶל־הַנַּ֔עַר וַיְמַהֵ֖ר לַעֲשׂ֥וֹת אֹתֽוֹ׃
+
+Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
+
+Footnote 7: The last he is taken as the nearby young servant; Abraham hurrying the preparation is also possible. נער may mean young man or attendant. Samaritan transcription joins the object as a suffix; Greek repeats Abraham earlier, without conclusively resolving the last subject. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.7
+
+### Current best selected translation
+
+요리의 가까운 주어는 젊은 종. נער는 청년·시종으로도 옮기며 도살·요리 절차는 명시하지 않는다.
+
+#### Claude, church PC worker
+
+Abraham ran to the herd, took a calf, tender and good, and gave it to the young man, who hurried to prepare it.
+
+Final opinion (Korean original): 가장 가까운 선행사(הַנַּעַר)를 주어로 보아 세 언어 모두 종을 주어로 두었다. ko "골라"는 "잡아"(도살)로 오해되지 않게 하려는 선택이다.
+
+#### gemini-4-hydrogen-high
+
+Abraham ran to the herd, took a tender and good calf, and gave it to the servant, who hurried to prepare it.
+
+Final opinion (Korean original): 선정안의 ko/en 본문과 각주를 잠정 채택에 동의한다. 3–5절의 환대 제안이 6절(사라의 빵)과 7절(송아지)로 이어지는 흐름 속에서, 선정안은 직전 명사 הַנַּעַר를 וַיְמַהֵר의 주어로 받아 '그는 서둘러 그것을 요리했다 / who hurried to prepare it'로 옮기면서도 각주에서 아브라함이 준비를 서둘렀다는 대안 해석과 נַעַר의 의미 범위(젊은 사람·시종)를 공정하게 열어 두었다. 직접 확인된 CACCHT 사마리아 전사의 접미사 결합(לעשותו)과 그리스어의 앞선 아브라함 이름 반복만으로는 마지막 절의 주어가 단정되지 않는다는 판단 역시 제공된 열람 근거에 충실하다.
+
+#### gpt-6.1-sol
+
+Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
+
+Counterargument (Korean): 요리의 가까운 주어는 젊은 종. נער는 청년·시종으로도 옮기며 도살·요리 절차는 명시하지 않는다.
+
+## 8 · HYB.GEN.018.008
+
+Hebrew display (MT/WLC): וַיִּקַּ֨ח חֶמְאָ֜ה וְחָלָ֗ב וּבֶן־הַבָּקָר֙ אֲשֶׁ֣ר עָשָׂ֔ה וַיִּתֵּ֖ן לִפְנֵיהֶ֑ם וְהֽוּא־עֹמֵ֧ד עֲלֵיהֶ֛ם תַּ֥חַת הָעֵ֖ץ וַיֹּאכֵֽלוּ׃
+
+He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
+
+Footnote 8: Curds can also be rendered butter; we avoid specifying modern processing. Hebrew does not name the preparer again. English uses a passive to leave that subject open, although Hebrew is active. Swete p.27 puts eating earlier; Samaritan transcription adds an object marker before the calf. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.8
+
+### Current best selected translation
+
+חמאה는 응유/버터 대안. עשה의 생략 주어를 영어 수동으로 풀되 준비 주체를 확정하지 않음.
+
+#### Claude, church PC worker
+
+Then he took curds and milk and the calf that he had prepared, and set it before them; and he stood by them under the tree while they ate.
+
+Final opinion (Korean original): ko "요리한"은 주어를 밝히지 않고, en/es "he had prepared"는 원문 3남단을 그대로 둔다. חֶמְאָה는 ko "엉긴 젖", en "curds", es "cuajada"로 옮겼다.
+
+#### gemini-4-hydrogen-high
+
+Then he took curds and milk and the calf that he had prepared, and set them before them; and he stood by them under the tree while they ate.
+
+Final opinion (Korean original): 선정안의 번역 본문 자체는 타당하나 각주 한국어 첫 어구의 용어 불일치를 바로잡을 필요가 있다. 본문은 חֶמְאָה를 '응고된 젖 / curds'으로 옮겨 현대 가공 '버터' 단정을 피했고, 7절과 맞물린 אֲשֶׁר עָשָׂה의 모호한 주어를 영어에서는 수동태로 풀어 단정을 피하되 각주에서 원문 태는 능동임을 투명하게 밝혔다. Swete 27쪽의 '먹음' 선행 배치와 CACCHT 사마리아 전사의 את 추가도 직접 열람 근거와 일치한다. 다만 선정안 본문은 GPT 초기안의 '응고된 젖'을 채택해 놓고, 각주 한국어 첫머리는 Gemini/기존 Claude 초기안의 '엉긴 젖은'이 그대로 남아 독자가 본문과 다른 어휘를 대조하게 되는 불일치가 있다.
+
+#### gpt-6.1-sol
+
+He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. Gemini 최종 각주수정 수용.
+
+Counterargument (Korean): חמאה는 응유/버터 대안. עשה의 생략 주어를 영어 수동으로 풀되 준비 주체를 확정하지 않음.
+
+## 9 · HYB.GEN.018.009
+
+Hebrew display (MT/WLC): וַיֹּאמְר֣וּ אֵׄלָׄ֔יׄוׄ אַיֵּ֖ה שָׂרָ֣ה אִשְׁתֶּ֑ךָ וַיֹּ֖אמֶר הִנֵּ֥ה בָאֹֽהֶל׃
+
+They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
+
+Footnote 9: We retain Hebrew’s plural question, also in the Samaritan transcription. Swete p.27 and Elpenor have singular “he said.” The special dots in אליו and the exact transcription note are preserved separately, without treating them as an instruction to delete the word. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.9
+
+### Current best selected translation
+
+복수 발화와 단수 응답. אליו의 특별점은 지우지 않으며 단어 삭제 지시로 해석하지 않음.
+
+#### Claude, church PC worker
+
+They said to him, "Where is Sarah your wife?" And he said, "There, in the tent."
+
+Final opinion (Korean original): 장소를 가리키는 הִנֵּה는 "저기"가 자연스럽다.
+
+#### gemini-4-hydrogen-high
+
+They said to him, “Where is Sarah your wife?” And he said, “There, in the tent.”
+
+Final opinion (Korean original): 선정안의 복수 발화 유지와 특별점 보존 원칙은 옳으나, 한국어 본문에서 원문의 הִנֵּה가 누락된 점은 수정이 필요하다. 9절은 고정 히브리어와 CACCHT 사마리아 전사가 모두 복수 וַיֹּאמְרוּ를 지지하는 반면 Swete 27쪽과 Elpenor는 단수 발화를 전하는데, 선정안은 이를 단일화하지 않고 복수 본문을 유지하며 경쟁 단수 읽기를 각주에 정확히 밝혔다. 또한 אֵלָיו 위의 특별점(U+05C4)과 전사자 설명 #4를 단어 삭제 지시로 오독하지 않고 별도 보존하기로 한 판단도 근거에 부합한다. 그러나 선정안 영어 본문이 הִנֵּה בָאֹהֶל을 'There, in the tent.'로 옮긴 것과 달리 한국어 본문은 GPT 초기안을 그대로 따라 '장막 안에 있습니다.'로 옮겨 Gemini·기존 Claude가 살렸던 הִנֵּה('저기')를 누락했다.
+
+#### gpt-6.1-sol
+
+They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
+
+Final opinion (Korean original): GPT 실제 최종의견: Gemini 최종 본문 수정안을 실제 원문과 대조해 수용. הנה의 지시 표현을 한국어 저기로 보완. 특별점은 삭제하지 않음.
+
+Counterargument (Korean): 복수 발화와 단수 응답. אליו의 특별점은 지우지 않으며 단어 삭제 지시로 해석하지 않음.
+
+## 10 · HYB.GEN.018.010
+
+Hebrew display (MT/WLC): וַיֹּ֗אמֶר שׁ֣וֹב אָשׁ֤וּב אֵלֶ֨יךָ֙ כָּעֵ֣ת חַיָּ֔ה וְהִנֵּה־בֵ֖ן לְשָׂרָ֣ה אִשְׁתֶּ֑ךָ וְשָׂרָ֥ה שֹׁמַ֛עַת פֶּ֥תַח הָאֹ֖הֶל וְה֥וּא אַחֲרָֽיו׃
+
+He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
+
+Footnote 10: “This time next year” interprets a returning season, not a defined biological period or exact month count. We take Hebrew’s masculine והוא with the tent entrance. Samaritan transcription has feminine והיא; Swete p.27 and Elpenor use a feminine participle referring to Sarah behind him. That is plausible, but we provisionally retain defensible Hebrew masculine wording; the identity of him remains open. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.10
+
+### Current best selected translation
+
+כעת חיה는 내년 같은 때/생명이 돌아올 때. והוא는 남성인 어귀를 가리킬 수 있으며 그리스어의 사라 주어와 구별.
+
+#### Claude, church PC worker
+
+Then he said, "I will surely return to you when the season comes round, and behold, Sarah your wife shall have a son." Sarah was listening at the entrance of the tent, which was behind him.
+
+Final opinion (Korean original): "한 해가 돌아 같은 때"로 보는 것이 가장 가능성 높다고 보아 ko "내년 이맘때", en "when the season comes round", es "cuando vuelva este tiempo"로 두고 직역을 각주 후보로 둔다. הוּא는 남성 명사 פֶּתַח를 받는 것으로 보았다. 칠십인역(Elpenor 판)은 "κατὰ τὸν καιρὸν τοῦτον εἰς ὥρας"이다.
+
+#### gemini-4-hydrogen-high
+
+Then he said, “I will surely return to you about this time next year, and behold, Sarah your wife shall have a son.” Now Sarah was listening at the entrance of the tent, which was behind him.
+
+Final opinion (Korean original): 선정안의 ko/en 본문과 각주를 잠정 채택에 동의한다. 선정안은 Gemini 초기안이 사용한 신학적 격상 표현('그분께서')이나 근거 없는 출산 개월 수('약 9–12개월') 추정을 배제하고, 단수 화자 '그가 / He'와 '보라 / behold'(וְהִנֵּה)를 살려 원문 문형을 정직하게 유지했다. 난구인 וְהוּא אַחֲרָיו는 레닌그라드 사본 9v에서 직접 확인된 자음 본문 הוּא를 따라 남성 명사 '장막 어귀'로 연결하고, '그'의 지시 대상(화자 또는 아브라함)은 열어 두었다. 동시에 직접 열람한 CACCHT 사마리아 전사의 여성형 והיא와 Swete 27쪽·Elpenor의 여성 분사 읽기(사라가 그의 뒤에 있음)를 보류 사유로 삼지 않고 경쟁 읽기로 각주에 명기한 처리가 원칙에 부합한다.
+
+#### gpt-6.1-sol
+
+He said, “I will certainly return to you at this time next year, and Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 사마리아와 그리스어의 여성 지시가 유력 반론이지만 고정 남성형을 장막 어귀로 읽는 방어 가능한 해석 유지. 출산 개월 수는 추가하지 않음.
+
+Counterargument (Korean): כעת חיה는 내년 같은 때/생명이 돌아올 때. והוא는 남성인 어귀를 가리킬 수 있으며 그리스어의 사라 주어와 구별.
+
+## 11 · HYB.GEN.018.011
+
+Hebrew display (MT/WLC): וְאַבְרָהָ֤ם וְשָׂרָה֙ זְקֵנִ֔ים בָּאִ֖ים בַּיָּמִ֑ים חָדַל֙ לִהְי֣וֹת לְשָׂרָ֔ה אֹ֖רַח כַּנָּשִֽׁים׃
+
+Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
+
+Footnote 11: The way of women is taken as a euphemism for menstruation; “menstruation had ceased” is a more explicit alternative. We retain the age and cessation expressed in Hebrew, Samaritan transcription and Swete p.27 without adding a medical diagnosis or mode of conception. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.11
+
+### Current best selected translation
+
+월경을 가리키는 완곡어를 유지. 의학적 진단·수정 방식은 보충하지 않음.
+
+#### Claude, church PC worker
+
+Now Abraham and Sarah were old, advanced in days; the way of women had ceased to be with Sarah.
+
+Final opinion (Korean original): 방법 원칙(완곡어는 원문 그대로, 뜻은 각주)에 따라 세 언어 모두 직역하고 뜻은 각주 후보로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Now Abraham and Sarah were old, advanced in years; the way of women had ceased to be with Sarah.
+
+Final opinion (Korean original): 선정 본문은 히브리어 어순(זְקֵנִים בָּאִים בַּיָּמִים -> 늙어 나이가 많았고 / old, advanced in years)을 초기 Gemini·기존 Claude안보다 더 정확히 유지했고, אֹרַח כַּנָּשִׁים을 '여인들에게 있는 일' / 'the way of women'으로 옮겨 지나치게 임상적인 표현('경수')이나 불분명한 직역('여자들에게 있는 길')을 모두 피했다. 본문과 각주 모두 원문에 없는 의학적 진단이나 수정 방식을 덧붙이지 않으며, 직접 열람된 사마리아 전사 및 Swete 18:1–25 범위의 합의와도 충돌하지 않는다.
+
+#### gpt-6.1-sol
+
+Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
+
+Counterargument (Korean): 월경을 가리키는 완곡어를 유지. 의학적 진단·수정 방식은 보충하지 않음.
+
+## 12 · HYB.GEN.018.012
+
+Hebrew display (MT/WLC): וַתִּצְחַ֥ק שָׂרָ֖ה בְּקִרְבָּ֣הּ לֵאמֹ֑ר אַחֲרֵ֤י בְלֹתִי֙ הָֽיְתָה־לִּ֣י עֶדְנָ֔ה וַֽאדֹנִ֖י זָקֵֽן׃
+
+Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
+
+Footnote 12: Pleasure may suggest marital or childbearing delight, or renewed vitality. Swete p.27 and Elpenor instead read “it has not yet happened to me.” Samaritan transcription retains עדנה, supporting provisional retention of Hebrew; a different Greek Vorlage versus interpretive translation remains unresolved. My lord refers to her husband. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.12
+
+### Current best selected translation
+
+עדנה는 즐거움·성적 기쁨/출산의 즐거움. 남편 호칭 אדני는 신명이 아님.
+
+#### Claude, church PC worker
+
+So Sarah laughed within herself, saying, "After I am worn out, shall I have pleasure, and my lord is old?"
+
+Final opinion (Korean original): 13절 하나님의 재진술("내가 정말 아이를 낳겠는가")이 의문이므로 수사 의문으로 둔다. עֶדְנָה는 "즐거움 / pleasure / deleite"로 두고 해석을 덧붙이지 않는다. ko "그래서"는 "그러자"의 뜻으로 11절과 잇는 연결어이다.
+
+#### gemini-4-hydrogen-high
+
+So Sarah laughed to herself, saying, “After I am worn out, and my lord is old, shall I have pleasure?”
+
+Final opinion (Korean original): 성경 유일어 עֶדְנָה를 부부·출산의 기쁨과 생기를 포괄하는 '즐거움' / 'pleasure'로 옮기고, אֲדֹנִי('내 주인' / 'my lord')를 신명이 아닌 남편 호칭으로 구분하며, בְּקִרְבָּהּ('속으로' / 'to herself')의 내면적 발화를 보존했다. 레닌그라드 9v에서 직접 확인된 עדנה·ואדני זקן과 사마리아 전사의 עדנה 보존, 그리고 Swete·Elpenor의 차이('아직 내게 일어나지 않았다')를 각주가 정확히 대조하여 잠정 채택 근거가 충실하다.
+
+#### gpt-6.1-sol
+
+Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
+
+Counterargument (Korean): עדנה는 즐거움·성적 기쁨/출산의 즐거움. 남편 호칭 אדני는 신명이 아님.
+
+## 13 · HYB.GEN.018.013
+
+Hebrew display (MT/WLC): וַיֹּ֥אמֶר יְהוָ֖ה אֶל־אַבְרָהָ֑ם לָ֣מָּה זֶּה֩ צָחֲקָ֨ה שָׂרָ֜ה לֵאמֹ֗ר הַאַ֥ף אֻמְנָ֛ם אֵלֵ֖ד וַאֲנִ֥י זָקַֽנְתִּי׃
+
+The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
+
+Footnote 13: Unlike v.12, this verse quotes Sarah’s own age and bearing a child. We preserve that difference. Swete p.27 and Elpenor add within herself, absent here from pinned Hebrew and Samaritan transcription. We do not insert an explanation about motive or domestic harmony. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.13
+
+### Current best selected translation
+
+12절 남편의 늙음과 다른 인용을 그대로 보존. 아이는 출산 동사의 생략 대상 보충.
+
+#### Claude, church PC worker
+
+YHWH said to Abraham, "Why did Sarah laugh, saying, 'Shall I really bear a child, now that I am old?'
+
+Final opinion (Korean original): 세 언어 모두 완료 צָחֲקָה를 과거형으로 옮겼다. 가능의 뜻은 덧붙이지 않았다. 인용 속 인용은 ko 작은따옴표, en 작은따옴표, es 영문식 큰따옴표로 표기했다.
+
+#### gemini-4-hydrogen-high
+
+The LORD said to Abraham, “Why did Sarah laugh and say, ‘Shall I indeed bear a child, now that I am old?’
+
+Final opinion (Korean original): 한국어 신명 '여호와'와 영어 'The LORD'를 일관되게 적용했고, 12절('내 주인도 늙었는데')과 달리 사라 자신의 늙음과 출산('내가 늙었는데 ... 낳겠는가')만 인용하는 원문 차이를 평준화하지 않았다. 13–14절 연속 인용 규칙에 따라 13절 끝 큰따옴표를 닫지 않고 14절로 자연스럽게 연결했으며, 열람 요약에서 확인된 Swete·Elpenor의 '속으로' 추가를 각주에 정확히 기록하고 전승적 동기(화평 의도)를 본문에 삽입하지 않았다.
+
+#### gpt-6.1-sol
+
+The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
+
+Counterargument (Korean): 12절 남편의 늙음과 다른 인용을 그대로 보존. 아이는 출산 동사의 생략 대상 보충.
+
+## 14 · HYB.GEN.018.014
+
+Hebrew display (MT/WLC): הֲיִפָּלֵ֥א מֵיְהוָ֖ה דָּבָ֑ר לַמּוֹעֵ֞ד אָשׁ֥וּב אֵלֶ֛יךָ כָּעֵ֥ת חַיָּ֖ה וּלְשָׂרָ֥ה בֵֽן׃
+
+Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
+
+Footnote 14: Too difficult can also be too wonderful. We retain Hebrew’s LORD and repeated promise time. Swete p.27 and Elpenor have God and a verb of impossibility, with season/time wording. No translation automatically reconstructs the earliest Hebrew. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional. “This time next year” is an idiomatic choice, also renderable “when the season comes round,” used consistently with v.10.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.14
+
+### Current best selected translation
+
+פלא는 놀랍다·불가능하다 대안. 신명3인칭에서1인칭 전환과10절 시간관용구 보존.
+
+#### Claude, church PC worker
+
+Is anything too wonderful for YHWH? At the appointed time I will return to you, when the season comes round, and Sarah shall have a son."
+
+Final opinion (Korean original): ko/es는 비교의 מִן을 살려 "너무 어려운"으로, en은 어근 뜻 "wonderful"을 살렸다. 뜻은 같다. דָּבָר는 "일"로 옮기고 "말씀"은 각주 후보로 둔다. 칠십인역(Elpenor 판)은 "μὴ ἀδυνατήσει παρὰ τῷ Θεῷ ρῆμα"이다. 9절부터의 대화 중 13절에서 열린 말씀이 여기서 닫힌다.
+
+#### gemini-4-hydrogen-high
+
+Is anything too wonderful for the LORD? At the appointed time I will return to you, about this time next year, and Sarah shall have a son.”
+
+Final opinion (Korean original): 선정 본문은 הֲיִפָּלֵא를 한국어·영어 모두 '너무 어려운' / 'too difficult'로 일치시켰고(기존 Claude안의 한·영 불일치 해소), 화자의 3인칭 신명('여호와')에서 1인칭('내가')으로의 전환과 10절 시간 관용구(כָּעֵת חַיָּה, 레닌그라드 9v 확인)의 통일성, 그리고 13–14절 인용 닫힘을 잘 지켰다. 다만 각주는 열람 요약에 14절 그리스어 본문이 별도로 기록되지 않았는데도 Swete·Elpenor의 구체적 어구('하나님과 불가능의 동사 ... 정한 때·철에')를 단정하고 있으며, כָּעֵת חַיָּה의 직역·계절적 대안도 빠져 있어 각주 수정이 필요하다.
+
+#### gpt-6.1-sol
+
+Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
+
+Final opinion (Korean original): GPT 실제 최종의견: 근거요약 누락을 수용하여 실제 판독 어구를 보충. 이미 직접 확인한 사실을 미확인으로 바꾸라는 조건부 각주수정은 채택하지 않음.
+
+Counterargument (Korean): פלא는 놀랍다·불가능하다 대안. 신명3인칭에서1인칭 전환과10절 시간관용구 보존.
+
+## 15 · HYB.GEN.018.015
+
+Hebrew display (MT/WLC): וַתְּכַחֵ֨שׁ שָׂרָ֧ה ׀ לֵאמֹ֛ר לֹ֥א צָחַ֖קְתִּי כִּ֣י ׀ יָרֵ֑אָה וַיֹּ֥אמֶר ׀ לֹ֖א כִּ֥י צָחָֽקְתְּ׃
+
+Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
+
+Footnote 15: Fear is the narrator’s explanation, not part of Sarah’s quotation. We retain Hebrew’s final No. Samaritan transcription has לה in place of לא, “he said to her”; Swete p.27 retains the denial, and Elpenor has both to her and No. This does not by itself change the motive or speaker. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.15
+
+### Current best selected translation
+
+부인 이유를 서술자에 남기고 마지막 화자를 원문처럼 대명사 유지.
+
+#### Claude, church PC worker
+
+But Sarah denied it, saying, "I did not laugh," for she was afraid. He said, "No, but you did laugh."
+
+Final opinion (Korean original): ko 어순은 자연스러움을 위한 것이며 정보 손실이 없다. 화자는 원문대로 "그"로 둔다.
+
+#### gemini-4-hydrogen-high
+
+But Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, but you did laugh.”
+
+Final opinion (Korean original): 선정 본문은 이유절 כִּי יָרֵאָה를 한국어에서는 서술자 설명으로 앞세워 화법 경계를 분명히 하고 영어에서는 원문 어순을 유지했으며, 마지막 단수 동사 וַיֹּאמֶר의 주어를 명시적 신명으로 보충하지 않고 '그가 말했다' / 'He said'로 절제 있게 옮겼다. 그러나 각주에서 'Swete 27쪽은 부정을, Elpenor는 그녀에게와 부정을 함께 보인다'고 기술한 부분은 열람 요약에 15절 그리스어 본문이 기록되어 있지 않을 뿐 아니라, 열람 요약이 명시한 Swete·Elpenor 차이 목록(5·17·19·20절)에도 포함되지 않아 제공된 근거와 충돌하므로 각주를 수정해야 한다.
+
+#### gpt-6.1-sol
+
+Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
+
+Final opinion (Korean original): GPT 실제 최종의견: 근거요약 누락을 수용하여 실제 판독 어구를 보충. 이미 직접 확인한 사실을 미확인으로 바꾸라는 조건부 각주수정은 채택하지 않음. 직접 읽은 Swete에는 αὐτῇ가 없고 Elpenor에는 있음. 실제 인용을 보충기록해 확인.
+
+Counterargument (Korean): 부인 이유를 서술자에 남기고 마지막 화자를 원문처럼 대명사 유지.
+
+## 16 · HYB.GEN.018.016
+
+Hebrew display (MT/WLC): וַיָּקֻ֤מוּ מִשָּׁם֙ הָֽאֲנָשִׁ֔ים וַיַּשְׁקִ֖פוּ עַל־פְּנֵ֣י סְדֹ֑ם וְאַ֨בְרָהָ֔ם הֹלֵ֥ךְ עִמָּ֖ם לְשַׁלְּחָֽם׃
+
+The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
+
+Footnote 16: Swete p.27 and Elpenor have Sodom and Gomorrah; Hebrew and Samaritan transcription name only Sodom here. We retain the pinned name absent stronger contrary evidence, preserving looking down and accompanying them without adding terrain or a head count. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.16
+
+### Current best selected translation
+
+내려다봄과 배웅. 지형·인원·정체를 보충하지 않음.
+
+#### Claude, church PC worker
+
+The men rose from there and looked down toward Sodom, and Abraham was walking with them to send them on their way.
+
+Final opinion (Korean original): es도 높은 곳에서 바라보는 뜻을 담도록 "miraron hacia"를 "se asomaron hacia"로 바꿀 수 있으나 뜻 차이는 작다고 보아 둔다.
+
+#### gemini-4-hydrogen-high
+
+Then the men set out from there, and they looked down toward Sodom. And Abraham went with them to set them on their way.
+
+Final opinion (Korean original): 선정된 ko/en 본문과 각주는 히브리어 원문(וַיָּקֻמוּ … וַיַּשְׁקִפוּ עַל־פְּנֵי סְדֹם וְאַבְרָהָם הֹלֵךְ עִמָּם לְשַׁלְּחָם)을 과장 없이 충실히 옮겼다. 초기안 가운데 Gemini 초기안이 덧붙인 헤브론·마므레 고지나 요단 골짜기 같은 지형 단정 및 세 방문객·두 천사 같은 인원 단정을 배제하고, 직접 열람 근거인 Swete 27쪽·Elpenor의 '고모라 추가'와 고정 히브리어·CACCHT 사마리아 전사의 '소돔' 단독 표기를 대조해 각주에 정확히 반영했다. 여는 따옴표나 닫는 따옴표 없이 13–14절과 17–19절 사이의 서술 연결도 자연스럽다.
+
+#### gpt-6.1-sol
+
+The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
+
+Counterargument (Korean): 내려다봄과 배웅. 지형·인원·정체를 보충하지 않음.
+
+## 17 · HYB.GEN.018.017
+
+Hebrew display (MT/WLC): וַֽיהֹוָ֖ה אָמָ֑ר הַֽמְכַסֶּ֤ה אֲנִי֙ מֵֽאַבְרָהָ֔ם אֲשֶׁ֖ר אֲנִ֥י עֹשֶֽׂה׃
+
+The LORD said, “Shall I hide from Abraham what I am about to do?
+
+Footnote 17: We retain the Hebrew question. Swete p.27 adds my servant Abraham and has a question; Elpenor has “I will certainly not hide.” Samaritan transcription adds את but not my servant. These may express a similar resolve, but do not justify replacing the pinned sentence. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.17
+
+### Current best selected translation
+
+독백/대화 수신자 미명시. 실제 말한 문장 구조만 보존.
+
+#### Claude, church PC worker
+
+YHWH said, "Shall I hide from Abraham what I am about to do?
+
+Final opinion (Korean original): 원문 동사가 "말하다"이므로 그대로 두고 해석을 덧붙이지 않는다. 이 말은 19절에서 닫힌다.
+
+#### gemini-4-hydrogen-high
+
+The LORD said, “Shall I hide from Abraham what I am about to do,
+
+Final opinion (Korean original): 고정 히브리어의 의문형(הַמְכַסֶּה אֲנִי מֵאַבְרָהָם)과 17–19절을 잇는 여는 큰따옴표(“)를 정확히 유지했고, 한국어 신명 표기 규칙에 따라 '여호와'를 사용했다. 직접 확인 근거인 Swete 27쪽의 '내 종 추가·의문', Elpenor의 부정 선언('οὐ μὴ κρύψω'), 사마리아 전사의 'את 추가(내 종 없음)'를 각주에 정확히 구별해 기록했으며, 미열람 비평장치 때문에 절을 보류하지 않고 경쟁 읽기를 각주 처리한 점도 적절하다.
+
+#### gpt-6.1-sol
+
+The LORD said, “Shall I hide from Abraham what I am about to do?
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
+
+Counterargument (Korean): 독백/대화 수신자 미명시. 실제 말한 문장 구조만 보존.
+
+## 18 · HYB.GEN.018.018
+
+Hebrew display (MT/WLC): וְאַ֨בְרָהָ֔ם הָי֧וֹ יִֽהְיֶ֛ה לְג֥וֹי גָּד֖וֹל וְעָצ֑וּם וְנִ֨בְרְכוּ ב֔וֹ כֹּ֖ל גּוֹיֵ֥י הָאָֽרֶץ׃
+
+Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
+
+Footnote 18: We provisionally choose passive be blessed; a reflexive “invoke blessings by his example” is also possible. Samaritan transcription retains the form, and Swete p.27 and Elpenor use a Greek passive. Translation tradition does not settle the Hebrew semantic question. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.18
+
+### Current best selected translation
+
+니팔의 수동/재귀 복을 빌다 대안. 인물·후손·신학적 성취를 덧붙이지 않음.
+
+#### Claude, church PC worker
+
+Abraham shall surely become a great and mighty nation, and all the nations of the earth shall be blessed in him.
+
+Final opinion (Korean original): 수동을 본문에 두고 재귀 독법을 각주 후보로 둔다.
+
+#### gemini-4-hydrogen-high
+
+seeing that Abraham shall surely become a great and mighty nation, and all the nations of the earth shall be blessed in him?
+
+Final opinion (Korean original): 부정사 절대형+미완료(הָיוֹ יִהְיֶה)의 강조('반드시 … 될 것이며 / will surely become')와 גּוֹי의 일관된 어휘 대응('민족 / nation')을 잘 살렸으며, 17–19절 인용 내부로서 따옴표 연결을 깨뜨리지 않았다. 니팔 동사 וְנִבְרְכוּ בוֹ에 대해 수동태를 잠정 본문으로 택하되 재귀적 대안('그를 본보기로 복을 빌다')을 각주에 명시하고, 사마리아 전사와 Swete 27쪽·Elpenor(수동태)라는 직접 확인 근거만으로 히브리 의미 논쟁을 종결짓지 않는다고 밝힌 점도 균형 잡혀 있다.
+
+#### gpt-6.1-sol
+
+Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
+
+Counterargument (Korean): 니팔의 수동/재귀 복을 빌다 대안. 인물·후손·신학적 성취를 덧붙이지 않음.
+
+## 19 · HYB.GEN.018.019
+
+Hebrew display (MT/WLC): כִּ֣י יְדַעְתִּ֗יו לְמַעַן֩ אֲשֶׁ֨ר יְצַוֶּ֜ה אֶת־בָּנָ֤יו וְאֶת־בֵּיתוֹ֙ אַחֲרָ֔יו וְשָֽׁמְרוּ֙ דֶּ֣רֶךְ יְהוָ֔ה לַעֲשׂ֥וֹת צְדָקָ֖ה וּמִשְׁפָּ֑ט לְמַ֗עַן הָבִ֤יא יְהוָה֙ עַל־אַבְרָהָ֔ם אֵ֥ת אֲשֶׁר־דִּבֶּ֖ר עָלָֽיו׃
+
+For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
+
+Footnote 19: “I have known him” can imply relational choice. We retain Hebrew’s object suffix and two purpose clauses. Samaritan transcription has ידעתי without that suffix and explicitly names Abraham afterward; Swete p.27 and Elpenor have a content clause, “I knew that he would command.” That is plausible, but defensible pinned wording is provisionally retained without adding a theological conclusion about sovereignty or conditions. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional. The inspected Greek has plural ways, while pinned Hebrew has singular way.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.19
+
+### Current best selected translation
+
+고정 יְדַעְתִּיו의 목적접미사와 두 목적절을 보존해 알다로 옮겼다. 관계적 택함의 해석과 사마리아·그리스어의 내용절 대안은 각주로 분리.
+
+#### Claude, church PC worker
+
+For I have chosen him, so that he may command his children and his household after him to keep the way of YHWH by doing righteousness and justice, so that YHWH may bring upon Abraham what he has spoken concerning him."
+
+Final opinion (Korean original): 언약 관계의 "앎"으로 보아 "택하였다"를 본문에 두고 직역과 칠십인역 독법을 각주 후보로 둔다. בָּנָיו는 "자녀들 / children / hijos"로 옮겼다.
+
+#### gemini-4-hydrogen-high
+
+For I have chosen him, that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring to Abraham what he has promised him.”
+
+Final opinion (Korean original): 초기안들(GPT '알아 택한', Gemini '가까이 택하여 알았으니/chosen him', 기존 Claude '택하였으니/chosen him')과 달리 선정안은 레닌그라드 사본 9v에서도 직접 확인된 יְדַעְתִּיו를 '내가 그를 알았으니 / For I have known him'으로 원형에 가깝게 되돌리고, 관계적·언약적 선택의 함의는 각주로 내렸다. 원문의 두 לְמַעַן 목적절과 3인칭 신명 자칭('여호와가'), 그리고 17–19절 발언을 마무리하는 닫는 큰따옴표(”)를 정확히 보존했으며, 사마리아 전사(ידעתי + 아브라함 명시)와 Swete 27쪽·Elpenor의 내용절('그가 명하리라는 것을 알았다')도 직접 열람 기록과 일치한다.
+
+#### gpt-6.1-sol
+
+For I have known and chosen him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 알아 택하다의 중복풀이를 알다로 줄이고 택함을 각주로 내렸다. 목적접미사 없는 전승 반론과 길 단복수도 공개.
+
+Counterargument (Korean): ידע는 알다/택하다 관계적 해석. 두 למען 목적과 신명3인칭 보존. 선택 동사는 의미풀이임.
+
+## 20 · HYB.GEN.018.020
+
+Hebrew display (MT/WLC): וַיֹּ֣אמֶר יְהוָ֔ה זַעֲקַ֛ת סְדֹ֥ם וַעֲמֹרָ֖ה כִּי־רָ֑בָּה וְחַ֨טָּאתָ֔ם כִּ֥י כָבְדָ֖ה מְאֹֽד׃
+
+The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
+
+Footnote 20: The outcry may come from the cities or be against them; sin and investigation favor the latter here. Swete p.27 lacks “to me” in its text, whereas Elpenor adds “to me” (πρὸς με). Samaritan transcription varies the spelling of outcry (צעקת) without changing the broad sense. The two כי may emphasize or introduce the reason for v.21. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.20
+
+### Current best selected translation
+
+속격은 두 도시에서/그들을 향한 부르짖음 대안. 고발·억압의 구체적 사건을 보충하지 않음.
+
+#### Claude, church PC worker
+
+Then YHWH said, "The outcry against Sodom and Gomorrah is indeed great, and their sin is indeed very grave.
+
+Final opinion (Korean original): 21절 "나에게 이른 그 부르짖음"이 피해자의 호소로 읽히므로 "~에 대한 / against / contra"를 둔다. 이 말은 21절에서 닫힌다.
+
+#### gemini-4-hydrogen-high
+
+Then the LORD said, “Because the outcry against Sodom and Gomorrah is great and their sin is very grave,
+
+Final opinion (Korean original): 선정된 ko/en 본문은 20–21절을 잇는 여는 큰따옴표(“)를 적절히 열었고, '여호와' 표기 및 원문의 두 어절(זַעֲקַת סְדֹם וַעֲמֹרָה כִּי־רָבָּה / וְחַטָּאתָם כִּי כָבְדָה מְאֹד)을 사건·억압 세부 보충 없이 간결히 옮겨 본문 수정은 불필요하다. 그러나 각주에 포함된 'Swete27쪽은 죄를 복수로 쓰며'라는 진술은 제공된 편집자 직접 열람 근거(evidence_summary)의 Swete 20절 항목('20절 본문에는 내게가 없음(Elpenor에는 있음)')과 Elpenor 20절 항목('πρὸς με가 Swete 표시문과 다르다')에 기록되어 있지 않다. 모델 기억을 증인 증거로 삼을 수 없으므로, 각주에서 미확인 진술을 빼고 실제 열람 근거로 확인된 Swete(20절 '내게' 없음)·Elpenor('내게' πρὸς με 있음)·사마리아 전사(צעקת 철자 차이) 내용만 남기도록 각주 수정이 필요하다.
+
+#### gpt-6.1-sol
+
+The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. Gemini 최종 각주수정 수용. 각주는 직접 확인된 내게 차이에 집중하도록 수정안을 수용. Swete 죄 복수는 정확한 원문발췌를 근거파일에 보충해 별도보존.
+
+Counterargument (Korean): 속격은 두 도시에서/그들을 향한 부르짖음 대안. 고발·억압의 구체적 사건을 보충하지 않음.
+
+## 21 · HYB.GEN.018.021
+
+Hebrew display (MT/WLC): אֵֽרֲדָה־נָּ֣א וְאֶרְאֶ֔ה הַכְּצַעֲקָתָ֛הּ הַבָּ֥אָה אֵלַ֖י עָשׂ֣וּ ׀ כָּלָ֑ה וְאִם־לֹ֖א אֵדָֽעָה׃
+
+I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
+
+Footnote 21: The feminine suffix referring to the city is made explicit as the outcry against it. כלה is provisionally read as doing completely; a nominal/result reading, “then destruction,” is also possible. Samaritan transcription retains the core wording; Swete p.27 and Elpenor interpret it with συντελοῦνται. Without modern apparatus evidence we retain pinned consonants/vowels and do not turn the descent and knowing into a theory of divine knowledge. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.21
+
+### Current best selected translation
+
+כלה를 완전히 행함으로 잠정해석. 완전멸망의 조건·결과 읽기도 유력 반론. 신적 인식 이론은 본문에 보충하지 않음.
+
+#### Claude, church PC worker
+
+I will go down now and see whether they have done altogether according to its outcry that has come to me; and if not, I will know."
+
+Final opinion (Korean original): 부사 "다 / altogether / del todo"를 본문에 두고 "멸절" 해석을 각주 후보로 둔다.
+
+#### gemini-4-hydrogen-high
+
+I will go down to see whether they have done altogether according to the outcry that has come to me. And if not, I will know.”
+
+Final opinion (Korean original): 고정 히브리어(Leningrad 9v 핵심 자음 확인: עשו כלה ואם לא אדעה)와 사마리아 전사, 직접 열람한 Swete 27쪽·Elpenor(συντελοῦνται) 근거에 비추어 선정안의 ko/en 본문과 각주는 모두 타당하다. 초기 GPT안·Gemini안·기존 Claude안이 모두 선택한 부사적·정도 해석('그렇게까지 행했는지' / 'acted altogether')을 유지하되, 20–21절 연결 인용 규칙에 맞추어 시작 따옴표 없이 닫는 따옴표로 마무리했다. 또한 כְּצַעֲקָתָהּ의 3인칭 여성 단수 접미사를 성읍에 대한 호응('그 성에 대한 부르짖음' / 'the outcry against it')으로 ko/en에서 일관되게 풀었고, 각주에서 명사·결과 해석('그렇다면 멸절이다')과 Swete·Elpenor의 συντελοῦνται 차이를 명시하며 현대 비평장치 미열람 상태의 잠정성을 분명히 밝혔다.
+
+#### gpt-6.1-sol
+
+I will go down now and see whether they have acted altogether as the outcry that has reached me says; and if not, I will know.”
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 부사적 완전히와 명사·결과 멸절 독해가 경쟁함을 보존. 여성 접미사가 받는 성의 부르짖음을 명시.
+
+Counterargument (Korean): כלה를 완전히 행함으로 잠정해석. 완전멸망의 조건·결과 읽기도 유력 반론. 신적 인식 이론은 본문에 보충하지 않음.
+
+## 22 · HYB.GEN.018.022
+
+Hebrew display (MT/WLC): וַיִּפְנ֤וּ מִשָּׁם֙ הָֽאֲנָשִׁ֔ים וַיֵּלְכ֖וּ סְדֹ֑מָה וְאַ֨בְרָהָ֔ם עוֹדֶ֥נּוּ עֹמֵ֖ד לִפְנֵ֥י יְהוָֽה׃
+
+The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
+
+Footnote 22: Pinned Hebrew, inspected Samaritan transcription, Swete p.27 and Elpenor have Abraham standing before the LORD/Lord. Model reviews raised a scribal-correction tradition reversing the participants, but neither its primary text nor a manuscript supporting it was inspected here. It is not treated as an attested manuscript variant; we retain the consistently inspected reading. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.22
+
+### Current best selected translation
+
+기록된 주어 아브라함 유지. 소페림 수정으로 역순을 재구성하는 주장은 실제 증인검증과 구별.
+
+#### Claude, church PC worker
+
+So the men turned from there and went toward Sodom, while Abraham still stood before YHWH.
+
+Final opinion (Korean original): 본문은 마소라 본문을 따른다. 전승은 출처를 확인한 뒤에만 각주로 쓰도록 각주 후보에 "출처 확인 필요"를 붙여 둔다. 칠십인역(Elpenor 판)도 "᾿Αβραὰμ δὲ ἔτι ἦν ἑστηκὼς ἐναντίον Κυρίου"로 마소라 본문과 같다.
+
+#### gemini-4-hydrogen-high
+
+So the men turned from there and went toward Sodom, but Abraham still stood before the LORD.
+
+Final opinion (Korean original): Leningrad 9v 핵심 자음(ואברהם עודנו עמד לפני יהוה), 사마리아 전사, Swete 27쪽·Elpenor가 모두 '아브라함이 여호와/주 앞에 서 있다'고 일치하게 증언하므로 선정안의 본문('여호와 앞에 서 있었다' / 'before the LORD')은 직접 확인된 근거에 정확히 부합한다. 한국어 신명 표기 원칙('여호와')을 준수했고, '그 사람들'의 신원이나 지형에 관한 본문 외적 단정도 배제했다. 특히 Gemini 초기안·기존 Claude안에서 언급된 '서기관 수정(티쿤 소페림)' 전승에 대해 Rashi 18.22.2 웹 열람이 실패했고 지지 사본도 직접 확인되지 않았으므로, 모델 기억을 증인 증거로 삼지 않고 직접 열람된 본문을 유지한 뒤 전승 제기 사실과 미확인 한계를 각주에 명시한 처리가 적절하다.
+
+#### gpt-6.1-sol
+
+The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 직접 확인된 모든 해당자료의 아브라함 주어 유지. 역순 수정전통은 출처 미확인 모델지식으로 분리해 증인 이문으로 쓰지 않음.
+
+Counterargument (Korean): 기록된 주어 아브라함 유지. 소페림 수정으로 역순을 재구성하는 주장은 실제 증인검증과 구별.
+
+## 23 · HYB.GEN.018.023
+
+Hebrew display (MT/WLC): וַיִּגַּ֥שׁ אַבְרָהָ֖ם וַיֹּאמַ֑ר הַאַ֣ף תִּסְפֶּ֔ה צַדִּ֖יק עִם־רָשָֽׁע׃
+
+Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
+
+Footnote 23: Swete pp.27–28 and Elpenor add “and shall the righteous be like the wicked?” Hebrew and Samaritan transcription lack that clause here, though v.25 has the same theme. Expansion from v.25 versus Hebrew omission remains unresolved; we retain pinned wording. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.23
+
+### Current best selected translation
+
+의인·악인 대비와 항변 의문 보존. 개별 무죄와 완전무결을 동일시하지 않음.
+
+#### Claude, church PC worker
+
+Then Abraham drew near and said, "Will you indeed sweep away the righteous with the wicked?
+
+Final opinion (Korean original): 원문에 칭호가 없으므로 ko는 "당신"을 높임으로 둔다(17:18과 같은 원칙). es는 관용 동사 "destruir"를 두되 28절 שחת("멸하다")도 "destruir"여서 구별이 약해진다는 점을 기록한다.
+
+#### gemini-4-hydrogen-high
+
+Then Abraham drew near and said, “Will you indeed sweep away the righteous with the wicked?
+
+Final opinion (Korean original): 23–25절 연결 인용 규칙에 따라 여는 따옴표만 두고 닫지 않은 점, 기존 Claude안의 어색한 한국어 호칭('당신께서')과 Gemini 초기안의 원문 외 호칭 추가('주께서')를 모두 배제하고 '아브라함이 다가가 말했다. “정말 의인을 악인과 함께 쓸어 버리시겠습니까?'로 간결하게 다듬은 점이 적절하다. 또한 직접 열람한 Swete 27–28쪽·Elpenor가 본절에 '의인도 악인과 같게 될 것입니까'라는 문장을 더하는 반면 Leningrad 9v 핵심 확인과 사마리아 전사에는 해당 문장이 없음을 각주에 정확히 기록하고, 조화 확대와 생략 사이의 방향을 미확정으로 둔 채 고정 본문을 유지한 점도 근거 원칙에 부합한다.
+
+#### gpt-6.1-sol
+
+Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 그리스어의25절 유사 추가문장은 유력 대안이나 방향 미확정,고정 히브리어 유지.
+
+Counterargument (Korean): 의인·악인 대비와 항변 의문 보존. 개별 무죄와 완전무결을 동일시하지 않음.
+
+## 24 · HYB.GEN.018.024
+
+Hebrew display (MT/WLC): אוּלַ֥י יֵ֛שׁ חֲמִשִּׁ֥ים צַדִּיקִ֖ם בְּת֣וֹךְ הָעִ֑יר הַאַ֤ף תִּסְפֶּה֙ וְלֹא־תִשָּׂ֣א לַמָּק֔וֹם לְמַ֛עַן חֲמִשִּׁ֥ים הַצַּדִּיקִ֖ם אֲשֶׁ֥ר בְּקִרְבָּֽהּ׃
+
+Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
+
+Footnote 24: Hebrew נשא (forgive/bear) is rendered here as spare, since in this context it means sparing the city from destruction. We retain the relation of the fifty to the whole city. Swete p.28 and Elpenor have destroy them and the whole place; Hebrew leaves the object of sweeping away unexpressed (supplied idiomatically in English as “it”) and speaks of the place. We retain that wording absent stronger contrary evidence. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.24
+
+### Current best selected translation
+
+נשא는 용서/살려두다. 장소 전체를 위한 중보와50 반복 보존.
+
+#### Claude, church PC worker
+
+Suppose there are fifty righteous within the city; will you indeed sweep it away and not spare the place for the sake of the fifty righteous who are in it?
+
+Final opinion (Korean original): ko/es는 "용서하다 / perdonar", en은 문맥상 "spare"를 둔다. 뜻은 같은 범위이다.
+
+#### gemini-4-hydrogen-high
+
+Suppose there are fifty righteous within the city. Will you then sweep away the place and not forgive it for the fifty righteous who are in it?
+
+Final opinion (Korean original): ko/en 본문 자체는 23–25절 연결 인용(따옴표 미종결), '쉰 명'과 '그곳/성'의 관계 유지, 기존 Claude안과 초기 GPT안의 ko '용서하다'와 en 'spare' 선택을 일관되게 살린 점에서 승인 가능하다. 그러나 영어 각주를 교차 검토한 결과, 영어 본문은 이미 'spare the place'와 'sweep it away'를 채택했는데 영어 각주 첫 문장이 'Forgive can here be rendered spare from destruction'이라고 적어 본문에 없는 'Forgive'를 전제하고 있으며, 바로 뒤 문장은 'Hebrew leaves the object of sweeping away unexpressed'라고 서술하면서도 영어 본문에 관용적 목적어 'it'을 보충한 점을 밝히지 않아 독자 오해를 낳을 수 있다. 따라서 본문 수정은 불필요하지만 영어 각주를 본문 표현('spare', 'sweep it away')과 일치하도록 각주 수정만 권고한다.
+
+#### gpt-6.1-sol
+
+Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. Gemini 최종 각주수정 수용.
+
+Counterargument (Korean): נשא는 용서/살려두다. 장소 전체를 위한 중보와50 반복 보존.
+
+## 25 · HYB.GEN.018.025
+
+Hebrew display (MT/WLC): חָלִ֨לָה לְּךָ֜ מֵעֲשֹׂ֣ת ׀ כַּדָּבָ֣ר הַזֶּ֗ה לְהָמִ֤ית צַדִּיק֙ עִם־רָשָׁ֔ע וְהָיָ֥ה כַצַּדִּ֖יק כָּרָשָׁ֑ע חָלִ֣לָה לָּ֔ךְ הֲשֹׁפֵט֙ כָּל־הָאָ֔רֶץ לֹ֥א יַעֲשֶׂ֖ה מִשְׁפָּֽט׃
+
+Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
+
+Footnote 25: Far be it preserves the repeated protest חלילה. The second לָךְ is read as a pausal form for the male addressee; a morphology tag alone does not change the addressee. Korean’s honorific supplies no separate Hebrew divine name. Swete p.28 and Samaritan transcription retain the righteous/wicked contrast and justice of the judge of all the earth. Modern apparatuses, full independent manuscript collation and human specialist review remain incomplete; the choice is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.25
+
+### Current best selected translation
+
+חלילה 반복과 공의 의문. 주님은2인칭 수신자 경칭풀이. 인용은33절까지 계속되지만 이번범위에서는 발언 끝 문장까지 닫음.
+
+#### Claude, church PC worker
+
+Far be it from you to do such a thing, to put the righteous to death with the wicked, so that the righteous fare as the wicked! Far be it from you! Shall not the Judge of all the earth do justice?"
+
+Final opinion (Korean original): ko 문장 구조상 첫 חָלִלָה는 긴 내용절의 술어가 되어야 하므로 다르게 썼다. 두 표현 모두 "결코"로 반복을 드러낸다. 23절에서 열린 말이 여기서 닫힌다.
+
+#### gemini-4-hydrogen-high
+
+Far be it from you to do such a thing, to put the righteous to death with the wicked, so that the righteous fare as the wicked! Far be that from you! Shall not the Judge of all the earth do what is just?”
+
+Final opinion (Korean original): ko/en 본문은 חָלִלָה의 두 차례 반복('있을 수 없습니다. … 있을 수 없습니다!' / 'Far be it from you … Far be it from you!'), 두 번째 לָךְ를 문장 끝 휴지형 남성 2인칭 단수로 판독한 점(OSHB 여성 태그 오분석 배제), '주님께'를 한국어 경칭 풀이라는 점을 각주에 밝힌 점, 그리고 25절 뒤로도 중보가 이어지지만 이번 범위(23–25절)의 발언을 닫아 두도록 닫는 따옴표를 붙인 점이 모두 적절하다. 다만 한국어 각주 첫머리가 본문에서 사용하지 않은 표현(“그럴 수 없습니다”)을 인용하고 있어(실제 ko 본문은 “있을 수 없습니다”), 한국어 본문과 각주의 인용 불일치를 바로잡는 각주 수정이 필요하다.
+
+#### gpt-6.1-sol
+
+Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?
+
+Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. Gemini 최종 각주수정 수용. 공의와 두 번의 항변 유지. 인용 끝은 이번 표시범위에서 닫고 대화가 장 후반에 계속됨을 소개에서 밝힘.
+
+Counterargument (Korean): חלילה 반복과 공의 의문. 주님은2인칭 수신자 경칭풀이. 인용은33절까지 계속되지만 이번범위에서는 발언 끝 문장까지 닫음.
+
+## Notes
+
+Provisional selection; earliest wording and completed specialist review are not established. Alternatives and reasons appear in verse footnotes.
+
+## Citation
+
+Hansam Yang. Original Bible: Genesis 18:1–25 (en), research pilot v0.4.64. https://yangs777.github.io/hansam-bible/en/genesis-18/
+
+Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
+
+No human specialist approval is claimed.
+
+Source transformation: OSHB separators removed; original vowel/accent codepoints preserved; punctuation spacing adapted.

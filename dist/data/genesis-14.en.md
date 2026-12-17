@@ -1,6 +1,6 @@
 # Genesis 14
 
-Hansam Yang · Original Bible · v0.4.63
+Hansam Yang · Original Bible · v0.4.64
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -70,6 +70,10 @@ Previous v0.4.62
 
 In the days of Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of Goiim,
 
+Previous v0.4.63
+
+In the days of Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of Goiim,
+
 ## 2 · HYB.GEN.014.002
 
 Hebrew display (MT/WLC): עָשׂ֣וּ מִלְחָמָ֗ה אֶת־בֶּ֨רַע֙ מֶ֣לֶךְ סְדֹ֔ם וְאֶת־בִּרְשַׁ֖ע מֶ֣לֶךְ עֲמֹרָ֑ה שִׁנְאָ֣ב ׀ מֶ֣לֶךְ אַדְמָ֗ה וְשֶׁמְאֵ֨בֶר֙ מֶ֣לֶךְ צביים וּמֶ֥לֶךְ בֶּ֖לַע הִיא־צֹֽעַר׃
@@ -125,6 +129,10 @@ Previous v0.4.61
 they made war against Bera king of Sodom, Birsha king of Gomorrah, Shinab king of Admah, Shemeber king of Zeboiim, and the king of Bela, that is, Zoar.
 
 Previous v0.4.62
+
+they made war against Bera king of Sodom, Birsha king of Gomorrah, Shinab king of Admah, Shemeber king of Zeboiim, and the king of Bela, that is, Zoar.
+
+Previous v0.4.63
 
 they made war against Bera king of Sodom, Birsha king of Gomorrah, Shinab king of Admah, Shemeber king of Zeboiim, and the king of Bela, that is, Zoar.
 
@@ -186,6 +194,10 @@ Previous v0.4.62
 
 All these joined forces in the Valley of Siddim, that is, the Salt Sea.
 
+Previous v0.4.63
+
+All these joined forces in the Valley of Siddim, that is, the Salt Sea.
+
 ## 4 · HYB.GEN.014.004
 
 Hebrew display (MT/WLC): שְׁתֵּ֤ים עֶשְׂרֵה֙ שָׁנָ֔ה עָבְד֖וּ אֶת־כְּדָרְלָעֹ֑מֶר וּשְׁלֹשׁ־עֶשְׂרֵ֥ה שָׁנָ֖ה מָרָֽדוּ׃
@@ -241,6 +253,10 @@ Previous v0.4.61
 For twelve years they had served Chedorlaomer, but in the thirteenth year they rebelled.
 
 Previous v0.4.62
+
+For twelve years they had served Chedorlaomer, but in the thirteenth year they rebelled.
+
+Previous v0.4.63
 
 For twelve years they had served Chedorlaomer, but in the thirteenth year they rebelled.
 
@@ -302,6 +318,10 @@ Previous v0.4.62
 
 In the fourteenth year Chedorlaomer and the kings with him came and defeated the Rephaim at Ashteroth-karnaim, the Zuzim at Ham, and the Emim at Shaveh-kiriathaim,
 
+Previous v0.4.63
+
+In the fourteenth year Chedorlaomer and the kings with him came and defeated the Rephaim at Ashteroth-karnaim, the Zuzim at Ham, and the Emim at Shaveh-kiriathaim,
+
 ## 6 · HYB.GEN.014.006
 
 Hebrew display (MT/WLC): וְאֶת־הַחֹרִ֖י בְּהַרְרָ֣ם שֵׂעִ֑יר עַ֚ד אֵ֣יל פָּארָ֔ן אֲשֶׁ֖ר עַל־הַמִּדְבָּֽר׃
@@ -357,6 +377,10 @@ Previous v0.4.61
 and the Horites in their hill country of Seir, as far as El-paran, which is beside the wilderness.
 
 Previous v0.4.62
+
+and the Horites in their hill country of Seir, as far as El-paran, which is beside the wilderness.
+
+Previous v0.4.63
 
 and the Horites in their hill country of Seir, as far as El-paran, which is beside the wilderness.
 
@@ -418,6 +442,10 @@ Previous v0.4.62
 
 Then they turned back and came to En-mishpat, that is, Kadesh, and defeated all the territory of the Amalekites, as well as the Amorites living at Hazazon-tamar.
 
+Previous v0.4.63
+
+Then they turned back and came to En-mishpat, that is, Kadesh, and defeated all the territory of the Amalekites, as well as the Amorites living at Hazazon-tamar.
+
 ## 8 · HYB.GEN.014.008
 
 Hebrew display (MT/WLC): וַיֵּצֵ֨א מֶֽלֶךְ־סְדֹ֜ם וּמֶ֣לֶךְ עֲמֹרָ֗ה וּמֶ֤לֶךְ אַדְמָה֙ וּמֶ֣לֶךְ צביים וּמֶ֥לֶךְ בֶּ֖לַע הִוא־צֹ֑עַר וַיַּֽעַרְכ֤וּ אִתָּם֙ מִלְחָמָ֔ה בְּעֵ֖מֶק הַשִּׂדִּֽים׃
@@ -473,6 +501,10 @@ Previous v0.4.61
 The kings of Sodom, Gomorrah, Admah, Zeboiim, and Bela, that is, Zoar, came out and drew up their battle lines against them in the Valley of Siddim,
 
 Previous v0.4.62
+
+The kings of Sodom, Gomorrah, Admah, Zeboiim, and Bela, that is, Zoar, came out and drew up their battle lines against them in the Valley of Siddim,
+
+Previous v0.4.63
 
 The kings of Sodom, Gomorrah, Admah, Zeboiim, and Bela, that is, Zoar, came out and drew up their battle lines against them in the Valley of Siddim,
 
@@ -534,6 +566,10 @@ Previous v0.4.62
 
 against Chedorlaomer king of Elam, Tidal king of Goiim, Amraphel king of Shinar, and Arioch king of Ellasar: four kings against five.
 
+Previous v0.4.63
+
+against Chedorlaomer king of Elam, Tidal king of Goiim, Amraphel king of Shinar, and Arioch king of Ellasar: four kings against five.
+
 ## 10 · HYB.GEN.014.010
 
 Hebrew display (MT/WLC): וְעֵ֣מֶק הַשִׂדִּ֗ים בֶּֽאֱרֹ֤ת בֶּאֱרֹת֙ חֵמָ֔ר וַיָּנֻ֛סוּ מֶֽלֶךְ־סְדֹ֥ם וַעֲמֹרָ֖ה וַיִּפְּלוּ־שָׁ֑מָּה וְהַנִּשְׁאָרִ֖ים הֶ֥רָה נָּֽסוּ׃
@@ -589,6 +625,10 @@ Previous v0.4.61
 The Valley of Siddim was full of bitumen pits. The kings of Sodom and Gomorrah fled and fell into them, while the rest fled to the hill country.
 
 Previous v0.4.62
+
+The Valley of Siddim was full of bitumen pits. The kings of Sodom and Gomorrah fled and fell into them, while the rest fled to the hill country.
+
+Previous v0.4.63
 
 The Valley of Siddim was full of bitumen pits. The kings of Sodom and Gomorrah fled and fell into them, while the rest fled to the hill country.
 
@@ -650,6 +690,10 @@ Previous v0.4.62
 
 They took all the possessions of Sodom and Gomorrah and all their food, and went away.
 
+Previous v0.4.63
+
+They took all the possessions of Sodom and Gomorrah and all their food, and went away.
+
 ## 12 · HYB.GEN.014.012
 
 Hebrew display (MT/WLC): וַיִּקְח֨וּ אֶת־ל֧וֹט וְאֶת־רְכֻשׁ֛וֹ בֶּן־אֲחִ֥י אַבְרָ֖ם וַיֵּלֵ֑כוּ וְה֥וּא יֹשֵׁ֖ב בִּסְדֹֽם׃
@@ -705,6 +749,10 @@ Previous v0.4.61
 They also took Lot, Abram’s nephew, and his possessions, and went away; he was living in Sodom.
 
 Previous v0.4.62
+
+They also took Lot, Abram’s nephew, and his possessions, and went away; he was living in Sodom.
+
+Previous v0.4.63
 
 They also took Lot, Abram’s nephew, and his possessions, and went away; he was living in Sodom.
 
@@ -766,6 +814,10 @@ Previous v0.4.62
 
 A survivor came and told Abram the Hebrew. He was living by the great trees of Mamre the Amorite, brother of Eshcol and Aner; these men were allies of Abram.
 
+Previous v0.4.63
+
+A survivor came and told Abram the Hebrew. He was living by the great trees of Mamre the Amorite, brother of Eshcol and Aner; these men were allies of Abram.
+
 ## 14 · HYB.GEN.014.014
 
 Hebrew display (MT/WLC): וַיִּשְׁמַ֣ע אַבְרָ֔ם כִּ֥י נִשְׁבָּ֖ה אָחִ֑יו וַיָּ֨רֶק אֶת־חֲנִיכָ֜יו יְלִידֵ֣י בֵית֗וֹ שְׁמֹנָ֤ה עָשָׂר֙ וּשְׁלֹ֣שׁ מֵא֔וֹת וַיִּרְדֹּ֖ף עַד־דָּֽן׃
@@ -821,6 +873,10 @@ Previous v0.4.61
 When Abram heard that his kinsman had been taken captive, he mustered his trained men, born in his household, three hundred and eighteen of them, and pursued as far as Dan.
 
 Previous v0.4.62
+
+When Abram heard that his kinsman had been taken captive, he mustered his trained men, born in his household, three hundred and eighteen of them, and pursued as far as Dan.
+
+Previous v0.4.63
 
 When Abram heard that his kinsman had been taken captive, he mustered his trained men, born in his household, three hundred and eighteen of them, and pursued as far as Dan.
 
@@ -882,6 +938,10 @@ Previous v0.4.62
 
 At night he and his servants divided their forces against them, defeated them, and pursued them as far as Hobah, north of Damascus.
 
+Previous v0.4.63
+
+At night he and his servants divided their forces against them, defeated them, and pursued them as far as Hobah, north of Damascus.
+
 ## 16 · HYB.GEN.014.016
 
 Hebrew display (MT/WLC): וַיָּ֕שֶׁב אֵ֖ת כָּל־הָרְכֻ֑שׁ וְגַם֩ אֶת־ל֨וֹט אָחִ֤יו וּרְכֻשׁוֹ֙ הֵשִׁ֔יב וְגַ֥ם אֶת־הַנָּשִׁ֖ים וְאֶת־הָעָֽם׃
@@ -937,6 +997,10 @@ Previous v0.4.61
 He brought back all the possessions, and also brought back his kinsman Lot and his possessions, as well as the women and the people.
 
 Previous v0.4.62
+
+He brought back all the possessions, and also brought back his kinsman Lot and his possessions, as well as the women and the people.
+
+Previous v0.4.63
 
 He brought back all the possessions, and also brought back his kinsman Lot and his possessions, as well as the women and the people.
 
@@ -998,6 +1062,10 @@ Previous v0.4.62
 
 After Abram returned from defeating Chedorlaomer and the kings with him, the king of Sodom came out to meet him in the Valley of Shaveh, that is, the King’s Valley.
 
+Previous v0.4.63
+
+After Abram returned from defeating Chedorlaomer and the kings with him, the king of Sodom came out to meet him in the Valley of Shaveh, that is, the King’s Valley.
+
 ## 18 · HYB.GEN.014.018
 
 Hebrew display (MT/WLC): וּמַלְכִּי־צֶ֨דֶק֙ מֶ֣לֶךְ שָׁלֵ֔ם הוֹצִ֖יא לֶ֣חֶם וָיָ֑יִן וְה֥וּא כֹהֵ֖ן לְאֵ֥ל עֶלְיֽוֹן׃
@@ -1053,6 +1121,10 @@ Previous v0.4.61
 Melchizedek king of Salem brought out bread and wine. He was a priest of God Most High.
 
 Previous v0.4.62
+
+Melchizedek king of Salem brought out bread and wine. He was a priest of God Most High.
+
+Previous v0.4.63
 
 Melchizedek king of Salem brought out bread and wine. He was a priest of God Most High.
 
@@ -1114,6 +1186,10 @@ Previous v0.4.62
 
 He blessed Abram and said, “Blessed be Abram by God Most High, maker of heaven and earth!
 
+Previous v0.4.63
+
+He blessed Abram and said, “Blessed be Abram by God Most High, maker of heaven and earth!
+
 ## 20 · HYB.GEN.014.020
 
 Hebrew display (MT/WLC): וּבָרוּךְ֙ אֵ֣ל עֶלְי֔וֹן אֲשֶׁר־מִגֵּ֥ן צָרֶ֖יךָ בְּיָדֶ֑ךָ וַיִּתֶּן־ל֥וֹ מַעֲשֵׂ֖ר מִכֹּֽל׃
@@ -1169,6 +1245,10 @@ Previous v0.4.61
 And blessed be God Most High, who delivered your foes into your hand!” Abram gave Melchizedek a tenth of everything.
 
 Previous v0.4.62
+
+And blessed be God Most High, who delivered your foes into your hand!” Abram gave Melchizedek a tenth of everything.
+
+Previous v0.4.63
 
 And blessed be God Most High, who delivered your foes into your hand!” Abram gave Melchizedek a tenth of everything.
 
@@ -1230,6 +1310,10 @@ Previous v0.4.62
 
 The king of Sodom said to Abram, “Give me the people, and take the possessions for yourself.”
 
+Previous v0.4.63
+
+The king of Sodom said to Abram, “Give me the people, and take the possessions for yourself.”
+
 ## 22 · HYB.GEN.014.022
 
 Hebrew display (MT/WLC): וַיֹּ֥אמֶר אַבְרָ֖ם אֶל־מֶ֣לֶךְ סְדֹ֑ם הֲרִימֹ֨תִי יָדִ֤י אֶל־יְהוָה֙ אֵ֣ל עֶלְי֔וֹן קֹנֵ֖ה שָׁמַ֥יִם וָאָֽרֶץ׃
@@ -1281,6 +1365,10 @@ Previous v0.4.61
 Abram said to the king of Sodom, “I have raised my hand to the LORD, God Most High, maker of heaven and earth:
 
 Previous v0.4.62
+
+Abram said to the king of Sodom, “I have raised my hand to the LORD, God Most High, maker of heaven and earth:
+
+Previous v0.4.63
 
 Abram said to the king of Sodom, “I have raised my hand to the LORD, God Most High, maker of heaven and earth:
 
@@ -1338,6 +1426,10 @@ Previous v0.4.62
 
 I will take nothing that belongs to you, not even a thread or a sandal strap, so that you cannot say, ‘I made Abram rich.’
 
+Previous v0.4.63
+
+I will take nothing that belongs to you, not even a thread or a sandal strap, so that you cannot say, ‘I made Abram rich.’
+
 ## 24 · HYB.GEN.014.024
 
 Hebrew display (MT/WLC): בִּלְעָדַ֗י רַ֚ק אֲשֶׁ֣ר אָֽכְל֣וּ הַנְּעָרִ֔ים וְחֵ֨לֶק֙ הָֽאֲנָשִׁ֔ים אֲשֶׁ֥ר הָלְכ֖וּ אִתִּ֑י עָנֵר֙ אֶשְׁכֹּ֣ל וּמַמְרֵ֔א הֵ֖ם יִקְח֥וּ חֶלְקָֽם׃
@@ -1392,13 +1484,17 @@ Previous v0.4.62
 
 I will accept nothing for myself, except what the young men have eaten and the share of the men who went with me—Aner, Eshcol, and Mamre. Let them take their share.”
 
+Previous v0.4.63
+
+I will accept nothing for myself, except what the young men have eaten and the share of the men who went with me—Aner, Eshcol, and Mamre. Let them take their share.”
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 14:1–24 (en), research pilot v0.4.63. https://yangs777.github.io/hansam-bible/en/genesis-14/
+Hansam Yang. Original Bible: Genesis 14:1–24 (en), research pilot v0.4.64. https://yangs777.github.io/hansam-bible/en/genesis-14/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

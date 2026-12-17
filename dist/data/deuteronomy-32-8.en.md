@@ -1,6 +1,6 @@
 # Deuteronomy 32:8
 
-Hansam Yang · Original Bible · v0.4.63
+Hansam Yang · Original Bible · v0.4.64
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -300,6 +300,10 @@ Previous v0.4.62
 
 When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
 
+Previous v0.4.63
+
+When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
+
 Previous v0.4.7
 
 When the Most High apportioned inheritances to the nations, when he divided humankind, he fixed the boundaries of the peoples according to the number of the sons of God.
@@ -334,7 +338,7 @@ Benei adam literally means sons of humankind; humankind conveys the collective s
 
 ## Citation
 
-Hansam Yang. Original Bible: Deuteronomy 32:8 (en), research pilot v0.4.63. https://yangs777.github.io/hansam-bible/en/deuteronomy-32-8/
+Hansam Yang. Original Bible: Deuteronomy 32:8 (en), research pilot v0.4.64. https://yangs777.github.io/hansam-bible/en/deuteronomy-32-8/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

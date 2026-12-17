@@ -1,6 +1,6 @@
 # Genesis 12
 
-Hansam Yang · Original Bible · v0.4.63
+Hansam Yang · Original Bible · v0.4.64
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -78,6 +78,10 @@ Previous v0.4.62
 
 The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
 
+Previous v0.4.63
+
+The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
+
 ## 2 · HYB.GEN.012.002
 
 Hebrew display (MT/WLC): וְאֶֽעֶשְׂךָ֙ לְג֣וֹי גָּד֔וֹל וַאֲבָ֣רֶכְךָ֔ וַאֲגַדְּלָ֖ה שְׁמֶ֑ךָ וֶהְיֵ֖ה בְּרָכָֽה׃
@@ -141,6 +145,10 @@ Previous v0.4.61
 “I will make you a great nation, bless you, and make your name great. Be a blessing.”
 
 Previous v0.4.62
+
+“I will make you a great nation, bless you, and make your name great. Be a blessing.”
+
+Previous v0.4.63
 
 “I will make you a great nation, bless you, and make your name great. Be a blessing.”
 
@@ -210,6 +218,10 @@ Previous v0.4.62
 
 “I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
 
+Previous v0.4.63
+
+“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
+
 ## 4 · HYB.GEN.012.004
 
 Hebrew display (MT/WLC): וַיֵּ֣לֶךְ אַבְרָ֗ם כַּאֲשֶׁ֨ר דִּבֶּ֤ר אֵלָיו֙ יְהוָ֔ה וַיֵּ֥לֶךְ אִתּ֖וֹ ל֑וֹט וְאַבְרָ֗ם בֶּן־חָמֵ֤שׁ שָׁנִים֙ וְשִׁבְעִ֣ים שָׁנָ֔ה בְּצֵאת֖וֹ מֵחָרָֽן׃
@@ -271,6 +283,10 @@ Previous v0.4.61
 Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
 
 Previous v0.4.62
+
+Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
+
+Previous v0.4.63
 
 Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
 
@@ -340,6 +356,10 @@ Previous v0.4.62
 
 Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
 
+Previous v0.4.63
+
+Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
+
 ## 6 · HYB.GEN.012.006
 
 Hebrew display (MT/WLC): וַיַּעֲבֹ֤ר אַבְרָם֙ בָּאָ֔רֶץ עַ֚ד מְק֣וֹם שְׁכֶ֔ם עַ֖ד אֵל֣וֹן מוֹרֶ֑ה וְהַֽכְּנַעֲנִ֖י אָ֥ז בָּאָֽרֶץ׃
@@ -406,6 +426,10 @@ Previous v0.4.62
 
 Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
 
+Previous v0.4.63
+
+Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
+
 ## 7 · HYB.GEN.012.007
 
 Hebrew display (MT/WLC): וַיֵּרָ֤א יְהוָה֙ אֶל־אַבְרָ֔ם וַיֹּ֕אמֶר לְזַ֨רְעֲךָ֔ אֶתֵּ֖ן אֶת־הָאָ֣רֶץ הַזֹּ֑את וַיִּ֤בֶן שָׁם֙ מִזְבֵּ֔חַ לַיהוָ֖ה הַנִּרְאֶ֥ה אֵלָֽיו׃
@@ -467,6 +491,10 @@ Previous v0.4.61
 The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
 
 Previous v0.4.62
+
+The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
+
+Previous v0.4.63
 
 The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
 
@@ -536,6 +564,10 @@ Previous v0.4.62
 
 From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
 
+Previous v0.4.63
+
+From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
+
 ## 9 · HYB.GEN.012.009
 
 Hebrew display (MT/WLC): וַיִּסַּ֣ע אַבְרָ֔ם הָל֥וֹךְ וְנָס֖וֹעַ הַנֶּֽגְבָּה׃
@@ -599,6 +631,10 @@ Previous v0.4.61
 Abram continued his journey toward the Negeb.
 
 Previous v0.4.62
+
+Abram continued his journey toward the Negeb.
+
+Previous v0.4.63
 
 Abram continued his journey toward the Negeb.
 
@@ -666,6 +702,10 @@ Previous v0.4.62
 
 There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
 
+Previous v0.4.63
+
+There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
+
 ## 11 · HYB.GEN.012.011
 
 Hebrew display (MT/WLC): וַיְהִ֕י כַּאֲשֶׁ֥ר הִקְרִ֖יב לָב֣וֹא מִצְרָ֑יְמָה וַיֹּ֨אמֶר֙ אֶל־שָׂרַ֣י אִשְׁתּ֔וֹ הִנֵּה־נָ֣א יָדַ֔עְתִּי כִּ֛י אִשָּׁ֥ה יְפַת־מַרְאֶ֖ה אָֽתְּ׃
@@ -727,6 +767,10 @@ Previous v0.4.61
 When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
 
 Previous v0.4.62
+
+When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
+
+Previous v0.4.63
 
 When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
 
@@ -794,6 +838,10 @@ Previous v0.4.62
 
 “When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
 
+Previous v0.4.63
+
+“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
+
 ## 13 · HYB.GEN.012.013
 
 Hebrew display (MT/WLC): אִמְרִי־נָ֖א אֲחֹ֣תִי אָ֑תְּ לְמַ֨עַן֙ יִֽיטַב־לִ֣י בַעֲבוּרֵ֔ךְ וְחָיְתָ֥ה נַפְשִׁ֖י בִּגְלָלֵֽךְ׃
@@ -858,6 +906,10 @@ Previous v0.4.62
 
 “Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
 
+Previous v0.4.63
+
+“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
+
 ## 14 · HYB.GEN.012.014
 
 Hebrew display (MT/WLC): וַיְהִ֕י כְּב֥וֹא אַבְרָ֖ם מִצְרָ֑יְמָה וַיִּרְא֤וּ הַמִּצְרִים֙ אֶת־הָ֣אִשָּׁ֔ה כִּֽי־יָפָ֥ה הִ֖וא מְאֹֽד׃
@@ -919,6 +971,10 @@ Previous v0.4.61
 When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
 
 Previous v0.4.62
+
+When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
+
+Previous v0.4.63
 
 When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
 
@@ -988,6 +1044,10 @@ Previous v0.4.62
 
 Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
 
+Previous v0.4.63
+
+Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
+
 ## 16 · HYB.GEN.012.016
 
 Hebrew display (MT/WLC): וּלְאַבְרָ֥ם הֵיטִ֖יב בַּעֲבוּרָ֑הּ וַֽיְהִי־ל֤וֹ צֹאן־וּבָקָר֙ וַחֲמֹרִ֔ים וַעֲבָדִים֙ וּשְׁפָחֹ֔ת וַאֲתֹנֹ֖ת וּגְמַלִּֽים׃
@@ -1051,6 +1111,10 @@ Previous v0.4.61
 Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
 
 Previous v0.4.62
+
+Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
+
+Previous v0.4.63
 
 Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
 
@@ -1120,6 +1184,10 @@ Previous v0.4.62
 
 The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
 
+Previous v0.4.63
+
+The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
+
 ## 18 · HYB.GEN.012.018
 
 Hebrew display (MT/WLC): וַיִּקְרָ֤א פַרְעֹה֙ לְאַבְרָ֔ם וַיֹּ֕אמֶר מַה־זֹּ֖את עָשִׂ֣יתָ לִּ֑י לָ֚מָּה לֹא־הִגַּ֣דְתָּ לִּ֔י כִּ֥י אִשְׁתְּךָ֖ הִֽוא׃
@@ -1181,6 +1249,10 @@ Previous v0.4.61
 Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
 
 Previous v0.4.62
+
+Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
+
+Previous v0.4.63
 
 Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
 
@@ -1250,6 +1322,10 @@ Previous v0.4.62
 
 “Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
 
+Previous v0.4.63
+
+“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
+
 ## 20 · HYB.GEN.012.020
 
 Hebrew display (MT/WLC): וַיְצַ֥ו עָלָ֛יו פַּרְעֹ֖ה אֲנָשִׁ֑ים וַֽיְשַׁלְּח֥וּ אֹת֛וֹ וְאֶת־אִשְׁתּ֖וֹ וְאֶת־כָּל־אֲשֶׁר־לֽוֹ׃
@@ -1316,13 +1392,17 @@ Previous v0.4.62
 
 Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
 
+Previous v0.4.63
+
+Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
+
 ## Notes
 
 The selection is provisional; it establishes neither the earliest wording nor completed specialist review.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 12:1–20 (en), research pilot v0.4.63. https://yangs777.github.io/hansam-bible/en/genesis-12/
+Hansam Yang. Original Bible: Genesis 12:1–20 (en), research pilot v0.4.64. https://yangs777.github.io/hansam-bible/en/genesis-12/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

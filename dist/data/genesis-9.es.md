@@ -1,6 +1,6 @@
 # Génesis 9:1–29
 
-Hansam Yang · Original Bible · v0.4.63
+Hansam Yang · Original Bible · v0.4.64
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -138,6 +138,10 @@ Previous v0.4.62
 
 Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
 
+Previous v0.4.63
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
 ## 2 · HYB.GEN.009.002
 
 Hebrew display (MT/WLC): וּמוֹרַאֲכֶ֤ם וְחִתְּכֶם֙ יִֽהְיֶ֔ה עַ֚ל כָּל־חַיַּ֣ת הָאָ֔רֶץ וְעַ֖ל כָּל־ע֣וֹף הַשָּׁמָ֑יִם בְּכֹל֩ אֲשֶׁ֨ר תִּרְמֹ֧שׂ הָֽאֲדָמָ֛ה וּֽבְכָל־דְּגֵ֥י הַיָּ֖ם בְּיֶדְכֶ֥ם נִתָּֽנוּ׃
@@ -262,6 +266,10 @@ Previous v0.4.61
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
 Previous v0.4.62
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.63
 
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
@@ -391,6 +399,10 @@ Previous v0.4.62
 
 Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
 
+Previous v0.4.63
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
 ## 4 · HYB.GEN.009.004
 
 Hebrew display (MT/WLC): אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃
@@ -514,6 +526,10 @@ Previous v0.4.61
 Pero no coman carne con su vida, es decir, con su sangre.
 
 Previous v0.4.62
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.63
 
 Pero no coman carne con su vida, es decir, con su sangre.
 
@@ -645,6 +661,10 @@ Previous v0.4.62
 
 Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
 
+Previous v0.4.63
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
 ## 6 · HYB.GEN.009.006
 
 Hebrew display (MT/WLC): שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃
@@ -764,6 +784,10 @@ Previous v0.4.61
 A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
 
 Previous v0.4.62
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.63
 
 A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
 
@@ -889,6 +913,10 @@ Previous v0.4.62
 
 Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
 
+Previous v0.4.63
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
 ## 8 · HYB.GEN.009.008
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־נֹ֔חַ וְאֶל־בָּנָ֥יו אִתּ֖וֹ לֵאמֹֽר׃
@@ -1008,6 +1036,10 @@ Previous v0.4.61
 Dios dijo a Noé y a sus hijos que estaban con él:
 
 Previous v0.4.62
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.63
 
 Dios dijo a Noé y a sus hijos que estaban con él:
 
@@ -1133,6 +1165,10 @@ Previous v0.4.62
 
 «Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
 
+Previous v0.4.63
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
 ## 10 · HYB.GEN.009.010
 
 Hebrew display (MT/WLC): וְאֵ֨ת כָּל־נֶ֤פֶשׁ הַֽחַיָּה֙ אֲשֶׁ֣ר אִתְּכֶ֔ם בָּע֧וֹף בַּבְּהֵמָ֛ה וּֽבְכָל־חַיַּ֥ת הָאָ֖רֶץ אִתְּכֶ֑ם מִכֹּל֙ יֹצְאֵ֣י הַתֵּבָ֔ה לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃
@@ -1255,6 +1291,10 @@ Previous v0.4.62
 
 y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
 
+Previous v0.4.63
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
 ## 11 · HYB.GEN.009.011
 
 Hebrew display (MT/WLC): וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם וְלֹֽא־יִכָּרֵ֧ת כָּל־בָּשָׂ֛ר ע֖וֹד מִמֵּ֣י הַמַּבּ֑וּל וְלֹֽא־יִהְיֶ֥ה ע֛וֹד מַבּ֖וּל לְשַׁחֵ֥ת הָאָֽרֶץ׃
@@ -1370,6 +1410,10 @@ Previous v0.4.61
 Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
 
 Previous v0.4.62
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.63
 
 Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
 
@@ -1491,6 +1535,10 @@ Previous v0.4.62
 
 Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
 
+Previous v0.4.63
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
 ## 13 · HYB.GEN.009.013
 
 Hebrew display (MT/WLC): אֶת־קַשְׁתִּ֕י נָתַ֖תִּי בֶּֽעָנָ֑ן וְהָֽיְתָה֙ לְא֣וֹת בְּרִ֔ית בֵּינִ֖י וּבֵ֥ין הָאָֽרֶץ׃
@@ -1606,6 +1654,10 @@ Previous v0.4.61
 He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
 
 Previous v0.4.62
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.63
 
 He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
 
@@ -1727,6 +1779,10 @@ Previous v0.4.62
 
 Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
 
+Previous v0.4.63
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
 ## 15 · HYB.GEN.009.015
 
 Hebrew display (MT/WLC): וְזָכַרְתִּ֣י אֶת־בְּרִיתִ֗י אֲשֶׁ֤ר בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֛ין כָּל־נֶ֥פֶשׁ חַיָּ֖ה בְּכָל־בָּשָׂ֑ר וְלֹֽא־יִֽהְיֶ֨ה ע֤וֹד הַמַּ֨יִם֙ לְמַבּ֔וּל לְשַׁחֵ֖ת כָּל־בָּשָֽׂר׃
@@ -1845,6 +1901,10 @@ Previous v0.4.62
 
 Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
 
+Previous v0.4.63
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
 ## 16 · HYB.GEN.009.016
 
 Hebrew display (MT/WLC): וְהָיְתָ֥ה הַקֶּ֖שֶׁת בֶּֽעָנָ֑ן וּרְאִיתִ֗יהָ לִזְכֹּר֙ בְּרִ֣ית עוֹלָ֔ם בֵּ֣ין אֱלֹהִ֔ים וּבֵין֙ כָּל־נֶ֣פֶשׁ חַיָּ֔ה בְּכָל־בָּשָׂ֖ר אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃
@@ -1956,6 +2016,10 @@ Previous v0.4.61
 El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
 
 Previous v0.4.62
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.63
 
 El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
 
@@ -2073,6 +2137,10 @@ Previous v0.4.62
 
 Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
 
+Previous v0.4.63
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
 ## 18 · HYB.GEN.009.018
 
 Hebrew display (MT/WLC): וַיִּֽהְי֣וּ בְנֵי־נֹ֗חַ הַיֹּֽצְאִים֙ מִן־הַתֵּבָ֔ה שֵׁ֖ם וְחָ֣ם וָיָ֑פֶת וְחָ֕ם ה֖וּא אֲבִ֥י כְנָֽעַן׃
@@ -2184,6 +2252,10 @@ Previous v0.4.61
 Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
 
 Previous v0.4.62
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.63
 
 Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
 
@@ -2301,6 +2373,10 @@ Previous v0.4.62
 
 Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
 
+Previous v0.4.63
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
 ## 20 · HYB.GEN.009.020
 
 Hebrew display (MT/WLC): וַיָּ֥חֶל נֹ֖חַ אִ֣ישׁ הָֽאֲדָמָ֑ה וַיִּטַּ֖ע כָּֽרֶם׃
@@ -2415,6 +2491,10 @@ Previous v0.4.62
 
 Noé, hombre de la tierra, comenzó a plantar una viña.
 
+Previous v0.4.63
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
 ## 21 · HYB.GEN.009.021
 
 Hebrew display (MT/WLC): וַיֵּ֥שְׁתְּ מִן־הַיַּ֖יִן וַיִּשְׁכָּ֑ר וַיִּתְגַּ֖ל בְּת֥וֹךְ אָהֳלֹֽה׃
@@ -2516,6 +2596,10 @@ Previous v0.4.61
 Bebió del vino, se embriagó y se descubrió dentro de su tienda.
 
 Previous v0.4.62
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.63
 
 Bebió del vino, se embriagó y se descubrió dentro de su tienda.
 
@@ -2629,6 +2713,10 @@ Previous v0.4.62
 
 Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
 
+Previous v0.4.63
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
 ## 23 · HYB.GEN.009.023
 
 Hebrew display (MT/WLC): וַיִּקַּח֩ שֵׁ֨ם וָיֶ֜פֶת אֶת־הַשִּׂמְלָ֗ה וַיָּשִׂ֨ימוּ֙ עַל־שְׁכֶ֣ם שְׁנֵיהֶ֔ם וַיֵּֽלְכוּ֙ אֲחֹ֣רַנִּ֔ית וַיְכַסּ֕וּ אֵ֖ת עֶרְוַ֣ת אֲבִיהֶ֑ם וּפְנֵיהֶם֙ אֲחֹ֣רַנִּ֔ית וְעֶרְוַ֥ת אֲבִיהֶ֖ם לֹ֥א רָאֽוּ׃
@@ -2739,6 +2827,10 @@ Previous v0.4.62
 
 Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
 
+Previous v0.4.63
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
 ## 24 · HYB.GEN.009.024
 
 Hebrew display (MT/WLC): וַיִּ֥יקֶץ נֹ֖חַ מִיֵּינ֑וֹ וַיֵּ֕דַע אֵ֛ת אֲשֶׁר־עָ֥שָׂה־ל֖וֹ בְּנ֥וֹ הַקָּטָֽן׃
@@ -2842,6 +2934,10 @@ Previous v0.4.61
 Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
 
 Previous v0.4.62
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.63
 
 Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
 
@@ -2951,6 +3047,10 @@ Previous v0.4.62
 
 Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
 
+Previous v0.4.63
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
 ## 26 · HYB.GEN.009.026
 
 Hebrew display (MT/WLC): וַיֹּ֕אמֶר בָּר֥וּךְ יְהֹוָ֖ה אֱלֹ֣הֵי שֵׁ֑ם וִיהִ֥י כְנַ֖עַן עֶ֥בֶד לָֽמוֹ׃
@@ -3054,6 +3154,10 @@ Previous v0.4.61
 Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
 
 Previous v0.4.62
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.63
 
 Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
 
@@ -3163,6 +3267,10 @@ Previous v0.4.62
 
 Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
 
+Previous v0.4.63
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
 ## 28 · HYB.GEN.009.028
 
 Hebrew display (MT/WLC): וַֽיְחִי־נֹ֖חַ אַחַ֣ר הַמַּבּ֑וּל שְׁלֹ֤שׁ מֵאוֹת֙ שָׁנָ֔ה וַֽחֲמִשִּׁ֖ים שָׁנָֽה׃
@@ -3263,6 +3371,10 @@ Previous v0.4.62
 
 Noé vivió trescientos cincuenta años después del diluvio.
 
+Previous v0.4.63
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
 ## 29 · HYB.GEN.009.029
 
 Hebrew display (MT/WLC): וַיִּֽהְיוּ֙ כָּל־יְמֵי־נֹ֔חַ תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וַחֲמִשִּׁ֖ים שָׁנָ֑ה וַיָּמֹֽת׃
@@ -3359,6 +3471,10 @@ Previous v0.4.62
 
 Todos los días de Noé fueron novecientos cincuenta años, y murió.
 
+Previous v0.4.63
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
 ## Notes
 
 La selección es provisional; no afirma el texto más antiguo ni una revisión especializada completa. Se conservan propuestas independientes, opiniones finales reales, testimonios y lagunas de consulta.
@@ -3367,7 +3483,7 @@ Las otras lecturas, sus motivos, cuestiones de traducción y lagunas de consulta
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–29 (es), research pilot v0.4.63. https://yangs777.github.io/hansam-bible/es/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–29 (es), research pilot v0.4.64. https://yangs777.github.io/hansam-bible/es/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
