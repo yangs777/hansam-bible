@@ -1,6 +1,6 @@
 # Traducción al español en pausa: consulte la versión en inglés.
 
-Hansam Yang · Original Bible · v0.4.66
+Hansam Yang · Original Bible · v0.4.67
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -82,6 +82,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 2 · HYB.GEN.014.002
 
 Hebrew display (MT/WLC): עָשׂ֣וּ מִלְחָמָ֗ה אֶת־בֶּ֨רַע֙ מֶ֣לֶךְ סְדֹ֔ם וְאֶת־בִּרְשַׁ֖ע מֶ֣לֶךְ עֲמֹרָ֑ה שִׁנְאָ֣ב ׀ מֶ֣לֶךְ אַדְמָ֗ה וְשֶׁמְאֵ֨בֶר֙ מֶ֣לֶךְ צביים וּמֶ֥לֶךְ בֶּ֖לַע הִיא־צֹֽעַר׃
@@ -149,6 +153,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -222,6 +230,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 4 · HYB.GEN.014.004
 
 Hebrew display (MT/WLC): שְׁתֵּ֤ים עֶשְׂרֵה֙ שָׁנָ֔ה עָבְד֖וּ אֶת־כְּדָרְלָעֹ֑מֶר וּשְׁלֹשׁ־עֶשְׂרֵ֥ה שָׁנָ֖ה מָרָֽדוּ׃
@@ -289,6 +301,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -362,6 +378,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 6 · HYB.GEN.014.006
 
 Hebrew display (MT/WLC): וְאֶת־הַחֹרִ֖י בְּהַרְרָ֣ם שֵׂעִ֑יר עַ֚ד אֵ֣יל פָּארָ֔ן אֲשֶׁ֖ר עַל־הַמִּדְבָּֽר׃
@@ -429,6 +449,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -502,6 +526,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 8 · HYB.GEN.014.008
 
 Hebrew display (MT/WLC): וַיֵּצֵ֨א מֶֽלֶךְ־סְדֹ֜ם וּמֶ֣לֶךְ עֲמֹרָ֗ה וּמֶ֤לֶךְ אַדְמָה֙ וּמֶ֣לֶךְ צביים וּמֶ֥לֶךְ בֶּ֖לַע הִוא־צֹ֑עַר וַיַּֽעַרְכ֤וּ אִתָּם֙ מִלְחָמָ֔ה בְּעֵ֖מֶק הַשִּׂדִּֽים׃
@@ -569,6 +597,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -642,6 +674,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 10 · HYB.GEN.014.010
 
 Hebrew display (MT/WLC): וְעֵ֣מֶק הַשִׂדִּ֗ים בֶּֽאֱרֹ֤ת בֶּאֱרֹת֙ חֵמָ֔ר וַיָּנֻ֛סוּ מֶֽלֶךְ־סְדֹ֥ם וַעֲמֹרָ֖ה וַיִּפְּלוּ־שָׁ֑מָּה וְהַנִּשְׁאָרִ֖ים הֶ֥רָה נָּֽסוּ׃
@@ -709,6 +745,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -782,6 +822,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 12 · HYB.GEN.014.012
 
 Hebrew display (MT/WLC): וַיִּקְח֨וּ אֶת־ל֧וֹט וְאֶת־רְכֻשׁ֛וֹ בֶּן־אֲחִ֥י אַבְרָ֖ם וַיֵּלֵ֑כוּ וְה֥וּא יֹשֵׁ֖ב בִּסְדֹֽם׃
@@ -849,6 +893,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -922,6 +970,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 14 · HYB.GEN.014.014
 
 Hebrew display (MT/WLC): וַיִּשְׁמַ֣ע אַבְרָ֔ם כִּ֥י נִשְׁבָּ֖ה אָחִ֑יו וַיָּ֨רֶק אֶת־חֲנִיכָ֜יו יְלִידֵ֣י בֵית֗וֹ שְׁמֹנָ֤ה עָשָׂר֙ וּשְׁלֹ֣שׁ מֵא֔וֹת וַיִּרְדֹּ֖ף עַד־דָּֽן׃
@@ -989,6 +1041,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -1062,6 +1118,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 16 · HYB.GEN.014.016
 
 Hebrew display (MT/WLC): וַיָּ֕שֶׁב אֵ֖ת כָּל־הָרְכֻ֑שׁ וְגַם֩ אֶת־ל֨וֹט אָחִ֤יו וּרְכֻשׁוֹ֙ הֵשִׁ֔יב וְגַ֥ם אֶת־הַנָּשִׁ֖ים וְאֶת־הָעָֽם׃
@@ -1129,6 +1189,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -1202,6 +1266,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 18 · HYB.GEN.014.018
 
 Hebrew display (MT/WLC): וּמַלְכִּי־צֶ֨דֶק֙ מֶ֣לֶךְ שָׁלֵ֔ם הוֹצִ֖יא לֶ֣חֶם וָיָ֑יִן וְה֥וּא כֹהֵ֖ן לְאֵ֥ל עֶלְיֽוֹן׃
@@ -1269,6 +1337,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -1342,6 +1414,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 20 · HYB.GEN.014.020
 
 Hebrew display (MT/WLC): וּבָרוּךְ֙ אֵ֣ל עֶלְי֔וֹן אֲשֶׁר־מִגֵּ֥ן צָרֶ֖יךָ בְּיָדֶ֑ךָ וַיִּתֶּן־ל֥וֹ מַעֲשֵׂ֖ר מִכֹּֽל׃
@@ -1409,6 +1485,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -1482,6 +1562,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 22 · HYB.GEN.014.022
 
 Hebrew display (MT/WLC): וַיֹּ֥אמֶר אַבְרָ֖ם אֶל־מֶ֣לֶךְ סְדֹ֑ם הֲרִימֹ֨תִי יָדִ֤י אֶל־יְהוָה֙ אֵ֣ל עֶלְי֔וֹן קֹנֵ֖ה שָׁמַ֥יִם וָאָֽרֶץ׃
@@ -1545,6 +1629,10 @@ Previous v0.4.64
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.65
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -1614,6 +1702,10 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 24 · HYB.GEN.014.024
 
 Hebrew display (MT/WLC): בִּלְעָדַ֗י רַ֚ק אֲשֶׁ֣ר אָֽכְל֣וּ הַנְּעָרִ֔ים וְחֵ֨לֶק֙ הָֽאֲנָשִׁ֔ים אֲשֶׁ֥ר הָלְכ֖וּ אִתִּ֑י עָנֵר֙ אֶשְׁכֹּ֣ל וּמַמְרֵ֔א הֵ֖ם יִקְח֥וּ חֶלְקָֽם׃
@@ -1680,13 +1772,17 @@ Previous v0.4.65
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## Notes
 
 Traducción al español en pausa: consulte la versión en inglés.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 14:1–24 (es), research pilot v0.4.66. https://yangs777.github.io/hansam-bible/es/genesis-14/
+Hansam Yang. Original Bible: Genesis 14:1–24 (es), research pilot v0.4.67. https://yangs777.github.io/hansam-bible/es/genesis-14/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

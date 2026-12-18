@@ -1,6 +1,6 @@
 # Psalm 1
 
-Hansam Yang · Original Bible · v0.4.66
+Hansam Yang · Original Bible · v0.4.67
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -299,6 +299,10 @@ Previous v0.4.64
 Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
 
 Previous v0.4.65
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.66
 
 Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
 
@@ -604,6 +608,10 @@ Previous v0.4.65
 
 Rather, his delight is in YHWH’s instruction, and he recites it day and night.
 
+Previous v0.4.66
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
 Previous v0.4.7
 
 Rather, his delight is in YHWH’s instruction, and he recites it day and night.
@@ -903,6 +911,10 @@ Previous v0.4.64
 He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
 
 Previous v0.4.65
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.66
 
 He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
 
@@ -1208,6 +1220,10 @@ Previous v0.4.65
 
 Not so the wicked! Rather, they are like chaff that the wind drives away.
 
+Previous v0.4.66
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
 Previous v0.4.7
 
 Not so the wicked! Rather, they are like chaff that the wind drives away.
@@ -1507,6 +1523,10 @@ Previous v0.4.64
 Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
 
 Previous v0.4.65
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.66
 
 Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
 
@@ -1812,6 +1832,10 @@ Previous v0.4.65
 
 For YHWH knows the way of the righteous, but the way of the wicked perishes.
 
+Previous v0.4.66
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
 Previous v0.4.7
 
 For YHWH knows the way of the righteous, but the way of the wicked perishes.
@@ -1834,7 +1858,7 @@ In verse 6 the subject that perishes is ‘the way of the wicked’. Verse 3 is 
 
 ## Citation
 
-Hansam Yang. Original Bible: Psalm 1:1–6 (en), research pilot v0.4.66. https://yangs777.github.io/hansam-bible/en/psalm-1/
+Hansam Yang. Original Bible: Psalm 1:1–6 (en), research pilot v0.4.67. https://yangs777.github.io/hansam-bible/en/psalm-1/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
