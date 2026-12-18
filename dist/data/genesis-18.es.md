@@ -1,6 +1,6 @@
 # Traducción al español en pausa: consulte la versión en inglés.
 
-Hansam Yang · Original Bible · v0.4.64
+Hansam Yang · Original Bible · v0.4.65
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -46,6 +46,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 나무는 테레빈나무로도 옮긴다. 수종과 정확한 시각은 확정하지 않음.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 2 · HYB.GEN.018.002
 
 Hebrew display (MT/WLC): וַיִּשָּׂ֤א עֵינָיו֙ וַיַּ֔רְא וְהִנֵּה֙ שְׁלֹשָׁ֣ה אֲנָשִׁ֔ים נִצָּבִ֖ים עָלָ֑יו וַיַּ֗רְא וַיָּ֤רָץ לִקְרָאתָם֙ מִפֶּ֣תַח הָאֹ֔הֶל וַיִּשְׁתַּ֖חוּ אָֽרְצָה׃
@@ -79,6 +83,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
 
 Counterargument (Korean): עליו는 맞은편으로도 해석. 세 사람의 정체나 경배의 신학을 미리 확정하지 않는다.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 3 · HYB.GEN.018.003
 
@@ -114,6 +122,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 모음 없는 자음은 나의 주인들이라는 독해도 가능. 손님 대표를 향한 공손한 단수 호칭 해석은 각주에서 검토.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 4 · HYB.GEN.018.004
 
 Hebrew display (MT/WLC): יֻקַּֽח־נָ֣א מְעַט־מַ֔יִם וְרַחֲצ֖וּ רַגְלֵיכֶ֑ם וְהִֽשָּׁעֲנ֖וּ תַּ֥חַת הָעֵֽץ׃
@@ -147,6 +159,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
 
 Counterargument (Korean): 기대어 쉬다로도 옮길 수 있으며 물을 누가 가져오는지는 명시되지 않음.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 5 · HYB.GEN.018.005
 
@@ -182,6 +198,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): כי על כן은 바로 이를 위해라고도 옮김. 손님의 실제 방문 목적을 확정하지 않는 관용적 이유절 선택.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 6 · HYB.GEN.018.006
 
 Hebrew display (MT/WLC): וַיְמַהֵ֧ר אַבְרָהָ֛ם הָאֹ֖הֱלָה אֶל־שָׂרָ֑ה וַיֹּ֗אמֶר מַהֲרִ֞י שְׁלֹ֤שׁ סְאִים֙ קֶ֣מַח סֹ֔לֶת ל֖וּשִׁי וַעֲשִׂ֥י עֻגֽוֹת׃
@@ -215,6 +235,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 특정 곡종과 리터·조리법 보충은 제외하고 가루·세 스아 유지. 가져다는 생략구문 풀이.
 
 Counterargument (Korean): 밀가루의 곡종은 원어 명시가 약함. 둥근 빵/납작한 빵도 가능하나 굽는 방식·정확한 리터 환산은 추가하지 않음.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 7 · HYB.GEN.018.007
 
@@ -250,6 +274,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 요리의 가까운 주어는 젊은 종. נער는 청년·시종으로도 옮기며 도살·요리 절차는 명시하지 않는다.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 8 · HYB.GEN.018.008
 
 Hebrew display (MT/WLC): וַיִּקַּ֨ח חֶמְאָ֜ה וְחָלָ֗ב וּבֶן־הַבָּקָר֙ אֲשֶׁ֣ר עָשָׂ֔ה וַיִּתֵּ֖ן לִפְנֵיהֶ֑ם וְהֽוּא־עֹמֵ֧ד עֲלֵיהֶ֛ם תַּ֥חַת הָעֵ֖ץ וַיֹּאכֵֽלוּ׃
@@ -283,6 +311,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. Gemini 최종 각주수정 수용.
 
 Counterargument (Korean): חמאה는 응유/버터 대안. עשה의 생략 주어를 영어 수동으로 풀되 준비 주체를 확정하지 않음.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 9 · HYB.GEN.018.009
 
@@ -318,6 +350,10 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini 최종 본문 �
 
 Counterargument (Korean): 복수 발화와 단수 응답. אליו의 특별점은 지우지 않으며 단어 삭제 지시로 해석하지 않음.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 10 · HYB.GEN.018.010
 
 Hebrew display (MT/WLC): וַיֹּ֗אמֶר שׁ֣וֹב אָשׁ֤וּב אֵלֶ֨יךָ֙ כָּעֵ֣ת חַיָּ֔ה וְהִנֵּה־בֵ֖ן לְשָׂרָ֣ה אִשְׁתֶּ֑ךָ וְשָׂרָ֥ה שֹׁמַ֛עַת פֶּ֥תַח הָאֹ֖הֶל וְה֥וּא אַחֲרָֽיו׃
@@ -351,6 +387,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 사마리아와 그리스어의 여성 지시가 유력 반론이지만 고정 남성형을 장막 어귀로 읽는 방어 가능한 해석 유지. 출산 개월 수는 추가하지 않음.
 
 Counterargument (Korean): כעת חיה는 내년 같은 때/생명이 돌아올 때. והוא는 남성인 어귀를 가리킬 수 있으며 그리스어의 사라 주어와 구별.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 11 · HYB.GEN.018.011
 
@@ -386,6 +426,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 월경을 가리키는 완곡어를 유지. 의학적 진단·수정 방식은 보충하지 않음.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 12 · HYB.GEN.018.012
 
 Hebrew display (MT/WLC): וַתִּצְחַ֥ק שָׂרָ֖ה בְּקִרְבָּ֣הּ לֵאמֹ֑ר אַחֲרֵ֤י בְלֹתִי֙ הָֽיְתָה־לִּ֣י עֶדְנָ֔ה וַֽאדֹנִ֖י זָקֵֽן׃
@@ -419,6 +463,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
 
 Counterargument (Korean): עדנה는 즐거움·성적 기쁨/출산의 즐거움. 남편 호칭 אדני는 신명이 아님.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 13 · HYB.GEN.018.013
 
@@ -454,6 +502,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 12절 남편의 늙음과 다른 인용을 그대로 보존. 아이는 출산 동사의 생략 대상 보충.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 14 · HYB.GEN.018.014
 
 Hebrew display (MT/WLC): הֲיִפָּלֵ֥א מֵיְהוָ֖ה דָּבָ֑ר לַמּוֹעֵ֞ד אָשׁ֥וּב אֵלֶ֛יךָ כָּעֵ֥ת חַיָּ֖ה וּלְשָׂרָ֥ה בֵֽן׃
@@ -487,6 +539,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 근거요약 누락을 수용하여 실제 판독 어구를 보충. 이미 직접 확인한 사실을 미확인으로 바꾸라는 조건부 각주수정은 채택하지 않음.
 
 Counterargument (Korean): פלא는 놀랍다·불가능하다 대안. 신명3인칭에서1인칭 전환과10절 시간관용구 보존.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 15 · HYB.GEN.018.015
 
@@ -522,6 +578,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 근거요약 누락을
 
 Counterargument (Korean): 부인 이유를 서술자에 남기고 마지막 화자를 원문처럼 대명사 유지.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 16 · HYB.GEN.018.016
 
 Hebrew display (MT/WLC): וַיָּקֻ֤מוּ מִשָּׁם֙ הָֽאֲנָשִׁ֔ים וַיַּשְׁקִ֖פוּ עַל־פְּנֵ֣י סְדֹ֑ם וְאַ֨בְרָהָ֔ם הֹלֵ֥ךְ עִמָּ֖ם לְשַׁלְּחָֽם׃
@@ -555,6 +615,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
 
 Counterargument (Korean): 내려다봄과 배웅. 지형·인원·정체를 보충하지 않음.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 17 · HYB.GEN.018.017
 
@@ -590,6 +654,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 독백/대화 수신자 미명시. 실제 말한 문장 구조만 보존.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 18 · HYB.GEN.018.018
 
 Hebrew display (MT/WLC): וְאַ֨בְרָהָ֔ם הָי֧וֹ יִֽהְיֶ֛ה לְג֥וֹי גָּד֖וֹל וְעָצ֑וּם וְנִ֨בְרְכוּ ב֔וֹ כֹּ֖ל גּוֹיֵ֥י הָאָֽרֶץ׃
@@ -623,6 +691,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지.
 
 Counterargument (Korean): 니팔의 수동/재귀 복을 빌다 대안. 인물·후손·신학적 성취를 덧붙이지 않음.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 19 · HYB.GEN.018.019
 
@@ -658,6 +730,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): ידע는 알다/택하다 관계적 해석. 두 למען 목적과 신명3인칭 보존. 선택 동사는 의미풀이임.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 20 · HYB.GEN.018.020
 
 Hebrew display (MT/WLC): וַיֹּ֣אמֶר יְהוָ֔ה זַעֲקַ֛ת סְדֹ֥ם וַעֲמֹרָ֖ה כִּי־רָ֑בָּה וְחַ֨טָּאתָ֔ם כִּ֥י כָבְדָ֖ה מְאֹֽד׃
@@ -691,6 +767,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. Gemini 최종 각주수정 수용. 각주는 직접 확인된 내게 차이에 집중하도록 수정안을 수용. Swete 죄 복수는 정확한 원문발췌를 근거파일에 보충해 별도보존.
 
 Counterargument (Korean): 속격은 두 도시에서/그들을 향한 부르짖음 대안. 고발·억압의 구체적 사건을 보충하지 않음.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 21 · HYB.GEN.018.021
 
@@ -726,6 +806,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): כלה를 완전히 행함으로 잠정해석. 완전멸망의 조건·결과 읽기도 유력 반론. 신적 인식 이론은 본문에 보충하지 않음.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 22 · HYB.GEN.018.022
 
 Hebrew display (MT/WLC): וַיִּפְנ֤וּ מִשָּׁם֙ הָֽאֲנָשִׁ֔ים וַיֵּלְכ֖וּ סְדֹ֑מָה וְאַ֨בְרָהָ֔ם עוֹדֶ֥נּוּ עֹמֵ֖ד לִפְנֵ֥י יְהוָֽה׃
@@ -759,6 +843,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. 직접 확인된 모든 해당자료의 아브라함 주어 유지. 역순 수정전통은 출처 미확인 모델지식으로 분리해 증인 이문으로 쓰지 않음.
 
 Counterargument (Korean): 기록된 주어 아브라함 유지. 소페림 수정으로 역순을 재구성하는 주장은 실제 증인검증과 구별.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 23 · HYB.GEN.018.023
 
@@ -794,6 +882,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 의인·악인 대비와 항변 의문 보존. 개별 무죄와 완전무결을 동일시하지 않음.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 24 · HYB.GEN.018.024
 
 Hebrew display (MT/WLC): אוּלַ֥י יֵ֛שׁ חֲמִשִּׁ֥ים צַדִּיקִ֖ם בְּת֣וֹךְ הָעִ֑יר הַאַ֤ף תִּסְפֶּה֙ וְלֹא־תִשָּׂ֣א לַמָּק֔וֹם לְמַ֛עַן חֲמִשִּׁ֥ים הַצַּדִּיקִ֖ם אֲשֶׁ֥ר בְּקִרְבָּֽהּ׃
@@ -827,6 +919,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모델 최종반론을 다시 대조하고 본문·각주를 잠정 유지. Gemini 최종 각주수정 수용.
 
 Counterargument (Korean): נשא는 용서/살려두다. 장소 전체를 위한 중보와50 반복 보존.
+
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 25 · HYB.GEN.018.025
 
@@ -862,13 +958,289 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): חלילה 반복과 공의 의문. 주님은2인칭 수신자 경칭풀이. 인용은33절까지 계속되지만 이번범위에서는 발언 끝 문장까지 닫음.
 
+Previous v0.4.64
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+## 26 · HYB.GEN.018.026
+
+Hebrew display (MT/WLC): וַיֹּ֣אמֶר יְהוָ֔ה אִם־אֶמְצָ֥א בִסְדֹ֛ם חֲמִשִּׁ֥ים צַדִּיקִ֖ם בְּת֣וֹךְ הָעִ֑יר וְנָשָׂ֥אתִי לְכָל־הַמָּק֖וֹם בַּעֲבוּרָֽם׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 26: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.26
+
+### Traducción seleccionada: mejor opción actual
+
+נשא를 용서하다로 옮기되 멸망에서 살려 둠이라는 문맥을 유지한다.
+
+#### Claude, church PC worker
+
+YHWH dijo: «Si hallo en Sodoma cincuenta justos dentro de la ciudad, perdonaré todo el lugar por amor a ellos».
+
+Final opinion (Korean original): 24절과 같은 번역어로 일관되게 옮겼다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 최종본문 한국어는 GPT 초기안의 간결한 어조(“소돔 성 안에서”)와 신명 표기(“여호와”)를 따르면서, 영어 본문은 Gemini·Claude와 동일하게 문맥상 파멸 유예 의미인 “spare”로 보완해 방어 가능한 WLC 저본을 잘 살렸다. 다만 최종 각주의 영어판이 여전히 “Hebrew ‘forgive’ may here be rendered ‘spare from destruction’”라고 적어, 이미 “spare”를 채택한 영어 본문과 어긋난다. 실제 열람 증거상 Swete 28쪽(“온 장소”, 찾으면)과 Elpenor 웹전사(“온 성과 온 장소”, 그곳에 있으면)의 차이가 분명하고 사마리아 학술전사도 짧은 표현을 지지하므로, 보류 없이 고정저본을 유지하되 영어 각주의 용어 불일치와 미열람 공백(현대 비평장치 및 26–27절 레닌그라드 9v 미판독)을 각주 수정안으로 정리하는 것이 타당하다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): GPT 실제 최종의견: 영어는 독립Gemini 초기안·기존Claude와 실제최종반론의 자연스러움을 수용해 기존24절과 같은 spare로 선택.한국어 용서하다와 영어 spare의 차이는 동일한 נשא의 문맥적 번역선택이며 각주에 두 의미를 공개.장소를 주변평지 전체로 확정하지 않음. UTF-8 재검토 최종응답 검토: 정확한 최종본문·각주를 원문 및 새 실제의견과 다시 대조해 잠정 유지했다. 영어 각주의 Hebrew forgive는 영어본문 선택이 아니라 히브리어 어휘의 뜻을 설명하므로 이미 spare인 본문과 모순되지 않는다. 용서/살려둠 대안·Swete와웹문 차이·잠정성은 기존각주에 있어 선택을 유지. 더 자세한 조건차이와9v공백은 판본근거기록에 공개한다. 제안문의 레닌그라드를 독립사본 전면대조에 포함한 표현은 채택하지 않는다.
+
+Counterargument (Korean): ‘בִסְדֹם ... בְּתוֹךְ הָעִיר’의 이중 장소 표현이 한국어 ‘소돔 성 안에서’와 영어 ‘within the city of Sodom’으로 합쳐졌고, 장소를 목적어로 삼은 ‘forgive the whole place’는 영어 문맥상 Gemini·Claude 초안의 ‘spare’보다 부자연스럽다.
+
+## 27 · HYB.GEN.018.027
+
+Hebrew display (MT/WLC): וַיַּ֥עַן אַבְרָהָ֖ם וַיֹּאמַ֑ר הִנֵּה־נָ֤א הוֹאַ֨לְתִּי֙ לְדַבֵּ֣ר אֶל־אֲדֹנָ֔י וְאָנֹכִ֖י עָפָ֥ר וָאֵֽפֶר׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 27: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.27
+
+### Traducción seleccionada: mejor opción actual
+
+הואלתי는 공손한 담대함으로 읽고 티끌과 재의 자기비하를 보존한다.
+
+#### Claude, church PC worker
+
+Abraham respondió y dijo: «He aquí, me he atrevido a hablar al Señor, aunque soy polvo y ceniza.
+
+Final opinion (Korean original): 겸손의 대조가 분명하므로 양보로 둔다. ko 동사 축약은 관용이다. 이 말은 28절 질문까지 이어진다. 칠십인역(Elpenor 판)은 "πρὸς τὸν Κύριόν μου"이다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 최종본문은 27절 끝의 따옴표를 닫지 않아 28절 인용과 자연스럽게 연결했고, הוֹאַלְתִּי를 겸손한 청원(“감히 … 말씀드립니다” / “I have ventured to speak”)으로, אֲדֹנָי를 “주님” / “my Lord”로 옮겨 GPT 초기안의 어조와 Gemini·Claude의 문법 분석을 무난히 절충했다. 방어 가능한 고정저본이 있으므로 보류할 이유가 없다. 다만 실제 열람 증거에서 Swete 28쪽은 소유대명사 없이 “τὸν κύριον”으로 읽는 반면 Elpenor 웹전사는 소유대명사가 붙은 “τὸν Κύριόν μου”로 읽는 차이가 확인되었는데, 현재 최종 각주에는 Swete의 “이제 말하기 시작했다”만 있고 두 그리스어 판본의 호칭(소유대명사 유무) 차이가 빠져 있어 각주 보완이 필요하다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): GPT 실제 최종의견: 27–28절 발언연결과 양보관계를 유지.감히는 화용적해석이며 시작하다·마음먹다를 각주에 보존.한국어 주님은 자연스러운 경칭이고 영어 my Lord와 모순되지 않음.모음·형태태그만으로 사본읽기를 확정하지 않는다. UTF-8 재검토 최종응답 검토: 정확한 최종본문·각주를 원문 및 새 실제의견과 다시 대조해 잠정 유지했다. 그리스어의 소유대명사 차이는 직접열람 판본근거에 보존되어 있다. 이 차이만으로 고정히브리어의 모음호칭을 다른히브리어 저본으로 바꾸지 않는다. 기존각주의 핵심 경쟁해석 감히/시작하다와 그 근거는 정확하여 유지하고 현대장치 접근공백도 보존한다.
+
+Counterargument (Korean): אֲדֹנָי(OSHB lemma 136)를 한국어는 ‘주님’으로 옮긴 반면 영어는 1인칭 접미사 형태를 살려 ‘my Lord’로 옮겨 Gemini·Claude 초안 및 Swete의 ‘the Lord’(소유대명사 없음)와 달리 ko/en 어감이 엇갈리며, ‘וַיַּעַן … וַיֹּאמַר’ 두 동사를 ‘대답했다’로 축약했다.
+
+## 28 · HYB.GEN.018.028
+
+Hebrew display (MT/WLC): א֠וּלַי יַחְסְר֞וּן חֲמִשִּׁ֤ים הַצַּדִּיקִם֙ חֲמִשָּׁ֔ה הֲתַשְׁחִ֥ית בַּחֲמִשָּׁ֖ה אֶת־כָּל־הָעִ֑יר וַיֹּ֨אמֶר֙ לֹ֣א אַשְׁחִ֔ית אִם־אֶמְצָ֣א שָׁ֔ם אַרְבָּעִ֖ים וַחֲמִשָּֽׁה׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 28: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.28
+
+### Traducción seleccionada: mejor opción actual
+
+부족한 다섯과 마흔다섯을 구별하고 조건을 유지한다.
+
+#### Claude, church PC worker
+
+Quizá falten cinco de los cincuenta justos; ¿destruirás por cinco toda la ciudad?». Y dijo: «No la destruiré si hallo allí cuarenta y cinco».
+
+Final opinion (Korean original): 뜻은 같다(모자란 다섯 때문에). en은 영어 관용을 따랐다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 최종본문은 한국어에 “혹시”(אוּלַי)를 보완해 27절에서 이어지는 가정의 어조를 살렸고, 다섯 부족과 마흔다섯을 명확히 구별하며 응답 화자(“그분께서”)를 분명히 했다. 레닌그라드 10r 핵심자음 확인은 동일 고정저본 전통 내 일치 확인이지 독립 증인이 아니며, 사마리아 학술전사와 Swete 28쪽은 “다섯 부족”과 “마흔다섯”을 지지해 고정저본 유지에 충분하다. 최종 각주 역시 “그 다섯 명 때문에”의 의미와 Swete 28쪽 대 Elpenor 웹전사(“마흔다섯으로 줄어들면”)의 차이를 정확히 구분하고 미열람 장치 공백을 숨기지 않았으므로 본문과 각주 모두 현 상태 승인이 타당하다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): GPT 실제 최종의견: 최종반론을 수용해 한국어 혹시를 보완.다섯부족과45명의조건을 분리하며 그다섯은 앞선 부족량을 가리키는 문맥지시다.관사유무를 전치사모음이나 태그만으로 확정하지 않음. UTF-8 재검토 최종응답 검토: 정확한 최종본문·각주를 원문 및 새 실제의견과 다시 대조해 잠정 유지했다.
+
+Counterargument (Korean): 한국어에서 ‘모자라면 어떻게 하시겠습니까?’로 원문에 없는 귀결 의문절을 보충했고, ‘בַּחֲמִשָּׁה’를 ‘그 다섯 명 때문에’/‘because of those five’로 옮겨 정관사 및 부족 함의를 해석적으로 구체화했다.
+
+## 29 · HYB.GEN.018.029
+
+Hebrew display (MT/WLC): וַיֹּ֨סֶף ע֜וֹד לְדַבֵּ֤ר אֵלָיו֙ וַיֹּאמַ֔ר אוּלַ֛י יִמָּצְא֥וּן שָׁ֖ם אַרְבָּעִ֑ים וַיֹּ֨אמֶר֙ לֹ֣א אֶֽעֱשֶׂ֔ה בַּעֲב֖וּר הָאַרְבָּעִֽים׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 29: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.29
+
+### Traducción seleccionada: mejor opción actual
+
+수동 발견과 לא אעשה의 일반동사 반복을 보존한다.
+
+#### Claude, church PC worker
+
+Volvió a hablarle y dijo: «Quizá se hallen allí cuarenta». Y dijo: «No lo haré por amor a los cuarenta».
+
+Final opinion (Korean original): 관용 축약이며 뜻을 잃지 않는다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 최종본문의 방향(고정저본 WLC의 일반동사 “לֹא אֶעֱשֶׂה” 유지 및 사마리아·그리스어의 “멸하지 않겠다” 각주 병기)과 최종 각주의 서술(사마리아 전사의 “אליו” 추가 및 장치 미열람으로 변이 방향 미확정 명시)은 모두 타당하다. 그러나 한국어 최종본문에는 28·30절에 반영된 אוּלַי의 번역어 “혹시”가 누락되어(“거기서 마흔 명이 발견되면…”), 28–32절 한국어에 “혹시”를 보완하기로 한 원칙과 문체 일관성이 깨졌다. 따라서 한국어 본문에 “혹시”를 보완하는 수정을 권고한다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): GPT 실제 최종의견: 최종반론을 수용해 혹시 보완.수동 발견과 일반동사 그렇게하다를 유지.사마리아·그리스어 멸하다를 실제 경쟁읽기로 보존하며 조화방향을 확정하지 않음.한국어 아브라함 주어는 문맥에 따른 명료화. UTF-8 재검토 최종응답 검토: 정확한 최종본문·각주를 원문 및 새 실제의견과 다시 대조해 잠정 유지했다. 본문수정 제안은 현재본문과 동일하여 추가변경 없음. 혹시는 이미 반영되어 있다.
+
+Counterargument (Korean): 한국어 본문이 원문의 무명시 화자(3ms)에 ‘아브라함이’를 보충하고 ‘אוּלַי’(‘혹시’)를 생략한 채 휴지 구문(aposiopesis) 뒤에 ‘어떻게 하시겠습니까?’를 덧붙여, 생략 문체를 보존한 Gemini·Claude 초안보다 해석 보충이 크다.
+
+## 30 · HYB.GEN.018.030
+
+Hebrew display (MT/WLC): וַ֠יֹּאמֶר אַל־נָ֞א יִ֤חַר לַֽאדֹנָי֙ וַאֲדַבֵּ֔רָה אוּלַ֛י יִמָּצְא֥וּן שָׁ֖ם שְׁלֹשִׁ֑ים וַיֹּ֨אמֶר֙ לֹ֣א אֶֽעֱשֶׂ֔ה אִם־אֶמְצָ֥א שָׁ֖ם שְׁלֹשִֽׁים׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 30: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.30
+
+### Traducción seleccionada: mejor opción actual
+
+부정청유와 의지형을 살려 노여움 금지와 발언 청원을 이어 준다.
+
+#### Claude, church PC worker
+
+Y dijo: «No se enoje ahora el Señor, y hablaré: quizá se hallen allí treinta». Y dijo: «No lo haré si hallo allí treinta».
+
+Final opinion (Korean original): 마소라 본문의 3인칭 표현("주께서 노하지 마시기를")을 따른다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 최종본문은 부정 지시형(אַל־נָא יִחַר)과 1인칭 청유형(וַאֲדַבֵּרָה)을 “노여워하지 마십시오. 제가 더 말씀드리게 해 주십시오” / “Please do not be angry, my Lord, and let me speak”로 옮기고 한국어에 “혹시”도 반영해, 고정저본 WLC의 일반동사 “לֹא אֶעֱשֶׂה”를 방어 가능하게 유지했다. 레닌그라드 10r 확인은 동일 전통 내 일치 확인에 그치며, 최종 각주는 Swete 28쪽(“주님, 제가 말하면 무슨 일이 있겠습니까?”와 “서른을 찾으면”)과 Elpenor 웹전사(“서른 때문에”)의 차이, 사마리아·그리스어의 “멸하지 않겠다” 경쟁 읽기, 청유형의 직설 의지 해석 가능성, 그리고 현대 비평장치 미열람 공백을 모두 충실히 구분·기록했으므로 현 상태 승인이 타당하다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): GPT 실제 최종의견: 의지형은 공손한허락청원으로 선택하고 직설적 말씀드리겠습니다도 각주에 보완.혹시를 보존.그리스어 공손한의문과 멸하다·조건/이유차이는 각주에 분리.레닌그라드10r 일반동사 핵심확인은 같은사본전통이며 독립증거 추가 아님. UTF-8 재검토 최종응답 검토: 정확한 최종본문·각주를 원문 및 새 실제의견과 다시 대조해 잠정 유지했다.
+
+Counterargument (Korean): 3인칭 지시형 ‘אַל־נָא יִחַר לַאדֹנָי’를 2인칭 호격 명령(‘주님, 노여워하지 마십시오’)으로 전환했고, 한국어에 ‘아브라함이’, ‘더’, ‘어떻게 하시겠습니까?’를 보충하면서 ‘אוּלַי’를 생략했으며, 27절과 같이 영어 ‘my Lord’가 한국어 ‘주님’과 어감이 다르다.
+
+## 31 · HYB.GEN.018.031
+
+Hebrew display (MT/WLC): וַיֹּ֗אמֶר הִנֵּֽה־נָ֤א הוֹאַ֨לְתִּי֙ לְדַבֵּ֣ר אֶל־אֲדֹנָ֔י אוּלַ֛י יִמָּצְא֥וּן שָׁ֖ם עֶשְׂרִ֑ים וַיֹּ֨אמֶר֙ לֹ֣א אַשְׁחִ֔ית בַּעֲב֖וּר הָֽעֶשְׂרִֽים׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 31: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.31
+
+### Traducción seleccionada: mejor opción actual
+
+27절 호칭·동사를 일치시키고 조건부 제안과 수혜원인을 보존한다.
+
+#### Claude, church PC worker
+
+Dijo: «He aquí, me he atrevido a hablar al Señor: quizá se hallen allí veinte». Y dijo: «No la destruiré por amor a los veinte».
+
+Final opinion (Korean original): 원문 אַשְׁחִית에 목적어가 없으나 문맥상 성을 가리키므로 en/es 보충은 정당하다고 본다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): selected_final은 gpt_initial의 명확한 화자 표기("아브라함이 말씀드렸다"/"그분께서 말씀하셨다")와 27절 호응("보십시오, 제가 감히 주님께 말씀드립니다"/"Look, I have ventured to speak to my Lord"), 보완된 한국어 "혹시" 조건 의문문("혹시 거기서 스무 명이 발견되면 어떻게 하시겠습니까?"), 그리고 28절 동사 אַשְׁחִית로의 복귀("그 스무 명 때문에 멸하지 않겠다"/"For the sake of the twenty, I will not destroy it.")를 일관되게 통합했다. claude_existing("주께 말씀드렸습니다", "찾아질지도 모릅니다", "the Lord")과 gemini_initial("보소서", "…발견된다면…", "the Lord")에 비해 1인칭 소유접미사(אֲדֹנָי)를 영어 "my Lord"에 반영했고, אוּלַי 생략 구문을 자연스럽게 처리했다. 고정 WLC4.20/OSHB 저본과 CACCHT 사마리아 전사(반복·수열·행위자 일치), 같은 고정저본 사본전통인 레닌그라드 10r 핵심자음(20·10 확인, 독립증인 아님)으로 방어 가능한 저본이 확보되어 보류하지 않는다. 각주는 Swete 1901 vol.I p.28(이유형 표현 Ἐπειδὴ ἔχω λαλῆσαι πρὸς τὸν κύριον 및 응답 "스무 명 때문에")과 Elpenor(응답 "스무 명을 찾으면")의 차이를 구분하고, 현대 BHS/BHQ·괴팅겐 비평장치 및 독립 원사본·고대역본 전면대조·인간전문가 검수 미완료 공백을 명시했다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): GPT 실제 최종의견: 27절의 감히·호칭 반복과20·이유구를 유지.한국어 혹시를 보완.영어 it은 생략목적어의 문맥보충이며 한국어는 자연스러운무목적어.그리스어 조건/이유 변이는 각주에 남김. UTF-8 재검토 최종응답 검토: 정확한 최종본문·각주를 원문 및 새 실제의견과 다시 대조해 잠정 유지했다.
+
+Counterargument (Korean): 히브리어 ‘לֹא אַשְׁחִית’에는 목적어가 명시되어 있지 않아 영어 번역의 ‘it’ 보충이 한국어 무목적어 번역과 비대칭을 이루며, ‘אוּלַי’를 ‘어떻게 하시겠습니까? / What if’ 의문문으로 전환하고 한국어에서 화자 ‘아브라함이’를 명시한 것은 문맥적 명료화 보충에 해당한다. 또한 Swete의 이유형 접속사(Ἐπειδὴ)와 Elpenor의 응답부(‘스무 명을 찾으면’)가 다른 히브리어 저본이나 번역 관용을 반영할 가능성을 현대 비평장치 없이 완전히 배제할 수 없다.
+
+## 32 · HYB.GEN.018.032
+
+Hebrew display (MT/WLC): וַ֠יֹּאמֶר אַל־נָ֞א יִ֤חַר לַֽאדֹנָי֙ וַאֲדַבְּרָ֣ה אַךְ־הַפַּ֔עַם אוּלַ֛י יִמָּצְא֥וּן שָׁ֖ם עֲשָׂרָ֑ה וַיֹּ֨אמֶר֙ לֹ֣א אַשְׁחִ֔ית בַּעֲב֖וּר הָעֲשָׂרָֽה׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 32: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.32
+
+### Traducción seleccionada: mejor opción actual
+
+אך הפעם의 제한을 이번 한 번만 더로 읽고 열의 수를 유지한다.
+
+#### Claude, church PC worker
+
+Y dijo: «No se enoje ahora el Señor; hablaré solamente esta vez: quizá se hallen allí diez». Y dijo: «No la destruiré por amor a los diez».
+
+Final opinion (Korean original): ko/en의 "더 / more"는 앞선 요청들과의 관계를 드러내는 최소 보충으로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): selected_final은 gpt_initial("이번 한 번만 더 말씀드리겠습니다"), gemini_initial("이번 한 번만 제가 말씀드리게 하소서", "…발견된다면…"), claude_existing("이번 한 번만 더 말씀드리겠습니다", "찾아질지도 모릅니다")을 비교 검토하여, 청유형 וַאֲדַבְּרָה를 한국어 "말씀드리게 해 주십시오"와 영어 "let me speak"로 일치시키고 보완 규칙에 맞춰 한국어 "혹시 거기서 열 명이 발견되면 어떻게 하시겠습니까?"를 채택했다. אֲדֹנָי의 영어 "my Lord"와 무명시 화자 전환 처리도 31절과 일관된다. 고정 WLC4.20/OSHB 저본, CACCHT 사마리아 전사(수열·행위자 실질 일치), Swete 28쪽(32절 "다시 한 번"·10) 모두 열 명 수열에서 일치하며, 레닌그라드 10r(31–32절 20과 10)은 같은 고정저본 사본전통이므로 독립 증인으로 세지 않는다. 방어 가능한 저본이 있어 보류하지 않으며, 각주는 "더"/"more"의 문맥 보충(직역 "이번만" אַךְ־הַפַּעַם), Swete 28쪽의 "다시 한 번"/"once again", 열 명 정지 사유 미추가, 그리고 현대 비평장치·독립 원사본 전면대조·인간전문가 검수 미완료 공백을 숨기지 않고 기록했다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): GPT 실제 최종의견: 30절 청원과 열·이번한번만을 유지하고 더는 문맥보충임을 각주에 명시.혹시를 보완.왜열에서멈췄는지 신학·공동체규모를 추가하지 않음.형태태그 자체는 독립증거가 아님. UTF-8 재검토 최종응답 검토: 정확한 최종본문·각주를 원문 및 새 실제의견과 다시 대조해 잠정 유지했다.
+
+Counterargument (Korean): 원문 ‘אַךְ־הַפַּעַם’에는 ‘더(more)’에 해당하는 어휘가 없어 엄격한 직역(‘이번만’)과 차이가 발생하며, ‘אוּלַי’ 절을 의문문으로 완결하고 한국어에 화자 ‘아브라함이’를 보충한 점, 형태상 단수 수사 ‘עֲשָׂרָה’와 복수 동사 ‘יִמָּצְאוּן’의 집단적 호응을 별도 문법 주석 없이 처리한 점이 반론의 여지로 남는다.
+
+## 33 · HYB.GEN.018.033
+
+Hebrew display (MT/WLC): וַיֵּ֣לֶךְ יְהוָ֔ה כַּאֲשֶׁ֣ר כִּלָּ֔ה לְדַבֵּ֖ר אֶל־אַבְרָהָ֑ם וְאַבְרָהָ֖ם שָׁ֥ב לִמְקֹמֽוֹ׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 33: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.18.33
+
+### Traducción seleccionada: mejor opción actual
+
+כלה의 주어 여호와와 대화종료·떠남·아브라함 귀환을 유지한다.
+
+#### Claude, church PC worker
+
+YHWH se fue cuando terminó de hablar con Abraham, y Abraham volvió a su lugar.
+
+Final opinion (Korean original): ko 어순상 자연스러우며 정보 손실이 없다. en/es는 원문 순서를 따른다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): selected_final은 신명 יְהוָה를 규칙에 따라 "여호와"/"The LORD"로 표기하고, gpt_initial("아브라함과 말씀을 마치시고"), gemini_initial("아브라함에게 말씀하시기를 마치시자 가셨고"), claude_existing("아브라함과 말씀을 마치시자 떠나가셨고")을 대조한 뒤 보완 지침에 따라 전치사 אֶל־אַבְרָהָם을 살려 한국어 "여호와께서는 아브라함에게 하시던 말씀을 마치시고 떠나셨다. 아브라함도 자기 처소로 돌아갔다."와 영어 "The LORD departed when he had finished speaking to Abraham, and Abraham returned to his place."로 정리했다. 이전의 비문법적 대안(자기 자신에게 말했다)은 배제되었다. 고정 WLC4.20/OSHB 저본과 직접 열람한 Swete 28쪽(ὡς ἐπαύσατο λαλῶν τῷ Ἀβραάμ, 주께서 아브라함과 말씀 마치고 떠남), CACCHT 사마리아 전사가 일치하고, 레닌그라드 10r 핵심자음(וילך יהוה כאשר כלה לדבר אל אברהם)은 같은 저본 사본전통으로 명시되어 독립 증인으로 세지 않았다. 각주는 주어(여호와)와 "아브라함에게" 대 "아브라함과"의 해석 가능성, 처소 위치 미추가, 현대 비평장치·독립 원사본 전면대조·인간전문가 검수 미완료 공백을 투명하게 제시한다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): GPT 실제 최종의견: 최종반론의 전치사 지적을 수용해 아브라함과를 아브라함에게 하시던으로 보완했다.행위주체는 여호와이며10r 핵심자음도 한정확인.아브라함이 자신에게말하기를마쳤다는 독해는 문법상 방어가능성이 약하므로 과장된대안설명을 제거하고 to/with 번역차이만 각주에 남겼다.레닌그라드를 독립히브리증인이라 부르는 Gemini 문구는 수용하지 않음. UTF-8 재검토 최종응답 검토: 정확한 최종본문·각주를 원문 및 새 실제의견과 다시 대조해 잠정 유지했다.
+
+Counterargument (Korean): 한국어 번역이 원문 어순(‘떠나셨다 → 마치셨을 때’)을 도치해 ‘말씀을 마치시고 떠나셨다’로 옮겼고, ‘לְדַבֵּר אֶל־אַבְרָהָם’(‘아브라함에게 말하기를’)을 ‘아브라함과 말씀을’로 상호적 대화 표현으로 푼 것은 직역과의 간격이 있다. 또한 앞선 27–32절에서 아브라함이 주도적으로 청원했기 때문에 ‘כִּלָּה’의 주어를 문맥상 아브라함으로 오해하거나 그 대안을 더 중시하는 해석도 제기될 수 있다.
+
 ## Notes
 
 Traducción al español en pausa: consulte la versión en inglés.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 18:1–25 (es), research pilot v0.4.64. https://yangs777.github.io/hansam-bible/es/genesis-18/
+Hansam Yang. Original Bible: Genesis 18:1–33 (es), research pilot v0.4.65. https://yangs777.github.io/hansam-bible/es/genesis-18/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
