@@ -1,6 +1,6 @@
 # Traducción al español en pausa: consulte la versión en inglés.
 
-Hansam Yang · Original Bible · v0.4.67
+Hansam Yang · Original Bible · v0.4.68
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -50,6 +50,10 @@ Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 2 · HYB.GEN.019.002
 
 Hebrew display (MT/WLC): וַיֹּ֜אמֶר הִנֶּ֣ה נָּא־אֲדֹנַ֗י ס֣וּרוּ נָ֠א אֶל־בֵּ֨ית עַבְדְּכֶ֤ם וְלִ֨ינוּ֙ וְרַחֲצ֣וּ רַגְלֵיכֶ֔ם וְהִשְׁכַּמְתֶּ֖ם וַהֲלַכְתֶּ֣ם לְדַרְכְּכֶ֑ם וַיֹּאמְר֣וּ לֹּ֔א כִּ֥י בָרְח֖וֹב נָלִֽין׃
@@ -85,6 +89,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 복수호칭과 복수
 Counterargument (Korean): 전통적 읽기나 일부 마소라·해석 전승과 맞물려 אֲדֹנַי를 단수 신적·경외 호칭(‘주여’)과 연결할 여지가 제기되고, OSHB 모음 비교 주석이 실제로는 어느 모음을 가리키는지 BHS 직접 대조 없이는 확인할 수 없다는 점이 가장 강한 반론이다. 아울러 רְחוֹב을 ‘광장’ 대신 일상적 ‘거리(street)’로 옮기는 편이 낫고, 문두의 הִנֶּה נָּא(‘보십시오, 부디’)의 감탄적 어조가 다소 축약되었다는 지적도 가능하다.
 
 Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.67
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -126,6 +134,10 @@ Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 4 · HYB.GEN.019.004
 
 Hebrew display (MT/WLC): טֶרֶם֮ יִשְׁכָּבוּ֒ וְאַנְשֵׁ֨י הָעִ֜יר אַנְשֵׁ֤י סְדֹם֙ נָסַ֣בּוּ עַל־הַבַּ֔יִת מִנַּ֖עַר וְעַד־זָקֵ֑ן כָּל־הָעָ֖ם מִקָּצֶֽה׃
@@ -161,6 +173,10 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini의 하나도빠
 Counterargument (Korean): מִקָּצֶה는 문자적으로 ‘끝에서부터’라는 공간 기점 표현이므로 ‘온 사방에서(from every quarter)’보다 ‘성읍 끝에서 끝까지 / 하나도 빠짐없이(to the last man)’가 총체성을 더 잘 드러낸다는 반론과, 반대로 הָעָם을 ‘온 백성/모든 사람’이라 하면 앞선 주어 אַנְשֵׁי(남자들)와 달리 여성·아동까지 포함된 인상을 줄 수 있다는 반론이 맞선다. 한국어 제안 본문이 ‘모든’을 빠뜨린 점은 원어 כָּל־הָעָם 및 영어 본문과 불일치한다는 비판이 타당하다.
 
 Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.67
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -202,6 +218,10 @@ Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 6 · HYB.GEN.019.006
 
 Hebrew display (MT/WLC): וַיֵּצֵ֧א אֲלֵהֶ֛ם ל֖וֹט הַפֶּ֑תְחָה וְהַדֶּ֖לֶת סָגַ֥ר אַחֲרָֽיו׃
@@ -237,6 +257,10 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini의 문을 닫�
 Counterargument (Korean): 사마리아 전사의 סגרו(복수형 또는 3인칭 남성 단수 접미사형 가능)와 הפתח 차이가 다른 히브리 저본을 반영할 수 있고, הַפֶּתְחָה의 방향격 의미를 살려 '문간으로/문 밖으로'와 'at the entrance/to the doorway' 사이의 어휘 선택을 달리 볼 수 있으나, 현대 비평장치와 사마리아 원영상 미열람 상태에서 현행 잠정 본문을 뒤집을 직접 증거는 없다.
 
 Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.67
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -278,6 +302,10 @@ Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 8 · HYB.GEN.019.008
 
 Hebrew display (MT/WLC): הִנֵּה־נָ֨א לִ֜י שְׁתֵּ֣י בָנ֗וֹת אֲשֶׁ֤ר לֹֽא־יָדְעוּ֙ אִ֔ישׁ אוֹצִֽיאָה־נָּ֤א אֶתְהֶן֙ אֲלֵיכֶ֔ם וַעֲשׂ֣וּ לָהֶ֔ן כַּטּ֖וֹב בְּעֵינֵיכֶ֑ם רַ֠ק לָֽאֲנָשִׁ֤ים הָאֵל֙ אַל־תַּעֲשׂ֣וּ דָבָ֔ר כִּֽי־עַל־כֵּ֥ן בָּ֖אוּ בְּצֵ֥ל קֹרָתִֽי׃
@@ -313,6 +341,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 기존Claude 완곡법
 Counterargument (Korean): 사마리아 전사 הוציא가 1인칭과 다른 저본을 반영할 가능성, כִּי־עַל־כֵּן을 '바로 그 때문에 / 이 목적을 위해'로 더 강하게 옮겨야 한다는 견해, 그리고 לֹא־יָדְעוּ אִישׁ를 완곡 직역('남자를 알지 못한')으로 두어야 한다는 반론이 있다.
 
 Previous v0.4.66
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.67
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -354,6 +386,10 @@ Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 10 · HYB.GEN.019.010
 
 Hebrew display (MT/WLC): וַיִּשְׁלְח֤וּ הָֽאֲנָשִׁים֙ אֶת־יָדָ֔ם וַיָּבִ֧יאוּ אֶת־ל֛וֹט אֲלֵיהֶ֖ם הַבָּ֑יְתָה וְאֶת־הַדֶּ֖לֶת סָגָֽרוּ׃
@@ -392,6 +428,10 @@ Previous v0.4.66
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 11 · HYB.GEN.019.011
 
 Hebrew display (MT/WLC): וְֽאֶת־הָאֲנָשִׁ֞ים אֲשֶׁר־פֶּ֣תַח הַבַּ֗יִת הִכּוּ֙ בַּסַּנְוֵרִ֔ים מִקָּטֹ֖ן וְעַד־גָּד֑וֹל וַיִּלְא֖וּ לִמְצֹ֥א הַפָּֽתַח׃
@@ -425,6 +465,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: 시각장애와 범위표현은 세 초기안이 유사. Gemini의 섬광실명은 기전추정이므로 본문제외. 제안본문·각주 잠정수용. 실제최종반론은 별도보존.
 
 Counterargument (Korean): '눈멀게 했다 / blindness'는 독자에게 영구적 실명으로 오해될 수 있어 문을 찾느라 지쳤다는 후반절 문맥에 비추어 '앞을 못 보게/눈이 어두워지게 했다'가 낫고, 'מִקָּטֹן וְעַד־גָּדוֹל'도 연령 관용구('어린 자부터 어른까지')로 풀어야 자연스럽다는 반론이 가장 강하다.
+
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 12 · HYB.GEN.019.012
 
@@ -460,6 +504,10 @@ Final opinion (Korean original): GPT 실제 최종의견: GPT의 가정적 열�
 
 Counterargument (Korean): 'וְכֹל אֲשֶׁר־לְךָ בָּעִיר'는 문법적으로 재산·가솔 전체를 포괄하는데 '당신의 사람들 / everyone who belongs to you'로 사람에만 한정해 번역했으며, 단수 'חָתָן'을 14절의 복수 사위들과 맞춰 범주적 복수('사위들이나')로 풀지 않고 가정적 열거('~든')로 처리한 것은 본문 해석을 앞당긴 것이라는 반론이 유력하다.
 
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 13 · HYB.GEN.019.013
 
 Hebrew display (MT/WLC): כִּֽי־מַשְׁחִתִ֣ים אֲנַ֔חְנוּ אֶת־הַמָּק֖וֹם הַזֶּ֑ה כִּֽי־גָֽדְלָ֤ה צַעֲקָתָם֙ אֶת־פְּנֵ֣י יְהוָ֔ה וַיְשַׁלְּחֵ֥נוּ יְהוָ֖ה לְשַׁחֲתָֽהּ׃
@@ -493,6 +541,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: Gemini 한국어 멸망시키시려고는 행위주체가 여호와로 바뀔 여지가 있어 보내신대상 우리가 멸한다는 구문 유지. 속격 대안은 각주. 뜻을 유지하고 한국어 크게되었다를 커졌다로 다듬음.
 
 Counterargument (Korean): 'צַעֲקָתָם'은 형태상 중립적인 '그들의 부르짖음(their outcry)'이므로, 본문에서 미리 '이들에 대한 / against them'으로 속격을 단정해 소돔 주민 자신의 소란·외침이라는 주격 속격 가능성을 닫기보다 본문은 직역을 두고 해석은 각주로 넘겨야 한다는 반론이 가장 강하다.
+
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 14 · HYB.GEN.019.014
 
@@ -528,6 +580,10 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini와 기존Claude
 
 Counterargument (Korean): 'חֲתָנָיו'(그의 사위들)라는 호칭, 롯이 집 밖으로 나가 말한 점('וַיֵּצֵא לוֹט'), 12절의 복수 자녀 언급, 15절의 '여기 있는(הַנִּמְצָאֹת) 두 딸' 한정, 그리고 Elpenor의 완료분사 'τοὺς εἰληφότας'가 모두 성 안에 이미 출가한 다른 딸들과 기혼 사위들이 있었음을 가리키므로 '결혼한 사위들(who had married)'이 1차 읽기여야 한다는 반론이 매우 강하다.
 
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 15 · HYB.GEN.019.015
 
 Hebrew display (MT/WLC): וּכְמוֹ֙ הַשַּׁ֣חַר עָלָ֔ה וַיָּאִ֥יצוּ הַמַּלְאָכִ֖ים בְּל֣וֹט לֵאמֹ֑ר קוּם֩ קַ֨ח אֶֽת־אִשְׁתְּךָ֜ וְאֶת־שְׁתֵּ֤י בְנֹתֶ֨יךָ֙ הַנִּמְצָאֹ֔ת פֶּן־תִּסָּפֶ֖ה בַּעֲוֺ֥ן הָעִֽיר׃
@@ -561,6 +617,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): GPT 실제 최종의견: Gemini는 벌, GPT와기존Claude는 죄를 선호한다. 죄때문에라는 원어핵심을본문, 벌이라는 환유풀이를각주에 유지. 제안본문·각주 잠정수용. 실제최종반론은 별도보존.
 
 Counterargument (Korean): 'בַּעֲוֺן הָעִיר'는 문맥상 '성읍의 죄에 대한 형벌 속에서'라는 환유이며, 한국어 '휩쓸려 멸망할'과 '데리고 가십시오'(원문 'קַח'는 '데리고/취하다')는 Elpenor처럼 가다/멸망이라는 설명 요소를 고정 본문보다 덧붙인 의역이라는 반론이 성립한다.
+
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 16 · HYB.GEN.019.016
 
@@ -596,6 +656,10 @@ Final opinion (Korean original): GPT 실제 최종의견: 세초기안 모두 �
 
 Counterargument (Korean): (1) 네 사람의 손을 잡았고 17절 첫머리가 복수 목적어('אֹתָם')인데도 16절 끝을 단수 '그를 / him'으로 직역하면 아내와 딸들은 성 안에 남겨진 듯한 오독을 부를 수 있어 대표 단수('그와 가족을' 또는 '그들을')로 풀어야 한다는 반론과, (2) Elpenor의 복수 '당황했다'·구출 절 부재가 17절 'כְהוֹצִיאָם'과의 중복·수 불일치를 피한 것이 아니라 오히려 확장 이전의 더 짧은 히브리어 저본을 반영할 수 있다는 반론이 가장 강하다.
 
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 17 · HYB.GEN.019.017
 
 Hebrew display (MT/WLC): וַיְהִי֩ כְהוֹצִיאָ֨ם אֹתָ֜ם הַח֗וּצָה וַיֹּ֨אמֶר֙ הִמָּלֵ֣ט עַל־נַפְשֶׁ֔ךָ אַל־תַּבִּ֣יט אַחֲרֶ֔יךָ וְאַֽל־תַּעֲמֹ֖ד בְּכָל־הַכִּכָּ֑ר הָהָ֥רָה הִמָּלֵ֖ט פֶּן־תִּסָּפֶֽה׃
@@ -630,13 +694,357 @@ Final opinion (Korean original): GPT 실제 최종의견: 기존Claude와Gemini�
 
 Counterargument (Korean): 원문 'וַיֹּאמֶר'에는 '한 사람(אֶחָד)'이라는 어휘가 없으므로 '한 사람이 말했다 / one said'는 주어를 두 사자 중 한 명으로 한정해 해석하는 편향이며, 생략 주어 단수 '그가 말했다 / he said'를 유지해야 두 사자의 대표 발화뿐 아니라 여호와 자신의 직접 발화 가능성까지 보존할 수 있다는 반론이 가장 강하다. 또한 ko의 '함께 휩쓸려 멸망할'에는 원문에 없는 '함께'·'멸망'이 부가되었고 'הָהָרָה'는 단수 '산으로'가 직역에 가깝다는 지적도 가능하다.
 
+Previous v0.4.67
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+## 18 · HYB.GEN.019.018
+
+Hebrew display (MT/WLC): וַיֹּ֥אמֶר ל֖וֹט אֲלֵהֶ֑ם אַל־נָ֖א אֲדֹנָֽי׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 18: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.18
+
+### Traducción seleccionada: mejor opción actual
+
+고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 세 초기안은 단수호칭을 택하지만 그 정체 판단은 갈린다. 마소라 모음·다음절 단수는 선택근거, 휴지형 가설은 모델제안일뿐 직접장치검증이 없어 사실로 올리지 않는다. 각주에 복수대안과 화자불확정을 유지한다. 본문·각주 유지.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 18:3(그곳은 OSHB lemma 113)과 같은 처리 원칙으로, 장면 속 듣는 이(천사들)에게 하는 존칭 "내 주여 / my lord / señor mío"를 본문에 두고, 마소라 모음·OSHB 분석에 따른 신적 칭호 독법을 각주 후보로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 본문과 각주 모두 잠정 채택안으로 타당하다. 본문은 WLC 고정저본의 카메츠 모음(אֲדֹנָי), Elpenor 그리스어 단수 호격(κύριε), 그리고 19절의 단수 2인칭 접미사 맥락을 따라 단수 호칭(“주님” / “my lord”)을 유지하면서도 발화 대상의 정체를 본문에서 단정하지 않았다. 각주에서는 ‘단·복수 읽기 대립’과 ‘음운론적 휴지형 가설’을 구별해야 한다. 복수 수신자(אֲלֵהֶם)와 모음 없는 사마리아 자음(אדני)에 근거한 복수 대안(“나의 주인들이여” / “My lords”)은 직접 열람한 본문 자음·수신자 형태에 바탕을 둔 유효한 경쟁 읽기이지만, 소프 파수크(׃) 앞 휴지 위치에서 본래 복수 접미사 אֲדֹנַי가 장음화되었다는 휴지형 가설은 모델이 제안한 음운론적 해석일 뿐 미열람 상태인 BHS/BHQ 마소라 비평장치의 성호/세속어(qodesh/chol) 주석 등으로 직접 검증되지 않았다. 선택안의 각주가 이 미검증 가설을 사실로 올리지 않고 복수 대안과 정체 미확정 및 장치 미열람 한계를 분명히 기록한 점은 적절하다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 세 초기안은 단수호칭을 택하지만 그 정체 판단은 갈린다. 마소라 모음·다음절 단수는 선택근거, 휴지형 가설은 모델제안일뿐 직접장치검증이 없어 사실로 올리지 않는다. 각주에 복수대안과 화자불확정을 유지한다. 본문·각주 유지.
+
+Counterargument (Korean): 앞선 수신자 표기가 복수(“그들에게”, אֲלֵהֶם)이고 모음 부호 없는 자음 본문(אדני)은 단수 신적 칭호와 복수 세속 호칭(“나의 주인들이여”, אֲדֹנַי) 모두와 양립한다. 만약 마소라의 카메츠(אֲדֹנָי)가 신적 호칭이 아니라 휴지 위치의 장음화이거나 후대 신학적 모음화라면, 본문을 “주님”으로 옮길 경우 롯의 대상이 하나님으로 고정되어 복수 천사들을 향한 장면 문맥과 충돌할 수 있다. 또한 한국어 “주님”은 영어 “my lord”보다 신적 호칭 색채가 강하다는 반론도 가능하다.
+
+## 19 · HYB.GEN.019.019
+
+Hebrew display (MT/WLC): הִנֵּה־נָ֠א מָצָ֨א עַבְדְּךָ֣ חֵן֮ בְּעֵינֶיךָ֒ וַתַּגְדֵּ֣ל חַסְדְּךָ֗ אֲשֶׁ֤ר עָשִׂ֨יתָ֙ עִמָּדִ֔י לְהַחֲי֖וֹת אֶת־נַפְשִׁ֑י וְאָנֹכִ֗י לֹ֤א אוּכַל֙ לְהִמָּלֵ֣ט הָהָ֔רָה פֶּן־תִּדְבָּקַ֥נִי הָרָעָ֖ה וָמַֽתִּי׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 19: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.19
+
+### Traducción seleccionada: mejor opción actual
+
+고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. Gemini의 산 단수형 반론을 검토했다. 집합적 산지는 문맥상 허용하며 ko산/enhills 차이는 각주로 한정한다. 인애는 구출호의에 적합. 목적표현은 결과구출을 함께 함축한다. 본문·각주 유지.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): ko 존칭 "주"는 18:3과 같은 방식이며 두 독법 모두에 맞는다. חֶסֶד는 이 맥락(생명을 살린 호의)에서 세 번역어가 같은 범위라고 본다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 본문과 각주 모두 적정하다. 본문은 WLC 고정저본과 사마리아 전사(CACCHT)가 공통으로 보존한 חסד(חַסְדְּךָ)를 목숨을 구해 준 맥락에 맞춰 “인애” / “kindness”로 옮겼고, הָהָרָה는 한국어 “산”, 영어 “the hills”로 각각 방어 가능하게 처리했으며, 롯이 피할 수 없는 구체적 원인(체력·노령 등)을 임의로 덧붙이지 않았다. 각주는 WLC·사마리아 전사의 חסד와 Elpenor 그리스어 “의로움”(δικαιοσύνην)의 차이를 사실대로 대조하면서도, 그리스어 역어 하나만으로 히브리어 이본(Vorlage) 존재를 추단하지 않고 미완료 장치·사본 검증 한계를 명시했다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. Gemini의 산 단수형 반론을 검토했다. 집합적 산지는 문맥상 허용하며 ko산/enhills 차이는 각주로 한정한다. 인애는 구출호의에 적합. 목적표현은 결과구출을 함께 함축한다. 본문·각주 유지.
+
+Counterargument (Korean): Elpenor 그리스어가 חסד 대신 δικαιοσύνην(“의로움”)을 제시하므로, 번역상의 관용 대응인지 히브리어 저본의 차이인지를 확정할 비평장치가 미열람 상태라는 점이 남는다. 또한 문맥상 구원 행위를 강조할 때 한국어 “인애”보다 “자비”나 “은총”이 가독성이 높고, הָהָרָה도 단수 특정 봉우리가 아니라 집합적 지형(“산지”)이므로 한국어 본문 역시 “산” 대신 “산지”로 맞추는 편이 영어 “the hills”와 일관된다는 반론이 성립한다.
+
+## 20 · HYB.GEN.019.020
+
+Hebrew display (MT/WLC): הִנֵּה־נָ֠א הָעִ֨יר הַזֹּ֧את קְרֹבָ֛ה לָנ֥וּס שָׁ֖מָּה וְהִ֣יא מִצְעָ֑ר אִמָּלְטָ֨ה נָּ֜א שָׁ֗מָּה הֲלֹ֥א מִצְעָ֛ר הִ֖וא וּתְחִ֥י נַפְשִֽׁי׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 20: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.20
+
+### Traducción seleccionada: mejor opción actual
+
+고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 영어 soul보다 life를 택해 생존청원의 의미를 명확히 했다. 작은도시와 작은요청 모두 가능. Gemini가 지시형용사를 2인칭이라 한 설명은 문법상 잘못이어서 채택근거에서 제외. 이/저는 발화장면의 직시차이. 새로 직접열람한Swete30쪽 한정장치 보충각주를 대조. 보충최종검토 수용. 장치기호를 원사본직접열람으로 확대하지 않는다. 실제 최종반론의 근칭지시를 반영해 이 성/this city로 수정.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): en은 "my life will live"로 동사를 원문대로 살렸다. 18절에서 열린 말이 여기서 닫힌다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 새로 직접 열람한 Swete 1901 제1권 30쪽 본문과 하단 한정장치의 ‘20 om ενεκεν σου D’ 판독이 ko/en 각주에 정확히 반영되었다. 장치 기호 D를 개별 사본명으로 확장하거나 Elpenor와의 일치를 독립 고대 사본 수로 더하지 않았으며, 그리스어 전승 안의 짧은 읽기 존재만을 기록하고 히브리어 원형 확정과 현대 비평장치·사본 원영상 대조의 미완료 상태를 명시해 타당하다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 영어 soul보다 life를 택해 생존청원의 의미를 명확히 했다. 작은도시와 작은요청 모두 가능. Gemini가 지시형용사를 2인칭이라 한 설명은 문법상 잘못이어서 채택근거에서 제외. 이/저는 발화장면의 직시차이. 새로 직접열람한Swete30쪽 한정장치 보충각주를 대조. 보충최종검토 수용. 장치기호를 원사본직접열람으로 확대하지 않는다. 실제 최종반론의 근칭지시를 반영해 이 성/this city로 수정.
+
+Counterargument (Korean): Elpenor 그리스어의 추가 어구 “당신 때문에”(ἕνεκέν σου)가 단순한 번역가의 보충이 아니라 초기 히브리어 전승의 일부였을 가능성을 미열람 비평장치 없이 배제할 수 없다. 또한 הָעִיר הַזֹּאת의 지시사를 직역하면 “이 성” / “this city”인데 “저 성” / “that city”로 옮겨 원근 직시감이 달라졌고, מִצְעָר를 “작은 것/사소한 것”(a little one) 대신 “작은 곳”으로 장소화하여 간청의 축소·겸양 어조가 약화되었다는 반론이 가능하다. 보충검토: Swete 1901 판본은 구판의 한정된 그리스어 장치이므로 D에 해당하는 개별 사본의 원영상과 현대 괴팅겐·BHS/BHQ 비평장치 전체를 직접 대조하기 전까지는 그리스어 내 생략의 전승사적 비중을 단정할 수 없다.
+
+## 21 · HYB.GEN.019.021
+
+Hebrew display (MT/WLC): וַיֹּ֣אמֶר אֵלָ֔יו הִנֵּה֙ נָשָׂ֣אתִי פָנֶ֔יךָ גַּ֖ם לַדָּבָ֣ר הַזֶּ֑ה לְבִלְתִּ֛י הָפְכִּ֥י אֶת־הָעִ֖יר אֲשֶׁ֥ר דִּבַּֽרְתָּ׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 21: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.21
+
+### Traducción seleccionada: mejor opción actual
+
+고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 세초기안 모두 관용구를 청원수락으로 이해한다. 엎드린얼굴을 실제들어올렸다는 기원설은 직접근거없어 본문·각주에 넣지 않는다. 이름없는 단수화자 유지. 본문·각주 유지.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 선언적 완료로 보아 en 현재형이 자연스럽다고 본다. 뜻은 같다. 관용구의 직역은 각주 후보로 둔다. 이 말은 22절에서 닫힌다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 본문과 각주 모두 일관되고 정확하다. 본문은 히브리어 신체 관용구 נָשָׂאתִי פָנֶיךָ를 청원 수락 의미(“당신의 청을 받아들여” / “I grant your request”)로 자연스럽게 옮겼고, 선언적 완료 시제를 영어 현재형으로 처리해 의미 등가성을 유지했다. 또한 단수 화자(וַיֹּאמֶר)를 “천사”나 “여호와”로 임의 명명하지 않고 “그” / “He”로 유지했다. 각주는 직역(“네 얼굴을 들어 주었다”)과 사마리아·Elpenor의 얼굴 표현 보존 사실을 밝히면서도, 검증되지 않은 물리적 동작 기원설을 사실처럼 단정하지 않고 관용 해석의 우위와 비평장치 미완료 사실을 적절히 적었다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 세초기안 모두 관용구를 청원수락으로 이해한다. 엎드린얼굴을 실제들어올렸다는 기원설은 직접근거없어 본문·각주에 넣지 않는다. 이름없는 단수화자 유지. 본문·각주 유지.
+
+Counterargument (Korean): נָשָׂאתִי פָנֶיךָ의 “얼굴/낯” 이미지를 본문에서 지우면 성경 히브리어 특유의 신체 관용구 문체가 약해지고, 한국어 본문은 히브리어 אֵלָיו(“그에게”)를 “롯에게”로 명시화한 반면 영어 본문은 “to him”으로 두어 명시화 수준이 다르며, 완료형을 영어 현재(“I grant”)로 옮겨 시제 표지가 달라진다는 반론이 성립한다.
+
+## 22 · HYB.GEN.019.022
+
+Hebrew display (MT/WLC): מַהֵר֙ הִמָּלֵ֣ט שָׁ֔מָּה כִּ֣י לֹ֤א אוּכַל֙ לַעֲשׂ֣וֹת דָּבָ֔ר עַד־בֹּאֲךָ֖ שָׁ֑מָּה עַל־כֵּ֛ן קָרָ֥א שֵׁם־הָעִ֖יר צֽוֹעַר׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 22: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.22
+
+### Traducción seleccionada: mejor opción actual
+
+고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 기존Claude와Gemini의 비인칭명명은 타당하다. 할수없음을 의지나 언약적제약으로 확정하지 않고 그대로 둔다. 어원은 서사적 언어유희이며 역사어원을 확정하지 않는다. מִצְעָר(‘작음’)는 21절이 아니라 20절에 나오므로, ‘앞 절의 작음’을 영어 각주(‘in v.20’)에 맞추어 ‘20절의 작음’으로 정확히 지시한다. 새로 직접열람한Swete30쪽 한정장치 보충각주를 대조. 보충최종검토 수용. 장치기호를 원사본직접열람으로 확대하지 않는다.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 원문이 주어를 밝히지 않으므로 비인칭으로 둔다. 이름 풀이는 각주 후보로 둔다. 칠십인역(Elpenor 판)은 "Σηγώρ"이다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 직접 열람한 Swete 30쪽 본문의 명명 동사 ἐπωνόμασε와 하단 한정장치의 DE 대안 ἐκάλεσεν 판독이 ko/en 각주에 정확히 추가되었다. 장치 기호 DE를 그대로 유지해 미열람 개별 사본을 임의로 추가하지 않았고, 두 읽기 모두 단수 명명 표현으로서 특정 명명자의 이름을 명시하지 않는다는 점을 분명히 밝혀 본문 비인칭 처리와의 정합성이 잘 유지된다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 기존Claude와Gemini의 비인칭명명은 타당하다. 할수없음을 의지나 언약적제약으로 확정하지 않고 그대로 둔다. 어원은 서사적 언어유희이며 역사어원을 확정하지 않는다. מִצְעָר(‘작음’)는 21절이 아니라 20절에 나오므로, ‘앞 절의 작음’을 영어 각주(‘in v.20’)에 맞추어 ‘20절의 작음’으로 정확히 지시한다. 새로 직접열람한Swete30쪽 한정장치 보충각주를 대조. 보충최종검토 수용. 장치기호를 원사본직접열람으로 확대하지 않는다.
+
+Counterargument (Korean): 문맥상 소알(“작음”)이라는 명칭은 20절에서 그 성을 “작다”(מִצְעָר)고 부른 롯이나 직전 문장의 단수 화자를 주어로 삼아 “그가 불렀다”로 읽을 수 있고, 실제 전승·역본에서도 수동형이나 복수 주어로 해석하는 경우가 있어 비인칭 처리가 원문의 단수 동사 문법을 가린다는 반론이 가능하다. 또한 לֹא אוּכַל의 함의를 설명하지 않으면 독자가 절대적 무능력으로 오해할 수 있다는 반론도 제기될 수 있으나, 본문 미명시 신학적 원인을 추정해 서술하는 것은 금지 원칙에 위배되므로 각주 유지가 타당하다. 보충검토: 명명 동사의 주어가 서사 문맥상 롯인지 화자(여호와/사자)인지에 대한 해석 논의가 남아 있으며, 구판 한정장치 기호 DE의 실제 사본 근거는 개별 원영상 직접 열람 전까지 확인되지 않는다.
+
+## 23 · HYB.GEN.019.023
+
+Hebrew display (MT/WLC): הַשֶּׁ֖מֶשׁ יָצָ֣א עַל־הָאָ֑רֶץ וְל֖וֹט בָּ֥א צֹֽעֲרָה׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 23: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.23
+
+### Traducción seleccionada: mejor opción actual
+
+고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 등위구문을 시간관계로 옮기는 데 세초기안이 일치하나 선후시차는 미확정. land로 지역적범위를 유지한다. 본문·각주 유지.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 15절 "동이 틀 무렵"과 이어지는 시간 표시로 보아 시간절로 묶었다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 본문과 각주 모두 수용한다. 한국어 본문("해가 땅 위로 떠올랐을 때 롯은 소알에 들어갔다.")과 영어 본문("The sun had risen over the land when Lot entered Zoar.")은 고정저본 WLC4.20/OSHB의 완료형 두 절을 서사 맥락에 따라 시간 관계로 자연스럽게 옮겼으며, הָאָרֶץ를 '땅/the land'로 두어 지구 전체 관측이라는 과잉 해석을 피했다. 각주(ko/en) 역시 사마리아(CACCHT 전사)와 Elpenor 그리스어 본문이 두 사건을 나란히 둠을 밝히고, 일출과 도착 사이의 정밀한 시차가 문법만으로 확정되지 않음과 '땅/land'의 범위, 그리고 BHS/BHQ·괴팅겐·Swete·사본 원영상·인간 전문가 검수 미완료를 투명하게 공개하므로 잠정 채택에 부합한다. 경쟁 구문 해석만으로 보류하지 않는다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 등위구문을 시간관계로 옮기는 데 세초기안이 일치하나 선후시차는 미확정. land로 지역적범위를 유지한다. 본문·각주 유지.
+
+Counterargument (Korean): 히브리어 원문(הַשֶּׁמֶשׁ יָצָא עַל־הָאָרֶץ וְלוֹט בָּא צֹעֲרָה)에는 종속 접속사가 없고 두 주어 선행 완료절이 וְ로 병치되어 있으므로, '~했을 때/when'이라는 시간 종속절 처리 자체가 이미 해석적 개입이며 대등절('해가 땅 위에 떠올랐고 롯은 소알에 들어갔다')로 열어 두어야 두 사건의 선후·동시성을 보존할 수 있다는 반론이 가장 강하다. 또한 יָצָא의 문자적 의미('나오다')와 הָאָרֶץ의 '온 땅(earth)' 해석도 대안으로 남는다.
+
+## 24 · HYB.GEN.019.024
+
+Hebrew display (MT/WLC): וַֽיהוָ֗ה הִמְטִ֧יר עַל־סְדֹ֛ם וְעַל־עֲמֹרָ֖ה גָּפְרִ֣ית וָאֵ֑שׁ מֵאֵ֥ת יְהוָ֖ה מִן־הַשָּׁמָֽיִם׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 24: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.24
+
+### Traducción seleccionada: mejor opción actual
+
+고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 기존Claude와Gemini처럼 신명반복을 그대로 보존한다. 번역이 자연현상을 배제한다는 Gemini해설은 추가해석이므로 제외. 한국어 두문장 선택안이 사건두번을 뜻하지 않도록 한문장대안을 최종검토 요청한다. 원문의 단일 절 구조를 살려 두 신명('여호와께서'·'여호와께로부터')을 모두 유지하면서도, 현행 두 문장 분리에 따른 단절감과 중복 사건 오해를 없앤 자연스러운 한국어 한 문장으로 다듬기 위함이다. 수정한 한국어 본문의 어순(“여호와께로부터 하늘에서”)과 각주 인용을 일치시키고, 출처 강조 구문과 두 주체 구별이라는 경쟁 해석을 본문 편향 없이 균형 있게 병기하기 위함이다. 새로 직접열람한Swete30쪽 한정장치 보충각주를 대조. 보충최종검토 수용. 장치기호를 원사본직접열람으로 확대하지 않는다.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 원문의 반복을 세 언어 모두 그대로 두고 해석을 덧붙이지 않는다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 직접 열람한 Swete 30쪽 한정장치에서 첫 κύριος 뒤에 ‘ο θς’(하나님/God)를 더하는 E의 판독이 ko/en 각주에 정확히 반영되었다. 이를 두 번 나오는 신명(여호와) 자체의 삭제 증거로 오독하지 않고 고정 본문의 신명 반복을 유지한 판단과 서술이 타당하며, 기호 E 역시 원사본 추정 없이 그대로 기록되었다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 기존Claude와Gemini처럼 신명반복을 그대로 보존한다. 번역이 자연현상을 배제한다는 Gemini해설은 추가해석이므로 제외. 한국어 두문장 선택안이 사건두번을 뜻하지 않도록 한문장대안을 최종검토 요청한다. 원문의 단일 절 구조를 살려 두 신명('여호와께서'·'여호와께로부터')을 모두 유지하면서도, 현행 두 문장 분리에 따른 단절감과 중복 사건 오해를 없앤 자연스러운 한국어 한 문장으로 다듬기 위함이다. 수정한 한국어 본문의 어순(“여호와께로부터 하늘에서”)과 각주 인용을 일치시키고, 출처 강조 구문과 두 주체 구별이라는 경쟁 해석을 본문 편향 없이 균형 있게 병기하기 위함이다. 새로 직접열람한Swete30쪽 한정장치 보충각주를 대조. 보충최종검토 수용. 장치기호를 원사본직접열람으로 확대하지 않는다.
+
+Counterargument (Korean): 첫째, מֵאֵת יְהוָה를 단순한 히브리 수사적 명사 반복(같은 여호와로부터의 출처 강조)으로 보는지, 두 인격/주체를 구별하는 표현으로 보는지 해석이 갈리므로 한국어에서 두 신명을 모두 직역하면 부자연스럽거나 특정 신학 해석을 유발할 수 있다는 반론이 있다. 둘째, גָּפְרִית וָאֵשׁ를 중언법(hendiadys)으로 보아 '불타는 유황' 또는 '유황불'이라는 단일 개념으로 옮겨야 한다는 반론도 성립한다. 보충검토: E의 ‘ο θς’ 추가가 두 주체 구분이나 신명 반복에 대한 고대 그리스어 전승 내 해석적 보충을 반영할 여지는 있으나, 구판 한정장치의 단일 기호만으로는 전승 전체의 변이 분포를 확정할 수 없다.
+
+## 25 · HYB.GEN.019.025
+
+Hebrew display (MT/WLC): וַֽיַּהֲפֹךְ֙ אֶת־הֶעָרִ֣ים הָאֵ֔ל וְאֵ֖ת כָּל־הַכִּכָּ֑ר וְאֵת֙ כָּל־יֹשְׁבֵ֣י הֶעָרִ֔ים וְצֶ֖מַח הָאֲדָמָֽה׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 25: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.25
+
+### Traducción seleccionada: mejor opción actual
+
+고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 네 목적어와 단수동사 유지. 소알보존 예외와 온평야의 수사적범위를 구별하며 지도범위를 확정하지 않는다. 소산의 종류를 농작물로만 축소하지 않는다. 온평야의 총체표현은앞절소알예외와 함께 읽고 지리적절대범위를 확정하지 않는다.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): ko 서술 문맥에서 자연스러운 지시어이다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 본문과 각주 모두 수용한다. 한국어 본문("그분은 그 성들과 온 평야, 그 성들의 모든 주민과 땅에서 돋아난 것들을 뒤엎으셨다.")과 영어 본문("He overthrew those cities and the entire plain, all the inhabitants of the cities and what grew from the ground.")은 네 목적어와 단수 동사(וַיַּהֲפֹךְ)를 정확히 유지하고, כִּכָּר와 צֶמַח의 의미를 특정 지리 경계나 농작물·생물 종으로 과도하게 좁히지 않았다. 각주(ko/en)도 고정저본·사마리아·Elpenor의 핵심 일치와 '평야/주변 지역', '돋아난 것/식물·농작물' 대안을 공정히 적고, 지시형 철자 차이를 의미 변이 이문으로 세지 않음을 밝히며 미열람 장치 공백을 명시한다. 경쟁 해석만으로 보류하지 않는다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 네 목적어와 단수동사 유지. 소알보존 예외와 온평야의 수사적범위를 구별하며 지도범위를 확정하지 않는다. 소산의 종류를 농작물로만 축소하지 않는다. 온평야의 총체표현은앞절소알예외와 함께 읽고 지리적절대범위를 확정하지 않는다.
+
+Counterargument (Korean): '온 평야'(כָּל־הַכִּכָּר)와 '모든 주민'(כָּל־יֹשְׁבֵי הֶעָרִים)이라는 총체적 표현이 앞선 21–22절에서 보존이 허락된 소알과 문맥상 충돌하는 것처럼 보이므로, '그 성들'(הֶעָרִים הָאֵל)이 심판 대상 성읍들로 한정되고 '온 평야'가 수사적 총칭임을 본문이나 각주에서 더 분명히 해야 한다는 반론, 그리고 근칭 지시형 הָאֵל을 '그/those' 대신 '이/these'로 옮겨야 한다는 반론이 가장 강하다.
+
+## 26 · HYB.GEN.019.026
+
+Hebrew display (MT/WLC): וַתַּבֵּ֥ט אִשְׁתּ֖וֹ מֵאַחֲרָ֑יו וַתְּהִ֖י נְצִ֥יב מֶֽלַח׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 26: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.26
+
+### Traducción seleccionada: mejor opción actual
+
+고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 세초기안 모두 아내의 후방위치로 읽는다. 영어 His wife는 앞절주어와 혼동가능하므로 Lot’s wife로 명확히 하는것이 낫다. 지향방향 해석도 각주에 추가권고. 기전·이름추정 금지. 25절 영어 본문의 주어('He')와 바로 이어지는 'His wife' 사이의 지시 대상 혼동을 피하고 한국어 본문('롯의 아내')과 일관되게 롯의 아내임을 명확히 하기 위함이다. '롯의' 보충 사유와 מֵאַחֲרָיו의 후방 위치 해석 대 시선 방향 해석(및 Elpenor의 무접미사 방향 표현) 사이의 구별을 각주에 명확히 밝히기 위함이다. 영어 본문 수정('Lot’s wife')의 근거와 'behind him'(위치) 대 방향 해석('toward what was behind him' 및 Elpenor 'toward the back')의 구별을 영어 각주에도 동일하게 반영하기 위함이다. 새로 직접열람한Swete30쪽 한정장치 보충각주를 대조. 보충최종검토 수용. 장치기호를 원사본직접열람으로 확대하지 않는다.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 25절 주어가 하나님이므로 혼동을 막으려고 세 언어 모두 "롯의"를 보충했다. מֵאַחֲרָיו는 아내의 위치로 읽었다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): Swete 30쪽 본문이 방향 표현(‘뒤쪽으로’)과 소금기둥을 보존한다는 점과 함께, 한정장치의 ‘26 om αυτου E’가 ‘그의 아내’에 붙은 소유대명사 생략이며 히브리어 ‘그의 뒤에서’(מֵאַחֲרָיו)의 남성 접미사 생략과 혼동해서는 안 된다는 핵심 구분이 ko/en 각주 모두에 명확히 서술되었다. 장치 기호 E도 그대로 기록되었고 증인 수 부풀리기가 없다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 세초기안 모두 아내의 후방위치로 읽는다. 영어 His wife는 앞절주어와 혼동가능하므로 Lot’s wife로 명확히 하는것이 낫다. 지향방향 해석도 각주에 추가권고. 기전·이름추정 금지. 25절 영어 본문의 주어('He')와 바로 이어지는 'His wife' 사이의 지시 대상 혼동을 피하고 한국어 본문('롯의 아내')과 일관되게 롯의 아내임을 명확히 하기 위함이다. '롯의' 보충 사유와 מֵאַחֲרָיו의 후방 위치 해석 대 시선 방향 해석(및 Elpenor의 무접미사 방향 표현) 사이의 구별을 각주에 명확히 밝히기 위함이다. 영어 본문 수정('Lot’s wife')의 근거와 'behind him'(위치) 대 방향 해석('toward what was behind him' 및 Elpenor 'toward the back')의 구별을 영어 각주에도 동일하게 반영하기 위함이다. 새로 직접열람한Swete30쪽 한정장치 보충각주를 대조. 보충최종검토 수용. 장치기호를 원사본직접열람으로 확대하지 않는다.
+
+Counterargument (Korean): 첫째, '롯의/Lot’s'는 원문 אִשְׁתּוֹ('그의 아내')에 없는 고유명사 보충이라는 형식적 반론이 있다. 둘째, מֵאַחֲרָיו를 롯의 후방 위치('그의 뒤에서')로 보지 않고 시선이 향한 방향('그의 뒤를/뒤쪽을') 또는 '자기 뒤를 돌아보았다'는 관용적 재귀 부사구로 읽어야 하며, Elpenor의 εἰς τὰ ὀπίσω 역시 접미사 없는 다른 히브리 저본을 반영할 수 있다는 반론이 가장 강하다. 셋째, נְצִיב를 일반 '기둥'(מַצֵּבָה)과 구별해 '소금 덩어리/우뚝 선 소금 형상'으로 옮겨야 한다는 견해도 있다. 보충검토: 그리스어 전승에서 후방구 접미사가 나타나지 않는 현상과 E의 소유대명사 생략이 번역 문체 때문인지 다른 히브리어 저본 때문인지는 Swete 구판 장치와 본문 대조만으로는 최종 판별되지 않는다.
+
+## 27 · HYB.GEN.019.027
+
+Hebrew display (MT/WLC): וַיַּשְׁכֵּ֥ם אַבְרָהָ֖ם בַּבֹּ֑קֶר אֶל־הַ֨מָּק֔וֹם אֲשֶׁר־עָ֥מַד שָׁ֖ם אֶת־פְּנֵ֥י יְהוָֽה׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 27: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.27
+
+### Traducción seleccionada: mejor opción actual
+
+고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 세초기안 모두 이동동사 보충을 인정. 새동사있는 사본이라고 주장하지 않고 방향전치사를 풀었다고 각주에 공개한다. 본문·각주 유지.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): אֶל("~으로")이 이동을 함축하므로 최소 보충으로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 본문과 각주 모두 수용한다. 한국어 본문("아브라함은 아침 일찍 일어나 여호와 앞에 서 있던 곳으로 갔다.")과 영어 본문("Abraham rose early in the morning and went to the place where he had stood before the LORD.")은 원문의 이른 기상 동사(וַיַּשְׁכֵּם)와 방향 전치사구(אֶל־הַמָּקוֹם)의 연결을 자연스럽게 옮겼으며, 18장 문맥 밖의 제단이나 특정 산 이름을 임의로 추가하지 않았다. 각주(ko/en)는 '갔다/Went'가 별도의 히브리어 이동 동사 사본에서 온 것이 아니라 방향 전치사 '그곳으로'를 풀어 쓴 보충임을 명시하고, 사마리아·Elpenor와의 구조 일치, 단일 동사 대안, 정확한 위치·제단 미확인 및 비평장치 미열람 공백을 투명하게 기록하였다. 경쟁 구문 해석만으로 보류하지 않는다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정저본·직접열람근거 및 실제최종교차검토에 따른 잠정선택. 세초기안 모두 이동동사 보충을 인정. 새동사있는 사본이라고 주장하지 않고 방향전치사를 풀었다고 각주에 공개한다. 본문·각주 유지.
+
+Counterargument (Korean): 원문에는 '가다'(הָלַךְ)에 해당하는 별도의 이동 동사가 없고, וַיַּשְׁכֵּם 자체가 '일찍 출발하다/향하다'라는 이동 함의를 품어 방향 전치사 אֶל과 직접 결합하는 함축 구문이므로, '일어나 ... 갔다/rose ... and went'처럼 두 동사로 풀기보다 '아침 일찍 여호와 앞에 서 있던 곳으로 향했다'와 같이 단일 동사로 압축하는 편이 원문의 간결함에 더 가깝다는 반론이 가장 강하다.
+
 ## Notes
 
 Traducción al español en pausa: consulte la versión en inglés.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 19:1–17 (es), research pilot v0.4.67. https://yangs777.github.io/hansam-bible/es/genesis-19/
+Hansam Yang. Original Bible: Genesis 19:1–27 (es), research pilot v0.4.68. https://yangs777.github.io/hansam-bible/es/genesis-19/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
