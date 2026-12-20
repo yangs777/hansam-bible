@@ -1,6 +1,6 @@
 # Genesis 17
 
-Hansam Yang · Original Bible · v0.4.70
+Hansam Yang · Original Bible · v0.4.71
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -78,6 +78,10 @@ Previous v0.4.69
 
 When Abram was ninety-nine years old, the LORD appeared to Abram and said to him, “I am God Almighty. Walk before me and be blameless.
 
+Previous v0.4.70
+
+When Abram was ninety-nine years old, the LORD appeared to Abram and said to him, “I am God Almighty. Walk before me and be blameless.
+
 ## 2 · HYB.GEN.017.002
 
 Hebrew display (MT/WLC): וְאֶתְּנָ֥ה בְרִיתִ֖י בֵּינִ֣י וּבֵינֶ֑ךָ וְאַרְבֶּ֥ה אוֹתְךָ֖ בִּמְאֹ֥ד מְאֹֽד׃
@@ -141,6 +145,10 @@ Previous v0.4.68
 I will set my covenant between me and you and multiply you exceedingly.”
 
 Previous v0.4.69
+
+I will set my covenant between me and you and multiply you exceedingly.”
+
+Previous v0.4.70
 
 I will set my covenant between me and you and multiply you exceedingly.”
 
@@ -210,6 +218,10 @@ Previous v0.4.69
 
 Abram fell facedown, and God spoke with him, saying:
 
+Previous v0.4.70
+
+Abram fell facedown, and God spoke with him, saying:
+
 ## 4 · HYB.GEN.017.004
 
 Hebrew display (MT/WLC): אֲנִ֕י הִנֵּ֥ה בְרִיתִ֖י אִתָּ֑ךְ וְהָיִ֕יתָ לְאַ֖ב הֲמ֥וֹן גּוֹיִֽם׃
@@ -273,6 +285,10 @@ Previous v0.4.68
 “As for me, look, my covenant is with you, and you shall become the father of a multitude of nations.
 
 Previous v0.4.69
+
+“As for me, look, my covenant is with you, and you shall become the father of a multitude of nations.
+
+Previous v0.4.70
 
 “As for me, look, my covenant is with you, and you shall become the father of a multitude of nations.
 
@@ -342,6 +358,10 @@ Previous v0.4.69
 
 Your name shall no longer be called Abram; your name shall be Abraham, for I have made you the father of a multitude of nations.
 
+Previous v0.4.70
+
+Your name shall no longer be called Abram; your name shall be Abraham, for I have made you the father of a multitude of nations.
+
 ## 6 · HYB.GEN.017.006
 
 Hebrew display (MT/WLC): וְהִפְרֵתִ֤י אֹֽתְךָ֙ בִּמְאֹ֣ד מְאֹ֔ד וּנְתַתִּ֖יךָ לְגוֹיִ֑ם וּמְלָכִ֖ים מִמְּךָ֥ יֵצֵֽאוּ׃
@@ -401,6 +421,10 @@ Previous v0.4.68
 I will make you exceedingly fruitful; I will make nations of you, and kings shall come from you.
 
 Previous v0.4.69
+
+I will make you exceedingly fruitful; I will make nations of you, and kings shall come from you.
+
+Previous v0.4.70
 
 I will make you exceedingly fruitful; I will make nations of you, and kings shall come from you.
 
@@ -466,6 +490,10 @@ Previous v0.4.69
 
 I will establish my covenant between me and you and your descendants after you throughout their generations as an everlasting covenant, to be God to you and to your descendants after you.
 
+Previous v0.4.70
+
+I will establish my covenant between me and you and your descendants after you throughout their generations as an everlasting covenant, to be God to you and to your descendants after you.
+
 ## 8 · HYB.GEN.017.008
 
 Hebrew display (MT/WLC): וְנָתַתִּ֣י לְ֠ךָ וּלְזַרְעֲךָ֨ אַחֲרֶ֜יךָ אֵ֣ת ׀ אֶ֣רֶץ מְגֻרֶ֗יךָ אֵ֚ת כָּל־אֶ֣רֶץ כְּנַ֔עַן לַאֲחֻזַּ֖ת עוֹלָ֑ם וְהָיִ֥יתִי לָהֶ֖ם לֵאלֹהִֽים׃
@@ -525,6 +553,10 @@ Previous v0.4.68
 I will give you and your descendants after you the land where you live as a sojourner, all the land of Canaan, as an everlasting possession; and I will be their God.”
 
 Previous v0.4.69
+
+I will give you and your descendants after you the land where you live as a sojourner, all the land of Canaan, as an everlasting possession; and I will be their God.”
+
+Previous v0.4.70
 
 I will give you and your descendants after you the land where you live as a sojourner, all the land of Canaan, as an everlasting possession; and I will be their God.”
 
@@ -590,6 +622,10 @@ Previous v0.4.69
 
 God said to Abraham, “As for you, you and your descendants after you shall keep my covenant throughout their generations.
 
+Previous v0.4.70
+
+God said to Abraham, “As for you, you and your descendants after you shall keep my covenant throughout their generations.
+
 ## 10 · HYB.GEN.017.010
 
 Hebrew display (MT/WLC): זֹ֣את בְּרִיתִ֞י אֲשֶׁ֣ר תִּשְׁמְר֗וּ בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֥ין זַרְעֲךָ֖ אַחֲרֶ֑יךָ הִמּ֥וֹל לָכֶ֖ם כָּל־זָכָֽר׃
@@ -649,6 +685,10 @@ Previous v0.4.68
 This is my covenant that you shall keep, between me and you and your descendants after you: every male among you shall be circumcised.
 
 Previous v0.4.69
+
+This is my covenant that you shall keep, between me and you and your descendants after you: every male among you shall be circumcised.
+
+Previous v0.4.70
 
 This is my covenant that you shall keep, between me and you and your descendants after you: every male among you shall be circumcised.
 
@@ -714,6 +754,10 @@ Previous v0.4.69
 
 You shall be circumcised in the flesh of your foreskins, and it shall be a sign of the covenant between me and you.
 
+Previous v0.4.70
+
+You shall be circumcised in the flesh of your foreskins, and it shall be a sign of the covenant between me and you.
+
 ## 12 · HYB.GEN.017.012
 
 Hebrew display (MT/WLC): וּבֶן־שְׁמֹנַ֣ת יָמִ֗ים יִמּ֥וֹל לָכֶ֛ם כָּל־זָכָ֖ר לְדֹרֹתֵיכֶ֑ם יְלִ֣יד בָּ֔יִת וּמִקְנַת־כֶּ֨סֶף֙ מִכֹּ֣ל בֶּן־נֵכָ֔ר אֲשֶׁ֛ר לֹ֥א מִֽזַּרְעֲךָ֖ הֽוּא׃
@@ -773,6 +817,10 @@ Previous v0.4.68
 Every male among you throughout your generations shall be circumcised at eight days old, whether born in the household or bought with money from any foreigner who is not of your descendants.
 
 Previous v0.4.69
+
+Every male among you throughout your generations shall be circumcised at eight days old, whether born in the household or bought with money from any foreigner who is not of your descendants.
+
+Previous v0.4.70
 
 Every male among you throughout your generations shall be circumcised at eight days old, whether born in the household or bought with money from any foreigner who is not of your descendants.
 
@@ -838,6 +886,10 @@ Previous v0.4.69
 
 The one born in your household and the one bought with your money must certainly be circumcised. My covenant shall be in your flesh as an everlasting covenant.
 
+Previous v0.4.70
+
+The one born in your household and the one bought with your money must certainly be circumcised. My covenant shall be in your flesh as an everlasting covenant.
+
 ## 14 · HYB.GEN.017.014
 
 Hebrew display (MT/WLC): וְעָרֵ֣ל ׀ זָכָ֗ר אֲשֶׁ֤ר לֹֽא־יִמּוֹל֙ אֶת־בְּשַׂ֣ר עָרְלָת֔וֹ וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵעַמֶּ֑יהָ אֶת־בְּרִיתִ֖י הֵפַֽר׃
@@ -897,6 +949,10 @@ Previous v0.4.68
 An uncircumcised male whose foreskin flesh has not been circumcised—that person shall be cut off from his people; he has broken my covenant.”
 
 Previous v0.4.69
+
+An uncircumcised male whose foreskin flesh has not been circumcised—that person shall be cut off from his people; he has broken my covenant.”
+
+Previous v0.4.70
 
 An uncircumcised male whose foreskin flesh has not been circumcised—that person shall be cut off from his people; he has broken my covenant.”
 
@@ -962,6 +1018,10 @@ Previous v0.4.69
 
 God said to Abraham, “As for Sarai your wife, you shall not call her name Sarai; her name shall be Sarah.
 
+Previous v0.4.70
+
+God said to Abraham, “As for Sarai your wife, you shall not call her name Sarai; her name shall be Sarah.
+
 ## 16 · HYB.GEN.017.016
 
 Hebrew display (MT/WLC): וּבֵרַכְתִּ֣י אֹתָ֔הּ וְגַ֨ם נָתַ֧תִּי מִמֶּ֛נָּה לְךָ֖ בֵּ֑ן וּבֵֽרַכְתִּ֨יהָ֙ וְהָֽיְתָ֣ה לְגוֹיִ֔ם מַלְכֵ֥י עַמִּ֖ים מִמֶּ֥נָּה יִהְיֽוּ׃
@@ -1021,6 +1081,10 @@ Previous v0.4.68
 I will bless her, and I will also give you a son by her. I will bless her, and she shall become nations; kings of peoples shall come from her.”
 
 Previous v0.4.69
+
+I will bless her, and I will also give you a son by her. I will bless her, and she shall become nations; kings of peoples shall come from her.”
+
+Previous v0.4.70
 
 I will bless her, and I will also give you a son by her. I will bless her, and she shall become nations; kings of peoples shall come from her.”
 
@@ -1086,6 +1150,10 @@ Previous v0.4.69
 
 Abraham fell facedown and laughed, saying in his heart, “Can a child be born to a man a hundred years old? Can Sarah, who is ninety years old, give birth?”
 
+Previous v0.4.70
+
+Abraham fell facedown and laughed, saying in his heart, “Can a child be born to a man a hundred years old? Can Sarah, who is ninety years old, give birth?”
+
 ## 18 · HYB.GEN.017.018
 
 Hebrew display (MT/WLC): וַיֹּ֥אמֶר אַבְרָהָ֖ם אֶל־הָֽאֱלֹהִ֑ים ל֥וּ יִשְׁמָעֵ֖אל יִחְיֶ֥ה לְפָנֶֽיךָ׃
@@ -1145,6 +1213,10 @@ Previous v0.4.68
 Abraham said to God, “If only Ishmael might live before you!”
 
 Previous v0.4.69
+
+Abraham said to God, “If only Ishmael might live before you!”
+
+Previous v0.4.70
 
 Abraham said to God, “If only Ishmael might live before you!”
 
@@ -1210,6 +1282,10 @@ Previous v0.4.69
 
 God said, “Indeed, Sarah your wife will bear you a son, and you shall call his name Isaac. I will establish my covenant with him as an everlasting covenant for his descendants after him.
 
+Previous v0.4.70
+
+God said, “Indeed, Sarah your wife will bear you a son, and you shall call his name Isaac. I will establish my covenant with him as an everlasting covenant for his descendants after him.
+
 ## 20 · HYB.GEN.017.020
 
 Hebrew display (MT/WLC): וּֽלְיִשְׁמָעֵ֘אל שְׁמַעְתִּיךָ֒ הִנֵּ֣ה ׀ בֵּרַ֣כְתִּי אֹת֗וֹ וְהִפְרֵיתִ֥י אֹת֛וֹ וְהִרְבֵּיתִ֥י אֹת֖וֹ בִּמְאֹ֣ד מְאֹ֑ד שְׁנֵים־עָשָׂ֤ר נְשִׂיאִם֙ יוֹלִ֔יד וּנְתַתִּ֖יו לְג֥וֹי גָּדֽוֹל׃
@@ -1269,6 +1345,10 @@ Previous v0.4.68
 As for Ishmael, I have heard you. Look, I have blessed him; I will make him fruitful and multiply him exceedingly. He shall father twelve chieftains, and I will make him a great nation.
 
 Previous v0.4.69
+
+As for Ishmael, I have heard you. Look, I have blessed him; I will make him fruitful and multiply him exceedingly. He shall father twelve chieftains, and I will make him a great nation.
+
+Previous v0.4.70
 
 As for Ishmael, I have heard you. Look, I have blessed him; I will make him fruitful and multiply him exceedingly. He shall father twelve chieftains, and I will make him a great nation.
 
@@ -1334,6 +1414,10 @@ Previous v0.4.69
 
 But I will establish my covenant with Isaac, whom Sarah will bear to you at this appointed time next year.”
 
+Previous v0.4.70
+
+But I will establish my covenant with Isaac, whom Sarah will bear to you at this appointed time next year.”
+
 ## 22 · HYB.GEN.017.022
 
 Hebrew display (MT/WLC): וַיְכַ֖ל לְדַבֵּ֣ר אִתּ֑וֹ וַיַּ֣עַל אֱלֹהִ֔ים מֵעַ֖ל אַבְרָהָֽם׃
@@ -1393,6 +1477,10 @@ Previous v0.4.68
 When he had finished speaking with him, God went up from Abraham.
 
 Previous v0.4.69
+
+When he had finished speaking with him, God went up from Abraham.
+
+Previous v0.4.70
 
 When he had finished speaking with him, God went up from Abraham.
 
@@ -1458,6 +1546,10 @@ Previous v0.4.69
 
 Abraham took Ishmael his son and all those born in his household and all those bought with his money, every male among the men of Abraham’s household, and circumcised the flesh of their foreskins on that very day, as God had told him.
 
+Previous v0.4.70
+
+Abraham took Ishmael his son and all those born in his household and all those bought with his money, every male among the men of Abraham’s household, and circumcised the flesh of their foreskins on that very day, as God had told him.
+
 ## 24 · HYB.GEN.017.024
 
 Hebrew display (MT/WLC): וְאַ֨בְרָהָ֔ם בֶּן־תִּשְׁעִ֥ים וָתֵ֖שַׁע שָׁנָ֑ה בְּהִמֹּל֖וֹ בְּשַׂ֥ר עָרְלָתֽוֹ׃
@@ -1517,6 +1609,10 @@ Previous v0.4.68
 Abraham was ninety-nine years old when the flesh of his foreskin was circumcised.
 
 Previous v0.4.69
+
+Abraham was ninety-nine years old when the flesh of his foreskin was circumcised.
+
+Previous v0.4.70
 
 Abraham was ninety-nine years old when the flesh of his foreskin was circumcised.
 
@@ -1582,6 +1678,10 @@ Previous v0.4.69
 
 Ishmael his son was thirteen years old when the flesh of his foreskin was circumcised.
 
+Previous v0.4.70
+
+Ishmael his son was thirteen years old when the flesh of his foreskin was circumcised.
+
 ## 26 · HYB.GEN.017.026
 
 Hebrew display (MT/WLC): בְּעֶ֨צֶם֙ הַיּ֣וֹם הַזֶּ֔ה נִמּ֖וֹל אַבְרָהָ֑ם וְיִשְׁמָעֵ֖אל בְּנֽוֹ׃
@@ -1641,6 +1741,10 @@ Previous v0.4.68
 On that very day Abraham and Ishmael his son were circumcised.
 
 Previous v0.4.69
+
+On that very day Abraham and Ishmael his son were circumcised.
+
+Previous v0.4.70
 
 On that very day Abraham and Ishmael his son were circumcised.
 
@@ -1706,13 +1810,17 @@ Previous v0.4.69
 
 All the men of his household, those born in the household and those bought with money from a foreigner, were circumcised with him.
 
+Previous v0.4.70
+
+All the men of his household, those born in the household and those bought with money from a foreigner, were circumcised with him.
+
 ## Notes
 
 Provisional selection; neither earliest wording nor completed specialist review is established.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 17:1–27 (en), research pilot v0.4.70. https://yangs777.github.io/hansam-bible/en/genesis-17/
+Hansam Yang. Original Bible: Genesis 17:1–27 (en), research pilot v0.4.71. https://yangs777.github.io/hansam-bible/en/genesis-17/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
