@@ -1,6 +1,6 @@
 # Traducción al español en pausa: consulte la versión en inglés.
 
-Hansam Yang · Original Bible · v0.4.69
+Hansam Yang · Original Bible · v0.4.70
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -58,6 +58,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 2 · HYB.GEN.019.002
 
 Hebrew display (MT/WLC): וַיֹּ֜אמֶר הִנֶּ֣ה נָּא־אֲדֹנַ֗י ס֣וּרוּ נָ֠א אֶל־בֵּ֨ית עַבְדְּכֶ֤ם וְלִ֨ינוּ֙ וְרַחֲצ֣וּ רַגְלֵיכֶ֔ם וְהִשְׁכַּמְתֶּ֖ם וַהֲלַכְתֶּ֣ם לְדַרְכְּכֶ֑ם וַיֹּאמְר֣וּ לֹּ֔א כִּ֥י בָרְח֖וֹב נָלִֽין׃
@@ -101,6 +105,10 @@ Previous v0.4.67
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -150,6 +158,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 4 · HYB.GEN.019.004
 
 Hebrew display (MT/WLC): טֶרֶם֮ יִשְׁכָּבוּ֒ וְאַנְשֵׁ֨י הָעִ֜יר אַנְשֵׁ֤י סְדֹם֙ נָסַ֣בּוּ עַל־הַבַּ֔יִת מִנַּ֖עַר וְעַד־זָקֵ֑ן כָּל־הָעָ֖ם מִקָּצֶֽה׃
@@ -193,6 +205,10 @@ Previous v0.4.67
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -242,6 +258,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 6 · HYB.GEN.019.006
 
 Hebrew display (MT/WLC): וַיֵּצֵ֧א אֲלֵהֶ֛ם ל֖וֹט הַפֶּ֑תְחָה וְהַדֶּ֖לֶת סָגַ֥ר אַחֲרָֽיו׃
@@ -285,6 +305,10 @@ Previous v0.4.67
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -334,6 +358,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 8 · HYB.GEN.019.008
 
 Hebrew display (MT/WLC): הִנֵּה־נָ֨א לִ֜י שְׁתֵּ֣י בָנ֗וֹת אֲשֶׁ֤ר לֹֽא־יָדְעוּ֙ אִ֔ישׁ אוֹצִֽיאָה־נָּ֤א אֶתְהֶן֙ אֲלֵיכֶ֔ם וַעֲשׂ֣וּ לָהֶ֔ן כַּטּ֖וֹב בְּעֵינֵיכֶ֑ם רַ֠ק לָֽאֲנָשִׁ֤ים הָאֵל֙ אַל־תַּעֲשׂ֣וּ דָבָ֔ר כִּֽי־עַל־כֵּ֥ן בָּ֖אוּ בְּצֵ֥ל קֹרָתִֽי׃
@@ -377,6 +405,10 @@ Previous v0.4.67
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -426,6 +458,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 10 · HYB.GEN.019.010
 
 Hebrew display (MT/WLC): וַיִּשְׁלְח֤וּ הָֽאֲנָשִׁים֙ אֶת־יָדָ֔ם וַיָּבִ֧יאוּ אֶת־ל֛וֹט אֲלֵיהֶ֖ם הַבָּ֑יְתָה וְאֶת־הַדֶּ֖לֶת סָגָֽרוּ׃
@@ -472,6 +508,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 11 · HYB.GEN.019.011
 
 Hebrew display (MT/WLC): וְֽאֶת־הָאֲנָשִׁ֞ים אֲשֶׁר־פֶּ֣תַח הַבַּ֗יִת הִכּוּ֙ בַּסַּנְוֵרִ֔ים מִקָּטֹ֖ן וְעַד־גָּד֑וֹל וַיִּלְא֖וּ לִמְצֹ֥א הַפָּֽתַח׃
@@ -511,6 +551,10 @@ Previous v0.4.67
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -556,6 +600,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 13 · HYB.GEN.019.013
 
 Hebrew display (MT/WLC): כִּֽי־מַשְׁחִתִ֣ים אֲנַ֔חְנוּ אֶת־הַמָּק֖וֹם הַזֶּ֑ה כִּֽי־גָֽדְלָ֤ה צַעֲקָתָם֙ אֶת־פְּנֵ֣י יְהוָ֔ה וַיְשַׁלְּחֵ֥נוּ יְהוָ֖ה לְשַׁחֲתָֽהּ׃
@@ -595,6 +643,10 @@ Previous v0.4.67
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -640,6 +692,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 15 · HYB.GEN.019.015
 
 Hebrew display (MT/WLC): וּכְמוֹ֙ הַשַּׁ֣חַר עָלָ֔ה וַיָּאִ֥יצוּ הַמַּלְאָכִ֖ים בְּל֣וֹט לֵאמֹ֑ר קוּם֩ קַ֨ח אֶֽת־אִשְׁתְּךָ֜ וְאֶת־שְׁתֵּ֤י בְנֹתֶ֨יךָ֙ הַנִּמְצָאֹ֔ת פֶּן־תִּסָּפֶ֖ה בַּעֲוֺ֥ן הָעִֽיר׃
@@ -679,6 +735,10 @@ Previous v0.4.67
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -724,6 +784,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 17 · HYB.GEN.019.017
 
 Hebrew display (MT/WLC): וַיְהִי֩ כְהוֹצִיאָ֨ם אֹתָ֜ם הַח֗וּצָה וַיֹּ֨אמֶר֙ הִמָּלֵ֣ט עַל־נַפְשֶׁ֔ךָ אַל־תַּבִּ֣יט אַחֲרֶ֔יךָ וְאַֽל־תַּעֲמֹ֖ד בְּכָל־הַכִּכָּ֑ר הָהָ֥רָה הִמָּלֵ֖ט פֶּן־תִּסָּפֶֽה׃
@@ -766,6 +830,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 18 · HYB.GEN.019.018
 
 Hebrew display (MT/WLC): וַיֹּ֥אמֶר ל֖וֹט אֲלֵהֶ֑ם אַל־נָ֖א אֲדֹנָֽי׃
@@ -801,6 +869,10 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 Counterargument (Korean): 앞선 수신자 표기가 복수(“그들에게”, אֲלֵהֶם)이고 모음 부호 없는 자음 본문(אדני)은 단수 신적 칭호와 복수 세속 호칭(“나의 주인들이여”, אֲדֹנַי) 모두와 양립한다. 만약 마소라의 카메츠(אֲדֹנָי)가 신적 호칭이 아니라 휴지 위치의 장음화이거나 후대 신학적 모음화라면, 본문을 “주님”으로 옮길 경우 롯의 대상이 하나님으로 고정되어 복수 천사들을 향한 장면 문맥과 충돌할 수 있다. 또한 한국어 “주님”은 영어 “my lord”보다 신적 호칭 색채가 강하다는 반론도 가능하다.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -842,6 +914,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 20 · HYB.GEN.019.020
 
 Hebrew display (MT/WLC): הִנֵּה־נָ֠א הָעִ֨יר הַזֹּ֧את קְרֹבָ֛ה לָנ֥וּס שָׁ֖מָּה וְהִ֣יא מִצְעָ֑ר אִמָּלְטָ֨ה נָּ֜א שָׁ֗מָּה הֲלֹ֥א מִצְעָ֛ר הִ֖וא וּתְחִ֥י נַפְשִֽׁי׃
@@ -877,6 +953,10 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 Counterargument (Korean): Elpenor 그리스어의 추가 어구 “당신 때문에”(ἕνεκέν σου)가 단순한 번역가의 보충이 아니라 초기 히브리어 전승의 일부였을 가능성을 미열람 비평장치 없이 배제할 수 없다. 또한 הָעִיר הַזֹּאת의 지시사를 직역하면 “이 성” / “this city”인데 “저 성” / “that city”로 옮겨 원근 직시감이 달라졌고, מִצְעָר를 “작은 것/사소한 것”(a little one) 대신 “작은 곳”으로 장소화하여 간청의 축소·겸양 어조가 약화되었다는 반론이 가능하다. 보충검토: Swete 1901 판본은 구판의 한정된 그리스어 장치이므로 D에 해당하는 개별 사본의 원영상과 현대 괴팅겐·BHS/BHQ 비평장치 전체를 직접 대조하기 전까지는 그리스어 내 생략의 전승사적 비중을 단정할 수 없다.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -918,6 +998,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 22 · HYB.GEN.019.022
 
 Hebrew display (MT/WLC): מַהֵר֙ הִמָּלֵ֣ט שָׁ֔מָּה כִּ֣י לֹ֤א אוּכַל֙ לַעֲשׂ֣וֹת דָּבָ֔ר עַד־בֹּאֲךָ֖ שָׁ֑מָּה עַל־כֵּ֛ן קָרָ֥א שֵׁם־הָעִ֖יר צֽוֹעַר׃
@@ -953,6 +1037,10 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 Counterargument (Korean): 문맥상 소알(“작음”)이라는 명칭은 20절에서 그 성을 “작다”(מִצְעָר)고 부른 롯이나 직전 문장의 단수 화자를 주어로 삼아 “그가 불렀다”로 읽을 수 있고, 실제 전승·역본에서도 수동형이나 복수 주어로 해석하는 경우가 있어 비인칭 처리가 원문의 단수 동사 문법을 가린다는 반론이 가능하다. 또한 לֹא אוּכַל의 함의를 설명하지 않으면 독자가 절대적 무능력으로 오해할 수 있다는 반론도 제기될 수 있으나, 본문 미명시 신학적 원인을 추정해 서술하는 것은 금지 원칙에 위배되므로 각주 유지가 타당하다. 보충검토: 명명 동사의 주어가 서사 문맥상 롯인지 화자(여호와/사자)인지에 대한 해석 논의가 남아 있으며, 구판 한정장치 기호 DE의 실제 사본 근거는 개별 원영상 직접 열람 전까지 확인되지 않는다.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -994,6 +1082,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 24 · HYB.GEN.019.024
 
 Hebrew display (MT/WLC): וַֽיהוָ֗ה הִמְטִ֧יר עַל־סְדֹ֛ם וְעַל־עֲמֹרָ֖ה גָּפְרִ֣ית וָאֵ֑שׁ מֵאֵ֥ת יְהוָ֖ה מִן־הַשָּׁמָֽיִם׃
@@ -1029,6 +1121,10 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 Counterargument (Korean): 첫째, מֵאֵת יְהוָה를 단순한 히브리 수사적 명사 반복(같은 여호와로부터의 출처 강조)으로 보는지, 두 인격/주체를 구별하는 표현으로 보는지 해석이 갈리므로 한국어에서 두 신명을 모두 직역하면 부자연스럽거나 특정 신학 해석을 유발할 수 있다는 반론이 있다. 둘째, גָּפְרִית וָאֵשׁ를 중언법(hendiadys)으로 보아 '불타는 유황' 또는 '유황불'이라는 단일 개념으로 옮겨야 한다는 반론도 성립한다. 보충검토: E의 ‘ο θς’ 추가가 두 주체 구분이나 신명 반복에 대한 고대 그리스어 전승 내 해석적 보충을 반영할 여지는 있으나, 구판 한정장치의 단일 기호만으로는 전승 전체의 변이 분포를 확정할 수 없다.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -1070,6 +1166,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 26 · HYB.GEN.019.026
 
 Hebrew display (MT/WLC): וַתַּבֵּ֥ט אִשְׁתּ֖וֹ מֵאַחֲרָ֑יו וַתְּהִ֖י נְצִ֥יב מֶֽלַח׃
@@ -1105,6 +1205,10 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 Counterargument (Korean): 첫째, '롯의/Lot’s'는 원문 אִשְׁתּוֹ('그의 아내')에 없는 고유명사 보충이라는 형식적 반론이 있다. 둘째, מֵאַחֲרָיו를 롯의 후방 위치('그의 뒤에서')로 보지 않고 시선이 향한 방향('그의 뒤를/뒤쪽을') 또는 '자기 뒤를 돌아보았다'는 관용적 재귀 부사구로 읽어야 하며, Elpenor의 εἰς τὰ ὀπίσω 역시 접미사 없는 다른 히브리 저본을 반영할 수 있다는 반론이 가장 강하다. 셋째, נְצִיב를 일반 '기둥'(מַצֵּבָה)과 구별해 '소금 덩어리/우뚝 선 소금 형상'으로 옮겨야 한다는 견해도 있다. 보충검토: 그리스어 전승에서 후방구 접미사가 나타나지 않는 현상과 E의 소유대명사 생략이 번역 문체 때문인지 다른 히브리어 저본 때문인지는 Swete 구판 장치와 본문 대조만으로는 최종 판별되지 않는다.
 
 Previous v0.4.68
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Previous v0.4.69
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
@@ -1146,6 +1250,10 @@ Previous v0.4.68
 
 Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 28 · HYB.GEN.019.028
 
 Hebrew display (MT/WLC): וַיַּשְׁקֵ֗ף עַל־פְּנֵ֤י סְדֹם֙ וַעֲמֹרָ֔ה וְעַֽל־כָּל־פְּנֵ֖י אֶ֣רֶץ הַכִּכָּ֑ר וַיַּ֗רְא וְהִנֵּ֤ה עָלָה֙ קִיטֹ֣ר הָאָ֔רֶץ כְּקִיטֹ֖ר הַכִּבְשָֽׁן׃
@@ -1179,6 +1287,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 최종 교차검토에 따른 잠정선택. GPT·Gemini·기존Claude는 모두 연기와가마를선택했다. 직접그리스어의불꽃대안은 모델합의와별개로 각주보존. 생략된주어는27절아브라함이지만 이름을추가할필요없다. 보다/내려다보다의합침은한국어관용이다. 최종각주의 자료 구분과 접근 공백 설명을 보완했다. 사마리아 전사의 원영상 미열람 한계를 명시하고, Swete(1901 제1권 30쪽)와 판본 미상 웹 표시문 Elpenor(기록상 φλὸξ만 확인)를 구별하며 비독립 증인 한계를 반영했다. Distinguishes the Samaritan digital transcription (manuscript images uninspected), Swete 1901 p. 30, and the edition-unspecified Elpenor web display (only φλὸξ recorded in textual_basis for v. 28).
 
 Counterargument (Korean): 본문이 וַיַּשְׁקֵף와 וַיַּרְא וְהִנֵּה를 ‘내려다보니’/‘looked down ... and saw’로 압축해 ‘보라’의 감탄 표지를 생략했고, קִיטֹר(짙은 연기/김)와 כִּבְשָׁן(가마/용광로)의 대안 및 그리스어 ‘불꽃(φλὸξ)’이 다른 히브리어 저본을 반영할 가능성이 남아 있다.
+
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 29 · HYB.GEN.019.029
 
@@ -1214,6 +1326,10 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): ko 본문이 הֲפֵכָה(‘뒤엎음’)와 בַּהֲפֹךְ(‘뒤엎으실 때’)의 동족 어근 반복을 ‘멸망/뒤엎으실 때’로 달리 옮겨 원문의 어근 말놀이를 약화했고, 관계절의 복수 성읍(עָרִים/בָּהֵן)은 롯의 단일 거주지 문맥과 긴장을 이룬다. 또한 그리스어의 신명(‘주님’) 및 Swete E의 첫 신명 생략이 별도 전승을 반영할 수 있다.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 30 · HYB.GEN.019.030
 
 Hebrew display (MT/WLC): וַיַּעַל֩ ל֨וֹט מִצּ֜וֹעַר וַיֵּ֣שֶׁב בָּהָ֗ר וּשְׁתֵּ֤י בְנֹתָיו֙ עִמּ֔וֹ כִּ֥י יָרֵ֖א לָשֶׁ֣בֶת בְּצ֑וֹעַר וַיֵּ֨שֶׁב֙ בַּמְּעָרָ֔ה ה֖וּא וּשְׁתֵּ֥י בְנֹתָֽיו׃
@@ -1247,6 +1363,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 최종 교차검토에 따른 잠정선택. 동굴정관사를첫언급문맥에맞춰영어부정관사로옮김은허용한다. 산지집합용법·거주반복유지. 두려움생략D와끝에함께추가는실제본장치와사마리아로각주공개. 이유의원인을지어내지않는다. 최종각주의 자료 구분과 접근 공백 설명을 보완했다. Swete 1901 31쪽(D 원영상 미열람)과 Elpenor(판본 미상 웹 표시문, 30절 별도 발췌 미기록) 및 사마리아 디지털 전사를 엄격히 구별해 기록 한계를 반영했다. Replaces the undifferentiated “the Greek texts” with explicit Swete 1901 p. 31 (D uninspected), Elpenor web display status, and Samaritan transcription limits. Elpenor30절미확인이라는 추론은 기각. 직접읽은전체그리스어와스캔에끝의함께반복있음. 열람기록을더명시.
 
 Counterargument (Korean): בַּמְּעָרָה의 정관사(הַ)를 ‘a cave’ 대신 지시적 ‘the cave’로 살려야 한다는 반론과, ko가 이유절(‘소알에 살기가 두려워’)을 앞세워 원문의 절 순서를 바꾼 점이 지적될 수 있다. 또한 사마리아 전사 끝의 עמו 및 Swete 본문 끝의 ‘그와 함께’ 반복 대 Swete D의 긴 생략 중 어느 쪽이 이차적 확장·탈락인지 단정하기 어렵다.
+
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 31 · HYB.GEN.019.031
 
@@ -1282,6 +1402,10 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): ko가 לָבוֹא עָלֵינוּ를 ‘우리와 동침할’로 풀어 32절의 שׁכב עִם(‘동침하여’)과 어휘 구별을 없앴고, בָּאָרֶץ(‘이 땅’)와 כָּל־הָאָרֶץ(‘온 세상’)를 다른 명사로 옮겨 원문의 אֶרֶץ 반복을 흐렸다. 반대로 직역(‘우리에게 들어올’·‘온 땅’)은 현대 한국어 독해에서 성관계·세상 관례 뉘앙스를 약화할 수 있다.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 32 · HYB.GEN.019.032
 
 Hebrew display (MT/WLC): לְכָ֨ה נַשְׁקֶ֧ה אֶת־אָבִ֛ינוּ יַ֖יִן וְנִשְׁכְּבָ֣ה עִמּ֑וֹ וּנְחַיֶּ֥ה מֵאָבִ֖ינוּ זָֽרַע׃
@@ -1315,6 +1439,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 최종 교차검토에 따른 잠정선택. 권유감탄사와후손의집합성을유지한다. 사마리아여성형변이는의미가완전히다른명령으로과장하지않는다. 아버지의동의나인간전체의멸절을이목적구로추가하지않는다. 최종각주의 자료 구분과 접근 공백 설명을 보완했다. 사마리아 전사의 원영상 미열람 한계를 밝히고 Swete 1901 31쪽과 판본 미상 웹 표시문 Elpenor(비독립 증인)를 구별해 표기했다. Specifies Samaritan as a scholarly digital transcription (manuscript images uninspected) and distinguishes Swete 1901 p. 31 from the edition-unspecified Elpenor web display.
 
 Counterargument (Korean): 히브리어 זֶרַע(‘씨’)와 חיה(Piel ‘살리다’)의 결합을 ko ‘자손을 이어 가자’·en ‘preserve offspring’으로 옮기면서 생물학적 ‘씨를 살리다’의 직설적 어감이 누그러졌고, en ‘through our father’는 מֵאָבִינוּ(‘from our father’)의 출처 의미를 수단으로 옮겼다. 또한 사마리아 여성형 권유(לכי)가 마소라 남성형 관용 표기(לְכָה)와 형태상 대비된다.
+
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 33 · HYB.GEN.019.033
 
@@ -1350,6 +1478,10 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): ko가 וַתִּשְׁכַּב을 '동침했지만'으로 옮겨 뒤의 בְּשִׁכְבָהּ('눕는 것')과의 שׁכב 어근 반복을 가리고 대명사 주어를 '두 딸은·아버지는·큰딸이'로 명료화한 점, 그리고 각주의 비인지·특별점 판단이 BHS/BHQ 및 특별점 전통 전체장치 미열람 상태라는 점이 가장 강한 반론이다.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 34 · HYB.GEN.019.034
 
 Hebrew display (MT/WLC): וַֽיְהִי֙ מִֽמָּחֳרָ֔ת וַתֹּ֤אמֶר הַבְּכִירָה֙ אֶל־הַצְּעִירָ֔ה הֵן־שָׁכַ֥בְתִּי אֶ֖מֶשׁ אֶת־אָבִ֑י נַשְׁקֶ֨נּוּ יַ֜יִן גַּם־הַלַּ֗יְלָה וּבֹ֨אִי֙ שִׁכְבִ֣י עִמּ֔וֹ וּנְחַיֶּ֥ה מֵאָבִ֖ינוּ זָֽרַע׃
@@ -1383,6 +1515,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 최종 교차검토에 따른 잠정선택. 어젯밤·오늘밤·1인칭복수목적과2인칭여성단수명령을보존한다. 빠뜨렸던הן의담화표지는보아라/Look으로보완한다. 내아버지의내는한국어관용상생략가능하나영어는my유지. 그리스어our대안각주. 최종각주의 자료 구분과 접근 공백 설명을 보완했다. 근거 기록에 미명시된 사마리아 34절 '내 아버지' 단정을 제거하고, ko의 '내' 생략과 en의 my father 유지 간 차이를 사실대로 반영한다. 근거 기록에 없는 사마리아 34절 대조 주장을 빼고, ko/en 간 1인칭 소유대명사 구현 차이와 Swete·Elpenor 구별을 명확히 적는다. ko의내생략/en의my유지설명수용. 사마리아34절내아버지는직접전사את אבי에서확인했으므로미검증판정기각하고기록보완.
 
 Counterargument (Korean): הֵן을 '보아라'로 옮긴 문어적 명령 어조가 이어지는 해체('동침했어·동침해')와 어긋나고, ko가 אָבִי('내 아버지')의 '내'와 מֵאָבִינוּ('우리 아버지')의 '우리'를 생략해 각주의 1인칭 단수 유지 설명과 충돌한다는 점이 가장 강한 반론이다.
+
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 35 · HYB.GEN.019.035
 
@@ -1418,6 +1554,10 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): 33절(וַתָּבֹא·אֶת־אָבִיהָ)과 달리 35절은 וַתָּקָם('일어나')·עִמּוֹ('그와')를 쓰는데 ko가 עִמּוֹ를 33절과 동일하게 '아버지와'로 풀어 문체 차이를 지운 점, 그리고 각주가 근거 기록에 미기재된 사마리아·그리스어 동사 차이를 사실처럼 인용한 점이 가장 강한 반론이다.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
 ## 36 · HYB.GEN.019.036
 
 Hebrew display (MT/WLC): וַֽתַּהֲרֶ֛יןָ שְׁתֵּ֥י בְנֽוֹת־ל֖וֹט מֵאֲבִיהֶֽן׃
@@ -1451,6 +1591,10 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 최종 교차검토에 따른 잠정선택. both는수량둘의자연스러운영어표현이며별도히브리어all이없다고금지할이유는없다. Gemini의동시수태확정주장은본문에없어배제. 두사건후의요약이며동일순간수태라고단정하지않는다. 최종각주의 자료 구분과 접근 공백 설명을 보완했다. 근거 기록에 없는 36절 사마리아·그리스어 세부 확인 단정과 본문에 없는 '출산 계보' 문구를 제거한다. 근거 기록에 미명시된 사마리아·그리스어 단정을 빼고, 이미 en 본문에 쓰인 'became pregnant' 대신 'conceived'를 등가 대안으로 바로잡는다. 영어대안conceived·임신서술정확화수용. 세자료36절을직접읽었으므로미확인판정기각. 동시수태는어느본문에도추가하지않음.
 
 Counterargument (Korean): ko '이렇게'와 en 'both / Thus'가 원문에 없는 요약 접속사와 전체 강조('both')를 덧붙였고('the two daughters'가 직역에 더 가까움), 각주가 근거 기록에 없는 사마리아·그리스어 36절 증언을 인용하며 en 본문 표현과 어긋난 점이 가장 강한 반론이다.
+
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
 
 ## 37 · HYB.GEN.019.037
 
@@ -1486,13 +1630,51 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): 둘째 מוֹאָב을 '모압 족속 / Moabites'로 풀어 히브리어 동일 어휘 반복(모압... 모압의 아버지)을 약화한 점, 그리고 Swete 31쪽과 Elpenor가 공통으로 전하는 '내 아버지에게서'(ἐκ τοῦ πατρός μου) 어원 구절이 히브리어 원형에서 탈락했을 가능성을 본문에서 배제한 점이 가장 강한 반론이다.
 
+Previous v0.4.69
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+## 38 · HYB.GEN.019.038
+
+Hebrew display (MT/WLC): וְהַצְּעִירָ֤ה גַם־הִוא֙ יָ֣לְדָה בֵּ֔ן וַתִּקְרָ֥א שְׁמ֖וֹ בֶּן־עַמִּ֑י ה֛וּא אֲבִ֥י בְנֵֽי־עַמּ֖וֹן עַד־הַיּֽוֹם׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 38: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.19.38
+
+### Traducción seleccionada: mejor opción actual
+
+?? ????? ??? ????, ???? ? ?????? ????? ????. ???? ?????????????? ??? ?? ???? ?????? ??????? ????? ??? ??. ????? ??? ?? ???. ????? Swete ?????Elpenor ???? ??? ??/??? ?? ??? ??? ?? ????.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 본문은 마소라 본문을 따르고 이름 뜻과 칠십인역 독법을 각주 후보로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 본문은 수정 없이 채택하고 각주만 보완한다. (1) 열람·미열람 구별: 편집자가 직접 열람한 자료는 고정 저본 WLC4.20/OSHB(notes: []), 사마리아 오경 학술 디지털 전사(CACCHT Text-Fabric 7.5.0, README상 MS Dublin Chester Beatty 751 전사본이며 원사본 영상 아님), Swete 1901 제1권 31쪽 구판 학술판 스캔·확대컷 및 하단 한정장치(38절 별도 항목 없음), 판본 미상 웹 전사인 Elpenor 그리스어 표시문이다. 반면 gemini_initial은 외부 증인·비평장치를 미열람했고, gpt_initial도 증인 열람 근거를 제시하지 않았으며, church_existing은 Elpenor 웹 전사만을 '칠십인역'으로 인용했다. 모델의 주장이나 합의는 증인 증거가 아니며, 동일 표기 재생산은 독립 사본 수로 세지 않는다. (2) 난구 검토: 명명 동사 וַתִּקְרָא(Qal wayyiqtol 3fs)의 주어는 절 첫머리의 הַצְּעִירָה이므로 문맥을 회수한 '작은딸 / The younger daughter' 보충이 타당하다. בֶּן־עַמִּי(HNp)는 '내 백성의 아들'과 어휘적 연관을 지니지만 고정 히브리어와 직접 읽은 사마리아 학술 전사 모두 이름 뒤 명시적 어원 발언이 없으므로 본문에는 고유명사 '벤암미 / Ben-ammi'만 두고 부연 발언을 삽입하지 않는다. אֲבִי בְנֵי־עַמּוֹן은 민족 시조와 공동체 호칭이므로 '암몬 자손의 조상 / ancestor of the Ammonites'가 문맥에 부합하며, עַד־הַיּוֹם('오늘날까지 / to this day')은 이야기 내부 시간이 아닌 서술자의 현재 시점이다. (3) 그리스어 두 표시문의 실제 차이: Swete 1901 I p.31은 'Ἀμμάν, ὁ υἱὸς τοῦ γένους μου'(관사 ὁ·τοῦ 있음, λέγουσα 없음)이고 Elpenor는 '᾿Αμμάν, λέγουσα· υἱὸς γένους μου'(λέγουσα 있음, 두 관사 없음)로 실제 본문 표기가 다르다. (4) 보류 금지 원칙: 현대 전체 비평장치(BHS/BHQ·괴팅겐) 및 원사본 영상 공백과 경쟁 읽기만으로 보류하지 않으며, 방어 가능한 고정 히브리어와 사마리아 학술 전사의 지지를 따라 본문을 채택하고 두 그리스어 자료의 성격·차이와 접근 공백은 각주로 공개한다.
+
+#### gpt-6.1-sol
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): ?? ????? ??? ????, ???? ? ?????? ????? ????. ???? ?????????????? ??? ?? ???? ?????? ??????? ????? ??? ??. ????? ??? ?? ???. ????? Swete ?????Elpenor ???? ??? ??/??? ?? ??? ??? ?? ????.
+
+Counterargument (Korean): 그리스어 증언('암만'과 '내 혈족의 아들' 설명, λέγουσα 및 관사 유무 차이 포함)이 단순한 후대 해설 확장이 아니라, MT·사마리아 계열에서 생략되거나 축약된 더 오래된 히브리어 저본(예: 직전 37절 모압 기원 서술과 평행을 이루는 어원 구문)을 보존했을 가능성을 배제할 수 없다. 두 히브리어 전승의 일치나 짧은 읽기만으로 최초 본문이나 전승 방향을 단정할 수 없으며, 현대 전체 비평장치·사마리아 원사본 영상·독립 사본 전면대조가 미완료여서 이를 최종 검증하지 못했다. 또한 직역성 측면에서 본절에는 '딸(בַּת)' 어휘가 없고, אֲבִי는 직역 시 '아버지', 영어 'the Ammonites'는 히브리어 בְנֵי־עַמּוֹן('암몬 자손')의 직역 구조를 가린다는 반론이 성립한다.
+
 ## Notes
 
 Traducción al español en pausa: consulte la versión en inglés.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 19:1–37 (es), research pilot v0.4.69. https://yangs777.github.io/hansam-bible/es/genesis-19/
+Hansam Yang. Original Bible: Genesis 19:1–38 (es), research pilot v0.4.70. https://yangs777.github.io/hansam-bible/es/genesis-19/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

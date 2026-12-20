@@ -1,6 +1,6 @@
 # Genesis 3:1–24
 
-Hansam Yang · Original Bible · v0.4.69
+Hansam Yang · Original Bible · v0.4.70
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -288,6 +288,10 @@ Previous v0.4.68
 
 The serpent was craftier than any wild animal that YHWH God had made. It said to the woman, “Did God really say, ‘You must not eat from any tree of the garden’?”
 
+Previous v0.4.69
+
+The serpent was craftier than any wild animal that YHWH God had made. It said to the woman, “Did God really say, ‘You must not eat from any tree of the garden’?”
+
 Previous v0.4.7
 
 The serpent was craftier than any wild animal that YHWH God had made. It said to the woman, “Did God really say, ‘You must not eat from any tree of the garden’?”
@@ -570,6 +574,10 @@ Previous v0.4.68
 
 The woman said to the serpent, “We may eat the fruit of the trees of the garden.
 
+Previous v0.4.69
+
+The woman said to the serpent, “We may eat the fruit of the trees of the garden.
+
 Previous v0.4.7
 
 The woman said to the serpent, “We may eat the fruit of the trees of the garden.
@@ -849,6 +857,10 @@ Previous v0.4.67
 But concerning the fruit of the tree in the middle of the garden, God said, ‘You must not eat from it or touch it, lest you die.’”
 
 Previous v0.4.68
+
+But concerning the fruit of the tree in the middle of the garden, God said, ‘You must not eat from it or touch it, lest you die.’”
+
+Previous v0.4.69
 
 But concerning the fruit of the tree in the middle of the garden, God said, ‘You must not eat from it or touch it, lest you die.’”
 
@@ -1140,6 +1152,10 @@ Previous v0.4.68
 
 The serpent said to the woman, “You certainly will not die.
 
+Previous v0.4.69
+
+The serpent said to the woman, “You certainly will not die.
+
 Previous v0.4.7
 
 The serpent said to the woman, “You certainly will not die.
@@ -1428,6 +1444,10 @@ Previous v0.4.68
 
 For God knows that on the day you eat from it your eyes will be opened, and you will be like God, knowing good and evil.”
 
+Previous v0.4.69
+
+For God knows that on the day you eat from it your eyes will be opened, and you will be like God, knowing good and evil.”
+
 Previous v0.4.7
 
 For God knows that on the day you eat from it your eyes will be opened, and you will be like God, knowing good and evil.”
@@ -1712,6 +1732,10 @@ Previous v0.4.68
 
 The woman saw that the tree was good for food, a delight to the eyes, and desirable for gaining wisdom. She took some of its fruit and ate, and she also gave some to her husband who was with her, and he ate.
 
+Previous v0.4.69
+
+The woman saw that the tree was good for food, a delight to the eyes, and desirable for gaining wisdom. She took some of its fruit and ate, and she also gave some to her husband who was with her, and he ate.
+
 Previous v0.4.7
 
 The woman saw that the tree was good for food, a delight to the eyes, and desirable for gaining wisdom. She took some of its fruit and ate, and she also gave some to her husband who was with her, and he ate.
@@ -1987,6 +2011,10 @@ Previous v0.4.67
 Then the eyes of both of them were opened, and they knew that they were naked. They sewed fig leaves together and made waist coverings for themselves.
 
 Previous v0.4.68
+
+Then the eyes of both of them were opened, and they knew that they were naked. They sewed fig leaves together and made waist coverings for themselves.
+
+Previous v0.4.69
 
 Then the eyes of both of them were opened, and they knew that they were naked. They sewed fig leaves together and made waist coverings for themselves.
 
@@ -2274,6 +2302,10 @@ Previous v0.4.68
 
 They heard the sound of YHWH God walking about in the garden in the day's breeze. The man and his wife hid from YHWH God among the trees of the garden.
 
+Previous v0.4.69
+
+They heard the sound of YHWH God walking about in the garden in the day's breeze. The man and his wife hid from YHWH God among the trees of the garden.
+
 Previous v0.4.7
 
 They heard the sound of YHWH God walking about in the garden in the day's breeze. The man and his wife hid from YHWH God among the trees of the garden.
@@ -2549,6 +2581,10 @@ Previous v0.4.67
 YHWH God called to the man and said to him, “Where are you?”
 
 Previous v0.4.68
+
+YHWH God called to the man and said to him, “Where are you?”
+
+Previous v0.4.69
 
 YHWH God called to the man and said to him, “Where are you?”
 
@@ -2836,6 +2872,10 @@ Previous v0.4.68
 
 He said, “I heard the sound of you in the garden, and I was afraid because I was naked, so I hid.”
 
+Previous v0.4.69
+
+He said, “I heard the sound of you in the garden, and I was afraid because I was naked, so I hid.”
+
 Previous v0.4.7
 
 He said, “I heard the sound of you in the garden, and I was afraid because I was naked, so I hid.”
@@ -3107,6 +3147,10 @@ Previous v0.4.67
 He said, “Who told you that you were naked? Have you eaten from the tree from which I commanded you not to eat?”
 
 Previous v0.4.68
+
+He said, “Who told you that you were naked? Have you eaten from the tree from which I commanded you not to eat?”
+
+Previous v0.4.69
 
 He said, “Who told you that you were naked? Have you eaten from the tree from which I commanded you not to eat?”
 
@@ -3390,6 +3434,10 @@ Previous v0.4.68
 
 The man said, “The woman whom you gave to be with me—she gave me some from the tree, and I ate.”
 
+Previous v0.4.69
+
+The man said, “The woman whom you gave to be with me—she gave me some from the tree, and I ate.”
+
 Previous v0.4.7
 
 The man said, “The woman whom you gave to be with me—she gave me some from the tree, and I ate.”
@@ -3661,6 +3709,10 @@ Previous v0.4.67
 YHWH God said to the woman, “What is this you have done?” The woman said, “The serpent deceived me, and I ate.”
 
 Previous v0.4.68
+
+YHWH God said to the woman, “What is this you have done?” The woman said, “The serpent deceived me, and I ate.”
+
+Previous v0.4.69
 
 YHWH God said to the woman, “What is this you have done?” The woman said, “The serpent deceived me, and I ate.”
 
@@ -3944,6 +3996,10 @@ Previous v0.4.68
 
 YHWH God said to the serpent, “Because you have done this, cursed are you above all livestock and all wild animals. On your belly you will go, and dust you will eat all the days of your life.
 
+Previous v0.4.69
+
+YHWH God said to the serpent, “Because you have done this, cursed are you above all livestock and all wild animals. On your belly you will go, and dust you will eat all the days of your life.
+
 Previous v0.4.7
 
 YHWH God said to the serpent, “Because you have done this, cursed are you above all livestock and all wild animals. On your belly you will go, and dust you will eat all the days of your life.
@@ -4221,6 +4277,10 @@ Previous v0.4.67
 I will put enmity between you and the woman, and between your offspring and her offspring. That offspring will strike you on the head, and you will strike that offspring on the heel.”
 
 Previous v0.4.68
+
+I will put enmity between you and the woman, and between your offspring and her offspring. That offspring will strike you on the head, and you will strike that offspring on the heel.”
+
+Previous v0.4.69
 
 I will put enmity between you and the woman, and between your offspring and her offspring. That offspring will strike you on the head, and you will strike that offspring on the heel.”
 
@@ -4504,6 +4564,10 @@ Previous v0.4.68
 
 To the woman he said, “I will greatly increase your pain in pregnancy. In pain you will bear children. Your desire will be toward your husband, and he will rule over you.”
 
+Previous v0.4.69
+
+To the woman he said, “I will greatly increase your pain in pregnancy. In pain you will bear children. Your desire will be toward your husband, and he will rule over you.”
+
 Previous v0.4.8
 
 To the woman he said, “I will greatly increase your pain in pregnancy. In pain you will bear children. Your desire will be toward your husband, and he will rule over you.”
@@ -4780,6 +4844,10 @@ Previous v0.4.68
 
 To Adam he said, “Because you listened to your wife and ate from the tree about which I commanded you, ‘You shall not eat from it,’ cursed is the ground because of you. Through painful toil you will eat from it all the days of your life.
 
+Previous v0.4.69
+
+To Adam he said, “Because you listened to your wife and ate from the tree about which I commanded you, ‘You shall not eat from it,’ cursed is the ground because of you. Through painful toil you will eat from it all the days of your life.
+
 Previous v0.4.8
 
 To Adam he said, “Because you listened to your wife and ate from the tree about which I commanded you, ‘You shall not eat from it,’ cursed is the ground because of you. Through painful toil you will eat from it all the days of your life.
@@ -5047,6 +5115,10 @@ Previous v0.4.67
 It will bring forth thorns and thistles for you, and you will eat the plants of the field.
 
 Previous v0.4.68
+
+It will bring forth thorns and thistles for you, and you will eat the plants of the field.
+
+Previous v0.4.69
 
 It will bring forth thorns and thistles for you, and you will eat the plants of the field.
 
@@ -5326,6 +5398,10 @@ Previous v0.4.68
 
 By the sweat of your face you will eat bread until you return to the ground, for from it you were taken. For you are dust, and to dust you will return.”
 
+Previous v0.4.69
+
+By the sweat of your face you will eat bread until you return to the ground, for from it you were taken. For you are dust, and to dust you will return.”
+
 Previous v0.4.8
 
 By the sweat of your face you will eat bread until you return to the ground, for from it you were taken. For you are dust, and to dust you will return.”
@@ -5596,6 +5672,10 @@ Previous v0.4.68
 
 The man called his wife’s name Eve, because she was the mother of all the living.
 
+Previous v0.4.69
+
+The man called his wife’s name Eve, because she was the mother of all the living.
+
 Previous v0.4.8
 
 The man called his wife’s name Eve, because she was the mother of all the living.
@@ -5863,6 +5943,10 @@ Previous v0.4.67
 YHWH God made garments of skin for Adam and his wife and clothed them.
 
 Previous v0.4.68
+
+YHWH God made garments of skin for Adam and his wife and clothed them.
+
+Previous v0.4.69
 
 YHWH God made garments of skin for Adam and his wife and clothed them.
 
@@ -6138,6 +6222,10 @@ Previous v0.4.68
 
 YHWH God said, “Look, the human has become like one of us in knowing good and evil. And now, lest he reach out his hand and take also from the tree of life, and eat, and live forever—”
 
+Previous v0.4.69
+
+YHWH God said, “Look, the human has become like one of us in knowing good and evil. And now, lest he reach out his hand and take also from the tree of life, and eat, and live forever—”
+
 Previous v0.4.9
 
 YHWH God said, “Look, the human has become like one of us in knowing good and evil. And now, lest he reach out his hand and take also from the tree of life, and eat, and live forever—”
@@ -6401,6 +6489,10 @@ Previous v0.4.67
 So YHWH God sent him out from the garden of Eden to work the ground from which he had been taken.
 
 Previous v0.4.68
+
+So YHWH God sent him out from the garden of Eden to work the ground from which he had been taken.
+
+Previous v0.4.69
 
 So YHWH God sent him out from the garden of Eden to work the ground from which he had been taken.
 
@@ -6676,6 +6768,10 @@ Previous v0.4.68
 
 He drove out the human and stationed the cherubim and the flame of the turning sword east of the garden of Eden to guard the way to the tree of life.
 
+Previous v0.4.69
+
+He drove out the human and stationed the cherubim and the flame of the turning sword east of the garden of Eden to guard the way to the tree of life.
+
 Previous v0.4.9
 
 He drove out the human and stationed the cherubim and the flame of the turning sword east of the garden of Eden to guard the way to the tree of life.
@@ -6724,7 +6820,7 @@ Sent out in v. 23 and drove out in v. 24 remain distinct without proving a missi
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 3:1–24 (en), research pilot v0.4.69. https://yangs777.github.io/hansam-bible/en/genesis-3/
+Hansam Yang. Original Bible: Genesis 3:1–24 (en), research pilot v0.4.70. https://yangs777.github.io/hansam-bible/en/genesis-3/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

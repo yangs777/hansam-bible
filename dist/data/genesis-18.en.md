@@ -1,6 +1,6 @@
 # Genesis 18
 
-Hansam Yang · Original Bible · v0.4.69
+Hansam Yang · Original Bible · v0.4.70
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -66,6 +66,10 @@ Previous v0.4.68
 
 The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
 
+Previous v0.4.69
+
+The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
+
 ## 2 · HYB.GEN.018.002
 
 Hebrew display (MT/WLC): וַיִּשָּׂ֤א עֵינָיו֙ וַיַּ֔רְא וְהִנֵּה֙ שְׁלֹשָׁ֣ה אֲנָשִׁ֔ים נִצָּבִ֖ים עָלָ֑יו וַיַּ֗רְא וַיָּ֤רָץ לִקְרָאתָם֙ מִפֶּ֣תַח הָאֹ֔הֶל וַיִּשְׁתַּ֖חוּ אָֽרְצָה׃
@@ -117,6 +121,10 @@ Previous v0.4.67
 He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
 
 Previous v0.4.68
+
+He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
+
+Previous v0.4.69
 
 He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
 
@@ -174,6 +182,10 @@ Previous v0.4.68
 
 He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
 
+Previous v0.4.69
+
+He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
+
 ## 4 · HYB.GEN.018.004
 
 Hebrew display (MT/WLC): יֻקַּֽח־נָ֣א מְעַט־מַ֔יִם וְרַחֲצ֖וּ רַגְלֵיכֶ֑ם וְהִֽשָּׁעֲנ֖וּ תַּ֥חַת הָעֵֽץ׃
@@ -225,6 +237,10 @@ Previous v0.4.67
 Let a little water be brought; wash your feet and rest under the tree.
 
 Previous v0.4.68
+
+Let a little water be brought; wash your feet and rest under the tree.
+
+Previous v0.4.69
 
 Let a little water be brought; wash your feet and rest under the tree.
 
@@ -282,6 +298,10 @@ Previous v0.4.68
 
 Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
 
+Previous v0.4.69
+
+Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
+
 ## 6 · HYB.GEN.018.006
 
 Hebrew display (MT/WLC): וַיְמַהֵ֧ר אַבְרָהָ֛ם הָאֹ֖הֱלָה אֶל־שָׂרָ֑ה וַיֹּ֗אמֶר מַהֲרִ֞י שְׁלֹ֤שׁ סְאִים֙ קֶ֣מַח סֹ֔לֶת ל֖וּשִׁי וַעֲשִׂ֥י עֻגֽוֹת׃
@@ -333,6 +353,10 @@ Previous v0.4.67
 Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
 
 Previous v0.4.68
+
+Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
+
+Previous v0.4.69
 
 Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
 
@@ -390,6 +414,10 @@ Previous v0.4.68
 
 Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
 
+Previous v0.4.69
+
+Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
+
 ## 8 · HYB.GEN.018.008
 
 Hebrew display (MT/WLC): וַיִּקַּ֨ח חֶמְאָ֜ה וְחָלָ֗ב וּבֶן־הַבָּקָר֙ אֲשֶׁ֣ר עָשָׂ֔ה וַיִּתֵּ֖ן לִפְנֵיהֶ֑ם וְהֽוּא־עֹמֵ֧ד עֲלֵיהֶ֛ם תַּ֥חַת הָעֵ֖ץ וַיֹּאכֵֽלוּ׃
@@ -441,6 +469,10 @@ Previous v0.4.67
 He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
 
 Previous v0.4.68
+
+He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
+
+Previous v0.4.69
 
 He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
 
@@ -498,6 +530,10 @@ Previous v0.4.68
 
 They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
 
+Previous v0.4.69
+
+They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
+
 ## 10 · HYB.GEN.018.010
 
 Hebrew display (MT/WLC): וַיֹּ֗אמֶר שׁ֣וֹב אָשׁ֤וּב אֵלֶ֨יךָ֙ כָּעֵ֣ת חַיָּ֔ה וְהִנֵּה־בֵ֖ן לְשָׂרָ֣ה אִשְׁתֶּ֑ךָ וְשָׂרָ֥ה שֹׁמַ֛עַת פֶּ֥תַח הָאֹ֖הֶל וְה֥וּא אַחֲרָֽיו׃
@@ -549,6 +585,10 @@ Previous v0.4.67
 He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
 
 Previous v0.4.68
+
+He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
+
+Previous v0.4.69
 
 He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
 
@@ -606,6 +646,10 @@ Previous v0.4.68
 
 Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
 
+Previous v0.4.69
+
+Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
+
 ## 12 · HYB.GEN.018.012
 
 Hebrew display (MT/WLC): וַתִּצְחַ֥ק שָׂרָ֖ה בְּקִרְבָּ֣הּ לֵאמֹ֑ר אַחֲרֵ֤י בְלֹתִי֙ הָֽיְתָה־לִּ֣י עֶדְנָ֔ה וַֽאדֹנִ֖י זָקֵֽן׃
@@ -657,6 +701,10 @@ Previous v0.4.67
 Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
 
 Previous v0.4.68
+
+Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
+
+Previous v0.4.69
 
 Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
 
@@ -714,6 +762,10 @@ Previous v0.4.68
 
 The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
 
+Previous v0.4.69
+
+The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
+
 ## 14 · HYB.GEN.018.014
 
 Hebrew display (MT/WLC): הֲיִפָּלֵ֥א מֵיְהוָ֖ה דָּבָ֑ר לַמּוֹעֵ֞ד אָשׁ֥וּב אֵלֶ֛יךָ כָּעֵ֥ת חַיָּ֖ה וּלְשָׂרָ֥ה בֵֽן׃
@@ -765,6 +817,10 @@ Previous v0.4.67
 Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
 
 Previous v0.4.68
+
+Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
+
+Previous v0.4.69
 
 Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
 
@@ -822,6 +878,10 @@ Previous v0.4.68
 
 Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
 
+Previous v0.4.69
+
+Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
+
 ## 16 · HYB.GEN.018.016
 
 Hebrew display (MT/WLC): וַיָּקֻ֤מוּ מִשָּׁם֙ הָֽאֲנָשִׁ֔ים וַיַּשְׁקִ֖פוּ עַל־פְּנֵ֣י סְדֹ֑ם וְאַ֨בְרָהָ֔ם הֹלֵ֥ךְ עִמָּ֖ם לְשַׁלְּחָֽם׃
@@ -873,6 +933,10 @@ Previous v0.4.67
 The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
 
 Previous v0.4.68
+
+The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
+
+Previous v0.4.69
 
 The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
 
@@ -930,6 +994,10 @@ Previous v0.4.68
 
 The LORD said, “Shall I hide from Abraham what I am about to do?
 
+Previous v0.4.69
+
+The LORD said, “Shall I hide from Abraham what I am about to do?
+
 ## 18 · HYB.GEN.018.018
 
 Hebrew display (MT/WLC): וְאַ֨בְרָהָ֔ם הָי֧וֹ יִֽהְיֶ֛ה לְג֥וֹי גָּד֖וֹל וְעָצ֑וּם וְנִ֨בְרְכוּ ב֔וֹ כֹּ֖ל גּוֹיֵ֥י הָאָֽרֶץ׃
@@ -981,6 +1049,10 @@ Previous v0.4.67
 Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
 
 Previous v0.4.68
+
+Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
+
+Previous v0.4.69
 
 Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
 
@@ -1038,6 +1110,10 @@ Previous v0.4.68
 
 For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
 
+Previous v0.4.69
+
+For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
+
 ## 20 · HYB.GEN.018.020
 
 Hebrew display (MT/WLC): וַיֹּ֣אמֶר יְהוָ֔ה זַעֲקַ֛ת סְדֹ֥ם וַעֲמֹרָ֖ה כִּי־רָ֑בָּה וְחַ֨טָּאתָ֔ם כִּ֥י כָבְדָ֖ה מְאֹֽד׃
@@ -1089,6 +1165,10 @@ Previous v0.4.67
 The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
 
 Previous v0.4.68
+
+The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
+
+Previous v0.4.69
 
 The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
 
@@ -1146,6 +1226,10 @@ Previous v0.4.68
 
 I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
 
+Previous v0.4.69
+
+I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
+
 ## 22 · HYB.GEN.018.022
 
 Hebrew display (MT/WLC): וַיִּפְנ֤וּ מִשָּׁם֙ הָֽאֲנָשִׁ֔ים וַיֵּלְכ֖וּ סְדֹ֑מָה וְאַ֨בְרָהָ֔ם עוֹדֶ֥נּוּ עֹמֵ֖ד לִפְנֵ֥י יְהוָֽה׃
@@ -1197,6 +1281,10 @@ Previous v0.4.67
 The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
 
 Previous v0.4.68
+
+The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
+
+Previous v0.4.69
 
 The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
 
@@ -1254,6 +1342,10 @@ Previous v0.4.68
 
 Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
 
+Previous v0.4.69
+
+Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
+
 ## 24 · HYB.GEN.018.024
 
 Hebrew display (MT/WLC): אוּלַ֥י יֵ֛שׁ חֲמִשִּׁ֥ים צַדִּיקִ֖ם בְּת֣וֹךְ הָעִ֑יר הַאַ֤ף תִּסְפֶּה֙ וְלֹא־תִשָּׂ֣א לַמָּק֔וֹם לְמַ֛עַן חֲמִשִּׁ֥ים הַצַּדִּיקִ֖ם אֲשֶׁ֥ר בְּקִרְבָּֽהּ׃
@@ -1305,6 +1397,10 @@ Previous v0.4.67
 Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
 
 Previous v0.4.68
+
+Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
+
+Previous v0.4.69
 
 Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
 
@@ -1362,6 +1458,10 @@ Previous v0.4.68
 
 Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
 
+Previous v0.4.69
+
+Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
+
 ## 26 · HYB.GEN.018.026
 
 Hebrew display (MT/WLC): וַיֹּ֣אמֶר יְהוָ֔ה אִם־אֶמְצָ֥א בִסְדֹ֛ם חֲמִשִּׁ֥ים צַדִּיקִ֖ם בְּת֣וֹךְ הָעִ֑יר וְנָשָׂ֥אתִי לְכָל־הַמָּק֖וֹם בַּעֲבוּרָֽם׃
@@ -1409,6 +1509,10 @@ Previous v0.4.67
 The LORD said, “If I find fifty righteous people within the city of Sodom, I will spare the whole place for their sake.”
 
 Previous v0.4.68
+
+The LORD said, “If I find fifty righteous people within the city of Sodom, I will spare the whole place for their sake.”
+
+Previous v0.4.69
 
 The LORD said, “If I find fifty righteous people within the city of Sodom, I will spare the whole place for their sake.”
 
@@ -1462,6 +1566,10 @@ Previous v0.4.68
 
 Abraham answered, “Look, I have ventured to speak to my Lord, though I am dust and ashes.
 
+Previous v0.4.69
+
+Abraham answered, “Look, I have ventured to speak to my Lord, though I am dust and ashes.
+
 ## 28 · HYB.GEN.018.028
 
 Hebrew display (MT/WLC): א֠וּלַי יַחְסְר֞וּן חֲמִשִּׁ֤ים הַצַּדִּיקִם֙ חֲמִשָּׁ֔ה הֲתַשְׁחִ֥ית בַּחֲמִשָּׁ֖ה אֶת־כָּל־הָעִ֑יר וַיֹּ֨אמֶר֙ לֹ֣א אַשְׁחִ֔ית אִם־אֶמְצָ֣א שָׁ֔ם אַרְבָּעִ֖ים וַחֲמִשָּֽׁה׃
@@ -1509,6 +1617,10 @@ Previous v0.4.67
 What if the fifty righteous people are five short? Will you destroy the whole city because of those five?” He said, “I will not destroy it if I find forty-five there.”
 
 Previous v0.4.68
+
+What if the fifty righteous people are five short? Will you destroy the whole city because of those five?” He said, “I will not destroy it if I find forty-five there.”
+
+Previous v0.4.69
 
 What if the fifty righteous people are five short? Will you destroy the whole city because of those five?” He said, “I will not destroy it if I find forty-five there.”
 
@@ -1562,6 +1674,10 @@ Previous v0.4.68
 
 He spoke to him yet again and said, “What if forty are found there?” He said, “For the sake of the forty, I will not do it.”
 
+Previous v0.4.69
+
+He spoke to him yet again and said, “What if forty are found there?” He said, “For the sake of the forty, I will not do it.”
+
 ## 30 · HYB.GEN.018.030
 
 Hebrew display (MT/WLC): וַ֠יֹּאמֶר אַל־נָ֞א יִ֤חַר לַֽאדֹנָי֙ וַאֲדַבֵּ֔רָה אוּלַ֛י יִמָּצְא֥וּן שָׁ֖ם שְׁלֹשִׁ֑ים וַיֹּ֨אמֶר֙ לֹ֣א אֶֽעֱשֶׂ֔ה אִם־אֶמְצָ֥א שָׁ֖ם שְׁלֹשִֽׁים׃
@@ -1609,6 +1725,10 @@ Previous v0.4.67
 He said, “Please do not be angry, my Lord, and let me speak. What if thirty are found there?” He said, “I will not do it if I find thirty there.”
 
 Previous v0.4.68
+
+He said, “Please do not be angry, my Lord, and let me speak. What if thirty are found there?” He said, “I will not do it if I find thirty there.”
+
+Previous v0.4.69
 
 He said, “Please do not be angry, my Lord, and let me speak. What if thirty are found there?” He said, “I will not do it if I find thirty there.”
 
@@ -1662,6 +1782,10 @@ Previous v0.4.68
 
 He said, “Look, I have ventured to speak to my Lord. What if twenty are found there?” He said, “For the sake of the twenty, I will not destroy it.”
 
+Previous v0.4.69
+
+He said, “Look, I have ventured to speak to my Lord. What if twenty are found there?” He said, “For the sake of the twenty, I will not destroy it.”
+
 ## 32 · HYB.GEN.018.032
 
 Hebrew display (MT/WLC): וַ֠יֹּאמֶר אַל־נָ֞א יִ֤חַר לַֽאדֹנָי֙ וַאֲדַבְּרָ֣ה אַךְ־הַפַּ֔עַם אוּלַ֛י יִמָּצְא֥וּן שָׁ֖ם עֲשָׂרָ֑ה וַיֹּ֨אמֶר֙ לֹ֣א אַשְׁחִ֔ית בַּעֲב֖וּר הָעֲשָׂרָֽה׃
@@ -1709,6 +1833,10 @@ Previous v0.4.67
 He said, “Please do not be angry, my Lord, and let me speak just this once more. What if ten are found there?” He said, “For the sake of the ten, I will not destroy it.”
 
 Previous v0.4.68
+
+He said, “Please do not be angry, my Lord, and let me speak just this once more. What if ten are found there?” He said, “For the sake of the ten, I will not destroy it.”
+
+Previous v0.4.69
 
 He said, “Please do not be angry, my Lord, and let me speak just this once more. What if ten are found there?” He said, “For the sake of the ten, I will not destroy it.”
 
@@ -1762,13 +1890,17 @@ Previous v0.4.68
 
 The LORD departed when he had finished speaking to Abraham, and Abraham returned to his place.
 
+Previous v0.4.69
+
+The LORD departed when he had finished speaking to Abraham, and Abraham returned to his place.
+
 ## Notes
 
 Provisional selection; earliest wording and completed specialist review are not established. Alternatives and reasons appear in verse footnotes.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 18:1–33 (en), research pilot v0.4.69. https://yangs777.github.io/hansam-bible/en/genesis-18/
+Hansam Yang. Original Bible: Genesis 18:1–33 (en), research pilot v0.4.70. https://yangs777.github.io/hansam-bible/en/genesis-18/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
