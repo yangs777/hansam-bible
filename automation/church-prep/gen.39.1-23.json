@@ -1,0 +1,450 @@
+{
+  "unit_id": "gen.39.1-23",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:05:14Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.39.1-23.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.39.4",
+        "question_ko": "MT \"그의 눈에 … 그를 섬겼다\" 대 열어 본 칠십인역 \"그의 주인 앞에서 … 그를 기쁘게 하였다\"(εὐηρέστησεν)."
+      },
+      {
+        "verses": "Gen.39.8",
+        "question_ko": "MT \"집 안에 무엇이 있는지\"(מַה־בַּבָּיִת) 대 열어 본 칠십인역 \"자기 집 안의 아무것도\"."
+      },
+      {
+        "verses": "Gen.39.9",
+        "question_ko": "MT \"그가 나보다 크지 않다\"(주어는 주인) 대 열어 본 칠십인역 \"이 집에는 나보다 높은 것이 아무것도 없다\"(οὐθέν)."
+      },
+      {
+        "verses": "Gen.39.17",
+        "question_ko": "열어 본 칠십인역은 끝에 \"그리고 나에게 '내가 너와 동침하겠다' 하고 말하였다\"를 더 둔다. 각주 후보."
+      },
+      {
+        "verses": "Gen.39.20",
+        "question_ko": "케티브 אסורי 대 케레 אֲסִירֵי. 뜻은 모두 \"왕의 갇힌 이들\"이다. 열어 본 칠십인역에는 끝 절 \"그가 거기 감옥에 있었다\"가 따로 없고 \"거기 감옥에 갇혀 있는 곳\"으로 이어진다."
+      },
+      {
+        "verses": "Gen.39.23",
+        "question_ko": "MT의 \"그의 손에 있는\"(בְּיָדוֹ) 자리를 열어 본 칠십인역은 \"모든 것이 요셉의 손을 거쳤기 때문이다\"라는 절로 달리 표현한다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:02:28.999067+00:00",
+        "excerpt": "Gen.39.4 וַיְשָׁ֣רֶת אֹת֑וֹ ; Gen.39.14 לְצַ֣חֶק בָּ֑נוּ ; Gen.39.20 ketiv אסורי / qere אֲסִירֵ֥י",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 39 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN39.htm",
+        "accessed_utc": "2026-12-22T20:02:08Z",
+        "excerpt": "1 Πετεφρὴς ὁ εὐνοῦχος Φαραὼ, ὁ ἀρχιμάγειρος ; 4 ἐναντίον τοῦ κυρίου αὐτοῦ, καὶ εὐηρέστησεν αὐτῷ ; 8 οὐ γινώσκει διʼ ἐμὲ οὐδὲν ἐν τῷ οἴκῳ αὐτοῦ ; 9 καὶ οὐχ ὑπερέχει ἐν τῇ οἰκίᾳ ταύτῆ οὐθὲν ἐμοῦ ; 17 ἐμπαῖξαί μοι· καὶ εἶπέ μοι, κοιμηθήσομαι μετὰ σοῦ ; 20 εἰς τὸ ὀχύρωμα, εἰς τὸν τόπον ἐν ᾧ οἱ δεσμῶται τοῦ βασιλέως κατέχονται ἐκεῖ ἐν τῷ ὀχυρώματι ; 23 πάντα γὰρ ἦν διὰ χειρὸς Ἰωσὴφ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "칠십인역의 차이는 대체로 앞뒤 절에 맞춘 풀이로 보이나 이 자료만으로 정할 수는 없다. 본문은 MT를 따르고 17절의 덧붙은 말만 각주 후보로 둔다. 20절은 케레를 따르되 케티브를 밝힌다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "39:15·16·18·19·23 en이 NRSV/NIV/ESV와 비슷(기억에 따른 지적)",
+        "39:17 en \"the same story\" 해석 첨가",
+        "39:10 ko 부정사를 따로 떼어 옮김",
+        "39:19 ko אֵלָיו 누락",
+        "39:2 ko/en 이음 차이",
+        "39:23 en \"his charge\" 모호",
+        "39:12 ko 접미사 누락",
+        "39:9 발췌 부족",
+        "39:23 칠십인역 설명 과함",
+        "39:19 OSHB 주 요약 부정확"
+      ],
+      "fixed": [
+        "en 새로 씀",
+        "\"in these words\"",
+        "고침",
+        "\"자기에게\"",
+        "단순한 이음으로",
+        "\"Joseph's charge\"",
+        "\"그를 붙들고\"",
+        "발췌 늘림",
+        "\"달리 표현한다\"",
+        "조건을 넣음; 낱말은 주가 밝히지 않아 단정하지 않음"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "39:13 ko \"자기 손\" 모호",
+        "39:23 en",
+        "39:19 ko 화자 모호",
+        "39:3 이유 설명",
+        "39:10 ko",
+        "39:17 en",
+        "39:7·12 ko 명령형 약화",
+        "39:14 ko \"주인이\" 보충",
+        "39:2",
+        "39:23 ko \"무엇이든\" 누락",
+        "39:1·7 en 첨가",
+        "39:22 en \"his doing\""
+      ],
+      "fixed": [
+        "\"그 여자의 손에\"",
+        "A와 같이",
+        "\"요셉의 주인은 … 자기에게\"",
+        "고침",
+        "A와 같이",
+        "A와 같이",
+        "\"누워라\"",
+        "\"그가\"",
+        "A와 같이",
+        "\"무엇을 하든\"",
+        "\"Now\", \"After these things\"",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.39.1",
+      "hebrew_sha256": "d608b4ddc2644d1d2cc3d8061027093cd5eb10b4f9e70b068a4fdda444254b4d",
+      "translations": {
+        "ko": "요셉은 이집트로 끌려 내려갔다. 바로의 신하인 경호대장, 이집트 사람 보디발이 그를 그리로 끌고 내려간 이스마엘 사람들의 손에서 그를 샀다.",
+        "en": "Now Joseph had been taken down to Egypt. Potiphar, an official of Pharaoh and captain of the guard, an Egyptian, bought him from the hands of the Ishmaelites who had brought him down there."
+      },
+      "reason_ko": "37:36의 이야기를 다시 잇는다. סְרִיס와 שַׂר הַטַּבָּחִים은 37:36과 같은 말로 옮겼다.",
+      "strongest_objection_ko": "סָרִיס는 \"내시\"로, שַׂר הַטַּבָּחִים은 \"요리장\"으로도 읽을 수 있다(열어 본 칠십인역이 그렇다).",
+      "current_opinion_ko": "37:36과 맞춘다. 여기서는 이스마엘 사람에게서 샀다고 하므로 37:36과 조화시키지 않는다.",
+      "reconsider_if_ko": "37:36의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.2",
+      "hebrew_sha256": "3857f6c709b5e8671a5dbcad0a02f01bf2bb00f94d189ccd66527745bb460949",
+      "translations": {
+        "ko": "여호와께서 요셉과 함께 계셨고, 그는 일이 잘되는 사람이 되어 자기 주인인 이집트 사람의 집에 있었다.",
+        "en": "YHWH was with Joseph, and he became a man whose undertakings succeeded; and he stayed in the house of his Egyptian master."
+      },
+      "reason_ko": "וַיְהִי가 세 번 나온다. מַצְלִיחַ는 일을 이루는, 잘되는 사람이다.",
+      "strongest_objection_ko": "까닭의 이음으로 읽을 수도 있다.",
+      "current_opinion_ko": "히브리어처럼 단순한 이음으로 둔다.",
+      "reconsider_if_ko": "까닭을 드러내기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.3",
+      "hebrew_sha256": "a265a80c059ebbedc67309861ba7867894f43e682ea8596df4cd7b81f46b6412",
+      "translations": {
+        "ko": "그의 주인은 여호와께서 그와 함께 계시며, 그가 하는 모든 일을 여호와께서 그의 손에서 잘되게 하시는 것을 보았다.",
+        "en": "His master saw that YHWH was with him, and that whatever he did, YHWH made it prosper in his hand."
+      },
+      "reason_ko": "2절에서는 요셉을 꾸미던 מַצְלִיחַ가 여기서는 여호와를 주어로 쓰인다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.4",
+      "hebrew_sha256": "89abb94108e9e98782e0d0b7af7fa1d8b93c7663968db88b9ba661f2863fdb96",
+      "translations": {
+        "ko": "요셉이 그의 눈에 들어 그를 섬기게 되었고, 주인은 요셉에게 자기 집을 맡기고 자기가 가진 모든 것을 그의 손에 넘겨주었다.",
+        "en": "So Joseph found favor in his eyes and served him personally; and he put Joseph in charge of his house and handed over to him everything he owned."
+      },
+      "reason_ko": "מָצָא חֵן בְּעֵינֵי는 눈에 들다이다. שֵׁרֵת는 가까이에서 시중드는 일이다.",
+      "strongest_objection_ko": "영어 personally는 שֵׁרֵת의 어감을 풀어 쓴 말이다.",
+      "current_opinion_ko": "뜻을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.5",
+      "hebrew_sha256": "c3ff42bc88ef3f3cd394a17c44508254184a694d506a7e2fda5e84a73c238b78",
+      "translations": {
+        "ko": "주인이 요셉에게 자기 집과 자기가 가진 모든 것을 맡긴 때부터, 여호와께서 요셉 때문에 그 이집트 사람의 집에 복을 내리셨다. 여호와의 복이 집에 있는 것이든 들에 있는 것이든 그가 가진 모든 것에 미쳤다.",
+        "en": "And from the time he put him in charge of his house and of all he owned, YHWH blessed the Egyptian's house because of Joseph. The blessing of YHWH rested on all that was his, in house and field alike."
+      },
+      "reason_ko": "בִּגְלַל은 까닭이다. בַּבַּיִת וּבַשָּׂדֶה는 모든 소유를 아우른다.",
+      "strongest_objection_ko": "rested/미쳤다는 \"있었다\"를 풀어 쓴 말이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.6",
+      "hebrew_sha256": "847c0cfabc61b1045dd91f53dd09c36a00701125f3f36b4d0e2afed527b208b6",
+      "translations": {
+        "ko": "주인은 자기가 가진 모든 것을 요셉의 손에 맡겨 두고, 그가 있으므로 자기가 먹는 음식 말고는 아무것도 알려고 하지 않았다. 요셉은 몸매가 아름답고 얼굴도 아름다웠다.",
+        "en": "He left everything he had in Joseph's hands and, with him there, gave thought to nothing except the food he himself ate. Now Joseph was handsome in build and handsome in looks."
+      },
+      "reason_ko": "לֹא־יָדַע אִתּוֹ는 요셉이 있어 신경 쓰지 않았다는 말이다. יְפֵה־תֹאַר וִיפֵה מַרְאֶה는 두 번 \"아름답다\"이다.",
+      "strongest_objection_ko": "אִתּוֹ는 \"그와 함께\"로, 접미사가 요셉인지 주인 자신인지 갈릴 수 있다.",
+      "current_opinion_ko": "8절 אִתִּי(\"나와 함께\")에 맞추어 요셉으로 읽는다.",
+      "reconsider_if_ko": "8절을 달리 읽을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.7",
+      "hebrew_sha256": "7c31dde7f9fbd3d2489abd1ceae42dff9fe986918814aae170a65be3a2403638",
+      "translations": {
+        "ko": "이런 일들이 있은 뒤에, 주인의 아내가 요셉에게 눈길을 주며 말하였다. \"나와 함께 누워라.\"",
+        "en": "After these things, his master's wife turned her eyes on Joseph. \"Lie with me,\" she said."
+      },
+      "reason_ko": "נָשָׂא עֵינַיִם אֶל은 눈길을 두는 것이다. שָׁכַב עִם은 함께 눕다이다.",
+      "strongest_objection_ko": "히브리어는 명령형이다.",
+      "current_opinion_ko": "두 언어 모두 명령으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.8",
+      "hebrew_sha256": "d797dfaecb4363f7757ff91074b51c5ba40830c585f4cf560cce9efd6fe42df4",
+      "translations": {
+        "ko": "그러나 요셉은 거절하며 주인의 아내에게 말하였다. \"보십시오, 제 주인은 제가 있으므로 집 안의 일을 알려고 하지 않으시고, 가지신 모든 것을 제 손에 맡기셨습니다.",
+        "en": "But he refused. \"Look,\" he said to his master's wife, \"with me here my master gives no thought to anything in the house, and all that he owns he has put in my hands."
+      },
+      "reason_ko": "6절의 말을 요셉이 되풀이한다. 말은 9절로 이어진다.",
+      "strongest_objection_ko": "\"무엇이 집 안에 있는지\"를 \"집 안의 일\"로 풀었다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.9",
+      "hebrew_sha256": "e9d12bb6949d449a7f99d62a8d94599e280ddcdd8ed1efc48f814e408c045abe",
+      "translations": {
+        "ko": "이 집에서 주인은 저보다 크지 않으시며, 당신 말고는 아무것도 제게 금하지 않으셨습니다. 당신은 그의 아내이시기 때문입니다. 그런데 제가 어떻게 이 큰 악을 저질러 하나님께 죄를 지을 수 있겠습니까?\"",
+        "en": "He is no greater in this house than I am, and he has held back nothing from me but you, because you are his wife. How then could I do this great evil, and sin against God?\""
+      },
+      "reason_ko": "אֵינֶנּוּ גָדוֹל … מִמֶּנִּי는 글자대로 \"그가 나보다 크지 않다\"이다. 여기서는 אֱלֹהִים이 쓰였다.",
+      "strongest_objection_ko": "אֵינֶנּוּ를 막연하게 보아 \"나보다 큰 이가 없다\"로 읽을 수도 있다.",
+      "current_opinion_ko": "글자대로 주인을 주어로 둔다.",
+      "reconsider_if_ko": "막연한 주어로 읽을 근거가 더 나올 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"이 집에는 저보다 큰 이가 없습니다.\"",
+          "en": "Or \"There is no one greater in this house than I.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.39.10",
+      "hebrew_sha256": "8678f7585a935d76a2c86057c2827195b03bbca4056a9dfe0835900b56152dc0",
+      "translations": {
+        "ko": "그 여자가 날마다 요셉에게 말하였으나, 요셉은 그 곁에 눕거나 그와 함께 있자는 말을 듣지 않았다.",
+        "en": "Day after day she spoke to Joseph, but he would not listen to her, to lie beside her or to be with her."
+      },
+      "reason_ko": "יוֹם יוֹם은 날마다이다. 두 부정사가 \"듣지 않았다\"에 걸린다.",
+      "strongest_objection_ko": "לִהְיוֹת עִמָּהּ는 함께 있음, 또는 동침을 에둘러 이른 말일 수 있다.",
+      "current_opinion_ko": "글자대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.11",
+      "hebrew_sha256": "ef5396af4c7283592573595beadd976efe5d4809f2a9e8ea61ad10a847c87de9",
+      "translations": {
+        "ko": "그러던 어느 날 요셉이 일을 하러 집 안으로 들어갔는데, 집안사람은 아무도 거기 집 안에 없었다.",
+        "en": "Then came a day when he went into the house to do his work, and none of the household was there inside."
+      },
+      "reason_ko": "כְּהַיּוֹם הַזֶּה는 \"이런 날에\"로, 어느 날의 일을 시작한다.",
+      "strongest_objection_ko": "כְּהַיּוֹם הַזֶּה의 정확한 뜻은 확실하지 않다.",
+      "current_opinion_ko": "\"어느 날\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.12",
+      "hebrew_sha256": "5c016347530722ba878ea4fbd0510c9271863b65043560dc6ab01754c94645bd",
+      "translations": {
+        "ko": "그 여자가 요셉의 옷을 잡아 그를 붙들고 말하였다. \"나와 함께 누워라.\" 그러나 요셉은 옷을 그 여자의 손에 버려두고 도망하여 밖으로 나갔다.",
+        "en": "She caught hold of him by his garment and said, \"Lie with me!\" But he left the garment in her hand, fled, and went outside."
+      },
+      "reason_ko": "וַיַּעֲזֹב, וַיָּנָס, וַיֵּצֵא 세 동작을 차례로 옮겼다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "7절과 같은 말을 쓴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.13",
+      "hebrew_sha256": "1e936d73861a792ec8d0cd308df5a171f967712a601a1b10b3d82ec05b0d22f2",
+      "translations": {
+        "ko": "그 여자는 요셉이 옷을 그 여자의 손에 버려두고 밖으로 도망한 것을 보고,",
+        "en": "When she saw that he had left his garment in her hand and had fled outside,"
+      },
+      "reason_ko": "וַיְהִי כִּרְאוֹתָהּ는 때를 나타내는 절로, 주절은 14절에 있다.",
+      "strongest_objection_ko": "절이 문장 가운데서 끝난다.",
+      "current_opinion_ko": "히브리어의 이어짐을 지킨다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.14",
+      "hebrew_sha256": "5d86e1b287ba08ad0e26bba362bc5e27f64b0373e6713a51fa1b459614265a6f",
+      "translations": {
+        "ko": "자기 집안사람들을 불러 말하였다. \"보아라, 그가 우리를 희롱하라고 히브리 사람을 우리에게 데려왔구나! 그가 나와 함께 누우려고 나에게 들어왔기에 내가 큰 소리로 외쳤다.",
+        "en": "she called to the people of her house and told them, \"See, he has brought us a Hebrew man to make sport of us! He came in to me to lie with me, and I cried out in a loud voice."
+      },
+      "reason_ko": "הֵבִיא의 주어는 밝혀지지 않으나 17절로 보아 남편이다. לְצַחֶק בְּ는 희롱하다, 웃음거리로 삼다이다.",
+      "strongest_objection_ko": "\"그가\"가 누구인지 14절만으로는 분명하지 않다.",
+      "current_opinion_ko": "두 언어 모두 대명사로 두고 17절에 맡긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.15",
+      "hebrew_sha256": "8586dcc61b45a14853820ed38b37ae6f06bed4a6b14583cdc266f775c12cdfca",
+      "translations": {
+        "ko": "내가 목소리를 높여 외치는 것을 듣고, 그가 자기 옷을 내 곁에 버려두고 도망하여 밖으로 나갔다.\"",
+        "en": "On hearing me lift my voice and call out, he abandoned his garment at my side, ran, and got outside.\""
+      },
+      "reason_ko": "여자는 \"내 손에\"가 아니라 \"내 곁에\"(אֶצְלִי)라고 말한다. 12·13절과 다르다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "이 차이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.16",
+      "hebrew_sha256": "5fb17fe52e5b40a07c981cc7f26546a628bb45fff84773239df4c3395fe59f6a",
+      "translations": {
+        "ko": "그 여자는 요셉의 주인이 집에 돌아올 때까지 그 옷을 자기 곁에 두었다가,",
+        "en": "She laid his garment beside her until his master came to his house,"
+      },
+      "reason_ko": "וַתַּנַּח는 놓아두는 것이다. אֲדֹנָיו의 접미사는 요셉이다.",
+      "strongest_objection_ko": "절이 17절로 이어지도록 끝맺었다.",
+      "current_opinion_ko": "이어짐을 드러낸다.",
+      "reconsider_if_ko": "절마다 문장을 끝맺기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.17",
+      "hebrew_sha256": "9ad19d3336ba24cc171fb8c930ece8311c8088966faddbe9101cffcedfd7bfad",
+      "translations": {
+        "ko": "그에게 이와 같이 말하였다. \"당신이 우리에게 데려온 그 히브리 종이 나를 희롱하려고 나에게 들어왔습니다.",
+        "en": "and then she spoke to him in these words: \"The Hebrew slave you brought to us came in to me to make sport of me."
+      },
+      "reason_ko": "כַּדְּבָרִים הָאֵלֶּה는 \"이런 말로\"이다. 14절의 \"히브리 사람\"이 여기서는 \"히브리 종\"이다.",
+      "strongest_objection_ko": "לְצַחֶק בִּי가 \"들어왔다\"가 아니라 \"데려온\"에 걸릴 수도 있다(\"나를 희롱하라고 당신이 데려온\").",
+      "current_opinion_ko": "\"들어왔다\"에 거는 읽기를 본문에 둔다.",
+      "reconsider_if_ko": "14절처럼 \"데려온\"에 걸기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 끝에 \"그리고 나에게 '내가 너와 동침하겠다' 하고 말하였습니다\"를 덧붙인다.",
+          "en": "The Septuagint adds \"and he said to me, 'I will lie with you.'\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.39.18",
+      "hebrew_sha256": "e48ce4aa297e3ce499d3ba5dc8af38c52ea08014f8ae620dd9e08c8e5f3693ed",
+      "translations": {
+        "ko": "그런데 내가 목소리를 높여 외치자, 그가 자기 옷을 내 곁에 버려두고 밖으로 도망하였습니다.\"",
+        "en": "But when I lifted my voice and called out, he abandoned his garment at my side and ran outside.\""
+      },
+      "reason_ko": "15절과 거의 같으나 \"듣고\"와 \"나갔다\"가 없다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "차이를 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.19",
+      "hebrew_sha256": "851e0fceefc32ef633832a7505bf0dd7e1ad8d231f6f5ee2965740f9010a8671",
+      "translations": {
+        "ko": "요셉의 주인은 자기 아내가 자기에게 \"당신의 종이 나에게 이와 같이 하였습니다\" 하고 한 말을 듣고 화가 치밀었다.",
+        "en": "When his master heard the words his wife spoke to him, \"Things like these your slave did to me,\" his anger blazed up."
+      },
+      "reason_ko": "וַיִּחַר אַפּוֹ는 화가 타오르는 것이다. 누구에게 화를 냈는지는 말하지 않는다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "화의 대상을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.39.19: OSHB 주 n=\"1\"(\"형태의 타당성에 의문이 있을 수 있는 곳에서 BHS가 레닌그라드 사본을 충실히 따랐고, 우리도 같은 형태를 유지한다\"는 뜻)이 붙어 있다. 어느 낱말에 관한 주인지는 주 자체가 밝히지 않는다. 케티브/케레가 아니며 번역은 달라지지 않는다."
+      ]
+    },
+    {
+      "id": "Gen.39.20",
+      "hebrew_sha256": "327dd9610d86d6d741c63f8b959f078c707c48cc1a4083bd645f36bfc5d2feb8",
+      "translations": {
+        "ko": "요셉의 주인이 그를 잡아 감옥에, 곧 왕의 죄수들이 갇혀 있는 곳에 넣었다. 그래서 요셉은 거기 감옥에 있게 되었다.",
+        "en": "Joseph's master took him and put him in the prison, the place where the king's prisoners were confined; and there he stayed, in the prison."
+      },
+      "reason_ko": "בֵּית הַסֹּהַר는 이 장과 40장에 나오는 감옥 이름이다. 케레 אֲסִירֵי를 따랐다.",
+      "strongest_objection_ko": "סֹהַר의 말뿌리 뜻은 확실하지 않다.",
+      "current_opinion_ko": "\"감옥\"으로 옮긴다.",
+      "reconsider_if_ko": "케티브를 본문에 두기로 할 때.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "케티브/케레 Gen.39.20: 케티브 אסורי(형태 정보: 수동 분사 복수 연계형), 케레 אֲסִירֵי(명사 \"갇힌 이들\" 복수 연계형). 번역은 케레를 따른다. 케티브도 \"왕의 묶인 이들\"로 뜻이 거의 같다."
+      ]
+    },
+    {
+      "id": "Gen.39.21",
+      "hebrew_sha256": "cfffc475bf1d4a08db9a5607df14bfc2f9e4c51a98f24ec3c01ccc06513fd77a",
+      "translations": {
+        "ko": "그러나 여호와께서 요셉과 함께 계시며 그에게 자애를 베푸시고, 감옥 책임자의 눈에 들게 하셨다.",
+        "en": "But YHWH was with Joseph and extended loyal kindness to him, and gave him favor in the eyes of the prison warden."
+      },
+      "reason_ko": "וַיֵּט אֵלָיו חָסֶד는 자애를 그에게 기울이는 것이다. 2절의 말이 되풀이된다.",
+      "strongest_objection_ko": "חֶסֶד는 한 낱말로 옮기기 어렵다.",
+      "current_opinion_ko": "\"자애/loyal kindness\"로 둔다.",
+      "reconsider_if_ko": "채택본이 חֶסֶד를 통일했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.22",
+      "hebrew_sha256": "45781bcbffdf26400e309750fb7e7c7e3c8e8139259fd06c7f3ff1daf2564779",
+      "translations": {
+        "ko": "감옥 책임자는 감옥에 있는 모든 죄수를 요셉의 손에 맡겼고, 거기서 하는 모든 일은 요셉이 맡아 하였다.",
+        "en": "The warden put all the prisoners in the prison into Joseph's hands, and whatever was done there, he was the one who did it."
+      },
+      "reason_ko": "הוּא הָיָה עֹשֶׂה는 그가 하는 이였다는 말로, 요셉이 일을 맡았음을 뜻한다.",
+      "strongest_objection_ko": "요셉이 직접 했는지, 맡아 하게 했는지 본문은 가르지 않는다.",
+      "current_opinion_ko": "두 뜻을 아우르는 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.39.23",
+      "hebrew_sha256": "a2e03ef3a8159b70ac732c76ba65c46dcd81c484f9ea0d70ecb15ec66307a0c2",
+      "translations": {
+        "ko": "감옥 책임자는 요셉의 손에 맡긴 것은 무엇이든 살피지 않았다. 여호와께서 그와 함께 계시며, 그가 무엇을 하든 여호와께서 잘되게 하셨기 때문이다.",
+        "en": "The warden did not look into anything at all in Joseph's charge, since YHWH was with him, and YHWH gave success to whatever he did."
+      },
+      "reason_ko": "בְּיָדוֹ는 요셉의 손이다. 2·3절의 말로 이야기를 맺는다.",
+      "strongest_objection_ko": "뒷절은 까닭에 드는지 새 문장인지 갈린다. 두 언어 모두 까닭으로 묶었다.",
+      "current_opinion_ko": "뜻은 거의 같다.",
+      "reconsider_if_ko": "이음을 통일하기로 할 때.",
+      "footnote_candidates": []
+    }
+  ]
+}
