@@ -1,0 +1,408 @@
+{
+  "unit_id": "gen.37.19-36",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:00:56Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.37.19-36.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.37.22",
+        "question_ko": "MT \"광야에 있는 이 구덩이\" 대 열어 본 칠십인역 \"광야에 있는 이 구덩이들 가운데 하나\"."
+      },
+      {
+        "verses": "Gen.37.23",
+        "question_ko": "MT \"그의 옷, 곧 그가 입은 긴 소매 옷\"(두 번 말함) 대 열어 본 칠십인역 \"그가 입은 여러 색의 옷\"(한 번)."
+      },
+      {
+        "verses": "Gen.37.28",
+        "question_ko": "MT \"은 스무 개\" 대 열어 본 칠십인역 \"금 스무 개\"(εἴκοσι χρυσῶν). 각주 후보. 또 \"끌어내어 올렸다\"의 주어가 미디안 상인인지 형들인지 본문이 밝히지 않는다. 각주 후보."
+      },
+      {
+        "verses": "Gen.37.33",
+        "question_ko": "MT \"내 아들의 옷\" 대 열어 본 칠십인역 \"내 아들의 옷이다\"(ἐστί). 뜻은 같다."
+      },
+      {
+        "verses": "Gen.37.35",
+        "question_ko": "열어 본 칠십인역에는 \"모였다\"와 \"왔다\"가 있다. MT는 \"일어났다\"만 있다."
+      },
+      {
+        "verses": "Gen.37.36",
+        "question_ko": "MT 글자는 \"메단 사람들\"(הַמְּדָנִים)이고 열어 본 칠십인역은 \"미디안 사람들\"이다. 28절의 미디안과 같은 이들로 보인다. 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T19:58:18.878450+00:00",
+        "excerpt": "Gen.37.28 וַיַּֽעַבְרוּ֩ אֲנָשִׁ֨ים מִדְיָנִ֜ים … לַיִּשְׁמְעֵאלִ֖ים בְּעֶשְׂרִ֣ים כָּ֑סֶף ; Gen.37.36 וְהַ֨מְּדָנִ֔ים",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 37 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN37.htm",
+        "accessed_utc": "2026-12-22T19:56:57Z",
+        "excerpt": "22 εἰς ἕνα τῶν λάκκων τούτων τῶν ἐν τῇ ἐρήμῳ ; 23 ἐξέδυσαν Ἰωσὴφ τὸν χιτῶνα τὸν ποικίλον τὸν περὶ αὐτόν ; 28 οἱ ἄνθρωποι οἱ Μαδιηναῖοι ἔμποροι … εἴκοσι χρυσῶν ; 33 χιτὼν τοῦ υἱοῦ μου ἐστί· ; 35 Συνήχθησαν … καὶ ἦλθον παρακαλέσαι αὐτόν ; 36 Οἱ δὲ Μαδιηναῖοι ἀπέδοντο τὸν Ἰωσὴφ εἰς Αἴγυπτον τῷ Πετεφρῇ τῷ σπάδοντι Φαραὼ ἀρχιμαγείρῳ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "28절의 은 스무 개는 MT를 따르고 칠십인역의 금을 각주 후보로 둔다. 36절은 28절과 이어지는 같은 무리로 보아 MT의 글자(메단)에서 벗어나 본문은 \"미디안 사람들\"로, 글자 그대로의 \"메단\"은 각주 후보로 둔다. 이스마엘 사람과 미디안 사람이 함께 나오는 점은 조화시키지 않고 그대로 옮긴다. 이 단위에는 complex_markup이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "37:20·22·24 en이 ESV와 비슷(기억에 따른 지적)",
+        "37:28 ko 끝 절 주어 첨가",
+        "37:36 메단/미디안 단정",
+        "37:36 \"이집트에서\"와 이유 불일치",
+        "37:25 ko/en 물품 이름 불일치",
+        "37:27 ko \"들었다\" 모호",
+        "칠십인역 22·36절 발췌 부족",
+        "37:34 ko \"슬피 울었다\""
+      ],
+      "fixed": [
+        "en 새로 씀, \"here\" 삭제",
+        "\"그들은/they\"로 열어 둠",
+        "\"같은 무리로 보아\", MT에서 벗어남을 밝힘; 본문은 미디안 유지",
+        "이유에 밝힘",
+        "발삼/수지로 맞춤",
+        "\"말을 따랐다\"",
+        "발췌 추가",
+        "\"애도하였다\""
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "37:26 en NIV와 비슷",
+        "37:22·20·24 en ESV와 비슷",
+        "37:27 ko \"들었다\", en כִּי 누락",
+        "37:35 en 수식 모호",
+        "37:34 ko",
+        "37:21 ko 약함",
+        "37:25 물품 불일치, \"그것을\"",
+        "37:28 주어 보충",
+        "37:36 이유와 발췌",
+        "37:29-30 en 절이 끊김",
+        "37:24 \"붙잡아\"",
+        "37:32 ko 어색"
+      ],
+      "fixed": [
+        "새로 씀",
+        "A와 같이",
+        "\"for\" 넣음, 평서문으로",
+        "\"Mourning, I will go down\"",
+        "A와 같이",
+        "\"쳐 죽이지는 말자\"",
+        "A와 같이, \"그것들을\"",
+        "A와 같이",
+        "A와 같이",
+        "절마다 문장 완성",
+        "\"데려다가\"",
+        "\"아버지 아들의 옷\""
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.37.19",
+      "hebrew_sha256": "4579da375f3ec9c3e259e09410a582424b729f8e09441afeec1e4046d1070ba5",
+      "translations": {
+        "ko": "그들이 서로 말하였다. \"보아라, 저 꿈쟁이가 온다.",
+        "en": "They said to one another, \"Look, here comes that master of dreams."
+      },
+      "reason_ko": "בַּעַל הַחֲלֹמוֹת는 글자대로 \"꿈들의 주인\"이고 הַלָּזֶה는 \"저\"이다. 말은 20절로 이어진다.",
+      "strongest_objection_ko": "\"꿈쟁이\"는 낮추는 말투로, 히브리어 자체보다 문맥에서 온 어감이다.",
+      "current_opinion_ko": "한국어는 빈정거림을, 영어는 글자 뜻을 살린다.",
+      "reconsider_if_ko": "ko와 en의 어감을 똑같이 맞추기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어로는 \"꿈들의 주인\"이다.",
+          "en": "Hebrew baal hahalomot, literally \"owner of the dreams.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.37.20",
+      "hebrew_sha256": "97d965756b8aff14f255dd70a04bbe14eb374b355a7e260ec9f123cd00183323",
+      "translations": {
+        "ko": "자, 이제 가서 그를 죽여 구덩이들 가운데 하나에 던져 넣고, 사나운 짐승이 그를 잡아먹었다고 말하자. 그리고 그의 꿈들이 어떻게 되는지 보자.\"",
+        "en": "So come, let us kill him and fling him into one of the pits, and say that a vicious animal devoured him. Then we shall see what his dreams come to.\""
+      },
+      "reason_ko": "לְכוּ는 권하는 말이다. חַיָּה רָעָה는 해로운 짐승이고 33절에서 되풀이된다.",
+      "strongest_objection_ko": "בֹּר는 물 저장 구덩이(웅덩이)일 수도 있다.",
+      "current_opinion_ko": "24절에 물이 없다는 설명이 나오므로 \"구덩이\"로 충분하다.",
+      "reconsider_if_ko": "채택본이 בֹּר를 다르게 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.21",
+      "hebrew_sha256": "993dd1e77a3ae3a667b0145ed1a421161a576a4aee1c4aaab6e1ed6657be5588",
+      "translations": {
+        "ko": "르우벤이 듣고 그를 그들의 손에서 구하려고 말하였다. \"그를 쳐 죽이지는 말자.\"",
+        "en": "Reuben heard, and he sought to rescue him from their hands. \"Let us not strike him dead,\" he said."
+      },
+      "reason_ko": "וַיַּצִּלֵהוּ는 \"구해 냈다\"는 꼴이지만, 22절의 \"구하려고\"와 견주어 구하려 한 시도로 읽었다. נַכֶּנּוּ נָפֶשׁ는 목숨을 치는 것이다.",
+      "strongest_objection_ko": "글자대로는 \"그를 그들의 손에서 구해 냈다\"이다.",
+      "current_opinion_ko": "시도의 뜻을 본문에, 글자 뜻을 각주에 둔다.",
+      "reconsider_if_ko": "채택본이 결과의 뜻을 본문에 두기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "글자대로는 \"그들의 손에서 그를 구해 냈다.\"",
+          "en": "Literally \"and he rescued him from their hand.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.37.22",
+      "hebrew_sha256": "f0380a5a5701b2ad52d575fb004d417bd4c63c6363a955e3233dd8904fc7e7ab",
+      "translations": {
+        "ko": "르우벤이 또 그들에게 말하였다. \"피를 흘리지 마라. 그를 광야에 있는 이 구덩이에 던져 넣고, 그에게 손을 대지는 마라.\" 이는 그를 그들의 손에서 구하여 아버지에게 돌려보내려는 것이었다.",
+        "en": "And Reuben told them, \"Do not spill blood. Throw him into this pit in the wilderness, but do not raise a hand against him.\" This was so that he might rescue him from their hands and bring him back to his father."
+      },
+      "reason_ko": "לְמַעַן 이하는 르우벤의 말이 아니라 화자의 설명이다. הֲשִׁיבוֹ는 돌려보내는 것이다.",
+      "strongest_objection_ko": "\"또\"는 히브리어에 없고 21절과 잇기 위한 말이다.",
+      "current_opinion_ko": "설명 절을 말 밖에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.23",
+      "hebrew_sha256": "a8ded11d82dd2232954a78bca0290edfd27b74f9543e73ff61699c0709615cbd",
+      "translations": {
+        "ko": "요셉이 형들에게 이르자, 그들은 요셉에게서 그의 옷, 곧 그가 입고 있던 긴 소매 옷을 벗겼다.",
+        "en": "When Joseph reached his brothers, they stripped him of his tunic, the long-sleeved tunic he had on."
+      },
+      "reason_ko": "כֻּתָּנְתּוֹ와 כְּתֹנֶת הַפַּסִּים이 나란히 놓여 같은 옷을 다시 설명한다.",
+      "strongest_objection_ko": "פַּסִּים의 뜻은 불확실하다(3절 각주 후보).",
+      "current_opinion_ko": "3절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "3절의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.24",
+      "hebrew_sha256": "2db7573b0dc8e60c77c74127dc45809f196526ef76c672ec6ef3836651b6af18",
+      "translations": {
+        "ko": "그들은 그를 데려다가 구덩이에 던져 넣었다. 그 구덩이는 비어 있었고, 그 안에 물이 없었다.",
+        "en": "They took him and threw him into the pit. Now the pit was empty, with no water inside."
+      },
+      "reason_ko": "짧은 절들을 그대로 옮겼다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.25",
+      "hebrew_sha256": "91a2fa506c7bfcb1559ef5f61f7ca1ff9e1d1855d5ccdce0cc44239b21596b79",
+      "translations": {
+        "ko": "그러고 나서 그들은 앉아 음식을 먹었다. 그들이 눈을 들어 보니, 이스마엘 사람들의 대상이 길르앗에서 오고 있었다. 그들의 낙타들은 향료 고무와 발삼과 수지를 싣고, 그것들을 이집트로 가지고 내려가는 길이었다.",
+        "en": "Then they sat down to eat a meal. Raising their eyes, they saw a caravan of Ishmaelites approaching from Gilead, their camels loaded with aromatic gum, balm and resin, on the way to carry them down to Egypt."
+      },
+      "reason_ko": "אֹרְחַת는 대상이다. נְכֹאת, צֳרִי, לֹט는 모두 향료나 수지의 이름이다.",
+      "strongest_objection_ko": "세 물품이 정확히 무엇인지는 확실하지 않다. 특히 לֹט는 넓은 뜻의 \"수지\"로만 옮겼다.",
+      "current_opinion_ko": "뜻이 통하는 관례적 이름을 쓰고 불확실함을 적는다.",
+      "reconsider_if_ko": "식물 이름에 대한 채택본의 결정이 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "세 물품의 정확한 정체는 확실하지 않다.",
+          "en": "The exact identity of these three goods is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Gen.37.26",
+      "hebrew_sha256": "a0d0d50128a1273293805f1266b873666e78de00c03b89af1dafa7394bea0d43",
+      "translations": {
+        "ko": "유다가 형제들에게 말하였다. \"우리가 동생을 죽이고 그의 피를 덮은들 무슨 이득이 있겠느냐?",
+        "en": "Judah said to his brothers, \"What profit is there in killing our brother and covering his blood?"
+      },
+      "reason_ko": "בֶּצַע는 이득이다. 말은 27절로 이어진다.",
+      "strongest_objection_ko": "אָחִינוּ는 \"우리 형제\"이고 \"동생\"은 문맥에서 온 말이다.",
+      "current_opinion_ko": "한국어에서만 \"동생\"으로 쓴다.",
+      "reconsider_if_ko": "채택본이 \"형제\"로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.27",
+      "hebrew_sha256": "0688e04ccbd9d448455f8832d5777fc4b6afbbf2393639f575ce8a2f969f8d2a",
+      "translations": {
+        "ko": "자, 그를 이스마엘 사람들에게 팔고, 우리 손을 그에게 대지는 말자. 그는 우리의 동생이요 우리의 살붙이다.\" 그의 형제들이 그의 말을 따랐다.",
+        "en": "Come, let us sell him to the Ishmaelites, and let our own hand not be on him, for he is our brother, our own flesh.\" And his brothers listened to him."
+      },
+      "reason_ko": "אָחִינוּ בְשָׂרֵנוּ הוּא는 두 말을 나란히 둔 까닭의 절이다. שָׁמַע는 여기서 받아들임이다.",
+      "strongest_objection_ko": "한국어에서는 כִּי(\"때문이다\")를 따로 옮기지 않고 문장의 이어짐으로 나타냈다.",
+      "current_opinion_ko": "까닭의 뜻은 문맥으로 충분히 드러난다.",
+      "reconsider_if_ko": "כִּי를 언제나 옮기기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.28",
+      "hebrew_sha256": "e9494d82b74a7e5459479b652c1850eb20f7d3f86ab9d48e091951096c8088df",
+      "translations": {
+        "ko": "그때에 미디안 상인들이 지나갔다. 그들은 요셉을 구덩이에서 끌어 올려, 은 스무 개를 받고 이스마엘 사람들에게 팔았다. 그들은 요셉을 이집트로 데려갔다.",
+        "en": "Midianite traders came passing by, and they drew Joseph up out of the pit and sold him to the Ishmaelites for twenty pieces of silver; and they brought Joseph to Egypt."
+      },
+      "reason_ko": "וַיִּמְשְׁכוּ, וַיַּעֲלוּ, וַיִּמְכְּרוּ, וַיָּבִיאוּ가 이어지며 주어는 다시 나오지 않는다. בְּעֶשְׂרִים כָּסֶף에는 단위가 없다.",
+      "strongest_objection_ko": "27절의 계획으로 보면 끌어 올려 판 이는 형들일 수 있다. 문법상 가까운 주어는 미디안 상인들이다. 끝 절에서 이집트로 데려간 이들도 이름이 나오지 않는다(39장 1절은 이 단위 밖이라 여기서 판단하지 않는다).",
+      "current_opinion_ko": "\"그들\"로 두어 두 해석을 열어 두고 각주에 밝힌다.",
+      "reconsider_if_ko": "주어를 밝히는 증거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그들\"은 미디안 상인들일 수도 있고 요셉의 형들일 수도 있다.",
+          "en": "\"They\" may be the Midianite traders or Joseph's brothers."
+        },
+        {
+          "ko": "칠십인역은 \"금 스무 개\"로 읽는다.",
+          "en": "The Septuagint reads \"twenty pieces of gold.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.37.29",
+      "hebrew_sha256": "698757543bef2ea409ce7db1385c1e55e8389e8457c8f7fe2b7886a06351f8e6",
+      "translations": {
+        "ko": "르우벤이 구덩이로 돌아와 보니, 요셉이 구덩이에 없었다. 그는 자기 옷을 찢었다.",
+        "en": "Reuben came back to the pit, and Joseph was not in the pit! He tore his clothes."
+      },
+      "reason_ko": "וְהִנֵּה אֵין은 뜻밖의 발견이다. 옷을 찢는 것은 슬픔의 몸짓이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.30",
+      "hebrew_sha256": "15f89c49858ecec4f41c2a05146e6a96a66dce75ed5f09df44acf85fede53517",
+      "translations": {
+        "ko": "그는 형제들에게 돌아가서 말하였다. \"아이가 없다! 나는, 나는 어디로 가야 한단 말이냐?\"",
+        "en": "He went back to his brothers. \"The boy is gone!\" he said. \"And I, where am I to go?\""
+      },
+      "reason_ko": "אֵינֶנּוּ는 \"그가 없다\"이고 אֲנִי가 두 번 나와 막막함을 드러낸다.",
+      "strongest_objection_ko": "בָא는 분사로 \"가고 있다\"이나 문맥상 \"가야 하는가\"이다.",
+      "current_opinion_ko": "당황한 말투를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.31",
+      "hebrew_sha256": "3ed45ca93b4f68e2d357c78bc0381ee2855662fbf20361c3be600628e3c52c1d",
+      "translations": {
+        "ko": "그들은 요셉의 옷을 가져다가, 숫염소를 잡아 그 피에 옷을 적셨다.",
+        "en": "They took Joseph's tunic, slaughtered a he-goat, and dipped the tunic in the blood."
+      },
+      "reason_ko": "שְׂעִיר עִזִּים은 숫염소이다. טָבַל은 담가 적시는 것이다.",
+      "strongest_objection_ko": "\"그 피\"의 \"그\"는 관사를 풀어 쓴 것이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.32",
+      "hebrew_sha256": "f50a56ca0199c0f5a4df090437c76e93c3572c4161b15f80406f5f710fa7c306",
+      "translations": {
+        "ko": "그들은 그 긴 소매 옷을 보내어 아버지에게 가져가게 하고 말하였다. \"우리가 이것을 발견하였습니다. 아버지 아들의 옷인지 아닌지 살펴보십시오.\"",
+        "en": "They sent the long-sleeved tunic on its way and had it brought to their father, saying, \"We found this. Please examine it: is it your son's tunic or not?\""
+      },
+      "reason_ko": "וַיְשַׁלְּחוּ와 וַיָּבִיאוּ를 \"보내어 가져가게 했다\"로 읽었다. הַכֶּר־נָא는 알아보라는 청이다.",
+      "strongest_objection_ko": "글자대로는 \"보냈다, 그리고 (자기들이) 가져갔다\"일 수 있다.",
+      "current_opinion_ko": "보낸 뒤 가져갔다는 순서에 맞추어 시킴으로 읽는다.",
+      "reconsider_if_ko": "채택본이 형들이 직접 가져간 것으로 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그들이 보내고, 아버지에게 가져갔다.\"",
+          "en": "Or \"they sent the tunic, and they brought it to their father.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.37.33",
+      "hebrew_sha256": "2d44bfbe75f1a001146881a339cffebebc7236396d85020d631c5d86b8bac89e",
+      "translations": {
+        "ko": "그가 그것을 알아보고 말하였다. \"내 아들의 옷이다! 사나운 짐승이 그를 잡아먹었구나. 요셉이 갈기갈기 찢긴 것이 틀림없다!\"",
+        "en": "He recognized it and said, \"My son's tunic! A vicious animal has devoured him. Joseph has surely been torn to pieces!\""
+      },
+      "reason_ko": "חַיָּה רָעָה אֲכָלָתְהוּ는 20절에서 꾸민 말과 똑같다. טָרֹף טֹרַף는 부정사 절대형으로 강조한 수동이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "20절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "20절의 말이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.34",
+      "hebrew_sha256": "1358876fb9ba172aa9f9cebb9038064d3a447f482c3e41d3006bfb583149ed63",
+      "translations": {
+        "ko": "야곱은 자기 옷을 찢고 허리에 굵은 베를 두르고, 오랫동안 아들을 위하여 애도하였다.",
+        "en": "Jacob tore his garments, put sackcloth around his waist, and mourned for his son many days."
+      },
+      "reason_ko": "יָמִים רַבִּים은 \"많은 날\"이다. שַׂק은 애도할 때 두르는 거친 베이다.",
+      "strongest_objection_ko": "\"오랫동안\"은 \"많은 날\"을 풀어 쓴 말이다.",
+      "current_opinion_ko": "한국어로 자연스러운 표현을 쓴다.",
+      "reconsider_if_ko": "\"여러 날\"로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.35",
+      "hebrew_sha256": "e415b0011ac82b990ba4cb5548515538ca509dbb33ce9228d693710a62cecab1",
+      "translations": {
+        "ko": "그의 모든 아들과 모든 딸이 일어나 그를 위로하려 하였으나, 그는 위로받기를 거절하며 말하였다. \"아니다. 나는 슬퍼하며 내 아들에게로, 스올로 내려가겠다.\" 이렇게 그의 아버지가 그를 위하여 울었다.",
+        "en": "All his sons and all his daughters rose to comfort him, but he refused to be comforted. \"No,\" he said, \"Mourning, I will go down to my son, to Sheol.\" So his father wept for him."
+      },
+      "reason_ko": "כִּי를 거절 뒤의 \"아니다\"로 읽었다. שְׁאֹלָה는 죽은 이들이 있는 곳인 스올로 향함이다. 끝의 \"그의 아버지\"는 요셉의 아버지이다.",
+      "strongest_objection_ko": "כִּי는 단순히 말을 이끄는 표지일 수도 있다.",
+      "current_opinion_ko": "스올은 이름대로 두고 풀이는 각주 후보로 둔다.",
+      "reconsider_if_ko": "스올의 처리를 채택본이 달리 정했을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "스올은 죽은 이들이 있는 곳을 가리키는 히브리어 이름이다.",
+          "en": "Sheol is the Hebrew name for the place of the dead."
+        }
+      ]
+    },
+    {
+      "id": "Gen.37.36",
+      "hebrew_sha256": "970d93a58dae52bd9e647a83063553c070d5545348b6e3849bdd9efaa189a5da",
+      "translations": {
+        "ko": "한편 미디안 사람들은 이집트에서 그를 바로의 신하인 경호대장 보디발에게 팔았다.",
+        "en": "The Midianites, for their part, sold him in Egypt to Potiphar, an official of Pharaoh and captain of the guard."
+      },
+      "reason_ko": "הַמְּדָנִים은 글자로는 \"메단 사람들\"이나 28절의 미디안 상인들과 이어진다. סָרִיס는 신하 또는 내시이다. אֶל־מִצְרַיִם은 글자대로 \"이집트로\"이나, 판다는 말과 어울리게 \"이집트에서\"로 옮겼다.",
+      "strongest_objection_ko": "שַׂר הַטַּבָּחִים은 \"요리장\"으로도 읽을 수 있다(열어 본 칠십인역 ἀρχιμαγείρῳ).",
+      "current_opinion_ko": "본문은 \"미디안\", \"신하\", \"경호대장\"으로 두고 다른 읽기는 각주 후보로 둔다.",
+      "reconsider_if_ko": "메단을 별개의 무리로 볼 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 본문은 \"메단 사람들\"이다. 칠십인역은 \"미디안 사람들\"로 읽는다.",
+          "en": "The Hebrew text has \"Medanites\"; the Septuagint reads \"Midianites.\""
+        },
+        {
+          "ko": "\"신하\"는 \"내시\"로도 옮길 수 있고, \"경호대장\"은 \"요리장\"으로도 읽을 수 있다.",
+          "en": "\"Official\" can also mean \"eunuch,\" and \"captain of the guard\" can also be read \"chief cook.\""
+        }
+      ]
+    }
+  ]
+}
