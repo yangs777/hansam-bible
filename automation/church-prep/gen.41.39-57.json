@@ -1,0 +1,413 @@
+{
+  "unit_id": "gen.41.39-57",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:10:18Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.41.39-57.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.41.40",
+        "question_ko": "יִשַּׁק의 뜻이 어렵다(형태 정보대로 נשק). 열어 본 칠십인역은 \"순종할 것이다\"로 옮긴다. 각주 후보."
+      },
+      {
+        "verses": "Gen.41.43",
+        "question_ko": "אַבְרֵךְ의 뜻이 확실하지 않다. 열어 본 칠십인역은 외친 말을 전하지 않고 \"전령이 그 앞에서 외쳤다\"고만 한다. 각주 후보."
+      },
+      {
+        "verses": "Gen.41.44",
+        "question_ko": "MT \"손과 발\" 대 열어 본 칠십인역 \"손\"뿐."
+      },
+      {
+        "verses": "Gen.41.45",
+        "question_ko": "MT 끝의 \"요셉이 이집트 땅을 두루 나갔다\"가 열어 본 칠십인역에는 없다."
+      },
+      {
+        "verses": "Gen.41.48",
+        "question_ko": "MT \"이집트 땅에 있던 일곱 해의 모든 양식\" 대 열어 본 칠십인역 \"이집트 땅에 풍족함이 있던 일곱 해의 모든 양식\"."
+      },
+      {
+        "verses": "Gen.41.56",
+        "question_ko": "MT \"그 안에 있는 모든 것을 열었다\"(בָּהֶם, 가리키는 말 없음) 대 열어 본 칠십인역 \"모든 곡식 창고를 열었다\". 또 끝의 \"이집트 땅에 기근이 심하였다\"가 칠십인역에는 없다. 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:07:45.144998+00:00",
+        "excerpt": "Gen.41.40 וְעַל־פִּ֖יךָ יִשַּׁ֣ק כָּל־עַמִּ֑י ; Gen.41.43 וַיִּקְרְא֥וּ לְפָנָ֖יו אַבְרֵ֑ךְ ; Gen.41.45 צָֽפְנַ֣ת פַּעְנֵחַ֒ ; Gen.41.56 אֶֽת־כָּל־אֲשֶׁ֤ר בָּהֶם֙",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 41 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN41.htm",
+        "accessed_utc": "2026-12-22T20:07:50Z",
+        "excerpt": "40 ἐπὶ τῷ στόματί σου ὑπακούσεται πᾶς ὁ λαός μου ; 43 ἐκήρυξεν ἔμπροσθεν αὐτοῦ κήρυξ ; 44 ἄνευ σοῦ οὐκ ἐξαρεῖ οὐθεὶς τὴν χεῖρα αὐτοῦ ἐπὶ πάσης γῆς Αἰγύπτου ; 45 Ψονθομφανήχ· καὶ ἔδωκεν αὐτῷ τὴν Ἀσενὲθ θυγατέρα Πετεφρῆ ἱερέως Ἡλιουπόλεως αὐτῷ εἰς γυναῖκα. 46 Ἰωσὴφ δὲ ἦν ; 47 δράγματα ; 48 τῶν ἑπτὰ ἐτῶν, ἐν οἷς ἦν ἡ εὐθηνία ἐν τῇ γῇ Αἰγύπτου ; 56 ἀνέῳξε δὲ Ἰωσὴφ πάντας τοὺς σιτοβολῶνας, καὶ ἐπώλει πᾶσι τοῖς Αἰγυπτίοις. 57 Καὶ πᾶσαι αἱ χῶραι",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "56절의 MT는 \"그 안에\"가 가리키는 말이 없어 그대로는 읽기 어렵다. 칠십인역의 \"곡식 창고\"가 문맥에 맞으므로 그 뜻으로 보충하고 각주에서 밝힌다. 40·43절은 낱말 뜻의 문제이며 이문으로 단정하지 않는다. 나머지는 MT를 따른다. 46절의 complex_markup은 낱말 형태에 관한 OSHB 주이며 케티브/케레가 아니다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "41:39-40 따옴표가 닫히지 않음",
+        "41:47 en 비문",
+        "41:56 ko \"더욱\", \"~으나\"",
+        "41:45 ko \"다스리러\" 첨가, 각주와 다름",
+        "41:47 칠십인역 낱말 뜻",
+        "41:40 en이 RSV/ESV와 비슷(기억)",
+        "41:48·45·56 칠십인역 발췌 부족",
+        "41:42·45 이유 칸 부정확",
+        "41:49 ko 어색",
+        "41:51 ko \"일\" 첨가"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "\"두루 나갔다\"로 맞춤",
+        "고침",
+        "새로 씀",
+        "발췌 늘림",
+        "고침",
+        "고침",
+        "\"내 아버지의 온 집\""
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "41:47 en",
+        "41:39-40 따옴표",
+        "41:56 ko",
+        "41:45 ko",
+        "41:49 ko",
+        "41:51 ko",
+        "41:51-52 ko כִּי 누락",
+        "41:43 ko 주어 보충, \"버금\"",
+        "41:42 이유",
+        "41:47 칠십인역",
+        "41:40 각주 주어"
+      ],
+      "fixed": [
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "\"때문이다\"를 넣음",
+        "밝힘, \"둘째 수레\"",
+        "A와 같이",
+        "A와 같이",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.41.39",
+      "hebrew_sha256": "1a96a586147062d23419257f9f10b528867d939c2db90e864424dfeb06cc50dd",
+      "translations": {
+        "ko": "바로가 요셉에게 말하였다. \"하나님께서 이 모든 것을 너에게 알려 주셨으니, 너처럼 슬기롭고 지혜로운 사람은 없다.",
+        "en": "Pharaoh said to Joseph, \"Now that God has made all this known to you, nobody is as discerning and wise as you."
+      },
+      "reason_ko": "נָבוֹן וְחָכָם은 33절에서 요셉이 쓴 말이다. אַחֲרֵי הוֹדִיעַ는 \"알리신 뒤에, 알리셨으니\"이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "33절과 같은 말을 쓴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.40",
+      "hebrew_sha256": "dc34f5bac790be30fff956be0d1cb809eccca07b6e90f02c973c163efbbe71f5",
+      "translations": {
+        "ko": "네가 내 집을 맡아라. 내 온 백성이 네 말을 따를 것이다. 다만 내가 왕좌에서만 너보다 높을 것이다.\"",
+        "en": "You shall be over my house, and all my people shall submit to your word; only by the throne will I rank above you.\""
+      },
+      "reason_ko": "עַל־פִּיךָ는 \"네 입, 네 명령대로\"이다. יִשַּׁק은 문맥상 따른다는 뜻으로 옮겼다.",
+      "strongest_objection_ko": "יִשַּׁק은 글자대로는 \"입 맞추다\"로 보이며 정확한 뜻은 어렵다.",
+      "current_opinion_ko": "뜻은 열어 본 칠십인역과 같이 순종으로 두고 각주에 밝힌다.",
+      "reconsider_if_ko": "동사의 뜻에 관한 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 동사의 뜻은 확실하지 않다. 글자대로는 \"내 온 백성이 네 입에 입 맞출 것이다\"로도 읽힌다.",
+          "en": "The meaning of the Hebrew verb is uncertain; it can be read literally as \"shall kiss at your mouth.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.41.41",
+      "hebrew_sha256": "f5e3ddf00c121442c873acfc958b35f7399b5a130379ebaf67062ab6dfee6f82",
+      "translations": {
+        "ko": "바로가 또 요셉에게 말하였다. \"보아라, 내가 너를 이집트 온 땅 위에 세운다.\"",
+        "en": "Pharaoh said to Joseph, \"See, I have set you over the whole land of Egypt.\""
+      },
+      "reason_ko": "נָתַתִּי는 완료형으로, 말하는 순간 이루어지는 선언이다.",
+      "strongest_objection_ko": "\"또\"는 히브리어에 없고 앞말과 잇기 위한 것이다. 영어는 \"세웠다\"에 가깝다.",
+      "current_opinion_ko": "선언의 뜻은 같다.",
+      "reconsider_if_ko": "시제를 맞추기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.42",
+      "hebrew_sha256": "fb32a937f0125a763d38911f013c1b5cf483ce9953f902dd6dce707ccf22249b",
+      "translations": {
+        "ko": "그리고 바로는 자기 손에서 인장 반지를 빼어 요셉의 손에 끼워 주고, 고운 베옷을 입히고, 금 사슬을 그의 목에 걸어 주었다.",
+        "en": "Then Pharaoh drew the signet ring off his own hand and put it on Joseph's hand; he dressed him in garments of fine linen and hung the gold chain about his neck."
+      },
+      "reason_ko": "טַבַּעַת는 반지이며, 문맥상 인장 반지로 본다. שֵׁשׁ는 고운 아마이다.",
+      "strongest_objection_ko": "טַבַּעַת는 단순히 \"반지\"이고 인장이라는 뜻은 문맥에서 온다.",
+      "current_opinion_ko": "권한을 넘기는 몸짓이므로 인장 반지로 둔다.",
+      "reconsider_if_ko": "\"반지\"로만 옮기기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.43",
+      "hebrew_sha256": "51bda2290417516f7ff2f485044b4128b458d270cc8fffb75430c78c1cdd0389",
+      "translations": {
+        "ko": "또 그를 자기의 둘째 수레에 태우니, 사람들이 그 앞에서 \"아브렉!\" 하고 외쳤다. 이렇게 바로가 그를 이집트 온 땅 위에 세웠다.",
+        "en": "He had him ride in his second chariot, and they called out ahead of him, \"Abrek!\" Thus he set him over the whole land of Egypt."
+      },
+      "reason_ko": "מִרְכֶּבֶת הַמִּשְׁנֶה는 둘째 수레, 또는 둘째가는 이의 수레이다. אַבְרֵךְ는 뜻이 불확실하여 소리대로 적었다.",
+      "strongest_objection_ko": "\"무릎을 꿇어라\"로 옮기는 풀이도 있으나 확실하지 않다. 한국어의 \"바로가\"는 주어를 밝힌 보충이다.",
+      "current_opinion_ko": "소리대로 두고 각주에 밝힌다.",
+      "reconsider_if_ko": "אַבְרֵךְ의 뜻에 관한 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"아브렉\"의 뜻은 확실하지 않다. \"무릎을 꿇어라\"나 \"길을 비켜라\"로 풀기도 한다.",
+          "en": "The meaning of Abrek is uncertain; it has been explained as \"Kneel!\" or \"Make way!\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.41.44",
+      "hebrew_sha256": "997ed3f451e333a9e7c6b7acc695c911d07b1e857317551d320b334f65c3fcd2",
+      "translations": {
+        "ko": "바로가 요셉에게 말하였다. \"나는 바로다. 그러나 이집트 온 땅에서 너 없이는 아무도 손이나 발을 들지 못할 것이다.\"",
+        "en": "Pharaoh said to Joseph, \"I am Pharaoh, yet without you no one shall raise hand or foot in the whole land of Egypt.\""
+      },
+      "reason_ko": "בִּלְעָדֶיךָ는 16절 בִּלְעָדָי와 같은 말로, 여기서는 \"네 허락 없이\"이다.",
+      "strongest_objection_ko": "\"그러나/yet\"은 단순한 이음을 풀어 옮긴 것이다.",
+      "current_opinion_ko": "뜻이 통하도록 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.45",
+      "hebrew_sha256": "be5ec73ad17dd4e0eed593e0735d1e956721f29977b55c87bb6ac203e52516ea",
+      "translations": {
+        "ko": "바로는 요셉의 이름을 사브낫바네아라 부르고, 온의 제사장 보디베라의 딸 아스낫을 그에게 아내로 주었다. 그리고 요셉은 이집트 땅을 두루 나갔다.",
+        "en": "Pharaoh gave Joseph the name Zaphenath-paneah, and he gave him Asenath, daughter of Potiphera priest of On, as his wife. And Joseph went out over the land of Egypt."
+      },
+      "reason_ko": "이집트 이름들은 관용 표기를 따랐다. אֹן은 이집트의 성읍 이름이다.",
+      "strongest_objection_ko": "יֵצֵא עַל은 \"~ 위로 나가다\"로, 다스리러 나갔다는 뜻일 수도 있다.",
+      "current_opinion_ko": "목적을 덧붙이지 않고 \"두루\"로 둔다.",
+      "reconsider_if_ko": "46절과 하나로 맞추기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"온\"을 \"헬리오폴리스\"로 옮기고, \"요셉이 이집트 땅을 두루 나갔다\"는 절이 없다.",
+          "en": "The Septuagint renders On as \"Heliopolis\" and lacks the clause \"Joseph went out over the land of Egypt.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.41.46",
+      "hebrew_sha256": "b64d601f2d12307f372adf16a6d38037788a76e56d319622275db5d274d0b9dd",
+      "translations": {
+        "ko": "요셉이 이집트 왕 바로 앞에 섰을 때에 그의 나이는 서른 살이었다. 요셉은 바로 앞에서 물러 나와 이집트 온 땅을 두루 다녔다.",
+        "en": "Joseph was thirty years old when he stood in the presence of Pharaoh king of Egypt; and he went out from Pharaoh's presence and traveled through the whole land of Egypt."
+      },
+      "reason_ko": "עָמַד לִפְנֵי는 앞에 서다이며 왕을 섬기게 됨도 뜻한다.",
+      "strongest_objection_ko": "영어의 둘째 주어는 이름 대신 대명사이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "\"섬기기 시작하였다\"로 풀기로 할 때.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.41.46: OSHB 주 n=\"1\"(\"형태의 타당성에 의문이 있을 수 있는 곳에서 BHS가 레닌그라드 사본을 충실히 따랐고, 우리도 같은 형태를 유지한다\"는 뜻)이 וַיַּעְבֹר 바로 뒤에 놓여 있다. 케티브/케레가 아니며 번역은 달라지지 않는다."
+      ]
+    },
+    {
+      "id": "Gen.41.47",
+      "hebrew_sha256": "02f9f016d6d89103f9a4a3775321335a1e954762e9c1f62921bb50955588b4e0",
+      "translations": {
+        "ko": "풍족한 일곱 해 동안 그 땅은 넘치도록 소출을 냈다.",
+        "en": "In the seven years of plenty the land yielded handfuls upon handfuls."
+      },
+      "reason_ko": "לִקְמָצִים은 \"움큼들로\"로, 넉넉함을 나타낸다.",
+      "strongest_objection_ko": "한국어는 \"움큼\"의 그림을 풀어 버렸다. 열어 본 칠십인역의 δράγματα도 \"움큼들\" 또는 \"단들\"이어서 MT와 다르다고 단정할 수 없다.",
+      "current_opinion_ko": "뜻을 살려 옮긴다.",
+      "reconsider_if_ko": "움큼의 그림을 본문에 살리기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.48",
+      "hebrew_sha256": "93f264e39017d73c78c169807a862c90cd56b24c34c2d5f0b2b3db2d19c23393",
+      "translations": {
+        "ko": "요셉은 이집트 땅에 있던 그 일곱 해의 모든 양식을 거두어 성읍들에 두었는데, 성읍마다 그 둘레 밭에서 난 양식을 그 안에 두었다.",
+        "en": "He gathered all the food of the seven years that were in the land of Egypt and placed the food in the cities; in each city he placed the food of the fields around it."
+      },
+      "reason_ko": "אֹכֶל이 세 번 나온다. 가까운 밭의 양식을 그 성읍에 둔 방법을 설명한다.",
+      "strongest_objection_ko": "주어 \"요셉\"은 한국어에서만 보충했다.",
+      "current_opinion_ko": "문맥으로 분명하다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.49",
+      "hebrew_sha256": "a7d1580451b8a77a8ed0b33344475d20b6a8c4453a9d4df3b396c17289ae3035",
+      "translations": {
+        "ko": "요셉이 곡식을 바다의 모래처럼 매우 많이 쌓아 마침내 세기를 그만두었다. 셀 수 없었기 때문이다.",
+        "en": "Joseph piled up grain like the sand of the sea, so very much of it that he gave up counting, for it was past counting."
+      },
+      "reason_ko": "חָדַל לִסְפֹּר는 세기를 그치는 것이다. אֵין מִסְפָּר는 수가 없음이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.50",
+      "hebrew_sha256": "fdba435314e818e9ac3fe693c96a06e5f28cfb7917f61e156ba1df02e41dc410",
+      "translations": {
+        "ko": "흉년이 오기 전에 요셉에게 두 아들이 태어났으니, 온의 제사장 보디베라의 딸 아스낫이 그에게 낳아 준 아들들이다.",
+        "en": "Before the year of famine came, two sons were born to Joseph; Asenath, daughter of Potiphera priest of On, bore them to him."
+      },
+      "reason_ko": "שְׁנַת הָרָעָב는 단수 \"흉년의 해\"이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.51",
+      "hebrew_sha256": "e875ad1696316977aa0b176a9bdfe1cee20c6db5c2bf8f7a9a4115f19f8b4761",
+      "translations": {
+        "ko": "요셉은 맏아들의 이름을 므낫세라 하였다. \"하나님께서 나로 하여금 나의 모든 고생과 내 아버지의 온 집을 잊게 하셨기 때문이다.\"",
+        "en": "Joseph named the firstborn Manasseh, \"because God has made me forget all my hardship and all my father's house.\""
+      },
+      "reason_ko": "נַשַּׁנִי(\"잊게 하셨다\")와 מְנַשֶּׁה가 말놀이를 이룬다.",
+      "strongest_objection_ko": "\"내 아버지의 온 집\"을 잊었다는 말이 무엇까지 뜻하는지는 본문이 밝히지 않는다.",
+      "current_opinion_ko": "덧붙이지 않고 글자대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"므낫세\"는 \"잊게 하다\"라는 말과 소리가 비슷하다.",
+          "en": "Manasseh sounds like the Hebrew for \"make forget.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.41.52",
+      "hebrew_sha256": "43dcbb177dd50d172c63fc4838db3821c59d10df1def29f9660a70d0e4b91fa7",
+      "translations": {
+        "ko": "둘째의 이름은 에브라임이라 하였다. \"하나님께서 나를 내 고난의 땅에서 번성하게 하셨기 때문이다.\"",
+        "en": "The second he named Ephraim, \"because God has made me fruitful in the land of my affliction.\""
+      },
+      "reason_ko": "הִפְרַנִי(\"열매 맺게 하셨다\")와 אֶפְרָיִם이 말놀이를 이룬다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"에브라임\"은 \"열매를 맺다, 번성하다\"라는 말과 소리가 비슷하다.",
+          "en": "Ephraim sounds like the Hebrew for \"be fruitful.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.41.53",
+      "hebrew_sha256": "958010bae627e0b0a1e03289165af5aac36ee8d53c81a646d6e95847f95c258e",
+      "translations": {
+        "ko": "이집트 땅에 있던 풍족한 일곱 해가 끝나고,",
+        "en": "The seven years of the plenty that had been in the land of Egypt came to an end,"
+      },
+      "reason_ko": "תִּכְלֶינָה와 54절 תְּחִלֶּינָה가 소리로 짝을 이룬다. 문장은 54절로 이어진다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "이어짐을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.54",
+      "hebrew_sha256": "5d1c35e7ea1ef41c938172f0762ddf59c2d2cf617a21f917766880c6ccf3a5d8",
+      "translations": {
+        "ko": "요셉이 말한 대로 흉년 일곱 해가 오기 시작하였다. 모든 나라에 기근이 들었으나, 이집트 온 땅에는 빵이 있었다.",
+        "en": "and the seven years of famine began to come, just as Joseph had said. There was famine in every country, but throughout the land of Egypt there was bread."
+      },
+      "reason_ko": "הָאֲרָצוֹת는 \"땅들\", 곧 여러 나라이다. לֶחֶם은 빵 또는 먹을 것이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "55절의 לֶחֶם과 같은 말로 둔다.",
+      "reconsider_if_ko": "לֶחֶם을 \"양식\"으로 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.55",
+      "hebrew_sha256": "421157ee9e8d595905f5c3a78c579f5339dcdcf9e1d37b1ea562a77a93d98f41",
+      "translations": {
+        "ko": "이집트 온 땅이 굶주리게 되자, 백성이 바로에게 빵을 달라고 부르짖었다. 바로가 모든 이집트 사람에게 말하였다. \"요셉에게 가서, 그가 너희에게 말하는 대로 하여라.\"",
+        "en": "When the whole land of Egypt grew hungry, the people cried out to Pharaoh for bread. Pharaoh told all the Egyptians, \"Go to Joseph; do whatever he tells you.\""
+      },
+      "reason_ko": "צָעַק은 부르짖음이다. כָל־מִצְרַיִם은 이집트 사람 모두이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.56",
+      "hebrew_sha256": "9cefc1ff7c79f35a8dd348f16784dc3976ca1daada0a2e435bca3bd7ffab53fd",
+      "translations": {
+        "ko": "기근이 온 땅 위에 있었다. 요셉은 곡식 창고를 모두 열고 이집트 사람들에게 곡식을 팔았다. 이집트 땅에 기근이 심해졌다.",
+        "en": "The famine lay over the whole face of the land. Joseph opened all the storehouses and sold grain to the Egyptians, and the famine grew severe in the land of Egypt."
+      },
+      "reason_ko": "אֶת־כָּל־אֲשֶׁר בָּהֶם은 글자대로 \"그 안에 있는 모든 것\"이다. \"그것들\"이 가리키는 말이 없다.",
+      "strongest_objection_ko": "\"곡식 창고\"는 MT에 없는 말로 열어 본 칠십인역에 따라 보충했다.",
+      "current_opinion_ko": "보충하고 각주에 밝힌다.",
+      "reconsider_if_ko": "채택본이 MT의 어려운 꼴을 그대로 옮기기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 본문은 \"그 안에 있는 모든 것을\"이다. \"곡식 창고\"는 칠십인역을 따라 보충하였다.",
+          "en": "The Hebrew has \"all that was in them\"; \"storehouses\" is supplied following the Septuagint."
+        }
+      ]
+    },
+    {
+      "id": "Gen.41.57",
+      "hebrew_sha256": "acff4506bf50ace857f8f050638064cd12524ee1682c8278ac2e8b18a90db415",
+      "translations": {
+        "ko": "온 세상 사람들이 요셉에게서 곡식을 사려고 이집트로 왔다. 기근이 온 세상에 심하였기 때문이다.",
+        "en": "And all the earth came to Egypt, to Joseph, to buy grain, because the famine was severe in all the earth."
+      },
+      "reason_ko": "כָל־הָאָרֶץ는 여기서 54절의 \"모든 나라\"를 받아 온 세상으로 읽었다.",
+      "strongest_objection_ko": "הָאָרֶץ는 \"그 땅\"으로도 읽을 수 있고 56절에서는 \"온 땅\"으로 옮겼다.",
+      "current_opinion_ko": "사람들이 이집트로 왔다고 하므로 여기서는 이집트 밖을 가리킨다.",
+      "reconsider_if_ko": "הָאָרֶץ를 한 말로 통일할 때.",
+      "footnote_candidates": []
+    }
+  ]
+}
