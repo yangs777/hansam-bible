@@ -1,0 +1,334 @@
+{
+  "unit_id": "gen.38.1-15",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:02:28Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.38.1-15.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.38.2, 38.12",
+        "question_ko": "MT에서 수아(שׁוּעַ)는 여인의 아버지 이름이다(וּשְׁמוֹ \"그 남자의 이름\"). 열어 본 칠십인역은 여인의 이름으로 읽는다(ᾗ ὄνομα Σαυά)."
+      },
+      {
+        "verses": "Gen.38.5",
+        "question_ko": "MT \"그가(남성) 거십에 있었다\"(וְהָיָה) 대 열어 본 칠십인역 \"그 여자는 … 그들을 낳을 때에 거십에 있었다\"(αὕτη, αὐτούς). 각주 후보."
+      },
+      {
+        "verses": "Gen.38.7, 38.10",
+        "question_ko": "MT의 신명 יְהוָה 대 열어 본 칠십인역 \"하나님\"(7절 뒤, 10절)."
+      },
+      {
+        "verses": "Gen.38.12",
+        "question_ko": "MT \"그의 친구 히라\"(רֵעֵהוּ) 대 열어 본 칠십인역 \"그의 목자\"(ὁ ποιμὴν αὐτοῦ). 같은 자음을 달리 읽은 것으로 보인다. 각주 후보."
+      },
+      {
+        "verses": "Gen.38.14",
+        "question_ko": "פֶּתַח עֵינַיִם을 지명 \"에나임 어귀\"로 읽었다. 열어 본 칠십인역도 지명(Αἰνὰν)으로 읽는다. וַתִּתְעַלָּף는 \"몸을 감쌌다\"이나 칠십인역은 \"단장하였다\"이다."
+      },
+      {
+        "verses": "Gen.38.15",
+        "question_ko": "열어 본 칠십인역에는 끝에 \"그를 알아보지 못하였다\"가 더 있다. 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T19:59:50.590481+00:00",
+        "excerpt": "Gen.38.3 וַיִּקְרָ֥א אֶת־שְׁמ֖וֹ עֵֽר ; Gen.38.5 וְהָיָ֥ה בִכְזִ֖יב ; Gen.38.9 כִּ֛י לֹּ֥א ל֖וֹ יִהְיֶ֣ה הַזָּ֑רַע ; Gen.38.14 בְּפֶ֣תַח עֵינַ֔יִם",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 38 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN38.htm",
+        "accessed_utc": "2026-12-22T19:59:56Z",
+        "excerpt": "2 ᾗ ὄνομα Σαυά ; 5 αὕτη δὲ ἦν ἐν Χασβὶ, ἡνίκα ἔτεκεν αὐτούς ; 7 ἀπέκτεινεν αὐτὸν ὁ Θεός ; 10 ἐναντίον τοῦ Θεοῦ ; 12 Σαυὰ ἡ γυνὴ Ἰούδα … Εἰρὰς ὁ ποιμὴν αὐτοῦ ; 14 ἐκαλλωπίσατο … πρὸς ταῖς πύλαις Αἰνὰν ; 15 καὶ οὐκ ἐπέγνω αὐτήν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "수아, 친구, 거십의 주어, 신명은 모두 MT를 본문으로 두었다. 칠십인역의 차이 가운데 5·12·15절만 각주 후보로 골랐다. 2절(수아를 여인의 이름으로 봄)과 14절(\"단장하였다\")도 뜻이 다르지만, 2절은 MT의 남성 접미사가 분명하고 14절은 낱말 풀이의 차이로 보아 기록만 한다. 9절의 complex_markup은 낱말 형태에 관한 OSHB 주일 뿐 케티브/케레가 아니다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "38:9 ko \"쏟아\" 첨가, 목적어 설명이 영어와 어긋남",
+        "38:14 ko 수동을 능동으로",
+        "38:13 ko 접미사 누락",
+        "38:2와 8-9 ko 표현 불일치",
+        "38:11 ko/en 인용 방식 차이",
+        "38:15·6 ko \"그\" 모호",
+        "판단에서 2·14절 누락"
+      ],
+      "fixed": [
+        "ko 고치고 영어 it이 보충임을 밝힘",
+        "\"주어지지 않은\"",
+        "\"자기 양 떼의 털\"",
+        "\"들어갔다\"로 맞춤",
+        "ko도 속생각 인용으로",
+        "\"그 여자\"",
+        "이유를 밝힘"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "38:9 목적어 설명, en이 ESV와 비슷(기억)",
+        "38:13 ko 접미사",
+        "38:12 ko \"여러 날\" 약함",
+        "38:15·6 ko 모호",
+        "38:2 표현 불일치",
+        "판단에서 2·14절 누락",
+        "38:1 \"그 집\" 근거 없음",
+        "38:2-3 en 문장이 끊김"
+      ],
+      "fixed": [
+        "A와 같이, en 새로 씀",
+        "A와 같이",
+        "\"오랜 세월\"",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "\"그 사람에게 가서\"",
+        "절마다 문장 완성"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.38.1",
+      "hebrew_sha256": "22147be885528c1be4be2b699d5786a629d71ec49b81b1b5e42a2527ff1bf046",
+      "translations": {
+        "ko": "그 무렵에 유다가 형제들에게서 떠나 내려가, 히라라는 이름의 아둘람 사람에게로 가서 머물렀다.",
+        "en": "About that time Judah went down, away from his brothers, and turned in with a man of Adullam whose name was Hirah."
+      },
+      "reason_ko": "וַיֵּרֶד מֵאֵת אֶחָיו는 형제들을 떠나 내려감이다. וַיֵּט는 방향을 돌려 가는 것이다.",
+      "strongest_objection_ko": "וַיֵּט는 \"장막을 쳤다\"로도 읽을 수 있다. \"머물렀다\"는 그 결과를 풀어 쓴 말이다.",
+      "current_opinion_ko": "방향을 돌려 그 사람에게 가서 머문 것으로 옮긴다.",
+      "reconsider_if_ko": "채택본이 נָטָה를 달리 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.2",
+      "hebrew_sha256": "4b9e2b61d0cf5abbe8a1fe7ec10ae1cc400f02f7b8f1b5398ea671eab79201a7",
+      "translations": {
+        "ko": "유다는 거기서 수아라는 이름의 가나안 사람의 딸을 보고, 그 여자를 아내로 맞아 그에게 들어갔다.",
+        "en": "There Judah saw the daughter of a Canaanite man named Shua. He took her as his wife and went in to her."
+      },
+      "reason_ko": "וּשְׁמוֹ의 접미사가 남성이므로 수아는 아버지의 이름이다. לָקַח는 여기서 아내로 맞음이다.",
+      "strongest_objection_ko": "\"아내로\"는 히브리어에 없으나 12절에 \"유다의 아내\"가 나온다.",
+      "current_opinion_ko": "보충을 유지한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.3",
+      "hebrew_sha256": "20c6c9b315b78d35188e46c4a04abb61969a975e4c8faa4528617b24fcaa4754",
+      "translations": {
+        "ko": "그 여자가 임신하여 아들을 낳으니, 유다가 그의 이름을 엘이라 하였다.",
+        "en": "She conceived and bore a son, and he gave him the name Er."
+      },
+      "reason_ko": "וַיִּקְרָא는 남성형이므로 이름을 지은 이는 유다이다. 4·5절은 여성형이다.",
+      "strongest_objection_ko": "다른 사본에는 여성형일 수 있으나 열어 보지 않았다.",
+      "current_opinion_ko": "MT의 남성형을 그대로 옮긴다.",
+      "reconsider_if_ko": "여성형 증거가 확인될 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.4",
+      "hebrew_sha256": "c7a8891ab086c354b9d36d914007bcbf8f0992918b78b85048d7150180f016af",
+      "translations": {
+        "ko": "그 여자가 다시 임신하여 아들을 낳고, 그의 이름을 오난이라 하였다.",
+        "en": "She conceived again and bore a son, and she gave him the name Onan."
+      },
+      "reason_ko": "וַתִּקְרָא는 여성형으로 어머니가 이름을 지었다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.5",
+      "hebrew_sha256": "2d314ee1c77b82dd8c618fde68a30b80752728214ca2ffc28c4472dec88ab6c2",
+      "translations": {
+        "ko": "그 여자가 또다시 아들을 낳고, 그의 이름을 셀라라 하였다. 그 여자가 셀라를 낳을 때에 유다는 거십에 있었다.",
+        "en": "Yet again she bore a son, and she gave him the name Shelah. Judah was at Chezib when she bore him."
+      },
+      "reason_ko": "וְהָיָה는 남성형이므로 주어를 유다로 읽었다.",
+      "strongest_objection_ko": "남성형 동사가 막연한 때를 나타내거나 아이를 가리킬 수도 있다.",
+      "current_opinion_ko": "유다를 주어로 두고 칠십인역은 각주에 둔다.",
+      "reconsider_if_ko": "주어를 달리 볼 증거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"그 여자가 그들을 낳을 때에 거십에 있었다\"로 읽는다.",
+          "en": "The Septuagint reads \"she was in Chezib when she bore them.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.38.6",
+      "hebrew_sha256": "544e90488591cd2233761856343d8d27dcadde99c8add415eb861b1eb10fb7a9",
+      "translations": {
+        "ko": "유다가 맏아들 엘을 위하여 아내를 얻어 주었는데, 그 여자의 이름은 다말이었다.",
+        "en": "Judah got a wife for Er, his firstborn; her name was Tamar."
+      },
+      "reason_ko": "וּשְׁמָהּ는 여성 접미사로 아내의 이름이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.7",
+      "hebrew_sha256": "4329306d6853c9628c069baaba6b7985d1380e611c44142b083f095af9721676",
+      "translations": {
+        "ko": "유다의 맏아들 엘이 여호와의 눈에 악하였으므로, 여호와께서 그를 죽게 하셨다.",
+        "en": "But Er, the firstborn of Judah, was evil in the eyes of YHWH, and YHWH put him to death."
+      },
+      "reason_ko": "רַע בְּעֵינֵי는 \"~의 눈에 악하다\"이다. 무엇을 하였는지는 본문이 말하지 않는다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "엘의 잘못을 채워 넣지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.8",
+      "hebrew_sha256": "4db6f6fc3d2680e57d216684bca6a9f0950b2dea9bb24220d848af2cfe3a8a5b",
+      "translations": {
+        "ko": "유다가 오난에게 말하였다. \"네 형의 아내에게 들어가 시동생의 의무를 다하고, 네 형에게 자손을 세워 주어라.\"",
+        "en": "Then Judah said to Onan, \"Go in to your brother's wife, do a brother-in-law's duty by her, and raise up offspring for your brother.\""
+      },
+      "reason_ko": "יַבֵּם은 죽은 형제의 아내에게 시동생의 구실을 하는 것이다. זֶרַע는 자손이다.",
+      "strongest_objection_ko": "\"의무\"는 히브리어 동사 하나를 풀어 쓴 말이다.",
+      "current_opinion_ko": "뜻을 풀어 옮긴다.",
+      "reconsider_if_ko": "채택본이 יִבֵּם의 용어를 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.9",
+      "hebrew_sha256": "79a2c130c4c2b0ce408e63946ee358486d98763b50994c9296c65a7bc5c4963b",
+      "translations": {
+        "ko": "그러나 오난은 그 자손이 자기 것이 되지 않을 줄 알았으므로, 형의 아내에게 들어갈 때마다 형에게 자손을 주지 않으려고 땅에 버려 못 쓰게 하였다.",
+        "en": "Onan, however, knew the offspring would not count as his; so each time he went in to his brother's wife, he let it go to waste on the ground, so as not to give offspring to his brother."
+      },
+      "reason_ko": "וְהָיָה אִם־בָּא는 되풀이되는 일을 나타낸다. שִׁחֵת אַרְצָה는 \"땅으로 못 쓰게 버리다\"이며 목적어는 나오지 않는다.",
+      "strongest_objection_ko": "히브리어에는 목적어가 없다. 영어 it은 보충이며, 한국어는 목적어 없이 두었다.",
+      "current_opinion_ko": "무엇을 버렸는지 이름을 붙이지 않고 본문만큼만 말한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.38.9: כִּי לֹּא의 לֹּ에 붙은 점(dagesh)에 관해 OSHB 주 n=\"1\"이 \"BHS가 레닌그라드 사본을 충실히 따랐고 같은 형태를 유지한다\"고 밝힌다. 케티브/케레가 아니며 뜻은 달라지지 않는다. 어느 글자를 두고 한 주인지는 자리로 미루어 본 것이다."
+      ]
+    },
+    {
+      "id": "Gen.38.10",
+      "hebrew_sha256": "a4a2288b08284333c27b266a294902ec71a2a1e32a84e88de06cef56feb89eb2",
+      "translations": {
+        "ko": "그가 한 일이 여호와의 눈에 악하였으므로, 여호와께서 그도 죽게 하셨다.",
+        "en": "What he did was evil in the eyes of YHWH, and he put him to death also."
+      },
+      "reason_ko": "7절과 같은 말이 되풀이된다. גַּם־אֹתוֹ는 \"그도\"이다.",
+      "strongest_objection_ko": "뒷절의 주어 \"여호와\"는 한국어에서만 보충했다.",
+      "current_opinion_ko": "뜻이 분명하도록 보충한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.11",
+      "hebrew_sha256": "84e9ffc732df40c31ef8f5d1c8537336a3a76fe53eaa8eb149a0e5778f324928",
+      "translations": {
+        "ko": "유다가 며느리 다말에게 말하였다. \"내 아들 셀라가 다 자랄 때까지 네 아버지 집에서 과부로 지내거라.\" '이 아이도 제 형들처럼 죽을지 모른다' 하고 생각하였기 때문이다. 그래서 다말은 가서 자기 아버지 집에서 지냈다.",
+        "en": "Judah said to Tamar, his daughter-in-law, \"Stay as a widow in your father's house until my son Shelah is grown.\" For he thought, \"He too might die, like his brothers.\" So Tamar went and lived in her father's house."
+      },
+      "reason_ko": "כִּי אָמַר פֶּן은 유다가 속으로 한 생각을 밝힌다. 이는 다말에게 한 말이 아니다.",
+      "strongest_objection_ko": "\"생각하였다\"는 히브리어 \"말하였다\"를 풀어 쓴 것이다.",
+      "current_opinion_ko": "속생각임을 드러낸다.",
+      "reconsider_if_ko": "채택본이 직접 인용을 유지할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.12",
+      "hebrew_sha256": "aae73f514ec076dc166149b94b3b3ef3becf818595322455aecb25dc856b0375",
+      "translations": {
+        "ko": "오랜 세월이 지나 유다의 아내, 곧 수아의 딸이 죽었다. 유다는 위로를 받은 뒤에, 친구인 아둘람 사람 히라와 함께 자기 양 떼의 털을 깎는 이들이 있는 딤나로 올라갔다.",
+        "en": "A long time passed, and Shua's daughter, the wife of Judah, died. When Judah was comforted, he went up to Timnah, to the men shearing his flock, he and his friend Hirah the Adullamite."
+      },
+      "reason_ko": "וַיִּנָּחֶם은 위로를 받음, 곧 애도를 마침이다. רֵעֵהוּ는 \"그의 친구\"이다.",
+      "strongest_objection_ko": "וַיִּנָּחֶם은 \"애도 기간이 끝났다\"로 풀 수도 있다.",
+      "current_opinion_ko": "낱말 뜻대로 둔다.",
+      "reconsider_if_ko": "רעהו를 \"목자\"로 읽을 증거가 더해질 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"그의 목자 히라\"로 읽는다.",
+          "en": "The Septuagint reads \"Hirah his shepherd.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.38.13",
+      "hebrew_sha256": "0769e097547a1d0ffe06aef5e044352f0a2d9b51ed632391b13e07b4d5cb320d",
+      "translations": {
+        "ko": "누군가가 다말에게 알려 주었다. \"보십시오, 당신의 시아버지가 자기 양 떼의 털을 깎으러 딤나로 올라가고 있습니다.\"",
+        "en": "Word was brought to Tamar: \"Look, your father-in-law is on his way up to Timnah to shear his flock.\""
+      },
+      "reason_ko": "וַיֻּגַּד는 수동으로, 알린 사람을 밝히지 않는다. עֹלֶה는 진행 중인 분사이다.",
+      "strongest_objection_ko": "\"누군가가\"는 수동을 능동으로 바꾼 말이다.",
+      "current_opinion_ko": "한국어에서 자연스러운 꼴을 쓴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.14",
+      "hebrew_sha256": "2f73a746cdf1ccfab46f7ec69884d77a9c012513bd81fa2c31412cc8ffeffb23",
+      "translations": {
+        "ko": "그러자 다말은 과부의 옷을 벗고, 너울로 가리고 몸을 감싼 채, 딤나로 가는 길에 있는 에나임 어귀에 앉았다. 셀라가 다 자랐는데도 자기가 그의 아내로 주어지지 않은 것을 보았기 때문이다.",
+        "en": "So she took off her widow's clothes, covered herself with a veil and wrapped herself up, and sat at the entrance to Enaim, which is on the Timnah road; for she had seen that Shelah was grown, yet she had not been given to him as a wife."
+      },
+      "reason_ko": "נִתְּנָה는 수동으로 \"주어지지 않았다\"이다. פֶּתַח עֵינַיִם은 지명으로 읽었다. 이유 절은 다말이 본 것을 밝힌다.",
+      "strongest_objection_ko": "פֶּתַח עֵינַיִם은 \"눈을 뜨는 곳\"이나 \"두 샘의 어귀\"로도 읽을 수 있다.",
+      "current_opinion_ko": "지명으로 옮긴다.",
+      "reconsider_if_ko": "지명이 아님을 보이는 증거가 있을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.15",
+      "hebrew_sha256": "63b136d1ca14613a9c0d797f7f9ca36c3526cfe7cedf77a514ade17817fd98ac",
+      "translations": {
+        "ko": "유다가 그 여자를 보고 창녀로 여겼다. 그 여자가 얼굴을 가리고 있었기 때문이다.",
+        "en": "Judah saw her and took her for a prostitute, because she had covered her face."
+      },
+      "reason_ko": "זוֹנָה는 창녀이다. כִּי는 유다가 그렇게 여긴 까닭을 밝힌다.",
+      "strongest_objection_ko": "얼굴을 가린 것이 왜 까닭이 되는지 본문은 설명하지 않는다. 알아보지 못한 까닭일 수도 있다(16절).",
+      "current_opinion_ko": "설명을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 끝에 \"그를 알아보지 못하였다\"를 덧붙인다.",
+          "en": "The Septuagint adds \"and he did not recognize her.\""
+        }
+      ]
+    }
+  ]
+}
