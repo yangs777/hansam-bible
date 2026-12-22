@@ -1,0 +1,372 @@
+{
+  "unit_id": "gen.49.18-33",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:31:26Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.49.18-33.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.49.19-20",
+        "question_ko": "MT는 19절 끝이 \"뒤꿈치\"(עָקֵב), 20절 첫머리가 \"아셀에게서\"(מֵאָשֵׁר)이다. 열어 본 칠십인역은 \"발을 따라\", \"아셀\"로 읽는다. 아셀 앞에 מ이 없는 점은 글자 מ을 앞 낱말에 붙여 \"그들의 뒤꿈치\"로 읽는 풀이와 어울리지만, \"그들의\"는 칠십인역에 나타나지 않는다. 각주 후보."
+      },
+      {
+        "verses": "Gen.49.21",
+        "question_ko": "MT \"놓인 암사슴 … 아름다운 말\" 대 열어 본 칠십인역 \"뻗은 줄기 … 소출의 아름다움\". 각주 후보."
+      },
+      {
+        "verses": "Gen.49.22",
+        "question_ko": "MT의 뜻이 불확실하고, 열어 본 칠십인역은 \"자라난 아들 … 나에게 돌아오라\"로 크게 다르다. 각주 후보."
+      },
+      {
+        "verses": "Gen.49.24",
+        "question_ko": "MT \"그의 활은 굳세게 머물렀다\" 대 열어 본 칠십인역 \"그들의 활이 꺾였다\". 각주 후보."
+      },
+      {
+        "verses": "Gen.49.26",
+        "question_ko": "MT 낱말 나눔으로는 \"내 조상들(הוֹרַי)의 복보다, ~까지(עַד)\". 열어 본 칠십인역은 \"굳건한 산들의 복\"(ὀρέων μονίμων)으로, 히브리어로는 \"영원한 산들\"(הררי עד)에 해당한다. 뒤의 \"영원한 언덕들\"과 짝이 된다. 또 칠십인역은 \"네 어머니\"를 더한다. 각주 후보."
+      },
+      {
+        "verses": "Gen.49.31",
+        "question_ko": "MT \"내가 레아를 묻었다\" 대 열어 본 칠십인역 \"사람들이 레아를 묻었다\"."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:29:00.292169+00:00",
+        "excerpt": "Gen.49.22 בֵּ֤ן פֹּרָת֙ יוֹסֵ֔ף ; Gen.49.24 מִשָּׁ֥ם רֹעֶ֖ה אֶ֥בֶן יִשְׂרָאֵֽל׃ ; Gen.49.26 עַל־בִּרְכֹ֣ת הוֹרַ֔י עַֽד־תַּאֲוַ֖ת גִּבְעֹ֣ת עוֹלָ֑ם",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 49 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN49.htm",
+        "accessed_utc": "2026-12-22T20:29:05Z",
+        "excerpt": "19 κατὰ πόδας. 20 Ἀσὴρ, πίων αὐτοῦ ὁ ἄρτος ; 21 Νεφθαλὶ στέλεχος ἀνειμένον, ἐπιδιδοὺς ἐν τῷ γεννήματι κάλλος ; 22 Υἱὸς ηὐξημένος Ἰωσὴφ … πρός με ἀνάστρεψον ; 24 Καὶ συνετρίβη μετὰ κράτους τὰ τόξα αὐτῶν ; 25 ὁ Θεὸς ὁ ἐμὸς ; 26 εὐλογίας πατρός σου καὶ μητρός σου· ὑπερίσχυσεν ὑπὲρ εὐλογίας ὀρέων μονίμων, καὶ ἐπʼ εὐλογίαις θινῶν ἀενάων ; 27 τὸ πρωϊνὸν ἔδεται ἔτι ; 28 υἱοὶ Ἰακὼβ δώδεκα ; 31 ἐκεῖ ἔθαψαν Λείαν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "소유자 규칙(더 그럴듯한 읽기를 본문에)에 따라 26절만 칠십인역이 뒷받침하는 \"영원한 산들\"을 본문에 두고 MT를 각주 후보로 둔다. 바로 뒤의 \"영원한 언덕들\"과 짝이 맞기 때문이며, 채택 때 다시 확인해야 할 판단이다. 나머지는 뜻이 어렵더라도 MT를 따르고 다른 읽기는 각주에 둔다. 26절의 complex_markup은 낱말 형태에 관한 OSHB 주이다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "49:22·26·33·20 en이 ESV/NIV와 비슷(기억에 따른 지적)",
+        "49:30 ko 산 것이 굴로 읽힘",
+        "49:25 ko 복의 걸림",
+        "49:24 ko/en 차이",
+        "49:28 en 종속절",
+        "49:33 ko \"거두어\" 겹침",
+        "49:22·26 각주 누락",
+        "49:20·27 칠십인역 발췌 없음"
+      ],
+      "fixed": [
+        "en 새로 씀",
+        "고침",
+        "고침",
+        "\"팔과 손\", \"돌\"",
+        "고침",
+        "\"숨져\"",
+        "추가",
+        "추가"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "49:25 ko",
+        "49:30 ko",
+        "49:22·21 en",
+        "49:19 보충 설명",
+        "49:19-20 칠십인역 설명 과함",
+        "49:24 ko",
+        "49:23 ko 약함",
+        "49:28 en",
+        "49:31 칠십인역 미표시"
+      ],
+      "fixed": [
+        "A와 같이",
+        "A와 같이",
+        "새로 씀, 글자 뜻 각주",
+        "고침",
+        "고침",
+        "A와 같이",
+        "\"원한을 품었다\"",
+        "A와 같이",
+        "밝힘"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.49.18",
+      "hebrew_sha256": "6bf66ffd8a24092590a9ba62624b6d3e034cd89d94689aff550baaca6932a0b9",
+      "translations": {
+        "ko": "여호와여, 내가 주의 구원을 기다립니다.",
+        "en": "For your deliverance I wait, O YHWH."
+      },
+      "reason_ko": "지파들의 말 사이에 놓인 짧은 기도이다. קִוִּיתִי는 완료형으로 줄곧 기다려 왔음을 나타낸다.",
+      "strongest_objection_ko": "\"주의\"는 히브리어의 \"당신의\"를 높인 말이다.",
+      "current_opinion_ko": "기도의 말투로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.19",
+      "hebrew_sha256": "5f4b5c1701ef7f6b3ac08edde12389fed60d5381056845437f24cded518d7bfe",
+      "translations": {
+        "ko": "갓은 약탈하는 무리가 덮치겠으나, 그가 그들의 뒤꿈치를 덮칠 것이다.",
+        "en": "Gad: raiders will raid him, but he will raid at their heels."
+      },
+      "reason_ko": "גָּד, גְּדוּד, יְגוּדֶנּוּ, יָגֻד가 소리로 이어지는 말놀이다.",
+      "strongest_objection_ko": "MT는 \"뒤꿈치\"뿐이고 \"그들의/their\"는 뜻이 통하도록 보충한 말이다. 20절의 מ을 옮겨 읽은 것이 아니다.",
+      "current_opinion_ko": "뜻은 분명하다.",
+      "reconsider_if_ko": "낱말 나눔을 달리 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"갓\"은 \"약탈하는 무리, 덮치다\"라는 말과 소리가 비슷하다.",
+          "en": "Gad sounds like the Hebrew for \"raiders\" and \"raid.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.20",
+      "hebrew_sha256": "3b68031c3febabc0aa7504a5ec398ec7ecf63d4977c63b4d05bd32763b94761b",
+      "translations": {
+        "ko": "아셀에게서는 기름진 음식이 나고, 그가 왕의 진미를 낼 것이다.",
+        "en": "From Asher comes rich food; he will provide a king's delicacies."
+      },
+      "reason_ko": "שְׁמֵנָה לַחְמוֹ는 \"그의 빵이 기름지다\"이다.",
+      "strongest_objection_ko": "מֵאָשֵׁר의 \"~에게서\"는 짜임이 매끄럽지 않다.",
+      "current_opinion_ko": "MT를 따른다.",
+      "reconsider_if_ko": "19절과 함께 낱말 나눔을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"~에게서\" 없이 \"아셀, 그의 빵은 기름지다\"로 읽는다.",
+          "en": "The Septuagint reads \"Asher, his bread is rich,\" without \"from.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.21",
+      "hebrew_sha256": "416c6f2c81450042092f4c7c7e39523691166619f2923877bb17ecd74c5a9216",
+      "translations": {
+        "ko": "납달리는 놓여난 암사슴으로, 아름다운 말을 낸다.",
+        "en": "Naphtali is a hind set free; he brings forth words of beauty."
+      },
+      "reason_ko": "שְׁלֻחָה는 놓아 보낸 것이다. אִמְרֵי־שָׁפֶר는 \"아름다움의 말들\"이다.",
+      "strongest_objection_ko": "אִמְרֵי를 \"새끼 사슴들\"로 읽어 \"아름다운 새끼들을 낳는다\"로 옮길 수도 있다. הַנֹּתֵן은 남성형이라 암사슴이 아니라 납달리를 받는다.",
+      "current_opinion_ko": "MT 낱말 뜻대로 \"말\"로 둔다.",
+      "reconsider_if_ko": "다른 읽기의 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"아름다운 새끼들을 낳는다\". 칠십인역은 \"뻗은 줄기\"로 읽는다.",
+          "en": "Or \"that bears lovely fawns\"; the Septuagint has \"a spreading stem.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.22",
+      "hebrew_sha256": "94f7c2a5601fbd13630d7e9fb72953c526b64855cde42bed1c6394becbedb529",
+      "translations": {
+        "ko": "요셉은 열매 맺는 나무의 가지, 샘 곁에 있는 열매 맺는 나무의 가지다. 그 가지들이 담을 넘어 뻗는다.",
+        "en": "Joseph is a fruit-bearing branch, a fruit-bearing branch by a spring; its shoots climb across the wall."
+      },
+      "reason_ko": "בֵּן은 \"아들\"이지만 나무의 가지로, בָּנוֹת(\"딸들\")는 뻗은 가지들로 읽었다.",
+      "strongest_objection_ko": "פֹּרָת를 \"들나귀\"로 읽어 \"샘 곁의 들나귀 새끼\"로 옮길 수도 있다. 이 절은 매우 어렵다.",
+      "current_opinion_ko": "식물의 그림을 본문에 둔다.",
+      "reconsider_if_ko": "낱말 뜻에 관한 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어의 뜻은 확실하지 않다. \"가지\"와 \"가지들\"은 글자대로는 \"아들\"과 \"딸들\"이다. 또는 \"요셉은 들나귀 새끼, 샘 곁의 들나귀 새끼다.\" 칠십인역은 \"자라난 아들 … 나에게 돌아오라\"로 크게 다르다.",
+          "en": "The Hebrew is uncertain; \"branch\" and \"shoots\" are literally \"son\" and \"daughters.\" Or \"Joseph is a wild colt, a wild colt beside a spring.\" The Septuagint differs widely (\"a son increased … return to me\")."
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.23",
+      "hebrew_sha256": "41ef02af5a89dff85a6f3a66844c04a2163d674bebf0c520bef1e77e0cde44ed",
+      "translations": {
+        "ko": "활 쏘는 이들이 그를 괴롭히고, 그에게 쏘고, 그에게 원한을 품었다.",
+        "en": "Archers embittered him, shot at him, and bore him a grudge."
+      },
+      "reason_ko": "בַּעֲלֵי חִצִּים은 \"화살의 주인들\"이다. שָׂטַם은 원한을 품음이다.",
+      "strongest_objection_ko": "וָרֹבּוּ는 \"쏘다\"로도 \"다투다\"로도 읽는다.",
+      "current_opinion_ko": "활 쏘는 이들이 주어이므로 \"쏘다\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.24",
+      "hebrew_sha256": "bc8f1469381b1689edd48a2c12a64447cac87a355d2ce5215be2906350dc54c8",
+      "translations": {
+        "ko": "그러나 그의 활은 굳세게 머물렀고, 그의 팔과 손은 날렵하였다. 이는 야곱의 강하신 이의 손에서, 거기에서, 곧 이스라엘의 돌이신 목자에게서 온 것이다.",
+        "en": "Yet his bow stayed firm, and his arms and hands were nimble, by the hands of the Mighty One of Jacob, from there, the Shepherd, the Stone of Israel,"
+      },
+      "reason_ko": "זְרֹעֵי יָדָיו는 \"그의 손의 팔\"이다. אֲבִיר יַעֲקֹב, רֹעֶה, אֶבֶן יִשְׂרָאֵל은 하나님을 부르는 말로 읽었다. 25절로 이어진다.",
+      "strongest_objection_ko": "מִשָּׁם(\"거기서\")의 뜻이 어렵고, 모음을 달리하여 \"이름으로\"라 읽기도 한다.",
+      "current_opinion_ko": "MT를 따른다.",
+      "reconsider_if_ko": "מִשָּׁם을 달리 읽을 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"그들의 활이 힘으로 꺾였다\"로 읽는다.",
+          "en": "The Septuagint reads \"their bows were broken by force.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.25",
+      "hebrew_sha256": "0d3dbf25cbd24a79afe61aa210612ac4cae8a3c9e5bbe4e328da92c23bc4016d",
+      "translations": {
+        "ko": "너를 도우시는 네 아버지의 하나님에게서, 위로 하늘의 복과 아래에 웅크린 깊은 물의 복과 젖가슴과 태의 복으로 너에게 복을 주시는 샤다이에게서 온 것이다.",
+        "en": "from the God of your father, who helps you, and Shaddai, who blesses you with blessings of heaven above, blessings of the deep that crouches below, blessings of breasts and womb."
+      },
+      "reason_ko": "רֹבֶצֶת는 짐승이 엎드린 모습으로 9·14절의 동사와 같다. 젖가슴과 태는 자손과 양육의 복이다.",
+      "strongest_objection_ko": "וְאֵת שַׁדַּי는 \"샤다이와 함께\"로, \"엘 샤다이\"로 고쳐 읽기도 한다. 두 동사는 바람으로도 읽을 수 있다.",
+      "current_opinion_ko": "\"샤다이\"를 이름대로 둔다.",
+      "reconsider_if_ko": "엘 샤다이의 결정이 바뀔 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"샤다이\"는 전통적으로 \"전능자\"로 옮긴다. 칠십인역은 \"나의 하나님\"으로 읽는다.",
+          "en": "Shaddai is traditionally rendered \"the Almighty\"; the Septuagint reads \"my God.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.26",
+      "hebrew_sha256": "8e7bb86f5f2b428813699863a7dd0dda6fac08f0cd00f455e7a67dc3922e436a",
+      "translations": {
+        "ko": "네 아버지의 복은 영원한 산들의 복보다, 영원한 언덕들의 탐스러운 것보다 크다. 그 복이 요셉의 머리에, 형제들 가운데 구별된 이의 정수리에 있기를 바란다.",
+        "en": "The blessings of your father surpass the blessings of the everlasting mountains, the desirable things of the ancient hills. May they rest on the head of Joseph, on the crown of the one set apart among his brothers."
+      },
+      "reason_ko": "נְזִיר는 구별된 이이다. 산과 언덕이 짝을 이루는 읽기를 골랐다.",
+      "strongest_objection_ko": "MT의 낱말 나눔은 \"내 조상들의 복보다 크며, 영원한 언덕들의 경계(또는 탐스러운 것)까지\"이다.",
+      "current_opinion_ko": "\"영원한 산들\"을 본문에, MT를 각주에 둔다. 확신은 중간 정도이다.",
+      "reconsider_if_ko": "히브리어 증거나 채택 과정에서 MT를 본문에 두기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"영원한 산들\"은 칠십인역을 따른 읽기이다. 히브리어 본문은 \"내 조상들의 복보다 크며, 영원한 언덕들의 탐스러운 것에까지 이른다\"로 읽는다. 칠십인역은 \"네 아버지\"에 \"와 네 어머니\"를 더한다.",
+          "en": "\"Everlasting mountains\" follows the Septuagint; the Hebrew text reads \"surpass the blessings of my forebears, as far as the desirable things of the ancient hills.\" The Septuagint also adds \"and of your mother.\""
+        }
+      ],
+      "hard_points_ko": [
+        "complex_markup Gen.49.26: OSHB 주 n=\"1\"(\"형태의 타당성에 의문이 있을 수 있는 곳에서 BHS가 레닌그라드 사본을 충실히 따랐고, 우리도 같은 형태를 유지한다\"는 뜻)이 תִּהְיֶין 바로 뒤에 놓여 있다. 케티브/케레가 아니다.",
+        "본문의 \"영원한 산들\"은 MT의 הוֹרַי עַד에서 벗어난 읽기(הררי עד)이다. 직접 연 근거는 칠십인역 하나이며 히브리어 사본 증거는 확인하지 않았다."
+      ]
+    },
+    {
+      "id": "Gen.49.27",
+      "hebrew_sha256": "ac548909983d3dd0727554881804fafdb925906ee2706cdaa465b9131ef23bdd",
+      "translations": {
+        "ko": "베냐민은 물어뜯는 이리다. 아침에는 먹이를 먹고, 저녁에는 빼앗은 것을 나눈다.\"",
+        "en": "Benjamin is a wolf that tears: in the morning he eats the prey, and toward evening he divides the plunder.\""
+      },
+      "reason_ko": "עַד는 여기서 \"먹이\"이다. 야곱의 말이 여기서 끝난다.",
+      "strongest_objection_ko": "עַד를 \"아직\"으로 읽을 수도 있다(열어 본 칠십인역 ἔτι).",
+      "current_opinion_ko": "\"먹이\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.28",
+      "hebrew_sha256": "efee8202e4fdd1f2f8fc70ec4df58d4fe91e274c5db12bac17dd6bb105d8eb27",
+      "translations": {
+        "ko": "이들은 모두 이스라엘의 열두 지파다. 이것은 그들의 아버지가 그들에게 한 말이다. 그가 그들을 축복하되, 저마다 그에게 맞는 복으로 축복하였다.",
+        "en": "All these are the tribes of Israel, twelve in number, and this is what their father spoke to them. And he blessed them; each one he blessed with the blessing that was his."
+      },
+      "reason_ko": "아들들이 여기서 \"지파\"로 불린다. בֵּרַךְ가 거듭 나온다.",
+      "strongest_objection_ko": "3-7절에는 꾸짖음도 들어 있으나 본문은 모두를 축복이라 부른다.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.29",
+      "hebrew_sha256": "d76b4aab20fb794b0f447f3b2e8ae74c4eaa84700abf30652e9dccd735ea6ba9",
+      "translations": {
+        "ko": "그가 그들에게 명령하며 말하였다. \"나는 내 백성에게로 모인다. 나를 헷 사람 에브론의 밭에 있는 굴에 내 조상들과 함께 묻어라.",
+        "en": "Then he charged them and said to them, \"I am being gathered to my people. Bury me with my fathers, in the cave that is in the field of Ephron the Hittite,"
+      },
+      "reason_ko": "נֶאֱסָף אֶל־עַמִּי는 죽음을 이르는 말로 33절에 되풀이된다. 말은 32절까지 이어진다.",
+      "strongest_objection_ko": "한국어 \"모인다\"는 낯선 말이다.",
+      "current_opinion_ko": "33절과 이어지도록 글자대로 둔다.",
+      "reconsider_if_ko": "이 관용구의 용어를 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.30",
+      "hebrew_sha256": "394edfbd06b9413e7b640c7e2abba3bc040beb1c1043a3b2648822f1523fc5ce",
+      "translations": {
+        "ko": "그 굴은 가나안 땅 마므레 앞 막벨라 밭에 있다. 그 밭은 아브라함이 묘지로 소유하려고 헷 사람 에브론에게서 산 것이다.",
+        "en": "the cave in the field of Machpelah, facing Mamre, in the land of Canaan, the field Abraham bought from Ephron the Hittite as a burial holding."
+      },
+      "reason_ko": "23장의 일을 가리킨다. אֲחֻזַּת־קֶבֶר는 무덤으로 쓸 소유지이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.31",
+      "hebrew_sha256": "f4ac8b8554b4fdc94f7d1c71d60101d84524539531d1b598aea2e7f780751357",
+      "translations": {
+        "ko": "거기에 사람들이 아브라함과 그의 아내 사라를 묻었고, 거기에 이삭과 그의 아내 리브가를 묻었으며, 거기에 내가 레아를 묻었다.",
+        "en": "There they buried Abraham and Sarah his wife; there they buried Isaac and Rebekah his wife; and there I buried Leah."
+      },
+      "reason_ko": "שָׁמָּה가 세 번 나온다. 레아의 죽음은 여기서 처음 알려진다.",
+      "strongest_objection_ko": "열어 본 칠십인역은 \"사람들이 레아를 묻었다\"로 읽는다.",
+      "current_opinion_ko": "MT를 따르고 되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.32",
+      "hebrew_sha256": "1b035b95770200e7528c564a52f161ea12fd8867a684462a2120061f88f64492",
+      "translations": {
+        "ko": "그 밭과 거기 있는 굴은 헷 사람들에게서 산 것이다.\"",
+        "en": "The field and the cave in it were a purchase from the sons of Heth.\""
+      },
+      "reason_ko": "מִקְנֵה는 여기서 \"사들인 것\"이다.",
+      "strongest_objection_ko": "한국어 \"헷 사람들\"은 \"헷의 아들들\"이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.33",
+      "hebrew_sha256": "6a8b1035acd70c43454f98f6509db3a149bfa04d6d1ee8631b2b0cefc4d3b37b",
+      "translations": {
+        "ko": "야곱은 아들들에게 명령하기를 마치고, 발을 침상 위로 거두어들이고 숨져, 자기 백성에게로 모였다.",
+        "en": "When Jacob had finished charging his sons, he gathered his feet into the bed, expired, and was gathered to his people."
+      },
+      "reason_ko": "אָסַף가 두 번 나와, 발을 \"거두고\" 백성에게로 \"모인다\".",
+      "strongest_objection_ko": "한국어에서는 같은 동사임이 드러나지 않는다. 영어는 gathered로 살렸다.",
+      "current_opinion_ko": "뜻을 앞세운다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
