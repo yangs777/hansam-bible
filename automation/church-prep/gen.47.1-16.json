@@ -1,0 +1,329 @@
+{
+  "unit_id": "gen.47.1-16",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:24:19Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.47.1-16.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.47.4-6",
+        "question_ko": "열어 본 칠십인역은 바로의 허락(\"고센 땅에 살게 하여라 … 가축을 맡겨라\")을 4절에 두고, 그 뒤에 \"야곱과 그의 아들들이 이집트로 요셉에게 왔고 바로가 들었다\"를 더한 다음 5·6절을 잇는다. MT는 이 문장이 없고 순서가 다르다. 각주 후보."
+      },
+      {
+        "verses": "Gen.47.12",
+        "question_ko": "MT \"어린것들의 입대로\"(לְפִי הַטָּף) 대 열어 본 칠십인역 \"사람 수대로 곡식\"(κατὰ σῶμα)."
+      },
+      {
+        "verses": "Gen.47.16",
+        "question_ko": "열어 본 칠십인역은 \"너희에게 빵을 주겠다\"로 목적어를 밝힌다. MT에는 \"주겠다\"의 목적어가 없다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:21:37.960526+00:00",
+        "excerpt": "Gen.47.2 וּמִקְצֵ֣ה אֶחָ֔יו ; Gen.47.6 אַנְשֵׁי־חַ֔יִל וְשַׂמְתָּ֛ם שָׂרֵ֥י מִקְנֶ֖ה ; Gen.47.9 יְמֵי֙ שְׁנֵ֣י מְגוּרַ֔י ; Gen.47.12 לֶ֖חֶם לְפִ֥י הַטָּֽף׃",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 47 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN47.htm",
+        "accessed_utc": "2026-12-22T20:21:14Z",
+        "excerpt": "4 … Εἶπε δὲ Φαραὼ τῷ Ἰωσὴφ, Κατοικείτωσαν ἐν γῇ Γεσέμ· εἰ δὲ ἐπίστῃ, ὅτι εἰσὶν ἐν αὐτοῖς ἄνδρες δυνατοὶ, κατάστησον αὐτοὺς ἄρχοντας τῶν ἐμῶν κτηνῶν. Ἦλθον δὲ εἰς Αἴγυπτον πρὸς Ἰωσὴφ Ἰακὼβ, καὶ οἱ υἱοὶ αὐτοῦ· καὶ ἤκουσε Φαραὼ βασιλεὺς Αἰγύπτου. 5 Καὶ εἶπε Φαραὼ πρὸς Ἰωσὴφ, λέγων, ὁ πατήρ σου, καὶ οἱ ἀδελφοί σου, ἥκασι πρὸς σέ. 6 … ἐν τῇ βελτίστῃ γῇ κατοίκισον ; 9 ἃς παροικῶ ; 12 σῖτον κατὰ σῶμα ; 13 ἐξέλιπε δὲ ἡ γῆ Αἰγύπτου ; 16 καὶ δώσω ὑμῖν ἄρτους",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "4-6절은 순서와 문장이 모두 다르다. MT에서는 바로가 형제들의 청을 듣고도 요셉에게 \"네 아버지와 형제들이 왔다\"고 처음처럼 말하여 이음이 매끄럽지 않다. 어느 쪽이 앞선 꼴인지는 이 자료로 정할 수 없다. 본문은 MT를 따르고 각주 후보로 둔다. 16절은 뜻이 통하도록 \"빵\"을 보충한다. 이 단위에는 complex_markup이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "47:8 이유의 셈 오류",
+        "47:3 en \"his brothers\" 모호",
+        "47:9 en이 RSV/ESV와 비슷(기억에 따른 지적)",
+        "47:9 ko \"누린\" 첨가",
+        "47:12 ko \"딸린\" 첨가",
+        "47:4-6 칠십인역 발췌 생략"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "새로 씀",
+        "고침",
+        "삭제",
+        "발췌 채움"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "47:13 ko 까닭의 걸림",
+        "47:3 en",
+        "47:8 셈",
+        "47:9 en, ko",
+        "47:16 보충 각주 없음",
+        "47:12 ko",
+        "47:11 ko \"그들에게\" 누락",
+        "47:8 ko 어색",
+        "47:15 ko \"우리\"",
+        "47:1 설명"
+      ],
+      "fixed": [
+        "고침",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "각주 추가",
+        "A와 같이",
+        "고침",
+        "고침",
+        "\"저희\"",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.47.1",
+      "hebrew_sha256": "6263b196ec2a5d8f16e34a4c5df0175f0f1d562442e0134477a3de92cfdb6668",
+      "translations": {
+        "ko": "요셉이 가서 바로에게 알리며 말하였다. \"제 아버지와 제 형제들이 자기들의 양 떼와 소 떼와 자기들에게 있는 모든 것을 가지고 가나안 땅에서 왔습니다. 그들은 지금 고센 땅에 있습니다.\"",
+        "en": "Joseph went in and informed Pharaoh: \"My father and my brothers, their flocks and their herds and all that is theirs, have come from the land of Canaan; and now they are in the land of Goshen.\""
+      },
+      "reason_ko": "הִנָּם은 \"보십시오, 그들이 있습니다\"로, 지금의 상황을 알리므로 \"지금/now\"로 옮겼다.",
+      "strongest_objection_ko": "양 떼와 소 떼도 히브리어에서는 \"왔다\"의 주어이다. 한국어는 \"가지고\"로 풀었다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.2",
+      "hebrew_sha256": "553850c5e097e843ec702a770170723a3b4fff1563968c8773056b29d7b6113d",
+      "translations": {
+        "ko": "그는 자기 형제들 가운데서 다섯 사람을 데려다가 바로 앞에 세웠다.",
+        "en": "From the whole number of his brothers he took five men and presented them before Pharaoh."
+      },
+      "reason_ko": "מִקְצֵה는 \"~의 끝에서, 전체 가운데서\"이다.",
+      "strongest_objection_ko": "다섯이 누구인지, 어떻게 골랐는지는 본문이 말하지 않는다.",
+      "current_opinion_ko": "덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.3",
+      "hebrew_sha256": "3e328ba9d00c7ee7a283fdaca53854b8e7819dc01379237edc6347bbd0c10c52",
+      "translations": {
+        "ko": "바로가 요셉의 형제들에게 말하였다. \"너희의 생업이 무엇이냐?\" 그들이 바로에게 말하였다. \"당신의 종들은 양을 치는 목자입니다. 저희도 그렇고 저희 조상들도 그러하였습니다.\"",
+        "en": "\"What is your work?\" Pharaoh said to Joseph's brothers. They told Pharaoh, \"Your servants are shepherds of flocks, both we and our fathers.\""
+      },
+      "reason_ko": "46:33의 물음이 그대로 나온다. 형제들은 요셉이 일러 준 \"가축을 기르는 사람\"이 아니라 \"목자\"라고 대답한다.",
+      "strongest_objection_ko": "רֹעֵה는 단수 꼴이다. \"요셉의/Joseph's\"는 히브리어 \"그의\"를 밝힌 말이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.4",
+      "hebrew_sha256": "3cae285b3d0a356885fd24be0b7aaf1a54f1c1b3cb51f6aca2dd195e64ffb7ad",
+      "translations": {
+        "ko": "그들이 또 바로에게 말하였다. \"저희는 이 땅에 나그네로 머물려고 왔습니다. 가나안 땅에 기근이 심하여 당신의 종들의 양 떼가 뜯을 풀밭이 없기 때문입니다. 그러니 이제 부디 당신의 종들이 고센 땅에 살게 해 주십시오.\"",
+        "en": "They said to Pharaoh, \"It is to sojourn in the land that we have come, because there is no pasture for your servants' flocks, so heavy is the famine in the land of Canaan. And now, please, let your servants live in the land of Goshen.\""
+      },
+      "reason_ko": "גּוּר는 나그네로 머무름이다. 9절의 מְגוּרַי와 같은 뿌리이다. כָּבֵד는 43:1과 같은 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "37:1과 같이 \"나그네\"를 살린다.",
+      "reconsider_if_ko": "גּוּר의 용어를 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.5",
+      "hebrew_sha256": "36fd9509293518b2818c70c7055a339f030969f637020f537cdcd7b0b4ab10b3",
+      "translations": {
+        "ko": "바로가 요셉에게 말하였다. \"네 아버지와 네 형제들이 너에게 왔구나.",
+        "en": "Then Pharaoh said to Joseph, \"Your father and your brothers have come to you."
+      },
+      "reason_ko": "바로가 형제들이 아니라 요셉에게 대답한다. 말은 6절로 이어진다.",
+      "strongest_objection_ko": "앞 절들과의 이음이 매끄럽지 않다.",
+      "current_opinion_ko": "MT의 순서를 지킨다.",
+      "reconsider_if_ko": "4-6절의 순서에 관한 히브리어 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 4-6절의 순서가 다르며, \"야곱과 그의 아들들이 이집트로 요셉에게 왔고, 이집트 왕 바로가 들었다\"는 문장이 더 있다.",
+          "en": "The Septuagint has verses 4-6 in a different order, with the added sentence \"And Jacob and his sons came to Joseph in Egypt, and Pharaoh king of Egypt heard of it.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.47.6",
+      "hebrew_sha256": "ed9611819270db9652f9d69bb6495295f7033f2af2eea76016697d1dd9b3267e",
+      "translations": {
+        "ko": "이집트 땅이 네 앞에 있다. 그 땅의 가장 좋은 곳에 네 아버지와 네 형제들을 살게 하여라. 그들이 고센 땅에 살게 하여라. 그리고 그들 가운데 유능한 사람들이 있는 줄 알거든, 그들을 세워 내 가축을 맡는 우두머리로 삼아라.\"",
+        "en": "The land of Egypt lies before you: settle your father and your brothers in the best of the land. Let them live in the land of Goshen; and if you know that there are capable men among them, set them as chiefs over the livestock that is mine.\""
+      },
+      "reason_ko": "מֵיטַב הָאָרֶץ는 땅의 가장 좋은 부분이다. אַנְשֵׁי־חַיִל은 능력 있는 사람들이다.",
+      "strongest_objection_ko": "חַיִל은 \"힘, 용맹\"으로도 옮긴다.",
+      "current_opinion_ko": "일을 맡기는 자리이므로 \"유능한\"으로 둔다.",
+      "reconsider_if_ko": "חַיִל의 용어를 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.7",
+      "hebrew_sha256": "214686e2d91467fab8cae889fe42fc65d8cd8163017a439b643d39a59b8ba51e",
+      "translations": {
+        "ko": "요셉이 자기 아버지 야곱을 데려와 바로 앞에 세우니, 야곱이 바로를 축복하였다.",
+        "en": "Then Joseph brought in Jacob his father and stood him before Pharaoh, and Jacob blessed Pharaoh."
+      },
+      "reason_ko": "בֵּרַךְ는 10절에 되풀이되어 만남을 앞뒤로 감싼다.",
+      "strongest_objection_ko": "인사의 말로 \"문안하였다\"로 읽을 수도 있다.",
+      "current_opinion_ko": "낱말 뜻대로 \"축복하다\"로 둔다.",
+      "reconsider_if_ko": "인사로 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.8",
+      "hebrew_sha256": "366523c7190fbf1f7c4f3bb92caed733d23246816255d4c11064f747dde4b700",
+      "translations": {
+        "ko": "바로가 야곱에게 말하였다. \"그대가 살아온 햇수가 얼마나 되는가?\"",
+        "en": "Pharaoh said to Jacob, \"How many are the days of the years of your life?\""
+      },
+      "reason_ko": "יְמֵי שְׁנֵי חַיֶּיךָ는 글자대로 \"네 삶의 해들의 날들\"이다. יְמֵי שְׁנֵי가 9절에 세 번 나오며, 두 번은 \"삶\", 한 번은 \"나그네살이\"와 함께 쓰인다.",
+      "strongest_objection_ko": "\"그대\"는 나이 많은 이를 대하는 말투로 고른 것이다.",
+      "current_opinion_ko": "한국어 말투에 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.9",
+      "hebrew_sha256": "b82dc5bcd1b5d4dc86a3cf5321330a9784c3ae3b8af33da6063df3b981061496",
+      "translations": {
+        "ko": "야곱이 바로에게 말하였다. \"제가 나그네로 살아온 햇수의 날은 백삼십 년입니다. 제가 살아온 햇수의 날은 짧고 험하였으며, 제 조상들이 나그네로 살던 날에 살아온 햇수의 날에는 미치지 못합니다.\"",
+        "en": "Jacob said to Pharaoh, \"The days of the years of my sojourning are a hundred and thirty years. The days of the years of my life have been few and hard; they do not come up to the days of the years that my fathers lived, in the days of their sojourning.\""
+      },
+      "reason_ko": "מְגוּרִים은 37:1에서 이삭을 두고 쓴 말이다. רָעִים은 \"나쁜, 괴로운\"이다.",
+      "strongest_objection_ko": "한국어 \"짧고\"는 \"적고\"를, \"험하였다\"는 \"나빴다\"를 풀어 쓴 말이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "רַע를 \"악하다\"로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.10",
+      "hebrew_sha256": "8dec12a5ce631da86050e8eb63ffb554b504ad8663fafcc878a79c3976577e16",
+      "translations": {
+        "ko": "그리고 야곱은 바로를 축복하고 바로 앞에서 물러 나왔다.",
+        "en": "And Jacob blessed Pharaoh and went out from Pharaoh's presence."
+      },
+      "reason_ko": "7절의 축복이 되풀이된다. \"바로 앞에서 물러 나왔다\"는 41:46의 요셉에게도 쓰인 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "7절과 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.11",
+      "hebrew_sha256": "1ecd2b0bd1bed020b2e06d2f4794ca0c1fd95346299e943e3b50db676f4a70b8",
+      "translations": {
+        "ko": "요셉은 바로가 명령한 대로 자기 아버지와 형제들을 자리 잡고 살게 하고, 이집트 땅의 가장 좋은 곳, 라암셋 땅에 그들에게 소유지를 주었다.",
+        "en": "So Joseph settled his father and his brothers and gave them a holding in the land of Egypt, in the best of the land, in the land of Rameses, as Pharaoh had commanded."
+      },
+      "reason_ko": "אֲחֻזָּה는 붙들어 가진 땅이다. 형제들은 나그네로 머물기를 청하였으나 소유지를 받는다.",
+      "strongest_objection_ko": "라암셋 땅이 고센과 같은 곳인지는 본문이 밝히지 않는다.",
+      "current_opinion_ko": "두 이름을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.12",
+      "hebrew_sha256": "dff8aa1e017a791fb48674bea58e03a39c68a3eb2c870b30f39c031da5fa854d",
+      "translations": {
+        "ko": "요셉은 자기 아버지와 형제들과 아버지의 온 집안에, 어린것들의 수에 따라 빵을 대어 먹여 살렸다.",
+        "en": "And Joseph provided his father and his brothers and all his father's household with bread, according to the mouths of the little ones."
+      },
+      "reason_ko": "כִּלְכֵּל은 45:11의 약속과 같은 동사이다. לְפִי הַטָּף는 \"어린것들의 입에 따라\"이다.",
+      "strongest_objection_ko": "לְפִי는 단순히 \"~에 따라\"이며 \"입\"을 살릴지는 갈린다.",
+      "current_opinion_ko": "한국어는 수로, 영어는 입으로 옮겼으나 뜻은 같다.",
+      "reconsider_if_ko": "하나로 맞추기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.13",
+      "hebrew_sha256": "03da87f7a0ccdf5a02534f20c809655e89f3fcb6d3eadd8c7d21f49b60679bcf",
+      "translations": {
+        "ko": "온 땅에 빵이 없었으니, 기근이 매우 심하였기 때문이다. 이집트 땅과 가나안 땅이 기근 때문에 기진하였다.",
+        "en": "There was no bread in all the land, for the famine was very heavy; and the land of Egypt and the land of Canaan wasted away because of the famine."
+      },
+      "reason_ko": "וַתֵּלַהּ는 지쳐 힘을 잃음이다. 여기서부터 이야기가 이집트 백성에게로 옮겨 간다.",
+      "strongest_objection_ko": "וַתֵּלַהּ는 드문 낱말로 뜻은 문맥에 기댄다.",
+      "current_opinion_ko": "\"기진하다\"로 옮긴다.",
+      "reconsider_if_ko": "낱말 뜻에 관한 다른 증거가 있을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.14",
+      "hebrew_sha256": "a32b2384568db668d5f62ca1019ccc23fdbcd273b277e8f2cdd8a6f343865d71",
+      "translations": {
+        "ko": "요셉은 사람들이 산 곡식 값으로 이집트 땅과 가나안 땅에 있는 돈을 모두 거두어들였고, 그 돈을 바로의 집으로 가져갔다.",
+        "en": "Joseph gathered up all the silver that was to be found in the land of Egypt and in the land of Canaan, in return for the grain they were buying, and Joseph brought the silver into Pharaoh's house."
+      },
+      "reason_ko": "לִקֵּט은 주워 모음이다. 42-44장과 같이 כֶּסֶף를 \"돈/silver\"로 옮겼다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "앞 장들과 맞춘다.",
+      "reconsider_if_ko": "כֶּסֶף의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.15",
+      "hebrew_sha256": "57d432a624b08ef2d8e0e890318e4e343ead067712c001dd5d1a868171e3fb86",
+      "translations": {
+        "ko": "이집트 땅과 가나안 땅에서 돈이 떨어지자, 모든 이집트 사람이 요셉에게 와서 말하였다. \"저희에게 빵을 주십시오. 돈이 떨어졌다고 저희가 어찌 당신 앞에서 죽어야 합니까?\"",
+        "en": "When the silver was used up from the land of Egypt and from the land of Canaan, all the Egyptians came to Joseph, saying, \"Give us bread! Why should we die in front of you? For the silver is gone.\""
+      },
+      "reason_ko": "תָּמַם과 אָפֵס는 모두 다하여 없어짐이다. נֶגְדֶּךָ는 \"당신 앞에서\"이다.",
+      "strongest_objection_ko": "한국어는 \"돈이 떨어졌기 때문입니다\"를 물음 속에 묶었다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "까닭의 절을 따로 두기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.16",
+      "hebrew_sha256": "fdca3eef0776d2f10b0ae3f0edebcb7b2330c015ed958055bc1e84053369db5e",
+      "translations": {
+        "ko": "요셉이 말하였다. \"돈이 떨어졌거든 여러분의 가축을 내놓으십시오. 여러분의 가축을 받고 빵을 주겠습니다.\"",
+        "en": "\"Hand over your livestock,\" said Joseph, \"and I will give you bread in exchange for your livestock, if the silver is gone.\""
+      },
+      "reason_ko": "הָבוּ는 15절의 הָבָה와 같은 동사로, 달라는 말에 내라는 말로 응한다.",
+      "strongest_objection_ko": "\"빵\"은 히브리어에 없고 17절과 열어 본 칠십인역에 나온다.",
+      "current_opinion_ko": "뜻이 통하도록 보충한다.",
+      "reconsider_if_ko": "보충을 빼기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"빵\"은 히브리어에 없는 보충이며, 칠십인역에는 있다.",
+          "en": "\"Bread\" is supplied; the Hebrew lacks it, the Septuagint has it."
+        }
+      ]
+    }
+  ]
+}
