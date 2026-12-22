@@ -1,0 +1,329 @@
+{
+  "unit_id": "gen.47.17-31",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:26:05Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.47.17-31.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.47.18-19",
+        "question_ko": "18절 MT \"저희가 내 주께 숨기지 않겠습니다\" 대 열어 본 칠십인역 \"저희가 내 주에게서 멸망하지 않게 해 주십시오\"(μή ποτε ἐκτριβῶμεν). 19절에는 칠십인역에 \"저희가 씨를 뿌리도록\"(ἵνα σπείρωμεν)이 더 있다."
+      },
+      {
+        "verses": "Gen.47.21",
+        "question_ko": "MT \"백성을 성읍들로 옮겼다\"(הֶעֱבִיר … לֶעָרִים) 대 열어 본 칠십인역 \"백성을 그의 종으로 삼았다\"(κατεδουλώσατο … εἰς παῖδας). 히브리어로는 글자 모양이 비슷한 낱말들의 차이로 설명할 수 있다. 각주 후보."
+      },
+      {
+        "verses": "Gen.47.24",
+        "question_ko": "MT 끝의 \"너희 어린것들이 먹을 것\"이 열어 본 칠십인역에는 따로 없다."
+      },
+      {
+        "verses": "Gen.47.31",
+        "question_ko": "MT \"침상 머리에서\"(הַמִּטָּה) 대 열어 본 칠십인역 \"그의 지팡이 끝에\"(τῆς ῥάβδου). 같은 자음 המטה를 달리 읽은 것이다. 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:22:53.341435+00:00",
+        "excerpt": "Gen.47.21 וְאֶ֨ת־הָעָ֔ם הֶעֱבִ֥יר אֹת֖וֹ לֶעָרִ֑ים ; Gen.47.25 נִמְצָא־חֵן֙ בְּעֵינֵ֣י אֲדֹנִ֔י ; Gen.47.31 וַיִּשְׁתַּ֥חוּ יִשְׂרָאֵ֖ל עַל־רֹ֥אשׁ הַמִּטָּֽה׃",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 47 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN47.htm",
+        "accessed_utc": "2026-12-22T20:22:25Z",
+        "excerpt": "17 ἐξέθρεψεν αὐτοὺς ἐν ἄρτοις ; 18 μή ποτε ἐκτριβῶμεν ἀπὸ τοῦ κυρίου ἡμῶν ; 19 δὸς σπέρμα, ἵνα σπείρωμεν ; 21 Καὶ τὸν λαὸν κατεδουλώσατο αὐτῷ εἰς παῖδας ; 24 εἰς βρῶσιν ὑμῖν, καὶ πᾶσι τοῖς ἐν τοῖς οἴκοις ὑμῶν ; 30 θάψεις με ἐν τῷ τάφῳ αὐτῶν ; 31 προσεκύνησεν Ἰσραὴλ ἐπὶ τὸ ἄκρον τῆς ῥάβδου αὐτοῦ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "21절에서 19·25절의 \"종이 되겠다\"는 말은 칠십인역과 어울리고, 성읍으로 옮겼다는 MT도 \"이 끝에서 저 끝까지\"라는 말과 어울린다. 이 자료로는 정할 수 없어 MT를 본문에 두고 칠십인역을 각주 후보로 둔다. 31절은 모음의 차이이며 병상 장면(48:2)이 이어지므로 MT를 따른다. 29절의 complex_markup은 낱말 형태에 관한 OSHB 주이며 케티브/케레가 아니다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "47:31 각주 \"기대어\" 근거 없음",
+        "47:30 en이 NRSV와 비슷(기억에 따른 지적)",
+        "47:31 ko \"야곱\"과 \"이스라엘\"",
+        "47:18 en \"cattle\" 좁음",
+        "47:31 이유 \"꿈에서부터\"",
+        "47:18-19 칠십인역 차이 누락",
+        "47:24 이유의 낱말",
+        "47:29 \"첫\" 오류",
+        "47:18 돈/silver 차이"
+      ],
+      "fixed": [
+        "삭제",
+        "새로 씀",
+        "\"이스라엘\"로 맞춤",
+        "\"livestock\"",
+        "고침",
+        "추가",
+        "고침",
+        "삭제",
+        "고치지 않음: 42장부터의 방침(ko 문맥, en 글자 뜻)이며 42:25에 밝힘"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "47:31 각주, ko 이름",
+        "47:24 en/ko",
+        "47:21 ko 주어 없음",
+        "47:25 다른 읽기의 시제",
+        "47:18 en",
+        "47:18-19 이문",
+        "47:30 en",
+        "47:31 이유",
+        "47:29 \"첫\"",
+        "47:29 ko \"그에게\""
+      ],
+      "fixed": [
+        "A와 같이",
+        "새로 씀",
+        "\"요셉은\" 보충하고 밝힘",
+        "고침",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.47.17",
+      "hebrew_sha256": "bfb0630bfd479984f81942852719026503fe6b59d27ea5296ec2ef0515b11ee1",
+      "translations": {
+        "ko": "그들이 자기들의 가축을 요셉에게 끌고 왔다. 요셉은 말과 양 떼와 소 떼와 나귀를 받고 그들에게 빵을 주었다. 그해에 그는 그들의 모든 가축을 받고 빵으로 그들을 돌보았다.",
+        "en": "They brought their livestock to Joseph, and Joseph gave them bread in return for the horses, the flocks, the herds and the donkeys. That year he saw them through with bread in return for all their livestock."
+      },
+      "reason_ko": "בְּ는 값을 나타내는 \"~을 받고\"이다. וַיְנַהֲלֵם은 이끌다, 돌보며 데려가다이다.",
+      "strongest_objection_ko": "נָהַל은 양 떼를 이끄는 데 쓰는 말로, \"먹여 살리다\"는 문맥의 뜻이다.",
+      "current_opinion_ko": "\"돌보다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.18",
+      "hebrew_sha256": "84a994f692fcd9e91e7f1b1ebc8e17c39b0db48f5504f19797bc9eac5666930d",
+      "translations": {
+        "ko": "그해가 지나고 이듬해에 그들이 요셉에게 와서 말하였다. \"저희가 내 주께 숨기지 않겠습니다. 돈은 다 떨어졌고 가축 떼도 내 주의 것이 되었으니, 내 주 앞에 저희 몸과 저희 땅 말고는 남은 것이 없습니다.",
+        "en": "When that year was over, they came to him the second year and said to him, \"We will not hide from my lord that the silver is all gone and the livestock belongs to my lord. Nothing is left before my lord except our bodies and our land."
+      },
+      "reason_ko": "גְּוִיָּה는 몸으로, 산 몸과 주검에 모두 쓰인다. שָּׁנָה הַשֵּׁנִית는 그다음 해이다.",
+      "strongest_objection_ko": "כִּי אִם은 \"다만\"이나 \"숨기지 않고 말하건대\"로 읽을 수 있다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.19",
+      "hebrew_sha256": "e40b916008a5d6cc17198c6568d777a5058a639254fa2cbbf6ec024716eaa23e",
+      "translations": {
+        "ko": "저희가 저희 땅과 함께 어찌 당신 눈앞에서 죽어야 합니까? 빵을 받고 저희와 저희 땅을 사십시오. 저희가 저희 땅과 함께 바로의 종이 되겠습니다. 씨앗을 주십시오. 그러면 저희가 죽지 않고 살 것이며, 땅도 황폐해지지 않을 것입니다.\"",
+        "en": "Why should we die before your eyes, both we and our land? Buy us and our land for bread, and we with our land will be slaves to Pharaoh. Give us seed, so that we may live and not die, and the land not lie waste.\""
+      },
+      "reason_ko": "땅도 \"죽는다\"고 말한다. נִחְיֶה וְלֹא נָמוּת는 42:2, 43:8의 말이다. עֲבָדִים은 여기서 매인 신분이다.",
+      "strongest_objection_ko": "땅이 \"종\"이 된다는 말은 바로에게 매인다는 뜻이다.",
+      "current_opinion_ko": "히브리어의 겹친 말을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.20",
+      "hebrew_sha256": "dfc83e1b66d89d90138ca339ccbb3613ab9109e943274e7592c5954a73168759",
+      "translations": {
+        "ko": "요셉이 이집트의 모든 땅을 바로를 위하여 사들였다. 기근이 그들을 짓눌러 이집트 사람들이 저마다 자기 밭을 팔았기 때문이다. 그리하여 그 땅이 바로의 것이 되었다.",
+        "en": "So Joseph bought all the land of Egypt for Pharaoh, because the Egyptians each sold his field, so hard did the famine press on them; and the land became Pharaoh's."
+      },
+      "reason_ko": "חָזַק עֲלֵהֶם은 기근이 그들에게 거셌다는 말이다. 까닭의 절이 두 번 겹친다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.21",
+      "hebrew_sha256": "9b4315f78696327236e6dd26a1690c29afc6bde55771f045f6e60d7dd9206866",
+      "translations": {
+        "ko": "요셉은 백성을 이집트 경계 이 끝에서 저 끝까지 성읍들로 옮겨 살게 하였다.",
+        "en": "As for the people, he moved them into the cities, from one end of Egypt's border to the other."
+      },
+      "reason_ko": "הֶעֱבִיר … לֶעָרִים은 \"성읍들로 옮겼다\"이다.",
+      "strongest_objection_ko": "왜 옮겼는지는 본문이 말하지 않는다. \"살게\"와 주어 \"요셉\"은 보충이다.",
+      "current_opinion_ko": "MT를 따르고 다른 읽기는 각주에 둔다.",
+      "reconsider_if_ko": "칠십인역을 뒷받침하는 히브리어 증거(먼저 사마리아 오경을 확인할 것; 이번에는 열어 보지 않음)가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"백성을 그의 종으로 삼았다\"로 읽는다.",
+          "en": "The Septuagint reads \"and he made the people slaves to him.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.47.22",
+      "hebrew_sha256": "1104d1865d8efabd3e6b5603a3b30998f67a7bc11cc5b13444f335bd05899405",
+      "translations": {
+        "ko": "다만 제사장들의 땅은 사지 않았다. 제사장들에게는 바로가 정해 준 몫이 있어서, 바로가 준 그 몫을 먹고 살았기 때문이다. 그래서 그들은 자기들의 땅을 팔지 않았다.",
+        "en": "Only the land of the priests he did not buy, because the priests had a fixed allotment from Pharaoh and ate from the allotment Pharaoh gave them; that is why they did not sell their land."
+      },
+      "reason_ko": "חֹק는 여기서 정해진 몫이고 26절에서는 규정이다.",
+      "strongest_objection_ko": "같은 낱말이 두 절에서 다르게 옮겨진다.",
+      "current_opinion_ko": "문맥에 맞는 뜻을 고른다.",
+      "reconsider_if_ko": "חֹק를 한 말로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.23",
+      "hebrew_sha256": "668725d8de1b12570ce4fd9c30367090911a88644eff8020fe5b13d7f7f89dff",
+      "translations": {
+        "ko": "요셉이 백성에게 말하였다. \"보십시오, 오늘 내가 여러분과 여러분의 땅을 바로를 위하여 샀습니다. 자, 여기 여러분이 쓸 씨앗이 있으니 땅에 씨를 뿌리십시오.",
+        "en": "Joseph said to the people, \"See, today I have bought you, and your land, for Pharaoh. Here is seed for you; sow the ground."
+      },
+      "reason_ko": "הֵא는 물건을 건네며 하는 말 \"자, 여기\"이다. 말은 24절로 이어진다.",
+      "strongest_objection_ko": "한국어 높임은 16절에 맞춘 말투이다.",
+      "current_opinion_ko": "없음.",
+      "reconsider_if_ko": "요셉의 말투를 달리 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.24",
+      "hebrew_sha256": "88d0eaec888165b379beb4126a3094445c78a91456936cf7f18a389346034c25",
+      "translations": {
+        "ko": "소출이 나면 오분의 일은 바로에게 바치고, 오분의 사는 여러분의 것이니, 밭에 뿌릴 씨앗과 여러분과 여러분 집안 식구들의 양식과 여러분 어린것들이 먹을 것으로 삼으십시오.\"",
+        "en": "At each harvest you shall give a fifth to Pharaoh, and four parts shall be your own, as seed for the field, as food for you and for those in your houses, and for your little ones to eat.\""
+      },
+      "reason_ko": "אַרְבַּע הַיָּדֹת는 \"네 몫\"이다. חֲמִישִׁית는 41:34의 동사 חִמֵּשׁ와 같은 뿌리이다.",
+      "strongest_objection_ko": "한국어 \"오분의 사\"는 \"네 몫\"을 풀어 쓴 말이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.25",
+      "hebrew_sha256": "8d6edb862fa76107bdb2ef4290d06555d0c5c3e5c44e2b8547785c7c79eb5bf0",
+      "translations": {
+        "ko": "그들이 말하였다. \"당신께서 저희를 살려 주셨습니다. 저희가 내 주의 눈에 들기를 바랍니다. 저희는 바로의 종이 되겠습니다.\"",
+        "en": "They said, \"You have kept us alive! May we find favor in my lord's eyes, and we will be Pharaoh's slaves.\""
+      },
+      "reason_ko": "הֶחֱיִתָנוּ는 \"당신이 우리를 살게 하였다\"이다. מָצָא חֵן은 39:4와 같은 말이다.",
+      "strongest_objection_ko": "נִמְצָא־חֵן은 \"은혜를 입을 것입니다\"로 읽을 수도 있다.",
+      "current_opinion_ko": "바람으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.26",
+      "hebrew_sha256": "99329b3c843c85f57b0d8cbc3b4c746040df36be15d7c39686d0ca718c186acb",
+      "translations": {
+        "ko": "요셉은 이집트 땅에 대하여 오분의 일은 바로의 것이라는 규정을 세웠고, 그것이 오늘날까지 이른다. 다만 제사장들의 땅만은 바로의 것이 되지 않았다.",
+        "en": "And Joseph made it a statute over the land of Egypt, standing to this day, that a fifth is Pharaoh's; the land of the priests alone did not become Pharaoh's."
+      },
+      "reason_ko": "עַד־הַיּוֹם הַזֶּה는 이야기하는 이의 때를 가리킨다.",
+      "strongest_objection_ko": "לְפַרְעֹה לַחֹמֶשׁ의 짜임은 어렵다.",
+      "current_opinion_ko": "24절에 비추어 오분의 일을 바치는 규정으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.27",
+      "hebrew_sha256": "dd17ae4096459c0939c6215251176f4c483a4e48df9c603c076578ccee3bb69c",
+      "translations": {
+        "ko": "이스라엘은 이집트 땅, 고센 땅에 살았다. 그들은 거기에 소유를 얻고, 번성하여 매우 많아졌다.",
+        "en": "Israel lived in the land of Egypt, in the land of Goshen; they gained holdings in it, and were fruitful and multiplied greatly."
+      },
+      "reason_ko": "וַיֵּאָחֲזוּ는 11절의 אֲחֻזָּה와 같은 뿌리이다. \"이스라엘\"은 단수로 시작하여 복수로 바뀐다.",
+      "strongest_objection_ko": "\"이스라엘\"이 야곱인지 그 집안인지는 갈린다.",
+      "current_opinion_ko": "복수 동사에 비추어 집안까지 아우른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.28",
+      "hebrew_sha256": "c12ffa8181c8c86e844324cd26b9133d5924f5e0aa36a07250c731fae9714ec8",
+      "translations": {
+        "ko": "야곱이 이집트 땅에서 십칠 년을 살았으니, 야곱의 날, 곧 그가 산 햇수는 백사십칠 년이었다.",
+        "en": "Jacob lived in the land of Egypt seventeen years; and the days of Jacob, the years of his life, came to a hundred and forty-seven years."
+      },
+      "reason_ko": "9절의 백삼십 년과 십칠 년을 더하면 백사십칠 년이다. 37:2에서 요셉이 열일곱 살이었던 것과 같은 수이다.",
+      "strongest_objection_ko": "두 \"열일곱\"의 관계는 본문이 말하지 않는다.",
+      "current_opinion_ko": "번역에는 넣지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.29",
+      "hebrew_sha256": "64db5521f4b3890070cd80d9169b7e9ca7596d568c89bf28b95b4aca594b07fb",
+      "translations": {
+        "ko": "이스라엘이 죽을 날이 가까워지자, 아들 요셉을 불러 그에게 말하였다. \"내가 네 눈에 들었다면, 부디 네 손을 내 허벅지 아래에 넣고, 나에게 인애와 진실을 베풀어라. 부디 나를 이집트에 묻지 마라.",
+        "en": "When the time drew near for Israel to die, he called his son Joseph and said to him, \"If I have found favor in your eyes, please put your hand under my thigh and show me steadfast love and faithfulness: please do not bury me in Egypt."
+      },
+      "reason_ko": "שִׂים־נָא יָדְךָ תַּחַת יְרֵכִי는 24:2의 맹세 몸짓이다. חֶסֶד וֶאֱמֶת는 24:49와 같이 \"인애와 진실\"로 옮겼다.",
+      "strongest_objection_ko": "נָא가 세 번 나오나 \"내가 네 눈에 들었다면\"에서는 따로 옮기지 않았다.",
+      "current_opinion_ko": "간청의 말투를 살린다.",
+      "reconsider_if_ko": "חֶסֶד וֶאֱמֶת의 용어를 정했을 때.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.47.29: OSHB 주 n=\"1\"(\"형태의 타당성에 의문이 있을 수 있는 곳에서 BHS가 레닌그라드 사본을 충실히 따랐고, 우리도 같은 형태를 유지한다\"는 뜻)이 יִשְׂרָאֵל 바로 뒤에 놓여 있다. 케티브/케레가 아니며 번역은 달라지지 않는다."
+      ]
+    },
+    {
+      "id": "Gen.47.30",
+      "hebrew_sha256": "ffe9940b29461253ee5dfcd5b61725af5ed8d5b0ec64429db9f73611c03b2bd2",
+      "translations": {
+        "ko": "내가 내 조상들과 함께 눕거든, 너는 나를 이집트에서 메어다가 그들의 무덤에 묻어 다오.\" 요셉이 말하였다. \"제가 아버지의 말씀대로 하겠습니다.\"",
+        "en": "Once I lie with my fathers, you are to bear me up from Egypt and bury me in their grave.\" He said, \"I myself will do as you have said.\""
+      },
+      "reason_ko": "שָׁכַב עִם־אֲבֹתַי는 죽음을 이르는 말이다. אָנֹכִי는 다짐을 힘주어 말한다.",
+      "strongest_objection_ko": "한국어는 אָנֹכִי의 강조가 덜 드러난다. 주어 \"요셉\"은 보충이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.47.31",
+      "hebrew_sha256": "d28a7c2f07a1bf888fa7d9f9f6c9d79fba193dee1421ae52f6993999f77a66b8",
+      "translations": {
+        "ko": "이스라엘이 말하였다. \"나에게 맹세하여라.\" 요셉이 그에게 맹세하니, 이스라엘이 침상 머리에서 엎드려 절하였다.",
+        "en": "\"Swear to me,\" he said; and he swore to him. Then Israel bowed down at the head of the bed."
+      },
+      "reason_ko": "הִשְׁתַּחֲוָה는 37장의 꿈에도 나온 동사이다. 누구에게 절하였는지는 말하지 않는다.",
+      "strongest_objection_ko": "הַמִּטָּה(\"침상\")의 자음은 \"지팡이\"로도 읽을 수 있다. 주어 이름은 한국어에서 보충했다.",
+      "current_opinion_ko": "MT 모음을 따른다.",
+      "reconsider_if_ko": "\"지팡이\"를 뒷받침하는 히브리어 증거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"그의 지팡이 끝에 절하였다\"로 읽는다.",
+          "en": "The Septuagint reads \"bowed down upon the top of his staff.\""
+        }
+      ]
+    }
+  ]
+}
