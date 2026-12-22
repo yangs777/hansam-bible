@@ -1,0 +1,376 @@
+{
+  "unit_id": "gen.41.20-38",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:09:06Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.41.20-38.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.41.21-22",
+        "question_ko": "열어 본 칠십인역은 21절 끝에 \"깨어나서 잠들었다\", 22절에 \"다시 보았다\"를 둔다. MT는 \"내가 깨어났다\"와 \"내가 보았다\"뿐이다."
+      },
+      {
+        "verses": "Gen.41.23",
+        "question_ko": "MT의 צְנֻמוֹת(\"바싹 마른\")에 해당하는 말이 열어 본 칠십인역에는 따로 없다."
+      },
+      {
+        "verses": "Gen.41.27",
+        "question_ko": "MT 모음은 이삭을 \"빈\"(הָרֵקוֹת)이라 하고, 열어 본 칠십인역은 \"가는\"(λεπτοὶ)이라 한다. 같은 자음을 모음만 달리하여 암소에 쓰인 הָרַקּוֹת(\"여윈\")로 읽었거나, ר/ד 차이로 הַדַּקּוֹת(\"가는\")를 읽었을 수 있다. 각주 후보."
+      },
+      {
+        "verses": "Gen.41.34",
+        "question_ko": "MT \"이집트 땅을 다섯으로 나누다/오분의 일을 거두다\"(חִמֵּשׁ) 대 열어 본 칠십인역 \"모든 소출의 오분의 일을 거두게 하라\"(복수)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:06:33.018092+00:00",
+        "excerpt": "Gen.41.27 הָרֵקוֹת שְׁדֻפוֹת הַקָּדִים ; Gen.41.34 וְחִמֵּשׁ אֶת־אֶרֶץ מִצְרַיִם ; Gen.41.38 אִישׁ אֲשֶׁר רוּחַ אֱלֹהִים בּוֹ",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 41 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN41.htm",
+        "accessed_utc": "2026-12-22T20:06:07Z",
+        "excerpt": "21 ἐξεγερθεὶς δὲ ἐκοιμήθην ; 22 Καὶ εἶδον πάλιν ἐν τῷ ὕπνῳ μου ; 23 στάχυες λεπτοὶ καὶ ἀνεμόφθοροι ; 26 Αἱ ἑπτὰ βόες αἱ καλαὶ ; 27 οἱ ἑπτὰ στάχυες οἱ λεπτοὶ καὶ ἀνεμόφθοροι ; 34 ἀποπεμπτωσάτωσαν πάντα τὰ γεννήματα τῆς γῆς Αἰγύπτου ; 35 ὑπὸ χεῖρα Φαραώ· βρώματα ἐν ταῖς πόλεσι φυλαχθήτω ; 38 ὃς ἔχει πνεῦμα Θεοῦ ἐν αὐτῷ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "21·22절의 칠십인역은 5절(\"잠들어 두 번째로 꿈을 꾸었다\")에 맞춘 풀이로 볼 수 있으나 이 자료로는 정할 수 없다. 27절의 \"빈\"과 \"여윈/가는\"은 모음만 다르거나 글자 하나가 다르다. 본문은 MT를 따르고 27절만 각주 후보로 둔다. 24절의 complex_markup은 낱말 형태에 관한 OSHB 주이며 케티브/케레가 아니다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "41:21-22 칠십인역 설명 오류(\"다시\")",
+        "41:36·30 en이 RSV/ESV와 비슷(기억)",
+        "41:31 의견 칸이 21절 ko와 어긋남",
+        "41:27 다른 읽기 설명 불완전(모음 차이)",
+        "41:35 ko/en 걸림 차이",
+        "41:32 en 까닭 약화",
+        "41:30 ko \"삼켜\" 거짓 메아리",
+        "41:38 관사 차이"
+      ],
+      "fixed": [
+        "고침",
+        "새로 씀",
+        "21절을 \"알 수 없었고\"로",
+        "세 곳에 모음 차이를 넣음",
+        "ko 고치고 칠십인역 밝힘",
+        "\"it is because\"",
+        "\"끝장낼\"",
+        "밝힘"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "41:27 다른 읽기 설명",
+        "41:30 ko \"삼켜\"",
+        "41:32 en",
+        "41:34 ko \"이렇게\" 첨가",
+        "41:38 관사",
+        "41:21 en \"down\" 첨가"
+      ],
+      "fixed": [
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "\"행동하시어\"",
+        "A와 같이",
+        "삭제"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.41.20",
+      "hebrew_sha256": "f343a25c31b67f15a39c22317fd368ffb0e5ab85b8b321b78ce6071603a6cf4c",
+      "translations": {
+        "ko": "그리고 그 여위고 흉한 암소들이 먼저 올라온 살진 암소 일곱 마리를 먹어 버렸다.",
+        "en": "And the lean, ugly cows ate up the first seven cows, the fat ones."
+      },
+      "reason_ko": "הָרִאשֹׁנוֹת는 \"처음의\", 곧 먼저 나온 것이다.",
+      "strongest_objection_ko": "\"올라온\"은 18절에서 끌어온 말이다.",
+      "current_opinion_ko": "뜻이 통하도록 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.21",
+      "hebrew_sha256": "2fdf7f48185bca7a1020bc011bc537ee25e9d3c6a0e14c218e4fa1e940af2b69",
+      "translations": {
+        "ko": "그것들이 배 속으로 들어갔으나, 들어간 줄을 알 수 없었고, 그 모습은 처음과 같이 흉하였다. 그때에 내가 깨어났다.",
+        "en": "They went inside them, yet no one could have told that they had gone in, for they looked as ugly as at the start. Then I awoke."
+      },
+      "reason_ko": "קִרְבֶּנָה는 \"그것들의 속\"이다. לֹא נוֹדַע는 알 수 없었다이다. 4절에는 없는 묘사이다.",
+      "strongest_objection_ko": "영어 for는 단순한 이음을 까닭으로 옮긴 것이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.22",
+      "hebrew_sha256": "046d4dcca87c3201ad3826a36de0fbe8c4b12c5185a81138d83f8cf5326096dc",
+      "translations": {
+        "ko": "내가 또 꿈에 보니, 한 줄기에서 잘 여물고 좋은 이삭 일곱이 올라왔다.",
+        "en": "In my dream I also saw this: seven ears, full and good, were coming up on one stalk."
+      },
+      "reason_ko": "וָאֵרֶא בַּחֲלֹמִי는 \"내가 내 꿈에서 보았다\"이다.",
+      "strongest_objection_ko": "\"또\"와 also는 히브리어에 없다. 열어 본 칠십인역은 \"다시\"라고 한다.",
+      "current_opinion_ko": "두 번째 꿈임을 드러내려고 보충한다.",
+      "reconsider_if_ko": "보충을 빼기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.23",
+      "hebrew_sha256": "4ae7c6b33f4eca0b878370f3efdda20a292f3410280fea4b0bd033fe8e656de8",
+      "translations": {
+        "ko": "또 보니, 그 뒤를 이어 바싹 마르고 가늘며 동풍에 말라붙은 이삭 일곱이 돋아났다.",
+        "en": "And look, after them sprouted seven ears, withered, thin, scorched by the east wind."
+      },
+      "reason_ko": "צְנֻמוֹת는 6절에 없던 말이다. 바로가 꿈을 더 세게 말한다.",
+      "strongest_objection_ko": "צְנֻמוֹת는 드문 낱말로 정확한 뜻은 확실하지 않다.",
+      "current_opinion_ko": "\"바싹 마른\"으로 옮긴다.",
+      "reconsider_if_ko": "צְנֻמוֹת의 뜻에 관한 증거가 있을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.24",
+      "hebrew_sha256": "c1df6e21612cdadb5dada7639311990a9c61f5b83e50799bf6c27782ab765b53",
+      "translations": {
+        "ko": "그리고 그 가는 이삭들이 좋은 이삭 일곱을 삼켜 버렸다. 내가 마술사들에게 말하였으나, 나에게 알려 주는 사람이 없었다.\"",
+        "en": "And the thin ears swallowed the seven good ears. I told this to the magicians, but not one could explain it to me.\""
+      },
+      "reason_ko": "מַגִּיד는 알려 주는 이이다. 8절의 פּוֹתֵר(\"풀이하는 이\")와 다르다.",
+      "strongest_objection_ko": "영어 explain은 \"알려 주다\"보다 풀이에 가깝다.",
+      "current_opinion_ko": "문맥상 뜻을 알려 주는 것이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.41.24: OSHB 주 n=\"1\"(\"형태의 타당성에 의문이 있을 수 있는 곳에서 BHS가 레닌그라드 사본을 충실히 따랐고, 우리도 같은 형태를 유지한다\"는 뜻)이 붙어 있다. 케티브/케레가 아니며 번역은 달라지지 않는다. 주는 절 첫머리의 הָשִׁבֳּלִים 바로 뒤에 놓여 있다."
+      ]
+    },
+    {
+      "id": "Gen.41.25",
+      "hebrew_sha256": "2419610a076c5ec267c1bfaa599585d9e7b9850d5e05e6c8c427649d5ee7c9d3",
+      "translations": {
+        "ko": "요셉이 바로에게 말하였다. \"바로의 꿈은 하나입니다. 하나님께서 하시려는 일을 바로께 알리신 것입니다.",
+        "en": "Then Joseph said to Pharaoh, \"Pharaoh's dream is a single dream. What God is about to do he has told Pharaoh."
+      },
+      "reason_ko": "עֹשֶׂה는 분사로 곧 하실 일을 나타낸다. אֶחָד הוּא는 두 꿈이 하나라는 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "28절과 짝을 이룬다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.26",
+      "hebrew_sha256": "48933d47fa36b18e2c2b331c64bc4b7be2575748f5d3dfccd9418b965305f85c",
+      "translations": {
+        "ko": "좋은 암소 일곱 마리는 일곱 해이고, 좋은 이삭 일곱도 일곱 해입니다. 그것은 하나의 꿈입니다.",
+        "en": "The seven good cows are seven years, and the seven good ears are seven years; it is one dream."
+      },
+      "reason_ko": "חֲלוֹם אֶחָד הוּא가 25절의 말을 되풀이한다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.27",
+      "hebrew_sha256": "ec9b1568dcdd53894041885cbffe52a84d897dce4732ce82d02f07f5cf8701db",
+      "translations": {
+        "ko": "그 뒤를 이어 올라온 여위고 흉한 암소 일곱 마리도 일곱 해이고, 동풍에 말라붙은 빈 이삭 일곱은 흉년 일곱 해가 될 것입니다.",
+        "en": "The seven lean, ugly cows that came up after them are seven years, and the seven empty ears scorched by the east wind will be seven years of famine."
+      },
+      "reason_ko": "הָרֵקוֹת는 \"빈\"이다. 앞에서는 이삭을 \"가는\"(דַּקּוֹת)이라 하였다. רָעָב은 굶주림, 기근이다.",
+      "strongest_objection_ko": "모음만 달리하면 \"여윈\"(הָרַקּוֹת), 글자 하나를 달리하면 \"가는\"(הַדַּקּוֹת)이 된다.",
+      "current_opinion_ko": "MT 모음을 따르고 다른 읽기는 각주에 둔다.",
+      "reconsider_if_ko": "\"가는\"을 뒷받침하는 히브리어 증거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"빈\" 대신 \"가는\"으로 읽는다.",
+          "en": "The Septuagint reads \"thin\" instead of \"empty.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.41.28",
+      "hebrew_sha256": "1916916c05ddbafc11142163a9089d9f7e1271d2ca6b1e20581cef1e38ea078b",
+      "translations": {
+        "ko": "이것이 제가 바로께 드린 말씀입니다. 하나님께서 하시려는 일을 바로께 보여 주신 것입니다.",
+        "en": "This is the word I have spoken to Pharaoh: what God is about to do he has let Pharaoh see."
+      },
+      "reason_ko": "25절의 הִגִּיד(\"알리다\") 대신 הֶרְאָה(\"보여 주다\")가 쓰였다.",
+      "strongest_objection_ko": "הַדָּבָר는 \"일\"로도 읽을 수 있다.",
+      "current_opinion_ko": "25절을 가리키는 말로 본다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.29",
+      "hebrew_sha256": "dca1d998bddca560eb6e2701e742c35893eaae195369d0ee22314c99780302cb",
+      "translations": {
+        "ko": "보십시오, 이집트 온 땅에 크게 풍족할 일곱 해가 오고 있습니다.",
+        "en": "Look, seven years are coming, years of great plenty in the whole land of Egypt."
+      },
+      "reason_ko": "שָׂבָע는 배부름, 풍족함이다. 30·31·34절에 되풀이된다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "\"풍족\"으로 통일한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.30",
+      "hebrew_sha256": "359f92cd19caeef14c8dfdd6fd089fe5b4fabc488c38bab479ee35ec28374e8c",
+      "translations": {
+        "ko": "그 뒤에 흉년 일곱 해가 일어나, 이집트 땅에서 모든 풍족함이 잊히고 기근이 그 땅을 끝장낼 것입니다.",
+        "en": "Then seven years of famine will rise up after them; in the land of Egypt all the plenty will be forgotten, and the famine will make an end of the land."
+      },
+      "reason_ko": "קָמוּ는 \"일어나다\"이다. כִּלָּה는 다하게 하다, 없애다이다.",
+      "strongest_objection_ko": "רָעָב를 \"흉년\"과 \"기근\"으로 나누어 옮겼다.",
+      "current_opinion_ko": "해를 말할 때는 \"흉년\", 그 밖에는 \"기근\"으로 둔다.",
+      "reconsider_if_ko": "רָעָב를 한 말로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.31",
+      "hebrew_sha256": "20fd4e0d762dfadbf67b40ca018759c1eafbdafc392aab04a9f57dde3782b643",
+      "translations": {
+        "ko": "뒤에 오는 그 기근 때문에 이 땅에 풍족함이 있었다는 것도 알 수 없게 될 것이니, 그 기근이 매우 심할 것이기 때문입니다.",
+        "en": "Because of that famine coming afterward, the plenty in the land will leave no trace, so severe will it be."
+      },
+      "reason_ko": "לֹא־יִוָּדַע는 21절의 לֹא נוֹדַע와 같은 동사로, 살진 암소를 먹고도 티가 나지 않은 일과 짝을 이룬다.",
+      "strongest_objection_ko": "영어 leave no trace는 \"알려지지 않다\"를 풀어 쓴 말이다.",
+      "current_opinion_ko": "21절과의 이어짐은 한국어 \"알 수 없다\"로 드러난다.",
+      "reconsider_if_ko": "두 절을 같은 말로 맞추기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.32",
+      "hebrew_sha256": "2deb890b2d888acc7620ce20e6ed4fc0a09e6d906e898e2854188b1ef1d20139",
+      "translations": {
+        "ko": "바로께서 꿈을 두 번 거듭 꾸신 것은, 이 일이 하나님께서 정하신 것이며 하나님께서 이것을 빨리 이루시려 하기 때문입니다.",
+        "en": "As for the dream coming to Pharaoh twice over, it is because the matter stands fixed by God, and God is hastening to do it."
+      },
+      "reason_ko": "נָכוֹן은 굳게 정해졌음이다. מְמַהֵר는 서두르심이다.",
+      "strongest_objection_ko": "히브리어는 \"꿈이 바로에게 두 번 되풀이되었다\"로, 꿈이 주어이다.",
+      "current_opinion_ko": "한국어는 자연스러운 꼴로 바꾸었다.",
+      "reconsider_if_ko": "꿈을 주어로 두기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.33",
+      "hebrew_sha256": "83609fad3326ad974d3972ca004933ad481e7a03cddadc72c6408cbe79c2cb4f",
+      "translations": {
+        "ko": "그러니 이제 바로께서는 슬기롭고 지혜로운 사람을 찾아 이집트 땅을 맡기십시오.",
+        "en": "So now let Pharaoh look for a discerning and wise man, and set him over the land of Egypt."
+      },
+      "reason_ko": "יֵרֶא는 \"보다\"에서 \"골라 찾다\"로 쓰였다. שִׁית עַל은 위에 세우는 것이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.34",
+      "hebrew_sha256": "8e20523d9c1d65ad38461275b20807ad4136e6fb816e2c75611885cc31caeff9",
+      "translations": {
+        "ko": "바로께서는 행동하시어 이 땅에 감독들을 세우시고, 풍족한 일곱 해 동안 이집트 땅에서 오분의 일을 거두십시오.",
+        "en": "Let Pharaoh act: let him appoint overseers over the land and take a fifth from the land of Egypt during the seven years of plenty."
+      },
+      "reason_ko": "חִמֵּשׁ는 \"다섯\"에서 나온 동사로, 오분의 일을 거두는 것으로 읽었다.",
+      "strongest_objection_ko": "חִמֵּשׁ는 \"다섯 구역으로 나누다\"나 \"대비시키다\"로도 읽을 수 있다.",
+      "current_opinion_ko": "열어 본 칠십인역도 오분의 일로 읽으므로 본문에 둔다.",
+      "reconsider_if_ko": "동사의 뜻에 관한 다른 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"이집트 땅을 다섯으로 나누십시오.\"",
+          "en": "Or \"divide the land of Egypt into five parts.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.41.35",
+      "hebrew_sha256": "2e1f6d8cf6d2213362077f5ecc076374a350c051f85ba92d0a85e4b058f777c8",
+      "translations": {
+        "ko": "그들이 앞으로 올 이 좋은 해들의 모든 양식을 모으고, 바로의 손 아래에 곡식을 성읍들의 양식으로 쌓아 두고 지키게 하십시오.",
+        "en": "Let them gather all the food of these good years that are coming, and pile up grain under Pharaoh's hand as food in the cities, and guard it."
+      },
+      "reason_ko": "תַּחַת יַד־פַּרְעֹה는 바로의 권한 아래이다. בָּר는 낟알이다.",
+      "strongest_objection_ko": "\"성읍들에 있는 양식\"이 어느 동사에 걸리는지는 갈린다. 열어 본 칠십인역은 \"지키다\"에 건다(φυλαχθήτω).",
+      "current_opinion_ko": "쌓고 지키는 두 일로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.36",
+      "hebrew_sha256": "6c3b1fc0aa3338cc3970d03dedf4fe466719295f5f1a330555b4d571d9b0f311",
+      "translations": {
+        "ko": "그 양식은 이집트 땅에 닥칠 흉년 일곱 해를 위하여 이 땅의 비축이 될 것이니, 이 땅이 기근으로 망하지 않을 것입니다.\"",
+        "en": "The food is to be held in store for the land, for the seven years of famine that will be in the land of Egypt, and the land will not be cut off by the famine.\""
+      },
+      "reason_ko": "פִּקָּדוֹן은 맡겨 둔 것, 비축이다. תִכָּרֵת는 \"끊어지다\"이다.",
+      "strongest_objection_ko": "\"망하다\"는 \"끊어지다\"를 풀어 쓴 말이다. 영어는 글자 뜻을 살렸다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.37",
+      "hebrew_sha256": "75f9d6fe7f6d07c7861e198d5a15c1ef3e66069c729a172dbb1fc6f0419f6f72",
+      "translations": {
+        "ko": "바로와 그의 모든 신하가 이 말을 좋게 여겼다.",
+        "en": "The proposal was good in the eyes of Pharaoh and in the eyes of all his servants."
+      },
+      "reason_ko": "יִיטַב בְּעֵינֵי는 \"~의 눈에 좋다\"이다.",
+      "strongest_objection_ko": "영어 proposal은 דָּבָר(\"말, 일\")를 좁힌 것이다.",
+      "current_opinion_ko": "문맥상 요셉의 제안이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.38",
+      "hebrew_sha256": "701de581f8569e02fd3927ecea55b72f561e15e2098b83ee96bfe06bf78798ea",
+      "translations": {
+        "ko": "바로가 신하들에게 말하였다. \"하나님의 영이 그 안에 있는 이런 사람을 우리가 찾을 수 있겠느냐?\"",
+        "en": "And Pharaoh said to his servants, \"Could we find anyone like this, a man in whom is the spirit of God?\""
+      },
+      "reason_ko": "רוּחַ אֱלֹהִים은 \"하나님의 영\"이다. 바로의 입에서 나온 말이다.",
+      "strongest_objection_ko": "바로의 말이므로 \"신의 영\"이나 \"신들의 영\"으로도 읽을 수 있다.",
+      "current_opinion_ko": "요셉이 하나님을 두고 한 말을 받은 것으로 보아 \"하나님의 영\"으로 둔다. 다만 25·28·32절에는 관사가 있고(הָאֱלֹהִים) 여기에는 없다.",
+      "reconsider_if_ko": "바로의 말에 나오는 אֱלֹהִים을 달리 정했을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"신의 영\".",
+          "en": "Or \"the spirit of a god.\""
+        }
+      ]
+    }
+  ]
+}
