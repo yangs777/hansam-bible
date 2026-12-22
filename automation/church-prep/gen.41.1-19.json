@@ -1,0 +1,382 @@
+{
+  "unit_id": "gen.41.1-19",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:07:44Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.41.1-19.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.41.3",
+        "question_ko": "MT \"강가에 그 암소들 곁에 섰다\"(וַתַּעֲמֹדְנָה) 대 열어 본 칠십인역 \"그 암소들 곁에서 풀을 뜯었다\"(ἐνέμοντο)."
+      },
+      {
+        "verses": "Gen.41.8",
+        "question_ko": "MT는 \"그의 꿈\"(단수)과 \"그것들을\"(복수)이 섞여 있고, 열어 본 칠십인역은 둘 다 단수이다."
+      },
+      {
+        "verses": "Gen.41.13",
+        "question_ko": "MT \"나를 되돌렸고 그를 매달았다\"(주어 없는 능동) 대 열어 본 칠십인역의 수동(\"되돌려지고 … 매달리는\")."
+      },
+      {
+        "verses": "Gen.41.14",
+        "question_ko": "MT \"그가 수염을 깎고 옷을 갈아입었다\"(단수) 대 열어 본 칠십인역 \"그들이 그를 깎아 주고 옷을 바꾸어 주었다\"(복수)."
+      },
+      {
+        "verses": "Gen.41.16",
+        "question_ko": "MT \"제가 아닙니다. 하나님께서 바로의 평안을 대답하실 것입니다\" 대 열어 본 칠십인역 \"하나님 없이는 바로의 구원/안녕(τὸ σωτήριον)이 대답되지 않을 것입니다\". 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:05:14.862777+00:00",
+        "excerpt": "Gen.41.8 אֶת־חֲלֹמ֔וֹ וְאֵין־פּוֹתֵ֥ר אוֹתָ֖ם ; Gen.41.13 אֹתִ֛י הֵשִׁ֥יב עַל־כַּנִּ֖י ; Gen.41.16 בִּלְעָדָ֑י אֱלֹהִ֕ים יַעֲנֶ֖ה אֶת־שְׁל֥וֹם פַּרְעֹֽה",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 41 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN41.htm",
+        "accessed_utc": "2026-12-22T20:04:47Z",
+        "excerpt": "3 ἐνέμοντο παρὰ τὰς βόας ; 6 ἀνεμόφθοροι ; 7 καὶ ἦν ἐνύπνιον ; 8 τὸ ἐνύπνιον αὐτοῦ, καὶ οὐκ ἦν ὁ ἀπαγγέλλων αὐτὸ ; 13 ἐμέ τε ἀποκατασταθῆναι ἐπὶ τὴν ἀρχήν μου, ἐκεῖνον δὲ κρεμασθῆναι ; 14 ἐξήγαγον αὐτὸν ἀπὸ τοῦ ὀχυρώματος, καὶ ἐξύρησαν αὐτὸν, καὶ ἤλλαξαν τὴν στολὴν αὐτοῦ ; 16 ἄνευ τοῦ Θεοῦ οὐκ ἀποκριθήσεται τὸ σωτήριον Φαραώ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "16절의 두 읽기는 모두 풀이가 하나님께 달렸다고 말하나, 요셉이 자기를 부정하는 말은 대조한 두 본문 가운데 MT에만 있다. 본문은 모두 MT를 따르고 16절만 각주 후보로 둔다. 12절의 complex_markup은 낱말 형태에 관한 OSHB 주이며 케티브/케레가 아니다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "41:12 en NIV와 비슷(기억)",
+        "41:9 en \"must\" 첨가",
+        "41:3 ko 강가의 수식",
+        "41:19 ko רַקּוֹת와 דַּקּוֹת 구별 없음",
+        "41:15 en \"only\" 첨가",
+        "41:14 발췌 부족",
+        "41:16 칠십인역 σωτήριον 뜻",
+        "41:12 OSHB 주의 자리",
+        "41:8 en \"By morning\""
+      ],
+      "fixed": [
+        "새로 씀",
+        "삭제",
+        "\"강가에서\"",
+        "\"메마른\"",
+        "삭제",
+        "추가",
+        "\"구원(안녕)\"",
+        "밝힘",
+        "\"In the morning\""
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "41:8 수에 관한 설명 오류",
+        "41:11 ko \"제\" 모호",
+        "41:9 en",
+        "41:5 ko \"다시\" 첨가",
+        "41:11-13 ko \"우리/저\" 말투",
+        "41:16 \"MT에만\" 과함",
+        "41:19 ko",
+        "41:4 이유 부정확",
+        "41:16 \"위하여\" 보충 미표시",
+        "41:1 ko הִנֵּה 누락",
+        "41:13 \"바로 앞에서\" 모호"
+      ],
+      "fixed": [
+        "\"그 꿈들\"",
+        "\"자기 나름의 풀이\"",
+        "A와 같이",
+        "삭제",
+        "\"저희\"",
+        "범위를 한정함",
+        "A와 같이",
+        "고침",
+        "밝힘",
+        "\"보니\"",
+        "\"왕 앞에서\""
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.41.1",
+      "hebrew_sha256": "ac1abba0ae1e863c3c14db545077ff8d7178d5303d12079b950070f3e39125ae",
+      "translations": {
+        "ko": "꼬박 두 해가 지나서 바로가 꿈을 꾸었는데, 보니 그가 나일강 가에 서 있었다.",
+        "en": "Two full years went by, and Pharaoh was dreaming: there he was, standing by the Nile,"
+      },
+      "reason_ko": "שְׁנָתַיִם יָמִים은 날수를 채운 두 해이다. יְאֹר는 이집트의 큰 강이다. חֹלֵם은 분사이다.",
+      "strongest_objection_ko": "יְאֹר는 \"강\"으로만 옮길 수도 있다. עַל은 \"위에\"로도 읽힌다.",
+      "current_opinion_ko": "이집트 이야기에서 뜻이 분명한 \"나일강\"으로 둔다.",
+      "reconsider_if_ko": "יְאֹר를 \"강\"으로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.2",
+      "hebrew_sha256": "059fc826f29f6f28c60ee8acac8fd460c72307be6a4aab8b459180da45d42507",
+      "translations": {
+        "ko": "보니, 보기에 아름답고 살진 암소 일곱 마리가 나일강에서 올라와 갈대밭에서 풀을 뜯었다.",
+        "en": "and look, up out of the Nile came seven cows, fine to look at and fat of flesh, and they grazed among the reeds."
+      },
+      "reason_ko": "אָחוּ는 물가의 풀밭이나 갈대밭이다. יְפוֹת מַרְאֶה는 \"보기에 아름다운\"이다.",
+      "strongest_objection_ko": "אָחוּ의 정확한 식물은 분명하지 않다.",
+      "current_opinion_ko": "\"갈대밭\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.3",
+      "hebrew_sha256": "339a42308f0e9331a84bcefbd3040781bd61174c5b8c94cff198a625976d0deb",
+      "translations": {
+        "ko": "또 보니, 그 뒤를 이어 보기에 흉하고 살이 여윈 다른 암소 일곱 마리가 나일강에서 올라와, 강가에서 그 암소들 곁에 섰다.",
+        "en": "And look, seven other cows came up after them out of the Nile, ugly to look at and thin of flesh, and they stood next to the first cows on the bank of the Nile."
+      },
+      "reason_ko": "2절과 짝을 이루는 말(아름답다/흉하다, 살지다/여위다)을 맞추었다.",
+      "strongest_objection_ko": "영어 the first는 히브리어 \"그 암소들\"을 가르기 위한 보충이다.",
+      "current_opinion_ko": "뜻이 분명하도록 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.4",
+      "hebrew_sha256": "6929379fb1e2edbe9512d484ba9cfe3186b9013ee2e134ab356091cfab77e6a6",
+      "translations": {
+        "ko": "그리고 보기에 흉하고 살이 여윈 암소들이 보기에 아름답고 살진 암소 일곱 마리를 먹어 버렸다. 그때에 바로가 깨어났다.",
+        "en": "And the cows that were ugly to look at and thin of flesh ate up the seven that were fine to look at and fat. Then Pharaoh awoke."
+      },
+      "reason_ko": "두 무리의 묘사가 거의 그대로 되풀이되나, \"살진\"에는 \"살\"(בָּשָׂר)이 빠졌다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "2·3절과 같은 말을 쓴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.5",
+      "hebrew_sha256": "ae874e2b8c6cc000f68a92bc0e91e8ec2a9bc981184447a4f5abc4bcfa9e071e",
+      "translations": {
+        "ko": "그가 잠들어 두 번째로 꿈을 꾸었다. 보니, 한 줄기에서 굵고 좋은 이삭 일곱이 올라왔다.",
+        "en": "He fell asleep and dreamed a second time: look, seven ears of grain, plump and good, were coming up on one stalk."
+      },
+      "reason_ko": "בְּרִיאוֹת는 2절의 \"살진\"과 같은 낱말로 이삭에는 \"굵은\"이 맞는다. קָנֶה는 줄기이다.",
+      "strongest_objection_ko": "같은 낱말이 다르게 옮겨져 이어짐이 덜 보인다.",
+      "current_opinion_ko": "대상에 맞는 말을 고른다.",
+      "reconsider_if_ko": "두 꿈의 낱말을 하나로 맞추기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.6",
+      "hebrew_sha256": "fe20bd49e71aafea57c0ccd32aec14affc78e018f78159452889b1f956afeb7a",
+      "translations": {
+        "ko": "또 보니, 그 뒤를 이어 가늘고 동풍에 말라붙은 이삭 일곱이 돋아났다.",
+        "en": "And look, seven ears, thin and scorched by the east wind, were sprouting after them."
+      },
+      "reason_ko": "קָדִים은 동쪽에서 부는 뜨거운 바람이다. דַּקּוֹת는 3절의 \"여윈\"과 같은 낱말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.7",
+      "hebrew_sha256": "fcb82d448488dd556ae44bab4b2a6afce482df116a27fd03fb58fb3c036bb1c4",
+      "translations": {
+        "ko": "그리고 그 가는 이삭들이 굵고 잘 여문 이삭 일곱을 삼켜 버렸다. 바로가 깨어 보니 꿈이었다.",
+        "en": "And the thin ears swallowed the seven plump, full ears. Then Pharaoh awoke, and see, it had been a dream."
+      },
+      "reason_ko": "מְלֵאוֹת는 알이 찬 것이다. וְהִנֵּה חֲלוֹם은 꿈이었음을 깨닫는 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.8",
+      "hebrew_sha256": "fd41cf9ea8803cd8cfc5d02533d212f52d6e1ed014703bc2f68ba1f0e4911c6a",
+      "translations": {
+        "ko": "아침이 되자 바로의 마음이 뒤숭숭하여, 사람을 보내어 이집트의 모든 마술사와 모든 지혜자를 불러들였다. 바로가 그들에게 자기 꿈을 이야기하였으나, 그 꿈들을 바로에게 풀이해 주는 사람이 없었다.",
+        "en": "In the morning his spirit was troubled, and he sent and summoned all the magicians of Egypt and all its wise men. Pharaoh told them his dream, but there was no one who could interpret them for Pharaoh."
+      },
+      "reason_ko": "וַתִּפָּעֶם רוּחוֹ는 마음이 흔들림이다. חַרְטֹם은 이집트의 술사이다.",
+      "strongest_objection_ko": "히브리어는 \"그의 꿈\"(단수) 뒤에 \"그것들을\"(복수)이라 한다. 한국어는 \"그 꿈들\", 영어는 them으로 살렸다.",
+      "current_opinion_ko": "두 언어에서 수의 어긋남을 그대로 둔다.",
+      "reconsider_if_ko": "어긋남을 고르게 하기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.9",
+      "hebrew_sha256": "923a2c4478f34ec010ffaebfee4a8d264892dc485485ce1714f01a76b4935e5f",
+      "translations": {
+        "ko": "그때에 술 맡은 우두머리가 바로에게 말하였다. \"제가 오늘 제 잘못들을 떠올려 아룁니다.",
+        "en": "Then the chief cupbearer spoke up to Pharaoh: \"I am bringing my offenses to mind today."
+      },
+      "reason_ko": "הִזְכִּיר는 40:14에서 요셉이 부탁한 바로 그 낱말이다. חֲטָאַי는 복수이다.",
+      "strongest_objection_ko": "40:1의 חָטָא를 \"죄를 지었다\"로 옮겼으므로 \"죄\"로 맞출 수도 있다.",
+      "current_opinion_ko": "왕 앞에서 하는 말투로 \"잘못\"을 쓴다.",
+      "reconsider_if_ko": "חטא를 한 낱말로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.10",
+      "hebrew_sha256": "47d00d4ff78a03834bab9c65e6919ad6e3a130a99a5c7fbcbe43d6fbe5342e46",
+      "translations": {
+        "ko": "바로께서 종들에게 크게 노하셔서, 저를 경호대장의 집 구금소에 가두셨습니다. 저와 빵 굽는 우두머리를 말입니다.",
+        "en": "Pharaoh was furious with his servants and put me in custody at the house of the captain of the guard, me and the chief baker."
+      },
+      "reason_ko": "40:2-3의 말이 되풀이된다. אֹתִי가 두 번 나온다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "40장과 같은 말을 쓴다.",
+      "reconsider_if_ko": "40장의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.11",
+      "hebrew_sha256": "9aae05bf2b017a91d145a8aac3829ec77703b73aaf815a01100ce5930ee54dbf",
+      "translations": {
+        "ko": "저희는 한날 밤에 꿈을 꾸었는데, 저도 그도 저마다 자기 나름의 풀이가 있는 꿈을 꾸었습니다.",
+        "en": "We dreamed a dream in a single night, he and I, each of us dreaming a dream with its own interpretation."
+      },
+      "reason_ko": "אִישׁ כְּפִתְרוֹן חֲלֹמוֹ는 40:5와 같은 구절이다.",
+      "strongest_objection_ko": "\"자기 나름의 풀이가 있는\"은 \"자기 꿈의 풀이에 맞게\"를 풀어 쓴 말이다.",
+      "current_opinion_ko": "40:5와 맞춘다.",
+      "reconsider_if_ko": "40:5의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.12",
+      "hebrew_sha256": "4c92a0c00e5c6faf103b4325319bf70904d79f700ba99b36663de3d2256236cd",
+      "translations": {
+        "ko": "거기에 경호대장의 종인 히브리 소년이 저희와 함께 있었습니다. 저희가 그에게 이야기하자 그가 저희 꿈을 풀이해 주었는데, 저마다 그 꿈에 맞게 풀이해 주었습니다.",
+        "en": "With us there was a Hebrew youth, a slave of the captain of the guard. We told him, and he interpreted our dreams for us, interpreting for each man according to his dream."
+      },
+      "reason_ko": "נַעַר는 37:2와 같이 \"소년/youth\"로 옮겼다. פָּתַר가 두 번 나온다.",
+      "strongest_objection_ko": "이때 요셉은 스물여덟 살 무렵이므로(41:46, 41:1 비교) \"소년\"이 어리게 들릴 수 있다. \"젊은 종\"으로도 읽는다.",
+      "current_opinion_ko": "37:2와의 이어짐을 살린다.",
+      "reconsider_if_ko": "נַעַר를 \"젊은이\"로 정할 때.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.41.12: OSHB 주 n=\"1\"(\"형태의 타당성에 의문이 있을 수 있는 곳에서 BHS가 레닌그라드 사본을 충실히 따랐고, 우리도 같은 형태를 유지한다\"는 뜻)이 붙어 있다. 케티브/케레가 아니며 번역은 달라지지 않는다. 주는 וַנְּסַפֶּר־לוֹ 바로 뒤에 놓여 있다."
+      ]
+    },
+    {
+      "id": "Gen.41.13",
+      "hebrew_sha256": "100541272ccfceae1307e72c4ff6dd78335acc3d9de2c1af83abbe6368160691",
+      "translations": {
+        "ko": "그리고 그가 저희에게 풀이한 그대로 되었습니다. 저는 제자리로 되돌려지고, 그는 매달렸습니다.\"",
+        "en": "And just as he interpreted for us, so it happened: I was returned to my post, and the other man was hanged.\""
+      },
+      "reason_ko": "הֵשִׁיב와 תָלָה는 능동 3인칭 단수로 \"그가 되돌리고 … 매달았다\"이다. 주어는 바로로 보인다.",
+      "strongest_objection_ko": "수동으로 바꾸면서 주어 없는 능동이 드러나지 않는다. 가까운 주어인 요셉으로 읽을 여지도 있다.",
+      "current_opinion_ko": "왕 앞에서 주어를 돌려 말하는 것으로 보아 수동으로 옮긴다.",
+      "reconsider_if_ko": "능동을 살리기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.14",
+      "hebrew_sha256": "a6c2bb0c5c045221f8b6d3cc5235844300d1ecc63ab54a24b76fa73b723478a6",
+      "translations": {
+        "ko": "바로가 사람을 보내어 요셉을 불렀다. 사람들이 그를 구덩이에서 급히 데리고 나왔고, 그는 수염을 깎고 옷을 갈아입고 바로에게 나아갔다.",
+        "en": "So Pharaoh sent and called for Joseph, and they rushed him out of the pit. He shaved and changed his clothes and came before Pharaoh."
+      },
+      "reason_ko": "בּוֹר는 40:15의 구덩이와 같은 낱말이다. גִּלַּח는 깎는 것으로 머리털도 포함할 수 있다.",
+      "strongest_objection_ko": "\"수염을\"은 히브리어에 없는 목적어이다.",
+      "current_opinion_ko": "한국어에서 목적어가 필요하므로 보충한다.",
+      "reconsider_if_ko": "머리털까지 깎은 것으로 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.15",
+      "hebrew_sha256": "53e28eb716eb18f05d019893610544bdfaa935da8ec0694b1b26f8444d4e6016",
+      "translations": {
+        "ko": "바로가 요셉에게 말하였다. \"내가 꿈을 꾸었는데, 그것을 풀이해 줄 사람이 없다. 그런데 너를 두고 하는 말을 내가 들으니, 너는 꿈을 들으면 풀이한다고 하더구나.\"",
+        "en": "Pharaoh said to Joseph, \"I dreamed a dream, and there is nobody to interpret it. But I have heard it said of you that when you hear a dream you can interpret it.\""
+      },
+      "reason_ko": "תִּשְׁמַע חֲלוֹם לִפְתֹּר אֹתוֹ는 \"네가 꿈을 들어 그것을 풀이한다\"이다.",
+      "strongest_objection_ko": "두 언어 모두 능력을 말하는 것으로 풀어 옮겼다.",
+      "current_opinion_ko": "소문의 말투로 받아들인다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.16",
+      "hebrew_sha256": "448a024d3e8b2238ca72ddbd4d22d3c5ebc173ae02803a836daa425422ec7385",
+      "translations": {
+        "ko": "요셉이 바로에게 대답하였다. \"제가 아닙니다. 하나님께서 바로의 평안을 위하여 대답하실 것입니다.\"",
+        "en": "\"Not I,\" Joseph answered Pharaoh. \"God will give an answer for Pharaoh's well-being.\""
+      },
+      "reason_ko": "בִּלְעָדָי는 \"나를 빼고, 내가 아니라\"이다. יַעֲנֶה אֶת־שְׁלוֹם은 평안의 대답을 하는 것이다.",
+      "strongest_objection_ko": "שְׁלוֹם פַּרְעֹה는 \"바로에게 좋은 대답\"으로 풀 수도 있다. 글자대로는 \"바로의 평안을 대답하실 것이다\"이며 \"위하여/for\"는 보충이다.",
+      "current_opinion_ko": "\"평안\"을 드러낸다.",
+      "reconsider_if_ko": "שָׁלוֹם의 용어를 달리 정했을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"하나님 없이는 바로의 구원(안녕)이 대답되지 않을 것입니다\"라는 뜻으로 읽는다.",
+          "en": "The Septuagint reads, in effect, \"Without God, the deliverance (welfare) of Pharaoh will not be answered.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.41.17",
+      "hebrew_sha256": "3602c1cee11213595fd209e1af64f7496deef64e87086cc79ab6c12c88f8642c",
+      "translations": {
+        "ko": "바로가 요셉에게 말하였다. \"꿈에 보니 내가 나일강 가에 서 있었다.",
+        "en": "Then Pharaoh told Joseph, \"In my dream, there I was, standing on the bank of the Nile,"
+      },
+      "reason_ko": "1절에 없던 שְׂפַת(\"가장자리\")가 더해졌다. 말은 24절까지 이어진다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "1절과의 작은 차이는 영어 bank로 드러낸다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.18",
+      "hebrew_sha256": "c25656b0004c49c5d18ea11ca5730a7df73e773a100433e6ddd9c9ab4baf0159",
+      "translations": {
+        "ko": "보니, 살지고 모습이 아름다운 암소 일곱 마리가 나일강에서 올라와 갈대밭에서 풀을 뜯었다.",
+        "en": "and look, up out of the Nile came seven cows, fat of flesh and fine in form, and they grazed among the reeds."
+      },
+      "reason_ko": "2절의 מַרְאֶה(보기) 대신 תֹּאַר(모습)가 쓰이고 순서가 바뀌었다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "차이를 그대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.41.19",
+      "hebrew_sha256": "9d057530b62ebca41b4cb819bdd86a00c8f8285d1099449ab3391ba0d58df3be",
+      "translations": {
+        "ko": "또 보니, 그 뒤를 이어 비쩍 마르고 모습이 매우 흉하며 살이 메마른 다른 암소 일곱 마리가 올라왔다. 그렇게 흉한 것은 이집트 온 땅에서 내가 본 적이 없다.",
+        "en": "And look, seven other cows came up after them, gaunt, very ugly in form and lean of flesh; in all the land of Egypt I have never seen any so ugly."
+      },
+      "reason_ko": "바로가 3절보다 더 세게 말한다. דַּלּוֹת, רַקּוֹת는 3절에 없는 낱말이다. 3절의 \"나일강에서\"가 빠졌다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "더해진 말과 빠진 말을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
