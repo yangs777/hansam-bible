@@ -1,0 +1,297 @@
+{
+  "unit_id": "gen.45.15-28",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:20:21Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.45.15-28.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.45.19",
+        "question_ko": "MT \"너는 명령을 받았다. 너희는 이렇게 하여라\"(צֻוֵּיתָה, 수동) 대 열어 본 칠십인역 \"너는 이것들을 명령하여라\"(ἔντειλαι). 각주 후보."
+      },
+      {
+        "verses": "Gen.45.22",
+        "question_ko": "MT \"은 삼백\" 대 열어 본 칠십인역 \"금 삼백\"(χρυσοὺς). 37:28에서도 같은 꼴의 차이가 있다(준비 자료 gen.37.19-36에서 연 칠십인역 37장)."
+      },
+      {
+        "verses": "Gen.45.23",
+        "question_ko": "MT \"암나귀 열 마리\" 대 열어 본 칠십인역 \"노새 열 마리\". 또 MT \"곡식과 빵과 양식\" 대 칠십인역 \"빵\"뿐."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:18:08.120875+00:00",
+        "excerpt": "Gen.45.19 וְאַתָּ֥ה צֻוֵּ֖יתָה זֹ֣את עֲשׂ֑וּ ; Gen.45.23 וְעֶ֣שֶׂר אֲתֹנֹ֡ת ; Gen.45.24 אַֽל־תִּרְגְּז֖וּ בַּדָּֽרֶךְ׃ ; Gen.45.26 וַיָּ֣פָג לִבּ֔וֹ",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 45 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN45.htm",
+        "accessed_utc": "2026-12-22T20:16:33Z",
+        "excerpt": "16 ἐχάρη δὲ Φαραὼ καὶ ἡ θεραπεία αὐτοῦ ; 17 γεμίσατε τὰ φορεῖα ὑμῶν ; 18 φάγεσθε τὸν μυελὸν τῆς γῆς ; 19 Σὺ δὲ ἔντειλαι ταῦτα· λαβεῖν αὐτοῖς ἁμάξας ; 22 τριακοσίους χρυσοὺς ; 23 καὶ δέκα ἡμιόνους, αἰρούσας ἄρτους ; 24 μὴ ὀργίζεσθε ἐν τῇ ὁδῷ ; 26 ἐξέστη τῇ διανοίᾳ Ἰακὼβ ; 28 μέγα μοι ἐστὶν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "19절의 MT는 단수 \"너\"와 복수 \"너희\"가 이어져 매끄럽지 않다. 칠십인역의 능동 명령이 읽기 쉬우나, 쉬운 쪽으로 고친 것일 수 있다. 본문은 MT를 따르고 각주 후보로 둔다. 나머지도 MT를 따른다. 이 단위에는 complex_markup이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "45:24·16·26·28 en이 NIV/ESV와 비슷(기억에 따른 지적)",
+        "45:22 \"은 삼백\"이 설명과 어긋남",
+        "45:20 en 과한 해석",
+        "45:24 ko 누락",
+        "45:19 ko לָכֶם 누락",
+        "45:26 ko 이름 보충"
+      ],
+      "fixed": [
+        "en 새로 씀",
+        "\"은 삼백 개\", 보충 밝힘",
+        "\"spare\"",
+        "고침",
+        "\"너희가 쓸\"",
+        "\"그의 마음\""
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "45:27 ko 모호",
+        "45:22 설명",
+        "45:26 en ESV와 비슷",
+        "45:22 37:28 칠십인역 근거 표시",
+        "45:17 בְּעִיר 뜻이 좁음",
+        "45:24",
+        "45:26 ko וְכִי 누락"
+      ],
+      "fixed": [
+        "고침",
+        "A와 같이",
+        "새로 씀",
+        "출처 단위를 밝힘",
+        "고침",
+        "A와 같이",
+        "\"참으로\""
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.45.15",
+      "hebrew_sha256": "6e1a1019608dace59b7d3614dc7b564d03d7f3e0662df513d6dbdf15c1752d16",
+      "translations": {
+        "ko": "요셉이 모든 형제에게 입 맞추고 그들을 안고 울었다. 그런 뒤에야 형제들이 그와 말을 나누었다.",
+        "en": "He kissed all his brothers and wept over them, and after that his brothers talked with him."
+      },
+      "reason_ko": "37:4에서 형제들은 요셉에게 평화롭게 말할 수 없었고 45:3에서는 대답할 수 없었다. 여기서 비로소 말을 나눈다.",
+      "strongest_objection_ko": "\"안고\"와 \"~야\"는 히브리어에 없다. עֲלֵיהֶם은 \"그들 위에서\"이다.",
+      "current_opinion_ko": "한국어에서 자연스럽게 옮긴다.",
+      "reconsider_if_ko": "보충을 빼기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.16",
+      "hebrew_sha256": "0fccb5e3c1da262e84b92251e25edef6cb5e2a526d3142685b3ab62ef0994d4b",
+      "translations": {
+        "ko": "\"요셉의 형제들이 왔다\"는 소식이 바로의 집에 들리자, 바로와 그의 신하들이 좋게 여겼다.",
+        "en": "Now the news was heard in the house of Pharaoh: \"Joseph's brothers have come\"; and it was good in the eyes of Pharaoh and in the eyes of his servants."
+      },
+      "reason_ko": "יִיטַב בְּעֵינֵי는 41:37과 같은 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "41:37과 맞춘다.",
+      "reconsider_if_ko": "41:37의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.17",
+      "hebrew_sha256": "14ab0501b388be7143b48d73d573e8c86170a37ebc8d0cc9f4c3fa6816e49a52",
+      "translations": {
+        "ko": "바로가 요셉에게 말하였다. \"네 형제들에게 말하여라. '너희는 이렇게 하여라. 너희 짐승들에게 짐을 싣고 가나안 땅으로 가서,",
+        "en": "Pharaoh said to Joseph, \"Tell your brothers, 'Do this: load up your animals and go, make your way to the land of Canaan."
+      },
+      "reason_ko": "בְּעִיר는 가축, 짐승을 뜻하며 여기서는 짐을 싣는 짐승이다. לְכוּ־בֹאוּ는 두 명령을 겹친 말이다.",
+      "strongest_objection_ko": "한국어는 두 명령을 \"가서\"로 묶어 18절로 잇는다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.18",
+      "hebrew_sha256": "f6c193caa3ee64ed1f4cace2162c8e6df60ef86a40bcba945970905bcae35750",
+      "translations": {
+        "ko": "너희 아버지와 너희 집안 식구들을 데리고 나에게로 오너라. 내가 너희에게 이집트 땅의 좋은 것을 줄 것이니, 너희는 그 땅의 기름진 것을 먹어라.'",
+        "en": "Fetch your father and your households and come to me. I will give you the good things of the land of Egypt, and you shall eat the fat of the land.'"
+      },
+      "reason_ko": "טוּב는 좋은 것, חֵלֶב는 기름진 부분, 곧 가장 좋은 소출이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.19",
+      "hebrew_sha256": "94b1c8f8cb854cdc046e5f17f4fcd128019088d30f4e72e86bf51ceae8db9ce3",
+      "translations": {
+        "ko": "그리고 너는 명령을 받았으니 그들에게 전하여라. '너희는 이렇게 하여라. 너희 어린것들과 너희 아내들을 위하여 이집트 땅에서 너희가 쓸 수레들을 가져가, 너희 아버지를 태워 오너라.",
+        "en": "And you are under orders to say, 'Do this: take wagons for yourselves from the land of Egypt for your little ones and your wives, and carry your father and come."
+      },
+      "reason_ko": "צֻוֵּיתָה는 단수 수동 \"네가 명령을 받았다\"이고, עֲשׂוּ부터는 복수 명령이다.",
+      "strongest_objection_ko": "\"그들에게 전하여라/to say\"는 둘을 잇기 위한 보충이다.",
+      "current_opinion_ko": "MT를 따르되 이음을 보충한다.",
+      "reconsider_if_ko": "צֻוֵּיתָה를 능동 명령으로 고칠 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"너는 이것들을 명령하여라\"로 읽는다.",
+          "en": "The Septuagint reads \"and as for you, command these things.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.45.20",
+      "hebrew_sha256": "af37cc1291664f8a58aded3808bf5d75e87470f4ba5e30e80c0d24f292695af7",
+      "translations": {
+        "ko": "너희 세간을 아까워하지 마라. 이집트 온 땅의 좋은 것이 너희 것이기 때문이다.'\"",
+        "en": "Do not let your eye spare your goods, for the good things of the whole land of Egypt are yours.'\""
+      },
+      "reason_ko": "עֵינְכֶם אַל־תָּחֹס는 \"너희 눈이 아끼지 말게 하여라\"이다. כֵּלִים은 살림살이이다.",
+      "strongest_objection_ko": "한국어는 \"눈\"을 줄였다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.21",
+      "hebrew_sha256": "c411bc7b2f72ac80e3209164700d35e3967a0796b30be6a540b780771c6682a9",
+      "translations": {
+        "ko": "이스라엘의 아들들이 그대로 하였다. 요셉은 바로의 명령대로 그들에게 수레들을 주고, 길에서 먹을 양식도 주었다.",
+        "en": "The sons of Israel did so. Joseph gave them wagons, as Pharaoh had ordered, and he gave them provisions for the road."
+      },
+      "reason_ko": "עַל־פִּי פַרְעֹה는 \"바로의 입, 곧 명령대로\"이다. צֵדָה לַדָּרֶךְ는 42:25와 같은 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "42:25와 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.22",
+      "hebrew_sha256": "1811094a34685dcc6dea058745b97c22ebfff767e6b015a0c3d04c86f0bb09e5",
+      "translations": {
+        "ko": "그는 그들 모두에게 각각 갈아입을 옷을 주었고, 베냐민에게는 은 삼백 개와 갈아입을 옷 다섯 벌을 주었다.",
+        "en": "To each and every one of them he gave changes of clothing, but to Benjamin he gave three hundred pieces of silver and five changes of clothing."
+      },
+      "reason_ko": "חֲלִפוֹת שְׂמָלֹת는 갈아입는 옷이다. 옷은 37장에서 요셉이 받고 빼앗긴 것과 이어진다. \"은 삼백\"에는 단위가 없다.",
+      "strongest_objection_ko": "한국어 \"개\"와 영어 pieces는 보충이다.",
+      "current_opinion_ko": "37:28의 \"은 스무 개\"와 같은 방식이다.",
+      "reconsider_if_ko": "단위를 달리 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.23",
+      "hebrew_sha256": "e5eb1cb453fca1ee466a213b8d394830bdbffe1389c187a4351741d493a2221a",
+      "translations": {
+        "ko": "자기 아버지에게는 이렇게 보냈다. 곧 이집트의 좋은 것을 실은 수나귀 열 마리와, 아버지가 길에서 먹을 곡식과 빵과 양식을 실은 암나귀 열 마리였다.",
+        "en": "And to his father he sent the following: ten donkeys carrying the good things of Egypt, and ten she-donkeys carrying grain, bread and food for his father for the road."
+      },
+      "reason_ko": "חֲמֹרִים(수나귀)과 אֲתֹנֹת(암나귀)가 짝을 이룬다. כְּזֹאת는 \"이와 같이\"이다.",
+      "strongest_objection_ko": "מָזוֹן은 넓게 먹을거리이다.",
+      "current_opinion_ko": "세 낱말을 모두 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.24",
+      "hebrew_sha256": "a697880903cb44e773c6c5a9a696513ce1ac3783b55d4615bb98aaff99e165b0",
+      "translations": {
+        "ko": "그가 형제들을 떠나보내니 그들이 길을 나섰다. 그가 그들에게 말하였다. \"길에서 다투지 마십시오.\"",
+        "en": "So he sent his brothers off, and they went; and he said to them, \"Do not be at odds along the way.\""
+      },
+      "reason_ko": "רָגַז는 흔들리다, 떨다, 성내다이다. 형제들 사이의 다툼으로 읽었다.",
+      "strongest_objection_ko": "\"길에서 두려워하지 마십시오\"로도 읽을 수 있다.",
+      "current_opinion_ko": "열어 본 칠십인역의 \"성내지 마라\"와 가까운 읽기를 본문에 둔다.",
+      "reconsider_if_ko": "동사의 뜻에 관한 다른 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"길에서 두려워하지 마십시오.\"",
+          "en": "Or \"Do not be afraid along the way.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.45.25",
+      "hebrew_sha256": "0ce2a6a424d805a069aca9e9b34a894831f7542d37274ac117b59e4cc89f363b",
+      "translations": {
+        "ko": "그들은 이집트에서 올라가 가나안 땅에 있는 아버지 야곱에게 이르렀다.",
+        "en": "So they went up from Egypt and came to the land of Canaan, to Jacob their father."
+      },
+      "reason_ko": "עָלָה는 이집트에서 가나안으로 갈 때 쓰는 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.26",
+      "hebrew_sha256": "4443a1935fdcfe725847fc79e7fd0368eb41c782e9dc79e465f930e440c3a990",
+      "translations": {
+        "ko": "그들이 그에게 알렸다. \"요셉이 아직 살아 있습니다! 참으로 그가 이집트 온 땅을 다스리고 있습니다.\" 그러나 그의 마음은 얼어붙었으니, 그들의 말을 믿지 않았기 때문이다.",
+        "en": "They told him, \"Joseph is still living! Truly, he is ruling over the whole land of Egypt.\" But his heart went cold, because he did not trust what they said."
+      },
+      "reason_ko": "וַיָּפָג לִבּוֹ는 마음이 식고 멎은 듯함이다. 27절의 \"되살아났다\"와 짝을 이룬다.",
+      "strongest_objection_ko": "\"얼어붙다\"와 went cold는 그림을 풀어 쓴 말이다.",
+      "current_opinion_ko": "감각을 잃은 상태를 나타낸다.",
+      "reconsider_if_ko": "פוּג의 뜻을 달리 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.27",
+      "hebrew_sha256": "a442311317c35c82127c54f4dfa376e640180990ad36a8d07249ed0190c05319",
+      "translations": {
+        "ko": "그들은 요셉이 자기들에게 한 모든 말을 그에게 전하였다. 그리고 요셉이 그를 태워 오려고 보낸 수레들을 그가 보자, 그들의 아버지 야곱의 영이 되살아났다.",
+        "en": "But they told him all the words of Joseph that he had spoken to them, and he saw the wagons Joseph had sent to carry him; and the spirit of Jacob their father came to life."
+      },
+      "reason_ko": "וַתְּחִי רוּחַ는 영이 살아남이다. נָשָׂא는 19절의 \"태우다\"와 같은 말이다.",
+      "strongest_objection_ko": "רוּחַ는 \"기운\"으로 옮길 수도 있다.",
+      "current_opinion_ko": "26절의 \"마음\"과 구별하여 \"영\"으로 둔다.",
+      "reconsider_if_ko": "רוּחַ를 \"기운\"으로 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.28",
+      "hebrew_sha256": "419a069c49e246732cef55d9ab34f7394c9ba430799720bf02058a689691dcab",
+      "translations": {
+        "ko": "이스라엘이 말하였다. \"충분하다! 내 아들 요셉이 아직 살아 있다. 내가 죽기 전에 가서 그를 보겠다.\"",
+        "en": "\"Enough!\" said Israel. \"My son Joseph is still living. Let me go and see him before I die.\""
+      },
+      "reason_ko": "רַב는 한 낱말의 외침이다. 이름이 27절의 야곱에서 이스라엘로 바뀐다.",
+      "strongest_objection_ko": "רַב는 \"대단한 일이다\"로도 읽을 수 있다(열어 본 칠십인역 μέγα μοι ἐστὶν).",
+      "current_opinion_ko": "\"충분하다\"로 둔다.",
+      "reconsider_if_ko": "רַב의 뜻을 달리 정했을 때.",
+      "footnote_candidates": []
+    }
+  ]
+}
