@@ -57,7 +57,7 @@ class ReadingUITests(unittest.TestCase):
         self.assertEqual(editorial_text.spaced(original), original)
 
     def test_home_catalog_uses_biblical_order_in_all_languages(self):
-        expected = ['genesis-1', 'genesis-2', 'genesis-3', 'genesis-4', 'genesis-5', 'genesis-6', 'genesis-7', 'genesis-8', 'genesis-9', 'genesis-10', 'genesis-11', 'genesis-12', 'genesis-13', 'genesis-14', 'genesis-15', 'genesis-16', 'genesis-17', 'genesis-18', 'genesis-19', 'numbers-6-24-26', 'deuteronomy-32-8', 'psalm-1']
+        expected = ['genesis-1', 'genesis-2', 'genesis-3', 'genesis-4', 'genesis-5', 'genesis-6', 'genesis-7', 'genesis-8', 'genesis-9', 'genesis-10', 'genesis-11', 'genesis-12', 'genesis-13', 'genesis-14', 'genesis-15', 'genesis-16', 'genesis-17', 'genesis-18', 'genesis-19', 'genesis-20', 'numbers-6-24-26', 'deuteronomy-32-8', 'psalm-1']
         for lang in ('ko', 'en', 'es'):
             parser = ReadingPage()
             parser.feed((R / 'dist' / lang / 'index.html').read_text(encoding='utf-8'))
@@ -85,7 +85,7 @@ class ReadingUITests(unittest.TestCase):
 
     def test_korean_name_changes_exactly_33_verses_and_keeps_other_languages(self):
         old = {r['id']: r for r in read('data/releases/v0.4.19.json')['records']}
-        current = read('dist/data/releases/v0.4.20.json')['records']
+        current = read('data/releases/v0.4.20.json')['records']
         changed = []
         for record in current:
             previous = old[record['id']]['translations']
@@ -100,7 +100,7 @@ class ReadingUITests(unittest.TestCase):
 
     def test_previous_model_proposals_and_final_opinions_are_preserved(self):
         old = {r['id']: r for r in read('data/releases/v0.4.19.json')['records']}
-        for record in read('dist/data/releases/v0.4.20.json')['records']:
+        for record in read('data/releases/v0.4.20.json')['records']:
             for field in ('model_proposals', 'model_final_opinions', 'model_opinion_history'):
                 self.assertEqual(record['decision_trace'][field], old[record['id']]['decision_trace'][field])
 

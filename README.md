@@ -35,6 +35,8 @@ python tools/verify.py
 
 The adoption tool checks source/published-data agreement, preserves the old edition in data/releases/, rejects reuse of the current version and refuses to alter an existing archive. Reading URLs stay stable; versioned JSON and Git retain previous wording. [Archived v0.1.0](data/releases/v0.1.0.json).
 
+Every superseded edition stays unchanged in `data/releases/`. To keep the GitHub Pages site under its 1 GB limit, the site itself carries the current edition and the two before it; older ones are ZIP files in the [edition archive](https://github.com/yangs777/hansam-bible/releases/tag/edition-archive), and their old site addresses return a small JSON pointing there. `tools/adopt.py` does this through `tools/edition_archive.py`, which uploads, downloads again and compares SHA-256 before `data/edition-archive.json` lets the build leave an edition out. `python tools/edition_archive.py --check` compares every archived file again.
+
 Requires Python 3.10+, no third-party packages. Normal builds need no network. tools/prepare.py imports pinned upstream XML, checks cached hashes and rejects unsupported variant/nested markup. tools/pages_mirror.py packages GitHub Pages.
 
 ## Sources and reuse

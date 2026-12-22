@@ -9,6 +9,8 @@
 3. Gemini는 `python tools/agy_review.py --prompt-file ... --out private/...`로 부른다(일시 오류 자동 재시도). 독립 GPT·Gemini 제안, 필요한 난구 검토, 실제 모델 최종 의견·반론, 판본 선택 근거와 접근 공백을 보존한다. 로컬 채택도 tools/adopt.py, 빌드·검사, 이전판 보존을 모두 통과해야 한다. 검수 미완료 초안을 채택본으로 보고하지 않는다. 두 읽기가 경쟁하거나 비평장치를 열람할 수 없어도 보류하지 않는다. 더 유력한 읽기를 본문에 채택하고 덜 유력한 읽기는 사유와 함께 그 절의 각주(`footnotes`)로 단다. 보류는 방어 가능한 저본이 전혀 없을 때만 한다(2026-11-27 소유자 지시, AGENTS.md).
 4. 완료 상태와 실제 처리 범위를 private/에 보존하고 실제 사용량을 다시 확인한다.
 
+2026-12-23 이전 판본 보관(소유자 결정): 사이트 1GB 한도 중단은 해결됐다. tools/adopt.py가 직전 판본을 GitHub Release `edition-archive`에 올리고 다시 내려받아 대조한다. '보관소를 갱신하지 못했다'(Edition archive not updated)가 나오면 build 전에 `python tools/edition_archive.py`를 실행한다. 커밋에 `data/edition-archive.json`을 포함한다. `dist/data/releases/`의 오래된 판본이 전체 파일에서 "moved" 안내 JSON으로 바뀌는 것은 정상이며, 불변 검사는 `data/releases/`로 한다. 크기 확인은 verify.py가 한다(9억 바이트).
+
 하지 않는 일:
 - 결제, 두 번째 묶음, 리셋권 사용, 설정 변경, 공지 감시. 공개는 채택·build·verify PASS·test_*.py 통과 때만 main 커밋 후 `git push github main`(private/·outputs/ 제외, 2026-11-23 소유자 지시).
 - 이미 예약된 예산을 다시 예약하거나 실패한 작업의 예산을 되돌리지 않는다. 두 진입점은 reset_planner.py의 동일한 보호선과 하루 장부를 사용한다.

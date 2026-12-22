@@ -1,5 +1,6 @@
 """Publication checks for provenance survival, Hebrew integrity and usable static routes."""
 import hashlib, json, pathlib, re, urllib.parse, xml.etree.ElementTree as ET
+import edition_archive
 from html.parser import HTMLParser
 from html import escape as html_escape
 R=pathlib.Path(__file__).resolve().parents[1]; D=R/'dist'
@@ -50,7 +51,7 @@ for r in records:
 for p in E:
     for v in p['verses']: assert v['review_status']=='human_specialist_pending'
 archived=json.loads((R/'data/releases/v0.1.0.json').read_text(encoding='utf-8'))
-assert (D/'data/releases/v0.1.0.json').read_bytes()==(R/'data/releases/v0.1.0.json').read_bytes()
+site_bytes=edition_archive.verify(D,C['version'])
 assert len(archived['records'])==10 and all(v['version']=='0.1.0' for v in archived['records'])
 assert 'sons of Israel' in archived['records'][-1]['translations']['en']
 assert 'sons of God' in records[-1]['translations']['en']
@@ -123,7 +124,7 @@ for lang in ('ko','en','es'):
 chapter_sources=json.loads((R/'data/chapter-sources.json').read_text(encoding='utf-8'))
 source_pages={D/'sources'/'index.html'} | {D/'sources'/c['slug']/suffix for c in chapter_sources['chapters'] for suffix in ('index.html','photos/index.html')}
 assert all(p.resolve() in pages for p in source_pages)
-assert len(pages)==13+len(E)*3+len(json.loads((R/'data/genesis-guides.json').read_text(encoding='utf-8')))*3+len(source_pages)
+assert len(pages)==14+len(E)*3+len(json.loads((R/'data/genesis-guides.json').read_text(encoding='utf-8')))*3+len(source_pages)
 for line in (D/'sources/checksums.sha256').read_text().splitlines():
     digest,name=line.split('  ',1); assert hashlib.sha256((D/name).read_bytes()).hexdigest()==digest
 support_config=json.loads((R/'support.json').read_text(encoding='utf-8'))
@@ -149,4 +150,4 @@ assert updates['current_version']==C['version'] and updates['total_verses']==exp
 assert len({e['id'] for e in updates['entries']})==len(updates['entries'])
 assert any(e.get('version')==C['version'] for e in updates['entries'])
 assert all(not link['url'].startswith('/') for e in updates['entries'] for link in e.get('links',[]))
-print(json.dumps({'result':'PASS','html_pages':len(pages),'localized_passage_pages':len(E)*3,'verse_records':expected_count,'draft_translations':expected_count*3,'upstream_tokens_compared':checked_tokens,'checks':['per-record provenance and rights','draft and review states','shared-data export equality','source Hebrew codepoint preservation when cache exists','local links and anchors','JSON-LD parsing','canonical/hreflang','SHA-256 manifest','XML sitemap']},ensure_ascii=False,indent=2))
+print(json.dumps({'result':'PASS','site_bytes':site_bytes,'html_pages':len(pages),'localized_passage_pages':len(E)*3,'verse_records':expected_count,'draft_translations':expected_count*3,'upstream_tokens_compared':checked_tokens,'checks':['per-record provenance and rights','draft and review states','shared-data export equality','source Hebrew codepoint preservation when cache exists','local links and anchors','JSON-LD parsing','canonical/hreflang','SHA-256 manifest','XML sitemap']},ensure_ascii=False,indent=2))

@@ -109,3 +109,7 @@ if __name__ == '__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('decisions'); parser.add_argument('--version',required=True)
     args=parser.parse_args(); adopt(args.decisions,args.version)
+    # Move the superseded edition to the GitHub archive. Until that succeeds the site keeps it in full.
+    try:
+        import edition_archive; edition_archive.archive()
+    except Exception as exc: print(f'Edition archive not updated ({exc!r}); run python tools/edition_archive.py before publishing')
