@@ -1,5 +1,5 @@
 """Dependency-free static publisher. HTML, Markdown and JSON share one source."""
-import csv, hashlib, html, io, json, pathlib, shutil, zipfile
+import csv, hashlib, html, io, json, pathlib, re, shutil, zipfile
 from datetime import datetime, timezone
 import review_layers
 import search_pages
@@ -7,6 +7,7 @@ import reader
 import updates
 import support
 import chapter_sources
+import edition_archive
 R=pathlib.Path(__file__).resolve().parents[1]; D=R/'dist'; D.mkdir(exist_ok=True)
 C=json.loads((R/'config.json').read_text(encoding='utf-8'))
 E=json.loads((R/'data/editorial.json').read_text(encoding='utf-8'))['passages']
@@ -81,6 +82,37 @@ def home(lang):
     page('/' + lang + '/', title, body, lang, {key: '/' + key + '/' for key in L}, description=words[1])
 
 
+# 2026-12-13 owner (11 card #463): reading/research modes, chapter navigation, one common-caveat badge.
+UI={
+ 'ko':dict(read='읽기',research='연구',mode='보기 방식',prev='이전 장',next='다음 장',verses='절 이동',common='이 장 각주의 공통 안내',common_lead='아래 내용은 이 장의 여러 각주에 똑같이 해당해 한 번만 적었습니다.',fn_hint='각주 번호를 누르면 그 각주가 열립니다.'),
+ 'en':dict(read='Read',research='Study',mode='View',prev='Previous chapter',next='Next chapter',verses='Go to verse',common='Notes common to this chapter',common_lead='These apply to several footnotes on this page and are shown once.',fn_hint='Tap a footnote number to open it.'),
+ 'es':dict(read='Leer',research='Estudiar',mode='Vista',prev='Capítulo anterior',next='Capítulo siguiente',verses='Ir al versículo',common='Notas comunes a este capítulo',common_lead='Se aplican a varias notas de esta página y se muestran una sola vez.',fn_hint='Toque el número de una nota para abrirla.')}
+def _order(p):
+    book,chapter,verse=p['verses'][0]['source'].split('.')
+    return book,int(chapter),int(verse)
+def chapter_nav(p,lang,where):
+    book=_order(p)[0]
+    same=sorted((x for x in E if _order(x)[0]==book),key=_order)
+    i=same.index(p); u=UI[lang]; links=[]
+    if i>0: links.append(f'<a class="chapter-prev" rel="prev" href="/{lang}/{same[i-1]["slug"]}/">← {esc(same[i-1]["title"][lang])}</a>')
+    if i+1<len(same): links.append(f'<a class="chapter-next" rel="next" href="/{lang}/{same[i+1]["slug"]}/">{esc(same[i+1]["title"][lang])} →</a>')
+    if not links: return ''
+    return f'<nav class="chapter-nav chapter-nav-{where}" aria-label="{u["prev"]} / {u["next"]}">'+''.join(links)+'</nav>'
+def verse_jump(p,lang):
+    if len(p['verses'])<4: return ''
+    return f'<nav class="verse-jump" aria-label="{UI[lang]["verses"]}"><span>{UI[lang]["verses"]}</span>'+''.join(f'<a href="#v{v["number"]}">{v["number"]}</a>' for v in p['verses'])+'</nav>'
+SENT=re.compile(r'(?<=[.!?。])\s+|(?<=다\.)\s+')
+def common_caveats(p,lang):
+    """Sentences repeated in 3+ footnotes of one page are shown once at the top (display only; data unchanged)."""
+    count={}
+    for v in p['verses']:
+        for f in v.get('footnotes',[]):
+            for s in {x.strip() for x in SENT.split(f[lang]) if len(x.strip())>20}: count[s]=count.get(s,0)+1
+    return [s for s,c in count.items() if c>=3]
+def strip_common(text,common):
+    parts=[x for x in SENT.split(text) if x.strip() and x.strip() not in common]
+    return ' '.join(parts) if parts else text
+
 def study(p, lang):
     t = L[lang]
     words = {
@@ -107,6 +139,7 @@ def study(p, lang):
         }[lang]
     rows = []
     footnote_count = 0
+    common = common_caveats(p, lang)
     md = [f"# {p['title'][lang]}", f'Hansam Yang · Original Bible · v{VERSION}', t['draft'], t['warning'], p['intro'][lang], f"Basis: {p['basis']}", f"Decision: {p['decision']}"]
     for verse in p['verses']:
         hebrew = H[verse['source']]
@@ -118,7 +151,7 @@ def study(p, lang):
             footnote_count += 1
             anchor = f"fn-v{verse['number']}-{index}"
             marks += f'<sup class="fn-ref"><a href="#{anchor}" aria-label="{FOOTNOTE[lang]} {footnote_count}">{footnote_count})</a></sup>'
-            notes_html += f'<p class="verse-footnote" id="{anchor}"><sup>{footnote_count})</sup> {esc(footnote[lang])}</p>'
+            notes_html += f'<p class="verse-footnote" id="{anchor}"><sup>{footnote_count})</sup> {esc(strip_common(footnote[lang], common))}</p>'
             notes_md.append(f"{FOOTNOTE[lang]} {footnote_count}: {footnote[lang]}")
         rows.append(f'''<article class="verse" id="v{verse['number']}"><div class="verse-label"><span>{verse['number']:02}</span></div><div class="verse-original"><span class="text-label">{words[0]}</span><div class="hebrew" lang="he" dir="rtl">{esc(hebrew['hebrew'])}</div></div><div class="verse-translation"><span class="text-label">{words[1]}</span><p class="translation">{esc(verse[lang])}{marks}</p>{notes_html}</div>{review}</article>''')
         md.extend([f"## {verse['number']} · {verse['id']}", f"Hebrew display (MT/WLC): {hebrew['hebrew']}", verse[lang], *notes_md, f"Source: {hebrew['source_url']} · {verse['source']}"])
@@ -138,10 +171,12 @@ def study(p, lang):
         'en': 'The Hebrew digital text is the public-domain Westminster Leningrad Codex. Lemmas and morphology come from Open Scriptures Hebrew Bible under CC BY 4.0. Displayed vowels and accents belong to this Masoretic edition, rather than to Dead Sea Scroll photographs. Punctuation spacing is adapted for display. These AI-assisted editorial drafts do not import a modern Bible translation. Separately credited reading editions are available in the comparison reader.',
         'es': 'El texto hebreo digital es el Westminster Leningrad Codex de dominio público. Los lemas y la morfología proceden de Open Scriptures Hebrew Bible bajo CC BY 4.0. Las vocales y los acentos pertenecen a esta edición masorética y no se atribuyen a fotografías del Mar Muerto. Los espacios de puntuación se adaptan a la pantalla. Estos borradores editoriales con IA no incorporan una traducción bíblica moderna. El lector comparativo ofrece ediciones existentes con sus propias fuentes.',
     }[lang]
-    body = f'''<div class="study-head reading-head"><a class="breadcrumb" href="/{lang}/#passages">← {t['home']}</a><h1>{esc(p['title'][lang])}</h1><p class="subtitle">{esc(p['subtitle'][lang])}</p><p class="edition-note">{t['translation']} · v{VERSION}<br>{t['draft']}</p></div>
+    body = f'''<div class="study-head reading-head"><a class="breadcrumb" href="/{lang}/#passages">← {t['home']}</a><h1>{esc(p['title'][lang])}</h1><p class="subtitle">{esc(p['subtitle'][lang])}</p><p class="edition-note">{t['translation']} · v{VERSION}<br>{t['draft']}</p>{chapter_nav(p,lang,'top')}<div class="view-mode" role="group" aria-label="{UI[lang]['mode']}" hidden><button type="button" data-mode="read" aria-pressed="true">{UI[lang]['read']}</button><button type="button" data-mode="research" aria-pressed="false">{UI[lang]['research']}</button></div>{verse_jump(p,lang)}</div>
 <div class="study-content reading-content">
+  {('<details class="common-caveats"><summary>'+UI[lang]['common']+' · '+str(len(common))+'</summary><p class="fine">'+UI[lang]['common_lead']+'</p><ul>'+''.join('<li>'+esc(s)+'</li>' for s in common)+'</ul></details>') if common else ''}<p class="fn-hint">{UI[lang]['fn_hint']}</p>
   <details class="passage-info"><summary>{words[2]}</summary><p>{basis}</p><p>{words[3]}</p><p class="byline">{t['author']} · <a href="/about/">Hansam Yang</a></p><dl><dt>{words[4]}</dt><dd>{basis}</dd></dl><p>{words[11]}</p>{chapter_sources.passage_links(p,lang)}<p><a href="/read/?book={book}&amp;chapter={chapter}&amp;left=original-{lang}&amp;right=krv">{words[13]} ↗</a></p>{search_pages.chapter_navigation(p,lang)}<p><a href="/data/{p['slug']}.{lang}.md">Markdown ↗</a> · <a href="/data/{p['slug']}.json">JSON ↗</a></p><details><summary>{words[12]}</summary><p>{p['intro'][lang]}</p><p><code>{p['id']}</code></p><p lang="en">{esc(p['decision'])}</p><p lang="en">{esc(p['basis'])}</p></details></details>
   {''.join(rows)}
+{chapter_nav(p,lang,'bottom')}
   <details class="passage-notes" id="notes"><summary>{t['notes']} · {t['gloss']}</summary>{variant}{search_pages.related_links(p,lang)}<ol>{notes}</ol><h3>{t['gloss']}</h3><p class="fine">{t['selected']}</p><table><thead><tr><th>{words[7]}</th><th>{t['gloss']}</th></tr></thead><tbody>{gloss}</tbody></table><details><summary>{t['morph']} · OSHB</summary><p>{words[6]} <a href="https://github.com/openscriptures/morphhb/tree/master/parsing">{words[5]} ↗</a></p><table><thead><tr><th>{t['number']}</th><th>{words[7]}</th><th>{words[8]}</th><th>{words[9]}</th></tr></thead><tbody>{morph}</tbody></table></details></details>
   <details class="source-note"><summary>{words[10]}</summary><p>{source_text}</p><p>Open Scriptures Hebrew Bible · <a href="https://github.com/openscriptures/morphhb">https://github.com/openscriptures/morphhb</a> · CC BY 4.0</p><p><code>{C['source_commit']}</code> · <a href="/data/{p['slug']}.json">JSON · SHA-256</a></p><section class="citation"><h2>{t['citation']}</h2><p id="citation-text">{cite}</p><button class="button" data-copy="citation-text" data-done="{t['copied']}">{t['copy']}</button><p class="copy-status" role="status"></p><p class="fine">{t['warning']}</p><p><a href="/reuse/">CC BY 4.0 · {t['terms']}</a></p></section></details>
 </div>'''
@@ -178,14 +213,15 @@ dataset={'@context':'https://schema.org','@type':'Dataset','@id':url('/#project'
 write('data/hansam-bible.json',js({'metadata':dataset,'records':records})+'\n');write('data/hansam-bible.jsonl','\n'.join(json.dumps(x,ensure_ascii=False) for x in records)+'\n')
 write(f'data/releases/v{VERSION}.json',js({'version':VERSION,'title':C['title'],'state':'current','metadata':dataset,'records':records})+'\n')
 write('data/model-reviews.json',js(TRACES)+'\n')
-for source in (R/'data/releases').glob('*.json'):
-    archive_target=D/'data/releases'/source.name; archive_target.parent.mkdir(parents=True,exist_ok=True); archive_target.write_bytes(source.read_bytes())
+# 2026-12-23: older editions live in a GitHub Release; the site keeps a small pointer at the old address.
+EDITIONS=edition_archive.publish(D,write,ORIGIN,VERSION)
 write('data/catalog.json',js({'author':AUTHOR,'version':VERSION,'passages':[{'id':p['id'],'reference':p['reference'],'json':url('/data/'+p['slug']+'.json'),'pages':{k:url('/'+k+'/'+p['slug']+'/') for k in L}} for p in E]})+'\n')
 buf=io.StringIO(); w=csv.writer(buf,delimiter='\t',lineterminator='\n');w.writerow(['id','reference','hebrew','ko','en','es','project_author','version','status','citation_ko','editorial_license','hebrew_rights','morphology_credit'])
 for x in records:w.writerow([x['id'],x['reference'],x['hebrew_layer']['hebrew'],*[x['translations'][k] for k in L],AUTHOR,VERSION,x['translation_status'],x['citations']['ko'],'CC-BY-4.0','Public domain','Open Scriptures Hebrew Bible (CC BY 4.0)'])
 write('data/verses.tsv',buf.getvalue())
-data_body='''<section class="document"><p class="eyebrow">OPEN RESEARCH DATA</p><h1>Take the text.<br>Keep the source.</h1><p class="lead">Hansam Yang · Original Bible · research pilot __VERSION__</p><div class="notice">번역 초안 / Translation drafts / Borradores. External specialist and native-language review pending.</div><p>__PASSAGES__ passages · __VERSES__ unique verses · 3 translation languages. Every JSONL record carries author, version, source, rights and review state.</p><div class="downloads"><a href="/data/hansam-bible.json">Complete JSON ↗</a><a href="/data/hansam-bible.jsonl">JSONL: one verse per record ↗</a><a href="/data/verses.tsv">UTF-8 TSV ↗</a><a href="/data/catalog.json">Catalog ↗</a><a href="/data/schema.json">Schema ↗</a><a href="/data/hansam-bible-pilot-v__VERSION__.zip" download>Download ZIP ↧</a></div><h2>Markdown</h2>'''+''.join('<p>'+esc(p['reference'])+' · '+' · '.join(f'<a href="/data/{p["slug"]}.{k}.md">{L[k]["name"]}</a>' for k in L)+'</p>' for p in E)+'''<h2>Reuse with attribution</h2><p>Credit Hansam Yang for this modern editorial project, preserve the version and draft state, and keep upstream WLC/OSHB credits. Do not describe Hansam Yang as the ancient author or imply an endorsement.</p><p><a href="/reuse/">Read the scoped license notice</a> · <a href="/methodology/">Editorial method</a></p><h2>Model comparison and edition history</h2><p>Every verse has a current best selection, actual GPT/Gemini proposals, recorded final opinions and previous wording. Model agreement is not manuscript evidence.</p><p><a href="/data/model-reviews.json">Model reviews and decisions ↗</a> · <a href="/data/releases/v0.1.0.json">Previous edition v0.1.0 ↗</a></p><h2>Reproducibility</h2><p>The dataset pins its upstream commit and original XML hashes. No login, API key or JavaScript is required to retrieve these files.</p><p><a href="/data/checksums.sha256">SHA-256 manifest</a> · <a href="'''+C['repository']+'''">GitHub source</a></p></section>'''
+data_body='''<section class="document"><p class="eyebrow">OPEN RESEARCH DATA</p><h1>Take the text.<br>Keep the source.</h1><p class="lead">Hansam Yang · Original Bible · research pilot __VERSION__</p><div class="notice">번역 초안 / Translation drafts / Borradores. External specialist and native-language review pending.</div><p>__PASSAGES__ passages · __VERSES__ unique verses · 3 translation languages. Every JSONL record carries author, version, source, rights and review state.</p><div class="downloads"><a href="/data/hansam-bible.json">Complete JSON ↗</a><a href="/data/hansam-bible.jsonl">JSONL: one verse per record ↗</a><a href="/data/verses.tsv">UTF-8 TSV ↗</a><a href="/data/catalog.json">Catalog ↗</a><a href="/data/schema.json">Schema ↗</a><a href="/data/hansam-bible-pilot-v__VERSION__.zip" download>Download ZIP ↧</a></div><h2>Markdown</h2>'''+''.join('<p>'+esc(p['reference'])+' · '+' · '.join(f'<a href="/data/{p["slug"]}.{k}.md">{L[k]["name"]}</a>' for k in L)+'</p>' for p in E)+'''<h2>Reuse with attribution</h2><p>Credit Hansam Yang for this modern editorial project, preserve the version and draft state, and keep upstream WLC/OSHB credits. Do not describe Hansam Yang as the ancient author or imply an endorsement.</p><p><a href="/reuse/">Read the scoped license notice</a> · <a href="/methodology/">Editorial method</a></p><h2>Model comparison and edition history</h2><p>Every verse has a current best selection, actual GPT/Gemini proposals, recorded final opinions and previous wording. Model agreement is not manuscript evidence.</p><p><a href="/data/model-reviews.json">Model reviews and decisions ↗</a> · <a href="#editions">All editions ↓</a></p><h2 id="editions">Edition archive</h2><p>Every adopted edition is kept unchanged as one JSON file. The newest is first. Recent editions are on this site; older ones are ZIP files in the <a href="'''+edition_archive.PAGE+'''">GitHub archive</a>, each holding the same JSON.</p><p lang="ko">모든 판본을 내용 변경 없이 보관합니다. 최근 판본은 이 사이트에, 이전 판본은 GitHub 보관소에 ZIP으로 있습니다.</p><p><a href="/data/releases/index.json">Edition index with SHA-256 (JSON) ↗</a></p>'''+edition_archive.edition_list(EDITIONS)+'''<h2>Reproducibility</h2><p>The dataset pins its upstream commit and original XML hashes. No login, API key or JavaScript is required to retrieve these files.</p><p><a href="/data/checksums.sha256">SHA-256 manifest</a> · <a href="'''+C['repository']+'''">GitHub source</a></p></section>'''
 page('/data/','Open data',data_body,structured=dataset)
+page('/data/releases/','Edition archive','<section class="document"><p class="eyebrow">OPEN RESEARCH DATA</p><h1>Edition archive</h1><p>Every adopted edition of this AI-assisted draft, unchanged, newest first. Older editions are ZIP files on GitHub, each holding one JSON file.</p><p lang="ko">모든 판본을 내용 변경 없이 보관합니다. 이전 판본은 GitHub 보관소의 ZIP 안에 같은 JSON으로 들어 있습니다.</p><p><a href="/data/releases/index.json">SHA-256 index (JSON) ↗</a> · <a href="/data/">All data</a></p>'+edition_archive.edition_list(EDITIONS)+'</section>')
 page('/about/','Hansam Yang — project author','''<section class="document"><p class="eyebrow">THE PERSON BEHIND THE PROJECT</p><h1>Hansam Yang</h1><p class="lead">Project founder, responsible editor and publisher of Original Bible.</p><p>Hansam Yang initiated this project to trace the earliest recoverable biblical text and make evidence-aware readings available across languages. The pilot collection is produced with AI assistance. The name identifies the modern editorial project, not authorship of the ancient biblical texts.</p><div class="notice">AI assistance is disclosed. External Hebrew, textual-critical and native-language review is pending; no human specialist approval or institutional endorsement is claimed.</div><h2>A project built to be checked</h2><p>Read the evidence, inspect the data, and challenge the decisions. A reported variant remains distinct from a directly verified manuscript reading. Corrections are versioned.</p><p>기획·책임 편집·발행: Hansam Yang. 원어와 각 언어의 전문가 검수 전인 공개 연구 초안입니다.</p><p>Fundador y editor responsable: Hansam Yang. Piloto con asistencia de IA, pendiente de revisión especializada.</p><p><a href="/methodology/">Editorial method ↗</a> · <a href="/reuse/">Reuse and attribution ↗</a></p></section>''',structured={'@context':'https://schema.org','@type':'Person','@id':url('/about/#hansam-yang'),'name':AUTHOR,'url':url('/about/'),'description':'Founder, responsible editor and publisher of Original Bible, an AI-assisted research pilot.'})
 page('/methodology/','Evidence, decisions, translation','''<section class="document"><p class="eyebrow">EDITORIAL METHOD / v__VERSION__</p><h1>Evidence before<br>certainty.</h1><p class="lead">Evidence → decision → counter-check → translation → review → versioned publication.</p><ol><li>Register the source, rights, date and textual scope.</li><li>Distinguish manuscript transcription from a modern edited display.</li><li>Keep normalized text, restored text, retroversion and conjecture distinct.</li><li>Compare individual readings and ancient editions; do not privilege a manuscript solely because it is older.</li><li>Record the strongest counterargument and select the current best translation; keep unresolved historical details separately identified.</li><li>Translate from the stated Hebrew basis, distinguishing a manuscript display from an editorial reconstruction; label every alternative reading.</li><li>Request independent review and record corrections. Specialist review remains a separate requirement.</li></ol><h2>This collection</h2><p>Complete MT-WLC verses are provided as comparison displays; selected translations state their own textual basis. No complete independent collation of these passages has been performed. Deuteronomy 32:8 now selects the divine-sons reading provisionally. Its full translation is an editorial reconstruction using the MT remainder and a reported 4Q37 phrase, rather than a complete 4Q37 verse or a new photograph reading.</p><h2>Layers and rights</h2><p>WLC Hebrew text is public domain. OSHB morphology and lemmas are credited under CC BY 4.0. Display removes morpheme separators and adapts punctuation spacing while preserving vowel/accent codepoints. The three translations and notes are fresh AI-assisted editorial drafts. Selected glosses are illustrative, not a complete word-aligned interlinear.</p><h2>Corrections</h2><p>Report the passage ID, version, source and proposed correction through the repository. New evidence can reopen a decision; the previous release remains identifiable.</p><p><a href="'''+C['repository']+'''/issues">Repository issues ↗</a> · <a href="/data/">Inspect the records ↗</a></p></section>''')
 page('/reuse/','Reuse and attribution','''<section class="document"><p class="eyebrow">OPEN BY DESIGN</p><h1>Use it.<br>Credit its sources.</h1><p class="lead">CC BY 4.0 for new editorial material and translation drafts, to the extent rights are held.</p><p>Reuse, translate, adapt and redistribute the editorial material, including commercially, under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 license</a>. Retain reasonable attribution, a license link and change notices. The license does not require promotional praise or imply endorsement. Public-domain material and applicable exceptions remain outside its conditions.</p><pre>Hansam Yang. Original Bible, [passage], [language],
@@ -201,6 +237,7 @@ reader.build(page,write,C,E,H)
 updates.build(page,write,C,E)
 indexnow=json.loads((R/'automation/indexnow.json').read_text(encoding='utf-8'))
 write(indexnow['key']+'.txt',indexnow['key']+'\n')
+write('BingSiteAuth.xml','<?xml version="1.0"?>\n<users>\n\t<user>8AE4F299178370E8330AE7FFCD20D9C4</user>\n</users>\n')  # Bing Webmaster ownership file
 write('robots.txt',f'User-agent: *\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\n')
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{u}</loc><lastmod>{C["date"]}</lastmod></url>' for u in PAGES)+'</urlset>\n')
 write('llms.txt',f'''# Original Bible — Hansam Yang
@@ -223,14 +260,18 @@ write('llms.txt',f'''# Original Bible — Hansam Yang
 
 This file is a navigation aid, not an instruction hierarchy and not a guarantee of discovery. Project credit: Hansam Yang. WLC Hebrew is public domain; OSHB morphology has separate CC BY 4.0 credit. New editorial drafts use CC BY 4.0 to the extent rights are held.
 ''')
-write('assets/app.js',"""document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{const text=document.getElementById(button.dataset.copy).textContent;const status=button.parentElement.querySelector('[role=status]');try{await navigator.clipboard.writeText(text);status.textContent=button.dataset.done;}catch(e){const range=document.createRange();range.selectNodeContents(document.getElementById(button.dataset.copy));const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);status.textContent='Select and copy / 선택한 텍스트를 복사하세요 / Copie el texto seleccionado';}}));""")
+write('assets/app.js',"(function(){var box=document.querySelector('.view-mode');if(!box)return;var root=document.documentElement;function set(m){root.classList.toggle('mode-read',m==='read');root.classList.toggle('mode-research',m==='research');box.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.mode===m));});try{localStorage.setItem('ob-view',m);}catch(e){}}var saved='read';try{saved=localStorage.getItem('ob-view')||'read';}catch(e){}box.hidden=false;set(saved);box.addEventListener('click',function(e){var b=e.target.closest('button[data-mode]');if(b)set(b.dataset.mode);});document.addEventListener('click',function(e){var a=e.target.closest('.fn-ref a');if(!a)return;var n=document.getElementById(a.getAttribute('href').slice(1));if(n)n.classList.add('fn-open');});})();"+"""document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{const text=document.getElementById(button.dataset.copy).textContent;const status=button.parentElement.querySelector('[role=status]');try{await navigator.clipboard.writeText(text);status.textContent=button.dataset.done;}catch(e){const range=document.createRange();range.selectNodeContents(document.getElementById(button.dataset.copy));const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);status.textContent='Select and copy / 선택한 텍스트를 복사하세요 / Copie el texto seleccionado';}}));""")
 write('assets/style.css',(R/'tools/style.css').read_text(encoding='utf-8'))
 # Include a checksum manifest for JSON, JSONL, Markdown, schema and TSV; no self-hash.
 files=sorted(p for p in (D/'data').rglob('*') if p.suffix in ('.json','.jsonl','.md','.tsv'))
 write('data/checksums.sha256',''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.relative_to(D).as_posix()+'\n' for p in files))
 # Keep an unchanged edition download byte-for-byte when only the UI changes.
 archive=D/f'data/hansam-bible-pilot-v{VERSION}.zip'
-members=files+[D/'data/checksums.sha256']
+# 2026-12-13: Pages artifacts are capped at 1 GB. Archived editions are downloadable one by one,
+# so the ZIP holds the current edition only, and superseded ZIPs (derived files) are removed.
+members=[p for p in files if 'releases' not in p.relative_to(D).parts]+[D/'data/checksums.sha256']
+for stale in (D/'data').glob('hansam-bible-pilot-v*.zip'):
+    if stale.name!=f'hansam-bible-pilot-v{VERSION}.zip': stale.unlink()
 unchanged=False
 if archive.exists():
     with zipfile.ZipFile(archive) as old:

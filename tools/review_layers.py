@@ -1,8 +1,12 @@
 """Model proposals, editorial selections and previous editions for humans and AI readers."""
 import html, json, pathlib
 R=pathlib.Path(__file__).resolve().parents[1]
+ES_PAUSED='Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.'
 def read(p): return json.loads(p.read_text(encoding='utf-8'))
 def esc(x): return html.escape(str(x),quote=True)
+def proposal_translation(proposal,lang):
+    translations=proposal['translations']
+    return translations.get('es',ES_PAUSED) if lang=='es' else translations[lang]
 
 def load(version):
     def folders(ver,seen=()):
@@ -50,8 +54,8 @@ def render(trace,lang,version=None):
     for p in trace['model_proposals']:
         opinion=trace['model_final_opinions'].get(p['model'],{})
         final=opinion.get('final_opinion_ko',p['current_opinion_ko'])
-        rows.append('<tr><th scope="row">'+esc(p['model'])+'</th><td>'+esc(p['translations'][lang])+
-                    '</td><td lang="ko">'+esc(final)+'</td></tr>')
+        rows.append('<tr><th scope="row">'+esc(p['model'])+'</th><td data-label="'+labels[4]+'">'+esc(proposal_translation(p,lang))+
+                    '</td><td lang="ko" data-label="'+labels[5]+'">'+esc(final)+'</td></tr>')
     rationale=s.get('reason',{}).get(lang,s['reason_ko'])
     body='<p><strong>'+labels[2]+'</strong>: '+esc(rationale)+'</p>'
     body+='<div class="review-scroll"><table><thead><tr>'+''.join('<th>'+x+'</th>' for x in labels[3:6])+'</tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'
@@ -72,7 +76,7 @@ def markdown(trace,lang):
     s=trace['selection']; lines=['### '+LABELS[lang][0],s.get('reason',{}).get(lang,s['reason_ko'])]
     for p in trace['model_proposals']:
         opinion=trace['model_final_opinions'].get(p['model'],{})
-        lines += ['#### '+p['model'],p['translations'][lang],
+        lines += ['#### '+p['model'],proposal_translation(p,lang),
                   'Final opinion (Korean original): '+opinion.get('final_opinion_ko',p['current_opinion_ko'])]
     if s.get('mt_display_translation'):lines += [LABELS[lang][8],s['mt_display_translation'][lang]]
     lines += ['Counterargument (Korean): '+s['counterargument_ko']]

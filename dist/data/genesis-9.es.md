@@ -1,6 +1,6 @@
 # Génesis 9:1–29
 
-Hansam Yang · Original Bible · v0.4.56
+Hansam Yang · Original Bible · v0.4.72
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -110,6 +110,70 @@ Previous v0.4.55
 
 Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
 
+Previous v0.4.56
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.57
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.58
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.59
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.60
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.61
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.62
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.63
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.64
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.65
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.66
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.67
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.68
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.69
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.70
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
+Previous v0.4.71
+
+Dios bendijo a Noé y a sus hijos y les dijo: «Sean fecundos, multiplíquense y llenen la tierra.
+
 ## 2 · HYB.GEN.009.002
 
 Hebrew display (MT/WLC): וּמוֹרַאֲכֶ֤ם וְחִתְּכֶם֙ יִֽהְיֶ֔ה עַ֚ל כָּל־חַיַּ֣ת הָאָ֔רֶץ וְעַ֖ל כָּל־ע֣וֹף הַשָּׁמָ֑יִם בְּכֹל֩ אֲשֶׁ֨ר תִּרְמֹ֧שׂ הָֽאֲדָמָ֛ה וּֽבְכָל־דְּגֵ֥י הַיָּ֖ם בְּיֶדְכֶ֥ם נִתָּֽנוּ׃
@@ -206,6 +270,70 @@ Previous v0.4.54
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
 Previous v0.4.55
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.56
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.57
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.58
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.59
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.60
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.61
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.62
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.63
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.64
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.65
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.66
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.67
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.68
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.69
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.70
+
+Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
+
+Previous v0.4.71
 
 Todos los animales de la tierra y todas las aves del cielo, todo lo que se mueve sobre el suelo y todos los peces del mar les tendrán miedo y terror. Han sido entregados en sus manos.
 
@@ -307,6 +435,70 @@ Previous v0.4.55
 
 Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
 
+Previous v0.4.56
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.57
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.58
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.59
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.60
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.61
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.62
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.63
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.64
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.65
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.66
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.67
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.68
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.69
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.70
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
+Previous v0.4.71
+
+Todo ser que se mueve y está vivo les servirá de alimento. Al igual que las plantas verdes, les he dado todo esto.
+
 ## 4 · HYB.GEN.009.004
 
 Hebrew display (MT/WLC): אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃
@@ -402,6 +594,70 @@ Previous v0.4.54
 Pero no coman carne con su vida, es decir, con su sangre.
 
 Previous v0.4.55
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.56
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.57
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.58
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.59
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.60
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.61
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.62
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.63
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.64
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.65
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.66
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.67
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.68
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.69
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.70
+
+Pero no coman carne con su vida, es decir, con su sangre.
+
+Previous v0.4.71
 
 Pero no coman carne con su vida, es decir, con su sangre.
 
@@ -505,6 +761,70 @@ Previous v0.4.55
 
 Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
 
+Previous v0.4.56
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.57
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.58
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.59
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.60
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.61
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.62
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.63
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.64
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.65
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.66
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.67
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.68
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.69
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.70
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
+Previous v0.4.71
+
+Y por la sangre de sus vidas exigiré cuentas. Se las exigiré a todo animal y también al ser humano: a cada persona le exigiré cuentas por la vida de su semejante.
+
 ## 6 · HYB.GEN.009.006
 
 Hebrew display (MT/WLC): שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃
@@ -596,6 +916,70 @@ Previous v0.4.54
 A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
 
 Previous v0.4.55
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.56
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.57
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.58
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.59
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.60
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.61
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.62
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.63
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.64
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.65
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.66
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.67
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.68
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.69
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.70
+
+A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
+
+Previous v0.4.71
 
 A quien derrame sangre humana, por un ser humano le será derramada su sangre, porque Dios hizo al ser humano a imagen de Dios.
 
@@ -693,6 +1077,70 @@ Previous v0.4.55
 
 Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
 
+Previous v0.4.56
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.57
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.58
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.59
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.60
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.61
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.62
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.63
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.64
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.65
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.66
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.67
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.68
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.69
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.70
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
+Previous v0.4.71
+
+Ustedes, sean fecundos y multiplíquense; llenen de vida la tierra y multiplíquense en ella».
+
 ## 8 · HYB.GEN.009.008
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־נֹ֔חַ וְאֶל־בָּנָ֥יו אִתּ֖וֹ לֵאמֹֽר׃
@@ -784,6 +1232,70 @@ Previous v0.4.54
 Dios dijo a Noé y a sus hijos que estaban con él:
 
 Previous v0.4.55
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.56
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.57
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.58
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.59
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.60
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.61
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.62
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.63
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.64
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.65
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.66
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.67
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.68
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.69
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.70
+
+Dios dijo a Noé y a sus hijos que estaban con él:
+
+Previous v0.4.71
 
 Dios dijo a Noé y a sus hijos que estaban con él:
 
@@ -881,6 +1393,70 @@ Previous v0.4.55
 
 «Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
 
+Previous v0.4.56
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.57
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.58
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.59
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.60
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.61
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.62
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.63
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.64
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.65
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.66
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.67
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.68
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.69
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.70
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
+Previous v0.4.71
+
+«Miren, yo establezco mi alianza con ustedes y con sus descendientes después de ustedes,
+
 ## 10 · HYB.GEN.009.010
 
 Hebrew display (MT/WLC): וְאֵ֨ת כָּל־נֶ֤פֶשׁ הַֽחַיָּה֙ אֲשֶׁ֣ר אִתְּכֶ֔ם בָּע֧וֹף בַּבְּהֵמָ֛ה וּֽבְכָל־חַיַּ֥ת הָאָ֖רֶץ אִתְּכֶ֑ם מִכֹּל֙ יֹצְאֵ֣י הַתֵּבָ֔ה לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃
@@ -975,6 +1551,70 @@ Previous v0.4.55
 
 y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
 
+Previous v0.4.56
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.57
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.58
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.59
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.60
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.61
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.62
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.63
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.64
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.65
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.66
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.67
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.68
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.69
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.70
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
+Previous v0.4.71
+
+y con todo ser viviente que está con ustedes: las aves, el ganado y todos los animales de la tierra que están con ustedes, desde todos los que salieron del arca hasta todos los animales de la tierra.
+
 ## 11 · HYB.GEN.009.011
 
 Hebrew display (MT/WLC): וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם וְלֹֽא־יִכָּרֵ֧ת כָּל־בָּשָׂ֛ר ע֖וֹד מִמֵּ֣י הַמַּבּ֑וּל וְלֹֽא־יִהְיֶ֥ה ע֛וֹד מַבּ֖וּל לְשַׁחֵ֥ת הָאָֽרֶץ׃
@@ -1062,6 +1702,70 @@ Previous v0.4.54
 Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
 
 Previous v0.4.55
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.56
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.57
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.58
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.59
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.60
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.61
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.62
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.63
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.64
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.65
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.66
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.67
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.68
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.69
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.70
+
+Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
+
+Previous v0.4.71
 
 Establezco mi alianza con ustedes: nunca más será exterminada toda carne por las aguas de un diluvio, ni habrá otro diluvio que destruya la tierra».
 
@@ -1155,6 +1859,70 @@ Previous v0.4.55
 
 Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
 
+Previous v0.4.56
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.57
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.58
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.59
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.60
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.61
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.62
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.63
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.64
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.65
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.66
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.67
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.68
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.69
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.70
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
+Previous v0.4.71
+
+Dios dijo: «Esta es la señal de la alianza que doy entre ustedes y yo y todo ser viviente que está con ustedes, por todas las generaciones venideras:
+
 ## 13 · HYB.GEN.009.013
 
 Hebrew display (MT/WLC): אֶת־קַשְׁתִּ֕י נָתַ֖תִּי בֶּֽעָנָ֑ן וְהָֽיְתָה֙ לְא֣וֹת בְּרִ֔ית בֵּינִ֖י וּבֵ֥ין הָאָֽרֶץ׃
@@ -1242,6 +2010,70 @@ Previous v0.4.54
 He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
 
 Previous v0.4.55
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.56
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.57
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.58
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.59
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.60
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.61
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.62
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.63
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.64
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.65
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.66
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.67
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.68
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.69
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.70
+
+He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
+
+Previous v0.4.71
 
 He puesto mi arco en la nube, y será señal de la alianza entre la tierra y yo.
 
@@ -1335,6 +2167,70 @@ Previous v0.4.55
 
 Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
 
+Previous v0.4.56
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.57
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.58
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.59
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.60
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.61
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.62
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.63
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.64
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.65
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.66
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.67
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.68
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.69
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.70
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
+Previous v0.4.71
+
+Cuando haga venir una nube sobre la tierra y aparezca el arco en la nube,
+
 ## 15 · HYB.GEN.009.015
 
 Hebrew display (MT/WLC): וְזָכַרְתִּ֣י אֶת־בְּרִיתִ֗י אֲשֶׁ֤ר בֵּינִי֙ וּבֵ֣ינֵיכֶ֔ם וּבֵ֛ין כָּל־נֶ֥פֶשׁ חַיָּ֖ה בְּכָל־בָּשָׂ֑ר וְלֹֽא־יִֽהְיֶ֨ה ע֤וֹד הַמַּ֨יִם֙ לְמַבּ֔וּל לְשַׁחֵ֖ת כָּל־בָּשָֽׂר׃
@@ -1425,6 +2321,70 @@ Previous v0.4.55
 
 Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
 
+Previous v0.4.56
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.57
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.58
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.59
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.60
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.61
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.62
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.63
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.64
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.65
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.66
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.67
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.68
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.69
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.70
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
+Previous v0.4.71
+
+Recordaré mi alianza entre ustedes y yo y todo ser viviente de toda carne, y las aguas nunca más se convertirán en un diluvio que destruya toda carne.
+
 ## 16 · HYB.GEN.009.016
 
 Hebrew display (MT/WLC): וְהָיְתָ֥ה הַקֶּ֖שֶׁת בֶּֽעָנָ֑ן וּרְאִיתִ֗יהָ לִזְכֹּר֙ בְּרִ֣ית עוֹלָ֔ם בֵּ֣ין אֱלֹהִ֔ים וּבֵין֙ כָּל־נֶ֣פֶשׁ חַיָּ֔ה בְּכָל־בָּשָׂ֖ר אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃
@@ -1508,6 +2468,70 @@ Previous v0.4.54
 El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
 
 Previous v0.4.55
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.56
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.57
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.58
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.59
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.60
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.61
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.62
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.63
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.64
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.65
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.66
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.67
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.68
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.69
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.70
+
+El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
+
+Previous v0.4.71
 
 El arco estará en la nube, y lo miraré para recordar la alianza eterna entre Dios y todo ser viviente de toda carne que hay sobre la tierra».
 
@@ -1597,6 +2621,70 @@ Previous v0.4.55
 
 Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
 
+Previous v0.4.56
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.57
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.58
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.59
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.60
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.61
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.62
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.63
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.64
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.65
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.66
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.67
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.68
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.69
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.70
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
+Previous v0.4.71
+
+Dios dijo a Noé: «Esta es la señal de la alianza que he establecido entre toda carne que hay sobre la tierra y yo».
+
 ## 18 · HYB.GEN.009.018
 
 Hebrew display (MT/WLC): וַיִּֽהְי֣וּ בְנֵי־נֹ֗חַ הַיֹּֽצְאִים֙ מִן־הַתֵּבָ֔ה שֵׁ֖ם וְחָ֣ם וָיָ֑פֶת וְחָ֕ם ה֖וּא אֲבִ֥י כְנָֽעַן׃
@@ -1680,6 +2768,70 @@ Previous v0.4.54
 Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
 
 Previous v0.4.55
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.56
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.57
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.58
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.59
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.60
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.61
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.62
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.63
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.64
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.65
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.66
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.67
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.68
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.69
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.70
+
+Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
+
+Previous v0.4.71
 
 Los hijos de Noé que salieron del arca fueron Sem, Cam y Jafet. Cam era el padre de Canaán.
 
@@ -1769,6 +2921,70 @@ Previous v0.4.55
 
 Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
 
+Previous v0.4.56
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.57
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.58
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.59
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.60
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.61
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.62
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.63
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.64
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.65
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.66
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.67
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.68
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.69
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.70
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
+Previous v0.4.71
+
+Estos tres fueron los hijos de Noé, y de ellos se dispersó la gente por toda la tierra.
+
 ## 20 · HYB.GEN.009.020
 
 Hebrew display (MT/WLC): וַיָּ֥חֶל נֹ֖חַ אִ֣ישׁ הָֽאֲדָמָ֑ה וַיִּטַּ֖ע כָּֽרֶם׃
@@ -1855,6 +3071,70 @@ Previous v0.4.55
 
 Noé, hombre de la tierra, comenzó a plantar una viña.
 
+Previous v0.4.56
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.57
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.58
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.59
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.60
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.61
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.62
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.63
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.64
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.65
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.66
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.67
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.68
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.69
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.70
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
+Previous v0.4.71
+
+Noé, hombre de la tierra, comenzó a plantar una viña.
+
 ## 21 · HYB.GEN.009.021
 
 Hebrew display (MT/WLC): וַיֵּ֥שְׁתְּ מִן־הַיַּ֖יִן וַיִּשְׁכָּ֑ר וַיִּתְגַּ֖ל בְּת֥וֹךְ אָהֳלֹֽה׃
@@ -1928,6 +3208,70 @@ Previous v0.4.54
 Bebió del vino, se embriagó y se descubrió dentro de su tienda.
 
 Previous v0.4.55
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.56
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.57
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.58
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.59
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.60
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.61
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.62
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.63
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.64
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.65
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.66
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.67
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.68
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.69
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.70
+
+Bebió del vino, se embriagó y se descubrió dentro de su tienda.
+
+Previous v0.4.71
 
 Bebió del vino, se embriagó y se descubrió dentro de su tienda.
 
@@ -2013,6 +3357,70 @@ Previous v0.4.55
 
 Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
 
+Previous v0.4.56
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.57
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.58
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.59
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.60
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.61
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.62
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.63
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.64
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.65
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.66
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.67
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.68
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.69
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.70
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
+Previous v0.4.71
+
+Cam, padre de Canaán, vio la desnudez de su padre y se lo contó a sus dos hermanos que estaban afuera.
+
 ## 23 · HYB.GEN.009.023
 
 Hebrew display (MT/WLC): וַיִּקַּח֩ שֵׁ֨ם וָיֶ֜פֶת אֶת־הַשִּׂמְלָ֗ה וַיָּשִׂ֨ימוּ֙ עַל־שְׁכֶ֣ם שְׁנֵיהֶ֔ם וַיֵּֽלְכוּ֙ אֲחֹ֣רַנִּ֔ית וַיְכַסּ֕וּ אֵ֖ת עֶרְוַ֣ת אֲבִיהֶ֑ם וּפְנֵיהֶם֙ אֲחֹ֣רַנִּ֔ית וְעֶרְוַ֥ת אֲבִיהֶ֖ם לֹ֥א רָאֽוּ׃
@@ -2095,6 +3503,70 @@ Previous v0.4.55
 
 Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
 
+Previous v0.4.56
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.57
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.58
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.59
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.60
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.61
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.62
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.63
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.64
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.65
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.66
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.67
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.68
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.69
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.70
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
+Previous v0.4.71
+
+Sem y Jafet tomaron el manto, lo pusieron sobre los hombros de ambos, caminaron hacia atrás y cubrieron la desnudez de su padre. Tenían los rostros vueltos hacia atrás y no vieron la desnudez de su padre.
+
 ## 24 · HYB.GEN.009.024
 
 Hebrew display (MT/WLC): וַיִּ֥יקֶץ נֹ֖חַ מִיֵּינ֑וֹ וַיֵּ֕דַע אֵ֛ת אֲשֶׁר־עָ֥שָׂה־ל֖וֹ בְּנ֥וֹ הַקָּטָֽן׃
@@ -2170,6 +3642,70 @@ Previous v0.4.54
 Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
 
 Previous v0.4.55
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.56
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.57
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.58
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.59
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.60
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.61
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.62
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.63
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.64
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.65
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.66
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.67
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.68
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.69
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.70
+
+Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
+
+Previous v0.4.71
 
 Noé despertó de su embriaguez y supo lo que le había hecho su hijo menor.
 
@@ -2251,6 +3787,70 @@ Previous v0.4.55
 
 Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
 
+Previous v0.4.56
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.57
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.58
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.59
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.60
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.61
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.62
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.63
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.64
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.65
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.66
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.67
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.68
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.69
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.70
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
+Previous v0.4.71
+
+Dijo: «Maldito sea Canaán; siervo de siervos será para sus hermanos».
+
 ## 26 · HYB.GEN.009.026
 
 Hebrew display (MT/WLC): וַיֹּ֕אמֶר בָּר֥וּךְ יְהֹוָ֖ה אֱלֹ֣הֵי שֵׁ֑ם וִיהִ֥י כְנַ֖עַן עֶ֥בֶד לָֽמוֹ׃
@@ -2326,6 +3926,70 @@ Previous v0.4.54
 Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
 
 Previous v0.4.55
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.56
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.57
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.58
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.59
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.60
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.61
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.62
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.63
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.64
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.65
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.66
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.67
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.68
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.69
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.70
+
+Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
+
+Previous v0.4.71
 
 Dijo: «Bendito sea YHWH, el Dios de Sem; que Canaán sea siervo de ellos.
 
@@ -2407,6 +4071,70 @@ Previous v0.4.55
 
 Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
 
+Previous v0.4.56
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.57
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.58
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.59
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.60
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.61
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.62
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.63
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.64
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.65
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.66
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.67
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.68
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.69
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.70
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
+Previous v0.4.71
+
+Que Dios ensanche a Jafet y que él habite en las tiendas de Sem; que Canaán sea siervo de ellos».
+
 ## 28 · HYB.GEN.009.028
 
 Hebrew display (MT/WLC): וַֽיְחִי־נֹ֖חַ אַחַ֣ר הַמַּבּ֑וּל שְׁלֹ֤שׁ מֵאוֹת֙ שָׁנָ֔ה וַֽחֲמִשִּׁ֖ים שָׁנָֽה׃
@@ -2479,6 +4207,70 @@ Previous v0.4.55
 
 Noé vivió trescientos cincuenta años después del diluvio.
 
+Previous v0.4.56
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.57
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.58
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.59
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.60
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.61
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.62
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.63
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.64
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.65
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.66
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.67
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.68
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.69
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.70
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
+Previous v0.4.71
+
+Noé vivió trescientos cincuenta años después del diluvio.
+
 ## 29 · HYB.GEN.009.029
 
 Hebrew display (MT/WLC): וַיִּֽהְיוּ֙ כָּל־יְמֵי־נֹ֔חַ תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וַחֲמִשִּׁ֖ים שָׁנָ֑ה וַיָּמֹֽת׃
@@ -2547,6 +4339,70 @@ Previous v0.4.55
 
 Todos los días de Noé fueron novecientos cincuenta años, y murió.
 
+Previous v0.4.56
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.57
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.58
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.59
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.60
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.61
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.62
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.63
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.64
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.65
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.66
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.67
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.68
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.69
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.70
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
+Previous v0.4.71
+
+Todos los días de Noé fueron novecientos cincuenta años, y murió.
+
 ## Notes
 
 La selección es provisional; no afirma el texto más antiguo ni una revisión especializada completa. Se conservan propuestas independientes, opiniones finales reales, testimonios y lagunas de consulta.
@@ -2555,7 +4411,7 @@ Las otras lecturas, sus motivos, cuestiones de traducción y lagunas de consulta
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–29 (es), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/es/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–29 (es), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/es/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

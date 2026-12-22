@@ -1,6 +1,6 @@
 # Genesis 5:1–32
 
-Hansam Yang · Original Bible · v0.4.56
+Hansam Yang · Original Bible · v0.4.72
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -208,6 +208,70 @@ Previous v0.4.55
 
 This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
 
+Previous v0.4.56
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.57
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.58
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.59
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.60
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.61
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.62
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.63
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.64
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.65
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.66
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.67
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.68
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.69
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.70
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
+Previous v0.4.71
+
+This is the record of Adam’s descendants. When God created humankind, he made them in the likeness of God.
+
 ## 2 · HYB.GEN.005.002
 
 Hebrew display (MT/WLC): זָכָ֥ר וּנְקֵבָ֖ה בְּרָאָ֑ם וַיְבָ֣רֶךְ אֹתָ֗ם וַיִּקְרָ֤א אֶת־שְׁמָם֙ אָדָ֔ם בְּי֖וֹם הִבָּֽרְאָֽם׃
@@ -401,6 +465,70 @@ Previous v0.4.54
 Male and female he created them, and he blessed them and named them Humankind when they were created.
 
 Previous v0.4.55
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.56
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.57
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.58
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.59
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.60
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.61
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.62
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.63
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.64
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.65
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.66
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.67
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.68
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.69
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.70
+
+Male and female he created them, and he blessed them and named them Humankind when they were created.
+
+Previous v0.4.71
 
 Male and female he created them, and he blessed them and named them Humankind when they were created.
 
@@ -600,6 +728,70 @@ Previous v0.4.55
 
 Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
 
+Previous v0.4.56
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.57
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.58
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.59
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.60
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.61
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.62
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.63
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.64
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.65
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.66
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.67
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.68
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.69
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.70
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
+Previous v0.4.71
+
+Adam lived one hundred thirty years and fathered a son in his likeness, according to his image, and named him Seth.
+
 ## 4 · HYB.GEN.005.004
 
 Hebrew display (MT/WLC): וַיִּֽהְי֣וּ יְמֵי־אָדָ֗ם אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שֵׁ֔ת שְׁמֹנֶ֥ה מֵאֹ֖ת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -793,6 +985,70 @@ Previous v0.4.54
 After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
 
 Previous v0.4.55
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.56
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.57
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.58
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.59
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.60
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.61
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.62
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.63
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.64
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.65
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.66
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.67
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.68
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.69
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.70
+
+After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.71
 
 After fathering Seth, Adam lived eight hundred years and fathered sons and daughters.
 
@@ -992,6 +1248,70 @@ Previous v0.4.55
 
 All the days Adam lived were nine hundred thirty years, and he died.
 
+Previous v0.4.56
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.57
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.58
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.59
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.60
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.61
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.62
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.63
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.64
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.65
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.66
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.67
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.68
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.69
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.70
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
+Previous v0.4.71
+
+All the days Adam lived were nine hundred thirty years, and he died.
+
 ## 6 · HYB.GEN.005.006
 
 Hebrew display (MT/WLC): וַֽיְחִי־שֵׁ֕ת חָמֵ֥שׁ שָׁנִ֖ים וּמְאַ֣ת שָׁנָ֑ה וַיּ֖וֹלֶד אֶת־אֱנֽוֹשׁ׃
@@ -1181,6 +1501,70 @@ Previous v0.4.54
 When Seth had lived one hundred five years, he fathered Enosh.
 
 Previous v0.4.55
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.56
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.57
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.58
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.59
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.60
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.61
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.62
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.63
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.64
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.65
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.66
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.67
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.68
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.69
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.70
+
+When Seth had lived one hundred five years, he fathered Enosh.
+
+Previous v0.4.71
 
 When Seth had lived one hundred five years, he fathered Enosh.
 
@@ -1376,6 +1760,70 @@ Previous v0.4.55
 
 After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
 
+Previous v0.4.56
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.57
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.58
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.59
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.60
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.61
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.62
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.63
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.64
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.65
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.66
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.67
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.68
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.69
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.70
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
+Previous v0.4.71
+
+After fathering Enosh, Seth lived eight hundred seven years and fathered sons and daughters.
+
 ## 8 · HYB.GEN.005.008
 
 Hebrew display (MT/WLC): וַיִּֽהְיוּ֙ כָּל־יְמֵי־שֵׁ֔ת שְׁתֵּ֤ים עֶשְׂרֵה֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃
@@ -1565,6 +2013,70 @@ Previous v0.4.54
 All the days of Seth were nine hundred twelve years, and he died.
 
 Previous v0.4.55
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.56
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.57
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.58
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.59
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.60
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.61
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.62
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.63
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.64
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.65
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.66
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.67
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.68
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.69
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.70
+
+All the days of Seth were nine hundred twelve years, and he died.
+
+Previous v0.4.71
 
 All the days of Seth were nine hundred twelve years, and he died.
 
@@ -1760,6 +2272,70 @@ Previous v0.4.55
 
 When Enosh had lived ninety years, he fathered Kenan.
 
+Previous v0.4.56
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.57
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.58
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.59
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.60
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.61
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.62
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.63
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.64
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.65
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.66
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.67
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.68
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.69
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.70
+
+When Enosh had lived ninety years, he fathered Kenan.
+
+Previous v0.4.71
+
+When Enosh had lived ninety years, he fathered Kenan.
+
 ## 10 · HYB.GEN.005.010
 
 Hebrew display (MT/WLC): וַֽיְחִ֣י אֱנ֗וֹשׁ אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־קֵינָ֔ן חֲמֵ֤שׁ עֶשְׂרֵה֙ שָׁנָ֔ה וּשְׁמֹנֶ֥ה מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -1952,6 +2528,70 @@ Previous v0.4.55
 
 After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
 
+Previous v0.4.56
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.57
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.58
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.59
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.60
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.61
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.62
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.63
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.64
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.65
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.66
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.67
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.68
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.69
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.70
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
+Previous v0.4.71
+
+After fathering Kenan, Enosh lived eight hundred fifteen years and fathered sons and daughters.
+
 ## 11 · HYB.GEN.005.011
 
 Hebrew display (MT/WLC): וַיִּֽהְיוּ֙ כָּל־יְמֵ֣י אֱנ֔וֹשׁ חָמֵ֣שׁ שָׁנִ֔ים וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃
@@ -2137,6 +2777,70 @@ Previous v0.4.54
 All the days of Enosh were nine hundred five years, and he died.
 
 Previous v0.4.55
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.56
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.57
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.58
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.59
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.60
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.61
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.62
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.63
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.64
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.65
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.66
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.67
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.68
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.69
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.70
+
+All the days of Enosh were nine hundred five years, and he died.
+
+Previous v0.4.71
 
 All the days of Enosh were nine hundred five years, and he died.
 
@@ -2328,6 +3032,70 @@ Previous v0.4.55
 
 When Kenan had lived seventy years, he fathered Mahalalel.
 
+Previous v0.4.56
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.57
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.58
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.59
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.60
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.61
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.62
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.63
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.64
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.65
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.66
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.67
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.68
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.69
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.70
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
+Previous v0.4.71
+
+When Kenan had lived seventy years, he fathered Mahalalel.
+
 ## 13 · HYB.GEN.005.013
 
 Hebrew display (MT/WLC): וַיְחִ֣י קֵינָ֗ן אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־מַֽהֲלַלְאֵ֔ל אַרְבָּעִ֣ים שָׁנָ֔ה וּשְׁמֹנֶ֥ה מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -2513,6 +3281,70 @@ Previous v0.4.54
 After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
 
 Previous v0.4.55
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.56
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.57
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.58
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.59
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.60
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.61
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.62
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.63
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.64
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.65
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.66
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.67
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.68
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.69
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.70
+
+After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
+
+Previous v0.4.71
 
 After fathering Mahalalel, Kenan lived eight hundred forty years and fathered sons and daughters.
 
@@ -2704,6 +3536,70 @@ Previous v0.4.55
 
 All the days of Kenan were nine hundred ten years, and he died.
 
+Previous v0.4.56
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.57
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.58
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.59
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.60
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.61
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.62
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.63
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.64
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.65
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.66
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.67
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.68
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.69
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.70
+
+All the days of Kenan were nine hundred ten years, and he died.
+
+Previous v0.4.71
+
+All the days of Kenan were nine hundred ten years, and he died.
+
 ## 15 · HYB.GEN.005.015
 
 Hebrew display (MT/WLC): וַֽיְחִ֣י מַֽהֲלַלְאֵ֔ל חָמֵ֥שׁ שָׁנִ֖ים וְשִׁשִּׁ֣ים שָׁנָ֑ה וַיּ֖וֹלֶד אֶת־יָֽרֶד׃
@@ -2892,6 +3788,70 @@ Previous v0.4.55
 
 When Mahalalel had lived sixty-five years, he fathered Jared.
 
+Previous v0.4.56
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.57
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.58
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.59
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.60
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.61
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.62
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.63
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.64
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.65
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.66
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.67
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.68
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.69
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.70
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
+Previous v0.4.71
+
+When Mahalalel had lived sixty-five years, he fathered Jared.
+
 ## 16 · HYB.GEN.005.016
 
 Hebrew display (MT/WLC): וַֽיְחִ֣י מַֽהֲלַלְאֵ֗ל אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־יֶ֔רֶד שְׁלֹשִׁ֣ים שָׁנָ֔ה וּשְׁמֹנֶ֥ה מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -3073,6 +4033,70 @@ Previous v0.4.54
 After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
 
 Previous v0.4.55
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.56
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.57
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.58
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.59
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.60
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.61
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.62
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.63
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.64
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.65
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.66
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.67
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.68
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.69
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.70
+
+After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
+
+Previous v0.4.71
 
 After fathering Jared, Mahalalel lived eight hundred thirty years and fathered sons and daughters.
 
@@ -3260,6 +4284,70 @@ Previous v0.4.55
 
 All the days of Mahalalel were eight hundred ninety-five years, and he died.
 
+Previous v0.4.56
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.57
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.58
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.59
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.60
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.61
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.62
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.63
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.64
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.65
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.66
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.67
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.68
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.69
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.70
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
+Previous v0.4.71
+
+All the days of Mahalalel were eight hundred ninety-five years, and he died.
+
 ## 18 · HYB.GEN.005.018
 
 Hebrew display (MT/WLC): וַֽיְחִי־יֶ֕רֶד שְׁתַּ֧יִם וְשִׁשִּׁ֛ים שָׁנָ֖ה וּמְאַ֣ת שָׁנָ֑ה וַיּ֖וֹלֶד אֶת־חֲנֽוֹךְ׃
@@ -3441,6 +4529,70 @@ Previous v0.4.54
 When Jared had lived one hundred sixty-two years, he fathered Enoch.
 
 Previous v0.4.55
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.56
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.57
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.58
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.59
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.60
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.61
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.62
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.63
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.64
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.65
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.66
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.67
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.68
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.69
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.70
+
+When Jared had lived one hundred sixty-two years, he fathered Enoch.
+
+Previous v0.4.71
 
 When Jared had lived one hundred sixty-two years, he fathered Enoch.
 
@@ -3628,6 +4780,70 @@ Previous v0.4.55
 
 After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
 
+Previous v0.4.56
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.57
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.58
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.59
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.60
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.61
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.62
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.63
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.64
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.65
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.66
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.67
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.68
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.69
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.70
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
+Previous v0.4.71
+
+After fathering Enoch, Jared lived eight hundred years and fathered sons and daughters.
+
 ## 20 · HYB.GEN.005.020
 
 Hebrew display (MT/WLC): וַיִּֽהְיוּ֙ כָּל־יְמֵי־יֶ֔רֶד שְׁתַּ֤יִם וְשִׁשִּׁים֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃
@@ -3812,6 +5028,70 @@ Previous v0.4.55
 
 All the days of Jared were nine hundred sixty-two years, and he died.
 
+Previous v0.4.56
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.57
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.58
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.59
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.60
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.61
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.62
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.63
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.64
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.65
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.66
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.67
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.68
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.69
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.70
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
+Previous v0.4.71
+
+All the days of Jared were nine hundred sixty-two years, and he died.
+
 ## 21 · HYB.GEN.005.021
 
 Hebrew display (MT/WLC): וַֽיְחִ֣י חֲנ֔וֹךְ חָמֵ֥שׁ וְשִׁשִּׁ֖ים שָׁנָ֑ה וַיּ֖וֹלֶד אֶת־מְתוּשָֽׁלַח׃
@@ -3989,6 +5269,70 @@ Previous v0.4.54
 When Enoch had lived sixty-five years, he fathered Methuselah.
 
 Previous v0.4.55
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.56
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.57
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.58
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.59
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.60
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.61
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.62
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.63
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.64
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.65
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.66
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.67
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.68
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.69
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.70
+
+When Enoch had lived sixty-five years, he fathered Methuselah.
+
+Previous v0.4.71
 
 When Enoch had lived sixty-five years, he fathered Methuselah.
 
@@ -4172,6 +5516,70 @@ Previous v0.4.55
 
 After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
 
+Previous v0.4.56
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.57
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.58
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.59
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.60
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.61
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.62
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.63
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.64
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.65
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.66
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.67
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.68
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.69
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.70
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
+Previous v0.4.71
+
+After fathering Methuselah, Enoch walked with God for three hundred years and fathered sons and daughters.
+
 ## 23 · HYB.GEN.005.023
 
 Hebrew display (MT/WLC): וַיְהִ֖י כָּל־יְמֵ֣י חֲנ֑וֹךְ חָמֵ֤שׁ וְשִׁשִּׁים֙ שָׁנָ֔ה וּשְׁלֹ֥שׁ מֵא֖וֹת שָׁנָֽה׃
@@ -4349,6 +5757,70 @@ Previous v0.4.54
 All the days of Enoch were three hundred sixty-five years.
 
 Previous v0.4.55
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.56
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.57
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.58
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.59
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.60
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.61
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.62
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.63
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.64
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.65
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.66
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.67
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.68
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.69
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.70
+
+All the days of Enoch were three hundred sixty-five years.
+
+Previous v0.4.71
 
 All the days of Enoch were three hundred sixty-five years.
 
@@ -4532,6 +6004,70 @@ Previous v0.4.55
 
 Enoch walked with God, and he was no more, because God took him.
 
+Previous v0.4.56
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.57
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.58
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.59
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.60
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.61
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.62
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.63
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.64
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.65
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.66
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.67
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.68
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.69
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.70
+
+Enoch walked with God, and he was no more, because God took him.
+
+Previous v0.4.71
+
+Enoch walked with God, and he was no more, because God took him.
+
 ## 25 · HYB.GEN.005.025
 
 Hebrew display (MT/WLC): וַיְחִ֣י מְתוּשֶׁ֔לַח שֶׁ֧בַע וּשְׁמֹנִ֛ים שָׁנָ֖ה וּמְאַ֣ת שָׁנָ֑ה וַיּ֖וֹלֶד אֶת־לָֽמֶךְ׃
@@ -4703,6 +6239,70 @@ Previous v0.4.54
 When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
 
 Previous v0.4.55
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.56
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.57
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.58
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.59
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.60
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.61
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.62
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.63
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.64
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.65
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.66
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.67
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.68
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.69
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.70
+
+When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
+
+Previous v0.4.71
 
 When Methuselah had lived one hundred eighty-seven years, he fathered Lamech.
 
@@ -4897,6 +6497,70 @@ Previous v0.4.55
 
 After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
 
+Previous v0.4.56
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.57
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.58
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.59
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.60
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.61
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.62
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.63
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.64
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.65
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.66
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.67
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.68
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.69
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.70
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
+Previous v0.4.71
+
+After fathering Lamech, Methuselah lived seven hundred eighty-two years and fathered sons and daughters.
+
 ## 27 · HYB.GEN.005.027
 
 Hebrew display (MT/WLC): וַיִּהְיוּ֙ כָּל־יְמֵ֣י מְתוּשֶׁ֔לַח תֵּ֤שַׁע וְשִׁשִּׁים֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃
@@ -5066,6 +6730,70 @@ Previous v0.4.54
 All the days of Methuselah were nine hundred sixty-nine years, and he died.
 
 Previous v0.4.55
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.56
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.57
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.58
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.59
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.60
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.61
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.62
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.63
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.64
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.65
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.66
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.67
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.68
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.69
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.70
+
+All the days of Methuselah were nine hundred sixty-nine years, and he died.
+
+Previous v0.4.71
 
 All the days of Methuselah were nine hundred sixty-nine years, and he died.
 
@@ -5241,6 +6969,70 @@ Previous v0.4.55
 
 When Lamech had lived one hundred eighty-two years, he fathered a son.
 
+Previous v0.4.56
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.57
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.58
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.59
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.60
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.61
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.62
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.63
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.64
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.65
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.66
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.67
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.68
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.69
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.70
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
+Previous v0.4.71
+
+When Lamech had lived one hundred eighty-two years, he fathered a son.
+
 ## 29 · HYB.GEN.005.029
 
 Hebrew display (MT/WLC): וַיִּקְרָ֧א אֶת־שְׁמ֛וֹ נֹ֖חַ לֵאמֹ֑ר זֶ֞֠ה יְנַחֲמֵ֤נוּ מִֽמַּעֲשֵׂ֨נוּ֙ וּמֵעִצְּב֣וֹן יָדֵ֔ינוּ מִן־הָ֣אֲדָמָ֔ה אֲשֶׁ֥ר אֵֽרְרָ֖הּ יְהוָֽה׃
@@ -5410,6 +7202,70 @@ Previous v0.4.54
 He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
 
 Previous v0.4.55
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.56
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.57
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.58
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.59
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.60
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.61
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.62
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.63
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.64
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.65
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.66
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.67
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.68
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.69
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.70
+
+He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
+
+Previous v0.4.71
 
 He named him Noah, saying, “This one will bring us relief from our work and from the toil of our hands, from the ground that the LORD has cursed.”
 
@@ -5585,6 +7441,70 @@ Previous v0.4.55
 
 After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
 
+Previous v0.4.56
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.57
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.58
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.59
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.60
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.61
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.62
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.63
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.64
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.65
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.66
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.67
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.68
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.69
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.70
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
+Previous v0.4.71
+
+After fathering Noah, Lamech lived five hundred ninety-five years and fathered sons and daughters.
+
 ## 31 · HYB.GEN.005.031
 
 Hebrew display (MT/WLC): וַֽיְהִי֙ כָּל־יְמֵי־לֶ֔מֶךְ שֶׁ֤בַע וְשִׁבְעִים֙ שָׁנָ֔ה וּשְׁבַ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃
@@ -5750,6 +7670,70 @@ Previous v0.4.54
 All the days of Lamech were seven hundred seventy-seven years, and he died.
 
 Previous v0.4.55
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.56
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.57
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.58
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.59
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.60
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.61
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.62
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.63
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.64
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.65
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.66
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.67
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.68
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.69
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.70
+
+All the days of Lamech were seven hundred seventy-seven years, and he died.
+
+Previous v0.4.71
 
 All the days of Lamech were seven hundred seventy-seven years, and he died.
 
@@ -5921,6 +7905,70 @@ Previous v0.4.55
 
 Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
 
+Previous v0.4.56
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.57
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.58
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.59
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.60
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.61
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.62
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.63
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.64
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.65
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.66
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.67
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.68
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.69
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.70
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
+Previous v0.4.71
+
+Noah was five hundred years old, and he fathered Shem, Ham, and Japheth.
+
 ## Notes
 
 The first Adam in v.1 is read as the genealogical figure; adam in the creation clause is rendered as humankind. BDB120 includes men and women at5:1 and collective naming at5:2. English collective them interprets a singular Hebrew object. The collective name Humankind in v.2 shares its Hebrew spelling and sound with Adam; it is not restricted to males.
@@ -5947,7 +7995,7 @@ Verse31 provisionally follows WLC777 against753 in the inspected Swete1901 p.9. 
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 5:1–32 (en), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/en/genesis-5/
+Hansam Yang. Original Bible: Genesis 5:1–32 (en), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/en/genesis-5/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

@@ -1,6 +1,6 @@
 # Numbers 6:24–26
 
-Hansam Yang · Original Bible · v0.4.56
+Hansam Yang · Original Bible · v0.4.72
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -258,11 +258,75 @@ Previous v0.4.55
 
 May YHWH bless you and guard you.
 
+Previous v0.4.56
+
+May YHWH bless you and guard you.
+
+Previous v0.4.57
+
+May YHWH bless you and guard you.
+
+Previous v0.4.58
+
+May YHWH bless you and guard you.
+
+Previous v0.4.59
+
+May YHWH bless you and guard you.
+
 Previous v0.4.6
 
 May YHWH bless you and guard you.
 
+Previous v0.4.60
+
+May YHWH bless you and guard you.
+
+Previous v0.4.61
+
+May YHWH bless you and guard you.
+
+Previous v0.4.62
+
+May YHWH bless you and guard you.
+
+Previous v0.4.63
+
+May YHWH bless you and guard you.
+
+Previous v0.4.64
+
+May YHWH bless you and guard you.
+
+Previous v0.4.65
+
+May YHWH bless you and guard you.
+
+Previous v0.4.66
+
+May YHWH bless you and guard you.
+
+Previous v0.4.67
+
+May YHWH bless you and guard you.
+
+Previous v0.4.68
+
+May YHWH bless you and guard you.
+
+Previous v0.4.69
+
+May YHWH bless you and guard you.
+
 Previous v0.4.7
+
+May YHWH bless you and guard you.
+
+Previous v0.4.70
+
+May YHWH bless you and guard you.
+
+Previous v0.4.71
 
 May YHWH bless you and guard you.
 
@@ -520,11 +584,75 @@ Previous v0.4.55
 
 May YHWH make his face shine toward you and be gracious to you.
 
+Previous v0.4.56
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.57
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.58
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.59
+
+May YHWH make his face shine toward you and be gracious to you.
+
 Previous v0.4.6
 
 May YHWH make his face shine toward you and be gracious to you.
 
+Previous v0.4.60
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.61
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.62
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.63
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.64
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.65
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.66
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.67
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.68
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.69
+
+May YHWH make his face shine toward you and be gracious to you.
+
 Previous v0.4.7
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.70
+
+May YHWH make his face shine toward you and be gracious to you.
+
+Previous v0.4.71
 
 May YHWH make his face shine toward you and be gracious to you.
 
@@ -782,11 +910,75 @@ Previous v0.4.55
 
 May YHWH lift his face toward you and give you peace.
 
+Previous v0.4.56
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.57
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.58
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.59
+
+May YHWH lift his face toward you and give you peace.
+
 Previous v0.4.6
 
 May YHWH lift his face toward you and give you peace.
 
+Previous v0.4.60
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.61
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.62
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.63
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.64
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.65
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.66
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.67
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.68
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.69
+
+May YHWH lift his face toward you and give you peace.
+
 Previous v0.4.7
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.70
+
+May YHWH lift his face toward you and give you peace.
+
+Previous v0.4.71
 
 May YHWH lift his face toward you and give you peace.
 
@@ -808,7 +1000,7 @@ Comparison with inscriptions such as Ketef Hinnom awaits a separate evidence rev
 
 ## Citation
 
-Hansam Yang. Original Bible: Numbers 6:24–26 (en), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/en/numbers-6-24-26/
+Hansam Yang. Original Bible: Numbers 6:24–26 (en), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/en/numbers-6-24-26/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

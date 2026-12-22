@@ -1,6 +1,6 @@
 # Números 6:24–26
 
-Hansam Yang · Original Bible · v0.4.56
+Hansam Yang · Original Bible · v0.4.72
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -258,11 +258,75 @@ Previous v0.4.55
 
 Que YHWH te bendiga y te guarde.
 
+Previous v0.4.56
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.57
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.58
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.59
+
+Que YHWH te bendiga y te guarde.
+
 Previous v0.4.6
 
 Que YHWH te bendiga y te guarde.
 
+Previous v0.4.60
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.61
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.62
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.63
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.64
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.65
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.66
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.67
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.68
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.69
+
+Que YHWH te bendiga y te guarde.
+
 Previous v0.4.7
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.70
+
+Que YHWH te bendiga y te guarde.
+
+Previous v0.4.71
 
 Que YHWH te bendiga y te guarde.
 
@@ -520,11 +584,75 @@ Previous v0.4.55
 
 Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
 
+Previous v0.4.56
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.57
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.58
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.59
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
 Previous v0.4.6
 
 Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
 
+Previous v0.4.60
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.61
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.62
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.63
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.64
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.65
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.66
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.67
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.68
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.69
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
 Previous v0.4.7
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.70
+
+Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
+
+Previous v0.4.71
 
 Que YHWH haga brillar su rostro hacia ti y te conceda su favor.
 
@@ -782,11 +910,75 @@ Previous v0.4.55
 
 Que YHWH alce su rostro hacia ti y te dé paz.
 
+Previous v0.4.56
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.57
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.58
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.59
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
 Previous v0.4.6
 
 Que YHWH alce su rostro hacia ti y te dé paz.
 
+Previous v0.4.60
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.61
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.62
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.63
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.64
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.65
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.66
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.67
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.68
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.69
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
 Previous v0.4.7
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.70
+
+Que YHWH alce su rostro hacia ti y te dé paz.
+
+Previous v0.4.71
 
 Que YHWH alce su rostro hacia ti y te dé paz.
 
@@ -808,7 +1000,7 @@ La comparación con inscripciones como Ketef Hinnom queda pendiente de una revis
 
 ## Citation
 
-Hansam Yang. Original Bible: Numbers 6:24–26 (es), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/es/numbers-6-24-26/
+Hansam Yang. Original Bible: Numbers 6:24–26 (es), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/es/numbers-6-24-26/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

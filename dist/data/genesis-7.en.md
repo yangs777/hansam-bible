@@ -1,6 +1,6 @@
 # Genesis 7:1–24
 
-Hansam Yang · Original Bible · v0.4.56
+Hansam Yang · Original Bible · v0.4.72
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -156,6 +156,70 @@ Previous v0.4.55
 
 YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
 
+Previous v0.4.56
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.57
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.58
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.59
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.60
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.61
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.62
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.63
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.64
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.65
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.66
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.67
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.68
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.69
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.70
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
+Previous v0.4.71
+
+YHWH said to Noah, “Enter the ark, you and all your household, for I have seen that you are righteous before me in this generation.
+
 ## 2 · HYB.GEN.007.002
 
 Hebrew display (MT/WLC): מִכֹּ֣ל ׀ הַבְּהֵמָ֣ה הַטְּהוֹרָ֗ה תִּֽקַּח־לְךָ֛ שִׁבְעָ֥ה שִׁבְעָ֖ה אִ֣ישׁ וְאִשְׁתּ֑וֹ וּמִן־הַבְּהֵמָ֡ה אֲ֠שֶׁר לֹ֣א טְהֹרָ֥ה הִ֛וא שְׁנַ֖יִם אִ֥ישׁ וְאִשְׁתּֽוֹ׃
@@ -300,6 +364,70 @@ Previous v0.4.55
 
 From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
 
+Previous v0.4.56
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.57
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.58
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.59
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.60
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.61
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.62
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.63
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.64
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.65
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.66
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.67
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.68
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.69
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.70
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
+Previous v0.4.71
+
+From every clean animal take seven by seven, a male and its mate; and from the animals that are not clean, two, a male and its mate.
+
 ## 3 · HYB.GEN.007.003
 
 Hebrew display (MT/WLC): גַּ֣ם מֵע֧וֹף הַשָּׁמַ֛יִם שִׁבְעָ֥ה שִׁבְעָ֖ה זָכָ֣ר וּנְקֵבָ֑ה לְחַיּ֥וֹת זֶ֖רַע עַל־פְּנֵ֥י כָל־הָאָֽרֶץ׃
@@ -437,6 +565,70 @@ Previous v0.4.54
 Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
 
 Previous v0.4.55
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.56
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.57
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.58
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.59
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.60
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.61
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.62
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.63
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.64
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.65
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.66
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.67
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.68
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.69
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.70
+
+Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
+
+Previous v0.4.71
 
 Also from the birds of the heavens, take seven by seven, male and female, to keep offspring alive over the face of all the earth.
 
@@ -580,6 +772,70 @@ Previous v0.4.55
 
 For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
 
+Previous v0.4.56
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.57
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.58
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.59
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.60
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.61
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.62
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.63
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.64
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.65
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.66
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.67
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.68
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.69
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.70
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
+Previous v0.4.71
+
+For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe every living thing that I have made from the face of the ground.”
+
 ## 5 · HYB.GEN.007.005
 
 Hebrew display (MT/WLC): וַיַּ֖עַשׂ נֹ֑חַ כְּכֹ֥ל אֲשֶׁר־צִוָּ֖הוּ יְהוָֽה׃
@@ -717,6 +973,70 @@ Previous v0.4.54
 Noah did according to all that YHWH had commanded him.
 
 Previous v0.4.55
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.56
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.57
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.58
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.59
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.60
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.61
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.62
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.63
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.64
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.65
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.66
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.67
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.68
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.69
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.70
+
+Noah did according to all that YHWH had commanded him.
+
+Previous v0.4.71
 
 Noah did according to all that YHWH had commanded him.
 
@@ -860,6 +1180,70 @@ Previous v0.4.55
 
 Noah was six hundred years old, and the floodwaters were upon the earth.
 
+Previous v0.4.56
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.57
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.58
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.59
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.60
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.61
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.62
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.63
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.64
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.65
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.66
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.67
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.68
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.69
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.70
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
+Previous v0.4.71
+
+Noah was six hundred years old, and the floodwaters were upon the earth.
+
 ## 7 · HYB.GEN.007.007
 
 Hebrew display (MT/WLC): וַיָּ֣בֹא נֹ֗חַ וּ֠בָנָיו וְאִשְׁתּ֧וֹ וּנְשֵֽׁי־בָנָ֛יו אִתּ֖וֹ אֶל־הַתֵּבָ֑ה מִפְּנֵ֖י מֵ֥י הַמַּבּֽוּל׃
@@ -1000,6 +1384,70 @@ Previous v0.4.55
 
 Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
 
+Previous v0.4.56
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.57
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.58
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.59
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.60
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.61
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.62
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.63
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.64
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.65
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.66
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.67
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.68
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.69
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.70
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
+Previous v0.4.71
+
+Noah entered the ark, and his sons, his wife, and his sons’ wives with him, because of the waters of the flood.
+
 ## 8 · HYB.GEN.007.008
 
 Hebrew display (MT/WLC): מִן־הַבְּהֵמָה֙ הַטְּהוֹרָ֔ה וּמִן־הַ֨בְּהֵמָ֔ה אֲשֶׁ֥ר אֵינֶ֖נָּה טְהֹרָ֑ה וּמִ֨ן־הָע֔וֹף וְכֹ֥ל אֲשֶׁר־רֹמֵ֖שׂ עַל־הָֽאֲדָמָֽה׃
@@ -1133,6 +1581,70 @@ Previous v0.4.54
 From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
 
 Previous v0.4.55
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.56
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.57
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.58
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.59
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.60
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.61
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.62
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.63
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.64
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.65
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.66
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.67
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.68
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.69
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.70
+
+From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
+
+Previous v0.4.71
 
 From the clean animals and the animals that were not clean, and from the birds and everything that creeps on the ground,
 
@@ -1272,6 +1784,70 @@ Previous v0.4.55
 
 they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
 
+Previous v0.4.56
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.57
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.58
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.59
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.60
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.61
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.62
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.63
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.64
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.65
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.66
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.67
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.68
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.69
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.70
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
+Previous v0.4.71
+
+they came two by two to Noah, into the ark, male and female, as God had commanded Noah.
+
 ## 10 · HYB.GEN.007.010
 
 Hebrew display (MT/WLC): וַֽיְהִ֖י לְשִׁבְעַ֣ת הַיָּמִ֑ים וּמֵ֣י הַמַּבּ֔וּל הָי֖וּ עַל־הָאָֽרֶץ׃
@@ -1405,6 +1981,70 @@ Previous v0.4.54
 After the seven days, the waters of the flood were upon the earth.
 
 Previous v0.4.55
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.56
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.57
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.58
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.59
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.60
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.61
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.62
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.63
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.64
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.65
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.66
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.67
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.68
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.69
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.70
+
+After the seven days, the waters of the flood were upon the earth.
+
+Previous v0.4.71
 
 After the seven days, the waters of the flood were upon the earth.
 
@@ -1544,6 +2184,70 @@ Previous v0.4.55
 
 In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
 
+Previous v0.4.56
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.57
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.58
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.59
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.60
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.61
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.62
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.63
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.64
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.65
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.66
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.67
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.68
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.69
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.70
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
+Previous v0.4.71
+
+In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that very day all the springs of the great deep burst open, and the windows of the heavens were opened.
+
 ## 12 · HYB.GEN.007.012
 
 Hebrew display (MT/WLC): וַֽיְהִ֥י הַגֶּ֖שֶׁם עַל־הָאָ֑רֶץ אַרְבָּעִ֣ים י֔וֹם וְאַרְבָּעִ֖ים לָֽיְלָה׃
@@ -1680,6 +2384,70 @@ Previous v0.4.55
 
 The rain was upon the earth for forty days and forty nights.
 
+Previous v0.4.56
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.57
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.58
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.59
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.60
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.61
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.62
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.63
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.64
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.65
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.66
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.67
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.68
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.69
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.70
+
+The rain was upon the earth for forty days and forty nights.
+
+Previous v0.4.71
+
+The rain was upon the earth for forty days and forty nights.
+
 ## 13 · HYB.GEN.007.013
 
 Hebrew display (MT/WLC): בְּעֶ֨צֶם הַיּ֤וֹם הַזֶּה֙ בָּ֣א נֹ֔חַ וְשֵׁם־וְחָ֥ם וָיֶ֖פֶת בְּנֵי־נֹ֑חַ וְאֵ֣שֶׁת נֹ֗חַ וּשְׁלֹ֧שֶׁת נְשֵֽׁי־בָנָ֛יו אִתָּ֖ם אֶל־הַתֵּבָֽה׃
@@ -1809,6 +2577,70 @@ Previous v0.4.54
 On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
 
 Previous v0.4.55
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.56
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.57
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.58
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.59
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.60
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.61
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.62
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.63
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.64
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.65
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.66
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.67
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.68
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.69
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.70
+
+On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
+
+Previous v0.4.71
 
 On that very day Noah, and Shem, Ham, and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them, entered the ark.
 
@@ -1944,6 +2776,70 @@ Previous v0.4.55
 
 They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
 
+Previous v0.4.56
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.57
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.58
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.59
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.60
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.61
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.62
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.63
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.64
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.65
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.66
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.67
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.68
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.69
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.70
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
+Previous v0.4.71
+
+They, and every wild animal according to its kind, all livestock according to their kinds, every creeping thing that creeps on the earth according to its kind, and every flying creature according to its kind—every bird, every winged thing—entered.
+
 ## 15 · HYB.GEN.007.015
 
 Hebrew display (MT/WLC): וַיָּבֹ֥אוּ אֶל־נֹ֖חַ אֶל־הַתֵּבָ֑ה שְׁנַ֤יִם שְׁנַ֨יִם֙ מִכָּל־הַבָּשָׂ֔ר אֲשֶׁר־בּ֖וֹ ר֥וּחַ חַיִּֽים׃
@@ -2073,6 +2969,70 @@ Previous v0.4.54
 They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
 
 Previous v0.4.55
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.56
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.57
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.58
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.59
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.60
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.61
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.62
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.63
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.64
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.65
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.66
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.67
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.68
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.69
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.70
+
+They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
+
+Previous v0.4.71
 
 They came to Noah, into the ark, two by two from all flesh in which was the breath of life.
 
@@ -2208,6 +3168,70 @@ Previous v0.4.55
 
 Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
 
+Previous v0.4.56
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.57
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.58
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.59
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.60
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.61
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.62
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.63
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.64
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.65
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.66
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.67
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.68
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.69
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.70
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
+Previous v0.4.71
+
+Those entering, male and female of all flesh, entered as God had commanded him; and YHWH shut him in.
+
 ## 17 · HYB.GEN.007.017
 
 Hebrew display (MT/WLC): וַֽיְהִ֧י הַמַּבּ֛וּל אַרְבָּעִ֥ים י֖וֹם עַל־הָאָ֑רֶץ וַיִּרְבּ֣וּ הַמַּ֗יִם וַיִּשְׂאוּ֙ אֶת־הַתֵּבָ֔ה וַתָּ֖רָם מֵעַ֥ל הָאָֽרֶץ׃
@@ -2340,6 +3364,70 @@ Previous v0.4.55
 
 The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
 
+Previous v0.4.56
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.57
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.58
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.59
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.60
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.61
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.62
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.63
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.64
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.65
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.66
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.67
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.68
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.69
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.70
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
+Previous v0.4.71
+
+The flood was on the earth for forty days. The waters increased and lifted the ark, and it rose above the earth.
+
 ## 18 · HYB.GEN.007.018
 
 Hebrew display (MT/WLC): וַיִּגְבְּר֥וּ הַמַּ֛יִם וַיִּרְבּ֥וּ מְאֹ֖ד עַל־הָאָ֑רֶץ וַתֵּ֥לֶךְ הַתֵּבָ֖ה עַל־פְּנֵ֥י הַמָּֽיִם׃
@@ -2465,6 +3553,70 @@ Previous v0.4.54
 The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
 
 Previous v0.4.55
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.56
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.57
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.58
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.59
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.60
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.61
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.62
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.63
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.64
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.65
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.66
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.67
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.68
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.69
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.70
+
+The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
+
+Previous v0.4.71
 
 The waters grew strong and increased greatly upon the earth, and the ark moved over the surface of the waters.
 
@@ -2596,6 +3748,70 @@ Previous v0.4.55
 
 The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
 
+Previous v0.4.56
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.57
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.58
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.59
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.60
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.61
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.62
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.63
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.64
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.65
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.66
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.67
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.68
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.69
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.70
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
+Previous v0.4.71
+
+The waters prevailed exceedingly upon the earth, and all the high mountains under the whole heaven were covered.
+
 ## 20 · HYB.GEN.007.020
 
 Hebrew display (MT/WLC): חֲמֵ֨שׁ עֶשְׂרֵ֤ה אַמָּה֙ מִלְמַ֔עְלָה גָּבְר֖וּ הַמָּ֑יִם וַיְכֻסּ֖וּ הֶהָרִֽים׃
@@ -2717,6 +3933,70 @@ Previous v0.4.54
 The waters rose fifteen cubits upward, and the mountains were covered.
 
 Previous v0.4.55
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.56
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.57
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.58
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.59
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.60
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.61
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.62
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.63
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.64
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.65
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.66
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.67
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.68
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.69
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.70
+
+The waters rose fifteen cubits upward, and the mountains were covered.
+
+Previous v0.4.71
 
 The waters rose fifteen cubits upward, and the mountains were covered.
 
@@ -2844,6 +4124,70 @@ Previous v0.4.55
 
 All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
 
+Previous v0.4.56
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.57
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.58
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.59
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.60
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.61
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.62
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.63
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.64
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.65
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.66
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.67
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.68
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.69
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.70
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
+Previous v0.4.71
+
+All flesh that moved on the earth perished: the birds, livestock, wild animals, every swarming thing that swarmed on the earth, and all humankind.
+
 ## 22 · HYB.GEN.007.022
 
 Hebrew display (MT/WLC): כֹּ֡ל אֲשֶׁר֩ נִשְׁמַת־ר֨וּחַ חַיִּ֜ים בְּאַפָּ֗יו מִכֹּ֛ל אֲשֶׁ֥ר בֶּחָֽרָבָ֖ה מֵֽתוּ׃
@@ -2968,6 +4312,70 @@ Previous v0.4.55
 
 Everything on dry ground that had the breath of life in its nostrils died.
 
+Previous v0.4.56
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.57
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.58
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.59
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.60
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.61
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.62
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.63
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.64
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.65
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.66
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.67
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.68
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.69
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.70
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
+Previous v0.4.71
+
+Everything on dry ground that had the breath of life in its nostrils died.
+
 ## 23 · HYB.GEN.007.023
 
 Hebrew display (MT/WLC): וַיִּ֜מַח אֶֽת־כָּל־הַיְק֣וּם ׀ אֲשֶׁ֣ר ׀ עַל־פְּנֵ֣י הָֽאֲדָמָ֗ה מֵאָדָ֤ם עַד־בְּהֵמָה֙ עַד־רֶ֨מֶשׂ֙ וְעַד־ע֣וֹף הַשָּׁמַ֔יִם וַיִּמָּח֖וּ מִן־הָאָ֑רֶץ וַיִשָּׁ֧אֶר אַךְ־נֹ֛חַ וַֽאֲשֶׁ֥ר אִתּ֖וֹ בַּתֵּבָֽה׃
@@ -3083,6 +4491,70 @@ Previous v0.4.54
 He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
 
 Previous v0.4.55
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.56
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.57
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.58
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.59
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.60
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.61
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.62
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.63
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.64
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.65
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.66
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.67
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.68
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.69
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.70
+
+He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
+
+Previous v0.4.71
 
 He wiped out every living thing on the surface of the ground, from humans to livestock, creeping things, and the birds of the heavens. They were wiped from the earth; only Noah and those with him in the ark remained.
 
@@ -3210,6 +4682,70 @@ Previous v0.4.55
 
 The waters prevailed over the earth for one hundred and fifty days.
 
+Previous v0.4.56
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.57
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.58
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.59
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.60
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.61
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.62
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.63
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.64
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.65
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.66
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.67
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.68
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.69
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.70
+
+The waters prevailed over the earth for one hundred and fifty days.
+
+Previous v0.4.71
+
+The waters prevailed over the earth for one hundred and fifty days.
+
 ## Notes
 
 Verse 1 preserves I have seen, righteous, before me and this generation, while including the whole household. Verse 2 retains distributive seven by seven with a male and its mate. Seven pairs (fourteen animals) is a strong reading when the pair is distributed, but seven in total remains an alternative; the wording does not fix a total. Repeated sevens and male/female in the Greek edition do not settle the question. Cleanliness criteria, later sacrifice and harmonization with chapter 6 are not inserted.
@@ -3240,7 +4776,7 @@ Verses 20–24 retain the pinned WLC provisionally. Fifteen cubits above the mou
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 7:1–24 (en), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/en/genesis-7/
+Hansam Yang. Original Bible: Genesis 7:1–24 (en), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/en/genesis-7/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

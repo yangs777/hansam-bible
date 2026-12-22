@@ -1,6 +1,6 @@
 # Génesis 11
 
-Hansam Yang · Original Bible · v0.4.56
+Hansam Yang · Original Bible · v0.4.72
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -60,6 +60,70 @@ Previous v0.4.55
 
 Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
 
+Previous v0.4.56
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.57
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.58
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.59
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.60
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.61
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.62
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.63
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.64
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.65
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.66
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.67
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.68
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.69
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.70
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
+Previous v0.4.71
+
+Toda la gente de la tierra tenía una sola lengua y las mismas palabras.
+
 ## 2 · HYB.GEN.011.002
 
 Hebrew display (MT/WLC): וַֽיְהִ֖י בְּנָסְעָ֣ם מִקֶּ֑דֶם וַֽיִּמְצְא֥וּ בִקְעָ֛ה בְּאֶ֥רֶץ שִׁנְעָ֖ר וַיֵּ֥שְׁבוּ שָֽׁם׃
@@ -108,6 +172,70 @@ Previous v0.4.55
 
 Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
 
+Previous v0.4.56
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.57
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.58
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.59
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.60
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.61
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.62
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.63
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.64
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.65
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.66
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.67
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.68
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.69
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.70
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
+Previous v0.4.71
+
+Al desplazarse desde el este, encontraron una llanura en la tierra de Sinar y se establecieron allí.
+
 ## 3 · HYB.GEN.011.003
 
 Hebrew display (MT/WLC): וַיֹּאמְר֞וּ אִ֣ישׁ אֶל־רֵעֵ֗הוּ הָ֚בָה נִלְבְּנָ֣ה לְבֵנִ֔ים וְנִשְׂרְפָ֖ה לִשְׂרֵפָ֑ה וַתְּהִ֨י לָהֶ֤ם הַלְּבֵנָה֙ לְאָ֔בֶן וְהַ֣חֵמָ֔ר הָיָ֥ה לָהֶ֖ם לַחֹֽמֶר׃
@@ -149,6 +277,70 @@ Previous v0.4.54
 Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
 
 Previous v0.4.55
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.56
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.57
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.58
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.59
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.60
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.61
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.62
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.63
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.64
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.65
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.66
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.67
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.68
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.69
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.70
+
+Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
+
+Previous v0.4.71
 
 Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos bien». Usaron ladrillos en lugar de piedra y betún en lugar de argamasa.
 
@@ -196,6 +388,70 @@ Previous v0.4.55
 
 Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
 
+Previous v0.4.56
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.57
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.58
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.59
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.60
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.61
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.62
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.63
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.64
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.65
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.66
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.67
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.68
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.69
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.70
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
+Previous v0.4.71
+
+Dijeron: «Vamos, construyámonos una ciudad y una torre cuya cima llegue al cielo, y hagámonos un nombre, para que no seamos dispersados por toda la tierra».
+
 ## 5 · HYB.GEN.011.005
 
 Hebrew display (MT/WLC): וַיֵּ֣רֶד יְהוָ֔ה לִרְאֹ֥ת אֶת־הָעִ֖יר וְאֶת־הַמִּגְדָּ֑ל אֲשֶׁ֥ר בָּנ֖וּ בְּנֵ֥י הָאָדָֽם׃
@@ -237,6 +493,70 @@ Previous v0.4.54
 El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
 
 Previous v0.4.55
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.56
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.57
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.58
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.59
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.60
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.61
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.62
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.63
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.64
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.65
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.66
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.67
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.68
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.69
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.70
+
+El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
+
+Previous v0.4.71
 
 El SEÑOR descendió para ver la ciudad y la torre que los seres humanos habían construido.
 
@@ -284,6 +604,70 @@ Previous v0.4.55
 
 El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
 
+Previous v0.4.56
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.57
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.58
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.59
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.60
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.61
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.62
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.63
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.64
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.65
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.66
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.67
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.68
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.69
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.70
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
+Previous v0.4.71
+
+El SEÑOR dijo: «Mira, son un solo pueblo y todos tienen una sola lengua, y esto es lo que han comenzado a hacer. Ahora nada de lo que se propongan hacer estará fuera de su alcance.
+
 ## 7 · HYB.GEN.011.007
 
 Hebrew display (MT/WLC): הָ֚בָה נֵֽרְדָ֔ה וְנָבְלָ֥ה שָׁ֖ם שְׂפָתָ֑ם אֲשֶׁר֙ לֹ֣א יִשְׁמְע֔וּ אִ֖ישׁ שְׂפַ֥ת רֵעֵֽהוּ׃
@@ -325,6 +709,70 @@ Previous v0.4.54
 Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
 
 Previous v0.4.55
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.56
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.57
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.58
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.59
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.60
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.61
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.62
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.63
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.64
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.65
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.66
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.67
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.68
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.69
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.70
+
+Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
+
+Previous v0.4.71
 
 Vamos, descendamos y confundamos allí su lengua, para que no se entiendan unos a otros».
 
@@ -372,6 +820,70 @@ Previous v0.4.55
 
 El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
 
+Previous v0.4.56
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.57
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.58
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.59
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.60
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.61
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.62
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.63
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.64
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.65
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.66
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.67
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.68
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.69
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.70
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
+Previous v0.4.71
+
+El SEÑOR los dispersó desde allí por toda la tierra, y dejaron de construir la ciudad.
+
 ## 9 · HYB.GEN.011.009
 
 Hebrew display (MT/WLC): עַל־כֵּ֞ן קָרָ֤א שְׁמָהּ֙ בָּבֶ֔ל כִּי־שָׁ֛ם בָּלַ֥ל יְהוָ֖ה שְׂפַ֣ת כָּל־הָאָ֑רֶץ וּמִשָּׁם֙ הֱפִיצָ֣ם יְהוָ֔ה עַל־פְּנֵ֖י כָּל־הָאָֽרֶץ׃
@@ -413,6 +925,70 @@ Previous v0.4.54
 Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
 
 Previous v0.4.55
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.56
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.57
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.58
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.59
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.60
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.61
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.62
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.63
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.64
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.65
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.66
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.67
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.68
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.69
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.70
+
+Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
+
+Previous v0.4.71
 
 Por eso se la llamó Babel, porque allí el SEÑOR confundió la lengua de toda la tierra, y desde allí el SEÑOR los dispersó por toda la tierra.
 
@@ -460,6 +1036,70 @@ Previous v0.4.55
 
 Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
 
+Previous v0.4.56
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.57
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.58
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.59
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.60
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.61
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.62
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.63
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.64
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.65
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.66
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.67
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.68
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.69
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.70
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
+Previous v0.4.71
+
+Esta es la historia familiar de Sem. Sem tenía cien años cuando engendró a Arpacsad, dos años después del diluvio.
+
 ## 11 · HYB.GEN.011.011
 
 Hebrew display (MT/WLC): וַֽיְחִי־שֵׁ֗ם אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־אַרְפַּכְשָׁ֔ד חֲמֵ֥שׁ מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -501,6 +1141,70 @@ Previous v0.4.54
 Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
 
 Previous v0.4.55
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.56
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.57
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.58
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.59
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.60
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.61
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.62
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.63
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.64
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.65
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.66
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.67
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.68
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.69
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.70
+
+Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
+
+Previous v0.4.71
 
 Después de engendrar a Arpacsad, Sem vivió quinientos años y engendró hijos e hijas.
 
@@ -548,6 +1252,70 @@ Previous v0.4.55
 
 Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
 
+Previous v0.4.56
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.57
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.58
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.59
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.60
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.61
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.62
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.63
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.64
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.65
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.66
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.67
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.68
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.69
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.70
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
+Previous v0.4.71
+
+Arpacsad tenía treinta y cinco años cuando engendró a Sélaj.
+
 ## 13 · HYB.GEN.011.013
 
 Hebrew display (MT/WLC): וַֽיְחִ֣י אַרְפַּכְשַׁ֗ד אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שֶׁ֔לַח שָׁלֹ֣שׁ שָׁנִ֔ים וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -585,6 +1353,70 @@ Previous v0.4.54
 Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
 
 Previous v0.4.55
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.56
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.57
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.58
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.59
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.60
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.61
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.62
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.63
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.64
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.65
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.66
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.67
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.68
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.69
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.70
+
+Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.71
 
 Después de engendrar a Sélaj, Arpacsad vivió cuatrocientos tres años y engendró hijos e hijas.
 
@@ -628,6 +1460,70 @@ Previous v0.4.55
 
 Sélaj tenía treinta años cuando engendró a Éber.
 
+Previous v0.4.56
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.57
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.58
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.59
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.60
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.61
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.62
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.63
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.64
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.65
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.66
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.67
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.68
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.69
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.70
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
+Previous v0.4.71
+
+Sélaj tenía treinta años cuando engendró a Éber.
+
 ## 15 · HYB.GEN.011.015
 
 Hebrew display (MT/WLC): וַֽיְחִי־שֶׁ֗לַח אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־עֵ֔בֶר שָׁלֹ֣שׁ שָׁנִ֔ים וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -665,6 +1561,70 @@ Previous v0.4.54
 Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
 
 Previous v0.4.55
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.56
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.57
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.58
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.59
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.60
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.61
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.62
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.63
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.64
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.65
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.66
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.67
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.68
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.69
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.70
+
+Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
+
+Previous v0.4.71
 
 Después de engendrar a Éber, Sélaj vivió cuatrocientos tres años y engendró hijos e hijas.
 
@@ -708,6 +1668,70 @@ Previous v0.4.55
 
 Éber tenía treinta y cuatro años cuando engendró a Péleg.
 
+Previous v0.4.56
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.57
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.58
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.59
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.60
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.61
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.62
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.63
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.64
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.65
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.66
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.67
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.68
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.69
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.70
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
+Previous v0.4.71
+
+Éber tenía treinta y cuatro años cuando engendró a Péleg.
+
 ## 17 · HYB.GEN.011.017
 
 Hebrew display (MT/WLC): וַֽיְחִי־עֵ֗בֶר אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־פֶּ֔לֶג שְׁלֹשִׁ֣ים שָׁנָ֔ה וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -745,6 +1769,70 @@ Previous v0.4.54
 Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
 
 Previous v0.4.55
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.56
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.57
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.58
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.59
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.60
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.61
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.62
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.63
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.64
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.65
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.66
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.67
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.68
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.69
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.70
+
+Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
+
+Previous v0.4.71
 
 Después de engendrar a Péleg, Éber vivió cuatrocientos treinta años y engendró hijos e hijas.
 
@@ -788,6 +1876,70 @@ Previous v0.4.55
 
 Péleg tenía treinta años cuando engendró a Reú.
 
+Previous v0.4.56
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.57
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.58
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.59
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.60
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.61
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.62
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.63
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.64
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.65
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.66
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.67
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.68
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.69
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.70
+
+Péleg tenía treinta años cuando engendró a Reú.
+
+Previous v0.4.71
+
+Péleg tenía treinta años cuando engendró a Reú.
+
 ## 19 · HYB.GEN.011.019
 
 Hebrew display (MT/WLC): וַֽיְחִי־פֶ֗לֶג אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־רְע֔וּ תֵּ֥שַׁע שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -825,6 +1977,70 @@ Previous v0.4.54
 Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
 
 Previous v0.4.55
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.56
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.57
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.58
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.59
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.60
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.61
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.62
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.63
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.64
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.65
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.66
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.67
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.68
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.69
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.70
+
+Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
+
+Previous v0.4.71
 
 Después de engendrar a Reú, Péleg vivió doscientos nueve años y engendró hijos e hijas.
 
@@ -868,6 +2084,70 @@ Previous v0.4.55
 
 Reú tenía treinta y dos años cuando engendró a Serug.
 
+Previous v0.4.56
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.57
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.58
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.59
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.60
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.61
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.62
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.63
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.64
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.65
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.66
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.67
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.68
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.69
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.70
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
+Previous v0.4.71
+
+Reú tenía treinta y dos años cuando engendró a Serug.
+
 ## 21 · HYB.GEN.011.021
 
 Hebrew display (MT/WLC): וַיְחִ֣י רְע֗וּ אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שְׂר֔וּג שֶׁ֥בַע שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -905,6 +2185,70 @@ Previous v0.4.54
 Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
 
 Previous v0.4.55
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.56
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.57
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.58
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.59
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.60
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.61
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.62
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.63
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.64
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.65
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.66
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.67
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.68
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.69
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.70
+
+Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
+
+Previous v0.4.71
 
 Después de engendrar a Serug, Reú vivió doscientos siete años y engendró hijos e hijas.
 
@@ -948,6 +2292,70 @@ Previous v0.4.55
 
 Serug tenía treinta años cuando engendró a Nacor.
 
+Previous v0.4.56
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.57
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.58
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.59
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.60
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.61
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.62
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.63
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.64
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.65
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.66
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.67
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.68
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.69
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.70
+
+Serug tenía treinta años cuando engendró a Nacor.
+
+Previous v0.4.71
+
+Serug tenía treinta años cuando engendró a Nacor.
+
 ## 23 · HYB.GEN.011.023
 
 Hebrew display (MT/WLC): וַיְחִ֣י שְׂר֗וּג אַחֲרֵ֛י הוֹלִיד֥וֹ אֶת־נָח֖וֹר מָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -981,6 +2389,70 @@ Previous v0.4.54
 Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
 
 Previous v0.4.55
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.56
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.57
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.58
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.59
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.60
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.61
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.62
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.63
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.64
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.65
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.66
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.67
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.68
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.69
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.70
+
+Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
+
+Previous v0.4.71
 
 Después de engendrar a Nacor, Serug vivió doscientos años y engendró hijos e hijas.
 
@@ -1020,6 +2492,70 @@ Previous v0.4.55
 
 Nacor tenía veintinueve años cuando engendró a Téraj.
 
+Previous v0.4.56
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.57
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.58
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.59
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.60
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.61
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.62
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.63
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.64
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.65
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.66
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.67
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.68
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.69
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.70
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
+Previous v0.4.71
+
+Nacor tenía veintinueve años cuando engendró a Téraj.
+
 ## 25 · HYB.GEN.011.025
 
 Hebrew display (MT/WLC): וַיְחִ֣י נָח֗וֹר אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־תֶּ֔רַח תְּשַֽׁע־עֶשְׂרֵ֥ה שָׁנָ֖ה וּמְאַ֣ת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃
@@ -1053,6 +2589,70 @@ Previous v0.4.54
 Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
 
 Previous v0.4.55
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.56
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.57
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.58
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.59
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.60
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.61
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.62
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.63
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.64
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.65
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.66
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.67
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.68
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.69
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.70
+
+Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
+
+Previous v0.4.71
 
 Después de engendrar a Téraj, Nacor vivió ciento diecinueve años y engendró hijos e hijas.
 
@@ -1092,6 +2692,70 @@ Previous v0.4.55
 
 Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
 
+Previous v0.4.56
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.57
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.58
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.59
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.60
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.61
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.62
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.63
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.64
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.65
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.66
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.67
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.68
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.69
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.70
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
+Previous v0.4.71
+
+Téraj vivió setenta años y engendró a Abram, Nacor y Harán.
+
 ## 27 · HYB.GEN.011.027
 
 Hebrew display (MT/WLC): וְאֵ֨לֶּה֙ תּוֹלְדֹ֣ת תֶּ֔רַח תֶּ֚רַח הוֹלִ֣יד אֶת־אַבְרָ֔ם אֶת־נָח֖וֹר וְאֶת־הָרָ֑ן וְהָרָ֖ן הוֹלִ֥יד אֶת־לֽוֹט׃
@@ -1123,6 +2787,70 @@ Previous v0.4.54
 Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
 
 Previous v0.4.55
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.56
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.57
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.58
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.59
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.60
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.61
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.62
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.63
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.64
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.65
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.66
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.67
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.68
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.69
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.70
+
+Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
+
+Previous v0.4.71
 
 Esta es la descendencia de Téraj: Téraj engendró a Abram, Nacor y Harán, y Harán engendró a Lot.
 
@@ -1162,6 +2890,70 @@ Previous v0.4.55
 
 Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
 
+Previous v0.4.56
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.57
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.58
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.59
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.60
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.61
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.62
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.63
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.64
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.65
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.66
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.67
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.68
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.69
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.70
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
+Previous v0.4.71
+
+Harán murió en vida de su padre Téraj, en la tierra donde había nacido, en Ur de los caldeos.
+
 ## 29 · HYB.GEN.011.029
 
 Hebrew display (MT/WLC): וַיִּקַּ֨ח אַבְרָ֧ם וְנָח֛וֹר לָהֶ֖ם נָשִׁ֑ים שֵׁ֤ם אֵֽשֶׁת־אַבְרָם֙ שָׂרָ֔י וְשֵׁ֤ם אֵֽשֶׁת־נָחוֹר֙ מִלְכָּ֔ה בַּת־הָרָ֥ן אֲבִֽי־מִלְכָּ֖ה וַֽאֲבִ֥י יִסְכָּֽה׃
@@ -1196,6 +2988,70 @@ Previous v0.4.55
 
 Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
 
+Previous v0.4.56
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.57
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.58
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.59
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.60
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.61
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.62
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.63
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.64
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.65
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.66
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.67
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.68
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.69
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.70
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
+Previous v0.4.71
+
+Abram y Nacor tomaron esposas. La esposa de Abram se llamaba Saray, y la de Nacor, Milcá, hija de Harán, padre de Milcá y de Jiscá.
+
 ## 30 · HYB.GEN.011.030
 
 Hebrew display (MT/WLC): וַתְּהִ֥י שָׂרַ֖י עֲקָרָ֑ה אֵ֥ין לָ֖הּ וָלָֽד׃
@@ -1227,6 +3083,70 @@ Previous v0.4.54
 Saray no podía concebir; no tenía hijos.
 
 Previous v0.4.55
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.56
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.57
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.58
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.59
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.60
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.61
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.62
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.63
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.64
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.65
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.66
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.67
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.68
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.69
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.70
+
+Saray no podía concebir; no tenía hijos.
+
+Previous v0.4.71
 
 Saray no podía concebir; no tenía hijos.
 
@@ -1266,6 +3186,70 @@ Previous v0.4.55
 
 Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
 
+Previous v0.4.56
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.57
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.58
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.59
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.60
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.61
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.62
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.63
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.64
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.65
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.66
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.67
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.68
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.69
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.70
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
+Previous v0.4.71
+
+Téraj tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Saray, esposa de su hijo Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero al llegar a Jarán se establecieron allí.
+
 ## 32 · HYB.GEN.011.032
 
 Hebrew display (MT/WLC): וַיִּהְי֣וּ יְמֵי־תֶ֔רַח חָמֵ֥שׁ שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיָּ֥מָת תֶּ֖רַח בְּחָרָֽן׃
@@ -1302,13 +3286,77 @@ Previous v0.4.55
 
 Téraj vivió en total doscientos cinco años y murió en Jarán.
 
+Previous v0.4.56
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.57
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.58
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.59
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.60
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.61
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.62
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.63
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.64
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.65
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.66
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.67
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.68
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.69
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.70
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
+Previous v0.4.71
+
+Téraj vivió en total doscientos cinco años y murió en Jarán.
+
 ## Notes
 
 La selección es provisional; no establece la redacción más antigua ni una revisión especializada completa.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 11:1–32 (es), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/es/genesis-11/
+Hansam Yang. Original Bible: Genesis 11:1–32 (es), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/es/genesis-11/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

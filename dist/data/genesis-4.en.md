@@ -1,6 +1,6 @@
 # Genesis 4:1–26
 
-Hansam Yang · Original Bible · v0.4.56
+Hansam Yang · Original Bible · v0.4.72
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -228,6 +228,70 @@ Previous v0.4.55
 
 The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
 
+Previous v0.4.56
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.57
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.58
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.59
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.60
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.61
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.62
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.63
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.64
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.65
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.66
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.67
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.68
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.69
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.70
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
+Previous v0.4.71
+
+The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
+
 Previous v0.4.9
 
 The man lay with Eve his wife, and she conceived and bore Cain. She said, “I have acquired a male child with YHWH’s help.”
@@ -439,6 +503,70 @@ Previous v0.4.54
 She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
 
 Previous v0.4.55
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.56
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.57
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.58
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.59
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.60
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.61
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.62
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.63
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.64
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.65
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.66
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.67
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.68
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.69
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.70
+
+She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
+
+Previous v0.4.71
 
 She went on to bear his brother Abel. Abel became a keeper of flocks, while Cain was a worker of the ground.
 
@@ -658,6 +786,70 @@ Previous v0.4.55
 
 After some time, Cain brought an offering to YHWH from the produce of the ground.
 
+Previous v0.4.56
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.57
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.58
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.59
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.60
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.61
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.62
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.63
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.64
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.65
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.66
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.67
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.68
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.69
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.70
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
+Previous v0.4.71
+
+After some time, Cain brought an offering to YHWH from the produce of the ground.
+
 ## 4 · HYB.GEN.004.004
 
 Hebrew display (MT/WLC): וְהֶ֨בֶל הֵבִ֥יא גַם־ה֛וּא מִבְּכֹר֥וֹת צֹאנ֖וֹ וּמֵֽחֶלְבֵהֶ֑ן וַיִּ֣שַׁע יְהוָ֔ה אֶל־הֶ֖בֶל וְאֶל־מִנְחָתֽוֹ׃
@@ -871,6 +1063,70 @@ Previous v0.4.54
 Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
 
 Previous v0.4.55
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.56
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.57
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.58
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.59
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.60
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.61
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.62
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.63
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.64
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.65
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.66
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.67
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.68
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.69
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.70
+
+Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
+
+Previous v0.4.71
 
 Abel also brought some of the firstborn of his flock and their fat portions. YHWH looked with favor on Abel and his offering.
 
@@ -1090,6 +1346,70 @@ Previous v0.4.55
 
 But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
 
+Previous v0.4.56
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.57
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.58
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.59
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.60
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.61
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.62
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.63
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.64
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.65
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.66
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.67
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.68
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.69
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.70
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
+Previous v0.4.71
+
+But he did not look with favor on Cain and his offering. Cain became very angry, and his face fell.
+
 ## 6 · HYB.GEN.004.006
 
 Hebrew display (MT/WLC): וַיֹּ֥אמֶר יְהוָ֖ה אֶל־קָ֑יִן לָ֚מָּה חָ֣רָה לָ֔ךְ וְלָ֖מָּה נָפְל֥וּ פָנֶֽיךָ׃
@@ -1297,6 +1617,70 @@ Previous v0.4.54
 YHWH said to Cain, “Why are you angry, and why has your face fallen?
 
 Previous v0.4.55
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.56
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.57
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.58
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.59
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.60
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.61
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.62
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.63
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.64
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.65
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.66
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.67
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.68
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.69
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.70
+
+YHWH said to Cain, “Why are you angry, and why has your face fallen?
+
+Previous v0.4.71
 
 YHWH said to Cain, “Why are you angry, and why has your face fallen?
 
@@ -1512,6 +1896,70 @@ Previous v0.4.55
 
 If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
 
+Previous v0.4.56
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.57
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.58
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.59
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.60
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.61
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.62
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.63
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.64
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.65
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.66
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.67
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.68
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.69
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.70
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
+Previous v0.4.71
+
+If you do well, will you not be accepted? But if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.”
+
 ## 8 · HYB.GEN.004.008
 
 Hebrew display (MT/WLC): וַיֹּ֥אמֶר קַ֖יִן אֶל־הֶ֣בֶל אָחִ֑יו וַֽיְהִי֙ בִּהְיוֹתָ֣ם בַּשָּׂדֶ֔ה וַיָּ֥קָם קַ֛יִן אֶל־הֶ֥בֶל אָחִ֖יו וַיַּהַרְגֵֽהוּ׃
@@ -1724,6 +2172,70 @@ Previous v0.4.55
 
 Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
 
+Previous v0.4.56
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.57
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.58
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.59
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.60
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.61
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.62
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.63
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.64
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.65
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.66
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.67
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.68
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.69
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.70
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
+Previous v0.4.71
+
+Cain spoke to his brother Abel. While they were in the field, Cain rose up against his brother Abel and killed him.
+
 ## 9 · HYB.GEN.004.009
 
 Hebrew display (MT/WLC): וַיֹּ֤אמֶר יְהוָה֙ אֶל־קַ֔יִן אֵ֖י הֶ֣בֶל אָחִ֑יךָ וַיֹּ֨אמֶר֙ לֹ֣א יָדַ֔עְתִּי הֲשֹׁמֵ֥ר אָחִ֖י אָנֹֽכִי׃
@@ -1930,6 +2442,70 @@ Previous v0.4.55
 
 YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
 
+Previous v0.4.56
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.57
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.58
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.59
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.60
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.61
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.62
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.63
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.64
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.65
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.66
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.67
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.68
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.69
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.70
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
+Previous v0.4.71
+
+YHWH said to Cain, “Where is your brother Abel?” He said, “I do not know. Am I my brother’s keeper?”
+
 ## 10 · HYB.GEN.004.010
 
 Hebrew display (MT/WLC): וַיֹּ֖אמֶר מֶ֣ה עָשִׂ֑יתָ ק֚וֹל דְּמֵ֣י אָחִ֔יךָ צֹעֲקִ֥ים אֵלַ֖י מִן־הָֽאֲדָמָֽה׃
@@ -2133,6 +2709,70 @@ Previous v0.4.54
 He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
 
 Previous v0.4.55
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.56
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.57
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.58
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.59
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.60
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.61
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.62
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.63
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.64
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.65
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.66
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.67
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.68
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.69
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.70
+
+He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
+
+Previous v0.4.71
 
 He said, “What have you done? The voice of your brother’s blood cries out to me from the ground.
 
@@ -2354,6 +2994,70 @@ Previous v0.4.55
 
 Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
 
+Previous v0.4.56
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.57
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.58
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.59
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.60
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.61
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.62
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.63
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.64
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.65
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.66
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.67
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.68
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.69
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.70
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
+Previous v0.4.71
+
+Now you are cursed from the ground, which opened its mouth to receive your brother’s blood from your hand.
+
 ## 12 · HYB.GEN.004.012
 
 Hebrew display (MT/WLC): כִּ֤י תַֽעֲבֹד֙ אֶת־הָ֣אֲדָמָ֔ה לֹֽא־תֹסֵ֥ף תֵּת־כֹּחָ֖הּ לָ֑ךְ נָ֥ע וָנָ֖ד תִּֽהְיֶ֥ה בָאָֽרֶץ׃
@@ -2553,6 +3257,70 @@ Previous v0.4.54
 When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
 
 Previous v0.4.55
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.56
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.57
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.58
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.59
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.60
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.61
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.62
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.63
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.64
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.65
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.66
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.67
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.68
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.69
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.70
+
+When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
+
+Previous v0.4.71
 
 When you work the ground, it will no longer yield its strength to you. You will be a fugitive and a wanderer on the earth.”
 
@@ -2764,6 +3532,70 @@ Previous v0.4.55
 
 Cain said to YHWH, “My punishment is too great to bear.
 
+Previous v0.4.56
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.57
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.58
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.59
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.60
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.61
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.62
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.63
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.64
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.65
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.66
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.67
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.68
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.69
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.70
+
+Cain said to YHWH, “My punishment is too great to bear.
+
+Previous v0.4.71
+
+Cain said to YHWH, “My punishment is too great to bear.
+
 ## 14 · HYB.GEN.004.014
 
 Hebrew display (MT/WLC): הֵן֩ גֵּרַ֨שְׁתָּ אֹתִ֜י הַיּ֗וֹם מֵעַל֙ פְּנֵ֣י הָֽאֲדָמָ֔ה וּמִפָּנֶ֖יךָ אֶסָּתֵ֑ר וְהָיִ֜יתִי נָ֤ע וָנָד֙ בָּאָ֔רֶץ וְהָיָ֥ה כָל־מֹצְאִ֖י יַֽהַרְגֵֽנִי׃
@@ -2969,6 +3801,70 @@ Previous v0.4.54
 Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
 
 Previous v0.4.55
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.56
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.57
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.58
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.59
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.60
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.61
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.62
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.63
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.64
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.65
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.66
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.67
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.68
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.69
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.70
+
+Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
+
+Previous v0.4.71
 
 Look, today you have driven me from the ground, and I will be hidden from your face. I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”
 
@@ -3180,6 +4076,70 @@ Previous v0.4.55
 
 YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
 
+Previous v0.4.56
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.57
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.58
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.59
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.60
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.61
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.62
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.63
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.64
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.65
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.66
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.67
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.68
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.69
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.70
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
+Previous v0.4.71
+
+YHWH said to him, “Therefore, if anyone kills Cain, vengeance will be taken sevenfold.” YHWH appointed a sign for Cain so that no one who found him would strike him.
+
 ## 16 · HYB.GEN.004.016
 
 Hebrew display (MT/WLC): וַיֵּ֥צֵא קַ֖יִן מִלִּפְנֵ֣י יְהוָ֑ה וַיֵּ֥שֶׁב בְּאֶֽרֶץ־נ֖וֹד קִדְמַת־עֵֽדֶן׃
@@ -3379,6 +4339,70 @@ Previous v0.4.54
 Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
 
 Previous v0.4.55
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.56
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.57
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.58
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.59
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.60
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.61
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.62
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.63
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.64
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.65
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.66
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.67
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.68
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.69
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.70
+
+Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
+
+Previous v0.4.71
 
 Cain went out from the presence of YHWH and settled in the land of Nod, opposite Eden.
 
@@ -3586,6 +4610,70 @@ Previous v0.4.55
 
 Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
 
+Previous v0.4.56
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.57
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.58
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.59
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.60
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.61
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.62
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.63
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.64
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.65
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.66
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.67
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.68
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.69
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.70
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
+Previous v0.4.71
+
+Cain had relations with his wife, and she conceived and bore Enoch. He was building a city and named it Enoch, after his son.
+
 ## 18 · HYB.GEN.004.018
 
 Hebrew display (MT/WLC): וַיִּוָּלֵ֤ד לַֽחֲנוֹךְ֙ אֶת־עִירָ֔ד וְעִירָ֕ד יָלַ֖ד אֶת־מְחֽוּיָאֵ֑ל וּמְחִיּיָאֵ֗ל יָלַד֙ אֶת־מְת֣וּשָׁאֵ֔ל וּמְתוּשָׁאֵ֖ל יָלַ֥ד אֶת־לָֽמֶךְ׃
@@ -3784,6 +4872,70 @@ Previous v0.4.55
 
 To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
 
+Previous v0.4.56
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.57
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.58
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.59
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.60
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.61
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.62
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.63
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.64
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.65
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.66
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.67
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.68
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.69
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.70
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
+Previous v0.4.71
+
+To Enoch was born Irad; Irad fathered Mehujael, Mehujael fathered Methushael, and Methushael fathered Lamech.
+
 ## 19 · HYB.GEN.004.019
 
 Hebrew display (MT/WLC): וַיִּֽקַּֽח־ל֥וֹ לֶ֖מֶךְ שְׁתֵּ֣י נָשִׁ֑ים שֵׁ֤ם הָֽאַחַת֙ עָדָ֔ה וְשֵׁ֥ם הַשֵּׁנִ֖ית צִלָּֽה׃
@@ -3979,6 +5131,70 @@ Previous v0.4.54
 Lamech took two wives; one was named Adah and the other Zillah.
 
 Previous v0.4.55
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.56
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.57
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.58
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.59
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.60
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.61
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.62
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.63
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.64
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.65
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.66
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.67
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.68
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.69
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.70
+
+Lamech took two wives; one was named Adah and the other Zillah.
+
+Previous v0.4.71
 
 Lamech took two wives; one was named Adah and the other Zillah.
 
@@ -4186,6 +5402,70 @@ Previous v0.4.55
 
 Adah bore Jabal. He was the father of those who live in tents and raise livestock.
 
+Previous v0.4.56
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.57
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.58
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.59
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.60
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.61
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.62
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.63
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.64
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.65
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.66
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.67
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.68
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.69
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.70
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
+Previous v0.4.71
+
+Adah bore Jabal. He was the father of those who live in tents and raise livestock.
+
 ## 21 · HYB.GEN.004.021
 
 Hebrew display (MT/WLC): וְשֵׁ֥ם אָחִ֖יו יוּבָ֑ל ה֣וּא הָיָ֔ה אֲבִ֕י כָּל־תֹּפֵ֥שׂ כִּנּ֖וֹר וְעוּגָֽב׃
@@ -4390,6 +5670,70 @@ Previous v0.4.55
 
 His brother was named Jubal. He was the father of all who play the lyre and pipe.
 
+Previous v0.4.56
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.57
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.58
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.59
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.60
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.61
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.62
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.63
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.64
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.65
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.66
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.67
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.68
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.69
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.70
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
+Previous v0.4.71
+
+His brother was named Jubal. He was the father of all who play the lyre and pipe.
+
 ## 22 · HYB.GEN.004.022
 
 Hebrew display (MT/WLC): וְצִלָּ֣ה גַם־הִ֗וא יָֽלְדָה֙ אֶת־תּ֣וּבַל קַ֔יִן לֹטֵ֕שׁ כָּל־חֹרֵ֥שׁ נְחֹ֖שֶׁת וּבַרְזֶ֑ל וַֽאֲח֥וֹת תּֽוּבַל־קַ֖יִן נַֽעֲמָֽה׃
@@ -4587,6 +5931,70 @@ Previous v0.4.54
 Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
 
 Previous v0.4.55
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.56
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.57
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.58
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.59
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.60
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.61
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.62
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.63
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.64
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.65
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.66
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.67
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.68
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.69
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.70
+
+Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
+
+Previous v0.4.71
 
 Zillah too bore Tubal-cain, a forger of all kinds of tools of bronze and iron. Tubal-cain’s sister was Naamah.
 
@@ -4790,6 +6198,70 @@ Previous v0.4.55
 
 Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
 
+Previous v0.4.56
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.57
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.58
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.59
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.60
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.61
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.62
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.63
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.64
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.65
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.66
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.67
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.68
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.69
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.70
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
+Previous v0.4.71
+
+Lamech said to his wives, “Adah and Zillah, hear my voice; wives of Lamech, listen to my words. I have killed a man for wounding me, a young man for bruising me.
+
 ## 24 · HYB.GEN.004.024
 
 Hebrew display (MT/WLC): כִּ֥י שִׁבְעָתַ֖יִם יֻקַּם־קָ֑יִן וְלֶ֖מֶךְ שִׁבְעִ֥ים וְשִׁבְעָֽה׃
@@ -4987,6 +6459,70 @@ Previous v0.4.54
 If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
 
 Previous v0.4.55
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.56
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.57
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.58
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.59
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.60
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.61
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.62
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.63
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.64
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.65
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.66
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.67
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.68
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.69
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.70
+
+If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
+
+Previous v0.4.71
 
 If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”
 
@@ -5190,6 +6726,70 @@ Previous v0.4.55
 
 Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
 
+Previous v0.4.56
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.57
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.58
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.59
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.60
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.61
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.62
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.63
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.64
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.65
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.66
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.67
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.68
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.69
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.70
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
+Previous v0.4.71
+
+Adam again had relations with his wife, and she bore a son and named him Seth, for she said, “God has appointed for me another offspring in place of Abel, because Cain killed him.”
+
 ## 26 · HYB.GEN.004.026
 
 Hebrew display (MT/WLC): וּלְשֵׁ֤ת גַּם־הוּא֙ יֻלַּד־בֵּ֔ן וַיִּקְרָ֥א אֶת־שְׁמ֖וֹ אֱנ֑וֹשׁ אָ֣ז הוּחַ֔ל לִקְרֹ֖א בְּשֵׁ֥ם יְהוָֽה׃
@@ -5390,6 +6990,70 @@ Previous v0.4.55
 
 To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
 
+Previous v0.4.56
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.57
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.58
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.59
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.60
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.61
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.62
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.63
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.64
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.65
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.66
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.67
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.68
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.69
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.70
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
+Previous v0.4.71
+
+To Seth too a son was born, and he named him Enosh. At that time people began to call on the name of YHWH.
+
 ## Notes
 
 Know is read as a sexual euphemism and rendered lay with. The subject-first perfect construction does not by itself settle whether intercourse preceded or followed expulsion. Eve remains the subject of conception, birth and speech.
@@ -5444,7 +7108,7 @@ Verse25 has the sound-play Seth/shet with shat, set or appoint. She said is supp
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 4:1–26 (en), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/en/genesis-4/
+Hansam Yang. Original Bible: Genesis 4:1–26 (en), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/en/genesis-4/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

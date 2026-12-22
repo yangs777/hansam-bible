@@ -102,7 +102,7 @@ class RevisionTests(unittest.TestCase):
         self.next_decisions()
         target=self.decisions['verses'][0]
         note={'kind':'alternative_reading','ko':'다른 읽기: 검증용. 사유 포함.','en':'Other reading: test, with reason.','es':'Otra lectura: prueba, con motivo.'}
-        target['footnotes']=[{k:v for k,v in note.items() if k!='es'}];adopt.save(self.path,self.decisions)
+        target['footnotes']=[{k:v for k,v in note.items() if k!='en'}];adopt.save(self.path,self.decisions)
         with self.assertRaisesRegex(ValueError,'footnote'):adopt.adopt(self.path,self.next_version)
         self.assertEqual(self.version,adopt.read(self.root/'config.json')['version'])
         target['footnotes']=[note];adopt.save(self.path,self.decisions)
@@ -110,6 +110,18 @@ class RevisionTests(unittest.TestCase):
         verses=[v for p in adopt.read(self.root/'data/editorial.json')['passages'] for v in p['verses']]
         self.assertEqual([note],next(v for v in verses if v['id']==target['id'])['footnotes'])
         self.assertEqual([note],adopt.read(self.root/'data/decisions.json')['verses'][0]['footnotes'])
+
+    def test_spanish_may_be_omitted_while_paused(self):
+        # 2026-12-12 owner: Korean and English first; a missing Spanish text gets the paused marker.
+        self.next_decisions()
+        target=self.decisions['verses'][0]
+        del target['translations']['es']
+        target['footnotes']=[{'kind':'alternative_reading','ko':'다른 읽기: 검증용. 사유 포함.','en':'Other reading: test, with reason.'}]
+        adopt.save(self.path,self.decisions)
+        with contextlib.redirect_stdout(io.StringIO()):adopt.adopt(self.path,self.next_version)
+        verse=next(v for p in adopt.read(self.root/'data/editorial.json')['passages'] for v in p['verses'] if v['id']==target['id'])
+        self.assertEqual(adopt.ES_PAUSED,verse['es'])
+        self.assertEqual(adopt.ES_PAUSED,verse['footnotes'][0]['es'])
 
     def test_extension_cannot_replace_existing_ids_or_urls(self):
         self.next_decisions()

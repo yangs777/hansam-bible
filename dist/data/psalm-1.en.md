@@ -1,6 +1,6 @@
 # Psalm 1
 
-Hansam Yang · Original Bible · v0.4.56
+Hansam Yang · Original Bible · v0.4.72
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -258,11 +258,75 @@ Previous v0.4.55
 
 Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
 
+Previous v0.4.56
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.57
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.58
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.59
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
 Previous v0.4.6
 
 Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
 
+Previous v0.4.60
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.61
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.62
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.63
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.64
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.65
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.66
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.67
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.68
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.69
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
 Previous v0.4.7
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.70
+
+Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
+
+Previous v0.4.71
 
 Happy is the person who does not walk by the counsel of the wicked, stand in the way of sinners, or sit in the seat of scoffers.
 
@@ -520,11 +584,75 @@ Previous v0.4.55
 
 Rather, his delight is in YHWH’s instruction, and he recites it day and night.
 
+Previous v0.4.56
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.57
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.58
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.59
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
 Previous v0.4.6
 
 Rather, his delight is in YHWH’s instruction, and he recites it day and night.
 
+Previous v0.4.60
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.61
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.62
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.63
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.64
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.65
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.66
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.67
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.68
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.69
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
 Previous v0.4.7
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.70
+
+Rather, his delight is in YHWH’s instruction, and he recites it day and night.
+
+Previous v0.4.71
 
 Rather, his delight is in YHWH’s instruction, and he recites it day and night.
 
@@ -782,11 +910,75 @@ Previous v0.4.55
 
 He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
 
+Previous v0.4.56
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.57
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.58
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.59
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
 Previous v0.4.6
 
 He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
 
+Previous v0.4.60
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.61
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.62
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.63
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.64
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.65
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.66
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.67
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.68
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.69
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
 Previous v0.4.7
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.70
+
+He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
+
+Previous v0.4.71
 
 He is like a tree planted beside channels of water, yielding its fruit in its season, its leaf not withering. Everything he does prospers.
 
@@ -1044,11 +1236,75 @@ Previous v0.4.55
 
 Not so the wicked! Rather, they are like chaff that the wind drives away.
 
+Previous v0.4.56
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.57
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.58
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.59
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
 Previous v0.4.6
 
 Not so the wicked! Rather, they are like chaff that the wind drives away.
 
+Previous v0.4.60
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.61
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.62
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.63
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.64
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.65
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.66
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.67
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.68
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.69
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
 Previous v0.4.7
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.70
+
+Not so the wicked! Rather, they are like chaff that the wind drives away.
+
+Previous v0.4.71
 
 Not so the wicked! Rather, they are like chaff that the wind drives away.
 
@@ -1306,11 +1562,75 @@ Previous v0.4.55
 
 Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
 
+Previous v0.4.56
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.57
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.58
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.59
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
 Previous v0.4.6
 
 Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
 
+Previous v0.4.60
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.61
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.62
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.63
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.64
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.65
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.66
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.67
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.68
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.69
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
 Previous v0.4.7
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.70
+
+Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
+
+Previous v0.4.71
 
 Therefore the wicked will not stand in the judgment, nor sinners in the assembly of the righteous.
 
@@ -1568,11 +1888,75 @@ Previous v0.4.55
 
 For YHWH knows the way of the righteous, but the way of the wicked perishes.
 
+Previous v0.4.56
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.57
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.58
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.59
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
 Previous v0.4.6
 
 For YHWH knows the way of the righteous, but the way of the wicked perishes.
 
+Previous v0.4.60
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.61
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.62
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.63
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.64
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.65
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.66
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.67
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.68
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.69
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
 Previous v0.4.7
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.70
+
+For YHWH knows the way of the righteous, but the way of the wicked perishes.
+
+Previous v0.4.71
 
 For YHWH knows the way of the righteous, but the way of the wicked perishes.
 
@@ -1594,7 +1978,7 @@ In verse 6 the subject that perishes is ‘the way of the wicked’. Verse 3 is 
 
 ## Citation
 
-Hansam Yang. Original Bible: Psalm 1:1–6 (en), research pilot v0.4.56. https://yangs777.github.io/hansam-bible/en/psalm-1/
+Hansam Yang. Original Bible: Psalm 1:1–6 (en), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/en/psalm-1/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
