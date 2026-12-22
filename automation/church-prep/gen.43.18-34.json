@@ -1,0 +1,344 @@
+{
+  "unit_id": "gen.43.18-34",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:15:32Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.43.18-34.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.43.25",
+        "question_ko": "MT \"그들이 거기서 음식을 먹으리라\"(복수) 대 열어 본 칠십인역 \"그가 거기서 점심을 먹으려 한다\"(단수)."
+      },
+      {
+        "verses": "Gen.43.28",
+        "question_ko": "열어 본 칠십인역에는 형제들의 대답 뒤에 \"그가 말하였다. '그 사람은 하나님께 복 받은 이로다'\"가 더 있다. MT에는 없다. 각주 후보. 또 끝 동사는 케티브 וישתחו(형태 정보: 단수), 케레 וַיִּשְׁתַּחֲוּוּ(복수)이다. 열어 본 칠십인역은 복수(προσεκύνησαν)로 케레와 맞고, MT에 없는 \"그에게\"(αὐτῷ)가 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:12:46.610125+00:00",
+        "excerpt": "Gen.43.18 לְהִתְגֹּלֵ֤ל עָלֵ֨ינוּ֙ ; Gen.43.28 ketiv וישתחו / qere וַיִּֽשְׁתַּחֲוּֽוּ ; Gen.43.34 חָמֵ֣שׁ יָד֑וֹת",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 43 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN43.htm",
+        "accessed_utc": "2026-12-22T20:11:12Z",
+        "excerpt": "18 τοῦ συκοφαντῆσαι ἡμᾶς καὶ ἐπιθέσθαι ἡμῖν ; 25 ἤκουσαν γὰρ ὅτι ἐκεῖ μέλλει ἀριστᾷν ; 28 Καὶ εἶπεν, εὐλογημένος ὁ ἄνθρωπος ἐκεῖνος τῷ Θεῷ· καὶ κύψαντες προσεκύνησαν αὐτῷ ; 29 εἶδε Βενιαμὶν τὸν ἀδελφὸν αὐτοῦ τὸν ὁμομήτριον ; 32 βδέλυγμα γάρ ἐστι τοῖς Αἰγυπτίοις ; 34 πενταπλασίως πρὸς τὰς ἐκείνων",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "28절의 덧붙은 축복은 MT에서 빠졌을 수도, 칠십인역에서 더해졌을 수도 있으나 이 자료로는 정할 수 없다. 본문은 MT를 따르고 각주 후보로 둔다. 28절 끝 동사는 앞의 복수 동사와 맞는 케레를 따른다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "43:33·29 en이 ESV/NIV와 비슷(기억에 따른 지적)",
+        "43:21 ko \"저희 돈\" 누락",
+        "43:20 ko \"말하였다\" 누락",
+        "43:23 וְ 처리 미표시",
+        "43:18 ko \"굴러\" 누락",
+        "43:28 각주 \"덧붙인다\"",
+        "43:28 칠십인역 복수·\"그에게\" 미기록",
+        "43:30 보충 미표시",
+        "43:29 ko \"아이\"",
+        "43:18 en \"with us\""
+      ],
+      "fixed": [
+        "en 새로 씀",
+        "고침",
+        "고침",
+        "\"곧\", \"and\"; 밝힘",
+        "\"구르듯 달려들어\"",
+        "\"더 둔다/also has\"",
+        "추가",
+        "밝힘",
+        "\"이 사람\"",
+        "\"too\""
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "43:20·21 ko 누락",
+        "43:23",
+        "43:26 ko 둘째 \"그에게\" 누락",
+        "43:34 \"다섯 배\" 모호, 주어 차이",
+        "43:25 ko 어색, en עַד",
+        "43:18 ko",
+        "43:29 ko",
+        "43:30",
+        "43:28 사마리아 오경을 확인할 것(기억, 미확인)",
+        "43:27 en"
+      ],
+      "fixed": [
+        "A와 같이",
+        "A와 같이",
+        "고침",
+        "\"~의 다섯 배\", 주어 맞춤",
+        "고침",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "재검토 조건에 확인할 자료로만 적음",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.43.18",
+      "hebrew_sha256": "75abd95445e0fbc00353c5c636f971966fccf07411f349af41d0f66b8d42a17d",
+      "translations": {
+        "ko": "그 사람들은 요셉의 집으로 끌려가게 되자 두려워하며 말하였다. \"처음에 우리 짐 자루에 되돌아온 그 돈 때문에 우리가 끌려가는구나. 우리에게 구르듯 달려들어 덮치고, 우리를 종으로 삼고 나귀까지 빼앗으려는 것이다.\"",
+        "en": "But the men were afraid, because they had been brought to Joseph's house. \"It is over the silver that came back in our bags the first time,\" they said, \"that we are being brought in, so that he may roll down on us and fall upon us, and seize us as slaves, and our donkeys too.\""
+      },
+      "reason_ko": "לְהִתְגֹּלֵל עָלֵינוּ는 \"우리 위로 굴러 떨어지다\", לְהִתְנַפֵּל עָלֵינוּ는 \"덮치다\"이다. 두 부정사의 주어는 드러나지 않는다.",
+      "strongest_objection_ko": "הוּבְאוּ는 단순히 \"데려와지다\"로, \"끌려가다\"는 두려워하는 말투를 더한 것이다. 영어 he는 보충이다.",
+      "current_opinion_ko": "그들의 두려움을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.19",
+      "hebrew_sha256": "cdd8734c56ee98d039d6972a092b982d1a14762beccc3c8e5709e8620d9516a1",
+      "translations": {
+        "ko": "그래서 그들은 요셉의 집을 맡은 사람에게 다가가, 집 문간에서 그에게 말을 건넸다.",
+        "en": "So they went up to the man who was over Joseph's house and spoke to him at the doorway of the house."
+      },
+      "reason_ko": "פֶּתַח הַבַּיִת는 집의 어귀이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.20",
+      "hebrew_sha256": "13aae9b01c60e434b38497dceeb2aec149518039ac1f2986017c50ad45817ab4",
+      "translations": {
+        "ko": "그들이 말하였다. \"내 주여, 부디 들어 주십시오. 저희는 처음에 분명히 양식을 사러 내려왔습니다.",
+        "en": "\"Please, my lord,\" they said, \"we did indeed come down the first time to buy food."
+      },
+      "reason_ko": "בִּי אֲדֹנִי는 높은 이에게 말을 꺼낼 때의 청하는 말이다. יָרֹד יָרַדְנוּ는 강조이다.",
+      "strongest_objection_ko": "\"들어 주십시오\"는 בִּי를 풀어 쓴 말이다.",
+      "current_opinion_ko": "44:18의 같은 말과 맞춘다.",
+      "reconsider_if_ko": "44:18의 결정이 다를 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.21",
+      "hebrew_sha256": "3048e28f001bc525ea33666f3b445e1acd77a5f6aedfd8f5b90bca5c7237ffd3",
+      "translations": {
+        "ko": "그런데 하룻밤 묵는 곳에 이르러 저희 짐 자루를 열어 보니, 각 사람의 돈이 그의 짐 자루 아귀에 있었는데, 저희 돈이 그 무게 그대로였습니다. 그래서 저희가 그것을 저희 손으로 도로 가져왔습니다.",
+        "en": "But when we came to the place where we stopped for the night and opened our bags, there was each man's silver in the mouth of his bag, our silver in its full weight. We have brought it back in our hands."
+      },
+      "reason_ko": "בְּמִשְׁקָלוֹ는 \"그 무게대로\", 곧 모자람 없이이다. מָלוֹן, אַמְתַּחַת는 42:27과 같은 말로 옮겼다.",
+      "strongest_objection_ko": "42:27에서는 한 사람만 묵는 곳에서 돈을 찾았고, 42:35에서 모두가 집에서 찾았다. 여기서는 모두 묵는 곳에서 찾았다고 한다.",
+      "current_opinion_ko": "조화시키지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.22",
+      "hebrew_sha256": "93d366519aabff857637be03061a4f7a5a6b87823cb1e59a355fd30e0530e103",
+      "translations": {
+        "ko": "양식을 살 다른 돈도 저희 손에 가지고 내려왔습니다. 저희 짐 자루에 누가 저희 돈을 넣었는지 저희는 알지 못합니다.\"",
+        "en": "And we have brought down other silver in our hands to buy food. We do not know who put our silver in our bags.\""
+      },
+      "reason_ko": "לֹא יָדַעְנוּ는 완료형으로 지금 알지 못함을 뜻한다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.23",
+      "hebrew_sha256": "b601d81af92994013efdd4741360fd87d1779f4bf326d4adc6b58c8cf5d7891c",
+      "translations": {
+        "ko": "그가 말하였다. \"평안하십시오. 두려워하지 마십시오. 여러분의 하나님, 곧 여러분 아버지의 하나님께서 여러분의 짐 자루에 보물을 넣어 주신 것입니다. 여러분의 돈은 내가 받았습니다.\" 그러고는 시므온을 그들에게 데리고 나왔다.",
+        "en": "\"Peace to you,\" he said. \"Do not be afraid. Your God and the God of your father has put hidden treasure in your bags for you. Your silver came to me.\" And he brought Simeon out to them."
+      },
+      "reason_ko": "שָׁלוֹם לָכֶם은 안심시키는 인사이다. מַטְמוֹן은 감추어 둔 보물이다. כַּסְפְּכֶם בָּא אֵלָי는 \"여러분의 돈이 나에게 왔다\"이다.",
+      "strongest_objection_ko": "\"넣어 주신\"은 \"주셨다\"를 짐 자루에 맞추어 풀어 쓴 말이다. 한국어는 \"감추인\"을 줄였고, \"그리고\"(וֵאלֹהֵי)를 \"곧\"으로 풀었다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.24",
+      "hebrew_sha256": "361ce19e382517b22b0c5fd67e44f91054ad20684a26eb7a56ae36d9ec0d7930",
+      "translations": {
+        "ko": "그 사람은 그들을 요셉의 집으로 데려가 물을 주었고, 그들은 발을 씻었다. 그는 그들의 나귀에게도 먹이를 주었다.",
+        "en": "The man brought the men into Joseph's house and gave them water, and they washed their feet; and he gave fodder to their donkeys."
+      },
+      "reason_ko": "17절의 말이 되풀이된 뒤 손님 대접이 이어진다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.25",
+      "hebrew_sha256": "e39232e34f72e97746872e03ea42c08a07994c9ceea7b58a32cf4a210f2a2f47",
+      "translations": {
+        "ko": "그들은 거기서 음식을 먹게 되리라는 말을 들었으므로, 요셉이 한낮에 오기까지 선물을 준비하였다.",
+        "en": "They made the gift ready until Joseph should come at noon, for they had heard that they were to eat a meal there."
+      },
+      "reason_ko": "לֶחֶם은 여기서 끼니, 음식이다. מִנְחָה는 11절의 선물이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.26",
+      "hebrew_sha256": "490a6b85b1617e40d158bfd429bdc000cc940646d3423dcaed919e0e16b87ad4",
+      "translations": {
+        "ko": "요셉이 집에 오자, 그들은 손에 들고 있던 선물을 집 안으로 그에게 가져가, 땅에 엎드려 그에게 절하였다.",
+        "en": "When Joseph came home, they brought him, into the house, the gift that was in their hands, and they bowed down to him to the ground."
+      },
+      "reason_ko": "הִשְׁתַּחֲוָה는 37장의 꿈과 42:6에 쓰인 동사이다. 여기서는 베냐민까지 열한 형제가 절한다.",
+      "strongest_objection_ko": "\"열한 형제\"는 이야기 흐름에서 헤아린 수이다(시므온은 23절에서 풀려났다).",
+      "current_opinion_ko": "번역에는 넣지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.27",
+      "hebrew_sha256": "3574584a421bc3812db9e956ad5b5c2e413655e5b0ed0783735e993a6501fd6c",
+      "translations": {
+        "ko": "요셉이 그들의 안부를 묻고 말하였다. \"너희가 말하던 그 늙은 아버지는 평안하시냐? 아직 살아 계시냐?\"",
+        "en": "He asked after their welfare and said, \"Is all well with the old father you mentioned? Is he still living?\""
+      },
+      "reason_ko": "שָׁלוֹם이 두 번 나오고 28절에서 다시 이어진다.",
+      "strongest_objection_ko": "한국어의 높임은 말하는 이의 태도를 더한다.",
+      "current_opinion_ko": "늙은 아버지를 말하는 자리이므로 높임을 쓴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.28",
+      "hebrew_sha256": "bc0ad909ada7b4059afa1e98b52ec957b94cb113963ae9d10036f5ace0fd4618",
+      "translations": {
+        "ko": "그들이 말하였다. \"당신의 종 저희 아버지는 평안하며, 아직 살아 있습니다.\" 그리고 그들은 머리를 숙여 절하였다.",
+        "en": "\"It is well with your servant our father,\" they said; \"he is still alive.\" And they bent low and bowed down."
+      },
+      "reason_ko": "케레의 복수를 따랐다. קָדַד와 הִשְׁתַּחֲוָה가 나란히 쓰였다.",
+      "strongest_objection_ko": "케티브는 단수이다. 열어 본 칠십인역에는 요셉의 축복이 더 있다.",
+      "current_opinion_ko": "케레와 MT를 따른다.",
+      "reconsider_if_ko": "축복이 들어 있는 히브리어 증거(먼저 사마리아 오경을 확인할 것; 이번에는 열어 보지 않음)가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 형제들의 대답 뒤에 \"그가 말하였다. '그 사람은 하나님께 복 받은 이로다'\"를 더 둔다.",
+          "en": "After the brothers' answer the Septuagint also has \"And he said, 'Blessed is that man by God.'\""
+        }
+      ],
+      "hard_points_ko": [
+        "케티브/케레 Gen.43.28: 케티브 וישתחו(형태 정보 Vvw3ms, 단수 \"그가 절하였다\"), 케레 וַיִּשְׁתַּחֲוּוּ(Vvw3mp, 복수 \"그들이 절하였다\"). 앞의 וַיִּקְּדוּ가 복수이고 주어가 형제들이므로 케레를 따른다. OSHB 주 n=\"1\"과 n=\"a\"는 형태 유지와 케레 표기 조정에 관한 것이다."
+      ]
+    },
+    {
+      "id": "Gen.43.29",
+      "hebrew_sha256": "8ea7db08402143142ab17545e5b22561b8cf39ecc1a8d8e67de3cfb36c7089fd",
+      "translations": {
+        "ko": "요셉이 눈을 들어 자기 어머니의 아들인 동생 베냐민을 보고 말하였다. \"이 사람이 너희가 나에게 말하던 그 막냇동생이냐?\" 그리고 또 말하였다. \"내 아들아, 하나님께서 너에게 은혜를 베푸시기를 바란다.\"",
+        "en": "He raised his eyes and saw his brother Benjamin, the son of his mother. \"Is this the youngest brother you spoke of to me?\" he asked. And he said, \"May God show you favor, my son.\""
+      },
+      "reason_ko": "בֶּן־אִמּוֹ는 같은 어머니의 아들임을 밝힌다. בְּנִי(\"내 아들\")는 어린 사람을 다정하게 부르는 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.30",
+      "hebrew_sha256": "b7534a123a5454ea515105b5cc2e355da2273d3ec0ae4a974579944a0eb283ac",
+      "translations": {
+        "ko": "요셉은 동생을 향한 애틋한 마음이 북받쳐 올라 급히 자리를 떴다. 그는 울음이 터질 듯하여 안방으로 들어가 거기서 울었다.",
+        "en": "Joseph hurried away, for his tender feelings for his brother were burning within him and he was on the verge of weeping. He went into the inner room and wept there."
+      },
+      "reason_ko": "נִכְמְרוּ רַחֲמָיו는 불쌍히 여기는 마음이 달아오름이다. רַחֲמִים은 14절에 나온 말이다.",
+      "strongest_objection_ko": "וַיְבַקֵּשׁ לִבְכּוֹת는 \"울려고 하였다/울 곳을 찾았다\"로 갈린다. 히브리어는 \"서둘렀다\"뿐이며 \"자리를 떴다/away\"는 보충이다.",
+      "current_opinion_ko": "두 언어 모두 울려고 한 것, 곧 울음이 터지려 한 것으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.31",
+      "hebrew_sha256": "9d2994eaecb6baad3cece6f08ea8ee47802a411bbddfc159b5613c397a3cbd31",
+      "translations": {
+        "ko": "그러고 나서 얼굴을 씻고 나와, 마음을 억누르며 말하였다. \"음식을 차려라.\"",
+        "en": "Then he washed his face and came out, and holding himself in check he said, \"Serve the meal.\""
+      },
+      "reason_ko": "הִתְאַפַּק는 자기를 억누름으로 45:1에 다시 나온다. שִׂימוּ לָחֶם은 \"음식을 놓아라\"이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "45:1과 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.32",
+      "hebrew_sha256": "0b5c78089c5c751cff4605b8a0b80e0dfaad5a2904144506f88b5c28e6c99bbf",
+      "translations": {
+        "ko": "사람들이 요셉에게 따로, 그 형제들에게 따로, 그와 함께 먹는 이집트 사람들에게 따로 음식을 차렸다. 이집트 사람들은 히브리 사람들과 함께 음식을 먹을 수 없었으니, 그것이 이집트 사람들에게는 역겨운 일이었기 때문이다.",
+        "en": "They served him by himself, and them by themselves, and the Egyptians who ate with him by themselves; for the Egyptians could not eat food with the Hebrews, since that is an abhorrent thing to Egyptians."
+      },
+      "reason_ko": "לְבַד가 세 번 나와 세 자리를 나눈다. תּוֹעֵבָה는 꺼리고 역겨워하는 일이다.",
+      "strongest_objection_ko": "이 관습의 까닭은 본문이 밝히지 않는다.",
+      "current_opinion_ko": "까닭을 덧붙이지 않는다.",
+      "reconsider_if_ko": "תּוֹעֵבָה의 용어를 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.33",
+      "hebrew_sha256": "b719a3f726aedf8c41be437505d52b789ff04c9b37622b15c2d05c496b76bfde",
+      "translations": {
+        "ko": "형제들은 요셉 앞에 앉되, 맏이는 맏이의 자리대로, 막내는 막내의 자리대로 앉았다. 그 사람들은 놀라 서로 쳐다보았다.",
+        "en": "They sat before him, the eldest in the eldest's place and the youngest in the youngest's, and the men turned to one another, astonished."
+      },
+      "reason_ko": "כִּבְכֹרָתוֹ와 כִּצְעִרָתוֹ가 짝을 이루어 나이 차례를 나타낸다.",
+      "strongest_objection_ko": "\"쳐다보았다\"는 히브리어 \"서로에게 놀랐다\"를 풀어 쓴 말이다. 누가 자리를 정했는지는 말하지 않는다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.34",
+      "hebrew_sha256": "1eaeed1250be4a3193afa0d4f262064391047cbae70ae691ee5585a8755e3b0f",
+      "translations": {
+        "ko": "요셉이 자기 앞에서 음식을 덜어 그들에게 보내었는데, 베냐민의 몫은 다른 모든 사람의 몫의 다섯 배였다. 그들은 그와 함께 마시고 취하였다.",
+        "en": "He had portions carried to them from before him, and Benjamin's portion was five times as large as the portions of all the rest. And they drank and became drunk with him."
+      },
+      "reason_ko": "מַשְׂאֹת는 상에서 들어 보내는 몫이다. חָמֵשׁ יָדוֹת는 \"다섯 몫\"이다. שָׁכַר는 취하는 것이다.",
+      "strongest_objection_ko": "וַיִּשָּׂא는 단수로 주어가 분명하지 않다. 두 언어 모두 요셉으로 보았다.",
+      "current_opinion_ko": "취함을 누그러뜨리지 않고 낱말대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
