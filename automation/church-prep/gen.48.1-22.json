@@ -1,0 +1,448 @@
+{
+  "unit_id": "gen.48.1-22",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:27:43Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.48.1-22.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.48.1",
+        "question_ko": "열어 본 칠십인역에는 끝에 \"야곱에게 갔다\"가 더 있다. MT에는 두 아들을 \"데리고(취하여)\"만 있고 \"갔다\"는 말이 없다."
+      },
+      {
+        "verses": "Gen.48.7",
+        "question_ko": "MT \"밧단\" 대 열어 본 칠십인역 \"수리아의 메소포타미아\". 또 칠십인역은 라헬에 \"너의 어머니\"를 더한다."
+      },
+      {
+        "verses": "Gen.48.12",
+        "question_ko": "MT \"그가 얼굴을 땅에 대고 절하였다\"(단수, 요셉) 대 열어 본 칠십인역 \"그들이 그에게 절하였다\"(복수). 각주 후보."
+      },
+      {
+        "verses": "Gen.48.15",
+        "question_ko": "MT \"요셉을 축복하였다\" 대 열어 본 칠십인역 \"그들을 축복하였다\". 각주 후보."
+      },
+      {
+        "verses": "Gen.48.20",
+        "question_ko": "MT \"너를 두고 … 축복할 것이다\"(단수, 능동) 대 열어 본 칠십인역 \"너희를 두고 … 복을 받을 것이다\"(복수, 수동). 각주 후보."
+      },
+      {
+        "verses": "Gen.48.22",
+        "question_ko": "MT שְׁכֶם אַחַד는 \"한 몫/한 어깨\"이며 지명 \"세겜\"과 글자가 같다. 열어 본 칠십인역은 지명(Σίκιμα)으로 읽는다. 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:24:20.183772+00:00",
+        "excerpt": "Gen.48.7 בְּע֥וֹד כִּבְרַת־אֶ֖רֶץ לָבֹ֣א אֶפְרָ֑תָה ; Gen.48.12 וַיִּשְׁתַּ֥חוּ לְאַפָּ֖יו אָֽרְצָה׃ ; Gen.48.14 שִׂכֵּל֙ אֶת־יָדָ֔יו ; Gen.48.22 שְׁכֶ֥ם אַחַ֖ד עַל־אַחֶ֑יךָ",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 48 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN48.htm",
+        "accessed_utc": "2026-12-22T20:24:25Z",
+        "excerpt": "1 ἦλθε πρὸς Ἰακώβ ; 3 ὁ Θεός μου ὤφθη μοι ; 7 ἐκ Μεσοποταμίας τῆς Συρίας … Ῥαχὴλ ἡ μήτηρ σου ; 12 καὶ προσεκύνησαν αὐτῷ ἐπὶ πρόσωπον ἐπὶ τῆς γῆς ; 14 ἐναλλὰξ τὰς χεῖρας ; 15 Καὶ εὐλόγησεν αὐτοὺς ; 16 ὁ Ἄγγελος ὁ ῥυόμενός με ; 20 ἐν ὑμῖν εὐλογηθήσεται Ἰσραὴλ ; 22 δίδωμί σοι Σίκιμα ἐξαίρετον ὑπὲρ τοὺς ἀδελφούς σου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "15·20절의 칠십인역은 두 아이를 함께 가리키는 복수로 뜻이 매끄럽고 MT의 단수가 더 까다롭다. 까다로운 쪽을 고친 것일 수 있으나 이 자료로는 정할 수 없다. 12절은 MT의 단수가 요셉을 받아 자연스럽고, 칠십인역의 복수가 누구까지 가리키는지 분명하지 않아 따로 판단을 미룬다. 본문은 MT를 따르고 12·15·20·22절을 각주 후보로 둔다. 이 단위에는 complex_markup이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "48:5·16·14 en이 ESV/NASB와 비슷(기억에 따른 지적)",
+        "48:10 ko/en 차이",
+        "48:16 이유의 단정",
+        "48:22 각주 설명 부족",
+        "48:12 en \"his knees\" 모호",
+        "48:7 각주 없음",
+        "48:20 각주 없음",
+        "48:21 이유의 단정"
+      ],
+      "fixed": [
+        "en 새로 씀",
+        "\"무거워져서\"",
+        "고침",
+        "고침",
+        "\"Israel's knees\"",
+        "추가",
+        "추가",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "48:14 ko \"그는\" 모호",
+        "48:12 en",
+        "판단에서 12절을 잘못 묶음",
+        "48:20 능동/수동 누락",
+        "48:19 ko 부자연",
+        "48:19 ko \"나도\"",
+        "48:17 ko 진행",
+        "48:20 각주",
+        "48:1 이문 설명",
+        "48:21"
+      ],
+      "fixed": [
+        "고침",
+        "A와 같이",
+        "따로 판단함",
+        "추가",
+        "\"민족들의 충만함\"",
+        "삭제",
+        "고침",
+        "A와 같이",
+        "고침",
+        "A와 같이"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.48.1",
+      "hebrew_sha256": "5424a2acfb188fbcbd50c0ab95ce2b3e87238561aad5fd2a7512900fb2a38484",
+      "translations": {
+        "ko": "이런 일들이 있은 뒤에, 누군가가 요셉에게 말하였다. \"보십시오, 아버지께서 병드셨습니다.\" 그래서 요셉은 자기의 두 아들 므낫세와 에브라임을 데리고 갔다.",
+        "en": "After these things someone said to Joseph, \"Look, your father is ill.\" So he took along his two sons, Manasseh and Ephraim."
+      },
+      "reason_ko": "וַיֹּאמֶר의 주어는 드러나지 않는다. 여기서는 므낫세가 먼저 나오고 5절에서는 에브라임이 먼저 나온다.",
+      "strongest_objection_ko": "\"갔다\"는 \"데리고\"에 담긴 뜻을 풀어 쓴 말이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.2",
+      "hebrew_sha256": "6a6accdffd006f0c4237854c179af40ee6b690b1d05c59ab5878dc8ed1eed566",
+      "translations": {
+        "ko": "누군가가 야곱에게 알렸다. \"보십시오, 아드님 요셉이 오셨습니다.\" 이스라엘은 힘을 내어 침상에 앉았다.",
+        "en": "Jacob was told, \"Look, your son Joseph has come to you.\" Israel gathered his strength and sat up on the bed."
+      },
+      "reason_ko": "הִתְחַזֵּק는 스스로 힘을 냄이다. 야곱과 이스라엘이라는 두 이름이 나란히 쓰인다.",
+      "strongest_objection_ko": "한국어는 \"당신에게\"를 줄였다.",
+      "current_opinion_ko": "문맥으로 분명하다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.3",
+      "hebrew_sha256": "e13fd19cc44b6471361411b2aa64d0dc7dade5acb030a99886690e2b9639b2d6",
+      "translations": {
+        "ko": "야곱이 요셉에게 말하였다. \"엘 샤다이께서 가나안 땅 루스에서 나에게 나타나 나에게 복을 주시고,",
+        "en": "Jacob said to Joseph, \"El Shaddai appeared to me at Luz in the land of Canaan and blessed me."
+      },
+      "reason_ko": "루스는 벧엘의 옛 이름이다(28:19, 35:6). 문장은 4절로 이어진다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "엘 샤다이는 28:3, 35:11, 43:14와 같이 이름대로 둔다.",
+      "reconsider_if_ko": "엘 샤다이의 결정이 바뀔 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"엘 샤다이\"는 전통적으로 \"전능한 하나님\"으로 옮겨 왔으나 정확한 뜻은 확실하지 않다. 칠십인역은 여기서 \"나의 하나님\"으로 읽는다.",
+          "en": "El Shaddai is traditionally rendered \"God Almighty,\" though its exact meaning is uncertain; the Septuagint here reads \"my God.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.48.4",
+      "hebrew_sha256": "17293af434a7b6052d4d4965b2079305b403acfcdb2b4978dd4eef964b773461",
+      "translations": {
+        "ko": "나에게 말씀하셨다. '보아라, 내가 너를 번성하게 하고 많아지게 하며, 너를 민족들의 무리가 되게 하고, 이 땅을 네 뒤에 올 네 자손에게 영원한 소유로 주겠다.'",
+        "en": "He said to me, 'I am about to make you fruitful and increase you, and I will make of you an assembly of peoples; and I will give this land to your offspring after you as a possession for all time.'"
+      },
+      "reason_ko": "35:11-12의 약속을 야곱이 전한다. אֲחֻזָּה는 47:11의 \"소유지\"와 같은 낱말이다. קְהַל עַמִּים은 28:3의 말이다.",
+      "strongest_objection_ko": "הִנְנִי는 영어에서 \"about to\"로 풀었다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "עוֹלָם의 용어를 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.5",
+      "hebrew_sha256": "e7ab7d897a30bfef73af35e0642d684baf8ade22e38375e1218ec9c724e2295d",
+      "translations": {
+        "ko": "이제 내가 이집트로 너에게 오기 전에 이집트 땅에서 너에게 태어난 네 두 아들은 내 아들이다. 에브라임과 므낫세는 르우벤과 시므온처럼 내 아들이 될 것이다.",
+        "en": "So now, the two sons born to you in the land of Egypt before I joined you in Egypt belong to me; Ephraim and Manasseh will be mine, like Reuben and Simeon."
+      },
+      "reason_ko": "לִי־הֵם은 \"그들은 나의 것이다\"이다. 손자를 아들의 자리에 둔다.",
+      "strongest_objection_ko": "\"아들\"은 히브리어의 \"나의 것\"을 풀어 쓴 말이다.",
+      "current_opinion_ko": "뜻이 분명하도록 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.6",
+      "hebrew_sha256": "a5f8250e025f06d05ddb3f28cbb12a76bb22518ba54e7331013319dc273c007e",
+      "translations": {
+        "ko": "그들 뒤에 네가 낳은 자손은 네 것이 될 것이다. 그들은 유산을 받을 때에 자기 형들의 이름으로 불릴 것이다.",
+        "en": "But the offspring you have fathered after them shall be yours; in their inheritance they shall be called by the name of their brothers."
+      },
+      "reason_ko": "עַל שֵׁם אֲחֵיהֶם은 형들의 이름 아래에 든다는 말이다.",
+      "strongest_objection_ko": "הוֹלַדְתָּ는 완료형이나 앞으로 낳을 자손까지 뜻할 수 있다.",
+      "current_opinion_ko": "완료형에 가깝게 둔다.",
+      "reconsider_if_ko": "앞날의 뜻으로 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.7",
+      "hebrew_sha256": "0b9c4df2fdf86f645d92bb9d2e5dd6c894491f2607f7f28129a41336902391a3",
+      "translations": {
+        "ko": "나로 말하면, 내가 밧단에서 올 때에 라헬이 가나안 땅에서 길을 가다가 내 곁에서 죽었다. 에브랏에 이르기까지 아직 한참을 더 가야 하는 곳이었다. 나는 거기 에브랏으로 가는 길에 그를 묻었다.\" 에브랏은 곧 베들레헴이다.",
+        "en": "As for me, when I was coming from Paddan, Rachel died beside me in the land of Canaan, on the way, with a stretch of country still to go to reach Ephrath; and I buried her there on the road to Ephrath\" (that is, Bethlehem)."
+      },
+      "reason_ko": "35:16-19의 일을 야곱이 직접 말한다. כִּבְרַת־אֶרֶץ는 35:16과 같은 말로 옮겼다.",
+      "strongest_objection_ko": "עָלַי는 \"내 곁에서\"나 \"나에게 슬픔이 되게\"로 읽을 수 있다. 끝의 설명이 야곱의 말인지 화자의 말인지는 갈린다.",
+      "current_opinion_ko": "끝의 설명은 화자의 말로 본다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"나에게 슬픔이 되게 죽었다.\"",
+          "en": "Or \"died, to my sorrow.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.48.8",
+      "hebrew_sha256": "6787b6cf5bb4cc0c0ebc57fb68d19ae26e90fe98a3c73c4289860d98efd0db82",
+      "translations": {
+        "ko": "이스라엘이 요셉의 아들들을 보고 말하였다. \"이 아이들이 누구냐?\"",
+        "en": "When Israel saw Joseph's sons he said, \"Who are these?\""
+      },
+      "reason_ko": "10절에서 그의 눈이 나이로 무거웠다고 밝힌다.",
+      "strongest_objection_ko": "\"아이들\"은 히브리어 \"이들\"을 풀어 쓴 말이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.9",
+      "hebrew_sha256": "d692ae6e5a3ab6394e814d21597f06a25cd7a669e58269f80e6b414819290d5e",
+      "translations": {
+        "ko": "요셉이 아버지에게 말하였다. \"하나님께서 여기서 저에게 주신 제 아들들입니다.\" 그가 말하였다. \"그들을 나에게 데려오너라. 내가 그들에게 축복하겠다.\"",
+        "en": "\"They are my sons,\" Joseph told his father, \"whom God has given me here.\" \"Bring them to me, please,\" he said, \"and let me bless them.\""
+      },
+      "reason_ko": "קָחֶם־נָא는 \"부디 그들을 데려오라\"이다.",
+      "strongest_objection_ko": "한국어는 נָא를 말투에 담고 따로 옮기지 않았다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.10",
+      "hebrew_sha256": "8f641cfddf86578b2b6df1f3bac32677bc79b6b9cbaf02aa0c5a28b1f71ce2f3",
+      "translations": {
+        "ko": "이스라엘의 눈은 나이가 많아 무거워져서 볼 수 없었다. 요셉이 그들을 그에게 가까이 데려가니, 그가 그들에게 입 맞추고 그들을 끌어안았다.",
+        "en": "Now Israel's eyes were heavy with age; he could not see. So Joseph brought them near to him, and he kissed them and embraced them."
+      },
+      "reason_ko": "כָּבְדוּ는 \"무거워졌다\"이다. 27장의 이삭의 눈과 견주어진다.",
+      "strongest_objection_ko": "8절에서는 \"보았다\"고 한다. 잘 보지 못하였다는 뜻일 수 있다.",
+      "current_opinion_ko": "조화시키지 않고 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.11",
+      "hebrew_sha256": "fb6d35429c92b9329026acb4159362205639b9cab37efdab753cfb6f5bc57fa4",
+      "translations": {
+        "ko": "이스라엘이 요셉에게 말하였다. \"나는 네 얼굴을 보리라고 생각하지도 못하였는데, 보아라, 하나님께서 나에게 네 자손까지 보여 주셨다.\"",
+        "en": "Israel said to Joseph, \"I had never thought to see your face, and look, God has shown me your offspring as well.\""
+      },
+      "reason_ko": "פִּלָּלְתִּי는 여기서 \"생각하다, 헤아리다\"이다.",
+      "strongest_objection_ko": "פלל은 다른 곳에서 \"기도하다\"와 관련된다.",
+      "current_opinion_ko": "문맥대로 \"생각하다\"로 옮긴다.",
+      "reconsider_if_ko": "동사의 뜻에 관한 다른 증거가 있을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.12",
+      "hebrew_sha256": "6e0d7f7c44f5175e14255c23f50155c3cad5454bf6629df5f35433d2f08c101e",
+      "translations": {
+        "ko": "요셉이 그들을 아버지의 무릎에서 물러나게 하고, 얼굴을 땅에 대고 절하였다.",
+        "en": "Then Joseph took them away from Israel's knees and bowed down with his face to the ground."
+      },
+      "reason_ko": "37장의 꿈과 달리 요셉이 아버지에게 절한다.",
+      "strongest_objection_ko": "무릎이 누구의 것인지 히브리어는 밝히지 않는다. 야곱의 무릎으로 읽고 두 언어에서 밝혔다.",
+      "current_opinion_ko": "MT의 단수를 따른다.",
+      "reconsider_if_ko": "복수를 뒷받침하는 히브리어 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"그들이 그에게 절하였다\"로 읽는다.",
+          "en": "The Septuagint reads \"and they bowed down to him.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.48.13",
+      "hebrew_sha256": "bfe2b74e1ad35d433c31416ef4478ec211eb771ca23644ebed05d709f24f09e4",
+      "translations": {
+        "ko": "그러고 나서 요셉은 두 아들을 데리고, 에브라임은 자기 오른손으로 잡아 이스라엘의 왼쪽에, 므낫세는 자기 왼손으로 잡아 이스라엘의 오른쪽에 두어 그에게 가까이 데려갔다.",
+        "en": "Joseph took the two of them, Ephraim in his right hand, at Israel's left, and Manasseh in his left hand, at Israel's right, and brought them near to him."
+      },
+      "reason_ko": "맏이 므낫세가 이스라엘의 오른손을 받도록 세운 것이다.",
+      "strongest_objection_ko": "한국어의 \"잡아 … 두어\"는 보충이다.",
+      "current_opinion_ko": "자리를 분명히 하려고 풀었다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.14",
+      "hebrew_sha256": "fd287ef8912d78758719a2ca13d49e1513ebaa82aba5d5172bbd0c71ecad8cf4",
+      "translations": {
+        "ko": "그런데 이스라엘은 오른손을 내밀어 에브라임의 머리에 얹었다. 에브라임은 작은아들이었다. 그리고 왼손은 므낫세의 머리에 얹었다. 므낫세가 맏아들인데도 그는 손을 엇갈리게 얹었다.",
+        "en": "But Israel reached out his right hand and laid it on the head of Ephraim, though he was the younger, and his left he set on Manasseh's head. He crossed his hands, although Manasseh was the firstborn."
+      },
+      "reason_ko": "שִׂכֵּל אֶת־יָדָיו는 손을 엇갈리게 한 것으로 읽었다.",
+      "strongest_objection_ko": "שִׂכֵּל은 \"일부러, 슬기롭게 손을 두었다\"로도 읽는다. כִּי는 \"~이기 때문에\"로도 읽을 수 있다.",
+      "current_opinion_ko": "열어 본 칠십인역의 \"엇바꾸어\"와 같은 읽기를 본문에 둔다.",
+      "reconsider_if_ko": "동사의 뜻에 관한 다른 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"일부러 그렇게 손을 얹었다.\"",
+          "en": "Or \"directing his hands knowingly.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.48.15",
+      "hebrew_sha256": "7d19009be62d74e70bbe546c03bae52ae3f93d0da10fec4e2bb6b6c0689ff998",
+      "translations": {
+        "ko": "그가 요셉을 축복하며 말하였다. \"내 조상 아브라함과 이삭이 그 앞에서 행하던 하나님, 내가 태어나서부터 오늘까지 나의 목자가 되어 주신 하나님,",
+        "en": "And he blessed Joseph and said, \"The God before whom my fathers walked, Abraham and Isaac, the God who has been my shepherd from my first day until this day,"
+      },
+      "reason_ko": "הָרֹעֶה אֹתִי는 \"나를 목양하시는 분\"이다. 문장은 16절로 이어진다.",
+      "strongest_objection_ko": "축복의 말은 아이들에게 하나, 축복받는 이는 요셉이라고 한다.",
+      "current_opinion_ko": "MT를 따른다.",
+      "reconsider_if_ko": "칠십인역을 뒷받침하는 히브리어 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"요셉을\" 대신 \"그들을\"로 읽는다.",
+          "en": "The Septuagint reads \"them\" instead of \"Joseph.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.48.16",
+      "hebrew_sha256": "244ecb6ddc7cf415559aef80bdb37050bc96f61071f70486deba24bfe9b57630",
+      "translations": {
+        "ko": "나를 모든 악에서 건져 주신 그 천사께서 이 아이들에게 복을 주시기를 바란다. 내 이름과 내 조상 아브라함과 이삭의 이름이 이들을 통하여 불리고, 이들이 이 땅 한가운데서 크게 불어나기를 바란다.\"",
+        "en": "the angel who redeems me from every evil, may he bless these boys. May my name be called on through them, and the name of my fathers Abraham and Isaac; and may they teem in great number within the land.\""
+      },
+      "reason_ko": "הַגֹּאֵל은 되찾아 구하는 이이다. יִדְגּוּ는 물고기처럼 불어남과 이어진 말로 보인다. 단수 동사 יְבָרֵךְ는 하나님과 천사를 함께 받는 것으로도, 천사만 받는 것으로도 읽을 수 있다.",
+      "strongest_objection_ko": "천사가 하나님을 가리키는지 하나님이 보내신 이인지는 본문이 풀이하지 않는다.",
+      "current_opinion_ko": "나란히 놓인 그대로 옮긴다.",
+      "reconsider_if_ko": "גֹּאֵל의 용어를 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.17",
+      "hebrew_sha256": "9a824d8b1757a85ac9052a85cc1e78b8ce59638d99afd2f4e5b84c8da8807600",
+      "translations": {
+        "ko": "요셉은 아버지가 오른손을 에브라임의 머리에 얹고 있는 것을 보고 못마땅하게 여겨, 아버지의 손을 잡아 에브라임의 머리에서 므낫세의 머리로 옮기려고 하였다.",
+        "en": "When Joseph saw that his father was laying his right hand on Ephraim's head, it was wrong in his eyes; and he took hold of his father's hand to move it from Ephraim's head to Manasseh's head."
+      },
+      "reason_ko": "וַיֵּרַע בְּעֵינָיו는 \"그의 눈에 나빴다\"이다. תָּמַךְ는 붙들어 받치는 것이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.18",
+      "hebrew_sha256": "3c38f6d94fac914d36724b6396917530a336e2e3b9c0c732a14975fe6aff9022",
+      "translations": {
+        "ko": "요셉이 아버지에게 말하였다. \"그렇게 하지 마십시오, 아버지. 이 아이가 맏아들입니다. 아버지의 오른손을 이 아이의 머리에 얹으십시오.\"",
+        "en": "\"Not so, my father,\" Joseph said to him, \"for this one is the firstborn. Put your right hand on his head.\""
+      },
+      "reason_ko": "לֹא־כֵן은 \"그렇지 않습니다\"이다.",
+      "strongest_objection_ko": "한국어는 כִּי를 이어짐에 맡겼다.",
+      "current_opinion_ko": "뜻은 분명하다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.19",
+      "hebrew_sha256": "bb73e8e131dc608692b0719e031c5098b3337a54ae0cb14b594485b9de3c5425",
+      "translations": {
+        "ko": "그러나 아버지는 거절하며 말하였다. \"안다, 내 아들아, 안다. 이 아이도 한 민족이 되고, 이 아이도 크게 될 것이다. 그러나 그의 아우가 그보다 더 크게 되고, 그 아우의 자손은 민족들의 충만함이 될 것이다.\"",
+        "en": "But his father refused. \"I know, my son, I know,\" he said. \"He too will become a people, and he too will be great; yet his younger brother will be greater than he, and his offspring will become a fullness of nations.\""
+      },
+      "reason_ko": "יָדַעְתִּי가 두 번 나온다. מְלֹא־הַגּוֹיִם은 \"민족들의 가득함\"이다.",
+      "strongest_objection_ko": "מְלֹא־הַגּוֹיִם의 정확한 뜻은 분명하지 않다.",
+      "current_opinion_ko": "글자에 가깝게 둔다.",
+      "reconsider_if_ko": "이 구절의 뜻을 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.20",
+      "hebrew_sha256": "2a6f2f33f2e4c6acd958101cb71c1144eb84d731c33be152de18b28e913fc342",
+      "translations": {
+        "ko": "그날 그가 그들을 축복하며 말하였다. \"이스라엘이 너를 두고 축복하며 '하나님께서 너를 에브라임과 므낫세 같게 하시기를 바란다' 하고 말할 것이다.\" 이렇게 그는 에브라임을 므낫세보다 앞에 두었다.",
+        "en": "So he blessed them that day, saying, \"By you Israel will bless, saying, 'May God make you like Ephraim and like Manasseh.'\" And he set Ephraim before Manasseh."
+      },
+      "reason_ko": "\"이스라엘\"은 여기서 뒷날의 백성을 가리킨다. 이름의 순서가 1절과 뒤바뀐다.",
+      "strongest_objection_ko": "בְּךָ는 단수 \"너를 두고\"인데 앞에는 \"그들을\"이라 한다.",
+      "current_opinion_ko": "단수를 그대로 둔다.",
+      "reconsider_if_ko": "복수를 뒷받침하는 히브리어 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어는 단수 \"너\"이다. 칠십인역은 \"너희를 두고 이스라엘이 복을 받을 것이다\"로 읽는다.",
+          "en": "The Hebrew \"you\" is singular; the Septuagint reads \"in you (plural) Israel shall be blessed.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.48.21",
+      "hebrew_sha256": "208fc46bd2b80188c35b304354cf78de21b506f146c8621c47881313ba235c22",
+      "translations": {
+        "ko": "이스라엘이 요셉에게 말하였다. \"보아라, 나는 죽는다. 그러나 하나님께서 너희와 함께 계시며, 너희를 너희 조상들의 땅으로 돌아가게 하실 것이다.",
+        "en": "Then Israel said to Joseph, \"Look, I am dying; but God will be with you all and will bring you back to the land of your fathers."
+      },
+      "reason_ko": "\"너희\"는 복수로 요셉만이 아니라 온 집안을 가리키는 것으로 보인다. 46:4의 약속과 이어진다.",
+      "strongest_objection_ko": "영어 all은 복수를 드러내려는 보충이다.",
+      "current_opinion_ko": "복수를 드러낸다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.48.22",
+      "hebrew_sha256": "609395ec19887e199e75a4f050386dc8ce474c11ba514b5d6e69d68fe6629a48",
+      "translations": {
+        "ko": "그리고 나는 네 형제들보다 너에게 한 몫을 더 준다. 그것은 내가 내 칼과 내 활로 아모리 사람의 손에서 빼앗은 것이다.\"",
+        "en": "And I give to you, over and above your brothers, one portion, which I took from the hand of the Amorite with my sword and my bow.\""
+      },
+      "reason_ko": "שְׁכֶם은 \"어깨\"로, 여기서는 땅의 한 몫으로 읽었다. 지명 세겜과 같은 글자이다. נָתַתִּי는 완료형의 선언이다.",
+      "strongest_objection_ko": "창세기에는 야곱이 칼과 활로 땅을 빼앗은 이야기가 따로 나오지 않는다. 34장의 세겜 사건과의 관계도 본문이 말하지 않는다.",
+      "current_opinion_ko": "\"몫\"을 본문에, \"세겜\"을 각주에 둔다.",
+      "reconsider_if_ko": "지명으로 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"셰켐\"은 \"어깨, 몫\"을 뜻하며 지명 \"세겜\"과 같은 말이다. 칠십인역은 \"세겜\"으로 읽는다.",
+          "en": "Hebrew shekhem (\"shoulder, portion\") is the same word as the place-name Shechem, which the Septuagint reads here."
+        }
+      ]
+    }
+  ]
+}
