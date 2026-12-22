@@ -1,0 +1,372 @@
+{
+  "unit_id": "gen.42.20-38",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:12:45Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.42.20-38.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.42.30",
+        "question_ko": "MT \"우리를 그 땅을 정탐하는 자들로 여겼다\"(וַיִּתֵּן אֹתָנוּ) 대 열어 본 칠십인역 \"우리를 감옥에 두었다 … 정탐하는 자들로\"(ἔθετο ἡμᾶς ἐν φυλακῇ). 각주 후보."
+      },
+      {
+        "verses": "Gen.42.33",
+        "question_ko": "MT \"너희 집안의 굶주림을 가져가라\" 대 열어 본 칠십인역 \"너희 집의 곡식 산 것을 가지고 가라\". MT에는 19절의 \"곡식\"(שֶׁבֶר)이 없다. 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:10:20.113539+00:00",
+        "excerpt": "Gen.42.23 כִּ֥י הַמֵּלִ֖יץ בֵּינֹתָֽם ; Gen.42.30 וַיִּתֵּ֣ן אֹתָ֔נוּ כִּֽמְרַגְּלִ֖ים ; Gen.42.33 וְאֶת־רַעֲב֥וֹן בָּתֵּיכֶ֖ם קְח֥וּ",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 42 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN42.htm",
+        "accessed_utc": "2026-12-22T20:09:53Z",
+        "excerpt": "25 ἐνετείλατο … ἐγενήθη αὐτοῖς οὕτως ; 27 Λύσας δὲ εἷς τὸν μάρσιππον αὐτοῦ ; 28 ἐξέστη ἡ καρδία αὐτῶν ; 30 καὶ ἔθετο ἡμᾶς ἐν φυλακῇ, ὡς κατασκοπεύοντας τὴν γῆν ; 33 τὸν δὲ ἀγορασμὸν τῆς σιτοδοσίας τοῦ οἴκου ὑμῶν λαβόντες ἀπέλθατε ; 34 καὶ τῇ γῇ ἐμπορεύσεσθε ; 38 κατάξετέ μου τὸ γῆρας μετὰ λύπης εἰς ᾅδοῦ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "30절의 칠십인역은 17절의 구금과 맞고, 33절의 칠십인역은 19절과 맞는다. MT에서 말이 빠졌을 수도 있고 칠십인역이 앞 절에 맞춘 것일 수도 있으나 이 자료로는 정할 수 없다. 본문은 MT를 따르되 33절은 뜻이 통하도록 \"곡식\"을 보충하고 각주에 밝힌다. 이 단위에는 complex_markup이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "42:38 ko כִּי 누락, 반대 의견 칸 위치 오류",
+        "42:21·36 en이 NIV/ESV와 비슷(기억)",
+        "42:36·32 אֵינֶנּוּ 불일치",
+        "42:22 וְגַם 누락",
+        "42:30 각주에서 칠십인역에 MT 뜻을 섞음",
+        "42:34 en 한 뜻만",
+        "42:28 וְגַם 누락",
+        "42:35 \"주머니\""
+      ],
+      "fixed": [
+        "고침",
+        "새로 씀",
+        "\"없다/no more\"로 맞춤",
+        "\"요구까지\", \"too\"",
+        "고침",
+        "\"move about and trade\"",
+        "\"게다가\", \"And\"",
+        "\"꾸러미/bundle\""
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "42:37 ko \"돌려보내겠다\" 오역",
+        "42:38 ko כִּי, \"그만\" 모호",
+        "42:33 ko \"~인지를\"",
+        "42:22",
+        "42:21-22 en \"would not\"",
+        "42:34 설명",
+        "42:36",
+        "42:33 각주에 칠십인역 없음",
+        "42:24·38 ko 주어 보충",
+        "42:38 en NIV와 비슷",
+        "42:30 ko",
+        "42:32 오늘/지금"
+      ],
+      "fixed": [
+        "\"다시 데려오겠습니다\"",
+        "고침",
+        "\"사람들임을 … 알겠다\"",
+        "A와 같이",
+        "\"did not listen\"",
+        "A와 같이",
+        "A와 같이",
+        "추가",
+        "밝힘",
+        "새로 씀",
+        "고침",
+        "en \"now\""
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.42.20",
+      "hebrew_sha256": "a56c22332ee58e5687db732334caa83d2b94b0f96acd0487339a661a6f42d113",
+      "translations": {
+        "ko": "그리고 너희 막냇동생을 나에게 데려오너라. 그러면 너희 말이 참되다는 것이 드러나고 너희가 죽지 않을 것이다.\" 그들이 그대로 하였다.",
+        "en": "And bring your youngest brother to me; then your words will be shown to be true, and you will not die.\" And so they did."
+      },
+      "reason_ko": "יֵאָמְנוּ는 \"믿을 만하다고 드러나다\"이다. 요셉의 말은 18절에서 이어져 여기서 끝난다.",
+      "strongest_objection_ko": "\"그대로 하였다\"는 실제로 다 이룬 것이 아니라 받아들였다는 뜻일 수 있다.",
+      "current_opinion_ko": "히브리어대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.21",
+      "hebrew_sha256": "2ba3ce352f8d86211b4e43ce5f68cf6c5ff01df126613fde19cb8129cf80918d",
+      "translations": {
+        "ko": "그들이 서로 말하였다. \"참으로 우리는 우리 동생 일로 죄가 있다. 그가 우리에게 애원할 때에 우리는 그 마음의 괴로움을 보고도 듣지 않았다. 그래서 이 괴로움이 우리에게 닥친 것이다.\"",
+        "en": "They said to one another, \"Truly we are guilty on account of our brother. We saw the distress of his soul as he begged us for mercy, and we did not listen. Therefore this distress has come to us.\""
+      },
+      "reason_ko": "צָרָה(\"괴로움\")가 두 번 나와 그의 괴로움과 우리의 괴로움이 짝을 이룬다. אֲבָל은 \"참으로\"이다.",
+      "strongest_objection_ko": "אֲשֵׁמִים은 \"죄가 있다\"와 \"벌을 받는다\"를 모두 뜻한다. 37장에는 요셉의 애원이 나오지 않는다.",
+      "current_opinion_ko": "두 언어 모두 \"죄가 있다\"로 옮긴다. 벌의 뜻은 뒷말에서 드러난다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.22",
+      "hebrew_sha256": "266421dbe0b2c98b615a9c846fd1fe40bffbe34870692677d6101921df83dbd6",
+      "translations": {
+        "ko": "르우벤이 그들에게 대답하였다. \"내가 너희에게 '그 아이에게 죄를 짓지 마라' 하고 말하지 않았느냐? 그런데도 너희가 듣지 않았다. 그래서 보아라, 그의 피를 갚으라는 요구까지 온 것이다.\"",
+        "en": "Reuben answered them, \"Did I not say to you, 'Do not sin against the boy'? But you did not listen. And his blood too, look, is being required.\""
+      },
+      "reason_ko": "דָּמוֹ נִדְרָשׁ는 흘린 피의 값을 찾음이다. יֶלֶד는 37:30에서 르우벤이 쓴 낱말이다.",
+      "strongest_objection_ko": "한국어는 수동 \"요구되다\"를 풀어 썼다. 누가 요구하는지는 본문이 말하지 않는다.",
+      "current_opinion_ko": "주체를 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.23",
+      "hebrew_sha256": "65a6759215800c9cb3d2ef20879cda225f6c0347455c99c620abf2dadccffd62",
+      "translations": {
+        "ko": "그들은 요셉이 알아듣고 있는 줄을 알지 못하였다. 그들 사이에 통역하는 사람이 있었기 때문이다.",
+        "en": "They did not know that Joseph understood, for the interpreter was between them."
+      },
+      "reason_ko": "שֹׁמֵעַ는 \"듣고 있다\", 곧 알아듣고 있다이다. הַמֵּלִיץ는 말을 전하는 이이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.24",
+      "hebrew_sha256": "2bcf5f68c7b387d378ea887955ad8a7906adc5390a0092d500bf0f95bdbe57ca",
+      "translations": {
+        "ko": "요셉은 그들에게서 돌아서서 울었다. 그리고 그들에게 다시 돌아와 말한 뒤에, 그들 가운데서 시므온을 데려다가 그들이 보는 앞에서 묶었다.",
+        "en": "He turned away from them and wept. Then he came back to them and spoke with them, and he took Simeon from among them and bound him before their eyes."
+      },
+      "reason_ko": "요셉이 우는 첫 장면이다. לְעֵינֵיהֶם은 \"그들의 눈앞에서\"이다.",
+      "strongest_objection_ko": "주어 \"요셉\"은 한국어에서만 보충했다. \"첫 장면\"은 요셉 이야기 안에서의 관찰이며 이 절이 말하는 것은 아니다.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.25",
+      "hebrew_sha256": "178fdc93cf07c78f172deb8214f3ab5b67c281c58370e9ddf775d5a5fcd9a9b7",
+      "translations": {
+        "ko": "요셉이 명령하여, 사람들이 그들의 그릇에 곡식을 채웠다. 또 각 사람의 돈을 그의 자루에 도로 넣고 길에서 먹을 양식을 주라고 하였으므로, 그들에게 그대로 해 주었다.",
+        "en": "Joseph gave orders, and their containers were filled with grain; each man's silver was to be put back in his sack, and they were to be given provisions for the road. And so it was done for them."
+      },
+      "reason_ko": "כֶּסֶף는 은으로 치른 값이다. וַיַּעַשׂ는 단수로 주어가 드러나지 않는다.",
+      "strongest_objection_ko": "히브리어는 서술(\"채웠다\")과 명령의 내용(\"돌려주라, 주라\")이 섞여 있다. 한국어 \"돈\"과 영어 silver가 다르다.",
+      "current_opinion_ko": "한국어는 문맥에 맞게 \"돈\", 영어는 글자 뜻을 살린다.",
+      "reconsider_if_ko": "כֶּסֶף를 \"은\"으로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.26",
+      "hebrew_sha256": "6a12f3cd6709affbd0f1c2f31b53fa7be0a1cc30e25ef050723907a342a10b28",
+      "translations": {
+        "ko": "그들은 곡식을 나귀에 싣고 거기서 떠났다.",
+        "en": "They loaded their grain on their donkeys and went away from there."
+      },
+      "reason_ko": "שִׁבְרָם은 산 곡식이다.",
+      "strongest_objection_ko": "한국어는 \"자기들의\"를 줄였다.",
+      "current_opinion_ko": "문맥으로 분명하다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.27",
+      "hebrew_sha256": "3b1ecdf215762198fa583b7631f0b976bbe72be0c751a4f14d99f6f667c777f9",
+      "translations": {
+        "ko": "하룻밤 묵는 곳에서 한 사람이 나귀에게 먹이를 주려고 자기 자루를 열다가 자기 돈을 보았다. 돈은 바로 그의 짐 자루 아귀에 있었다.",
+        "en": "At the place where they stopped for the night, one of them opened his sack to give his donkey fodder and saw his silver: there it was, in the mouth of his bag."
+      },
+      "reason_ko": "שַׂק과 אַמְתַּחַת는 다른 낱말이므로 \"자루\"와 \"짐 자루\"로 나누었다. מָלוֹן은 밤을 지내는 곳이다.",
+      "strongest_objection_ko": "מָלוֹן을 \"여관\"으로 옮길 수도 있다.",
+      "current_opinion_ko": "건물이라고 단정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.28",
+      "hebrew_sha256": "39f4c3a9585e0ae47cbdd4594a0d142fcaf83935c64f9b60ce04374b5e82cf0e",
+      "translations": {
+        "ko": "그가 형제들에게 말하였다. \"내 돈이 되돌아왔다. 게다가 보아라, 내 짐 자루에 있다!\" 그들은 가슴이 내려앉아 떨며 서로 말하였다. \"하나님께서 우리에게 하신 이 일이 무엇인가?\"",
+        "en": "\"My silver has been returned!\" he said to his brothers. \"And look, here it is in my bag!\" Their hearts sank, and trembling they turned to one another and said, \"What is this that God has done to us?\""
+      },
+      "reason_ko": "וַיֵּצֵא לִבָּם은 \"그들의 마음이 나갔다\"로 넋이 나감을 뜻한다. חָרַד אֶל은 떨며 서로를 향함이다.",
+      "strongest_objection_ko": "영어 sank는 \"나가다\"를 관용으로 바꾼 말이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.29",
+      "hebrew_sha256": "3cba629f78b6ad450b15577bd7a0c52861b047321750d75339497edf983d9512",
+      "translations": {
+        "ko": "그들이 가나안 땅에 있는 아버지 야곱에게 와서, 자기들이 겪은 모든 일을 그에게 알렸다.",
+        "en": "They came to Jacob their father in the land of Canaan and told him everything that had happened to them:"
+      },
+      "reason_ko": "הַקֹּרֹת אֹתָם은 그들에게 닥친 일들이다. 말은 30-34절에 이어진다.",
+      "strongest_objection_ko": "לֵאמֹר는 한국어에서 따로 옮기지 않았다.",
+      "current_opinion_ko": "이어지는 따옴표로 드러난다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.30",
+      "hebrew_sha256": "0a7bf69a7c40b552eda0e967370e4350bf355b12e40f8ae02f9a1c0137b58dc2",
+      "translations": {
+        "ko": "\"그 땅의 주인인 그 사람이 저희에게 거칠게 말하며 저희를 그 땅의 정탐꾼으로 여겼습니다.",
+        "en": "\"The man, the lord of the land, spoke harshly to us and treated us as men spying out the land."
+      },
+      "reason_ko": "אֲדֹנֵי הָאָרֶץ는 6절의 \"통치자\"와 다른 낱말이다. 7절의 קָשׁוֹת가 되풀이된다.",
+      "strongest_objection_ko": "נָתַן כְּ는 \"~처럼 두다, 여기다\"이다. 열어 본 칠십인역처럼 \"감옥에\"가 있었을 수도 있다.",
+      "current_opinion_ko": "MT대로 옮긴다.",
+      "reconsider_if_ko": "\"감옥에\"가 있는 히브리어 증거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"저희를 그 땅을 정탐하는 자들로 감옥에 두었습니다\"로 읽는다.",
+          "en": "The Septuagint reads \"and put us in prison as men spying out the land.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.42.31",
+      "hebrew_sha256": "9bc12d8e1e2b4a3f9828260733be8800d7b61211a3b0b7dcfcf9e2ae1292ea01",
+      "translations": {
+        "ko": "그래서 저희가 그에게 말하였습니다. '저희는 정직한 사람들입니다. 저희는 정탐꾼이었던 적이 없습니다.",
+        "en": "But we told him, 'We are honest; we have never been spies."
+      },
+      "reason_ko": "11절의 말을 되풀이한다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "11절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "11절의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.32",
+      "hebrew_sha256": "7aae871341c66c0c54eda83cb04062f9a1a0b0c3dfef1472549713048a83ab00",
+      "translations": {
+        "ko": "저희는 열두 형제로, 저희 아버지의 아들들입니다. 한 사람은 이제 없고, 막내는 지금 가나안 땅에 저희 아버지와 함께 있습니다.'",
+        "en": "We are twelve brothers, sons of our father. One is no more, and the youngest is now with our father in the land of Canaan.'"
+      },
+      "reason_ko": "13절과 순서가 달라 없어진 이를 먼저 말한다. \"한 사람의 아들들\"이 \"저희 아버지의 아들들\"로 바뀌었다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "차이를 그대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.33",
+      "hebrew_sha256": "4a04d47996aadfb9a92b2698f806719a705058d2cd2d77c82f1419ac072b1f8b",
+      "translations": {
+        "ko": "그러자 그 땅의 주인인 그 사람이 저희에게 말하였습니다. '너희가 정직한 사람들임을 내가 이것으로 알겠다. 너희 형제 가운데 한 사람을 나와 함께 남겨 두고, 굶주리는 너희 집안을 위하여 곡식을 가지고 가거라.",
+        "en": "Then the man, the lord of the land, said to us, 'By this I shall know that you are honest men: leave one of you brothers with me, take grain for your starving households, and go."
+      },
+      "reason_ko": "19절의 말을 전하면서 \"묶여 있고\"를 \"나와 함께 남겨 두고\"로 누그러뜨렸다.",
+      "strongest_objection_ko": "MT에는 \"곡식\"이 없고 \"너희 집안의 굶주림을 가져가라\"이다.",
+      "current_opinion_ko": "19절에 따라 \"곡식\"을 보충하고 각주에 밝힌다.",
+      "reconsider_if_ko": "보충 없이 옮기기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"곡식\"은 19절에 따라 보충한 말이다. 히브리어는 \"너희 집안의 굶주림을 가지고\"이다. 칠십인역은 \"너희 집의 곡식 산 것을 가지고\"로 읽는다.",
+          "en": "\"Grain\" is supplied from verse 19; the Hebrew has \"take the hunger of your households.\" The Septuagint reads \"take the purchased grain of your house.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.42.34",
+      "hebrew_sha256": "a35cdbfd5416ab986deb4a98436b2f7dca86f5fe1ccf6383fe1107d5cac4a0fe",
+      "translations": {
+        "ko": "그리고 너희 막냇동생을 나에게 데려오너라. 그러면 너희가 정탐꾼들이 아니라 정직한 사람들임을 내가 알고, 너희 형제를 너희에게 돌려주겠다. 그리고 너희는 이 땅에서 장사하며 다닐 수 있을 것이다.'\"",
+        "en": "And bring your youngest brother to me; then I shall know that you are not spies but honest men. I will give your brother back to you, and you may move about and trade in the land.'\""
+      },
+      "reason_ko": "סָחַר는 두루 다니며 장사하는 것이다. 이 약속은 18-20절의 말에는 없다.",
+      "strongest_objection_ko": "סָחַר는 단순히 \"다니다\"로도 읽을 수 있다.",
+      "current_opinion_ko": "두 언어에서 두 뜻을 아우른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.35",
+      "hebrew_sha256": "0159e9b556a5018e87ab2e8e9b1452957efcd46f13b9d27ce67b6c91c71ef6a1",
+      "translations": {
+        "ko": "그들이 자루를 비우는데, 보니 각 사람의 돈 꾸러미가 그의 자루에 들어 있었다. 그들과 그들의 아버지가 그 돈 꾸러미들을 보고 두려워하였다.",
+        "en": "As they were emptying their sacks, there in each man's sack was his bundle of silver! When they and their father saw the bundles of silver, they were afraid."
+      },
+      "reason_ko": "צְרוֹר는 묶은 꾸러미이다. וַיִּרְאוּ(\"보았다\")와 וַיִּירָאוּ(\"두려워하였다\")의 소리가 비슷하다.",
+      "strongest_objection_ko": "27절에서 이미 한 사람이 돈을 찾았으나 여기서는 처음처럼 말한다.",
+      "current_opinion_ko": "조화시키지 않고 그대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.36",
+      "hebrew_sha256": "f9e6068387d4f61ed9eb59c4a3925ad897283b1ab9b736db041749ee30c219cd",
+      "translations": {
+        "ko": "그들의 아버지 야곱이 그들에게 말하였다. \"너희가 나에게서 자식들을 빼앗았다. 요셉도 없고 시므온도 없는데, 베냐민마저 데려가려 하는구나. 이 모든 일이 나에게 닥쳤다!\"",
+        "en": "Their father Jacob said to them, \"It is I whom you have bereaved of children! Joseph is no more, Simeon is no more, and Benjamin you mean to take. All this has fallen on me!\""
+      },
+      "reason_ko": "אֹתִי가 앞에 나와 강조된다. שִׁכֵּל은 자식을 잃게 하는 것이다. אֵינֶנּוּ는 13절과 같은 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.37",
+      "hebrew_sha256": "bc49f1bf2fdb1a5aa22b657688f94ef5f88d1d7032fa2857693a10b9519529a3",
+      "translations": {
+        "ko": "르우벤이 아버지에게 말하였다. \"제가 그를 아버지께 데려오지 않거든 제 두 아들을 죽이십시오. 그를 제 손에 맡겨 주십시오. 제가 그를 아버지께 다시 데려오겠습니다.\"",
+        "en": "Reuben said to his father, \"You may put my two sons to death if I do not bring him to you. Put him in my hands, and I myself will return him to you.\""
+      },
+      "reason_ko": "תָּמִית는 \"당신이 죽여도 좋다\"이다. הֵשִׁיב는 37:22에서 르우벤이 하려던 일과 같은 동사이다.",
+      "strongest_objection_ko": "한국어 \"죽이십시오\"는 허락보다 강한 말이다.",
+      "current_opinion_ko": "맹세의 말투로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.42.38",
+      "hebrew_sha256": "09387747a291f3a7210c79b85f00ed59cdaddfec67479a2d9ee3337f16b09657",
+      "translations": {
+        "ko": "야곱이 말하였다. \"내 아들은 너희와 함께 내려가지 못한다. 그의 형은 죽고 그 아이만 홀로 남았기 때문이다. 너희가 가는 길에서 그에게 재난이 닥치면, 너희는 백발이 된 나를 슬픔 속에 스올로 내려가게 할 것이다.\"",
+        "en": "But he said, \"My son shall not go down with you, for his brother is dead and he alone is left. If disaster should befall him on the road you travel, you would send my gray hair down to Sheol in sorrow.\""
+      },
+      "reason_ko": "אָסוֹן은 4절의 \"재난\"과 같은 낱말이다. שֵׂיבָתִי는 \"나의 흰머리\"이다. 스올은 37:35와 같이 이름대로 두었다.",
+      "strongest_objection_ko": "한국어는 \"흰머리\"를 \"백발이 된 나\"로 풀었다. 주어 \"야곱\"은 한국어에서만 보충했다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "스올의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    }
+  ]
+}
