@@ -1,0 +1,349 @@
+{
+  "unit_id": "gen.46.18-34",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:22:52Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.46.18-34.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다. 이름 목록 절은 짜임이 단순하여 영어가 기존 역본과 비슷해지는 것을 피하기 어렵다. 인명은 관용 표기를 따랐다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.46.20",
+        "question_ko": "열어 본 칠십인역은 므낫세와 에브라임의 자손들(마길, 길르앗, 수달라암, 다암, 에돔)을 더 적는다. MT에는 없다. 각주 후보."
+      },
+      {
+        "verses": "Gen.46.21",
+        "question_ko": "MT는 열 사람을 모두 베냐민의 아들로 적고, 열어 본 칠십인역은 셋을 아들로, 나머지를 벨라와 게라의 자손으로 나눈다."
+      },
+      {
+        "verses": "Gen.46.22",
+        "question_ko": "MT \"열넷\" 대 열어 본 칠십인역 \"열여덟\"."
+      },
+      {
+        "verses": "Gen.46.27",
+        "question_ko": "MT 요셉의 아들 \"둘\", 모두 \"일흔\" 대 열어 본 칠십인역 \"아홉\", 모두 \"일흔다섯\". 20절의 덧붙은 이름들과 관련이 있어 보인다. 각주 후보."
+      },
+      {
+        "verses": "Gen.46.28",
+        "question_ko": "MT \"그 앞에서 고센으로 길을 가리키게\"(לְהוֹרֹת) 대 열어 본 칠십인역 \"헤로온 성읍에서 그를 만나게\"(συναντῆσαι). 또 \"고센\" 대신 \"라메세스 땅으로\"(εἰς γῆν Ῥαμεσσῆ). 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:20:22.680602+00:00",
+        "excerpt": "Gen.46.22 כָּל־נֶ֖פֶשׁ אַרְבָּעָ֥ה עָשָֽׂר׃ ; Gen.46.27 נֶ֣פֶשׁ שְׁנָ֑יִם … שִׁבְעִֽים׃ ; Gen.46.28 לְהוֹרֹ֥ת לְפָנָ֖יו גֹּ֑שְׁנָה",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 46 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN46.htm",
+        "accessed_utc": "2026-12-22T20:18:51Z",
+        "excerpt": "20 ἐγένοντο δὲ υἱοὶ Μανασσῆ, οὓς ἔτεκεν αὐτῷ ἡ παλλακὴ ἡ Σύρα, τὸν Μαχίρ· Μαχὶρ δὲ ἐγέννησε τὸν Γαλαάδ· υἱοὶ δὲ Ἐφραὶμ ἀδελφοῦ Μανασσῆ, Σουταλαὰμ, καὶ Ταάμ· υἱοὶ δὲ Σουταλαὰμ, Ἐδώμ ; 21 Υἱοὶ δὲ Βενιαμεὶν, Βαλὰ καὶ Βοχὸρ, καὶ Ἀσβήλ. Ἐγένοντο δὲ υἱοὶ Βαλὰ, Γηρὰ, καὶ Νοεμὰν ; 22 δεκαοκτώ ; 26 ἑξηκονταέξ ; 27 ψυχαὶ ἐννέα … ψυχαὶ ἑβδομηκονταπέντε ; 28 συναντῆσαι αὐτῷ καθʼ Ἡρώων πόλιν, εἰς γῆν Ῥαμεσσῆ ; 29 ἔκλαυσε κλαυθμῷ πίονι ; 34 ἐν γῇ Γεσὲμ Ἀραβίας",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "숫자의 차이(22·27절)는 20절에 요셉의 손자들을 넣느냐와 관련된 서로 다른 목록으로 보인다. 다만 덧붙은 다섯 이름만으로는 열여덟과 아홉이 그대로 나오지 않는다. 사도행전 7:14나 출애굽기 1:5 같은 다른 본문은 열어 보지 않았으므로 근거로 쓰지 않는다. 본문은 MT의 수를 따르고 20·27·28절을 각주 후보로 둔다. 이 단위에는 complex_markup이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "46:18·20·22·25·32·34 en이 ESV와 비슷(기억에 따른 지적)",
+        "46:28 의견 칸이 번역과 어긋남",
+        "46:22·27 숫자 설명이 맞지 않음",
+        "46:31 \"궁\" 근거 없음",
+        "46:31 ko אֵלָיו 누락",
+        "46:30 ko/en 까닭의 걸림",
+        "46:28 라메세스 누락"
+      ],
+      "fixed": [
+        "en 새로 씀",
+        "고침",
+        "한계를 밝힘",
+        "고침",
+        "고침",
+        "어순 고치고 차이를 밝힘",
+        "추가"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "46:20·31·34 등 en",
+        "46:30 ko/en",
+        "46:28 의견 칸",
+        "46:22·27 숫자 설명",
+        "46:31 \"궁\"",
+        "46:34 ko \"역겨운 것\""
+      ],
+      "fixed": [
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "\"역겨운 존재\""
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.46.18",
+      "hebrew_sha256": "48eb24a03c47242054e6b6f28fdd4d6c8721e8122f65672bbf3f101cdf86c436",
+      "translations": {
+        "ko": "이들은 라반이 자기 딸 레아에게 준 실바의 아들들이다. 실바가 이들을 야곱에게 낳아 주었으니, 열여섯 사람이다.",
+        "en": "Such are the sons of Zilpah, the woman Laban gave to his daughter Leah; she bore these to Jacob, sixteen people."
+      },
+      "reason_ko": "נֶפֶשׁ는 15절과 같이 사람을 세는 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.19",
+      "hebrew_sha256": "cb5153f6e7f75ee14e53d8e59eead4eb46027e775d4c38266b4ef40add24e5a7",
+      "translations": {
+        "ko": "야곱의 아내 라헬의 아들들은 요셉과 베냐민이다.",
+        "en": "The sons of Rachel, Jacob's wife: Joseph and Benjamin."
+      },
+      "reason_ko": "이 목록에서 라헬만 \"야곱의 아내\"라고 부른다.",
+      "strongest_objection_ko": "이 관찰은 15·18·25절과 견준 것이며 까닭은 본문이 말하지 않는다.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.20",
+      "hebrew_sha256": "04bf862d16ba248e06031567b6b8ee8f9ab62373d5d2d2b3cb7726c7816e24a4",
+      "translations": {
+        "ko": "이집트 땅에서 요셉에게 아들들이 태어났으니, 온의 제사장 보디베라의 딸 아스낫이 그에게 낳아 준 므낫세와 에브라임이다.",
+        "en": "In the land of Egypt Joseph had sons born to him: Manasseh and Ephraim, borne to him by Asenath, daughter of Potiphera priest of On."
+      },
+      "reason_ko": "41:50-52의 이름들과 같은 표기를 썼다.",
+      "strongest_objection_ko": "\"아들들이\"와 영어 sons는 보충이다.",
+      "current_opinion_ko": "뜻이 분명하다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 여기에 므낫세와 에브라임의 자손들의 이름을 더 적는다.",
+          "en": "The Septuagint here also lists descendants of Manasseh and Ephraim."
+        }
+      ]
+    },
+    {
+      "id": "Gen.46.21",
+      "hebrew_sha256": "dc53b1123da811fc3a79002f70b6cc75d273f0a2d4f51862d681e96e7e03baa9",
+      "translations": {
+        "ko": "베냐민의 아들들은 벨라와 베겔과 아스벨과 게라와 나아만과 에히와 로스와 뭅빔과 훕빔과 아릇이다.",
+        "en": "The sons of Benjamin: Bela, Becher, Ashbel, Gera, Naaman, Ehi, Rosh, Muppim, Huppim and Ard."
+      },
+      "reason_ko": "이름 열을 차례대로 적었다.",
+      "strongest_objection_ko": "이야기에서 어린 아우로 나오는 베냐민에게 아들이 열인 점은 설명되지 않는다.",
+      "current_opinion_ko": "조화시키지 않는다.",
+      "reconsider_if_ko": "이름 표기를 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.22",
+      "hebrew_sha256": "863dfb6b551c45c08618cfb000f69eb7b2792e53107838ff90680056f92917c4",
+      "translations": {
+        "ko": "이들은 야곱에게 태어난 라헬의 아들들이니, 모두 열네 사람이다.",
+        "en": "Such are Rachel's sons, born to Jacob, fourteen people altogether."
+      },
+      "reason_ko": "요셉과 베냐민(19절), 두 아들(20절), 열 아들(21절)을 더하면 열넷이다.",
+      "strongest_objection_ko": "יֻלַּד는 단수 꼴이나 주어는 아들들이다.",
+      "current_opinion_ko": "MT의 수를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.23",
+      "hebrew_sha256": "ec94072508dc77034382cdeca7a64e1274b20a7f4c0b1be820f72185bb9b719e",
+      "translations": {
+        "ko": "단의 아들들은 후심이다.",
+        "en": "The sons of Dan: Hushim."
+      },
+      "reason_ko": "בְּנֵי는 복수이나 이름은 하나이다.",
+      "strongest_objection_ko": "한국어에서 \"아들들\"과 한 이름이 어울리지 않는다.",
+      "current_opinion_ko": "히브리어의 복수를 그대로 둔다.",
+      "reconsider_if_ko": "\"아들\"로 고르게 하기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.24",
+      "hebrew_sha256": "36bca25d43d5d63fbeb69022ceffd99d783610e587d19f7d50aae45f67dce6e9",
+      "translations": {
+        "ko": "납달리의 아들들은 야스엘과 구니와 예셀과 실렘이다.",
+        "en": "The sons of Naphtali: Jahzeel, Guni, Jezer and Shillem."
+      },
+      "reason_ko": "이름 넷을 차례대로 적었다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "이름 표기를 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.25",
+      "hebrew_sha256": "3c9a44a009fe962d934a83e588d82e5ad265157e7aa5e8ecb9b734dd8a7d5f26",
+      "translations": {
+        "ko": "이들은 라반이 자기 딸 라헬에게 준 빌하의 아들들이다. 빌하가 이들을 야곱에게 낳아 주었으니, 모두 일곱 사람이다.",
+        "en": "Such are the sons of Bilhah, the woman Laban gave to his daughter Rachel; she bore these to Jacob, seven people altogether."
+      },
+      "reason_ko": "18절과 같은 꼴에 \"모두\"가 더해졌다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "18절과 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.26",
+      "hebrew_sha256": "77856ee39a0a855ba800531a1ce4d945f68b4059f281da89ad8024acba702b7c",
+      "translations": {
+        "ko": "야곱과 함께 이집트로 들어간 사람, 곧 그의 몸에서 난 이들은 야곱의 며느리들을 빼고 모두 예순여섯 사람이다.",
+        "en": "All the persons belonging to Jacob who came to Egypt, those who issued from his own body, not counting the wives of Jacob's sons: sixty-six persons in all."
+      },
+      "reason_ko": "יֹצְאֵי יְרֵכוֹ는 \"그의 넓적다리에서 나온 이들\"이다.",
+      "strongest_objection_ko": "לְיַעֲקֹב는 \"야곱에게 속한\"이고, 한국어 \"함께\"는 이를 풀어 쓴 말이다. 예순여섯에 누가 드는지는 본문이 밝히지 않는다.",
+      "current_opinion_ko": "셈을 맞추지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.27",
+      "hebrew_sha256": "1bc7affaa82f815a9909663cd5ec13dde7a1225f0380a2a3479ee8a29e6acc96",
+      "translations": {
+        "ko": "이집트에서 요셉에게 태어난 아들들은 두 사람이다. 이집트로 들어간 야곱의 집안 사람은 모두 일흔 사람이다.",
+        "en": "And Joseph's sons who were born to him in Egypt were two persons. All the persons of the house of Jacob who came to Egypt: seventy."
+      },
+      "reason_ko": "예순여섯과 일흔 사이의 넷은 본문이 하나하나 풀이하지 않는다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "MT의 수를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 요셉의 아들들을 \"아홉\", 모두를 \"일흔다섯\"이라 한다.",
+          "en": "The Septuagint gives nine for Joseph's sons and seventy-five for the total."
+        }
+      ]
+    },
+    {
+      "id": "Gen.46.28",
+      "hebrew_sha256": "0e2eb006f4c1ad5a9e5136f07a6c33b864ea0baf18d7bc94346a89e207236ffa",
+      "translations": {
+        "ko": "야곱은 유다를 자기보다 앞서 요셉에게 보내어 고센으로 가는 길을 앞서 가리키게 하였다. 그리하여 그들이 고센 땅에 이르렀다.",
+        "en": "He sent Judah ahead of him to Joseph, to point the way before him to Goshen; and they came into the land of Goshen."
+      },
+      "reason_ko": "לְהוֹרֹת는 가리키다, 안내하다이다. לְפָנָיו가 두 번 나온다.",
+      "strongest_objection_ko": "누가 누구에게 길을 가리키는지 분명하지 않다. 주어 \"야곱\"은 한국어에서만 보충했다.",
+      "current_opinion_ko": "유다가 앞서 가서 야곱 일행에게 고센 길을 안내하는 것으로 읽는다.",
+      "reconsider_if_ko": "동사를 달리 읽을 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"헤로온 성읍에서 그를 만나게 하려고\"로 읽는다.",
+          "en": "The Septuagint reads \"to meet him at Heroonpolis.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.46.29",
+      "hebrew_sha256": "b68f27fe207752eb73696112d3ea1fcc2f44f1b2ab14732b162adc561ce01049",
+      "translations": {
+        "ko": "요셉이 자기 병거를 매어 아버지 이스라엘을 맞으러 고센으로 올라갔다. 요셉은 아버지에게 모습을 보이자 그의 목을 끌어안고, 그 목에 기대어 오래도록 울었다.",
+        "en": "Joseph harnessed his chariot and went up to Goshen to meet Israel his father. He appeared before him, threw himself on his neck, and wept there on his neck a long time."
+      },
+      "reason_ko": "וַיֵּרָא אֵלָיו는 \"그에게 나타났다\"로, 하나님이 나타나실 때도 쓰는 말이다. עוֹד는 여기서 \"오래\"로 읽었다.",
+      "strongest_objection_ko": "누가 누구의 목에 엎드렸는지 이름은 나오지 않는다. 요셉으로 읽었다.",
+      "current_opinion_ko": "45:14와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "주어를 달리 읽을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.30",
+      "hebrew_sha256": "62896220b1f00f62d1607af664d5e5b21e1eb4529c1eb4084029ed4bcfb7e5e5",
+      "translations": {
+        "ko": "이스라엘이 요셉에게 말하였다. \"이제는 내가 죽어도 좋다. 네가 아직 살아 있어, 내가 네 얼굴을 보았으니 말이다.\"",
+        "en": "Israel said to Joseph, \"This time I can die, now that I have seen your face, for you are still alive.\""
+      },
+      "reason_ko": "אָמוּתָה הַפָּעַם은 \"이번에는 내가 죽겠다\"이다. 45:28의 말에 응한다.",
+      "strongest_objection_ko": "כִּי 절이 \"보았다\"에 걸리는지 \"죽어도 좋다\"에 걸리는지는 갈린다. ko는 앞에, en은 뒤에 가깝다.",
+      "current_opinion_ko": "어느 쪽이든 요셉이 살아 있음을 본 기쁨을 말한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.31",
+      "hebrew_sha256": "64e48eb94b5b0dcb3cb11cc06fbcae04d2a70f8289df56a61c2cfbe3c3d74cd8",
+      "translations": {
+        "ko": "요셉이 자기 형제들과 아버지의 집안 식구들에게 말하였다. \"내가 올라가서 바로께 알리고 그에게 이렇게 말하겠습니다. '가나안 땅에 있던 제 형제들과 제 아버지의 집안이 저에게 왔습니다.",
+        "en": "Then Joseph said to his brothers and to his father's household, \"I am going up to tell Pharaoh, and I will say to him, 'My brothers and my father's household, who lived in the land of Canaan, have come to me."
+      },
+      "reason_ko": "바로에게 할 말은 32절까지 이어진다. אֶעֱלֶה는 바로에게 올라감으로 읽었다. 장소는 본문이 말하지 않는다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "45장과 같이 형제들에게 높임을 쓴다.",
+      "reconsider_if_ko": "요셉의 말투를 달리 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.32",
+      "hebrew_sha256": "b7ad86534916cfcdcb4a3ce68084f36a8f7ff5ef1c6b560e9766557521d5e7d5",
+      "translations": {
+        "ko": "그 사람들은 양을 치는 목자들입니다. 그들은 본디 가축을 기르는 사람들입니다. 그들은 자기들의 양 떼와 소 떼와 자기들에게 있는 모든 것을 가지고 왔습니다.'",
+        "en": "These men tend flocks, for they have always been livestock people; and they have brought their flocks, their herds and everything they have.'"
+      },
+      "reason_ko": "רֹעֵי צֹאן과 אַנְשֵׁי מִקְנֶה는 다른 말로 \"목자\"와 \"가축을 기르는 사람\"이다.",
+      "strongest_objection_ko": "한국어 \"본디\"와 영어 always는 הָיוּ(\"~이었다\")를 풀어 쓴 말이고, כִּי는 이어짐에 맡겼다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.33",
+      "hebrew_sha256": "9be75fb646fc8ad5a72fc058d947e6777ecce609a0935fb7b9d98705e19a65a4",
+      "translations": {
+        "ko": "바로가 여러분을 불러 '너희의 생업이 무엇이냐?' 하고 묻거든,",
+        "en": "So when Pharaoh calls for you and says, 'What is your work?'"
+      },
+      "reason_ko": "מַעֲשֵׂיכֶם은 \"너희가 하는 일\"이다. 문장은 34절로 이어진다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.34",
+      "hebrew_sha256": "7872d83072ab4b1f7f9dc574f7809e0c54d313cad53c232f5af936c0916e830a",
+      "translations": {
+        "ko": "이렇게 말하십시오. '당신의 종들은 어려서부터 지금까지 가축을 기르는 사람들입니다. 저희도 그렇고 저희 조상들도 그러하였습니다.' 그래야 여러분이 고센 땅에 살게 될 것입니다. 양을 치는 목자는 모두 이집트 사람들에게 역겨운 존재이기 때문입니다.\"",
+        "en": "you are to say, 'From our youth until now your servants have been livestock people, we and our fathers alike,' so that you may live in the land of Goshen; for every shepherd of flocks is abhorrent to the Egyptians.\""
+      },
+      "reason_ko": "תּוֹעֵבָה는 43:32와 같은 말이다. 요셉은 \"목자\"가 아니라 \"가축을 기르는 사람\"이라고 말하게 한다.",
+      "strongest_objection_ko": "마지막 절이 요셉의 말인지 화자의 설명인지는 분명하지 않다. 이런 까닭은 다른 자료로 확인하지 않았다.",
+      "current_opinion_ko": "요셉의 말로 읽는다.",
+      "reconsider_if_ko": "תּוֹעֵבָה의 용어가 바뀔 때.",
+      "footnote_candidates": []
+    }
+  ]
+}
