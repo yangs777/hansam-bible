@@ -1,0 +1,340 @@
+{
+  "unit_id": "gen.46.1-17",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:21:37Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.46.1-17.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다. 이름 목록 절은 짜임이 단순하여 영어가 기존 역본과 비슷해지는 것을 피하기 어렵다. 인명은 관용 표기를 따랐다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.46.3",
+        "question_ko": "MT \"네 아버지의 하나님\"(단수) 대 열어 본 칠십인역 \"네 조상들의 하나님\"(복수)."
+      },
+      {
+        "verses": "Gen.46.5",
+        "question_ko": "MT \"바로가 보낸 수레들\" 대 열어 본 칠십인역 \"요셉이 보낸 수레들\". 45:27에서는 MT도 요셉이 보냈다고 한다. 각주 후보."
+      },
+      {
+        "verses": "Gen.46.7",
+        "question_ko": "MT \"그의 딸들과 그의 아들들의 딸들\" 대 열어 본 칠십인역 \"딸들과 그의 딸들의 딸들\"."
+      },
+      {
+        "verses": "Gen.46.9-17",
+        "question_ko": "열어 본 칠십인역의 이름 표기가 여러 곳에서 다르다(12 하물/Ἰεμουήλ, 13 욥/Ἀσούμ 등). 민수기 26장과 역대상의 평행 목록은 열어 보지 않았다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:19:14.165114+00:00",
+        "excerpt": "Gen.46.4 וְאָנֹכִ֖י אַֽעַלְךָ֣ גַם־עָלֹ֑ה ; Gen.46.5 אֲשֶׁר־שָׁלַ֥ח פַּרְעֹ֖ה לָשֵׂ֥את אֹתֽוֹ׃ ; Gen.46.13 וּפֻוָּ֖ה וְי֥וֹב ; Gen.46.15 שְׁלֹשִׁ֥ים וְשָׁלֹֽשׁ׃",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 46 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN46.htm",
+        "accessed_utc": "2026-12-22T20:18:51Z",
+        "excerpt": "1 ἐπὶ τὸ φρέαρ τοῦ ὅρκου ; 3 ὁ Θεὸς τῶν πατέρων σου ; 4 ἀναβιβάσω σε εἰς τέλος ; 5 τὰς ἁμάξας, ἃς ἀπέστειλεν Ἰωσὴφ ἆραι αὐτόν ; 7 θυγατέρες, καὶ θυγατέρες τῶν θυγατέρων αὐτοῦ ; 12 Ἑσρὼν, καὶ Ἰεμουήλ ; 13 Θωλὰ, καὶ Φουὰ, καὶ Ἀσοὺμ, καὶ Σαμβράν ; 15 ἐν Μεσοποταμίᾳ τῆς Συρίας … τριάκοντα τρεῖς ; 17 Ἰεμνα, Ἰεσσουὰ, καὶ Ἰεοὺλ, καὶ βαριὰ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "5절은 바로의 명령에 따라 요셉이 수레를 준 것(45:21)이므로 두 읽기가 모두 이야기에 맞는다. 본문은 MT를 따르고 각주 후보로 둔다. 이름은 MT의 형태를 따른다. 15절의 서른셋을 어떻게 헤아리는지는 본문이 밝히지 않으므로 맞추지 않는다. 이 단위에는 complex_markup이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "46:5-7·1·4 en이 ESV/NIV와 비슷(기억에 따른 지적)",
+        "46:8 ko/en 불일치",
+        "46:17 이유가 레아를 빠뜨림",
+        "46:3 ko כִּי 누락",
+        "46:5 설명 부정확",
+        "46:8·15 증손자 누락"
+      ],
+      "fixed": [
+        "en 새로 씀",
+        "\"자손/descendants\"로 맞춤",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "46:5-7 en",
+        "46:15 ko \"그의\" 모호",
+        "46:7 ko \"손녀들\"",
+        "46:8 ko/en",
+        "46:2 ko 어색",
+        "46:7 \"함께\" 설명 오류",
+        "46:4 again 보충"
+      ],
+      "fixed": [
+        "A와 같이",
+        "\"야곱의\"",
+        "\"아들들의 딸들\"",
+        "A와 같이",
+        "고침",
+        "고침",
+        "밝힘"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.46.1",
+      "hebrew_sha256": "5cde00e13e5b22ea2f1a8f0de260f1acf6985aa11fabf68437c303008c0ae141",
+      "translations": {
+        "ko": "이스라엘이 자기에게 있는 모든 것을 가지고 길을 떠나 브엘세바에 이르러, 자기 아버지 이삭의 하나님께 희생 제물을 드렸다.",
+        "en": "Israel broke camp with everything he had, came to Beersheba, and slaughtered sacrifices to the God of his father Isaac."
+      },
+      "reason_ko": "זְבָחִים은 잡아서 드리는 제물이다. נָסַע는 장막을 걷고 떠남이다.",
+      "strongest_objection_ko": "한국어 \"드렸다\"는 \"잡다\"를 풀어 쓴 말이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.2",
+      "hebrew_sha256": "7f6a291212541758f268bbb12125d932948cf7d55348630bf8ac53ea4be50321",
+      "translations": {
+        "ko": "하나님께서 밤의 환상 가운데 이스라엘에게 말씀하시며 \"야곱아, 야곱아!\" 하고 부르셨다. 그가 대답하였다. \"제가 여기 있습니다.\"",
+        "en": "God spoke to Israel in visions of the night: \"Jacob, Jacob!\" he said. \"Here I am,\" he answered."
+      },
+      "reason_ko": "מַרְאֹת는 복수 \"환상들\"이다. 이름을 두 번 부르신다. הִנֵּנִי는 37:13에서 요셉이 한 대답과 같다.",
+      "strongest_objection_ko": "한국어는 환상의 복수를 드러내지 않는다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.3",
+      "hebrew_sha256": "7cc0d9b6f9c1d45bd41e994dea608421361bf24b0764d719301cd1ace39c4bfd",
+      "translations": {
+        "ko": "그분께서 말씀하셨다. \"나는 하나님, 네 아버지의 하나님이다. 이집트로 내려가기를 두려워하지 마라. 내가 거기서 너를 큰 민족이 되게 할 것이기 때문이다.",
+        "en": "He said, \"I am God, the God of your father. Have no fear of going down to Egypt, for there I will make you into a great nation."
+      },
+      "reason_ko": "הָאֵל은 관사가 붙은 \"그 하나님\"이다. 말씀은 4절로 이어진다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "הָאֵל의 처리를 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.4",
+      "hebrew_sha256": "57026e5edacd2fbb20c7def1d22f62349658f4ad2d5dd7bd2d3d47c6f556ba3a",
+      "translations": {
+        "ko": "내가 너와 함께 이집트로 내려가겠고, 내가 반드시 너를 다시 올라오게 하겠다. 그리고 요셉이 제 손으로 네 눈을 감겨 줄 것이다.\"",
+        "en": "I will go down to Egypt with you, I myself, and I myself will surely bring you up again; and Joseph will lay his hand on your eyes.\""
+      },
+      "reason_ko": "אָנֹכִי가 두 번 나와 하나님 자신을 강조한다. אַעַלְךָ גַם־עָלֹה는 강조 꼴이다. 눈에 손을 얹음은 죽은 이의 눈을 감김으로 읽었다.",
+      "strongest_objection_ko": "한국어는 눈을 감김으로 풀었고 영어는 글자대로 두었다. \"다시\"와 again은 보충이다. \"너\"가 야곱 자신인지 그 자손까지인지는 갈린다.",
+      "current_opinion_ko": "풀이는 각주에 밝힌다.",
+      "reconsider_if_ko": "눈에 손을 얹음을 달리 볼 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "글자대로는 \"네 눈 위에 손을 얹을 것이다\"로, 임종 때 눈을 감겨 주는 것을 가리키는 듯하다.",
+          "en": "Apparently meaning that Joseph will close his eyes at death."
+        }
+      ]
+    },
+    {
+      "id": "Gen.46.5",
+      "hebrew_sha256": "b07d44ebbd89331836362dc4d35d2ec81ea55bf48a05f0a5862408d9b5b344f4",
+      "translations": {
+        "ko": "야곱이 브엘세바에서 일어나 떠났다. 이스라엘의 아들들은 바로가 그를 태워 오라고 보낸 수레들에 아버지 야곱과 자기들의 어린것들과 아내들을 태웠다.",
+        "en": "Then Jacob set off from Beersheba. Israel's sons put their father Jacob, their little ones and their wives in the wagons Pharaoh had sent to carry him."
+      },
+      "reason_ko": "נָשָׂא가 두 번 나온다. 야곱과 이스라엘이라는 두 이름이 한 절에 함께 쓰였다.",
+      "strongest_objection_ko": "\"떠났다\"는 보충이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"바로\" 대신 \"요셉\"으로 읽는다(45:27 참조).",
+          "en": "The Septuagint reads \"Joseph\" instead of \"Pharaoh\" (compare 45:27)."
+        }
+      ]
+    },
+    {
+      "id": "Gen.46.6",
+      "hebrew_sha256": "f158c6d07740882554cd289d42736f5663ad7bb982372cc7ae35129487c79467",
+      "translations": {
+        "ko": "그들은 자기들의 가축과 가나안 땅에서 모은 재산을 가지고 이집트로 들어갔다. 야곱과 그의 모든 자손이 함께 갔다.",
+        "en": "Taking along their livestock and the property they had acquired in the land of Canaan, they entered Egypt, Jacob together with all his descendants."
+      },
+      "reason_ko": "רְכוּשׁ와 רָכַשׁ는 같은 뿌리의 말이다. זֶרַע는 자손이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.7",
+      "hebrew_sha256": "d8475ec65914dd0efaf0d6dc8c006bc74d0456d10b72cb3cfad5410051446b98",
+      "translations": {
+        "ko": "그의 아들들과 아들들의 아들들, 딸들과 아들들의 딸들, 곧 그의 모든 자손을 그가 이집트로 데리고 갔다.",
+        "en": "With him were his sons and his sons' sons; his daughters and his sons' daughters, all his descendants, he took with him to Egypt."
+      },
+      "reason_ko": "בְּנוֹת בָּנָיו는 \"그의 아들들의 딸들\"이다.",
+      "strongest_objection_ko": "한국어는 두 번 나오는 \"함께\"를 따로 옮기지 않고 \"데리고 갔다\"에 담았다.",
+      "current_opinion_ko": "자연스러운 말로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.8",
+      "hebrew_sha256": "976258ba8e0a1817f0dcc80d9bafbba4894166b46f9e9cd00756ce5b3145d646",
+      "translations": {
+        "ko": "이집트로 들어간 이스라엘 자손, 곧 야곱과 그의 자손들의 이름은 이러하다. 야곱의 맏아들은 르우벤이다.",
+        "en": "These are the names of the children of Israel who entered Egypt, Jacob and his descendants. Jacob's firstborn: Reuben."
+      },
+      "reason_ko": "בְּנֵי와 בָּנָיו는 여기서 손자와 증손자까지 아우르므로 \"자손/descendants\"로 옮겼다.",
+      "strongest_objection_ko": "글자대로는 \"아들들\"이다.",
+      "current_opinion_ko": "목록의 내용에 맞춘다.",
+      "reconsider_if_ko": "\"아들들\"로 맞추기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.9",
+      "hebrew_sha256": "45a61a64feb491d997617fa320d9db1289ea950f3cf0a8ddfa7effe1dcc91f1f",
+      "translations": {
+        "ko": "르우벤의 아들들은 하녹과 발루와 헤스론과 갈미이다.",
+        "en": "The sons of Reuben: Hanoch, Pallu, Hezron and Carmi."
+      },
+      "reason_ko": "이름 넷을 차례대로 적었다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "이름 표기를 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.10",
+      "hebrew_sha256": "d135c785f0cf5c2379f67b889be7dc8a455cbc869b143a0f4a28e97ffbcab113",
+      "translations": {
+        "ko": "시므온의 아들들은 여무엘과 야민과 오핫과 야긴과 스할과 가나안 여자의 아들 사울이다.",
+        "en": "The sons of Simeon: Jemuel, Jamin, Ohad, Jachin, Zohar, and Shaul, the son of the Canaanite woman."
+      },
+      "reason_ko": "הַכְּנַעֲנִית는 여성형으로 가나안 여자이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "이름 표기를 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.11",
+      "hebrew_sha256": "afb6f84e57e4545633d5f81096c087d99d1268caeeb7b3d3c6b221680e3ba661",
+      "translations": {
+        "ko": "레위의 아들들은 게르손과 고핫과 므라리이다.",
+        "en": "The sons of Levi: Gershon, Kohath and Merari."
+      },
+      "reason_ko": "이름 셋을 차례대로 적었다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "이름 표기를 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.12",
+      "hebrew_sha256": "b745363a0b5217250d6c32eb0afeae52b3fb8f82655bcbd0a7ea143431876dc9",
+      "translations": {
+        "ko": "유다의 아들들은 엘과 오난과 셀라와 베레스와 세라이다. 그러나 엘과 오난은 가나안 땅에서 죽었다. 베레스의 아들들은 헤스론과 하물이었다.",
+        "en": "The sons of Judah: Er, Onan, Shelah, Perez and Zerah; but Er and Onan died in the land of Canaan. And the sons of Perez were Hezron and Hamul."
+      },
+      "reason_ko": "38장의 이름들과 같은 표기를 썼다. 마지막 절은 וַיִּהְיוּ(\"~이었다\")로 다른 꼴이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "38장과 맞춘다.",
+      "reconsider_if_ko": "38장의 표기가 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.13",
+      "hebrew_sha256": "94adb95eca6b745d191e4398aabc5ee7e75e33557da38ff0021f077f1f3f4da7",
+      "translations": {
+        "ko": "잇사갈의 아들들은 돌라와 부와와 욥과 시므론이다.",
+        "en": "The sons of Issachar: Tola, Puvah, Iob and Shimron."
+      },
+      "reason_ko": "יוֹב를 \"욥/Iob\"으로 적었다.",
+      "strongest_objection_ko": "יוֹב는 욥기의 욥(אִיּוֹב)과 다른 이름이다. 한국어 표기는 같아진다.",
+      "current_opinion_ko": "MT의 형태를 따른다.",
+      "reconsider_if_ko": "평행 목록을 확인하여 이름을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.14",
+      "hebrew_sha256": "e4d58f77b18b2b099984cbee3f73888b2fb8b8c23365a4beaee10a74ac9160c3",
+      "translations": {
+        "ko": "스불론의 아들들은 세렛과 엘론과 얄르엘이다.",
+        "en": "The sons of Zebulun: Sered, Elon and Jahleel."
+      },
+      "reason_ko": "이름 셋을 차례대로 적었다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "이름 표기를 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.15",
+      "hebrew_sha256": "ce7fd9c862e7e5cdfb05569d205c3d225348898957a501f96e8bfde4f9bac187",
+      "translations": {
+        "ko": "이들은 레아가 밧단아람에서 야곱에게 낳아 준 아들들이며, 야곱의 딸 디나도 있다. 야곱의 아들들과 딸들은 모두 서른세 사람이다.",
+        "en": "These are the sons of Leah, whom she bore to Jacob in Paddan-aram, along with his daughter Dinah. All the persons, his sons and his daughters: thirty-three."
+      },
+      "reason_ko": "נֶפֶשׁ는 여기서 사람을 세는 말이다. \"아들들\"에 손자와 증손자까지 들어 있다. \"그의\"는 남성 접미사로 야곱을 가리키므로 한국어에서 이름을 밝혔다.",
+      "strongest_objection_ko": "서른셋의 셈에 누가 들어가는지는 본문이 밝히지 않는다.",
+      "current_opinion_ko": "셈을 맞추지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.16",
+      "hebrew_sha256": "e5d3d17e507f6a57cbc2ada7381c820784641254be93160f577c32b19c2bc679",
+      "translations": {
+        "ko": "갓의 아들들은 시본과 학기와 수니와 에스본과 에리와 아로디와 아렐리이다.",
+        "en": "The sons of Gad: Ziphion, Haggi, Shuni, Ezbon, Eri, Arodi and Areli."
+      },
+      "reason_ko": "이름 일곱을 차례대로 적었다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "이름 표기를 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.46.17",
+      "hebrew_sha256": "c0b7782042d31a843f263b691029bf6534aac94907e93ee1e365f29bddad614c",
+      "translations": {
+        "ko": "아셀의 아들들은 임나와 이스와와 이스위와 브리아이고, 그들의 누이는 세라이다. 브리아의 아들들은 헤벨과 말기엘이다.",
+        "en": "The sons of Asher: Imnah, Ishvah, Ishvi and Beriah, with Serah their sister. The sons of Beriah: Heber and Malchiel."
+      },
+      "reason_ko": "שֶׂרַח는 이 단위에서 디나와 함께 야곱의 자손으로 이름이 나오는 여자이다.",
+      "strongest_objection_ko": "한국어 \"세라\"는 12절의 유다의 아들 세라(זֶרַח)와 표기가 같아지나 다른 이름이다. \"누이\"가 손위인지 손아래인지는 알 수 없다.",
+      "current_opinion_ko": "관용 표기를 따른다.",
+      "reconsider_if_ko": "이름 표기를 나누기로 할 때.",
+      "footnote_candidates": []
+    }
+  ]
+}
