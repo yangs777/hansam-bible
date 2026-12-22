@@ -1,0 +1,333 @@
+{
+  "unit_id": "gen.44.1-17",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:16:54Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.44.1-17.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.44.4-5",
+        "question_ko": "열어 본 칠십인역에는 \"어찌하여 나의 은잔을 훔쳤느냐?\"가 더 있다. MT에는 이 물음이 없어, 4-5절의 전할 말 안에서는 \"이것\"이 가리키는 잔이 앞에 나오지 않는다(2절에는 나온다). 각주 후보."
+      },
+      {
+        "verses": "Gen.44.9",
+        "question_ko": "MT \"그것이 발견되는 이\" 대 열어 본 칠십인역 \"네가 그 잔을 누구에게서 발견하든\"(2인칭 능동, τὸ κόνδυ를 밝힘)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:14:31.213351+00:00",
+        "excerpt": "Gen.44.4 לָ֛מָּה שִׁלַּמְתֶּ֥ם רָעָ֖ה תַּ֥חַת טוֹבָֽה׃ ; Gen.44.5 וְה֕וּא נַחֵ֥שׁ יְנַחֵ֖שׁ בּ֑וֹ ; Gen.44.16 הָאֱלֹהִ֗ים מָצָא֙ אֶת־עֲוֺ֣ן עֲבָדֶ֔יךָ",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 44 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN44.htm",
+        "accessed_utc": "2026-12-22T20:13:38Z",
+        "excerpt": "1 πλήσατε τοὺς μαρσίππους ; 4-5 τί ὅτι ἀνταπεδώκατε πονηρὰ ἀντὶ καλῶν; 5 Ἱνατί ἐκλέψατέ μου τὸ κόνδυ τὸ ἀργυροῦν; οὐ τοῦτό ἐστιν, ἐν ᾧ πίνει ὁ κύριός μου ; 8 Εἰ τὸ μὲν ἀργύριον ; 9 Παρʼ ᾧ ἂν εὕρῃς τὸ κόνδυ τῶν παιδων σου ; 16 ὁ Θεὸς δὲ εὗρε τὴν ἀδικίαν τῶν παίδων σου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "5절의 \"이것\"은 MT만으로는 갑작스럽다. 칠십인역의 물음이 본디 있었을 수도, 뜻을 밝히려고 더해졌을 수도 있으나 이 자료로는 정할 수 없다. 본문은 MT를 따르고 각주 후보로 둔다. 이 단위에는 complex_markup이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "44:9 칠십인역 오역",
+        "44:5 \"잔이 앞에 나오지 않는다\" 부정확",
+        "44:15 ko \"안다\" 첨가",
+        "44:16 מָצָא 이음이 ko에 안 보임",
+        "44:10 גַּם־עַתָּה",
+        "44:16·7·17 en이 ESV와 비슷(기억에 따른 지적)",
+        "44:17 ko 주어 보충 미표시",
+        "44:3 ko 소유 누락"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "\"참으로 점을 친다\"",
+        "\"발견되다\"로 통일",
+        "\"이제도/Now too\"",
+        "en 새로 씀",
+        "밝힘",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "44:9 칠십인역 오역",
+        "44:15 ko",
+        "44:5 부정확",
+        "44:17 ko \"~만\" 첨가",
+        "44:10",
+        "44:16 ko",
+        "44:5 주어 \"너희\"",
+        "44:3 ko"
+      ],
+      "fixed": [
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "\"그가 내 종이 되고\"",
+        "A와 같이",
+        "A와 같이",
+        "고침",
+        "A와 같이"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.44.1",
+      "hebrew_sha256": "72fd37d8093f6fbc66b037945b055f0c9d060d986f9e945f7e26120a05e2d7ba",
+      "translations": {
+        "ko": "요셉이 자기 집을 맡은 사람에게 명령하였다. \"그 사람들의 짐 자루에 그들이 나를 수 있는 만큼 양식을 채우고, 각 사람의 돈을 그의 짐 자루 아귀에 넣어라.",
+        "en": "Then he commanded the man over his house, \"Fill the men's bags with food, as much as they are able to carry, and put each man's silver in the mouth of his bag."
+      },
+      "reason_ko": "אַמְתַּחַת는 42-43장과 같이 \"짐 자루\"로 옮겼다. 말은 2절로 이어진다.",
+      "strongest_objection_ko": "주어 \"요셉\"은 한국어에서만 보충했다.",
+      "current_opinion_ko": "문맥으로 분명하다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.2",
+      "hebrew_sha256": "2d8da24c9424343f9bf5b781411dd4709d9c4c7896d47c18e4262cd08cee93a7",
+      "translations": {
+        "ko": "그리고 내 잔, 그 은잔을 막내의 짐 자루 아귀에, 그의 곡식 값과 함께 넣어라.\" 그 사람은 요셉이 말한 그대로 하였다.",
+        "en": "And my goblet, the silver goblet, put in the mouth of the youngest one's bag, along with the silver for his grain.\" And he did just as Joseph had told him."
+      },
+      "reason_ko": "גָּבִיעַ는 큰 잔으로 40장의 כּוֹס와 다른 낱말이다. \"잔\"이 두 번 나온다.",
+      "strongest_objection_ko": "한국어는 두 낱말을 모두 \"잔\"으로 옮겨 차이가 드러나지 않는다.",
+      "current_opinion_ko": "영어 goblet으로 차이를 살린다.",
+      "reconsider_if_ko": "גָּבִיעַ와 כּוֹס를 한국어에서도 나누기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.3",
+      "hebrew_sha256": "f8b064f8bce350a76e3a3c06db629b2950a1d491e59082684e5b4db03af82f0d",
+      "translations": {
+        "ko": "아침이 밝자 그 사람들은 자기 나귀들과 함께 떠나보내졌다.",
+        "en": "At first light the men were sent off, they and their donkeys."
+      },
+      "reason_ko": "הַבֹּקֶר אוֹר는 \"아침이 밝았다\"이다. שֻׁלְּחוּ는 수동이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.4",
+      "hebrew_sha256": "4659dce273898c46be3140fa9499ba046445d117d4c683cea7985093ef38a4d7",
+      "translations": {
+        "ko": "그들이 성읍에서 나가 아직 멀리 가지 않았을 때에, 요셉이 자기 집을 맡은 사람에게 말하였다. \"일어나 그 사람들을 뒤쫓아라. 그들을 따라잡거든 그들에게 말하여라. '너희는 어찌하여 선을 악으로 갚았느냐?",
+        "en": "They had gone out of the city and were not yet far away when Joseph said to the man over his house, \"Up, chase after the men! When you catch up with them, say to them, 'Why have you paid back evil for good?"
+      },
+      "reason_ko": "רָעָה תַּחַת טוֹבָה는 \"선 대신 악\"이다. 전할 말은 5절로 이어진다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역에는 이 뒤에 \"어찌하여 나의 은잔을 훔쳤느냐?\"가 더 있다.",
+          "en": "After this the Septuagint also has \"Why did you steal my silver cup?\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.44.5",
+      "hebrew_sha256": "8fa5cab21180f4de5618894b7d0fe97f0811596d52ad15136810b2ba429e5089",
+      "translations": {
+        "ko": "이것은 내 주인이 마시는 데 쓰고, 또 이것으로 점을 치기까지 하는 것이 아니냐? 너희가 이런 일을 하여 악을 저질렀다.'\"",
+        "en": "Is this not the one my lord drinks from, and by which he even practices divination? You have done evil in what you did.'\""
+      },
+      "reason_ko": "נַחֵשׁ יְנַחֵשׁ는 강조 꼴로 점을 치는 것이다. \"이것\"은 2절의 은잔이다.",
+      "strongest_objection_ko": "4-5절의 전할 말 안에서는 \"잔\"이 앞에 나오지 않는다(2절에는 나온다). 요셉이 실제로 점을 쳤는지는 본문이 말하지 않는다.",
+      "current_opinion_ko": "\"이것\"을 그대로 두고 풀지 않는다.",
+      "reconsider_if_ko": "칠십인역의 물음을 뒷받침하는 히브리어 증거가 있을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.6",
+      "hebrew_sha256": "6c2388bfee4e98843f438a7220f26f3f3681730b64410d5be484743738c231c6",
+      "translations": {
+        "ko": "그가 그들을 따라잡아 이 말을 그들에게 하였다.",
+        "en": "He caught up with them and spoke these words to them."
+      },
+      "reason_ko": "4절에서 명령받은 그대로 이루어진다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.7",
+      "hebrew_sha256": "23efd6aad0cc2f774b8fe6a4da3aa4b7412174f27691d73bf64faf30636ce152",
+      "translations": {
+        "ko": "그들이 그에게 말하였다. \"내 주께서는 어찌하여 이런 말씀을 하십니까? 당신의 종들이 이런 일을 하다니, 결코 있을 수 없는 일입니다.",
+        "en": "\"Why would my lord say things like this?\" they said to him. \"Far be it from your servants to do a thing like this!"
+      },
+      "reason_ko": "חָלִילָה לְ는 \"~에게는 결코 있을 수 없다\"는 강한 부정이다. 17절에서 요셉도 같은 말을 쓴다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "17절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.8",
+      "hebrew_sha256": "9f2797f4d1389f36f97e821b273287b7d1925b8dbda9faf551978fd0f7ed0028",
+      "translations": {
+        "ko": "보십시오, 저희 짐 자루 아귀에서 찾은 돈도 저희가 가나안 땅에서 당신께 도로 가져왔습니다. 그런데 어찌 저희가 당신 주인의 집에서 은이나 금을 훔치겠습니까?",
+        "en": "Look, the silver we found in the mouths of our bags we brought back to you from the land of Canaan. How then would we steal silver or gold from your lord's house?"
+      },
+      "reason_ko": "כֶּסֶף가 앞에서는 \"돈\", 뒤에서는 금과 짝을 이루어 \"은\"이다.",
+      "strongest_objection_ko": "한국어에서는 같은 낱말이 둘로 나뉜다. 영어는 silver로 하나이다.",
+      "current_opinion_ko": "문맥에 맞는 말을 고른다.",
+      "reconsider_if_ko": "כֶּסֶף를 \"은\"으로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.9",
+      "hebrew_sha256": "46394c84c1115b57f7d2b76f596d45913c8edc533b6174384842a50bdbe7f4f8",
+      "translations": {
+        "ko": "당신의 종들 가운데 누구에게서든 그것이 발견되면, 그는 죽을 것이고 저희도 내 주의 종이 되겠습니다.\"",
+        "en": "Whichever of your servants it is found with shall die, and the rest of us too will become my lord's slaves.\""
+      },
+      "reason_ko": "אֲשֶׁר יִמָּצֵא אִתּוֹ는 \"그와 함께 발견되는 이\"이다. עֶבֶד는 \"종\"으로 낮춤말과 실제 신분을 모두 가리킨다.",
+      "strongest_objection_ko": "영어 the rest of는 뜻을 밝힌 보충이다. 영어는 servants와 slaves로 나누었다.",
+      "current_opinion_ko": "영어에서 두 뜻을 나눈다.",
+      "reconsider_if_ko": "עֶבֶד를 한 말로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.10",
+      "hebrew_sha256": "9eb5a4f4067d75ef298a34428d86d721b14f5a804fca412a12fdac244d1721ef",
+      "translations": {
+        "ko": "그가 말하였다. \"이제도 너희 말대로 그렇게 하자. 그것이 발견되는 사람은 내 종이 되고, 너희는 죄가 없을 것이다.\"",
+        "en": "\"Now too,\" he said, \"let it be as you say: the one it is found with will be my slave, but you will be clear of blame.\""
+      },
+      "reason_ko": "נְקִיִּם은 책임이 없는, 풀려난 이들이다. גַּם־עַתָּה의 גַּם은 \"~도/too\"로 옮겼다.",
+      "strongest_objection_ko": "그들의 말대로라고 하면서 실제로는 벌을 줄인다. 본문은 그 까닭을 말하지 않는다.",
+      "current_opinion_ko": "그대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.11",
+      "hebrew_sha256": "61e04c10e98f144b58e762e303c0b867e8b8ca6cf1db38500eb30c15b8741b67",
+      "translations": {
+        "ko": "그들은 서둘러 저마다 자기 짐 자루를 땅에 내려놓고, 저마다 자기 짐 자루를 열었다.",
+        "en": "Quickly each man lowered his bag to the ground, and each man opened his bag."
+      },
+      "reason_ko": "אִישׁ가 두 번 나와 한 사람 한 사람의 동작을 보인다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.12",
+      "hebrew_sha256": "83d29f8f0a2de03f60ce3b227de6189ac0baa2558a06a90ef897608d00a5eed0",
+      "translations": {
+        "ko": "그가 맏이에게서 시작하여 막내에게서 마치기까지 뒤졌는데, 그 잔이 베냐민의 짐 자루에서 발견되었다.",
+        "en": "He searched, starting with the eldest and finishing with the youngest; and the goblet was found in Benjamin's bag."
+      },
+      "reason_ko": "הֵחֵל과 כִּלָּה가 짝을 이룬다. 43:33의 나이 차례와 이어진다.",
+      "strongest_objection_ko": "הַגָּדוֹל은 \"큰 이\"로 나이가 많음을 뜻한다.",
+      "current_opinion_ko": "\"맏이\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.13",
+      "hebrew_sha256": "3f1905f97944acf767e4b741407d0d3b48e31d6a1e9799b02f288e42e4a5fdd6",
+      "translations": {
+        "ko": "그러자 그들은 자기들의 옷을 찢고, 저마다 나귀에 짐을 실어 성읍으로 돌아갔다.",
+        "en": "At this they tore their clothes; then each man loaded his donkey, and they went back to the city."
+      },
+      "reason_ko": "옷을 찢는 것은 37:29, 34에 나온 슬픔의 몸짓이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "37장과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.14",
+      "hebrew_sha256": "b7ebd4945bed72fa6da723c566c995107f4c734456f381bd00bd208306c8d372",
+      "translations": {
+        "ko": "유다와 그의 형제들이 요셉의 집에 들어가니, 요셉이 아직 거기에 있었다. 그들은 그 앞에서 땅에 엎드렸다.",
+        "en": "When Judah and his brothers entered Joseph's house, he was still there, and they fell to the ground before him."
+      },
+      "reason_ko": "동사가 단수(וַיָּבֹא)로 유다를 앞세운다. וַיִּפְּלוּ는 \"쓰러지다, 엎드리다\"로 절하는 낱말과 다르다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "\"엎드리다\"로 구별한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.15",
+      "hebrew_sha256": "38123cc5b032844cd24850da95c8a96267aaccf4ff3cc5aa6434e3b15616442d",
+      "translations": {
+        "ko": "요셉이 그들에게 말하였다. \"너희가 한 이 일이 무엇이냐? 나 같은 사람은 참으로 점을 친다는 것을 너희는 몰랐느냐?\"",
+        "en": "\"What is this deed you have done?\" Joseph said to them. \"Did you not know that a man like me does indeed practice divination?\""
+      },
+      "reason_ko": "נַחֵשׁ יְנַחֵשׁ는 5절과 같은 강조 꼴이다.",
+      "strongest_objection_ko": "이 말은 요셉이 맡은 역할의 말일 수 있으나 본문은 밝히지 않는다.",
+      "current_opinion_ko": "판단을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.16",
+      "hebrew_sha256": "8b5f1ebc2bbeea2ab88246c06e4994c38255e65d6f351fb20ecf0f942c098927",
+      "translations": {
+        "ko": "유다가 말하였다. \"저희가 내 주께 무슨 말씀을 드리겠습니까? 무슨 말을 하겠으며, 어떻게 저희가 옳음을 밝히겠습니까? 하나님께서 당신의 종들의 죄를 찾아내셨습니다. 보십시오, 저희는 내 주의 종입니다. 저희도, 그 손에서 잔이 발견된 자도 그렇습니다.\"",
+        "en": "\"What can we say to my lord?\" Judah answered. \"What can we speak, and how can we show ourselves in the right? God has found your servants' guilt. Here we are, my lord's slaves, both we and the one in whose hand the goblet was found.\""
+      },
+      "reason_ko": "세 물음이 이어진다. מָצָא(\"찾다\")는 잔이 \"발견되다\"와 같은 동사이다. עָוֺן은 죄와 그 책임이다.",
+      "strongest_objection_ko": "유다가 말하는 죄가 잔의 일인지 요셉에게 한 일인지는 본문이 밝히지 않는다.",
+      "current_opinion_ko": "풀이를 넣지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.17",
+      "hebrew_sha256": "27a09a0bf1fcd7108aacd0e29b4b597a9753f77bc4e8ff7529decc749acca2b5",
+      "translations": {
+        "ko": "그러나 요셉이 말하였다. \"내가 그런 일을 하다니, 결코 있을 수 없는 일이다. 그 손에서 잔이 발견된 사람, 그가 내 종이 되고, 너희는 평안히 너희 아버지에게로 올라가거라.\"",
+        "en": "But he said, \"Far be it from me to do this! The man in whose hand the goblet was found, he shall be my slave; and you, go up to your father in peace.\""
+      },
+      "reason_ko": "הוּא가 앞에 나와 \"바로 그가\"를 강조한다. לְשָׁלוֹם은 \"평안히\"이다.",
+      "strongest_objection_ko": "주어 \"요셉\"은 한국어에서만 보충했다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
