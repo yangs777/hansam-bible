@@ -1,0 +1,401 @@
+{
+  "unit_id": "gen.49.1-17",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:28:52Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.49.1-17.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.49.4",
+        "question_ko": "MT 끝의 \"그가 내 침상에 올랐다\"(עָלָה, 3인칭)로 말하는 상대가 바뀐다. 열어 본 칠십인역은 \"네가 오른 침상을 더럽혔다\"(2인칭)이다."
+      },
+      {
+        "verses": "Gen.49.5",
+        "question_ko": "מְכֵרֹתֵיהֶם은 뜻이 불확실하다. 열어 본 칠십인역은 문장을 다르게 읽는다. 페이지의 표기 ἐξαιρέσεως대로는 \"그들의 제거(끊어냄)의 불의를 이루었다\"에 가깝고, ἐξ αἱρέσεως로 띄어 읽으면 \"그들의 뜻대로\"가 된다. 각주 후보."
+      },
+      {
+        "verses": "Gen.49.6",
+        "question_ko": "MT \"내 영광\"(כְּבֹדִי) 대 열어 본 칠십인역 \"내 간\"(τὰ ἥπατά μου). 같은 자음 כבדי를 달리 읽은 것이다."
+      },
+      {
+        "verses": "Gen.49.10",
+        "question_ko": "שילה/שִׁילוֹ의 뜻이 불확실하다. 열어 본 칠십인역은 \"그를 위하여 마련된 것이 오기까지\"로 읽는다. 또 MT \"순종\"(יִקְּהַת) 대 칠십인역 \"기대\"(προσδοκία). 각주 후보."
+      },
+      {
+        "verses": "Gen.49.14-15",
+        "question_ko": "열어 본 칠십인역은 잇사갈을 \"좋은 것을 바랐다\", \"농부가 되었다\"로 읽어 MT의 \"뼈대가 큰 나귀\", \"강제 노역\"과 크게 다르다. 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:26:07.608363+00:00",
+        "excerpt": "Gen.49.4 אָ֥ז חִלַּ֖לְתָּ יְצוּעִ֥י עָלָֽה׃ ; Gen.49.5 כְּלֵ֥י חָמָ֖ס מְכֵרֹתֵיהֶֽם׃ ; Gen.49.10 ketiv שילה / qere שִׁיל֔וֹ ; Gen.49.11 ketiv עירה, סותה / qere עִיר֔וֹ, סוּתֽוֹ",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 49 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN49.htm",
+        "accessed_utc": "2026-12-22T20:26:13Z",
+        "excerpt": "3 ἀρχὴ τέκνων μου, σκληρὸς φέρεσθαι ; 4 Ἐξύβρισας ὡς ὕδωρ, μὴ ἐκζέσῃς … ἐμίανας τὴν στρωμνὴν, οὗ ἀνέβης ; 5 συνετέλεσαν ἀδικίαν ἐξαιρέσεως αὐτῶν ; 6 μὴ ἐρίσαι τὰ ἥπατά μου ; 9 ἐκ βλαστοῦ, υἱέ μου, ἀνέβης ; 10 Οὐκ ἐκλείψει ἄρχων ἐξ Ἰούδα … ἕως ἐὰν ἔλθῃ τὰ ἀποκείμενα αὐτῷ· καὶ αὐτὸς προσδοκία ἐθνῶν ; 12 Χαροποιοὶ οἱ ὀφθαλμοὶ αὐτοῦ ὑπὲρ οἶνον ; 14 τὸ καλὸν ἐπεθύμησεν, ἀναπαυόμενος ἀνὰ μέσον τῶν κλήρων ; 15 ἐγενήθη ἀνὴρ γεωργός",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단위는 시이며 뜻이 불확실한 낱말이 많다. 본문은 MT(케레)를 따르고, 뜻이 크게 갈리는 4·5·10·15절은 각주 후보로 둔다. 10절의 실로는 이름으로 두며, 누구 또는 무엇을 가리키는지 본문이 밝히지 않으므로 풀이를 넣지 않는다. 8절의 complex_markup은 낱말 형태에 관한 OSHB 주이다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "49:2·7·8·10·15·16·17 en이 ESV/NASB/NIV와 비슷(기억에 따른 지적)",
+        "49:5 칠십인역 뜻 설명 오류",
+        "49:10 \"그에게\"와 שֵׁבֶט의 모호함 미표시",
+        "49:10 케티브 \"소리는 같고\" 근거 없음",
+        "49:14 ko/en 차이",
+        "49:9 ko \"잡고\" 첨가",
+        "49:9 \"세 이름\" 부정확",
+        "49:8 ko \"누르고\" 첨가",
+        "49:4 ko \"그러나\" 첨가",
+        "49:12 en도 비슷(짧은 직역)"
+      ],
+      "fixed": [
+        "en 새로 씀",
+        "고침",
+        "밝힘",
+        "고침",
+        "맞춤",
+        "고침",
+        "고침",
+        "고침",
+        "삭제",
+        "고치지 않음: 짧은 직역이라 겹침을 피하기 어려움"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "49:5·7·16·2·10 en",
+        "49:9 ko",
+        "49:7 ko \"화\" 모호",
+        "49:10 다른 읽기의 설명(모음/끊어 읽기)",
+        "49:10 케티브 설명",
+        "49:6 ko 인칭",
+        "49:5 칠십인역",
+        "49:4 ko",
+        "49:8 ko אַתָּה 누락",
+        "49:14 ko",
+        "49:9 이유",
+        "49:17 ko 어색"
+      ],
+      "fixed": [
+        "A와 같이",
+        "A와 같이",
+        "\"분노\"",
+        "고침",
+        "A와 같이",
+        "바람으로 고침",
+        "A와 같이",
+        "A와 같이",
+        "\"너는\"",
+        "A와 같이",
+        "A와 같이",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.49.1",
+      "hebrew_sha256": "fce5afa22585bb48574aad78154051e234fe85c1989b6d0842503c81c8269012",
+      "translations": {
+        "ko": "야곱이 아들들을 불러 말하였다. \"모여라. 내가 너희에게 뒷날에 닥칠 일을 알려 주겠다.",
+        "en": "Jacob called his sons and said, \"Gather together, and I will tell you what will befall you in days to come."
+      },
+      "reason_ko": "אַחֲרִית הַיָּמִים은 \"날들의 뒤\", 곧 뒷날이다. 말은 27절까지 이어진다.",
+      "strongest_objection_ko": "\"마지막 날\"로 옮길 수도 있다.",
+      "current_opinion_ko": "먼 앞날을 가리키는 말로 두고 종말의 뜻을 덧붙이지 않는다.",
+      "reconsider_if_ko": "אַחֲרִית הַיָּמִים의 용어를 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.2",
+      "hebrew_sha256": "8a566ba87498dd6e1a09dd506f0282cb501585e01282dc16083ed8050c07b847",
+      "translations": {
+        "ko": "야곱의 아들들아, 모여 와서 들어라. 너희 아버지 이스라엘의 말을 들어라.",
+        "en": "Come together and hear, sons of Jacob; hear Israel, your father."
+      },
+      "reason_ko": "שִׁמְעוּ가 두 번 나온다. 야곱과 이스라엘이 두 줄에서 짝을 이룬다. 여기서부터 시이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "짝을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.3",
+      "hebrew_sha256": "bb42c98321f15ab0ec6bc6ce64247a5ce811453ee96910745fdb09f6b4f2dac1",
+      "translations": {
+        "ko": "르우벤아, 너는 내 맏아들, 나의 힘이요 내 기력의 첫 열매다. 위엄이 뛰어나고 힘이 뛰어나다.",
+        "en": "Reuben, you are my firstborn, my strength and the first yield of my vigor, surpassing in dignity and surpassing in power."
+      },
+      "reason_ko": "רֵאשִׁית אוֹנִי는 \"내 기력의 처음\"이다. יֶתֶר가 두 번 나온다.",
+      "strongest_objection_ko": "יֶתֶר는 \"남음, 뛰어남\"이며 4절의 תּוֹתַר와 같은 뿌리이다.",
+      "current_opinion_ko": "\"뛰어나다\"로 4절과 이어지게 한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.4",
+      "hebrew_sha256": "832df9fa7b2aff94c35e9c92fd77ef0eb2eaa879b0bd4231f458b77280ec3b4b",
+      "translations": {
+        "ko": "물처럼 걷잡을 수 없으니 너는 뛰어나지 못할 것이다. 네가 네 아버지의 침상에 올랐기 때문이다. 그때에 네가 더럽혔다. 그가 내 잠자리에 올랐다!",
+        "en": "Unruly as water, you shall surpass no more, because you went up to your father's bed; then you defiled it. He went up to my couch!"
+      },
+      "reason_ko": "35:22의 일을 가리킨다. 마지막 말에서 \"너\"가 \"그\"로 바뀌어 다른 이들에게 말하는 듯하다.",
+      "strongest_objection_ko": "פַּחַז는 드문 낱말이다. 마지막 구절은 \"네가 내 잠자리를 더럽혔다, 그가 올랐다\"로 끊을 수도 있다.",
+      "current_opinion_ko": "MT의 3인칭을 그대로 둔다.",
+      "reconsider_if_ko": "끊어 읽기나 인칭에 관한 다른 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"그때에 네가 올랐던 침상을 더럽혔다\"로 읽는다.",
+          "en": "The Septuagint reads \"then you defiled the couch where you went up.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.5",
+      "hebrew_sha256": "ae458f404a85d662802083de72ae1bde0f322038eaa0cbc34de95eec1821dab1",
+      "translations": {
+        "ko": "시므온과 레위는 형제다. 그들의 칼은 폭력의 무기다.",
+        "en": "Simeon and Levi are brothers; their swords are tools of violence."
+      },
+      "reason_ko": "34장의 일을 떠올리게 한다. מְכֵרֹתֵיהֶם을 문맥에 따라 \"칼\"로 옮겼다.",
+      "strongest_objection_ko": "מְכֵרֹתֵיהֶם은 여기에만 나오는 낱말로 뜻이 확실하지 않다.",
+      "current_opinion_ko": "폭력의 무기라는 짝말에 맞추어 둔다.",
+      "reconsider_if_ko": "낱말 뜻에 관한 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"칼\"로 옮긴 히브리어의 뜻은 확실하지 않다.",
+          "en": "The meaning of the Hebrew word rendered \"swords\" is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.6",
+      "hebrew_sha256": "1bd5f3dc9261a329c760966d21053d1ae6b83519a64457e5a5f2e77734be5251",
+      "translations": {
+        "ko": "내 영혼이 그들의 모의에 들지 않고, 내 영광이 그들의 모임에 함께하지 않기를 바란다. 그들이 화가 나서 사람을 죽이고, 제멋대로 소의 힘줄을 끊었기 때문이다.",
+        "en": "Into their council let my soul not come; with their company let my honor not be joined. For in their anger they killed men, and at their pleasure they hamstrung oxen."
+      },
+      "reason_ko": "נַפְשִׁי와 כְּבֹדִי가 짝을 이루어 말하는 이 자신을 가리킨다. אִישׁ와 שׁוֹר는 단수이나 무리를 뜻할 수 있다.",
+      "strongest_objection_ko": "두 동사는 3인칭 여성의 바라는 꼴로 보았다. 소의 힘줄을 끊은 일은 34장에 나오지 않는다.",
+      "current_opinion_ko": "두 언어 모두 바람으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.7",
+      "hebrew_sha256": "81910b8e839cef6a8f03969edf7cec39b5637dde85edf690f3a347275cec5fd0",
+      "translations": {
+        "ko": "그들의 분노는 저주를 받아라, 사납기 때문이다. 그들의 격분도 저주를 받아라, 모질기 때문이다. 내가 그들을 야곱 가운데 나누고, 이스라엘 가운데 흩어 놓겠다.",
+        "en": "A curse on their anger, for it is fierce, and on their fury, for it is harsh! I will apportion them in Jacob and disperse them in Israel."
+      },
+      "reason_ko": "저주는 사람이 아니라 그들의 분노에 내린다. 야곱과 이스라엘은 여기서 백성의 이름이다.",
+      "strongest_objection_ko": "한국어는 \"저주를 받아라\"를 둘째 줄에서 되풀이하였다.",
+      "current_opinion_ko": "시의 짝을 드러낸다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.8",
+      "hebrew_sha256": "aead677cb4934a423e9d9acc63d2e2f87f0a8e392c611d501a5a2bda0cd4581b",
+      "translations": {
+        "ko": "유다야, 너는 네 형제들이 찬양할 사람이다. 네 손이 네 원수들의 목덜미에 있고, 네 아버지의 아들들이 너에게 절할 것이다.",
+        "en": "Judah, you are the one your brothers will praise. Your hand is on your enemies' neck; the sons of your father will bow to you."
+      },
+      "reason_ko": "יְהוּדָה와 יוֹדוּךָ(\"너를 찬양하다\")가 말놀이를 이룬다. \"절하다\"는 37장에서 요셉에게 쓰인 말이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"유다\"는 \"찬양하다\"라는 말과 소리가 비슷하다.",
+          "en": "Judah sounds like the Hebrew for \"praise.\""
+        }
+      ],
+      "hard_points_ko": [
+        "complex_markup Gen.49.8: OSHB 주 n=\"1\"(\"형태의 타당성에 의문이 있을 수 있는 곳에서 BHS가 레닌그라드 사본을 충실히 따랐고, 우리도 같은 형태를 유지한다\"는 뜻)이 יִשְׁתַּחֲוּוּ 바로 뒤에 놓여 있다. 케티브/케레가 아니며 번역은 달라지지 않는다."
+      ]
+    },
+    {
+      "id": "Gen.49.9",
+      "hebrew_sha256": "50be66bb2f958b5080d57e3c43d334059a1ace7e953f99c71e3628b4db4bc404",
+      "translations": {
+        "ko": "유다는 새끼 사자다. 내 아들아, 너는 먹이를 떠나 올라왔다. 그가 웅크리고 엎드린 것이 수사자 같고 암사자 같으니, 누가 그를 일으키겠느냐?",
+        "en": "Judah is a lion's cub; from the prey, my son, you have come up. He crouches, he lies down like a lion, and like a lioness: who will rouse him?"
+      },
+      "reason_ko": "새끼(גּוּר), 사자(אַרְיֵה), 암사자(לָבִיא)를 가리키는 말이 쓰였다. \"너\"와 \"그\"가 섞여 있다.",
+      "strongest_objection_ko": "לָבִיא가 암사자인지 큰 사자인지는 갈린다.",
+      "current_opinion_ko": "짝말로 보아 \"암사자\"로 둔다.",
+      "reconsider_if_ko": "낱말 뜻을 달리 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.10",
+      "hebrew_sha256": "77d900d96fb968ae3dd16f390ff3c79876a6417accb55c36e658b418d9c9946b",
+      "translations": {
+        "ko": "지팡이가 유다에게서 떠나지 않고, 통치자의 막대가 그의 두 발 사이에서 떠나지 않을 것이니, 실로가 오기까지 그러할 것이다. 그에게 민족들이 순종할 것이다.",
+        "en": "The staff will not leave Judah, nor the ruler's rod from between his feet, until Shiloh comes; and the peoples' obedience will be his."
+      },
+      "reason_ko": "שֵׁבֶט는 지팡이, 곧 다스림의 표이다. מְחֹקֵק은 다스리는 이 또는 그 막대이다. 케레 שִׁילוֹ를 이름으로 두었다.",
+      "strongest_objection_ko": "실로는 지명으로 \"그가 실로에 오기까지\"나, 모음을 달리 읽어 \"그의 것인 이가 오기까지\", 글자를 달리 끊어 \"그에게 조공이 오기까지\"로도 읽는다. \"그에게/his\"가 실로인지 유다인지도 갈린다. שֵׁבֶט는 \"지파\"를 뜻하기도 한다(16절).",
+      "current_opinion_ko": "이름대로 두고 누구를 가리키는지 정하지 않는다.",
+      "reconsider_if_ko": "실로의 뜻에 관한 채택본의 결정이나 히브리어 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어의 뜻은 확실하지 않다. \"그가 실로에 오기까지\"나 \"그것이 속한 이가 오기까지\"로도 읽는다. 칠십인역은 \"그를 위하여 마련된 것이 오기까지\"로 읽는다.",
+          "en": "The Hebrew is uncertain; it is also read \"until he comes to Shiloh\" or \"until he comes to whom it belongs.\" The Septuagint has \"until the things laid up for him come.\""
+        }
+      ],
+      "hard_points_ko": [
+        "케티브/케레 Gen.49.10: 케티브 שילה, 케레 שִׁילוֹ. 형태 정보는 둘 다 고유 명사(HNp)이다. 끝 글자가 ה와 ו로 다르며, 케티브에는 모음이 없다. 뜻은 확실하지 않다."
+      ]
+    },
+    {
+      "id": "Gen.49.11",
+      "hebrew_sha256": "e2e26aac6df2f6d9ed6e4fd7c923394b1daf41a4461641bf92403dd88f34daeb",
+      "translations": {
+        "ko": "그가 자기 나귀를 포도나무에 매고, 자기 암나귀의 새끼를 좋은 포도나무에 맨다. 그가 자기 옷을 포도주에 빨고, 자기 겉옷을 포도의 피에 빤다.",
+        "en": "He tethers his donkey to the vine, his she-donkey's colt to the choice vine; he washes his garment in wine, his robe in the blood of grapes."
+      },
+      "reason_ko": "포도가 넘치도록 많음을 그린다. 케레의 접미사 \"그의\"를 따랐다.",
+      "strongest_objection_ko": "עַיִר는 어린 나귀 또는 수나귀이다. כִּבֵּס는 완료형이다.",
+      "current_opinion_ko": "늘 있는 일처럼 현재로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "케티브/케레 Gen.49.11: 케티브 עירה와 סותה, 케레 עִירוֹ와 סוּתוֹ. 형태 정보는 모두 3인칭 남성 단수 접미사(\"그의\")로, 옛 철자 -h와 보통 철자 -w의 차이이며 뜻은 같다."
+      ]
+    },
+    {
+      "id": "Gen.49.12",
+      "hebrew_sha256": "367d9727bba3a31ab73a7a73e6032642bc27d6e07389603ee98c131c67e19be6",
+      "translations": {
+        "ko": "그의 눈은 포도주보다 짙고, 그의 이는 우유보다 희다.",
+        "en": "His eyes are darker than wine, his teeth whiter than milk."
+      },
+      "reason_ko": "מִן을 두 줄 모두 비교로 읽었다.",
+      "strongest_objection_ko": "מִן은 까닭으로 읽어 \"포도주로 붉고 우유로 희다\"로 옮길 수도 있다. חַכְלִילִי의 빛깔은 확실하지 않다.",
+      "current_opinion_ko": "비교로 둔다.",
+      "reconsider_if_ko": "까닭으로 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그의 눈은 포도주로 붉고, 그의 이는 우유로 희다.\"",
+          "en": "Or \"His eyes are red from wine, his teeth white from milk.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.13",
+      "hebrew_sha256": "6f040cd6569c955d50449171be4deae3b9ed8897310177eee1b47a620b15bac6",
+      "translations": {
+        "ko": "스불론은 바닷가에 자리 잡고 살 것이다. 그는 배들이 닿는 바닷가가 되고, 그의 뒤쪽 끝은 시돈에 이를 것이다.",
+        "en": "Zebulun shall settle by the shore of the seas; he shall be a shore for ships, and his far border shall reach Sidon."
+      },
+      "reason_ko": "חוֹף가 두 번 나온다. יַרְכָה는 뒤쪽, 끝이다.",
+      "strongest_objection_ko": "עַל־צִידֹן은 \"시돈 곁에, 시돈까지\"로 읽을 수 있다.",
+      "current_opinion_ko": "\"이르다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.49.14",
+      "hebrew_sha256": "845df3007b37064889c40fa222d29ac3f23c8769527474d9eebf898bf5eb355e",
+      "translations": {
+        "ko": "잇사갈은 뼈대가 큰 나귀로, 두 짐 자루 사이에 엎드려 있다.",
+        "en": "Issachar is a big-boned donkey, lying down between the saddlebags."
+      },
+      "reason_ko": "חֲמֹר גָּרֶם은 \"뼈의 나귀\"이다. רָבַץ는 9절의 사자에게도 쓰인 동사이다.",
+      "strongest_objection_ko": "מִשְׁפְּתַיִם은 \"짐 자루 한 쌍\", \"양 우리\", \"두 화덕\" 등으로 풀이가 갈린다.",
+      "current_opinion_ko": "짐으로 읽어 15절과 잇는다.",
+      "reconsider_if_ko": "낱말 뜻에 관한 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"양 우리 사이에\". 히브리어 낱말의 뜻은 확실하지 않다.",
+          "en": "Or \"between the sheepfolds\"; the meaning of the Hebrew word is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.15",
+      "hebrew_sha256": "b3efdd1d84702f9f76a249023c14a3f208d2ce59fda778cb5b4c511e0c35e8c4",
+      "translations": {
+        "ko": "그는 쉴 곳이 좋은 것과 그 땅이 아름다운 것을 보고, 어깨를 내려 짐을 지고 강제 노역을 하는 종이 되었다.",
+        "en": "He saw that a resting place was good and that the land was pleasant; so he lowered his shoulder to carry loads and became a slave at forced labor."
+      },
+      "reason_ko": "שִׁכְמוֹ는 48:22의 שְׁכֶם(\"어깨, 몫\")과 같은 낱말이다. מַס־עֹבֵד는 부역에 매인 일꾼이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "글자에 가깝게 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"농부가 되었다\"로 읽는다.",
+          "en": "The Septuagint reads \"and he became a farmer.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.16",
+      "hebrew_sha256": "1747d5c60ff4c802a320df7febc45706fb575664d893586d046b5a35092f2001",
+      "translations": {
+        "ko": "단은 이스라엘 지파들 가운데 하나로서 자기 백성을 재판할 것이다.",
+        "en": "Dan will bring judgment for his people, like any one of Israel's tribes."
+      },
+      "reason_ko": "דָּן과 יָדִין(\"재판하다\")이 말놀이를 이룬다.",
+      "strongest_objection_ko": "דִּין은 \"편들어 바로잡다\"로도 읽을 수 있다. \"자기 백성\"이 단 지파인지 온 이스라엘인지는 갈린다.",
+      "current_opinion_ko": "낱말 뜻대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"단\"은 \"재판하다\"라는 말과 소리가 비슷하다.",
+          "en": "Dan sounds like the Hebrew for \"judge.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.49.17",
+      "hebrew_sha256": "2346f14ad3666754709230fd3b3c3ca512a8ec7fcf7b54ba2e0f636edd6c9d75",
+      "translations": {
+        "ko": "단은 길가의 뱀, 오솔길의 독사가 되어라. 말의 뒤꿈치를 무니, 말 탄 사람이 뒤로 떨어진다.",
+        "en": "May Dan be a snake beside the road, a viper beside the track, biting the horse's heels, and its rider tumbles backward."
+      },
+      "reason_ko": "נָחָשׁ와 שְׁפִיפֹן이 짝을 이룬다. יְהִי는 바람의 꼴이다.",
+      "strongest_objection_ko": "יְהִי는 \"~이 될 것이다\"로도 읽을 수 있다. שְׁפִיפֹן의 종류는 확실하지 않다.",
+      "current_opinion_ko": "바람으로 옮긴다.",
+      "reconsider_if_ko": "앞날로 정할 때.",
+      "footnote_candidates": []
+    }
+  ]
+}
