@@ -1,0 +1,362 @@
+{
+  "unit_id": "gen.44.18-34",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:18:06Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.44.18-34.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.44.18",
+        "question_ko": "MT \"당신은 바로와 같으십니다\"(כָמוֹךָ כְּפַרְעֹה) 대 열어 본 칠십인역 \"당신은 바로 다음이십니다\"(μετὰ Φαραώ). 각주 후보."
+      },
+      {
+        "verses": "Gen.44.21",
+        "question_ko": "MT \"내 눈을 그에게 두겠다\" 대 열어 본 칠십인역 \"내가 그를 돌보겠다\"(ἐπιμελοῦμαι). 각주 후보."
+      },
+      {
+        "verses": "Gen.44.32",
+        "question_ko": "MT \"제 아버지에게 그 아이를 두고 담보가 되었다\"(עָרַב) 대 열어 본 칠십인역 \"아버지에게서 그 아이를 넘겨받았다\"(ἐκδέδεκται)."
+      },
+      {
+        "verses": "Gen.44.24, 44.27, 44.30",
+        "question_ko": "MT \"제 아버지\"(אָבִי) 대 열어 본 칠십인역 \"저희 아버지\"(24·27·30절)."
+      },
+      {
+        "verses": "Gen.44.28",
+        "question_ko": "MT \"내가 말하였다. '참으로 찢겼구나'\"(וָאֹמַר) 대 열어 본 칠십인역 \"너희가 그가 짐승에게 먹혔다고 말하였다\"(εἴπατε). 각주 후보."
+      },
+      {
+        "verses": "Gen.44.31",
+        "question_ko": "MT \"그 아이가 없는 것을\" 대 열어 본 칠십인역 \"그 아이가 저희와 함께 있지 않은 것을\"(μεθʼ ἡμῶν). 30절에는 MT에도 \"저희와 함께\"가 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:15:43.928932+00:00",
+        "excerpt": "Gen.44.18 כִּ֥י כָמ֖וֹךָ כְּפַרְעֹֽה׃ ; Gen.44.28 אַ֖ךְ טָרֹ֣ף טֹרָ֑ף ; Gen.44.31 כִּי־אֵ֥ין הַנַּ֖עַר וָמֵ֑ת",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 44 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN44.htm",
+        "accessed_utc": "2026-12-22T20:15:37Z",
+        "excerpt": "18 ὅτι σὺ εἶ μετὰ Φαραώ ; 20 αὐτὸς δὲ μόνος ὑπελείφθη τῇ μητρὶ αὐτοῦ ; 21 καὶ ἐπιμελοῦμαι αὐτοῦ ; 24 πρὸς τὸν παῖδά σου πατέρα ἡμῶν ; 27 ὁ παῖς σου πατὴρ ἡμῶν ; 30 πρὸς τὸν παῖδά σου, πατέρα δὲ ἡμῶν ; 28 καὶ εἴπατε ὅτι θηριόβρωτος γέγονεν ; 31 ἐν τῷ ἰδεῖν αὐτὸν μὴ ὂν τὸ παιδίον μεθʼ ἡμῶν ; 32 παρὰ τοῦ πατρὸς ἐκδέδεκται τὸ παιδίον",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "28절에서 말한 이가 야곱인지 형제들인지는 뜻이 달라진다. 창세기 37:33에서 \"찢겼다\"는 야곱의 말이므로 MT가 그 장면과 맞는다. 18·21·32절도 뜻이 다르지만 MT가 문맥에 무리 없이 통하므로 본문은 모두 MT를 따른다. 이 단위에는 complex_markup이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "44:32·21 칠십인역 차이를 이문 목록에 넣지 않음",
+        "판단 \"크게 달라지지 않는다\" 과함",
+        "44:32 ko \"제 아버지께\"",
+        "44:32 ko כִּי 누락 미표시",
+        "44:27·30 발췌 없음",
+        "44:27 ko \"알다시피\"",
+        "44:18 ko \"들어 주십시오\" 첨가"
+      ],
+      "fixed": [
+        "추가",
+        "고침",
+        "고침",
+        "밝힘",
+        "추가",
+        "고침",
+        "삭제"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "44:32 ko כִּי",
+        "44:34 풀어 옮김",
+        "44:31 ko 어색, en 시제",
+        "44:18 판단 과함, 각주",
+        "44:22 주어 보충 각주",
+        "44:32 en 약함",
+        "44:33 en NIV와 비슷(기억)",
+        "44:24·27·30 발췌"
+      ],
+      "fixed": [
+        "A와 같이",
+        "\"보게 될까 두렵습니다/I fear\"",
+        "고침",
+        "각주 추가",
+        "각주 추가",
+        "\"guilty of sin against\"",
+        "새로 씀",
+        "A와 같이"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.44.18",
+      "hebrew_sha256": "7cb0fa3d3fa0fe4037d92ff47cfc3070c1991c041114ccae9e264fc66f4db97c",
+      "translations": {
+        "ko": "그때에 유다가 그에게 다가가 말하였다. \"내 주여, 부디 당신의 종이 내 주의 귀에 한 말씀 드리게 해 주시고, 당신의 종에게 노하지 마십시오. 당신은 바로와 같으신 분입니다.",
+        "en": "Then Judah came close to him and said, \"Please, my lord, let your servant speak a word in my lord's ears, and let your anger not burn against your servant; for you are as Pharaoh himself."
+      },
+      "reason_ko": "בִּי אֲדֹנִי는 43:20과 같은 청하는 말이다. כָמוֹךָ כְּפַרְעֹה는 \"당신이 바로와 같다\"이다. 유다의 말은 34절까지 이어진다.",
+      "strongest_objection_ko": "한국어는 כִּי(\"때문이다\")를 이어짐에 맡겼다. 영어 himself는 보충이다.",
+      "current_opinion_ko": "뜻은 분명하다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"당신은 바로 다음이십니다\"로 읽는다.",
+          "en": "The Septuagint reads \"for you are next after Pharaoh.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.44.19",
+      "hebrew_sha256": "b8f27566c2df5ecf15faa87aa5084ea3505a8086a99f11368c659418cfdda946",
+      "translations": {
+        "ko": "내 주께서 종들에게 '너희에게 아버지나 형제가 있느냐?' 하고 물으셨습니다.",
+        "en": "My lord asked his servants, 'Have you a father, or a brother?'"
+      },
+      "reason_ko": "43:7에서 형제들이 전한 물음과 이어진다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.20",
+      "hebrew_sha256": "c0e649c0ddd762d70944cba9f049d4dc8f876f908633750bb0f238c95ee161ae",
+      "translations": {
+        "ko": "그래서 저희가 내 주께 말씀드렸습니다. '저희에게는 늙은 아버지가 있고, 노년에 얻은 어린 아이가 있습니다. 그의 형은 죽고, 그의 어머니에게서는 그 아이만 홀로 남았으며, 아버지가 그를 사랑합니다.'",
+        "en": "And we told my lord, 'We have an old father, and there is a young child of his old age. The boy's brother is dead, he alone is left to his mother, and his father loves him.'"
+      },
+      "reason_ko": "יֶלֶד זְקֻנִים은 37:3의 בֶּן־זְקֻנִים과 짝을 이룬다. 42:13에서는 없다고만 했는데 여기서는 \"죽었다\"고 한다.",
+      "strongest_objection_ko": "לְאִמּוֹ는 \"그의 어머니에게\", 곧 그 어머니의 아들로서이다.",
+      "current_opinion_ko": "뜻을 살려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.21",
+      "hebrew_sha256": "863216f0849b7073cd36a4079b03564ed1081a8de4b4d9ce1ad0e2fb21e46caa",
+      "translations": {
+        "ko": "그러자 당신께서 종들에게 말씀하셨습니다. '그를 나에게 데리고 내려오너라. 내가 그를 내 눈으로 보겠다.'",
+        "en": "Then you said to your servants, 'Bring him down to me, so that I may set my eyes on him.'"
+      },
+      "reason_ko": "שִׂים עַיִן עַל은 \"~에게 눈을 두다\"이다.",
+      "strongest_objection_ko": "이 표현은 \"돌보아 주겠다\"는 뜻일 수도 있다(열어 본 칠십인역 ἐπιμελοῦμαι).",
+      "current_opinion_ko": "글자 뜻에 가깝게 둔다.",
+      "reconsider_if_ko": "돌봄의 뜻으로 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"내가 그를 돌보겠다.\" 칠십인역도 그렇게 읽는다.",
+          "en": "Or \"so that I may look after him,\" as the Septuagint takes it."
+        }
+      ]
+    },
+    {
+      "id": "Gen.44.22",
+      "hebrew_sha256": "161f74a1cc258e67b7ce26e36de3399b12c175670a574e4c287eace0120c6614",
+      "translations": {
+        "ko": "저희가 내 주께 말씀드렸습니다. '그 아이는 아버지를 떠날 수 없습니다. 떠나면 아버지가 죽을 것입니다.'",
+        "en": "We said to my lord, 'The boy cannot leave his father; were he to leave his father, his father would die.'"
+      },
+      "reason_ko": "וְעָזַב אֶת־אָבִיו וָמֵת는 \"그가 아버지를 떠나면 죽을 것이다\"이다.",
+      "strongest_objection_ko": "죽는 이가 아버지인지 아이인지 히브리어는 이름을 밝히지 않는다.",
+      "current_opinion_ko": "31절에 비추어 아버지로 읽는다.",
+      "reconsider_if_ko": "아이로 읽을 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어는 \"그가 죽을 것입니다\"로, 누가 죽는지 밝히지 않는다.",
+          "en": "Hebrew \"he would die,\" without saying which of the two."
+        }
+      ]
+    },
+    {
+      "id": "Gen.44.23",
+      "hebrew_sha256": "e9337af6d0dd777c49126a56c6446a066a1239ed1f9b8e082f11462dbbf91c68",
+      "translations": {
+        "ko": "그러나 당신께서는 종들에게 '너희 막냇동생이 너희와 함께 내려오지 않으면, 너희는 다시는 내 얼굴을 보지 못할 것이다' 하고 말씀하셨습니다.",
+        "en": "But you told your servants, 'If your youngest brother does not come down with you, you will not see my face again.'"
+      },
+      "reason_ko": "לֹא תֹסִפוּן לִרְאוֹת는 \"다시 보지 못하다\"이다. 43:3, 5의 말을 유다가 바꾸어 전한다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.24",
+      "hebrew_sha256": "0f9b4fe94ade58d56367a1700287de3ae7c801fc94fba9cac858c5ed11a62202",
+      "translations": {
+        "ko": "저희가 당신의 종 제 아버지에게 올라가서 내 주의 말씀을 그에게 전하였습니다.",
+        "en": "So when we went up to your servant my father, we reported my lord's words to him."
+      },
+      "reason_ko": "아버지까지 \"당신의 종\"이라 부르는 낮춤말이 27, 30, 31절에 되풀이된다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.25",
+      "hebrew_sha256": "2374b8edcdbacf008711adecda19df5a2229b8a62129045a3e2f2cbb96c9b30e",
+      "translations": {
+        "ko": "그 뒤에 저희 아버지가 '다시 가서 우리를 위하여 양식을 조금 사 오너라' 하고 말하기에,",
+        "en": "Later our father said, 'Go back and buy us a little food.'"
+      },
+      "reason_ko": "43:2의 말이 그대로 되풀이된다.",
+      "strongest_objection_ko": "\"그 뒤에/Later\"는 이음을 풀어 쓴 말이다.",
+      "current_opinion_ko": "43:2와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "43:2가 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.26",
+      "hebrew_sha256": "f83c7b19e8bbee247456f3873d4c7b316fe56efc996454975d1f02bdba5a1f09",
+      "translations": {
+        "ko": "저희가 말하였습니다. '저희는 내려갈 수 없습니다. 막냇동생이 저희와 함께 있으면 내려가겠습니다. 막냇동생이 저희와 함께 있지 않으면 저희는 그 사람의 얼굴을 볼 수 없기 때문입니다.'",
+        "en": "We answered, 'We cannot go down. If our youngest brother is with us, then we will go down; for we cannot see the man's face when our youngest brother is not with us.'"
+      },
+      "reason_ko": "לֹא נוּכַל이 두 번 나온다. 43:4-5의 유다의 말을 \"저희\"의 말로 전한다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.27",
+      "hebrew_sha256": "18ff213c6046b13a8806cd192cbf3023b5e12e81a8521a37459861cc2cdb52e8",
+      "translations": {
+        "ko": "그러자 당신의 종 제 아버지가 저희에게 말하였습니다. '내 아내가 나에게 두 아들을 낳아 준 것을 너희가 안다.",
+        "en": "Then your servant my father said to us, 'You yourselves know that my wife bore me two sons."
+      },
+      "reason_ko": "שְׁנַיִם은 \"둘\"이다. \"내 아내\"는 라헬만을 가리킨다.",
+      "strongest_objection_ko": "\"아들\"은 히브리어에 없는 보충이다.",
+      "current_opinion_ko": "뜻이 분명하다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.28",
+      "hebrew_sha256": "02ad0113a5a09118d2d8b3db69e70e05f7d3728d0aac5ce5b32f1ef5fdd96f8a",
+      "translations": {
+        "ko": "하나는 나를 떠나갔고, 나는 \"그가 갈기갈기 찢긴 것이 틀림없다\" 하고 말하였다. 그리고 지금까지 나는 그를 보지 못하였다.",
+        "en": "One went out from me, and I said, \"Surely he has been torn to pieces!\" And I have not seen him to this day."
+      },
+      "reason_ko": "טָרֹף טֹרָף는 37:33의 바로 그 말이다. עַד־הֵנָּה는 \"여기까지, 지금까지\"이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "37:33과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "37:33의 결정이 바뀔 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역은 \"너희가 그가 짐승에게 먹혔다고 말하였다\"로 읽는다.",
+          "en": "The Septuagint reads \"and you said that he had been eaten by wild animals.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.44.29",
+      "hebrew_sha256": "d68e1dcc6533bac37d6d2b7747dc31f661f93fca2074ac9a0b7310277ad99089",
+      "translations": {
+        "ko": "너희가 이 아이마저 내 앞에서 데려가 그에게 재난이 닥치면, 너희는 백발이 된 나를 불행 속에 스올로 내려가게 할 것이다.'",
+        "en": "If you take this one too from my presence and disaster befalls him, you will send my gray hair down to Sheol in misery.'"
+      },
+      "reason_ko": "42:38의 말이나, \"슬픔\"(יָגוֹן) 대신 \"불행, 재앙\"(רָעָה)이 쓰였다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "낱말의 차이를 드러낸다.",
+      "reconsider_if_ko": "42:38의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.30",
+      "hebrew_sha256": "f8edc0a97c7266745bd0ea1a0a4bd04a2474c567d00075a06d8e2e9bee41b85f",
+      "translations": {
+        "ko": "그러니 이제 제가 당신의 종 제 아버지에게 돌아갔을 때에 그 아이가 저희와 함께 있지 않으면, 아버지의 목숨은 그 아이의 목숨과 하나로 묶여 있으므로,",
+        "en": "And now, if I come to your servant my father and the boy is not with us, since his life is bound up with the boy's life,"
+      },
+      "reason_ko": "נַפְשׁוֹ קְשׁוּרָה בְנַפְשׁוֹ는 두 목숨이 서로 묶여 있음이다. 문장은 31절로 이어진다.",
+      "strongest_objection_ko": "נֶפֶשׁ를 \"마음\"으로 옮길 수도 있다.",
+      "current_opinion_ko": "31절에서 죽음을 말하므로 \"목숨\"으로 둔다.",
+      "reconsider_if_ko": "נֶפֶשׁ를 \"마음\"으로 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.31",
+      "hebrew_sha256": "479ef7b48f5cceb9daf2bb70b629a1d318c69e981afa4b38123d121300f056ed",
+      "translations": {
+        "ko": "그 아이가 없는 것을 보고 아버지는 죽을 것입니다. 그러면 당신의 종들이 백발이 된 당신의 종 저희 아버지를 슬픔 속에 스올로 내려가게 할 것입니다.",
+        "en": "then when he sees that the boy is not there, he will die, and your servants will send the gray hair of your servant our father down to Sheol in sorrow."
+      },
+      "reason_ko": "여기서는 42:38의 יָגוֹן(\"슬픔\")이 다시 쓰였다. \"당신의 종\"이 형제들과 아버지에게 모두 쓰인다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "29절과 달리 \"슬픔\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.32",
+      "hebrew_sha256": "2e9f8c24363563fb42de41623a7fe41dde6999c4b9b475393ecf6b5ed3fc49ca",
+      "translations": {
+        "ko": "당신의 종은 제 아버지에게 그 아이를 책임지겠다고 하며 말하였습니다. '제가 그를 아버지께 데려오지 않으면, 저는 평생토록 제 아버지께 죄를 지은 자가 될 것입니다.'",
+        "en": "For your servant stood surety for the boy to my father, saying, 'If I do not bring him to you, I shall stand guilty of sin against my father all my days.'"
+      },
+      "reason_ko": "עָרַב은 43:9와 같은 동사이다. \"당신의 종\"은 유다 자신이다.",
+      "strongest_objection_ko": "인용 안에서 히브리어는 43:9의 \"당신께\"와 달리 \"내 아버지에게\"라고 한다. 첫머리의 כִּי는 한국어에서 이어짐에 맡겼다.",
+      "current_opinion_ko": "\"제 아버지께\"로 차이를 살린다.",
+      "reconsider_if_ko": "43:9의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.33",
+      "hebrew_sha256": "406f01cf0d9733af3f2a54910723f786c3deadae7c4199e4b44af4731847c5ec",
+      "translations": {
+        "ko": "그러니 이제 부디 당신의 종이 그 아이를 대신하여 내 주의 종으로 남게 하시고, 그 아이는 형들과 함께 올라가게 해 주십시오.",
+        "en": "So now, please let your servant stay in the boy's place, a slave to my lord, and let the boy go up with his brothers."
+      },
+      "reason_ko": "תַּחַת는 \"대신\"이다. עֶבֶד가 한 절에 두 번, 낮춤말과 실제 신분으로 쓰인다. 10·17절에서 잔이 나온 이만 종이 되리라 한 말에 응한다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "영어에서 servant와 slave로 나눈다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.44.34",
+      "hebrew_sha256": "7336f05b3d728fe79cf140414892ccf598aeb042e707710f76d5ec0b47f0f5ee",
+      "translations": {
+        "ko": "그 아이가 저와 함께 있지 않은데 제가 어떻게 제 아버지에게 올라가겠습니까? 제 아버지에게 닥칠 불행을 제가 보게 될까 두렵습니다.\"",
+        "en": "For how can I go up to my father when the boy is not with me? I fear to see the misery that would overtake my father.\""
+      },
+      "reason_ko": "פֶּן אֶרְאֶה는 \"내가 보게 될까 두렵다\"이다. רָע는 29절의 רָעָה와 이어진다.",
+      "strongest_objection_ko": "\"두렵다/fear\"는 פֶּן의 뜻을 드러낸 말이다. 한국어는 첫머리의 כִּי를 이어짐에 맡겼다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
