@@ -1,0 +1,385 @@
+{
+  "unit_id": "gen.37.1-18",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T19:59:43Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.37.1-18.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.37.2",
+        "question_ko": "MT \"요셉이 그들에 대한 나쁜 말을 가져왔다\"(단수) 대 열어 본 칠십인역 \"그들이 요셉을 두고 나쁜 비방을 가져왔다\"(κατήνεγκαν, 복수). 험담의 방향이 반대다. 각주 후보."
+      },
+      {
+        "verses": "Gen.37.3",
+        "question_ko": "כְּתֹנֶת פַּסִּים의 뜻이 불확실하다. 열어 본 칠십인역은 \"여러 색의 옷\"(χιτῶνα ποικίλον). 각주 후보."
+      },
+      {
+        "verses": "Gen.37.4",
+        "question_ko": "MT \"그의 모든 형제보다\" 대 열어 본 칠십인역 \"그의 모든 아들보다\"(τῶν υἱῶν αὐτοῦ). 뜻은 크게 다르지 않다."
+      },
+      {
+        "verses": "Gen.37.5",
+        "question_ko": "MT 끝의 \"그들이 그를 더욱 미워하였다\"가 열어 본 칠십인역에는 없다. 8절에는 두 본문 모두 있다."
+      },
+      {
+        "verses": "Gen.37.9-10",
+        "question_ko": "열어 본 칠십인역은 9절에서 \"그의 아버지와 형제들에게\" 이야기했다고 하고, 10절 첫머리의 다시 이야기한 절이 없다. MT는 9절에서 형제들, 10절에서 아버지와 형제들이다."
+      },
+      {
+        "verses": "Gen.37.17",
+        "question_ko": "MT \"말하는 것을 들었다\"(목적어 없음) 대 열어 본 칠십인역 \"그들이 말하는 것을 들었다\"(αὐτῶν)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T19:56:40.374745+00:00",
+        "excerpt": "Gen.37.2 וַיָּבֵ֥א יוֹסֵ֛ף אֶת־דִּבָּתָ֥ם רָעָ֖ה ; Gen.37.3 כְּתֹ֥נֶת פַּסִּֽים ; Gen.37.12 אֶׄתׄ־צֹ֥אן",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 37 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN37.htm",
+        "accessed_utc": "2026-12-22T19:56:57Z",
+        "excerpt": "1 αὗται δὲ αἱ γενέσεις Ἰακώβ ; 2 κατήνεγκαν δὲ Ἰωσὴφ ψόγον πονηρὸν ; 3 χιτῶνα ποικίλον ; 4 ἐκ πάντων τῶν υἱῶν αὐτοῦ ; 5 ἀπήγγειλεν αὐτὸ τοῖς ἀδελφοῖς αὐτοῦ. 6 Καὶ εἶπεν ; 9 διηγήσατο αὐτὸ τῷ πατρὶ αὐτοῦ, καὶ τοῖς ἀδελφοῖς αὐτοῦ ; 10 Καὶ ἐπετίμησεν αὐτῷ ὁ πατὴρ αὐτοῦ ; 14 Εἶπε δὲ αὐτῷ Ἰσραὴλ ; 17 ἤκουσα γὰρ αὐτῶν λεγόντων",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "5·9·10절의 칠십인역 차이는 중복을 정리한 결과일 수도 있고 다른 대본일 수도 있으나, 이 자료만으로는 정할 수 없다. 2절은 복수 동사를 뒷받침하는 히브리어 증거를 열어 보지 못했고 MT가 뒤이은 형제들의 미움과도 어울리므로, MT를 본문으로 두고 칠십인역을 각주 후보로 둔다. 12절의 특수 점은 낱말을 바꾸지 않으므로 표시만 기록한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "37:5·11·17 en이 NIV와 거의 같다고 기억에 따라 지적",
+        "37:17 כִּי 누락",
+        "37:2 en 표제 NIV 비슷",
+        "37:2 판단 근거가 순환 논리(단수 동사)",
+        "37:3 긴 소매 근거 표시 부족",
+        "37:5·10·14 칠십인역 발췌 없음",
+        "37:12 ko 세겜이 목적지로 보임",
+        "37:13 ko \"예\" 첨가",
+        "37:3 en \"other\" 첨가"
+      ],
+      "fixed": [
+        "5·11·17 en 새로 씀",
+        "ko/en에 \"때문이다/for\" 넣음",
+        "\"family history\"",
+        "근거 고침",
+        "추정임을 이유와 각주에 밝힘",
+        "발췌 추가",
+        "어순 고침",
+        "삭제",
+        "삭제"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "37:17 כִּי 누락",
+        "37:15 ko 주어 모호",
+        "37:9 ko וַיֹּאמֶר 누락",
+        "37:6·7·9 ko 말투 불일치",
+        "37:3 \"other\", לוֹ, 긴 소매 근거",
+        "37:2 \"아직/still\" 첨가",
+        "37:2 순환 논리와 en 표제",
+        "37:13 \"예\" 첨가",
+        "37:9 en 둘째 הִנֵּה",
+        "원문 XML의 12절 주와 칠십인역은 확인하지 못함"
+      ],
+      "fixed": [
+        "A와 같이",
+        "\"요셉이 … 헤매고 있을 때에\"",
+        "\"이야기하며 말하였다\"",
+        "\"제가/제 단/저에게\"",
+        "고침",
+        "삭제",
+        "A와 같이",
+        "A와 같이",
+        "\"and look\"",
+        "작성자가 패킷 XML과 내려받은 페이지에서 직접 확인함"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.37.1",
+      "hebrew_sha256": "0c390331e69091be473422812274d639eb51ec0b61e14daa534bae5953247fdf",
+      "translations": {
+        "ko": "야곱은 자기 아버지가 나그네로 살던 땅, 곧 가나안 땅에 자리 잡고 살았다.",
+        "en": "Jacob made his home in the land where his father had lived as a sojourner, the land of Canaan."
+      },
+      "reason_ko": "וַיֵּשֶׁב(자리 잡고 살다)와 מְגוּרֵי(나그네로 머묾)가 대비된다.",
+      "strongest_objection_ko": "מְגוּרֵי אָבִיו는 \"아버지가 머물던 곳\"이라는 명사구라서 \"나그네\"가 강할 수 있다.",
+      "current_opinion_ko": "어근 גור의 뜻을 살린다.",
+      "reconsider_if_ko": "채택본이 מְגוּרִים을 다른 말로 통일했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.2",
+      "hebrew_sha256": "51038bf86ba500a8cdfab1330b57c37fab8723bd38a4e55b84ef041c5898fdfc",
+      "translations": {
+        "ko": "야곱의 내력은 이러하다. 요셉은 열일곱 살 때에 형들과 함께 양을 치고 있었다. 그는 소년으로, 자기 아버지의 아내들인 빌하의 아들들과 실바의 아들들과 함께 있었다. 요셉은 그들에 대한 나쁜 말을 그들의 아버지에게 전하였다.",
+        "en": "This is the family history of Jacob. Joseph, at seventeen, was tending the flock with his brothers. He was a youth, in the company of the sons of Bilhah and the sons of Zilpah, his father's wives; and Joseph carried a bad report of them to their father."
+      },
+      "reason_ko": "תֹּלְדוֹת은 뒤따르는 가족 이야기의 표제이다. אֶת־אֶחָיו의 אֶת은 형태 정보에서 전치사(HR) \"함께\"이다. דִּבָּתָם의 접미사는 \"그들에 대한\"으로 읽었다.",
+      "strongest_objection_ko": "דִּבָּתָם은 \"그들이 하던 나쁜 말\"로도 읽을 수 있다. וְהוּא נַעַר은 나이가 아니라 \"돕는 소년\"이라는 구실을 뜻할 수도 있다.",
+      "current_opinion_ko": "\"그들에 대한 나쁜 말\"과 \"소년\"을 본문에 둔다.",
+      "reconsider_if_ko": "칠십인역과 같은 방향의 히브리어 증거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그는 빌하의 아들들과 실바의 아들들을 돕는 소년이었다.\"",
+          "en": "Or \"he was a helper to the sons of Bilhah and the sons of Zilpah.\""
+        },
+        {
+          "ko": "칠십인역은 \"그들이 요셉에 대한 나쁜 비방을 가져왔다\"로 읽는다.",
+          "en": "The Septuagint reads \"they brought an evil slander against Joseph.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.37.3",
+      "hebrew_sha256": "baa003d89c8cde3f58c2333adebc917fbbdb0d955710f6270f4b60f17c82b164",
+      "translations": {
+        "ko": "이스라엘은 자기의 모든 아들보다 요셉을 더 사랑하였다. 요셉이 그가 노년에 얻은 아들이었기 때문이다. 그래서 그는 요셉에게 긴 소매 옷을 지어 주었다.",
+        "en": "Now Israel loved Joseph above all his sons, because he was the son born to him in old age; and he made him a long-sleeved tunic."
+      },
+      "reason_ko": "מִכָּל은 비교의 \"~보다\"이다. בֶּן־זְקֻנִים은 노년에 얻은 아들이다. פַּסִּים을 손바닥과 잇는 추정에 따라 소매가 손까지 오는 옷으로 이해했다. 이 추정의 근거 자료는 이번에 열어 보지 않았다.",
+      "strongest_objection_ko": "פַּסִּים의 뜻은 확정되지 않았다. 열어 본 칠십인역은 \"여러 색의\"로 옮긴다.",
+      "current_opinion_ko": "긴 소매 옷을 본문에, 여러 색의 옷을 각주에 둔다.",
+      "reconsider_if_ko": "פַּסִּים의 어원 증거나 채택본의 다른 결정이 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"케토넷 파심\"의 뜻은 확실하지 않으며 \"긴 소매\"는 추정이다. 칠십인역은 \"여러 색의 옷\"으로 옮긴다.",
+          "en": "The meaning of Hebrew ketonet passim is uncertain, and \"long-sleeved\" is a conjecture; the Septuagint has \"a many-colored tunic.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.37.4",
+      "hebrew_sha256": "52b55fe65485ee66b46557e4117b850bfde2142c2c17bf58ae12f37aab533f99",
+      "translations": {
+        "ko": "형들은 아버지가 어느 형제보다도 그를 더 사랑하는 것을 보고 그를 미워하여, 그에게 평화롭게 말할 수 없었다.",
+        "en": "When his brothers saw that he was the one their father loved above all his brothers, they hated him and could not speak a peaceable word to him."
+      },
+      "reason_ko": "אֹתוֹ가 동사 앞에 나와 \"바로 그를\" 강조한다. דַּבְּרוֹ לְשָׁלֹם은 그에게 평화롭게 말하는 것이다.",
+      "strongest_objection_ko": "לְשָׁלֹם은 \"안부를 묻다\"로 좁혀 읽을 수도 있다.",
+      "current_opinion_ko": "낱말 뜻대로 \"평화롭게\"로 둔다.",
+      "reconsider_if_ko": "채택본이 שָׁלוֹם 관용구를 달리 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.5",
+      "hebrew_sha256": "0ac1d5bf01a57df782b280f967f2d42472b2074669ba77de49eb581747d342df",
+      "translations": {
+        "ko": "요셉이 꿈을 꾸고 그것을 형들에게 알렸더니, 그들이 그를 더욱더 미워하였다.",
+        "en": "Joseph dreamed a dream and reported it to his brothers, and they came to hate him even more."
+      },
+      "reason_ko": "וַיּוֹסִפוּ עוֹד שְׂנֹא는 \"더 미워하기를 더하였다\"이다.",
+      "strongest_objection_ko": "열어 본 칠십인역에는 뒷절이 없다. 8절의 말을 미리 되풀이한 것으로 볼 수 있다.",
+      "current_opinion_ko": "MT를 그대로 옮긴다.",
+      "reconsider_if_ko": "뒷절이 없는 히브리어 증거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "칠십인역에는 \"그들이 그를 더욱더 미워하였다\"가 없다.",
+          "en": "The Septuagint lacks \"they hated him all the more.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.37.6",
+      "hebrew_sha256": "66188665b666e5c293f1610493ab3e9731fe54cefbea9eb520bd53d0e0e72290",
+      "translations": {
+        "ko": "요셉이 그들에게 말하였다. \"제가 꾼 이 꿈을 들어 보십시오.",
+        "en": "He said to them, \"Please listen to this dream I had."
+      },
+      "reason_ko": "שִׁמְעוּ־נָא는 청하는 말투이다. 말은 7절까지 이어지므로 따옴표를 닫지 않는다.",
+      "strongest_objection_ko": "주어 \"요셉\"은 히브리어에 이름으로 나오지 않는다.",
+      "current_opinion_ko": "한국어에서만 주어를 밝힌다.",
+      "reconsider_if_ko": "채택본이 주어 보충을 피할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.7",
+      "hebrew_sha256": "0f834c03f10ba19558137a15bdec8d7203d87933b93f5e336532fd8cee856d7d",
+      "translations": {
+        "ko": "보십시오, 우리가 밭 가운데서 곡식 단을 묶고 있었습니다. 그런데 보십시오, 제 단이 일어나 우뚝 섰고, 보십시오, 형님들의 단들이 둘러서서 제 단에게 절하였습니다.\"",
+        "en": "There we were, binding sheaves out in the field, when look! my sheaf rose and stood upright; and look, your sheaves gathered around it and bowed down to my sheaf.\""
+      },
+      "reason_ko": "הִנֵּה가 세 번 나와 꿈의 장면을 하나씩 보여 준다. קָמָה와 נִצָּבָה는 일어남과 서 있음이다.",
+      "strongest_objection_ko": "영어의 첫 הִנֵּה는 \"There we were\"로 풀려 세 번의 반복이 덜 보인다.",
+      "current_opinion_ko": "뜻과 순서를 지키고 자연스러운 영어를 쓴다.",
+      "reconsider_if_ko": "채택본이 הִנֵּה를 모두 같은 말로 옮길 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.8",
+      "hebrew_sha256": "72b5cee442535af07b39f31dca9861cd78a890e12ef4a92623eacd33bd11ec97",
+      "translations": {
+        "ko": "형들이 그에게 말하였다. \"네가 정말 우리의 왕이 되겠다는 것이냐? 정말 우리를 다스리겠다는 것이냐?\" 그들은 그의 꿈과 그의 말 때문에 그를 더욱더 미워하였다.",
+        "en": "His brothers said to him, \"Do you really mean to be king over us? Do you really mean to rule us?\" And they hated him still more for his dreams and for his words."
+      },
+      "reason_ko": "הֲמָלֹךְ תִּמְלֹךְ과 מָשׁוֹל תִּמְשֹׁל은 부정사 절대형으로 강조한 두 물음이다.",
+      "strongest_objection_ko": "\"~겠다는 것이냐\"는 의도를 묻는 말인데, 히브리어는 단순히 앞날을 물을 수도 있다.",
+      "current_opinion_ko": "형들의 반발이 드러나는 의도 물음으로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.9",
+      "hebrew_sha256": "643ae28a706e6f4dd21ae9440cd2e986695171cec2becc629147847865b624d7",
+      "translations": {
+        "ko": "요셉이 또 다른 꿈을 꾸고 그것을 형들에게 이야기하며 말하였다. \"보십시오, 제가 또 꿈을 꾸었습니다. 보십시오, 해와 달과 별 열한 개가 저에게 절하고 있었습니다.\"",
+        "en": "Then he had yet another dream and recounted it to his brothers. \"Look,\" he said, \"I have had another dream, and look, the sun and the moon and eleven stars were bowing down to me.\""
+      },
+      "reason_ko": "מִשְׁתַּחֲוִים은 분사로 계속되는 동작이다. 별에는 관사가 없다.",
+      "strongest_objection_ko": "열어 본 칠십인역은 여기서 \"아버지와 형제들에게\" 이야기했다고 한다.",
+      "current_opinion_ko": "MT대로 형들에게만 이야기한 것으로 둔다.",
+      "reconsider_if_ko": "9·10절을 함께 고칠 히브리어 증거가 있을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.10",
+      "hebrew_sha256": "e76c8bc0d67ad93cf95e826f8f98eef0539e71b653c6fa9c9d7e14727bd76b76",
+      "translations": {
+        "ko": "그가 아버지와 형들에게 이야기하자, 아버지가 그를 꾸짖으며 말하였다. \"네가 꾼 이 꿈이 무엇이냐? 나와 네 어머니와 네 형제들이 정말로 가서 땅에 엎드려 너에게 절해야 한다는 말이냐?\"",
+        "en": "When he recounted it to his father and his brothers, his father rebuked him: \"What is this dream you have had? Are we really to come, I and your mother and your brothers, and bow to the ground before you?\""
+      },
+      "reason_ko": "הֲבוֹא נָבוֹא는 강조 물음이다. אָרְצָה는 땅에 닿도록 절함을 나타낸다.",
+      "strongest_objection_ko": "\"네 어머니\"가 누구인지 본문은 설명하지 않는다. 35:19에서 라헬은 이미 죽었다.",
+      "current_opinion_ko": "설명을 넣지 않고 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.11",
+      "hebrew_sha256": "29d777a0450f23f5ff4cfc2c51254bc9e30d3e864d430a9e838cdb4f9afa0a23",
+      "translations": {
+        "ko": "형들은 그를 시기하였으나, 그의 아버지는 그 말을 마음에 간직하였다.",
+        "en": "His brothers grew jealous of him, while his father held on to the matter."
+      },
+      "reason_ko": "שָׁמַר אֶת־הַדָּבָר는 그 일이나 말을 간직하는 것이다. 주어가 앞에 나와 형들과 대비된다.",
+      "strongest_objection_ko": "한국어의 \"마음에\"는 히브리어에 없는 말이다.",
+      "current_opinion_ko": "한국어에서만 뜻이 통하도록 보충한다.",
+      "reconsider_if_ko": "채택본이 보충을 빼기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.12",
+      "hebrew_sha256": "fd70d2cb90be6c0a8a1be1a6c994caa2d0493a5eb8c77c53c07c28efb095d9c2",
+      "translations": {
+        "ko": "그의 형들이 세겜에서 아버지의 양 떼를 치려고 떠났다.",
+        "en": "His brothers went off to pasture their father's flock at Shechem."
+      },
+      "reason_ko": "בִּשְׁכֶם은 \"세겜에서\"로 양을 치는 곳을 가리킨다.",
+      "strongest_objection_ko": "וַיֵּלְכוּ는 \"갔다\"이고 \"떠났다\"는 조금 풀어 쓴 말이다.",
+      "current_opinion_ko": "양을 치는 곳이 세겜이라는 뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.37.12: אֶׄתׄ 두 글자 위에 특수 점(puncta extraordinaria)이 있다. OSHB 주 n=\"4\"가 이를 밝힌다. 케티브/케레가 아니며 낱말은 그대로 목적격 표지이다. 점의 이유는 패킷에 없으므로 정하지 않는다."
+      ]
+    },
+    {
+      "id": "Gen.37.13",
+      "hebrew_sha256": "49d98a6394b0f00365f0da59a7e1b4677c10fb144f583cc0bfa4fde33f15a53e",
+      "translations": {
+        "ko": "이스라엘이 요셉에게 말하였다. \"네 형들이 세겜에서 양을 치고 있지 않느냐? 자, 내가 너를 그들에게 보내겠다.\" 요셉이 대답하였다. \"제가 여기 있습니다.\"",
+        "en": "Israel said to Joseph, \"Your brothers are pasturing at Shechem, are they not? Come, I will send you to them.\" \"Here I am,\" he answered."
+      },
+      "reason_ko": "לְכָה는 권하는 말 \"자\"이고, הִנֵּנִי는 응하는 대답이다.",
+      "strongest_objection_ko": "\"양을\"은 히브리어에 없으나 12절에서 분명하다.",
+      "current_opinion_ko": "보충을 유지한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.14",
+      "hebrew_sha256": "3897e57f399d3c82d47fcc4b9daafd142e5c8064e11d9122551df3779f793091",
+      "translations": {
+        "ko": "이스라엘이 그에게 말하였다. \"가서 네 형들이 잘 있는지, 양 떼도 잘 있는지 보고 나에게 소식을 가져오너라.\" 이렇게 그를 헤브론 골짜기에서 보내니, 요셉이 세겜에 이르렀다.",
+        "en": "\"Go now,\" he said to him, \"see whether all is well with your brothers and with the flock, and bring me back word.\" So he sent him from the Valley of Hebron, and Joseph came to Shechem."
+      },
+      "reason_ko": "שְׁלוֹם이 형들과 양 떼에 각각 쓰였다. הֲשִׁבֵנִי דָּבָר는 소식을 가지고 돌아와 알리라는 말이다.",
+      "strongest_objection_ko": "주어 \"이스라엘\"과 \"요셉\"은 히브리어에 이름으로 나오지 않는다(열어 본 칠십인역은 이스라엘을 밝힌다).",
+      "current_opinion_ko": "뜻을 분명히 하려고 이름을 보충한다.",
+      "reconsider_if_ko": "채택본이 주어 보충을 피할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.15",
+      "hebrew_sha256": "4d1f1cda258e423e2f309f2b8abc525f74a49417b515c71a6ed4df5b778464f2",
+      "translations": {
+        "ko": "요셉이 들에서 헤매고 있을 때에 어떤 사람이 그를 만났다. 그 사람이 그에게 물었다. \"무엇을 찾고 있느냐?\"",
+        "en": "A man came upon him, and there he was, wandering in the open country. \"What are you looking for?\" the man asked him."
+      },
+      "reason_ko": "וַיִּמְצָאֵהוּ의 주어는 \"어떤 사람\"이다. תֹעֶה는 길을 잃고 헤매는 것이다.",
+      "strongest_objection_ko": "한국어의 이름 \"요셉\"은 보충이고, הִנֵּה를 따로 옮기지 않았다.",
+      "current_opinion_ko": "누가 헤매는지 분명하게 하려고 이름을 넣는다.",
+      "reconsider_if_ko": "채택본이 הִנֵּה를 언제나 옮길 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.16",
+      "hebrew_sha256": "0cde4b32478440186204e5188dc83dbb58a4c111c39f4d2c149af381089ea93c",
+      "translations": {
+        "ko": "요셉이 대답하였다. \"저는 제 형들을 찾고 있습니다. 그들이 어디에서 양을 치고 있는지 알려 주십시오.\"",
+        "en": "\"It is my brothers I am looking for,\" he said. \"Please tell me where they are pasturing.\""
+      },
+      "reason_ko": "אֶת־אַחַי가 문장 앞에 나와 강조된다.",
+      "strongest_objection_ko": "한국어에는 이 강조가 덜 드러난다.",
+      "current_opinion_ko": "자연스러운 어순을 택한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.17",
+      "hebrew_sha256": "36ea1582ecb75aa42e8f0f3f1be65ba16cf2faf1ceb5f4ee0b841a56822874d4",
+      "translations": {
+        "ko": "그 사람이 말하였다. \"그들은 여기서 떠났다. '도단으로 가자' 하는 말을 내가 들었기 때문이다.\" 그래서 요셉은 형들을 뒤따라가 도단에서 그들을 찾아냈다.",
+        "en": "\"They have set out from here,\" the man said, \"for I heard them saying, 'Let us go to Dothan.'\" Joseph followed his brothers and came upon them in Dothan."
+      },
+      "reason_ko": "נָסְעוּ는 떠나 이동하는 것이다. כִּי는 그렇게 말하는 근거를 밝힌다. דֹּתָיְנָה와 דֹתָן은 같은 곳의 두 형태이다.",
+      "strongest_objection_ko": "MT의 \"들었다\"에는 목적어 \"그들\"이 없다. 영어 them은 보충이다(열어 본 칠십인역에는 있다).",
+      "current_opinion_ko": "뜻이 같으므로 영어에서 보충한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.37.18",
+      "hebrew_sha256": "64172346e7206decdbdb9dc46a4901b04a29ad9e68289255af36c07bf091d334",
+      "translations": {
+        "ko": "형들이 멀리서 그를 보았다. 그가 그들에게 가까이 오기도 전에, 그들은 그를 죽이려고 음모를 꾸몄다.",
+        "en": "They saw him from far off, and before he came near them they plotted against him to put him to death."
+      },
+      "reason_ko": "וַיִּתְנַכְּלוּ는 속임수로 꾀하는 것이다. וּבְטֶרֶם יִקְרַב은 가까이 오기 전의 때이다.",
+      "strongest_objection_ko": "주어 \"형들\"은 히브리어에 따로 나오지 않는다.",
+      "current_opinion_ko": "한국어에서만 주어를 밝힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
