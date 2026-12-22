@@ -1,0 +1,340 @@
+{
+  "unit_id": "gen.38.16-30",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:03:50Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.38.16-30.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.38.20",
+        "question_ko": "MT \"그의 친구\"(רֵעֵהוּ) 대 열어 본 칠십인역 \"그의 목자\"(τοῦ ποιμένος αὐτοῦ). 12절과 같은 차이이다."
+      },
+      {
+        "verses": "Gen.38.21",
+        "question_ko": "MT \"그 여자가 있던 곳의 사람들\"(מְקֹמָהּ) 대 열어 본 칠십인역 \"그곳 사람들\". 또 קְדֵשָׁה를 칠십인역은 15절과 같은 \"창녀\"(πόρνη)로 옮긴다. 각주 후보."
+      },
+      {
+        "verses": "Gen.38.26",
+        "question_ko": "צָדְקָה מִמֶּנִּי는 \"나보다 옳다\"로도 \"내가 아니라 그가 옳다\"로도 읽힌다. 열어 본 칠십인역은 \"나보다 다말이 의롭다고 인정되었다\"는 뜻이다. 각주 후보."
+      },
+      {
+        "verses": "Gen.38.29-30",
+        "question_ko": "MT의 이름 짓는 동사는 남성형 וַיִּקְרָא이고, 주어는 나오지 않는다. 29절의 외침은 열어 본 칠십인역에서 \"어찌하여 너 때문에 울타리가 갈라졌느냐\"는 물음이다. 칠십인역의 ἐκάλεσε는 성을 나타내지 않는다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:01:16.021808+00:00",
+        "excerpt": "Gen.38.21 אַיֵּ֧ה הַקְּדֵשָׁ֛ה ; Gen.38.24 כְּמִשְׁלֹ֣שׁ חֳדָשִׁ֗ים ; Gen.38.26 צָֽדְקָ֣ה מִמֶּ֔נִּי ; Gen.38.29 וַיִּקְרָ֥א שְׁמ֖וֹ פָּֽרֶץ",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 38 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN38.htm",
+        "accessed_utc": "2026-12-22T19:59:56Z",
+        "excerpt": "18 τὸν δακτύλιόν σου, καὶ τὸν ὁρμίσκον, καὶ τὴν ῥάβδον ; 20 ἐν χειρὶ τοῦ ποιμένος αὐτοῦ ; 21 τοὺς ἄνδρας τοὺς ἐκ τοῦ τόπου, ποῦ ἐστιν ἡ πόρνη ; 26 δεδικαίωται Θάμαρ ἢ ἐγώ ; 29 τί διεκόπη διὰ σὲ φραγμός; καὶ ἐκάλεσε τὸ ὄνομα αὐτοῦ, Φαρές ; 30 ἐκάλεσε τὸ ὄνομα αὐτοῦ, Ζαρά ; (12) Εἰρὰς ὁ ποιμὴν αὐτοῦ ; (15) ἔδοξεν αὐτὴν πόρνην εἶναι",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단위에서 뜻을 크게 바꾸는 이문은 열어 본 자료에서 보이지 않았다. 20·21절은 MT를 따른다. 16·24·26절의 complex_markup은 낱말 형태나 나눔에 관한 OSHB 주이며 케티브/케레가 아니다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "38:18·26·27·23·16 en이 ESV/NIV/NRSV와 비슷(기억에 따른 지적)",
+        "38:29 ko에서 פֶּרֶץ와 עָלֶיךָ 빠짐",
+        "38:24 ko/en 뜻 차이",
+        "38:25 수에 관한 설명 오류",
+        "38:16 \"세 번의 대화\" 오류",
+        "38:29 칠십인역 차이 누락",
+        "12·15·30절 칠십인역 발췌 없음",
+        "38:20·23 en \"could not\""
+      ],
+      "fixed": [
+        "en 새로 씀",
+        "\"너를 위하여 웬 틈을\"",
+        "\"음행/sexually immoral\"로 맞춤",
+        "en 복수로, 설명 고침",
+        "고침",
+        "추가",
+        "추가",
+        "\"did not find\""
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "38:29 ko/en 불일치, en ESV와 비슷",
+        "38:24 불일치",
+        "38:25 수 설명",
+        "38:16 오류",
+        "38:16·25 \"그가\" 모호",
+        "38:29 이문 누락",
+        "38:17 en \"leave\"",
+        "38:20·23 en",
+        "38:23 en \"after all\"",
+        "38:24·29 ko 보충 미표시",
+        "38:25-26 \"알아보다\" 메아리(선택)"
+      ],
+      "fixed": [
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "\"그 여자가\"",
+        "A와 같이",
+        "\"give\"",
+        "A와 같이",
+        "\"Look\"",
+        "보충임을 밝힘",
+        "고치지 않음: 37:32와 같은 말을 유지함"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.38.16",
+      "hebrew_sha256": "478912b02c222fcc9e4c664f9e437867a2887962303c0dde19186e966a07a0a9",
+      "translations": {
+        "ko": "유다가 길가에 있는 그에게로 돌아서서 말하였다. \"자, 내가 네게 들어가겠다.\" 그 여자가 자기 며느리인 줄 알지 못하였기 때문이다. 그 여자가 말하였다. \"저에게 들어오시려면 무엇을 주시겠습니까?\"",
+        "en": "He turned off to her by the road and said, \"Please, let me come in to you,\" for he did not know that she was his daughter-in-law. \"What will you give me,\" she asked, \"for coming in to me?\""
+      },
+      "reason_ko": "בּוֹא אֶל은 동침을 에둘러 이르는 말로, 16절 대화에서 두 번, 18절 서술에서 한 번 나온다. הָבָה־נָּא는 청하는 말이다.",
+      "strongest_objection_ko": "주어 \"유다\"는 한국어에서만 보충했다.",
+      "current_opinion_ko": "에두른 말을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.38.16: לִּי 뒤에 OSHB 주 n=\"1\"(\"BHS가 레닌그라드 사본을 충실히 따랐고 같은 형태를 유지한다\")이 붙어 있다. 케티브/케레가 아니며 번역은 달라지지 않는다."
+      ]
+    },
+    {
+      "id": "Gen.38.17",
+      "hebrew_sha256": "cfff8d7f6d731bb000a0412f878982da8977767efffe4c14769f8f04ce53f300",
+      "translations": {
+        "ko": "유다가 말하였다. \"내가 양 떼에서 새끼 염소 한 마리를 보내겠다.\" 그 여자가 말하였다. \"그것을 보내실 때까지 담보물을 주신다면 그렇게 하겠습니다.\"",
+        "en": "\"I will send a young goat from the flock,\" he said. She answered, \"If you give a pledge until you send it.\""
+      },
+      "reason_ko": "עֵרָבוֹן은 나중에 줄 것을 보증하는 담보물이다. 조건절만 있고 주절은 생략되었다.",
+      "strongest_objection_ko": "\"그렇게 하겠습니다\"는 생략된 주절을 채운 말이다. 영어는 생략을 그대로 두었다.",
+      "current_opinion_ko": "한국어 문장이 끝나도록 최소한으로 채운다.",
+      "reconsider_if_ko": "채택본이 생략을 그대로 두기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.18",
+      "hebrew_sha256": "ef89142ea02ff06bb2700aae3231d5108f3dc9729721a75f20bd0b14acba62cb",
+      "translations": {
+        "ko": "유다가 말하였다. \"네게 무슨 담보물을 주랴?\" 그 여자가 말하였다. \"당신의 도장과 그 끈과 손에 있는 지팡이입니다.\" 유다가 그것들을 주고 그에게 들어갔고, 그 여자가 유다로 말미암아 임신하였다.",
+        "en": "\"What pledge shall I give you?\" he asked. \"Your seal and its cord,\" she said, \"and the staff in your hand.\" He handed them over and went in to her, and by him she became pregnant."
+      },
+      "reason_ko": "חֹתָם은 도장이고 פָּתִיל은 끈이다. תַּהַר לוֹ는 그로 말미암아 임신함이다.",
+      "strongest_objection_ko": "פְּתִילֶךָ는 \"당신의 끈\"이며 도장의 끈이라고 밝히지는 않는다.",
+      "current_opinion_ko": "도장과 나란히 나오므로 도장을 매다는 끈으로 본다.",
+      "reconsider_if_ko": "끈이 별개의 물건이라는 증거가 있을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.19",
+      "hebrew_sha256": "d204459a62628bfe9e6578a40efe3c627cefd47c9ecec0128f65d31f78f1481c",
+      "translations": {
+        "ko": "그 여자는 일어나 떠나가서, 너울을 벗고 다시 과부의 옷을 입었다.",
+        "en": "Then she got up and went away; she took off her veil and put on her widow's clothes again."
+      },
+      "reason_ko": "14절의 동작을 거꾸로 되돌린다.",
+      "strongest_objection_ko": "\"다시\"는 히브리어에 없으나 14절에서 분명하다.",
+      "current_opinion_ko": "보충을 유지한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.20",
+      "hebrew_sha256": "5e06c94448da999017e2c05344e5fe765c18e7a871f6334878434203bf8215ac",
+      "translations": {
+        "ko": "유다가 그 여자의 손에서 담보물을 되찾으려고 친구인 아둘람 사람 편에 새끼 염소를 보냈으나, 그는 그 여자를 찾지 못하였다.",
+        "en": "Judah sent the young goat by the hand of his friend the Adullamite, to get the pledge back from the woman; but he did not find her."
+      },
+      "reason_ko": "בְּיַד는 \"~ 편에\"이다. לֹא מְצָאָהּ의 주어는 친구이다.",
+      "strongest_objection_ko": "לָקַחַת는 단순히 \"받다\"이고 \"되찾다\"는 문맥에서 온 말이다.",
+      "current_opinion_ko": "담보물이므로 되찾는 것으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.21",
+      "hebrew_sha256": "cf3fc3517b0bd20c17ece75123ecd12d1021c93240fddd911ec0c2e67c98dfa9",
+      "translations": {
+        "ko": "그가 그 여자가 있던 곳의 사람들에게 물었다. \"에나임 길가에 있던 신전 창녀가 어디 있습니까?\" 그들이 말하였다. \"여기에는 신전 창녀가 없었습니다.\"",
+        "en": "He asked the men of that place where she had been, \"Where is the cult prostitute, the one at Enaim by the road?\" \"There has been no cult prostitute here,\" they said."
+      },
+      "reason_ko": "קְדֵשָׁה는 15절의 זוֹנָה와 다른 낱말이므로 다르게 옮겼다. מְקֹמָהּ의 접미사는 \"그 여자의\"이다.",
+      "strongest_objection_ko": "קְדֵשָׁה가 실제로 신전과 관련된 여자인지는 확실하지 않으며, זוֹנָה의 점잖은 말일 수도 있다.",
+      "current_opinion_ko": "두 낱말의 차이를 본문에 드러내고 불확실함은 각주에 둔다.",
+      "reconsider_if_ko": "קְדֵשָׁה의 뜻에 대한 채택본의 결정이 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"케데샤\"는 15절의 \"창녀\"와 다른 낱말로, 그 정확한 뜻은 확실하지 않다. 칠십인역은 두 곳 모두 \"창녀\"로 옮긴다.",
+          "en": "Hebrew qedeshah is a different word from \"prostitute\" in verse 15, and its exact sense is uncertain; the Septuagint uses the same word in both places."
+        }
+      ]
+    },
+    {
+      "id": "Gen.38.22",
+      "hebrew_sha256": "78f59d4a4f95eddfc39623c6d72f14fde788e1f5359daf03ea9b07bb45ccd535",
+      "translations": {
+        "ko": "그가 유다에게 돌아가서 말하였다. \"그 여자를 찾지 못하였습니다. 그곳 사람들도 '여기에는 신전 창녀가 없었다'고 말하였습니다.\"",
+        "en": "So he went back to Judah and said, \"I did not find her; and what is more, the men of the place said, 'There has been no cult prostitute here.'\""
+      },
+      "reason_ko": "21절의 대답이 그대로 되풀이된다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "21절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "21절의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.23",
+      "hebrew_sha256": "f8b9f6928a482a7c278c9122be708289ea17966c28822c69dc9bf452adf8a689",
+      "translations": {
+        "ko": "유다가 말하였다. \"그 여자가 그것들을 가지게 두어라. 그렇지 않으면 우리가 웃음거리가 될 것이다. 보아라, 나는 이 새끼 염소를 보냈으나 네가 그 여자를 찾지 못하였다.\"",
+        "en": "\"Let her keep the things,\" Judah said, \"or we will be held in contempt. Look, I sent this young goat, but you did not find her.\""
+      },
+      "reason_ko": "תִּקַּח־לָהּ는 \"그 여자가 가지게 하라\"이다. בּוּז는 업신여김이다.",
+      "strongest_objection_ko": "\"그것들\"은 히브리어에 없는 목적어이다.",
+      "current_opinion_ko": "뜻이 통하도록 보충한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.24",
+      "hebrew_sha256": "4cbf5302f27cde608fdd30e26663f40a3757e8270fec0117c69744b09621a910",
+      "translations": {
+        "ko": "석 달쯤 지나서 누군가가 유다에게 알렸다. \"당신의 며느리 다말이 음행을 하였습니다. 게다가 보십시오, 음행으로 임신까지 하였습니다.\" 유다가 말하였다. \"그를 끌어내어 불태워라.\"",
+        "en": "About three months later Judah was told, \"Tamar your daughter-in-law has been sexually immoral, and what is more, look, she is pregnant by her immorality.\" \"Bring her out,\" said Judah, \"and let her be burned.\""
+      },
+      "reason_ko": "זָנְתָה와 זְנוּנִים은 15절의 זוֹנָה와 같은 뿌리이다. תִּשָּׂרֵף는 \"불태워지게 하라\"이다.",
+      "strongest_objection_ko": "זָנָה는 \"창녀 노릇을 하다\"와 \"음행하다\"를 모두 뜻한다. \"누군가가\"는 수동 וַיֻּגַּד를 풀어 쓴 말이다.",
+      "current_opinion_ko": "두 언어 모두 넓은 뜻 \"음행\"으로 맞춘다.",
+      "reconsider_if_ko": "채택본이 זָנָה를 좁은 뜻으로 정했을 때.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.38.24: 첫머리의 כְּמִשְׁלֹשׁ에 \"WLC는 이 낱말을 כְּ/מִשְׁלֹשׁ로 나눈다\"는 OSHB 주가 있다. OSHB 자체는 כְּ/מִ/שְׁלֹשׁ로 나눈다. 글자는 같고 \"석 달쯤\"의 뜻도 같다."
+      ]
+    },
+    {
+      "id": "Gen.38.25",
+      "hebrew_sha256": "395b643ec2575d1adb4635950ab78888f2b3ba6773423c4183ddadce400180c6",
+      "translations": {
+        "ko": "그 여자가 끌려 나갈 때에 시아버지에게 사람을 보내어 말하였다. \"이 물건들의 임자로 말미암아 제가 임신하였습니다.\" 그리고 또 말하였다. \"이 도장과 끈과 지팡이가 누구의 것인지 살펴보십시오.\"",
+        "en": "As she was being brought out, she sent word to her father-in-law: \"It is by the man who owns these that I am pregnant.\" And she said, \"Please examine them: whose are these, the seal and the cords and the staff?\""
+      },
+      "reason_ko": "הַכֶּר־נָא는 37:32에서 야곱의 아들들이 옷을 보이며 한 말과 같다. מוּצֵאת는 수동 분사로 끌려 나가는 중이다.",
+      "strongest_objection_ko": "פְּתִילִים은 여기서 복수로 18절의 단수와 다르다.",
+      "current_opinion_ko": "영어는 복수 cords로 드러내고, 한국어는 수를 드러내지 않는다.",
+      "reconsider_if_ko": "한국어에서도 복수를 드러내기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.26",
+      "hebrew_sha256": "06c87aeb6315f896d7fc9b17861ba498f1758b3bebbdf161a1aff2cb0aef39f5",
+      "translations": {
+        "ko": "유다가 그것들을 알아보고 말하였다. \"그가 나보다 옳다. 내가 그를 내 아들 셀라에게 주지 않았기 때문이다.\" 유다는 다시는 그와 동침하지 않았다.",
+        "en": "Judah recognized them and said, \"She is more in the right than I am, for I never gave her to Shelah my son.\" And he was not intimate with her again."
+      },
+      "reason_ko": "וַיַּכֵּר는 25절의 הַכֶּר에 응한다. מִמֶּנִּי는 비교로 읽었다. יָדַע는 동침을 이르는 말이다.",
+      "strongest_objection_ko": "\"내가 아니라 그가 옳다\"로도 읽을 수 있다.",
+      "current_opinion_ko": "비교를 본문에, 다른 읽기를 각주에 둔다.",
+      "reconsider_if_ko": "채택본이 צָדַק מִן을 달리 정했을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"옳은 쪽은 그이지 내가 아니다.\"",
+          "en": "Or \"She is in the right, not I.\""
+        }
+      ],
+      "hard_points_ko": [
+        "complex_markup Gen.38.26: 절 끝에 OSHB 주 n=\"1\"(\"BHS가 레닌그라드 사본을 충실히 따랐고 같은 형태를 유지한다\")이 붙어 있다. 케티브/케레가 아니며 번역은 달라지지 않는다. 어느 낱말에 관한 주인지는 패킷에서 분명하지 않다."
+      ]
+    },
+    {
+      "id": "Gen.38.27",
+      "hebrew_sha256": "7fac99e977a4959c778399811565380030d8cfb08289abdfc558691c3fb8869c",
+      "translations": {
+        "ko": "그가 해산할 때가 되었는데, 보니 그의 배 속에 쌍둥이가 있었다.",
+        "en": "When she was due to give birth, look, twins were in her womb!"
+      },
+      "reason_ko": "וְהִנֵּה는 뜻밖의 발견을 나타낸다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.28",
+      "hebrew_sha256": "eae87c81faaf3c9bad630f5433cc995d8e9c0f753782b6b0c562b51ed866b320",
+      "translations": {
+        "ko": "그가 해산할 때에 한 아이가 손을 내밀었다. 산파가 붉은 실을 가져다가 그 손에 매며 말하였다. \"이 아이가 먼저 나왔다.\"",
+        "en": "As she was giving birth, one put out a hand; the midwife took a scarlet thread and tied it on his hand, saying, \"This one came out first.\""
+      },
+      "reason_ko": "שָׁנִי는 붉은 물감을 들인 실이다. יָצָא는 완료형 \"나왔다\"이다.",
+      "strongest_objection_ko": "\"한 아이가\"와 \"실\"은 히브리어에서 드러나지 않는 말이다. וַתִּקַּח의 목적어는 손일 수도 있다(\"손을 잡아\").",
+      "current_opinion_ko": "쌍둥이와 붉은 것을 맨 일에서 분명하므로 보충한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.38.29",
+      "hebrew_sha256": "f086e7477b7542b77f91aaa9c764257f3afbaeb5b207fd8acd7ac6c94b7666e4",
+      "translations": {
+        "ko": "그러나 그 아이가 손을 도로 거두자, 보니 그의 형제가 나왔다. 산파가 말하였다. \"네가 너를 위하여 웬 틈을 이렇게 터뜨렸느냐!\" 그래서 그의 이름을 베레스라 하였다.",
+        "en": "But as he drew his hand back, out came his brother! \"How you have burst through, making a breach for yourself!\" she said. So he was named Perez."
+      },
+      "reason_ko": "פָּרַץ와 פֶּרֶץ, 이름 פָּרֶץ가 말놀이를 이룬다. עָלֶיךָ는 \"너를 위하여/네 위에\"이다.",
+      "strongest_objection_ko": "וַיִּקְרָא는 \"그(남자)가 불렀다\"이나 주어가 나오지 않아 막연하게 옮겼다. \"산파가\"는 여성형 \"그 여자가 말하였다\"의 주어를 밝힌 보충이다.",
+      "current_opinion_ko": "이름 풀이는 각주 후보로 둔다.",
+      "reconsider_if_ko": "이름 지은 이를 밝히는 증거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"베레스\"는 \"터뜨림, 갈라진 틈\"을 뜻하는 말과 소리가 같다.",
+          "en": "Perez sounds like the Hebrew for \"breach.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.38.30",
+      "hebrew_sha256": "dc475cdebd39d53c39e74a72d2326ff6319a8317f9c29c0597a94cc12b2b29bf",
+      "translations": {
+        "ko": "그 뒤에 손에 붉은 실이 있는 그의 형제가 나왔다. 그래서 그의 이름을 세라라 하였다.",
+        "en": "After that his brother came out, the one with the scarlet thread on his hand; and he was named Zerah."
+      },
+      "reason_ko": "29절과 같은 꼴로 이름을 짓는다.",
+      "strongest_objection_ko": "이름의 뜻을 본문이 밝히지 않는다.",
+      "current_opinion_ko": "풀이를 붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
