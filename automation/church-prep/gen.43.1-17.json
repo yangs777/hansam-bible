@@ -1,0 +1,344 @@
+{
+  "unit_id": "gen.43.1-17",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:14:30Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.43.1-17.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.43.3, 43.5",
+        "question_ko": "MT \"그 사람\"과 \"너희 형제\" 대 열어 본 칠십인역 \"그 땅의 주인인 그 사람\"(3절)과 \"너희 막냇동생\"(ὁ ἀδελφὸς ὑμῶν ὁ νεώτερος)."
+      },
+      {
+        "verses": "Gen.43.14",
+        "question_ko": "MT \"엘 샤다이\"(אֵל שַׁדַּי) 대 열어 본 칠십인역 \"나의 하나님\". MT \"다른 너희 형제\"(אַחֵר) 대 칠십인역 \"너희 한 형제\"(τὸν ἕνα). ר과 ד이 비슷하다. 각주 후보."
+      },
+      {
+        "verses": "Gen.43.16",
+        "question_ko": "MT \"베냐민\" 대 열어 본 칠십인역 \"같은 어머니에게서 난 그의 동생 베냐민\". 29절과 같은 말이다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:11:34.772797+00:00",
+        "excerpt": "Gen.43.7 עַל־פִּ֖י הַדְּבָרִ֣ים הָאֵ֑לֶּה ; Gen.43.11 מִזִּמְרַ֤ת הָאָ֨רֶץ֙ ; Gen.43.14 אֶת־אֲחִיכֶ֥ם אַחֵ֖ר וְאֶת־בִּנְיָמִ֑ין",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 43 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN43.htm",
+        "accessed_utc": "2026-12-22T20:09:54Z",
+        "excerpt": "3 ὁ ἄνθρωπος ὁ κύριος τῆς γῆς … ὁ ἀδελφὸς ὑμῶν ὁ νεώτερος ; 5 ἐὰν μὴ ὁ ἀδελφὸς ὑμῶν ὁ νεώτερος μεθʼ ὑμῶν ᾖ ; 9 ἡμαρτηκὼς ἔσομαι εἰς σὲ ; 11 ἀπὸ τῶν καρπῶν τῆς γῆς … τῆς ῥητίνης, καὶ τοῦ μέλιτος, θυμίαμά τε καὶ στακτὴν, καὶ τερέινθον [sic], καὶ κάρυα ; 14 Ὁ δὲ Θεός μου δώῃ ὑμῖν χάριν … τὸν ἀδελφὸν ὑμῶν τὸν ἕνα, καὶ τὸν Βενιαμίν ; 16 τὸν Βενιαμὶν τὸν ἀδελφὸν αὐτοῦ τὸν ὁμομήτριον ; 29 Βενιαμὶν τὸν ἀδελφὸν αὐτοῦ τὸν ὁμομήτριον",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "3·5·16절의 칠십인역은 42장과 43:29의 말로 뜻을 밝힌 것으로 보이나 이 자료로는 정할 수 없다. 14절의 \"다른\"과 \"한\"은 글자 하나 차이이고, 시므온을 가리키는 뜻은 같다. 본문은 모두 MT를 따른다. 7절의 complex_markup은 낱말 형태에 관한 OSHB 주이며 케티브/케레가 아니다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "43:14 ko 자비를 베푸는 이가 바뀜",
+        "43:7 히브리어 인용에 없는 다게시",
+        "43:17·3·5·16·11·7 en이 NRSV/ESV/NASB와 비슷(기억에 따른 지적)",
+        "43:16 ko כִּי 누락",
+        "43:6 ko 시제",
+        "43:11 ko 부분을 나타내는 מִן 누락",
+        "43:5·29 칠십인역 발췌 없음",
+        "43:14 각주 후보 누락"
+      ],
+      "fixed": [
+        "고침",
+        "패킷 형태로 고침",
+        "en 새로 씀",
+        "고침",
+        "\"하였느냐\"",
+        "\"가운데서 얼마를\"",
+        "추가",
+        "추가"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "43:7 히브리어 인용",
+        "43:14 각주 후보 누락",
+        "43:14 ko \"너희와 함께\"",
+        "43:11 발췌 악센트 차이",
+        "43:11 칠십인역 철자 의심",
+        "43:10 ko \"두 번은\"",
+        "43:11 ko 동사 첨가",
+        "43:7 ko \"뿐입니다\""
+      ],
+      "fixed": [
+        "A와 같이",
+        "A와 같이",
+        "\"너희에게 놓아 보내\"",
+        "패킷에서 그대로 복사하게 함",
+        "페이지 표기 그대로임을 확인하고 [sic] 표시",
+        "고침",
+        "고침",
+        "삭제"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.43.1",
+      "hebrew_sha256": "db08b3136d697371ad6120aebd1a321bfccad9450fba0c59560cea3275d26ae4",
+      "translations": {
+        "ko": "그 땅에 기근이 심하였다.",
+        "en": "Now the famine lay heavy on the land."
+      },
+      "reason_ko": "כָּבֵד는 \"무겁다\"로 41:31에서도 기근에 쓰였다. 여기서 הָאָרֶץ는 가나안 땅이다.",
+      "strongest_objection_ko": "영어 lay는 히브리어에 없는 동사이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.2",
+      "hebrew_sha256": "2bd55fdc5eea7e02c6b03ce7a6f28697cb8b8d39a351c911a9366dcfd38683d8",
+      "translations": {
+        "ko": "이집트에서 가져온 곡식을 다 먹었을 때에, 그들의 아버지가 그들에게 말하였다. \"다시 가서 우리를 위하여 양식을 조금 사 오너라.\"",
+        "en": "When they had finished eating the grain they had brought from Egypt, their father said to them, \"Go back and buy us a little food.\""
+      },
+      "reason_ko": "שׁוּבוּ는 \"돌아가라, 다시 하라\"이다. מְעַט־אֹכֶל은 적은 양식이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.3",
+      "hebrew_sha256": "a1b3c351449c1fe119c2765c0b06bac741a266bd70dde186790e9cc528c1908d",
+      "translations": {
+        "ko": "유다가 그에게 말하였다. \"그 사람이 저희에게 엄히 경고하여 '너희 형제가 너희와 함께 있지 않으면 너희는 내 얼굴을 보지 못할 것이다' 하였습니다.",
+        "en": "Judah said to him, \"The man warned us in the strongest terms: 'You will not see my face if your brother is not with you.'"
+      },
+      "reason_ko": "הָעֵד הֵעִד은 부정사 절대형으로 강조한 경고이다. 얼굴을 본다는 것은 앞에 나아감을 뜻한다.",
+      "strongest_objection_ko": "42장에서 요셉이 한 말에는 이 문구가 그대로 나오지 않는다.",
+      "current_opinion_ko": "조화시키지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.4",
+      "hebrew_sha256": "a684364d840fe08b33b2daac5e582c8b1ff00ce8a6f1b7cb4bd23884b83461f6",
+      "translations": {
+        "ko": "아버지께서 저희 형제를 저희와 함께 보내시면, 저희가 내려가서 아버지께 양식을 사다 드리겠습니다.",
+        "en": "If you will send our brother with us, we will go down and buy food for you."
+      },
+      "reason_ko": "יֶשְׁךָ מְשַׁלֵּחַ는 \"보낼 뜻이 있다면\"이다. 두 동사는 뜻을 나타내는 꼴이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.5",
+      "hebrew_sha256": "81e72cca064302f53d10e0161d18122f72130ee570f18412258c34b28bc1e158",
+      "translations": {
+        "ko": "그러나 아버지께서 보내지 않으시면, 저희는 내려가지 않겠습니다. 그 사람이 저희에게 '너희 형제가 너희와 함께 있지 않으면 너희는 내 얼굴을 보지 못할 것이다' 하고 말하였기 때문입니다.\"",
+        "en": "But if you will not send him, we will not go down, for the man told us, 'You will not see my face if your brother is not with you.'\""
+      },
+      "reason_ko": "3절의 말이 글자까지 되풀이된다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "3절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "3절이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.6",
+      "hebrew_sha256": "5d25a06a3132b75118d8398b65c1b9928d9567f75f1e38fa2fac63b8769fc713",
+      "translations": {
+        "ko": "이스라엘이 말하였다. \"너희는 어찌하여 그 사람에게 너희에게 형제가 또 있다고 말하여 나를 이렇게 괴롭게 하였느냐?\"",
+        "en": "Israel said, \"Why did you do me this harm, telling the man that you had another brother?\""
+      },
+      "reason_ko": "הֲרֵעֹתֶם לִי는 \"나에게 해를 끼쳤다\"이다. הַעוֹד לָכֶם אָח는 간접 물음 꼴이다.",
+      "strongest_objection_ko": "한국어 \"이렇게\"는 보충이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.7",
+      "hebrew_sha256": "c1a1a517b39a9ba0d66bc6e46f109b22e095c751cb43eab3923b11cc32c7b414",
+      "translations": {
+        "ko": "그들이 말하였다. \"그 사람이 저희와 저희 친족에 대하여 자세히 캐물었습니다. '너희 아버지가 아직 살아 있느냐? 너희에게 형제가 있느냐?' 하기에, 저희는 그 물음대로 그에게 알려 주었습니다. 그가 '너희 형제를 데리고 내려오너라' 하고 말할 줄을 저희가 어찌 알 수 있었겠습니까?\"",
+        "en": "They said, \"The man questioned us closely about ourselves and our kindred: 'Is your father still alive? Have you a brother?' We told him in keeping with these questions. Were we to know that he would say, 'Bring your brother down here'?\""
+      },
+      "reason_ko": "שָׁאוֹל שָׁאַל과 הֲיָדוֹעַ נֵדַע는 모두 강조 꼴이다. עַל־פִּי הַדְּבָרִים은 \"이 말들에 따라\"이다.",
+      "strongest_objection_ko": "42장의 이야기에는 이런 물음이 나오지 않는다.",
+      "current_opinion_ko": "조화시키지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.43.7: OSHB 주 n=\"1\"(\"형태의 타당성에 의문이 있을 수 있는 곳에서 BHS가 레닌그라드 사본을 충실히 따랐고, 우리도 같은 형태를 유지한다\"는 뜻)이 וַנַגֶּד־לוֹ의 לוֹ 바로 뒤에 놓여 있다. 패킷의 형태는 נ에 점(다게시)이 없는 וַנַגֶּד이다. 케티브/케레가 아니며 번역은 달라지지 않는다."
+      ]
+    },
+    {
+      "id": "Gen.43.8",
+      "hebrew_sha256": "d9b1e26127d2b7717c943769401e4d0cd58a594b165f641f8d821e34d7390ad1",
+      "translations": {
+        "ko": "유다가 자기 아버지 이스라엘에게 말하였다. \"그 아이를 저와 함께 보내 주십시오. 저희가 일어나 가겠습니다. 그래야 저희도, 아버지도, 저희 어린것들도 죽지 않고 살 것입니다.",
+        "en": "Then Judah said to Israel his father, \"Send the boy with me, and let us be up and going, so that we may live and not die, we and you and our little ones too."
+      },
+      "reason_ko": "גַּם이 세 번 나와 세 무리를 하나씩 든다. נִחְיֶה וְלֹא נָמוּת는 42:2의 말이다.",
+      "strongest_objection_ko": "נַעַר를 여기서는 \"아이\"로 옮겼다. 베냐민의 나이는 본문이 밝히지 않는다.",
+      "current_opinion_ko": "유다의 말투에 맞춘다.",
+      "reconsider_if_ko": "נַעַר를 \"소년\"으로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.9",
+      "hebrew_sha256": "702cfe588f7c152c3fc0ebc760b94a4e01a9aea5b6b8b83cb2c3a219c88b6122",
+      "translations": {
+        "ko": "제가 그를 책임지겠습니다. 제 손에서 그를 찾으십시오. 제가 그를 아버지께 데려와 아버지 앞에 세우지 않으면, 저는 평생토록 아버지께 죄를 지은 자가 될 것입니다.",
+        "en": "I myself will stand surety for him; from my hand you may demand him. If I do not bring him to you and set him before you, I shall bear the guilt before you all my days."
+      },
+      "reason_ko": "עָרַב은 담보가 되는 것으로 38:17의 עֵרָבוֹן과 같은 뿌리이다. 유다가 이번에는 자기를 담보로 내놓는다.",
+      "strongest_objection_ko": "\"유다가 이번에는\"은 본문이 말하지 않는, 낱말에서 본 관찰이다.",
+      "current_opinion_ko": "번역에는 넣지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.10",
+      "hebrew_sha256": "1652025c065888b66da4e3f0278a5a0e578b93db8e0d8f14634820d5e8a019f5",
+      "translations": {
+        "ko": "저희가 머뭇거리지 않았더라면 벌써 두 번 다녀왔을 것입니다.\"",
+        "en": "Had we not lingered, by now we could have been there and back twice.\""
+      },
+      "reason_ko": "הִתְמַהְמָהְנוּ는 머뭇거림이다. זֶה פַעֲמָיִם은 \"이렇게 두 번\"이다.",
+      "strongest_objection_ko": "첫머리의 כִּי(\"때문이다\")는 두 언어 모두 옮기지 않았다.",
+      "current_opinion_ko": "이어짐은 분명하다.",
+      "reconsider_if_ko": "כִּי를 언제나 옮기기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.11",
+      "hebrew_sha256": "7ed8c0ef273c78d1152ca23596e70cc375c081226901866fcf116b1ac7801799",
+      "translations": {
+        "ko": "그들의 아버지 이스라엘이 그들에게 말하였다. \"정 그렇다면 이렇게 하여라. 이 땅의 가장 좋은 것 가운데서 얼마를 너희 그릇에 담아 그 사람에게 선물로 가지고 내려가거라. 곧 발삼 조금과 꿀 조금과 향료 고무와 수지와 피스타치오와 아몬드이다.",
+        "en": "Their father Israel said to them, \"If that is how it is, do this: put some of the choice produce of the land in your vessels and take it down to the man as a gift, a little balm and a little honey, aromatic gum and resin, pistachios and almonds."
+      },
+      "reason_ko": "צֳרִי, נְכֹאת, לֹט는 37:25의 세 물품과 같은 말로 옮겼다. 요셉을 이집트로 데려간 대상이 싣고 가던 것들이다.",
+      "strongest_objection_ko": "זִמְרַת הָאָרֶץ의 뜻은 확실하지 않다(\"좋은 것\", \"노래할 만한 것\"). דְּבַשׁ는 과일즙일 수도 있다.",
+      "current_opinion_ko": "\"가장 좋은 것\"으로 옮긴다.",
+      "reconsider_if_ko": "37:25의 결정이 바뀔 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.12",
+      "hebrew_sha256": "504c684af4c0d905459bb612aee49b8894af48429b323c571d64d725c8e58434",
+      "translations": {
+        "ko": "돈은 두 배로 너희 손에 가져가고, 너희 짐 자루 아귀에 도로 담겨 온 돈도 너희 손으로 돌려주어라. 어쩌면 그것은 실수였을지도 모른다.",
+        "en": "Take double the silver in your hands, and carry back in your hands the silver that was returned in the mouths of your bags. Perhaps it was an oversight."
+      },
+      "reason_ko": "כֶּסֶף מִשְׁנֶה는 \"두 배의 돈\" 또는 \"둘째 돈\"이다. מִשְׁגֶּה는 실수이다.",
+      "strongest_objection_ko": "되돌려 줄 돈까지 합하여 두 배인지, 따로 두 배인지 분명하지 않다.",
+      "current_opinion_ko": "모호함을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.13",
+      "hebrew_sha256": "472693199dc1a8e1f6fea0e153a41fd62fe7b49d0582b2dc118693db8d94dd2c",
+      "translations": {
+        "ko": "너희 동생도 데리고 가거라. 일어나 그 사람에게로 다시 가거라.",
+        "en": "And take your brother; up, go back to the man."
+      },
+      "reason_ko": "קוּמוּ שׁוּבוּ는 두 명령이 이어진 재촉이다.",
+      "strongest_objection_ko": "히브리어는 \"형제\"이다.",
+      "current_opinion_ko": "베냐민이므로 \"동생\"으로 옮긴다.",
+      "reconsider_if_ko": "\"형제\"로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.14",
+      "hebrew_sha256": "b76c8e991371a8f6763f0f9480fc845d89cadaabe047bc5870669b203603f104",
+      "translations": {
+        "ko": "엘 샤다이께서 너희가 그 사람 앞에서 자비를 얻게 하시어, 그가 너희의 다른 형제와 베냐민을 너희에게 놓아 보내 주기를 바란다. 나는, 자식을 잃어야 한다면 잃을 것이다.\"",
+        "en": "May El Shaddai grant you mercy before the man, that he may release to you your other brother, and Benjamin. As for me, if I am to be bereaved, bereaved I shall be.\""
+      },
+      "reason_ko": "רַחֲמִים은 불쌍히 여기는 마음으로 30절에 다시 나온다. שִׁלַּח לָכֶם은 놓아 보냄이다. 끝말은 두 완료형을 나란히 둔 체념의 말이다.",
+      "strongest_objection_ko": "שִׁלַּח의 주어는 하나님일 수도, 그 사람일 수도 있다.",
+      "current_opinion_ko": "그 사람으로 읽는다.",
+      "reconsider_if_ko": "엘 샤다이의 용어나 주어를 달리 정했을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"엘 샤다이\"는 흔히 \"전능하신 하나님\"으로 옮긴다. 칠십인역은 여기서 \"나의 하나님\"으로 읽는다.",
+          "en": "El Shaddai is traditionally rendered \"God Almighty\"; the Septuagint here reads \"my God.\""
+        },
+        {
+          "ko": "칠십인역은 \"너희의 다른 형제\" 대신 \"너희의 한 형제\"로 읽는다.",
+          "en": "Instead of \"your other brother\" the Septuagint reads \"your one brother.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.43.15",
+      "hebrew_sha256": "77936d2104da679f1418a7ca99aeae09e00684dd03c1ee9c7f1eec8f155101e5",
+      "translations": {
+        "ko": "그 사람들은 이 선물과 두 배의 돈을 손에 들고, 베냐민도 데리고 일어나 이집트로 내려가서 요셉 앞에 섰다.",
+        "en": "So the men took this gift, and double the silver they took in their hands, and Benjamin. They rose, went down to Egypt, and stood before Joseph."
+      },
+      "reason_ko": "לָקְחוּ가 한 번 더 나와 돈을 든 일을 따로 말한다. 여기서부터 형제들을 \"그 사람들\"이라 부른다.",
+      "strongest_objection_ko": "한국어는 두 번 나오는 \"가져가다\"를 하나로 묶었다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.16",
+      "hebrew_sha256": "849c39cc48e0ead3157d7656f8c8bc685643df48b9b15040a8fce831cc822dc7",
+      "translations": {
+        "ko": "요셉은 베냐민이 그들과 함께 있는 것을 보고, 자기 집을 맡은 사람에게 말하였다. \"이 사람들을 집으로 데려가고, 짐승을 잡아 음식을 준비하여라. 이 사람들이 한낮에 나와 함께 먹을 것이기 때문이다.\"",
+        "en": "When Joseph saw Benjamin with them, he told the man over his house, \"Take the men inside, butcher an animal and prepare it, because these men will eat with me at midday.\""
+      },
+      "reason_ko": "טְבֹחַ טֶבַח는 같은 뿌리의 말을 겹친 것이다. 집을 맡은 사람은 이름이 나오지 않는다.",
+      "strongest_objection_ko": "\"음식을\"은 보충이다. 영어의 animal도 뜻을 밝힌 말이다.",
+      "current_opinion_ko": "뜻이 통하도록 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.43.17",
+      "hebrew_sha256": "b825df494b0b095cc3c0faa39b3b6f6f304868f4797d0c40df47832316459bb3",
+      "translations": {
+        "ko": "그 사람은 요셉이 말한 대로 하여, 그들을 요셉의 집으로 데려갔다.",
+        "en": "The man carried out what Joseph had said and led the men to Joseph's house."
+      },
+      "reason_ko": "הָאִישׁ(\"그 사람\")가 여기서는 집을 맡은 사람이다.",
+      "strongest_objection_ko": "한국어는 הָאֲנָשִׁים을 \"그들\"로 줄였다. 앞의 \"그 사람\"과 헷갈리지 않게 하려는 것이다.",
+      "current_opinion_ko": "뜻이 분명하도록 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
