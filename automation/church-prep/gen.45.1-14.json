@@ -1,0 +1,309 @@
+{
+  "unit_id": "gen.45.1-14",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-22T20:19:13Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.45.1-14.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.45.2",
+        "question_ko": "MT \"이집트 사람들이 듣고 바로의 집이 들었다\" 대 열어 본 칠십인역 \"모든 이집트 사람이 듣고 바로의 집에까지 들렸다\". 뜻은 크게 다르지 않다."
+      },
+      {
+        "verses": "Gen.45.7",
+        "question_ko": "MT \"너희를 위하여 큰 구원으로 살리다\"(לִפְלֵיטָה) 대 열어 본 칠십인역 \"너희의 큰 남은 무리를 기르다\"(לְ에 해당하는 말이 없음)."
+      },
+      {
+        "verses": "Gen.45.10",
+        "question_ko": "MT \"고센 땅\" 대 열어 본 칠십인역 \"아라비아의 게셈 땅\"."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-22T20:16:54.930820+00:00",
+        "excerpt": "Gen.45.2 וַיִּשְׁמְע֣וּ מִצְרַ֔יִם וַיִּשְׁמַ֖ע בֵּ֥ית פַּרְעֹֽה׃ ; Gen.45.7 לָשׂ֥וּם לָכֶ֛ם שְׁאֵרִ֖ית בָּאָ֑רֶץ וּלְהַחֲי֣וֹת לָכֶ֔ם לִפְלֵיטָ֖ה גְּדֹלָֽה׃",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 45 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN45.htm",
+        "accessed_utc": "2026-12-22T20:16:33Z",
+        "excerpt": "2 ἤκουσαν δὲ πάντες οἱ Αἰγύπτιοι, καὶ ἀκουστὸν ἐγένετο εἰς τὸν οἶκον Φαραώ ; 5 εἰς γὰρ ζωὴν ἀπέστειλέ με ὁ Θεὸς ἔμπροσθεν ὑμῶν ; 7 ὑπολείπεσθαι ὑμῶν κατάλειμμα ἐπὶ τῆς γῆς, καὶ ἐκθρέψαι ὑμῶν κατάλειψιν μεγάλην ; 8 ὡς πατέρα Φαραὼ ; 10 ἐν γῇ Γεσὲμ Ἀραβίας",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "열어 본 칠십인역의 차이는 대체로 풀이나 지명 설명으로 보이나 이 자료로는 정할 수 없다. 본문은 MT를 따른다. 7절의 두 명사(남은 자, 구원/피한 무리)는 낱말 뜻의 문제로 각주 후보를 둔다. 6절의 complex_markup은 낱말 형태에 관한 OSHB 주이며 케티브/케레가 아니다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "45:7 ko לָכֶם 오역(\"형님들에게서\")",
+        "45:13 이유의 장절 오류",
+        "45:3 \"처음으로\" 부정확",
+        "45:8·9·7 en이 NIV/NASB와 비슷(기억에 따른 지적)",
+        "45:7 각주 ko/en 차이",
+        "45:2 \"모든\" 누락",
+        "45:4 낱말 꼴 오류",
+        "45:7 \"이 땅/earth\"",
+        "45:6 주의 자리"
+      ],
+      "fixed": [
+        "\"형님들을 위하여\"",
+        "39:1로 고침(패킷 gen.39에서 확인)",
+        "\"형제들 앞에서는\"",
+        "en 새로 씀",
+        "맞춤",
+        "추가",
+        "고침",
+        "\"땅 위에\"로 맞춤",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "45:7 ko",
+        "45:3",
+        "45:6 כִּי 누락",
+        "45:8-9 en",
+        "45:13",
+        "45:4",
+        "45:7 각주",
+        "45:11 ko \"그래야\" 모호",
+        "45:10 ko 첨가",
+        "45:7 \"이 땅\"",
+        "45:5 en 어색"
+      ],
+      "fixed": [
+        "A와 같이",
+        "A와 같이",
+        "\"때문입니다/For\"",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "고침",
+        "고침",
+        "A와 같이",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.45.1",
+      "hebrew_sha256": "43a83c1d193dc96fc2fdf2b7be19def9f6c8614891f5f72e245d333247e0f433",
+      "translations": {
+        "ko": "요셉은 자기 곁에 서 있는 모든 사람 앞에서 더는 마음을 억누를 수 없어 외쳤다. \"모두 내 앞에서 물러가게 하여라!\" 그래서 요셉이 형제들에게 자기를 알릴 때에 그와 함께 서 있는 사람은 아무도 없었다.",
+        "en": "Joseph could no longer hold himself in check before all who stood attending him, and he cried out, \"Have everyone leave me!\" So no one else stood by him when Joseph made himself known to his brothers."
+      },
+      "reason_ko": "הִתְאַפֵּק은 43:31에서 억눌렀던 바로 그 마음이다. הִתְוַדַּע는 자기를 알게 함이다.",
+      "strongest_objection_ko": "\"더는\"은 43:31과 이어 보충한 말이다. 영어 attending과 else도 뜻을 밝힌 말이다.",
+      "current_opinion_ko": "뜻이 통하도록 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.2",
+      "hebrew_sha256": "d5e4693eb6099a970fcb55a54ed5b4fe74a128690b53d78e07ec1e27062ce8ce",
+      "translations": {
+        "ko": "그가 소리 내어 울자 이집트 사람들이 듣고, 바로의 집도 들었다.",
+        "en": "He wept aloud, and the Egyptians heard it, and the house of Pharaoh heard it."
+      },
+      "reason_ko": "נָתַן אֶת־קֹלוֹ בִּבְכִי는 울음으로 소리를 냄이다. שָׁמַע가 두 번 나온다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.3",
+      "hebrew_sha256": "99e817a03fff318eb2b1c44fccf10d416ffb6ad7dfb1222adae0a7f4cd19095e",
+      "translations": {
+        "ko": "요셉이 형제들에게 말하였다. \"나는 요셉입니다. 내 아버지께서 아직 살아 계십니까?\" 그러나 형제들은 그 앞에서 몹시 놀라 그에게 대답할 수 없었다.",
+        "en": "Joseph said to his brothers, \"I am Joseph. Is my father still living?\" But his brothers were unable to answer him, so terrified were they before him."
+      },
+      "reason_ko": "נִבְהֲלוּ는 놀라 두려워함이다. 요셉이 형제들 앞에서는 처음으로 \"내 아버지\"라고 말한다.",
+      "strongest_objection_ko": "한국어 높임은 요셉이 정체를 밝힌 뒤 형들에게 쓰는 말투로 고른 것이며 히브리어에는 없다.",
+      "current_opinion_ko": "이 뒤로 형제들에게 높임을 쓴다.",
+      "reconsider_if_ko": "요셉의 말투를 달리 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.4",
+      "hebrew_sha256": "dc467be3c791744ad39a96cfbcb32733390d36129a9d925c24132e4848da161e",
+      "translations": {
+        "ko": "요셉이 형제들에게 말하였다. \"부디 나에게 가까이 오십시오.\" 그들이 가까이 가자 그가 말하였다. \"나는 형님들의 동생 요셉, 형님들이 이집트로 팔아넘긴 그 요셉입니다.",
+        "en": "Then Joseph said to his brothers, \"Come closer to me, please.\" When they had come closer he said, \"I am Joseph your brother, the one you sold into Egypt."
+      },
+      "reason_ko": "נָגַשׁ(\"다가가다\")가 두 번 나온다. מְכַרְתֶּם은 \"너희가 팔았다\"이다.",
+      "strongest_objection_ko": "베냐민도 함께 있으나 \"형님들\"로 옮겼다. 파는 데 들지 않은 베냐민은 이 말의 대상이 아니라고 보았다.",
+      "current_opinion_ko": "팔았다는 말의 대상에 맞춘다.",
+      "reconsider_if_ko": "\"형제들\"로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.5",
+      "hebrew_sha256": "9b429dba11ce657008911a4bdc3a70ac79e2325cdc1447ce1736c7a280a6f52f",
+      "translations": {
+        "ko": "그러나 이제 나를 이리로 팔아넘긴 일로 괴로워하지도 말고, 스스로에게 화내지도 마십시오. 하나님께서 목숨을 살리시려고 나를 형님들보다 앞서 보내셨기 때문입니다.",
+        "en": "But now, do not be grieved, and do not let anger burn in your eyes that you sold me here, because it was to preserve life that God sent me ahead of you."
+      },
+      "reason_ko": "אַל־יִחַר בְּעֵינֵיכֶם은 \"너희 눈에 노여움이 일게 하지 마라\"이다. מִחְיָה는 살림, 목숨을 지킴이다.",
+      "strongest_objection_ko": "\"스스로에게\"는 히브리어의 \"너희 눈에\"를 풀어 쓴 말이다. 영어는 글자에 가깝다.",
+      "current_opinion_ko": "뜻은 자책을 말리는 것으로 본다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.6",
+      "hebrew_sha256": "1613288c86927bd4643aadd7da3ca26cacd7454859159accd05371c490fd0c59",
+      "translations": {
+        "ko": "이 땅에 기근이 든 지 이제 두 해째이고, 밭갈이도 거둠도 없을 해가 아직 다섯 해나 남아 있기 때문입니다.",
+        "en": "For the famine has now been in the midst of the land two years, and five more years are coming with neither plowing nor harvest."
+      },
+      "reason_ko": "חָרִישׁ와 קָצִיר는 밭갈이와 추수이다. 41장의 일곱 흉년과 맞는다.",
+      "strongest_objection_ko": "영어 are coming은 \"아직 ~ 있다\"를 풀어 쓴 말이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": [
+        "complex_markup Gen.45.6: OSHB 주 n=\"1\"(\"형태의 타당성에 의문이 있을 수 있는 곳에서 BHS가 레닌그라드 사본을 충실히 따랐고, 우리도 같은 형태를 유지한다\"는 뜻)이 절 끝의 וְקָצִּיר 뒤에 놓여 있다. 패킷의 형태에는 צ에 점(다게시)이 있다. 케티브/케레가 아니며 번역은 달라지지 않는다."
+      ]
+    },
+    {
+      "id": "Gen.45.7",
+      "hebrew_sha256": "dc41a9239da48dfca44e043b44b39120d642c23263a26010d8e8ea5e0a335cf3",
+      "translations": {
+        "ko": "하나님께서 나를 형님들보다 앞서 보내신 것은, 형님들을 위하여 땅 위에 남은 자를 두시고, 큰 구원으로 형님들을 살리시려는 것입니다.",
+        "en": "God sent me ahead of you to establish for you a remnant on the earth, and to preserve your lives through a great rescue."
+      },
+      "reason_ko": "שְׁאֵרִית는 살아남은 자들이고, פְּלֵיטָה는 피하여 살아남음 또는 그 무리이다.",
+      "strongest_objection_ko": "לִפְלֵיטָה גְּדֹלָה는 \"큰 피난민의 무리로\"라고도 읽을 수 있다. בָּאָרֶץ는 \"이 땅에\"로도 읽을 수 있다.",
+      "current_opinion_ko": "구원의 뜻을 본문에, 무리의 뜻을 각주에 둔다.",
+      "reconsider_if_ko": "두 명사의 뜻을 채택본이 정했을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"형님들을 위하여 큰 생존자 무리를 살리시려는 것입니다.\"",
+          "en": "Or \"to keep alive for you a great company of survivors.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.45.8",
+      "hebrew_sha256": "a10f225c5d48c75a1959f05707486a020a41e3409dd85ee1edf4f5bca0af1fb5",
+      "translations": {
+        "ko": "그러니 이제 나를 이리로 보낸 이는 형님들이 아니라 하나님이십니다. 하나님께서 나를 바로에게 아버지가 되게 하시고, 그의 온 집의 주인이 되게 하시고, 이집트 온 땅을 다스리는 자가 되게 하셨습니다.",
+        "en": "And now, you are not the ones who sent me here; God did. He set me as a father to Pharaoh, lord of all his house, and ruler over the whole land of Egypt."
+      },
+      "reason_ko": "אָב לְפַרְעֹה는 바로를 돌보고 조언하는 자리의 이름으로 보인다. שָׁלַח가 5·7절에 이어 세 번째 나온다.",
+      "strongest_objection_ko": "\"아버지\"가 정확히 어떤 자리인지는 본문이 밝히지 않는다.",
+      "current_opinion_ko": "글자대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.9",
+      "hebrew_sha256": "3c7150c5ed47c9881e1dd5a5467f121973d0f7ab26e1356b359c849bd026312c",
+      "translations": {
+        "ko": "서둘러 내 아버지께 올라가서 말씀드리십시오. '아버지의 아들 요셉이 이렇게 말합니다. 하나님께서 저를 온 이집트의 주인으로 세우셨습니다. 머뭇거리지 마시고 저에게 내려오십시오.",
+        "en": "Hurry, go up to my father and tell him, 'Your son Joseph says this: God has set me as lord over all Egypt. Come down to me; do not linger."
+      },
+      "reason_ko": "כֹּה אָמַר는 말을 전할 때의 첫말이다. אַל־תַּעֲמֹד는 \"서 있지 마라\"이다. 전할 말은 11절까지 이어진다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.10",
+      "hebrew_sha256": "72e549246e89790a44856987e44698755a29ea2feff7cf32b2626c37516c00ea",
+      "translations": {
+        "ko": "아버지께서는 고센 땅에 사시며, 아버지와 아버지의 아들들과 손자들과, 양 떼와 소 떼와 아버지께 있는 모든 것이 저와 가까이 있게 될 것입니다.",
+        "en": "You shall live in the land of Goshen and be close to me, you, your sons and your sons' sons, your flocks and your herds, and all that is yours."
+      },
+      "reason_ko": "גֹּשֶׁן은 이집트 안의 지역 이름이다. 가족과 짐승을 하나씩 든다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.11",
+      "hebrew_sha256": "1c9a865ae05a674d533371aeb5f36bf427bb3318d7dfc4e99a741fa2202541bd",
+      "translations": {
+        "ko": "기근이 아직 다섯 해나 남아 있으니, 아버지와 아버지의 집안과 아버지께 있는 모든 것이 궁핍해지지 않도록 거기서 제가 아버지를 먹여 살리겠습니다.'",
+        "en": "There I will provide for you, since there are still five years of famine, so that you and your household and all that is yours do not fall into want.'"
+      },
+      "reason_ko": "כִּלְכֵּל은 먹여 살림이다. תִּוָּרֵשׁ는 가난해짐, 재산을 잃음이다.",
+      "strongest_objection_ko": "없음.",
+      "current_opinion_ko": "그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.12",
+      "hebrew_sha256": "5c2f595e2aff9b9f0572883831f4b866516ef925a5e9bfdce5f69cc5b503441b",
+      "translations": {
+        "ko": "보십시오, 형님들의 눈과 내 동생 베냐민의 눈이, 형님들에게 말하는 것이 바로 내 입임을 보고 있습니다.",
+        "en": "Look, your own eyes see, and so do the eyes of my brother Benjamin, that it is my own mouth speaking to you."
+      },
+      "reason_ko": "פִי הַמְדַבֵּר אֲלֵיכֶם은 \"너희에게 말하는 내 입\"이다. 42:23에서는 통역하는 이를 두었다.",
+      "strongest_objection_ko": "통역 없이 말한다는 뜻인지는 본문이 밝히지 않는다.",
+      "current_opinion_ko": "풀이를 넣지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.13",
+      "hebrew_sha256": "e25609cc047fe221751137bc9dbfe3cebd5a03514dc5270413e3f139852ba536",
+      "translations": {
+        "ko": "형님들은 이집트에서 내가 누리는 모든 영광과 형님들이 본 모든 것을 내 아버지께 알려 드리고, 서둘러 내 아버지를 이리로 모시고 내려오십시오.\"",
+        "en": "Tell my father of all my honor in Egypt and of all that you have seen; and hurry and bring my father down here.\""
+      },
+      "reason_ko": "כָּבוֹד는 영광, 높은 지위이다. הוֹרִיד(\"내려오게 하다\")는 39:1에서 요셉이 이집트로 끌려 내려간 일에 쓰인 동사이다.",
+      "strongest_objection_ko": "한국어 \"누리는\"은 보충이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "כָּבוֹד의 용어를 정했을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.45.14",
+      "hebrew_sha256": "a6af0d304132c077b25ff7b3e5ff617300d7f283833e0e6e9b23484817c5fd1d",
+      "translations": {
+        "ko": "그러고 나서 요셉은 동생 베냐민의 목을 끌어안고 울었고, 베냐민도 그의 목을 안고 울었다.",
+        "en": "Then he fell on his brother Benjamin's neck and wept, and Benjamin wept on his neck."
+      },
+      "reason_ko": "נָפַל עַל־צַוְּארֵי는 \"목에 엎드리다\"로 끌어안음이다.",
+      "strongest_objection_ko": "둘째 절에는 \"끌어안다\"가 따로 없고 \"그의 목 위에서 울었다\"이다.",
+      "current_opinion_ko": "한국어에서 자연스럽게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
