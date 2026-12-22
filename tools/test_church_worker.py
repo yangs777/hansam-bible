@@ -49,12 +49,12 @@ class ChurchWorkerTests(unittest.TestCase):
 
     def test_check_catches_real_problems(self):
         d = dossier()
-        d['verses'][0]['translations']['es'] = ''
+        d['verses'][0]['translations']['en'] = ''
         d['verses'][1].pop('hard_points_ko')
         d['verses'].append(verse('Gen.12.3', 'c'))
         d['self_review'] = d['self_review'][:1]
         found = ' | '.join(church_check.problems(packet(), d, ['data/editorial.json']))
-        for needle in ('empty es', 'hard_points_ko', 'extra', 'two independent', 'outside allowed'):
+        for needle in ('empty en', 'hard_points_ko', 'extra', 'two independent', 'outside allowed'):
             self.assertIn(needle, found)
 
     def test_queue_file_is_valid(self):

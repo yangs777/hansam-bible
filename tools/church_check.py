@@ -34,15 +34,15 @@ def problems(packet, dossier, changed=()):
         if src and verse.get('hebrew_sha256') != src['hebrew_sha256']:
             out.append('%s: hebrew_sha256 differs from packet' % vid)
         tr = verse.get('translations') or {}
-        for lang in ('ko', 'en', 'es'):
+        for lang in ('ko', 'en'):  # es paused 2026-12-12
             if not str(tr.get(lang, '')).strip():
                 out.append('%s: empty %s' % (vid, lang))
         for key in VERSE_TEXT:
             if not str(verse.get(key, '')).strip():
                 out.append('%s: empty %s' % (vid, key))
         for note in verse.get('footnote_candidates') or []:
-            if not all(str(note.get(lang, '')).strip() for lang in ('ko', 'en', 'es')):
-                out.append('%s: footnote candidate needs ko/en/es' % vid)
+            if not all(str(note.get(lang, '')).strip() for lang in ('ko', 'en')):
+                out.append('%s: footnote candidate needs ko/en' % vid)
         if src and src.get('complex_markup') and not verse.get('hard_points_ko'):
             out.append('%s: complex markup verse needs hard_points_ko' % vid)
     if len(dossier.get('self_review') or []) < 2:
