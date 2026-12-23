@@ -1,0 +1,350 @@
+{
+  "unit_id": "exod.4.17-31",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:30:30Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.4.17-31.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.4.18-19",
+        "question_ko": "열어 본 칠십인역은 18절 끝에 \"그 많은 날 뒤에 이집트 왕이 죽었다\"를 더한다. 2:23의 말이 되풀이된 것으로 보인다."
+      },
+      {
+        "verses": "Exod.4.24",
+        "question_ko": "MT \"여호와께서 그를 만나\"(יְהוָה) 대 열어 본 칠십인역 \"주의 천사가 그를 만나\"(Ἄγγελος Κυρίου). 각주 후보."
+      },
+      {
+        "verses": "Exod.4.25-26",
+        "question_ko": "MT \"당신은 나에게 피의 신랑입니다\"(חֲתַן־דָּמִים) 대 열어 본 칠십인역 \"내 아이의 할례의 피가 멈추었다\"(ἔστη τὸ αἷμα τῆς περιτομῆς τοῦ παιδίου μου). 또 MT \"그의 발에 대었다\" 대 칠십인역 \"그의 발 앞에 엎드렸다\"(προσέπεσε πρὸς τοὺς πόδας αὐτοῦ). 26절에서도 MT \"그때 그 여자가 말하였다\"(אָז אָמְרָה) 대 칠십인역 \"그 여자가 말하였기 때문이다\"(διότι εἶπεν)로 다르다. 각주 후보."
+      },
+      {
+        "verses": "Exod.4.31",
+        "question_ko": "MT \"그들이 들었다\"(וַיִּשְׁמְעוּ) 대 열어 본 칠십인역 \"백성이 기뻐하였다\"(ἐχάρη, 단수). 히브리어로 \"기뻐하였다\"(וישמחו)는 글자 하나가 다르다. 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:28:36.596133+00:00",
+        "excerpt": "Exod.4.24 וַיִּפְגְּשֵׁהוּ יְהוָה וַיְבַקֵּשׁ הֲמִיתוֹ ; Exod.4.25 חֲתַן־דָּמִים אַתָּה לִי ; Exod.4.31 וַיַּאֲמֵן הָעָם וַיִּשְׁמְעוּ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 4 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO04.htm",
+        "accessed_utc": "2026-12-23T10:26:46Z",
+        "excerpt": "18 μετὰ δὲ τὰς ἡμέρας τὰς πολλὰς ἐκείνας ἐτελεύτησεν ὁ βασιλεὺς Αἰγύπτου ; 24 συνήντησεν αὐτῷ Ἄγγελος Κυρίου, καὶ ἐζήτει αὐτὸν ἀποκτεῖναι ; 25 καὶ προσέπεσε πρὸς τοὺς πόδας αὐτοῦ, καὶ εἶπεν, ἔστη τὸ αἷμα τῆς περιτομῆς τοῦ παιδίου μου ; 26 Καὶ ἀπῆλθεν ἀπʼ αὐτοῦ, διότι εἶπεν, ἔστη τὸ αἷμα τῆς περιτομῆς τοῦ παιδίου μου ; 31 Καὶ ἐπίστευσεν ὁ λαὸς καὶ ἐχάρη",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 24절의 \"주의 천사\"는 어려운 말을 부드럽게 한 것일 수 있어 각주에 둔다. 25-26절은 MT의 뜻이 어렵고 칠십인역도 뜻풀이로 보이므로, MT를 따른다. 24-25절의 \"그\"와 \"당신\"이 누구인지는 풀지 않고, 26절만 주어를 문맥에 따라 밝힌 뒤 각주로 알린다. 31절은 두 읽기가 다 가능하나, \"듣다\"가 1·8·9절에서 되풀이된 말과 맞으므로 MT를 따른다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 31절의 complex_markup은 낱말 형태에 관한 OSHB 주이다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "4:20 ko 도착한 것처럼 읽힘",
+        "4:25 ko \"대고 말하였다\"",
+        "4:26 평가와 번역이 어긋남, ko/en 차이",
+        "4:21 en 부자연, ko 때",
+        "4:31 ko 동작이 셋",
+        "4:31 en 기존 번역과 비슷(기억에 따른 지적)",
+        "4:18 ko \"가서\" 누락",
+        "4:27 en 어색",
+        "4:25 돌 이름 차이"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고치고 각주 추가",
+        "고침",
+        "고침",
+        "\"visited\"는 앞 단락과 맞추려고 두고 나머지를 새로 씀",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "4:26 מִמֶּנּוּ가 OSHB에서 1인칭 복수로 표시됨",
+        "4:26 칠십인역 차이와 각주 누락",
+        "4:20·21·27",
+        "4:31 칠십인역 단수",
+        "4:31 OSHB 주 설명 과함",
+        "4:26·30·31 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "밝힘",
+        "추가",
+        "A와 같이",
+        "고침",
+        "판단임을 밝힘",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.4.17",
+      "hebrew_sha256": "c936337d47f9161f16a73abd6a959412465d1cc48ef6fb8b41c8980eea2d49a5",
+      "translations": {
+        "ko": "너는 이 지팡이를 손에 잡아라. 그것으로 표징들을 행할 것이다.\"",
+        "en": "And this staff you shall take in your hand; with it you will do the signs.\""
+      },
+      "reason_ko": "목적어 \"이 지팡이\"가 문장 맨 앞에 나와 강조된다.",
+      "strongest_objection_ko": "영어는 그 어순을 살렸고 한국어는 살리지 않았다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.18",
+      "hebrew_sha256": "4db80cdf54320127dd80ded4a40ae0b2ab8bd2be86b072880fd81dd8743ffc0d",
+      "translations": {
+        "ko": "모세가 떠나 장인 이드로에게 돌아가서 말하였다. \"제가 가서, 이집트에 있는 제 형제들에게 돌아가 그들이 아직 살아 있는지 보게 해 주십시오.\" 이드로가 모세에게 말하였다. \"평안히 가게.\"",
+        "en": "Moses went and returned to Jethro his father-in-law and said to him, \"Please let me go and return to my brothers who are in Egypt, and see whether they are still alive.\" Jethro said to Moses, \"Go in peace.\""
+      },
+      "reason_ko": "모세는 하나님을 만난 일을 이드로에게 말하지 않는다.",
+      "strongest_objection_ko": "히브리어는 앞에서 יֶתֶר(예델), 뒤에서 יִתְרוֹ(이드로)로 적는다.",
+      "current_opinion_ko": "한 사람이므로 두 곳 모두 \"이드로\"로 옮긴다.",
+      "reconsider_if_ko": "채택본이 두 꼴을 가려 적기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어는 여기서 처음에 \"예델\"로 적는다.",
+          "en": "The Hebrew first writes the name here as Jether."
+        }
+      ]
+    },
+    {
+      "id": "Exod.4.19",
+      "hebrew_sha256": "d45246e55822ed5736d5a112e3199c5b025db11553e941f85d5719aea34c89bd",
+      "translations": {
+        "ko": "여호와께서 미디안에서 모세에게 말씀하셨다. \"이집트로 돌아가거라. 네 목숨을 노리던 사람들이 모두 죽었다.\"",
+        "en": "YHWH said to Moses in Midian, \"Go, return to Egypt, because all the men who were seeking your life are dead.\""
+      },
+      "reason_ko": "2:15의 \"모세를 죽이려 하였다\"를 이어받는다. 같은 동사 בקשׁ가 24절에도 나온다.",
+      "strongest_objection_ko": "한국어는 까닭을 잇는 말을 문장 이음으로만 드러냈다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.20",
+      "hebrew_sha256": "794800b0b94d8f4bcd6e080ae99daf7758b17df23af55cdc798afc9538c922a3",
+      "translations": {
+        "ko": "그리하여 모세는 아내와 아들들을 데려다가 나귀에 태우고 이집트 땅으로 돌아가는 길에 올랐다. 모세는 하나님의 지팡이를 손에 잡았다.",
+        "en": "So Moses took his wife and his sons, mounted them on the donkey, and set out to return to the land of Egypt; and Moses took the staff of God in his hand."
+      },
+      "reason_ko": "\"이 지팡이\"(17절)가 \"하나님의 지팡이\"로 불린다.",
+      "strongest_objection_ko": "2:22에는 아들이 하나뿐인데 여기는 복수이다. 아직 가는 길이므로 두 언어 모두 길을 떠났다는 말로 풀었다. 히브리어는 \"돌아갔다\"이다.",
+      "current_opinion_ko": "복수를 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.21",
+      "hebrew_sha256": "d3d33a5dca48a7eeca089c0fee29b27edace8c0f1022dfb4233dde4409a27ce3",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"네가 이집트로 돌아갈 때에, 내가 네 손에 둔 모든 이적을 명심하여 바로 앞에서 행하여라. 그러나 나는 그의 마음을 굳게 하겠고, 그는 백성을 보내지 않을 것이다.",
+        "en": "YHWH said to Moses, \"As you go back to Egypt, keep in mind all the wonders that I have put in your hand, and do them before Pharaoh. But I myself will harden his heart, and he will not let the people go."
+      },
+      "reason_ko": "חִזֵּק \"굳게 하다\"는 4절의 \"붙들다\"와 같은 어근이다. \"이적\"(מוֹפֵת)은 \"표징\"(אוֹת)과 다른 낱말이다.",
+      "strongest_objection_ko": "바로의 마음에는 뒤에 다른 동사들도 쓰인다. רְאֵה \"보아라\"는 \"명심하여\"로 풀었다.",
+      "current_opinion_ko": "하나님이 주어임을 흐리지 않는다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 세 동사의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.22",
+      "hebrew_sha256": "7db84f70d1091fec88de9e4fe38aa994679aa3237763900c4c7c046bc5b3eaaf",
+      "translations": {
+        "ko": "너는 바로에게 말하여라. '여호와께서 이렇게 말씀하십니다. \"이스라엘은 내 아들, 내 맏아들이다.",
+        "en": "Then you shall say to Pharaoh, 'This is what YHWH says: \"Israel is my son, my firstborn."
+      },
+      "reason_ko": "이스라엘이 하나님의 맏아들로 불린다. 23절의 바로의 맏아들과 짝이 된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "짧은 문장을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.23",
+      "hebrew_sha256": "bf2a0cc9551e50dd3ef229621a7285b7f6d1d8f99b15cfe75756c3ee6ba9399f",
+      "translations": {
+        "ko": "내가 너에게 말하였다. 내 아들을 보내어 나를 섬기게 하여라. 그런데 네가 그를 보내기를 거절하였으니, 보아라, 내가 네 아들, 네 맏아들을 죽이겠다.\"'\"",
+        "en": "I said to you: Let my son go, so that he may serve me. But you have refused to let him go. Look, I am going to kill your son, your firstborn.\"'\""
+      },
+      "reason_ko": "\"내 아들 / 네 아들\"이 맞선다. \"섬기다\"는 3:12와 같은 말이다.",
+      "strongest_objection_ko": "\"내가 너에게 말하였다\"는 \"내가 너에게 말한다\"로도 볼 수 있다. 아직 바로에게 말하기 전이기 때문이다.",
+      "current_opinion_ko": "글자의 꼴대로 지난 일로 둔다.",
+      "reconsider_if_ko": "동사를 현재로 볼 근거가 있을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.24",
+      "hebrew_sha256": "8a501c6c7805e31ba6f3c7e81714b735ebc284e69a16ebeff932840088bdd302",
+      "translations": {
+        "ko": "길을 가다가 묵는 곳에서, 여호와께서 그를 만나 그를 죽이려 하셨다.",
+        "en": "On the way, at a lodging place, YHWH met him and sought to kill him."
+      },
+      "reason_ko": "까닭은 본문에 없다. \"죽이려 하다\"는 2:15의 바로에게 쓴 말과 비슷하다.",
+      "strongest_objection_ko": "\"그\"가 모세인지 아들인지 히브리어는 밝히지 않는다.",
+      "current_opinion_ko": "\"그\"를 그대로 두고 풀지 않는다.",
+      "reconsider_if_ko": "\"그\"가 누구인지 가릴 근거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그\"가 모세인지 그의 아들인지 분명하지 않다.",
+          "en": "It is not clear whether \"him\" is Moses or his son."
+        },
+        {
+          "ko": "열어 본 칠십인역은 \"주의 천사가\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"an angel of the Lord.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.4.25",
+      "hebrew_sha256": "00979001be2ece3133ef81a4cb62407ec290a45e8c583d4ae78dfe1e85fb69fa",
+      "translations": {
+        "ko": "그러자 십보라가 부싯돌을 가져다가 자기 아들의 포피를 베어 그의 발에 대었다. 그리고 말하였다. \"참으로 당신은 나에게 피의 신랑입니다.\"",
+        "en": "Then Zipporah took a flint, cut off her son's foreskin, and touched it to his feet, and she said, \"Truly you are a bridegroom of blood to me.\""
+      },
+      "reason_ko": "십보라의 행동이 세 동사로 이어진다.",
+      "strongest_objection_ko": "\"그의 발\"이 누구의 발인지, \"당신\"이 누구인지 밝히지 않는다. \"발\"을 다른 신체를 돌려 말한 것으로 보는 풀이도 있으나 본문은 말하지 않는다. חָתָן은 혼인으로 맺은 친족을 넓게 뜻할 수도 있다.",
+      "current_opinion_ko": "글자대로 두고 풀이하지 않는다.",
+      "reconsider_if_ko": "חֲתַן דָּמִים의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그의 발\"이 누구의 발인지 분명하지 않다.",
+          "en": "It is not clear whose feet are meant."
+        },
+        {
+          "ko": "열어 본 칠십인역은 \"그의 발 앞에 엎드려 말하였다. '내 아이의 할례의 피가 멈추었다'\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"she fell at his feet and said, 'The blood of my child's circumcision has stopped.'\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.4.26",
+      "hebrew_sha256": "2819af32df46e3da56149262a7106731840f7f3e5f4bb33a8212a526ca2669f7",
+      "translations": {
+        "ko": "그러자 여호와께서 그를 놓아주셨다. 그때 십보라가 할례를 두고 \"피의 신랑\"이라고 말하였다.",
+        "en": "Then YHWH released him. At that time Zipporah said \"a bridegroom of blood,\" with reference to the circumcision."
+      },
+      "reason_ko": "화자가 25절의 말을 짧게 설명한다.",
+      "strongest_objection_ko": "히브리어에는 \"여호와\"와 \"십보라\"가 없고 대명사뿐이다. לַמּוּלֹת는 복수로, 뜻이 확실하지 않다. מִמֶּנּוּ는 \"그에게서\"와 \"우리에게서\"의 꼴이 같고 OSHB는 1인칭 복수로 표시하였으나, 문맥과 열어 본 칠십인역(ἀπʼ αὐτοῦ)에 따라 \"그에게서\"로 읽었다.",
+      "current_opinion_ko": "두 언어 모두 주어를 문맥에 따라 밝히고, 각주로 알린다.",
+      "reconsider_if_ko": "לַמּוּלֹת의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어에는 \"여호와\"와 \"십보라\"라는 이름이 없고 \"그\"와 \"그 여자\"뿐이다.",
+          "en": "The Hebrew has only \"he\" and \"she,\" without the names."
+        },
+        {
+          "ko": "\"할례를 두고\"로 옮긴 히브리어의 뜻은 확실하지 않다.",
+          "en": "The meaning of the Hebrew rendered \"with reference to the circumcision\" is uncertain."
+        },
+        {
+          "ko": "열어 본 칠십인역은 \"그가 그에게서 떠났다. 그 여자가 '내 아이의 할례의 피가 멈추었다' 하고 말하였기 때문이다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"and he departed from him, because she said, 'The blood of my child's circumcision has stopped.'\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.4.27",
+      "hebrew_sha256": "0ffe8fed74ac1819490141529608f1ba4064e98897501878e6fe9d14b05a2a10",
+      "translations": {
+        "ko": "여호와께서 아론에게 말씀하셨다. \"광야로 가서 모세를 만나라.\" 그가 가서 하나님의 산에서 모세를 만나 그에게 입 맞추었다.",
+        "en": "YHWH said to Aaron, \"Go into the wilderness to meet Moses.\" So he went and met him at the mountain of God and kissed him."
+      },
+      "reason_ko": "פגשׁ \"만나다\"는 24절과 같은 동사이다. 14절의 말씀이 이루어진다.",
+      "strongest_objection_ko": "한국어는 대명사 \"그\"를 \"모세\"로 밝혔다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.28",
+      "hebrew_sha256": "a4c2b4a346eca61e8eb5e04532ddc9a956e5d6c95bcc6e4a73908f00b6a59b59",
+      "translations": {
+        "ko": "모세는 여호와께서 자기를 보내며 하신 모든 말씀과, 자기에게 명령하신 모든 표징을 아론에게 알렸다.",
+        "en": "Moses told Aaron all the words of YHWH, with which he had sent him, and all the signs that he had commanded him."
+      },
+      "reason_ko": "15절의 \"그의 입에 할 말을 넣어 주어라\"가 이루어진다.",
+      "strongest_objection_ko": "אֲשֶׁר שְׁלָחוֹ는 \"그를 보내신\"으로, 말씀과의 관계가 짧게 줄어 있다.",
+      "current_opinion_ko": "\"보내며 하신 말씀\"으로 푼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.29",
+      "hebrew_sha256": "64f885d54de0a326ee96ca18c6d574f7e2b0a330dcb2d2a69ddb1395edce3fa4",
+      "translations": {
+        "ko": "모세와 아론이 가서 이스라엘 자손의 모든 장로를 모았다.",
+        "en": "Then Moses and Aaron went and gathered all the elders of the children of Israel."
+      },
+      "reason_ko": "3:16의 명령대로이다.",
+      "strongest_objection_ko": "첫 동사는 단수, 뒤 동사는 복수이나 주어는 두 사람이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.30",
+      "hebrew_sha256": "349a6c754756c0d067fc646b7f2ee0b7016b61ae9fdf50bb0e41ea9ffb175b42",
+      "translations": {
+        "ko": "아론이 여호와께서 모세에게 하신 모든 말씀을 전하고, 백성의 눈앞에서 표징들을 행하였다.",
+        "en": "Aaron reported everything that YHWH had said to Moses, and he performed the signs before the eyes of the people."
+      },
+      "reason_ko": "16절의 \"그가 너를 대신하여 백성에게 말할 것이다\"가 이루어진다.",
+      "strongest_objection_ko": "표징을 행한 이는 문법상 아론이나, 17절은 모세에게 행하라고 하였다. 한국어도 아론으로 읽힌다.",
+      "current_opinion_ko": "문법대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.31",
+      "hebrew_sha256": "bc280417abc02ae84b576abbcddcb99e980d76a210d327cb4ec07571c86ebf87",
+      "translations": {
+        "ko": "백성이 믿었다. 그들은 여호와께서 이스라엘 자손을 돌아보시고 그들의 괴로움을 보셨다는 것을 듣고, 머리 숙여 엎드렸다.",
+        "en": "And the people believed. They heard that YHWH had visited the children of Israel and had seen their affliction, and they bowed low and prostrated themselves."
+      },
+      "reason_ko": "1절의 \"그들은 저를 믿지 않을 것입니다\"와 맞선다. \"돌아보다\"와 \"괴로움\"은 3:7, 16의 말이다.",
+      "strongest_objection_ko": "קדד와 השׁתחוה는 둘 다 몸을 굽히는 동작이다.",
+      "current_opinion_ko": "두 동작을 다 살린다.",
+      "reconsider_if_ko": "\"기뻐하였다\"를 가진 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"듣고\" 대신 \"기뻐하였다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"rejoiced\" instead of \"heard.\""
+        }
+      ],
+      "hard_points_ko": "OSHB 주(complex_markup): 낱말 형태가 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본의 꼴을 그대로 두었고 OSHB도 그것을 따랐다는 설명이다. 주는 어느 낱말인지 밝히지 않는다. Qere/Ketiv가 아니며, 뜻에는 영향이 없다고 판단한다(이 준비 자료의 판단)."
+    }
+  ]
+}
