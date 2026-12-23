@@ -1,0 +1,345 @@
+{
+  "unit_id": "exod.12.18-34",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:57:42Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.12.18-34.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.12.22",
+        "question_ko": "MT \"대야에/문지방에 있는 피\"(בַּדָּם אֲשֶׁר־בַּסַּף) 대 열어 본 칠십인역 \"문 곁에 있는 피\"(τοῦ αἵματος τοῦ παρὰ τὴν θύραν). סַף를 \"문지방\"으로 본 것일 수 있다. 각주 후보."
+      },
+      {
+        "verses": "Exod.12.23",
+        "question_ko": "MT \"여호와께서 그 문을 넘어가시고\"(וּפָסַח) 대 열어 본 칠십인역 \"주께서 그 문을 지나가시고\"(παρελεύσεται). 칠십인역은 13·27절에서는 \"덮어 보호하다\"(σκεπάζω)로 옮긴다."
+      },
+      {
+        "verses": "Exod.12.29",
+        "question_ko": "MT \"감옥에 있는 포로\"(성별을 밝히지 않는 집합명사 הַשְּׁבִי) 대 열어 본 칠십인역 \"구덩이에 있는 여자 포로\"(τῆς αἰχμαλωτίδος τῆς ἐν τῷ λάκκῳ)."
+      },
+      {
+        "verses": "Exod.12.31",
+        "question_ko": "MT \"그가 모세와 아론을 불러\"로 주어를 밝히지 않는다. 열어 본 칠십인역은 \"바로\"(Φαραώ)와 \"너희 하나님\"(τῷ Θεῷ ὑμῶν)을 더한다."
+      },
+      {
+        "verses": "Exod.12.32",
+        "question_ko": "MT \"너희가 말한 대로\"(כַּאֲשֶׁר דִּבַּרְתֶּם)가 열어 본 칠십인역의 이 절에는 없다. 31절에는 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:55:50.621648+00:00",
+        "excerpt": "Exod.12.22 בַּדָּם אֲשֶׁר־בַּסַּף ; Exod.12.23 וּפָסַח יְהוָה עַל־הַפֶּתַח ; Exod.12.29 בְּכוֹר הַשְּׁבִי אֲשֶׁר בְּבֵית הַבּוֹר (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 12 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO12.htm",
+        "accessed_utc": "2026-12-23T10:46:15Z",
+        "excerpt": "13 σκεπάσω ὑμᾶς ; 22 βάψαντες ἀπὸ τοῦ αἵματος τοῦ παρὰ τὴν θύραν ; 23 παρελεύσεται Κύριος τὴν θύραν, καὶ οὐκ ἀφήσει τὸν ὀλοθρεύοντα εἰσελθεῖν ; 27 ἐσκέπασε τοὺς οἴκους τῶν υἱῶν Ἰσραὴλ ; 29 ἕως πρωτοτόκου τῆς αἰχμαλωτίδος τῆς ἐν τῷ λάκκῳ ; 31 ἐκάλεσε Φαραὼ Μωυσῆν καὶ Ἀαρὼν νυκτὸς … λατρεύσατε Κυρίῳ τῷ Θεῷ ὑμῶν, καθὰ λέγετε ; 32 Καὶ τὰ πρόβατα καὶ τοὺς βόας ὑμῶν ἀναλαβόντες πορεύεσθε· εὐλογήσατε δὴ κᾀμέ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 22절은 낱말 סַף의 뜻 문제여서 각주에 두고, 23·29·31·32절의 차이는 기록만 하고 MT를 따른다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "12:21-23·30·34 en 기존 번역과 비슷(기억에 따른 지적)",
+        "12:32 ko \"나를 위하여서도\"",
+        "12:31 en 모호",
+        "12:20 en 부자연",
+        "12:27 ko 맞세움 누락, 설명",
+        "12:24 단수 설명 부정확"
+      ],
+      "fixed": [
+        "새로 씀. 29절은 11:5와 맞추려고 둠",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "12:29 성별 설명이 패킷과 다름",
+        "12:23 13절 헬라어 발췌 없음",
+        "12:22 단정",
+        "12:24·32·34·21·20",
+        "12:19 ko \"발견되다\""
+      ],
+      "fixed": [
+        "고침",
+        "추가",
+        "고침",
+        "A와 같이",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.12.18",
+      "hebrew_sha256": "2f686ebd4daf113d2f571b81a7524ea5fd890bd9dea2190e7023d3ad4eb27f14",
+      "translations": {
+        "ko": "첫째 달 열나흘째 날 저녁부터 그달 스무하룻날 저녁까지 너희는 누룩 없는 빵을 먹어야 한다.",
+        "en": "In the first month, from the evening of the fourteenth day of the month until the evening of the twenty-first day, you are to eat unleavened bread."
+      },
+      "reason_ko": "15절의 이레를 날짜로 밝힌다.",
+      "strongest_objection_ko": "히브리어에는 \"달\"이라는 말 없이 \"첫째에\"라고만 한다.",
+      "current_opinion_ko": "문맥으로 \"첫째 달\"로 본다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.19",
+      "hebrew_sha256": "c18f85d62bf1a1b3fc94b42a47e373d5b74dc749ac7b41eb7a8a24816830974a",
+      "translations": {
+        "ko": "이레 동안 너희 집에서 누룩이 발견되어서는 안 된다. 누룩 든 것을 먹는 사람은 나그네든 그 땅에서 난 사람이든 누구나 이스라엘 회중에서 끊어질 것이기 때문이다.",
+        "en": "For seven days no leaven is to be found in your houses, because anyone who eats what is leavened, that person shall be cut off from the congregation of Israel, whether sojourner or native of the land."
+      },
+      "reason_ko": "15절의 규정이 나그네에게까지 넓어진다. \"나그네\"(גֵּר)는 2:22의 말이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "글자대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.20",
+      "hebrew_sha256": "8105774667c5ffea3894d327488c44d55841470d0a36bdcbd15ffdb84b663f46",
+      "translations": {
+        "ko": "너희는 누룩 든 것은 아무것도 먹지 마라. 너희가 사는 모든 곳에서 누룩 없는 빵을 먹어라.\"",
+        "en": "You are not to eat anything leavened; wherever you live, you are to eat unleavened bread.\""
+      },
+      "reason_ko": "금지와 명령을 짝지어 말씀을 맺는다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "짝을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.21",
+      "hebrew_sha256": "497066027f131a7654922ca67db03038b4489849161fcb7e13d3b7160d64e32a",
+      "translations": {
+        "ko": "모세가 이스라엘의 모든 장로를 불러 그들에게 말하였다. \"가서 여러분의 가문대로 작은 가축을 골라 가져다가 유월절 양을 잡으십시오.",
+        "en": "Then Moses called all the elders of Israel and said to them, \"Go, pick out and take flock animals for your clans, and slaughter the Passover."
+      },
+      "reason_ko": "3-6절의 말씀이 백성에게 전해진다. 여기서는 \"유월절\"이 잡는 짐승을 가리킨다.",
+      "strongest_objection_ko": "מִשְׁכוּ는 \"끌어내다\"로, \"가다\"로도 풀이한다. 한국어 \"양\"은 보충한 말이며 염소도 될 수 있다(5절).",
+      "current_opinion_ko": "\"가서 … 골라 가져다가/Go, pick out and take\"로 푼다.",
+      "reconsider_if_ko": "מָשַׁך의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.22",
+      "hebrew_sha256": "7e02bfa5784bab092113d24cb45717991c31f3734a6f433a8aed54cca115eced",
+      "translations": {
+        "ko": "우슬초 한 묶음을 가져다가 대야에 있는 피에 적셔, 대야에 있는 그 피를 문 윗틀과 두 문설주에 묻히십시오. 그리고 여러분은 아침까지 아무도 자기 집 문밖으로 나가지 마십시오.",
+        "en": "You are to take a bundle of hyssop, dip it into the blood in the basin, and put some of that blood from the basin on the lintel and on both doorposts. And none of you may go outside the door of his house until morning."
+      },
+      "reason_ko": "7절의 명령에 도구와 방법이 더해진다.",
+      "strongest_objection_ko": "סַף는 \"대야\"도 \"문지방\"도 될 수 있다. אֵזוֹב가 어떤 풀인지 확실하지 않다.",
+      "current_opinion_ko": "\"대야/basin\"로 두고 각주를 둔다.",
+      "reconsider_if_ko": "낱말의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"문지방에 있는 피\". 열어 본 칠십인역은 \"문 곁에 있는 피\"로 읽는다.",
+          "en": "Or \"the blood that is on the threshold.\" The Septuagint text consulted has \"the blood that is by the door.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.12.23",
+      "hebrew_sha256": "43ad39b343d6d2e1f24e73b6b68e1b82c69f50eb3b40d03c8843a04a81c4a397",
+      "translations": {
+        "ko": "여호와께서 이집트를 치시려고 지나가시다가 문 윗틀과 두 문설주의 피를 보시면, 여호와께서 그 문을 넘어가시고, 멸하는 자가 여러분의 집에 들어가 치도록 내버려 두지 않으실 것입니다.",
+        "en": "YHWH will pass through to strike Egypt. Seeing the blood on the lintel and on both doorposts, YHWH will pass over that door and will not let the destroyer come into your houses to strike."
+      },
+      "reason_ko": "\"지나가다\"(עָבַר)와 \"넘어가다\"(פָּסַח)가 12-13절처럼 나란히 나온다.",
+      "strongest_objection_ko": "הַמַּשְׁחִית는 \"멸하는 자\"도 \"멸망\"도 될 수 있다. 여호와와의 관계는 본문이 풀어 주지 않는다. פָּסַח는 \"보호하다\"로 보기도 한다.",
+      "current_opinion_ko": "\"멸하는 자/the destroyer\"로 두고 풀이하지 않는다.",
+      "reconsider_if_ko": "낱말의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"넘어가다\"는 \"보호하다\"로 보기도 한다(13절 각주).",
+          "en": "\"Pass over\" may also mean \"protect\" (see the note on verse 13)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.12.24",
+      "hebrew_sha256": "44e97412fa08930814659f82e72e627cba3c061e1b28c6b088490903b83e1acc",
+      "translations": {
+        "ko": "여러분은 이 일을 여러분과 여러분의 자손을 위한 규례로 영원히 지키십시오.",
+        "en": "You are to keep this matter as a statute for you and for your children forever."
+      },
+      "reason_ko": "14·17절의 \"규례\"가 모세의 입으로 전해진다.",
+      "strongest_objection_ko": "동사는 복수인데 \"너와 네 아들들\"의 \"너\"는 단수이다.",
+      "current_opinion_ko": "앞뒤에 맞추어 복수로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.25",
+      "hebrew_sha256": "cd729d8892fdf17d715c5df770a5145d4c9dc7096306c4f9fb0eba43c87aba4b",
+      "translations": {
+        "ko": "여호와께서 말씀하신 대로 여러분에게 주실 그 땅에 여러분이 들어가거든, 이 예식을 지키십시오.",
+        "en": "And when you come into the land that YHWH will give you, as he has spoken, you are to keep this service."
+      },
+      "reason_ko": "עֲבֹדָה는 1:14에서 바로가 시킨 \"일\"과 같은 낱말이다. 이제 여호와를 섬기는 일이 된다.",
+      "strongest_objection_ko": "같은 낱말임이 한국어 번역에서 드러나지 않는다.",
+      "current_opinion_ko": "한국어는 \"예식\", 영어는 \"service\"로 옮긴다.",
+      "reconsider_if_ko": "채택본이 עֲבֹדָה의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"예식\"은 히브리어로 1:14의 \"일\"과 같은 낱말이다.",
+          "en": "\"Service\" is the same Hebrew word as \"work\" in 1:14."
+        }
+      ]
+    },
+    {
+      "id": "Exod.12.26",
+      "hebrew_sha256": "2e9cbbbfbbe22d09d55bc508e37a066725e008006a152495cd5d9ec4788a4cde",
+      "translations": {
+        "ko": "여러분의 자녀가 여러분에게 '이 예식이 여러분에게 무엇입니까?' 하고 말하거든,",
+        "en": "And when your children say to you, 'What is this service to you?'"
+      },
+      "reason_ko": "10:2의 \"아들의 귀에 들려주다\"가 이어진다.",
+      "strongest_objection_ko": "히브리어는 \"아들들\"이다. 자녀가 부모에게 하는 말의 높임은 한국어 말투이다.",
+      "current_opinion_ko": "\"자녀\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.27",
+      "hebrew_sha256": "5e929f55735fa046b826553df3e139f7e2d48677ea4f240a8c2f71b9b1b0c79c",
+      "translations": {
+        "ko": "이렇게 말하십시오. '이것은 여호와께 드리는 유월절 제사이다. 그분은 이집트를 치실 때에 이집트에 있던 이스라엘 자손의 집들을 넘어가시고, 우리의 집들은 건져 주셨다.'\" 그러자 백성이 머리 숙여 엎드렸다.",
+        "en": "you shall say, 'It is the Passover sacrifice to YHWH, who passed over the houses of the children of Israel in Egypt when he struck Egypt, but our houses he delivered.'\" And the people bowed low and prostrated themselves."
+      },
+      "reason_ko": "\"유월절\"과 \"넘어가다\"의 말놀이가 풀이된다. 끝 구절은 4:31과 같은 말이다.",
+      "strongest_objection_ko": "\"제사\"(זֶבַח)라는 말이 여기서 유월절에 처음 쓰인다.",
+      "current_opinion_ko": "זֶבַח는 \"제사/sacrifice\"로, 끝 구절은 4:31과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.28",
+      "hebrew_sha256": "4684651a4f138cb3cb6d22b3a3ada9295b15f94eaf032a328398ce3bfd2a3833",
+      "translations": {
+        "ko": "이스라엘 자손은 가서 그대로 하였다. 여호와께서 모세와 아론에게 명령하신 대로, 그들은 그대로 하였다.",
+        "en": "The children of Israel went and did so; just as YHWH had commanded Moses and Aaron, so they did."
+      },
+      "reason_ko": "7:6과 같은 틀이다.",
+      "strongest_objection_ko": "되풀이가 군더더기로 보일 수 있다.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.29",
+      "hebrew_sha256": "5b4df47b3d0ae71e5b3d67262a68543d1671d01be9f1420499b29c548128ce62",
+      "translations": {
+        "ko": "한밤중에 여호와께서 이집트 땅의 모든 맏아들을, 왕좌에 앉은 바로의 맏아들부터 감옥에 있는 포로의 맏아들까지 치시고, 짐승의 모든 맏배도 치셨다.",
+        "en": "At midnight YHWH struck down every firstborn in the land of Egypt, from the firstborn of Pharaoh, who sat on his throne, to the firstborn of the captive who was in the dungeon, and every firstborn of the animals."
+      },
+      "reason_ko": "11:4-5의 말씀이 이루어진다. 11:5의 \"맷돌 뒤의 여종\"이 여기서는 \"감옥의 포로\"이다.",
+      "strongest_objection_ko": "בֵּית הַבּוֹר는 \"구덩이 집\"이다.",
+      "current_opinion_ko": "\"감옥/dungeon\"으로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.30",
+      "hebrew_sha256": "98564f6f1a6fbc639e6838cb3cc379a51e4a1a8a886d1a560541d3c4ce8a35ed",
+      "translations": {
+        "ko": "그 밤에 바로가 일어났다. 그와 그의 모든 신하와 모든 이집트 사람이 일어났고, 이집트에 크게 부르짖는 소리가 있었다. 죽은 사람이 없는 집이 하나도 없었기 때문이다.",
+        "en": "That night Pharaoh got up, and so did all his servants and all the Egyptians; and a great outcry arose in Egypt, because not one house was without its dead."
+      },
+      "reason_ko": "11:6의 \"크게 부르짖는 소리\"가 이루어진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "11:6과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.31",
+      "hebrew_sha256": "192b99a48303957136101525731592456b3c482489d5f5cb472576313649bf62",
+      "translations": {
+        "ko": "그가 밤에 모세와 아론을 불러 말하였다. \"일어나 내 백성 가운데서 나가거라. 너희도 이스라엘 자손도 나가거라. 가서 너희가 말한 대로 여호와를 섬겨라.",
+        "en": "He called for Moses and Aaron by night and said, \"Get up, go out from among my people, both you and the children of Israel! Go, serve YHWH, as you have said."
+      },
+      "reason_ko": "바로가 마침내 \"나가라\"고 한다. \"섬기다\"는 4:23부터 되풀이된 요구이다.",
+      "strongest_objection_ko": "10:28-29에서 다시 얼굴을 보지 않겠다고 한 말과 어떻게 어울리는지 본문은 풀어 주지 않는다.",
+      "current_opinion_ko": "적힌 대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.32",
+      "hebrew_sha256": "4280562cc49fd2ae3a8580c6eeb88d31874a5dffdc99fef265a9b1ef6284901c",
+      "translations": {
+        "ko": "너희가 말한 대로 너희 양 떼도 소 떼도 데리고 가거라. 그리고 나도 축복하여라.\"",
+        "en": "Take your flocks, too, and your herds, as you have said, and go! And bless me also.\""
+      },
+      "reason_ko": "10:24의 조건을 거두어들인다.",
+      "strongest_objection_ko": "\"나도 축복하여라\"가 뜻밖의 부탁이다. 까닭은 말하지 않는다.",
+      "current_opinion_ko": "글자대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.33",
+      "hebrew_sha256": "1669f6e96268782549956aeb02ed9f7a84561a7b361ae77787ba976221a36c9f",
+      "translations": {
+        "ko": "이집트 사람들은 백성을 서둘러 그 땅에서 보내려고 몹시 재촉하였다. \"우리가 모두 죽은 사람이다\" 하고 말하였기 때문이다.",
+        "en": "The Egyptians pressed hard upon the people, to send them out of the land in haste, for they said, \"We are all dead men.\""
+      },
+      "reason_ko": "\"재촉하다\"(חָזַק)는 바로의 마음이 \"굳어지다\"와 같은 동사이다.",
+      "strongest_objection_ko": "같은 동사임이 번역에서 드러나지 않는다. מֵתִים은 \"죽는다\"로도 읽을 수 있다. 영어 \"men\"은 관용으로 쓴 말이다.",
+      "current_opinion_ko": "뜻을 앞세운다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.34",
+      "hebrew_sha256": "3081397966a666db75b7b99ec87c66c3f818fea5fce4aa34a6d915c671a772b9",
+      "translations": {
+        "ko": "백성은 아직 부풀지 않은 반죽을 들고, 반죽 그릇을 옷에 싸서 어깨에 메었다.",
+        "en": "The people picked up their dough while it was still unleavened, with their kneading bowls wrapped in their garments on their shoulders."
+      },
+      "reason_ko": "누룩 없는 빵의 까닭을 이야기가 보여 준다. \"반죽 그릇\"은 7:28의 말이다.",
+      "strongest_objection_ko": "\"메었다\"는 보충한 동사이다.",
+      "current_opinion_ko": "뜻에 맞게 푼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
