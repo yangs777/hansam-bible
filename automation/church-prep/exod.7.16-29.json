@@ -1,0 +1,311 @@
+{
+  "unit_id": "exod.7.16-29",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:40:12Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.7.16-29.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.7.18",
+        "question_ko": "MT \"마시기를 꺼릴 것이다\" 또는 \"마시려다 지칠 것이다\"(וְנִלְאוּ) 대 열어 본 칠십인역 \"마실 수 없을 것이다\"(οὐ δυνήσονται). 칠십인역은 21절의 \"마실 수 없었다\"와 같은 말로 읽는다. 각주 후보."
+      },
+      {
+        "verses": "Exod.7.20",
+        "question_ko": "열어 본 칠십인역은 \"자기 지팡이로\"(τῇ ῥάβδῳ αὐτοῦ)로 읽는다. MT는 \"지팡이로\"이며 누구의 것인지 말하지 않는다."
+      },
+      {
+        "verses": "Exod.7.28",
+        "question_ko": "MT \"네 신하들의 집과 네 백성에게\"(וּבְבֵית עֲבָדֶיךָ וּבְעַמֶּךָ) 대 열어 본 칠십인역 \"네 신하들과 네 백성의 집들에\"(τοὺς οἴκους τῶν θεραπόντων σου, καὶ τοῦ λαοῦ σου). 또 MT \"화덕과 반죽 그릇\" 대 칠십인역 \"반죽과 화덕\"(φυράμασί … κλιβάνοις)으로 차례가 다르다."
+      },
+      {
+        "verses": "Exod.7.26-29",
+        "question_ko": "본문 차이가 아니라 절 번호의 차이이다. 이 네 절을 많은 한국어·영어 성경은 8:1-4로 센다(OSHB 주: KJV Exod.8.1-4). 열어 본 칠십인역 페이지는 히브리어와 같이 7:26-29로 센다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:38:18.106699+00:00",
+        "excerpt": "Exod.7.18 וְנִלְאוּ מִצְרַיִם לִשְׁתּוֹת מַיִם מִן־הַיְאֹר ; Exod.7.20 וַיָּרֶם בַּמַּטֶּה ; Exod.7.28 וּבְבֵית עֲבָדֶיךָ וּבְעַמֶּךָ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 7 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO07.htm",
+        "accessed_utc": "2026-12-23T10:32:59Z",
+        "excerpt": "18 οὐ δυνήσονται οἱ Αἰγύπτιοι πιεῖν ὕδωρ ἀπὸ τοῦ ποταμοῦ ; 20 ἐπάρας τῇ ῥάβδῳ αὐτοῦ ἐπάταξε τὸ ὕδωρ ; 21 οὐκ ἠδύναντο οἱ Αἰγύπτιοι πιεῖν ; 28 ἐπὶ τοὺς οἴκους τῶν θεραπόντων σου, καὶ τοῦ λαοῦ σου, καὶ ἐν τοῖς φυράμασί σου, καὶ ἐν τοῖς κλιβάνοις σου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 18절의 칠십인역은 21절에 맞춘 말일 수 있어 각주에 둔다. 20·28절의 차이는 기록만 하고 MT를 따른다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 26-29절의 complex_markup은 한국어·영어 성경의 절 번호(8:1-4)에 관한 OSHB 주이며 본문 차이가 아니다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "7:19 ko \"네 지팡이\"의 소유 누락",
+        "7:19 \"수로\" ko/en 차이",
+        "7:19 인용이 끝나는 곳",
+        "7:20 전치사 설명 없음",
+        "7:18 옮긴 말과 설명이 어긋남",
+        "7:28 ko 조사 연결",
+        "7:22 \"같은 말\" 부정확",
+        "7:21 ko 관사",
+        "7:25 en 시제",
+        "7:16·26 en이 흔한 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "밝힘",
+        "밝힘",
+        "\"꺼리다\"로 맞춤",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "4:23, 5:1과 맞추려고 그대로 둠"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "7:22·18·28",
+        "7:29 설명이 28절과 어긋남",
+        "7:19 ko/en 예고와 목적의 차이",
+        "7:17 설명의 절",
+        "7:26-29 한국어 성경도 같은 번호를 씀",
+        "7:18·21 en 표현 불일치"
+      ],
+      "fixed": [
+        "A와 같이",
+        "고침",
+        "고침",
+        "고침",
+        "고침(검토자의 일반 지식)",
+        "맞춤"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.7.16",
+      "hebrew_sha256": "cb8dbbbb4efefc96d650209cf52a51fb7a2f5565bc604fcba53efe1f7418d9b9",
+      "translations": {
+        "ko": "그리고 그에게 말하여라. '히브리 사람들의 하나님 여호와께서 나를 당신에게 보내어 이렇게 말씀하셨습니다. \"내 백성을 보내어 그들이 광야에서 나를 섬기게 하여라.\" 그러나 보십시오, 당신은 지금까지 듣지 않았습니다.",
+        "en": "And say to him, 'YHWH, the God of the Hebrews, sent me to you to say, \"Let my people go, so that they may serve me in the wilderness.\" But look, until now you have not listened."
+      },
+      "reason_ko": "5:1의 말을 되풀이한다. 5:1의 \"절기를 지키다\"가 여기서는 \"섬기다\"이다.",
+      "strongest_objection_ko": "\"당신\"은 왕에게 쓰기에 낮게 들릴 수 있다. 전하는 말이라 높임을 더하지 않았다.",
+      "current_opinion_ko": "전하는 말로 둔다.",
+      "reconsider_if_ko": "채택본이 바로에게 하는 말투를 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.17",
+      "hebrew_sha256": "da6d2271f488d0e1967623a66ae6b7480399b5f086d162fb2539ae19a5c05e8b",
+      "translations": {
+        "ko": "여호와께서 이렇게 말씀하십니다. \"너는 이것으로 내가 여호와임을 알 것이다. 보아라, 내가 내 손에 있는 지팡이로 나일강의 물을 치겠다. 그러면 그것이 피로 변할 것이다.",
+        "en": "This is what YHWH says: \"By this you will know that I am YHWH. Look, with the staff that is in my hand I am about to strike the water that is in the Nile, and it will be turned into blood."
+      },
+      "reason_ko": "5:2의 \"여호와를 알지 못한다\"에 대한 답이다. \"변하다\"(הָפַךְ)는 15절의 지팡이에 쓴 동사이다.",
+      "strongest_objection_ko": "\"내 손의 지팡이\"가 하나님의 말씀인지 모세의 말로 넘어간 것인지 뚜렷하지 않다. 20절에서 치는 이는 사람이다.",
+      "current_opinion_ko": "하나님의 말씀으로 이어서 옮긴다.",
+      "reconsider_if_ko": "말하는 이가 바뀐다는 근거가 더 있을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.18",
+      "hebrew_sha256": "ff7d1b6c718bee7bcc64ecfa06f23e1a3fe0e5bb627f5ceb58d12cfc0fe9f2dd",
+      "translations": {
+        "ko": "나일강의 물고기는 죽고 나일강은 악취를 낼 것이며, 이집트 사람들은 나일강 물을 마시기를 꺼릴 것이다.\"'\"",
+        "en": "The fish that are in the Nile will die, and the Nile will stink, and the Egyptians will shrink from drinking water from the Nile.\"'\""
+      },
+      "reason_ko": "\"악취\"(בָּאַשׁ)는 5:21의 \"냄새를 역겹게 하다\"와 같은 어근이다.",
+      "strongest_objection_ko": "נִלְאוּ는 본디 \"지치다\"로, 마시려고 애쓰다 지친다는 뜻일 수도 있다.",
+      "current_opinion_ko": "같은 절의 악취에 비추어 \"지쳐서 꺼리다\"로 본다.",
+      "reconsider_if_ko": "채택본이 לאה의 뜻을 달리 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"마시려고 애쓰다 지칠 것이다\". 열어 본 칠십인역은 \"마실 수 없을 것이다\"로 읽는다.",
+          "en": "Or \"will weary themselves trying to drink.\" The Septuagint text consulted has \"will not be able to drink.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.7.19",
+      "hebrew_sha256": "4a22b2f26b543d8eb8d78d1bae53cdf821bebcf4b23591bcc47060a05d5a788f",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"아론에게 말하여라. '형님의 지팡이를 들고 이집트의 물, 곧 그 강들과 수로들과 못들과 물이 고인 모든 곳 위에 손을 뻗어, 그것들이 피가 되게 하십시오.' 이집트 온 땅에, 나무에도 돌에도 피가 있을 것이다.\"",
+        "en": "YHWH said to Moses, \"Say to Aaron, 'Take your staff and stretch out your hand over the waters of Egypt, over their rivers, over their canals, over their pools, and over every gathering of their waters, so that they become blood.' And there will be blood in all the land of Egypt, even in wood and in stone.\""
+      },
+      "reason_ko": "나일강에서 이집트의 모든 물로 넓어진다. 물이 \"모인 곳\"(מִקְוֵה)은 창세기 1:10의 말이다.",
+      "strongest_objection_ko": "\"나무에도 돌에도\"는 보통 나무 그릇과 돌 그릇으로 풀지만, 히브리어에 \"그릇\"은 없다. יְאֹרִים은 \"나일강\"의 복수로, 그 물줄기들을 가리키는 것으로 보고 \"수로/canals\"로 옮겼다. 아론에게 할 말이 어디서 끝나는지도 히브리어는 표시하지 않는다.",
+      "current_opinion_ko": "\"그릇\"을 본문에 넣지 않고 각주에 둔다.",
+      "reconsider_if_ko": "\"그릇\"을 가진 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "나무 그릇과 돌 그릇을 뜻하는 것으로 보기도 한다.",
+          "en": "Often understood as vessels of wood and vessels of stone."
+        }
+      ]
+    },
+    {
+      "id": "Exod.7.20",
+      "hebrew_sha256": "f6b60979aadda65bee88f179490f628a38b46fc86e23d351fdf94aca16f9ee4f",
+      "translations": {
+        "ko": "모세와 아론은 여호와께서 명령하신 그대로 하였다. 그가 바로의 눈앞과 그 신하들의 눈앞에서 지팡이를 들어 나일강의 물을 치니, 나일강의 물이 모두 피로 변하였다.",
+        "en": "Moses and Aaron did just as YHWH had commanded. He raised the staff and struck the water that was in the Nile in the sight of Pharaoh and in the sight of his servants, and all the water that was in the Nile was turned into blood."
+      },
+      "reason_ko": "17절의 말씀이 같은 낱말들로 이루어진다.",
+      "strongest_objection_ko": "글자대로는 \"지팡이로 들어 올렸다\"(בַּמַּטֶּה)이다. \"그가\"가 아론인지 모세인지 밝히지 않는다. 19절의 명령에 따르면 아론이다.",
+      "current_opinion_ko": "\"그가/He\"로 두어 정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.21",
+      "hebrew_sha256": "b3966c0542e0138868f86280606007d8d34c8f3d8afe0b34039e75ed33d4b0a8",
+      "translations": {
+        "ko": "나일강의 물고기가 죽고 나일강이 악취를 내니, 이집트 사람들이 나일강 물을 마실 수 없었다. 그 피가 이집트 온 땅에 있었다.",
+        "en": "The fish that were in the Nile died, and the Nile stank, and the Egyptians could not drink water from the Nile; and the blood was in all the land of Egypt."
+      },
+      "reason_ko": "18절과 19절의 예고가 그대로 이루어진다.",
+      "strongest_objection_ko": "18절의 \"꺼리다\"가 여기서는 \"할 수 없었다\"이다.",
+      "current_opinion_ko": "차이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.22",
+      "hebrew_sha256": "f058cc46b0abaaef51981857872f474ec76b31277c2bcd2f5a6c05aecb331bee",
+      "translations": {
+        "ko": "그러나 이집트의 마술사들도 자기들의 비술로 그와 같이 하였다. 바로의 마음이 굳어져, 그가 그들의 말을 듣지 않았다. 여호와께서 말씀하신 대로였다.",
+        "en": "But the magicians of Egypt did the same by their secret arts, and Pharaoh's heart grew hard, and he did not listen to them, just as YHWH had said."
+      },
+      "reason_ko": "11·13절과 거의 같은 말이 되풀이된다. \"비술\"의 낱말 꼴은 11절(לַהֲטֵיהֶם)과 조금 다르다(לָטֵיהֶם).",
+      "strongest_objection_ko": "물이 이미 다 변하였는데 그들이 무엇을 바꾸었는지 본문은 말하지 않는다.",
+      "current_opinion_ko": "풀이하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.23",
+      "hebrew_sha256": "ca48ab895252ad9b5fee4446f8fbfd5b036729e758352b85ef7676f55d6f61f1",
+      "translations": {
+        "ko": "바로는 돌아서서 자기 집으로 들어갔고, 이 일에도 마음을 두지 않았다.",
+        "en": "Pharaoh turned and went into his house, and he did not set his heart even on this."
+      },
+      "reason_ko": "\"마음\"(לֵב)이 22절에 이어 다시 나온다.",
+      "strongest_objection_ko": "\"집\"은 왕의 궁이다.",
+      "current_opinion_ko": "\"집/house\"과 \"마음/heart\"을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.24",
+      "hebrew_sha256": "f110f7e76c902c3d397b3b05c887ee5c714a790b752f7f1550f21719ade5c0ef",
+      "translations": {
+        "ko": "이집트 사람들은 모두 마실 물을 찾아 나일강 둘레를 팠다. 나일강 물을 마실 수 없었기 때문이다.",
+        "en": "All the Egyptians dug around the Nile for water to drink, because they could not drink of the water of the Nile."
+      },
+      "reason_ko": "21절의 \"마실 수 없었다\"가 되풀이된다.",
+      "strongest_objection_ko": "판 곳에서 물을 얻었는지 본문은 말하지 않는다.",
+      "current_opinion_ko": "적힌 대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.25",
+      "hebrew_sha256": "9b4b4e9fdd5d804d562e42b8855b6b2cafcfcb45f73ebb616ebf5020577f3f69",
+      "translations": {
+        "ko": "여호와께서 나일강을 치신 뒤로 이레가 찼다.",
+        "en": "Seven days were completed after YHWH had struck the Nile."
+      },
+      "reason_ko": "20절에서 친 이는 사람이지만 여기서는 여호와께서 치셨다고 한다.",
+      "strongest_objection_ko": "이 이레가 재앙이 이어진 기간인지 다음 재앙까지의 기간인지 뚜렷하지 않다.",
+      "current_opinion_ko": "글자대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.26",
+      "hebrew_sha256": "eea59b028422d8cf747398543e1d21fc9e099c17d18a63e1581dffa7ffc4b730",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"바로에게 가서 그에게 말하여라. '여호와께서 이렇게 말씀하십니다. \"내 백성을 보내어 그들이 나를 섬기게 하여라.",
+        "en": "YHWH said to Moses, \"Go in to Pharaoh and say to him, 'This is what YHWH says: \"Let my people go, so that they may serve me."
+      },
+      "reason_ko": "16절의 말이 되풀이된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:1이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.7.27",
+      "hebrew_sha256": "633c4a70b423c665fa4c151c0acb69ae7f00f237733b3c93bd1e349dcbb18b23",
+      "translations": {
+        "ko": "네가 보내기를 거절하면, 보아라, 내가 네 온 영토를 개구리로 치겠다.",
+        "en": "But if you refuse to let them go, look, I am going to strike all your territory with frogs."
+      },
+      "reason_ko": "נָגַף \"치다\"는 17절의 הִכָּה \"치다\"와 다른 동사이다.",
+      "strongest_objection_ko": "한국어와 영어는 두 동사를 같은 말로 옮겨 차이가 드러나지 않는다. 영어 \"them\"은 보충한 말이다.",
+      "current_opinion_ko": "뜻이 같아 그대로 둔다.",
+      "reconsider_if_ko": "채택본이 두 동사를 가려 옮기기로 할 때.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:2이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.7.28",
+      "hebrew_sha256": "017da37d48558539b3f44bb52334b3db7f3a905a0e8df338b23c4d6c4429f7e6",
+      "translations": {
+        "ko": "나일강에 개구리가 우글거릴 것이다. 그것들이 올라와 네 집과 네 침실로, 네 침대 위로, 네 신하들의 집과 네 백성에게로, 네 화덕과 반죽 그릇 속으로까지 들어갈 것이다.",
+        "en": "The Nile will swarm with frogs, and they will come up and go into your house, into your bedroom and onto your bed, into the house of your servants and among your people, and into your ovens and your kneading bowls."
+      },
+      "reason_ko": "שָׁרַץ \"우글거리다\"는 1:7에서 이스라엘이 불어난 것과 같은 동사이다.",
+      "strongest_objection_ko": "\"네 백성에게\"는 \"네 백성의 집\"으로도 볼 수 있다.",
+      "current_opinion_ko": "MT의 차례대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:3이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.7.29",
+      "hebrew_sha256": "4b1b4aa10e568acd3b894579412d47b3b65c3e39d1c027460e75a6903a308ec9",
+      "translations": {
+        "ko": "개구리들이 너와 네 백성과 네 모든 신하에게로 올라올 것이다.\"'\"",
+        "en": "On you and on your people and on all your servants the frogs will come up.\"'\""
+      },
+      "reason_ko": "28절은 주로 집과 살림을 들고, 여기서는 사람만 든다.",
+      "strongest_objection_ko": "בְּ는 \"위로\"도 \"가운데로\"도 될 수 있다.",
+      "current_opinion_ko": "사람에게 올라오는 것으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:4이다. Qere/Ketiv나 본문 차이가 아니다."
+    }
+  ]
+}
