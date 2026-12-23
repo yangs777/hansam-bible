@@ -1,0 +1,347 @@
+{
+  "unit_id": "exod.12.35-51",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:59:41Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.12.35-51.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.12.36",
+        "question_ko": "MT \"이집트 사람들이 그들이 달라는 대로 내주었다\"(וַיַּשְׁאִלוּם, 히필 복수) 대 열어 본 칠십인역 \"그들이 그들에게 꾸어 주었다\"(ἔχρησαν αὐτοῖς). 같은 히브리어를 옮긴 방식의 차이일 수 있다."
+      },
+      {
+        "verses": "Exod.12.40",
+        "question_ko": "MT \"이집트에서 산\"(בְּמִצְרָיִם) 대 열어 본 칠십인역 \"이집트 땅과 가나안 땅에서 산\"(ἐν γῇ Αἰγύπτῳ καὶ ἐν γῇ Χαναάν). 사백삼십 년에 가나안에서 산 때까지 들어가는지가 달라진다. 각주 후보."
+      },
+      {
+        "verses": "Exod.12.41",
+        "question_ko": "MT \"바로 이날에\"(בְּעֶצֶם הַיּוֹם הַזֶּה)가 열어 본 칠십인역에는 없다. 칠십인역 절 끝의 \"밤에\"(νυκτός)는 42절 첫머리의 \"밤\"(לֵיל)에 해당하는 말로, 절 나눔의 차이일 수 있다."
+      },
+      {
+        "verses": "Exod.12.46",
+        "question_ko": "MT \"너는 가지고 나가지 마라\"(단수 תוֹצִיא) 뒤에 \"너희는 꺾지 마라\"(복수)가 온다. 열어 본 칠십인역은 둘 다 복수이다(ἐξοίσετε … συντρίψετε)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:57:46.911585+00:00",
+        "excerpt": "Exod.12.37 כְּשֵׁשׁ־מֵאוֹת אֶלֶף רַגְלִי ; Exod.12.40 אֲשֶׁר יָשְׁבוּ בְּמִצְרָיִם שְׁלֹשִׁים שָׁנָה וְאַרְבַּע מֵאוֹת שָׁנָה ; Exod.12.42 לֵיל שִׁמֻּרִים (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 12 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO12.htm",
+        "accessed_utc": "2026-12-23T10:46:15Z",
+        "excerpt": "36 ἔχρησαν αὐτοῖς· καὶ ἐσκύλευσαν τοὺς Αἰγυπτίους ; 40 Ἡ δὲ κατοίκησις τῶν υἱῶν Ἰσραὴλ, ἣν κατῴκησαν ἐν γῇ Αἰγύπτῳ καὶ ἐν γῇ Χαναὰν, ἔτη τετρακόσια τριάκοντα ; 41 μετὰ τὰ τετρακόσια τριάκοντα ἔτη, ἐξῆλθε πᾶσα ἡ δύναμις Κυρίου ἐκ γῆς Αἰγύπτου νυκτός ; 42 Προφυλακή ἐστι τῷ Κυρίῳ ; 46 οὐκ ἐξοίσετε ἐκ τῆς οἰκίας τῶν κρεῶν ἔξω· καὶ ὀστοῦν οὐ συντρίψετε ἀπʼ αὐτοῦ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 40절의 칠십인역은 햇수가 길어 보이는 문제를 푼 것일 수 있어 각주에 둔다. 36·41·46절의 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "12:45와 48-49절 ko 같은 말로 옮겨 어긋나 보임",
+        "12:42 en 지키는 이 모호, ko \"드리는\"",
+        "12:36 대조 항목의 주어",
+        "12:39 ko 까닭 누락, \"못하였다\"",
+        "12:35-36 때의 차이",
+        "12:37 ko, 12:38 en 부자연",
+        "12:50 \"그대로\"가 두 번"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "밝힘",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "12:36·42·45·39·37",
+        "12:36 다른 본문이 아닐 수 있음",
+        "12:41 \"밤에\"는 절 나눔 문제일 수 있음",
+        "12:41 ko 두 때를 합침",
+        "12:42·48 en 기존 번역과 비슷(기억에 따른 지적)",
+        "12:45 \"잠시\"는 근거 없음",
+        "12:49 en 부자연"
+      ],
+      "fixed": [
+        "A와 같이",
+        "밝힘",
+        "고침",
+        "고침",
+        "새로 씀",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.12.35",
+      "hebrew_sha256": "cac4a5245c6c3586a9803b4a9b21b8ff3d2cc768d76bc4cf15cb0b4c90fee71f",
+      "translations": {
+        "ko": "이스라엘 자손은 모세의 말대로 하여, 이집트 사람들에게 은붙이와 금붙이와 옷을 달라고 하였다.",
+        "en": "The children of Israel had done as Moses said: they had asked the Egyptians for articles of silver, articles of gold, and clothing."
+      },
+      "reason_ko": "3:22와 11:2의 말씀이 이루어진다. 옷은 3:22에 나온다.",
+      "strongest_objection_ko": "히브리어는 \"~하였었다\"인지 \"~하였다\"인지 가리지 않는다. 영어는 35-36절을 앞선 일로 옮겼고, 한국어는 이야기 차례대로 옮겼다.",
+      "current_opinion_ko": "3:22와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "채택본이 3:22의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.36",
+      "hebrew_sha256": "35c594f0c9ddd1f6612148b6bed0a101c2657adce29961c1eddbe71dbf504861",
+      "translations": {
+        "ko": "여호와께서 그 백성이 이집트 사람들의 눈에 들게 하셔서, 이집트 사람들이 그들이 달라는 대로 내주었다. 이렇게 그들은 이집트를 빈털터리로 만들었다.",
+        "en": "YHWH had given the people favor in the eyes of the Egyptians, who granted them what they asked. So they stripped Egypt bare."
+      },
+      "reason_ko": "3:21-22와 같은 낱말들로 약속이 이루어졌음을 보인다.",
+      "strongest_objection_ko": "הִשְׁאִיל은 \"구하는 것을 주다\"로도 \"빌려주다\"로도 읽힌다.",
+      "current_opinion_ko": "\"달라는 대로 내주다/granted\"로 옮긴다.",
+      "reconsider_if_ko": "낱말의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"빌려주었다\".",
+          "en": "Or \"lent to them.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.12.37",
+      "hebrew_sha256": "6b24fe28cbf69631f0cfc2be65cd616b1448f66c28edb67e8f2a46eb5a0be9f6",
+      "translations": {
+        "ko": "이스라엘 자손이 라암셋을 떠나 숙곳으로 갔다. 어린것들 말고도 걸어서 가는 남자가 육십만 명쯤 되었다.",
+        "en": "The children of Israel set out from Rameses for Succoth, about six hundred thousand men on foot, not counting the little ones."
+      },
+      "reason_ko": "라암셋은 1:11에서 이스라엘이 지은 성읍이다.",
+      "strongest_objection_ko": "אֶלֶף는 \"천\"이며, \"가문, 무리\"로 보아 수를 작게 잡는 풀이도 있다. טַף가 여자까지 담는지 뚜렷하지 않다.",
+      "current_opinion_ko": "\"육십만/six hundred thousand\"으로 옮긴다.",
+      "reconsider_if_ko": "אֶלֶף의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.38",
+      "hebrew_sha256": "d40d5b5c672d607ec88758cb1f6bce617d758cca8b61284eb202ba474b6b3b2b",
+      "translations": {
+        "ko": "또 섞인 무리도 많이 그들과 함께 올라갔으며, 양 떼와 소 떼, 곧 가축도 매우 많았다.",
+        "en": "A large mixed company also went up with them, and flocks and herds, livestock in very great number."
+      },
+      "reason_ko": "이스라엘 자손이 아닌 이들도 함께 나간다. \"무거운\"(כָּבֵד)은 재앙 이야기에 되풀이된 낱말이다.",
+      "strongest_objection_ko": "עֵרֶב \"섞인 무리\"가 누구인지 본문은 밝히지 않는다. 두 언어 모두 \"무거운\"을 \"많은\"으로 풀었다.",
+      "current_opinion_ko": "낮추는 말 없이 \"섞인 무리\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.39",
+      "hebrew_sha256": "096da0b7b1d4a45dc6dc959aa9f10229e99ad5e34e5787a2b3a2129a66a2caed",
+      "translations": {
+        "ko": "그들은 이집트에서 가지고 나온 반죽으로 누룩 없는 납작한 빵을 구웠다. 반죽이 부풀지 않았기 때문이다. 이는 그들이 이집트에서 쫓겨나느라 지체할 수 없었고, 자기들이 먹을 것도 마련하지 않았기 때문이다.",
+        "en": "They baked the dough that they had brought out of Egypt into flat cakes of unleavened bread, since it had not risen; for they had been driven out of Egypt and could not linger, nor had they prepared any provisions for themselves."
+      },
+      "reason_ko": "\"쫓겨나다\"는 6:1과 11:1의 말씀이 이루어진 것이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "까닭을 잇는 말을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.40",
+      "hebrew_sha256": "85d6f636947eeba2e7ac298fd674ee30a989164ff55eb82a5bbdf149732f7dba",
+      "translations": {
+        "ko": "이스라엘 자손이 이집트에서 산 기간은 사백삼십 년이었다.",
+        "en": "The time that the children of Israel had lived in Egypt was four hundred and thirty years."
+      },
+      "reason_ko": "창세기 15:13의 \"사백 년\"과 견줄 수 있다.",
+      "strongest_objection_ko": "6:16-20의 나이들과 어떻게 맞는지는 본문이 풀어 주지 않는다.",
+      "current_opinion_ko": "MT를 따르고 각주를 둔다.",
+      "reconsider_if_ko": "\"가나안 땅\"을 가진 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"이집트 땅과 가나안 땅에서 산 기간\"으로 읽는다.",
+          "en": "The Septuagint text consulted has \"in the land of Egypt and in the land of Canaan.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.12.41",
+      "hebrew_sha256": "52d7d9709cb4bd256c19b79c74a3e4a520e33a49a9aac8993c2e3fc5a599ad8b",
+      "translations": {
+        "ko": "사백삼십 년이 끝났을 때, 바로 그날에 여호와의 모든 부대가 이집트 땅에서 나왔다.",
+        "en": "At the end of four hundred and thirty years, on that very day, all the divisions of YHWH went out from the land of Egypt."
+      },
+      "reason_ko": "이스라엘이 \"여호와의 부대\"로 불린다. \"부대\"는 6:26, 7:4, 12:17의 말이다.",
+      "strongest_objection_ko": "\"바로 그날\"이 사백삼십 년이 꽉 찬 날인지, 유월절 다음 날인지 뚜렷하지 않다.",
+      "current_opinion_ko": "히브리어처럼 두 때를 나란히 두고 정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.42",
+      "hebrew_sha256": "d9460708f02f234b932e0fa65b7097ad2fc8d274620abfedd48879b5cd8573bf",
+      "translations": {
+        "ko": "그 밤은 여호와께서 그들을 이집트 땅에서 이끌어 내시려고 지키신 밤이다. 이 밤은 여호와의 밤으로, 모든 이스라엘 자손이 대대로 지켜야 할 밤이다.",
+        "en": "That was a night when YHWH kept watch, to bring them out of the land of Egypt; this night belongs to YHWH, a night for all the children of Israel to keep watch throughout their generations."
+      },
+      "reason_ko": "שִׁמֻּרִים \"지킴\"이 두 번 나온다. 앞은 여호와께서, 뒤는 이스라엘이 지킨다.",
+      "strongest_objection_ko": "לַיהוָה가 \"여호와께서 지키신\"인지 \"여호와를 위하여 지키는\"인지 갈린다. שִׁמֻּרִים은 드문 말이다.",
+      "current_opinion_ko": "앞은 여호와의 지키심, 뒤는 이스라엘의 지킴으로 옮긴다.",
+      "reconsider_if_ko": "이 구절에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"여호와를 위하여 지키는 밤이다\".",
+          "en": "Or \"a night to be watched for YHWH.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.12.43",
+      "hebrew_sha256": "2342d8689a5e96166ead06082c370c57db024db00c1683ed48c819d7b27c506d",
+      "translations": {
+        "ko": "여호와께서 모세와 아론에게 말씀하셨다. \"유월절의 규례는 이러하다. 이방 사람은 아무도 그것을 먹지 못한다.",
+        "en": "YHWH said to Moses and Aaron, \"This is the statute of the Passover: no foreigner is to eat of it."
+      },
+      "reason_ko": "누가 먹을 수 있는지를 정한다.",
+      "strongest_objection_ko": "בֶּן־נֵכָר는 \"이방의 아들\"이다. 48절의 \"나그네\"와 다르다.",
+      "current_opinion_ko": "\"이방 사람/foreigner\"과 \"나그네/sojourner\"를 가려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.44",
+      "hebrew_sha256": "2cd6e230a6ad3e4b53bb90b762e41206f43e4f3cea0573f37bd8056bc56400c2",
+      "translations": {
+        "ko": "그러나 돈으로 산 남종은 네가 할례를 베푼 뒤에야 그것을 먹을 수 있다.",
+        "en": "But any man's slave, bought with money, may eat of it once you have circumcised him."
+      },
+      "reason_ko": "창세기 17:12-13의 할례 규정과 같은 말이 나온다.",
+      "strongest_objection_ko": "한국어는 \"어떤 사람의\"를 드러내지 않았다.",
+      "current_opinion_ko": "사람을 사고판 제도를 가리지 않고 적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.45",
+      "hebrew_sha256": "63ee9a7a58e2022e778c8bfc2bf26415455c43bbc487b1055989c9e85f1b44a2",
+      "translations": {
+        "ko": "거류민과 품꾼은 그것을 먹지 못한다.",
+        "en": "A resident outsider or a hired worker is not to eat of it."
+      },
+      "reason_ko": "함께 사는 외부인과 삯을 받는 이를 나란히 든다.",
+      "strongest_objection_ko": "תּוֹשָׁב와 48절의 גֵּר가 어떻게 다른지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "두 낱말을 가려 옮긴다.",
+      "reconsider_if_ko": "채택본이 תּוֹשָׁב의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.46",
+      "hebrew_sha256": "06992b005d4f4768b4ee0ddbf17c8ab88bb90d0b3839258170c0ac2affdd6c21",
+      "translations": {
+        "ko": "그것은 한 집에서 먹어야 한다. 그 고기를 조금도 집 밖으로 가지고 나가지 마라. 그 뼈를 꺾지 마라.",
+        "en": "In one house it is to be eaten; you shall not carry any of the meat outside the house, and you shall not break a bone of it."
+      },
+      "reason_ko": "한 집에서 온전한 짐승을 함께 먹는다.",
+      "strongest_objection_ko": "\"가지고 나가다\"는 단수, \"꺾다\"는 복수이다.",
+      "current_opinion_ko": "같은 명령으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.47",
+      "hebrew_sha256": "f71d0ba22d199679264762ffdb2270720de21a9beec1962d717cefcf9156200d",
+      "translations": {
+        "ko": "이스라엘의 온 회중이 그것을 지켜야 한다.",
+        "en": "The whole congregation of Israel is to keep it."
+      },
+      "reason_ko": "3절의 \"온 회중\"으로 돌아온다.",
+      "strongest_objection_ko": "히브리어는 \"그것을 하다\"이다.",
+      "current_opinion_ko": "\"지키다/keep\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.48",
+      "hebrew_sha256": "2d113c6d62d3385303d50e209f3dca63a3c54e70588a8a80b97b8c3ab6c7cbcf",
+      "translations": {
+        "ko": "나그네가 너와 함께 머물러 살면서 여호와께 유월절을 지키려고 하면, 그에게 속한 모든 남자가 할례를 받아야 한다. 그런 뒤에야 그가 가까이 나아와 그것을 지킬 수 있으며, 그는 그 땅에서 난 사람과 같이 될 것이다. 그러나 할례받지 않은 사람은 아무도 그것을 먹지 못한다.",
+        "en": "If a sojourner is living with you and would keep the Passover to YHWH, every male of his must be circumcised. After that he may approach and keep it, and he will count as a native of the land. No one uncircumcised, however, is to eat of it."
+      },
+      "reason_ko": "나그네에게도 길이 열린다. \"나그네\"는 19절의 말이다.",
+      "strongest_objection_ko": "\"너\"는 단수이다. \"지키려고\"는 히브리어로 \"지키면\"이다.",
+      "current_opinion_ko": "문맥에 맞추어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.49",
+      "hebrew_sha256": "aed64af90c04efbf8f8df13c263b3484f0e056e9e75fc67fee94b98265159e2d",
+      "translations": {
+        "ko": "그 땅에서 난 사람에게나 너희 가운데 머물러 사는 나그네에게나 법은 하나이다.\"",
+        "en": "The same law is to apply to the native and to the sojourner who lives among you.\""
+      },
+      "reason_ko": "토박이와 나그네가 같은 법 아래 있다.",
+      "strongest_objection_ko": "תּוֹרָה는 \"법, 가르침\"이다.",
+      "current_opinion_ko": "\"법/law\"으로 둔다.",
+      "reconsider_if_ko": "채택본이 תּוֹרָה의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.50",
+      "hebrew_sha256": "c6d1e2f2a818b5f4f328c0c45d9ed1adbd19b5eb8116f261573909f07f5d63e4",
+      "translations": {
+        "ko": "모든 이스라엘 자손이 행하였다. 여호와께서 모세와 아론에게 명령하신 대로, 그들은 그대로 하였다.",
+        "en": "All the children of Israel acted; just as YHWH had commanded Moses and Aaron, so they did."
+      },
+      "reason_ko": "28절과 같은 틀이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.51",
+      "hebrew_sha256": "a25089e55e14248f53f89db514a2ff87f8f90eb1d0b762788271d45779c53c7a",
+      "translations": {
+        "ko": "바로 그날에 여호와께서 이스라엘 자손을 그 부대대로 이집트 땅에서 이끌어 내셨다.",
+        "en": "On that very day YHWH brought the children of Israel out of the land of Egypt by their divisions."
+      },
+      "reason_ko": "6:26의 \"부대대로 이끌어 내어라\"가 이루어졌음을 밝히며 맺는다.",
+      "strongest_objection_ko": "문장이 13:1로 이어진다고 볼 수도 있다.",
+      "current_opinion_ko": "41절과 짝을 이루는 맺음말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
