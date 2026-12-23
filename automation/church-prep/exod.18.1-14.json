@@ -1,0 +1,307 @@
+{
+  "unit_id": "exod.18.1-14",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:27:38Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.18.1-14.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.18.1",
+        "question_ko": "MT \"하나님께서 모세에게, 그리고 그의 백성 이스라엘에게 하신 모든 일\" 대 열어 본 칠십인역 \"주께서 자기 백성 이스라엘에게 하신 모든 일\"(ὅσα ἐποίησε Κύριος Ἰσραὴλ τῷ ἑαυτοῦ λαῷ). \"모세에게\"가 없고 \"하나님\"이 \"주\"이다."
+      },
+      {
+        "verses": "Exod.18.6",
+        "question_ko": "MT \"자네 장인 나 이드로가 자네에게 왔네\"(אֲנִי, 이드로 자신의 말) 대 열어 본 칠십인역 \"모세에게 전해졌다. 보라, 당신의 장인 이드로가 당신에게 온다\"(Ἀνηγγέλη δὲ Μωυσῇ, λέγοντες, ἰδοὺ). 7절에서 모세가 맞으러 나가므로 말을 전한 이가 있었다는 쪽이 매끄럽다. 각주 후보."
+      },
+      {
+        "verses": "Exod.18.9",
+        "question_ko": "MT \"기뻐하였다\"(וַיִּחַדְּ) 대 열어 본 칠십인역 \"크게 놀랐다\"(Ἐξέστη)."
+      },
+      {
+        "verses": "Exod.18.10",
+        "question_ko": "MT 뒷부분 \"이집트의 손 아래에서 그 백성을 건져 내신\"이 열어 본 칠십인역에는 없다. 또 \"여러분을\" 대 \"그들을\"(αὐτοὺς)이다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:26:02.368419+00:00",
+        "excerpt": "Exod.18.6 אֲנִי חֹתֶנְךָ יִתְרוֹ בָּא אֵלֶיךָ ; Exod.18.9 וַיִּחַדְּ יִתְרוֹ עַל כָּל־הַטּוֹבָה ; Exod.18.11 כִּי בַדָּבָר אֲשֶׁר זָדוּ עֲלֵיהֶם (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 18 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO18.htm",
+        "accessed_utc": "2026-12-23T12:26:07Z",
+        "excerpt": "1 πάντα ὅσα ἐποίησε Κύριος Ἰσραὴλ τῷ ἑαυτοῦ λαῷ ; 6 Ἀνηγγέλη δὲ Μωυσῇ, λέγοντες, ἰδοὺ ὁ γαμβρός σου Ἰοθὸρ παραγίνεται πρὸς σέ ; 9 Ἐξέστη δὲ Ἰοθὸρ ; 10 Καὶ εἶπεν Ἰοθὸρ, εὐλογητὸς Κύριος, ὅτι ἐξείλατο αὐτοὺς ἐκ χειρὸς Αἰγυπτίων καὶ ἐκ χειρὸς Φαραώ. 11 Νῦν ἔγνων",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 6절의 칠십인역은 뜻이 매끄러우나, 그 때문에 고친 것일 수도 있어 각주에 둔다. 10절의 되풀이가 칠십인역에 없는 것은 같은 말이 겹쳐 빠졌거나 줄인 것일 수 있다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "18:8 노트가 부정확, 18:10 en \"you all\"",
+        "18:12 ko \"먹으려고 왔다\"",
+        "18:6 이문 설명과 각주의 인용이 덜 정확함",
+        "18:14 ko \"도대체\"는 더해진 말",
+        "18:5 ko 광야와 산을 같은 곳으로 읽히게 함",
+        "18:1 ko \"그의 백성\"이 모세의 백성으로 읽힘",
+        "18:11 각주 ko/en 어긋남, 넣은 말을 밝히지 않음"
+      ],
+      "fixed": [
+        "고치고 각주를 더함",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "18:2 ko \"데리고 왔다\"를 밝히지 않음",
+        "18:11 ko \"이스라엘에게\"는 더해진 말",
+        "18:5·6·11·12·14",
+        "18:1·4·13·14 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "고치고 밝힘",
+        "고치고 밝힘",
+        "A와 같이 고침",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.18.1",
+      "hebrew_sha256": "a680c9e3c7fbf68a61def53a08bf299d3ad55fcde0db0a9376174d543d65e0da",
+      "translations": {
+        "ko": "미디안의 제사장이며 모세의 장인인 이드로가, 하나님께서 모세에게, 그리고 그의 백성 이스라엘에게 하신 모든 일, 곧 여호와께서 이스라엘을 이집트에서 이끌어 내신 일을 들었다.",
+        "en": "Jethro, priest of Midian and father-in-law of Moses, heard everything that God had done for Moses and for his people Israel: that YHWH had brought Israel out of Egypt."
+      },
+      "reason_ko": "3:1의 이드로가 다시 나온다. \"하나님\"과 \"여호와\"가 한 절에 함께 나온다.",
+      "strongest_objection_ko": "\"그의 백성\"이 하나님의 백성인지 모세의 백성인지 갈린다. כִּי는 \"이끌어 내셨기 때문에\"로도 읽힌다.",
+      "current_opinion_ko": "\"그의/his\"로 두어 정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.2",
+      "hebrew_sha256": "7381e15f63512200af1b6829dab4d3009ee3cf81f64911dcc1eb42a511a81eb1",
+      "translations": {
+        "ko": "모세의 장인 이드로는 모세의 아내 십보라를, 그가 돌려보내진 뒤에 맡아 있다가 데리고 나섰다.",
+        "en": "Jethro, Moses' father-in-law, took Zipporah, the wife of Moses, after she had been sent away,"
+      },
+      "reason_ko": "4:20에서 함께 길을 떠났던 십보라가 여기서 다시 나온다.",
+      "strongest_objection_ko": "שִׁלּוּחֶיהָ는 \"그를 보냄\"으로, 언제 왜 보냈는지, 이혼을 뜻하는지 밝히지 않는다. 히브리어는 \"데려왔다\"(לקח) 한 마디이며, 한국어의 \"맡아 있다가\"와 \"나섰다\"는 뜻이 통하도록 넣은 말이다.",
+      "current_opinion_ko": "\"돌려보내다/sent away\"로 두고 이혼이라 풀지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.3",
+      "hebrew_sha256": "89826958c220dfb010cb7fcd629a93c6be554859cc212aa4a4979299640bc239",
+      "translations": {
+        "ko": "그의 두 아들도 데리고 나섰다. 한 아들의 이름은 게르솜이었는데, 모세가 \"내가 낯선 땅에서 나그네가 되었다\" 하고 말하였기 때문이다.",
+        "en": "together with her two sons. The name of the one was Gershom, for he had said, \"I have become a sojourner in a land not my own\";"
+      },
+      "reason_ko": "2:22의 말을 다시 가져온다.",
+      "strongest_objection_ko": "\"그의 두 아들\"은 히브리어로 십보라의 아들들이다. 한국어의 \"그\"는 가리지 못한다.",
+      "current_opinion_ko": "2:22의 번역과 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"그 여자의 두 아들\".",
+          "en": "Hebrew \"her two sons,\" that is, Zipporah's."
+        }
+      ]
+    },
+    {
+      "id": "Exod.18.4",
+      "hebrew_sha256": "5025711818f240e12b98cdd7ba42b377cc206f711c127148a3f52e740b36c106",
+      "translations": {
+        "ko": "다른 아들의 이름은 엘리에셀이었는데, \"내 아버지의 하나님께서 나의 도움이 되셔서 바로의 칼에서 나를 건져 내셨다\" 하고 말하였기 때문이다.",
+        "en": "and the name of the other was Eliezer, for \"my father's God was my help, and he delivered me from Pharaoh's sword.\""
+      },
+      "reason_ko": "엘리에셀은 \"나의 하나님은 도움\"이라는 뜻으로 이어진다. \"바로의 칼\"은 2:15의 일이다.",
+      "strongest_objection_ko": "히브리어에는 \"말하였다\"가 없다.",
+      "current_opinion_ko": "3절에서 이어지는 말로 보아 한국어에만 넣는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.5",
+      "hebrew_sha256": "abeff16f26f9d0802a267d036bc4bb6653207085f280a62076eac6b04092b112",
+      "translations": {
+        "ko": "모세의 장인 이드로가 모세의 아들들과 아내와 함께, 모세가 진을 치고 있는 하나님의 산 곁 광야로 모세에게 왔다.",
+        "en": "Jethro, Moses' father-in-law, came with Moses' sons and his wife to Moses, to the wilderness where he was camped, at the mountain of God."
+      },
+      "reason_ko": "3:1의 \"하나님의 산\"이다. 3:12의 말씀이 이루어질 곳이다.",
+      "strongest_objection_ko": "19:1-2에서야 시내에 이르렀다고 하므로 때의 차례가 뚜렷하지 않다. 히브리어는 \"그의 아들들과 그의 아내\"이다.",
+      "current_opinion_ko": "차례를 바로잡지 않고 적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.6",
+      "hebrew_sha256": "3853171c2497c3284aa621e0f51b2551d258b10ef94d9a26cf8dd4f45f250861",
+      "translations": {
+        "ko": "그가 모세에게 말을 전하였다. \"자네 장인 나 이드로가 자네에게 왔네. 자네 아내와 그의 두 아들도 함께 왔네.\"",
+        "en": "He sent word to Moses, \"I, your father-in-law Jethro, have come to you, with your wife and her two sons with her.\""
+      },
+      "reason_ko": "7절에서 모세가 맞으러 나가므로, 사람을 시켜 전한 말로 본다.",
+      "strongest_objection_ko": "히브리어는 \"말하였다\"이며 전한 사람은 나오지 않는다. בָּא는 \"오고 있다\"로도 \"왔다\"로도 읽힌다.",
+      "current_opinion_ko": "MT를 따르고 칠십인역을 각주에 둔다.",
+      "reconsider_if_ko": "\"보라\"로 읽는 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"말하였다\". 열어 본 칠십인역은 \"모세에게 이런 말이 전해졌다. '보십시오, 당신의 장인 이드로가 당신에게 옵니다'\"로 읽는다.",
+          "en": "Hebrew \"said.\" The Septuagint text consulted has \"It was reported to Moses, 'Look, your father-in-law Jethro is coming to you.'\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.18.7",
+      "hebrew_sha256": "d54b88842e7839f87338d5cd46579fd68824e137b967b83d5f8e04ca2faedf6d",
+      "translations": {
+        "ko": "모세가 장인을 맞으러 나가 엎드려 절하고 그에게 입 맞추었다. 두 사람은 서로 안부를 묻고 천막으로 들어갔다.",
+        "en": "Moses went out to meet his father-in-law; he bowed down and kissed him. Each asked after the other's well-being, and they went into the tent."
+      },
+      "reason_ko": "가족을 맞는 인사의 차례가 하나하나 나온다.",
+      "strongest_objection_ko": "십보라와 아들들과의 만남은 적혀 있지 않다.",
+      "current_opinion_ko": "빠진 것을 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.8",
+      "hebrew_sha256": "8c97b28f5a1607b8ac9e5ed72a3a7daf6c9a2d00fa8cab0b5314b537976cf0ad",
+      "translations": {
+        "ko": "모세는 장인에게, 여호와께서 이스라엘을 위하여 바로와 이집트에 하신 모든 일과 길에서 그들이 겪은 모든 고생, 그리고 여호와께서 그들을 건져 내신 일을 이야기하였다.",
+        "en": "Moses recounted to his father-in-law everything YHWH had done to Pharaoh and to Egypt on Israel's account, all the hardship that had befallen them along the way, and how YHWH had delivered them."
+      },
+      "reason_ko": "\"건져 내다\"(נצל)가 4, 8, 9, 10절에 나온다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "그 낱말을 한 가지로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.9",
+      "hebrew_sha256": "419b7aaac35610e438ecc0b4f11436ff0b0933c0dfe1454600fb4545dfab2747",
+      "translations": {
+        "ko": "이드로는 여호와께서 이스라엘에게 베푸신 모든 좋은 일, 곧 이스라엘을 이집트의 손에서 건져 내신 일을 기뻐하였다.",
+        "en": "Jethro rejoiced over all the good that YHWH had done for Israel in delivering them from the hand of Egypt."
+      },
+      "reason_ko": "חָדָה \"기뻐하다\"는 드문 말이다.",
+      "strongest_objection_ko": "\"이스라엘\"을 받는 말은 단수 \"그를\"이다.",
+      "current_opinion_ko": "MT를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.10",
+      "hebrew_sha256": "895551be60e87324fef2cea54635faf8db72b1dd4ba82c78327c7a115c3803cb",
+      "translations": {
+        "ko": "이드로가 말하였다. \"자네들을 이집트의 손과 바로의 손에서 건져 내시고, 이 백성을 이집트의 손 아래에서 건져 내신 여호와는 복되시네.",
+        "en": "Jethro said, \"Blessed be YHWH, who delivered you from the hand of Egypt and from the hand of Pharaoh, who delivered the people from under the hand of Egypt."
+      },
+      "reason_ko": "미디안의 제사장이 여호와를 찬양한다.",
+      "strongest_objection_ko": "\"건져 내신\"이 두 번 되풀이된다. 앞의 \"자네들\"은 복수로 모세와 아론, 또는 온 백성이다.",
+      "current_opinion_ko": "되풀이를 줄이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"자네들\"은 히브리어로 복수 \"너희\"이다.",
+          "en": "\"You\" is plural in Hebrew."
+        }
+      ]
+    },
+    {
+      "id": "Exod.18.11",
+      "hebrew_sha256": "d8ff776167cd579fc2cbf99430d12d274c6ac5d80a82b47523686355efe1bb06",
+      "translations": {
+        "ko": "이제 나는 여호와께서 모든 신보다 크심을 아네. 그들이 그 백성에게 교만하게 군 바로 그 일에서 그것이 드러났네.\"",
+        "en": "Now I know that YHWH is greater than all the gods, for in the very matter in which they acted arrogantly against them …\""
+      },
+      "reason_ko": "\"여호와를 알다\"가 이집트를 지나 이드로에게 이른다.",
+      "strongest_objection_ko": "히브리어는 문장이 끝맺지 않은 것처럼 보인다. \"그것이 드러났네\"는 한국어에서 뜻이 통하도록 넣은 말이며, \"그 백성에게\"는 히브리어로 \"그들에게\"이다. \"그들\"이 이집트 사람인지 신들인지도 뚜렷하지 않다.",
+      "current_opinion_ko": "영어는 끊긴 대로, 한국어는 채워 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 문장은 끝맺지 않은 것처럼 보인다. \"그것이 드러났네\"는 뜻이 통하도록 넣은 말이다.",
+          "en": "The Hebrew sentence appears to be incomplete."
+        }
+      ]
+    },
+    {
+      "id": "Exod.18.12",
+      "hebrew_sha256": "e5721f77b2baaac725e51a977b479c77e9f4d9ac267bec5605fbc1a7a3b6032b",
+      "translations": {
+        "ko": "모세의 장인 이드로가 번제물과 제물들을 하나님께 가져왔다. 아론과 이스라엘의 모든 장로가 하나님 앞에서 모세의 장인과 함께 음식을 먹으려고 왔다.",
+        "en": "Then Jethro, Moses' father-in-law, took a burnt offering and sacrifices for God; and Aaron and all the elders of Israel came to eat bread with Moses' father-in-law before God."
+      },
+      "reason_ko": "이방의 제사장과 이스라엘의 장로들이 한자리에서 먹는다.",
+      "strongest_objection_ko": "לקח는 \"가져오다, 마련하다\"이며, 이드로가 직접 제사를 드렸는지는 밝히지 않는다. 모세의 이름이 먹은 이들 가운데 나오지 않는다. \"빵\"은 음식 전체를 가리킬 수 있다.",
+      "current_opinion_ko": "두 언어 모두 \"드렸다\"라고 정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.13",
+      "hebrew_sha256": "b5f6ede7c87909b552ef7478af7de7881ea8c35cd30f90ee449e7e1ff77bdbfa",
+      "translations": {
+        "ko": "이튿날 모세가 백성을 재판하려고 앉으니, 백성은 아침부터 저녁까지 모세 곁에 서 있었다.",
+        "en": "The next day Moses took his seat to judge the people, and the people stood by Moses from morning until evening."
+      },
+      "reason_ko": "앉은 한 사람과 선 온 백성이 맞서 그려진다.",
+      "strongest_objection_ko": "שָׁפַט는 \"재판하다\"뿐 아니라 \"다스리다\"도 뜻한다.",
+      "current_opinion_ko": "16절의 다툼을 가리는 일에 맞추어 \"재판하다/judge\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.14",
+      "hebrew_sha256": "f3ceb2209e6c0c7d53ae250832b6f32ebffbb2570b8af65652827835accddcb2",
+      "translations": {
+        "ko": "모세의 장인은 모세가 백성을 위하여 하는 모든 일을 보고 말하였다. \"자네가 백성을 위하여 하는 이 일이 무엇인가? 어찌하여 자네는 혼자 앉아 있고, 온 백성은 아침부터 저녁까지 자네 곁에 서 있는가?\"",
+        "en": "Moses' father-in-law saw everything he was doing for the people and said, \"What is this thing that you are doing for the people? Why do you sit alone, with all the people standing by you from morning until evening?\""
+      },
+      "reason_ko": "\"혼자\"(לְבַדֶּךָ)가 18절에서도 되풀이된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "4:18처럼 이드로의 말을 하게체로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
