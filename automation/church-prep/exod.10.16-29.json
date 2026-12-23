@@ -1,0 +1,312 @@
+{
+  "unit_id": "exod.10.16-29",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:51:50Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.10.16-29.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.10.18",
+        "question_ko": "MT는 \"그가 나갔다\"(וַיֵּצֵא)로 주어를 밝히지 않는다. 열어 본 칠십인역은 \"모세\"(Μωυσῆς)를 적는다."
+      },
+      {
+        "verses": "Exod.10.19",
+        "question_ko": "MT \"갈대 바다\"(יָמָּה סּוּף) 대 열어 본 칠십인역 \"홍해\"(τὴν ἐρυθρὰν θαλάσσαν, 페이지 표기대로). 같은 바다를 가리키는 이름의 차이로 보인다. 각주 후보."
+      },
+      {
+        "verses": "Exod.10.21",
+        "question_ko": "MT \"어둠을 더듬게/만져지게 하여라\"(וְיָמֵשׁ חֹשֶׁךְ)를 열어 본 칠십인역은 \"만져지는 어둠\"(ψηλαφητὸν σκότος)으로 옮긴다. 다른 본문이라기보다 MT의 한 풀이로 본다."
+      },
+      {
+        "verses": "Exod.10.22",
+        "question_ko": "MT \"캄캄한 어둠\"(חֹשֶׁךְ־אֲפֵלָה) 대 열어 본 칠십인역 \"어둠, 캄캄함, 폭풍\"(σκότος γνόφος, θύελλα)."
+      },
+      {
+        "verses": "Exod.10.23",
+        "question_ko": "MT \"자기 자리에서 일어나지\"(מִתַּחְתָּיו) 대 열어 본 칠십인역 \"자기 침상에서 일어나지\"(ἐκ τῆς κοίτης αὐτοῦ)."
+      },
+      {
+        "verses": "Exod.10.24",
+        "question_ko": "MT \"모세를 불러\"(אֶל־מֹשֶׁה) 대 열어 본 칠십인역 \"모세와 아론을 불러\"(Μωυσῆν καὶ Ἀαρὼν). 또 칠십인역은 \"너희 하나님\"(τῷ Θεῷ ὑμῶν)도 더한다. 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:50:08.281948+00:00",
+        "excerpt": "Exod.10.19 וַיִּתְקָעֵהוּ יָמָּה סּוּף ; Exod.10.21 וְיָמֵשׁ חֹשֶׁךְ ; Exod.10.24 וַיִּקְרָא פַרְעֹה אֶל־מֹשֶׁה (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 10 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO10.htm",
+        "accessed_utc": "2026-12-23T10:38:24Z",
+        "excerpt": "18 Ἐξῆλθε δὲ Μωυσῆς ἀπὸ Φαραὼ ; 19 ἔβαλεν αὐτὴν εἰς τὴν ἐρυθρὰν θαλάσσαν ; 21 ψηλαφητὸν σκότος ; 22 ἐγένετο σκότος γνόφος, θύελλα ; 23 οὐκ ἐξανέστη οὐδεὶς ἐκ τῆς κοίτης αὐτοῦ ; 24 ἐκάλεσε Φαραὼ Μωυσῆν καὶ Ἀαρὼν, λέγων, Βαδίζετε, λατρεύσατε Κυρίῳ τῷ Θεῷ ὑμῶν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 19절의 이름 차이와 24절의 다른 읽기는 각주에 두고, 18·22·23절의 차이는 기록만 하고 MT를 따른다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "10:28 ko 까닭 누락",
+        "10:21 ko 바람을 예고로 옮김",
+        "10:23 \"사흘\"의 자리, en \"rose\"",
+        "10:17 ko/en \"이 죽음만\"",
+        "10:26 ko \"골라야\"",
+        "10:28 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "새로 씀"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "10:21·23·17·28",
+        "10:19 en 기존 번역과 비슷(기억에 따른 지적)",
+        "10:21 능동 꼴과 칠십인역 언급 없음",
+        "10:19 평가 표현",
+        "10:18 8:26에는 이름이 있음, 절 번호 표시",
+        "헬라어 표기가 발췌와 다름"
+      ],
+      "fixed": [
+        "A와 같이",
+        "새로 씀",
+        "추가",
+        "고침",
+        "고침",
+        "맞춤"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.10.16",
+      "hebrew_sha256": "c0aebcdbb05148b524afe4c1978b4d1b0993f2dc21ad0c0702947d16172d3b5c",
+      "translations": {
+        "ko": "바로가 급히 모세와 아론을 불러 말하였다. \"내가 너희 하나님 여호와께, 그리고 너희에게 죄를 지었다.",
+        "en": "Pharaoh called for Moses and Aaron in haste and said, \"I have sinned against YHWH your God and against you."
+      },
+      "reason_ko": "9:27에 이어 두 번째로 죄를 말한다. 이번에는 \"너희에게\"도 들어간다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "두 대상을 다 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.17",
+      "hebrew_sha256": "db60a062bfb895e646e495b973591d06cfe57be0ea6a4e12f37d5abef349c420",
+      "translations": {
+        "ko": "그러니 이제 부디 이번 한 번만 내 죄를 용서하고, 너희 하나님 여호와께서 이 죽음만은 나에게서 떠나게 하시도록 그분께 간구하여라.\"",
+        "en": "So now, please forgive my sin just this once, and plead with YHWH your God that he take just this death away from me.\""
+      },
+      "reason_ko": "נָשָׂא \"용서하다\"는 글자대로 \"들어 올리다\"이다. 13·19절에서 바람이 메뚜기를 \"실어 가다\"에 쓰인 동사와 같다. \"용서하여라\"는 단수로 모세에게, \"간구하여라\"는 복수로 두 사람에게 하는 말이다.",
+      "strongest_objection_ko": "단수와 복수의 차이가 번역에서 드러나지 않는다. \"이 죽음\"은 메뚜기를 가리킨다.",
+      "current_opinion_ko": "\"이 죽음\"을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.18",
+      "hebrew_sha256": "29f7c32028de97c72fb09c0ff6660c1302ed57d42fd6ccbae01a44eed3ec9f13",
+      "translations": {
+        "ko": "그가 바로에게서 나와 여호와께 간구하였다.",
+        "en": "He went out from Pharaoh and pleaded with YHWH."
+      },
+      "reason_ko": "8:26(히브리어 절 번호)과 거의 같은 말이다. 다만 8:26에는 \"모세\"가 적혀 있다.",
+      "strongest_objection_ko": "주어는 단수이며 이름이 없다. 모세로 본다.",
+      "current_opinion_ko": "이름을 보충하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.19",
+      "hebrew_sha256": "93e865f6703b6853a6d0685785f4957e3b2dc037908aa2c6569509348ce28cf8",
+      "translations": {
+        "ko": "여호와께서 바람을 돌려 매우 강한 서풍이 불게 하셨다. 그 바람이 메뚜기를 실어 가서 갈대 바다에 처넣었다. 이집트의 온 영토에 메뚜기 한 마리도 남지 않았다.",
+        "en": "YHWH turned the wind into a very strong west wind, and it carried off the locusts and thrust them into the Sea of Reeds. In the whole territory of Egypt not a single locust remained."
+      },
+      "reason_ko": "메뚜기를 실어 온 바람(13절)이 바뀌어 실어 간다. 갈대 바다가 여기서 처음 나온다.",
+      "strongest_objection_ko": "רוּחַ־יָם은 \"바다 바람\"으로, 이스라엘에서 보아 서쪽 바람이다. סוּף는 2:3의 \"갈대\"와 같은 낱말이다.",
+      "current_opinion_ko": "\"갈대 바다/Sea of Reeds\"로 두고 각주에 \"홍해\"를 적는다.",
+      "reconsider_if_ko": "채택본이 יַם סוּף의 이름을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "전통적으로 \"홍해\"라고 부른다. 열어 본 칠십인역도 \"홍해\"이다.",
+          "en": "Traditionally \"the Red Sea,\" as in the Septuagint text consulted."
+        }
+      ]
+    },
+    {
+      "id": "Exod.10.20",
+      "hebrew_sha256": "6b6359069ee660cb37d5be65414291654faa91f8deb57bfda7b5d083cb3c2acf",
+      "translations": {
+        "ko": "그러나 여호와께서 바로의 마음을 굳게 하셔서, 그가 이스라엘 자손을 보내지 않았다.",
+        "en": "But YHWH hardened Pharaoh's heart, and he did not let the children of Israel go."
+      },
+      "reason_ko": "9:12와 같은 동사이며 주어는 여호와이다. \"굳게 하다\"(חִזֵּק)는 19절의 \"강한\"(חָזָק) 바람과 같은 어근이다.",
+      "strongest_objection_ko": "같은 어근임이 번역에서 드러나지 않는다.",
+      "current_opinion_ko": "주어를 흐리지 않는다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 동사의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.21",
+      "hebrew_sha256": "7e89134d548c3d3749357bce6395a6a7cb1d3926630b79ad97203fe8d764ebdb",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"하늘을 향하여 네 손을 뻗어라. 이집트 땅 위에 어둠이, 손으로 더듬을 만한 어둠이 있게 하여라.\"",
+        "en": "YHWH said to Moses, \"Stretch out your hand toward the sky, and let there be darkness over the land of Egypt, a darkness that can be touched.\""
+      },
+      "reason_ko": "미리 알리지 않고 오는 재앙이다. \"어둠이 있게 하여라\"는 창세기 1장의 \"빛이 있어라\"와 같은 꼴이다.",
+      "strongest_objection_ko": "וְיָמֵשׁ חֹשֶׁךְ은 \"사람이 어둠을 더듬게 하여라\" 또는 \"어둠이 만져지게 하여라\"로 읽는다. 동사는 능동 꼴(히필)이며, \"만져지는\"이라는 뜻은 풀이이다.",
+      "current_opinion_ko": "열어 본 칠십인역(ψηλαφητὸν σκότος)처럼 만질 수 있을 만큼 짙은 어둠으로 옮긴다.",
+      "reconsider_if_ko": "이 구절에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"사람들이 어둠 속을 더듬게 하여라\".",
+          "en": "Or \"so that people grope in the darkness.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.10.22",
+      "hebrew_sha256": "15dcc59eafe95bf7d680d4b9ed02f07ae915481189b12b99785591700fe7859d",
+      "translations": {
+        "ko": "모세가 하늘을 향하여 손을 뻗으니, 캄캄한 어둠이 사흘 동안 이집트 온 땅에 있었다.",
+        "en": "Moses stretched out his hand toward the sky, and there was thick darkness in all the land of Egypt for three days."
+      },
+      "reason_ko": "\"사흘\"은 모세가 구한 사흘 길(3:18)과 같은 말이나, 본문은 둘을 잇지 않는다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.23",
+      "hebrew_sha256": "e30735078e280a6de6d2d9e09bb14fac89ab3ecf10a22e04234014c0b47fbefc",
+      "translations": {
+        "ko": "사람들은 서로 볼 수 없었고, 사흘 동안 아무도 자기 자리에서 일어나지 못하였다. 그러나 모든 이스라엘 자손이 사는 곳에는 빛이 있었다.",
+        "en": "No one could see his brother, and no one could rise from his place for three days. But for all the children of Israel there was light where they lived."
+      },
+      "reason_ko": "8:18(히브리어 절 번호), 9:4, 9:26의 구별이 이어진다.",
+      "strongest_objection_ko": "히브리어는 \"못하였다\"가 아니라 \"보지 않았다, 일어나지 않았다\"이다. \"서로\"는 글자대로 \"사람이 자기 형제를\"이다.",
+      "current_opinion_ko": "어둠 때문에 할 수 없었던 것으로 푼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.24",
+      "hebrew_sha256": "2bd5eceee11215f430cfee36f7176b66dd0d7afebd898e3dd2bc8b983c77b115",
+      "translations": {
+        "ko": "바로가 모세를 불러 말하였다. \"가서 여호와를 섬겨라. 다만 너희 양 떼와 소 떼는 남겨 두어라. 너희 어린것들은 너희와 함께 가도 좋다.\"",
+        "en": "Then Pharaoh called for Moses and said, \"Go, serve YHWH. Only your flocks and your herds are to stay behind; your little ones, too, may go with you.\""
+      },
+      "reason_ko": "10-11절보다 한 걸음 물러난 조건이다. 이번에는 어린것들은 되고 가축은 안 된다.",
+      "strongest_objection_ko": "יֻצָּג은 \"세워 두다, 남겨 두다\"이다.",
+      "current_opinion_ko": "\"남겨 두다/stay behind\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"모세와 아론을 불러\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"Moses and Aaron.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.10.25",
+      "hebrew_sha256": "8e628aa159c07b0d8673a4b759876cbc5edbcc330cc236e8624552d4e69e9a09",
+      "translations": {
+        "ko": "모세가 말하였다. \"왕께서도 우리 하나님 여호와께 드릴 희생제물과 번제물을 우리 손에 주셔야 합니다.",
+        "en": "Moses said, \"You yourself must also put into our hands sacrifices and burnt offerings, for us to offer to YHWH our God."
+      },
+      "reason_ko": "바로의 조건을 받아들이지 않고 오히려 더 구한다.",
+      "strongest_objection_ko": "실제로 바로에게 짐승을 달라는 말인지, 가축을 데려가게 하라는 말을 세게 한 것인지 갈린다.",
+      "current_opinion_ko": "글자대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.26",
+      "hebrew_sha256": "c8c9049b6087a8b0749c9dfc5ba6955aca4788f6a4e94bf532d0cf499ef8bc4a",
+      "translations": {
+        "ko": "우리의 가축도 우리와 함께 가야 합니다. 발굽 하나도 남지 않을 것입니다. 그 가운데서 가져다가 우리 하나님 여호와를 섬겨야 하기 때문입니다. 거기에 이르기까지는 무엇으로 여호와를 섬겨야 할지 우리도 모릅니다.\"",
+        "en": "Our own livestock must go with us as well; not a hoof will be left behind. For it is from them that we must take in order to serve YHWH our God, and we ourselves do not know with what we are to serve YHWH until we come there.\""
+      },
+      "reason_ko": "\"섬기다\"가 두 번 나온다. \"발굽 하나도\"는 \"하나도 남기지 않는다\"를 그림으로 말한다.",
+      "strongest_objection_ko": "\"무엇으로\"는 히브리어로 \"무엇을 섬길지\"에 가까운 짧은 말을 푼 것이다.",
+      "current_opinion_ko": "뜻에 맞게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.27",
+      "hebrew_sha256": "f584033d934cb5767808bfad7ee5b90c072a3f15ba7d4335f1ef63320750d3c2",
+      "translations": {
+        "ko": "그러나 여호와께서 바로의 마음을 굳게 하셔서, 그가 그들을 보내려 하지 않았다.",
+        "en": "But YHWH hardened Pharaoh's heart, and he was not willing to let them go."
+      },
+      "reason_ko": "20절과 같은 말에 \"하려 하지 않았다\"(אָבָה)가 더해진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "주어를 흐리지 않는다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 동사의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.28",
+      "hebrew_sha256": "6ee0a407b3790f9e992acbee21242a68dc1913ce81e91312d5ed480f408349ff",
+      "translations": {
+        "ko": "바로가 그에게 말하였다. \"내 앞에서 물러가라. 조심하여 다시는 내 얼굴을 보지 마라. 네가 내 얼굴을 보는 날에는 네가 죽을 것이기 때문이다.\"",
+        "en": "Pharaoh said to him, \"Leave my presence! Take care not to see my face again, for the day you see my face, you will die.\""
+      },
+      "reason_ko": "\"얼굴을 보다\"는 왕을 만나는 일이다.",
+      "strongest_objection_ko": "MT는 금지하는 말 אַל 대신 אֶל로 적혀 있으나 뜻은 금지이다.",
+      "current_opinion_ko": "금지로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.29",
+      "hebrew_sha256": "630c0302d1eadc2abb404a154f8783f6a432eaefbc817663932b1a6b5ee467ec",
+      "translations": {
+        "ko": "모세가 말하였다. \"말씀하신 대로입니다. 제가 다시는 왕의 얼굴을 보지 않겠습니다.\"",
+        "en": "Moses said, \"As you have spoken, so it is. I will never see your face again.\""
+      },
+      "reason_ko": "\"얼굴을 보다\"가 28절에 이어 되풀이된다.",
+      "strongest_objection_ko": "11장에서 모세가 바로에게 하는 말이 이어지는 듯하여, 이 만남이 11:8까지 이어진다고 볼 수도 있다.",
+      "current_opinion_ko": "적힌 차례대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
