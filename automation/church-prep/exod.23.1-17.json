@@ -1,0 +1,348 @@
+{
+  "unit_id": "exod.23.1-17",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:43:35Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.23.1-17.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.23.2",
+        "question_ko": "MT \"다툼에서 다수를 따라 치우치게 대답하지 마라\"(וְלֹא־תַעֲנֶה עַל־רִב לִנְטֹת) 대 열어 본 칠십인역 \"다수와 함께 치우쳐 재판을 가로막는 것\"(ὥστε ἑκκλεῖσαι κρίσιν). MT의 문장이 까다롭다."
+      },
+      {
+        "verses": "Exod.23.7",
+        "question_ko": "MT \"나는 악한 자를 의롭다고 하지 않기 때문이다\"(כִּי לֹא־אַצְדִּיק) 대 열어 본 칠십인역 \"너는 뇌물 때문에 악한 자를 의롭다고 하지 마라\"(οὐ δικαιώσεις τὸν ἀσεβῆ ἕνεκεν δώρων). 하나님께서 자신을 두고 하시는 말씀인지 재판하는 이에게 하시는 명령인지가 달라진다. 각주 후보."
+      },
+      {
+        "verses": "Exod.23.8",
+        "question_ko": "MT \"눈 밝은 이들\"(פִּקְחִים) 대 열어 본 칠십인역 \"보는 이들의 눈\"(ὀφθαλμοὺς βλεπόντων)."
+      },
+      {
+        "verses": "Exod.23.15",
+        "question_ko": "MT \"내 얼굴이 빈손으로 보여서는 안 된다\"(וְלֹא־יֵרָאוּ פָנַי רֵיקָם) 대 열어 본 칠십인역 \"너는 내 앞에 빈손으로 나타나지 마라\"(οὐκ ὀφθήσῃ ἐνώπίον μου κενός). 같은 자음을 \"내 얼굴을 보다\"로 읽을 수 있다는 의견이 있다."
+      },
+      {
+        "verses": "Exod.23.17",
+        "question_ko": "MT \"주 여호와 앞에\"(הָאָדֹן יְהוָה) 대 열어 본 칠십인역 \"주 네 하나님 앞에\"(Κυρίου τοῦ Θεοῦ σου)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:41:48.297418+00:00",
+        "excerpt": "Exod.23.3 וְדָל לֹא תֶהְדַּר בְּרִיבוֹ ; Exod.23.7 כִּי לֹא־אַצְדִּיק רָשָׁע ; Exod.23.9 וְאַתֶּם יְדַעְתֶּם אֶת־נֶפֶשׁ הַגֵּר (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 23 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO23.htm",
+        "accessed_utc": "2026-12-23T12:41:53Z",
+        "excerpt": "2 ἐκκλῖναι μετὰ τῶν πλειόνων, ὥστε ἑκκλεῖσαι κρίσιν ; 7 καὶ οὐ δικαιώσεις τὸν ἀσεβῆ ἕνεκεν δώρων ; 8 τὰ γὰρ δῶρα ἐκτυφλοῖ ὀφθαλμοὺς βλεπόντων ; 15 οὐκ ὀφθήσῃ ἐνώπίον μου κενός ; 17 ὀφθήσεται πᾶν ἀρσενικόν σου ἐνώπιον Κυρίου τοῦ Θεοῦ σου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 7절의 칠십인역은 말하는 이와 듣는 이의 관계를 바꾸므로 각주 후보로 둔다. 15절과 17절은 \"나타나다\"로 옮기고 다른 읽기를 밝힌다. 나머지 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "23:1 \"헛된/false\"",
+        "23:2 ko/en \"재판\", 이문 설명이 발췌를 넘어섬",
+        "23:15·17 말한 다른 읽기가 각주에 없음",
+        "23:16 en 문장이 끊김, 더해진 말, 노트 부정확",
+        "23:5 ko \"그를 버려두고\"",
+        "23:13 ko/en 어긋남"
+      ],
+      "fixed": [
+        "밝힘",
+        "고침",
+        "더함",
+        "고침",
+        "고침",
+        "둘 다 \"입에 올리다/bring up\"으로 맞춤"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "칠십인역 악센트가 이상함(2·15절)",
+        "23:3 ko 더해진 까닭",
+        "23:4·5·6·15 en 기존 번역과 비슷(기억에 따른 지적)",
+        "23:5·13·16"
+      ],
+      "fixed": [
+        "연 페이지의 글자 그대로임을 스크립트로 확인함",
+        "고침",
+        "새로 씀",
+        "A와 같이 고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.23.1",
+      "hebrew_sha256": "00c0a223400e34d59c1f22db779911a16efcfc521fb6523200a94002bc14ffb0",
+      "translations": {
+        "ko": "너는 헛된 소문을 옮기지 마라. 악한 자와 손을 잡고 폭력을 돕는 증인이 되지 마라.",
+        "en": "You shall not carry a false report. Do not join hands with a wicked man to be a witness for violence."
+      },
+      "reason_ko": "20:16의 거짓 증인 금지가 자세히 풀린다. \"헛된\"(שָׁוְא)은 20:7의 말이다.",
+      "strongest_objection_ko": "נָשָׂא는 \"들어 올리다, 받아들이다, 옮기다\"를 두루 뜻한다. עֵד חָמָס는 \"폭력의 증인\"이다. שָׁוְא는 한국어로 \"헛된\", 영어로는 문맥에 따라 \"false\"로 옮겼다.",
+      "current_opinion_ko": "\"옮기다/carry\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.2",
+      "hebrew_sha256": "e22b089179c6b4c436e62db065373785db8803a3fb5a8c0d497f60e4e8bc3529",
+      "translations": {
+        "ko": "너는 다수를 따라 악한 일을 하지 마라. 다툼에서 증언할 때 다수를 따라 치우쳐 재판을 굽게 하지 마라.",
+        "en": "You shall not follow the many to do evil, nor testify in a dispute by leaning toward the many, so as to bend justice."
+      },
+      "reason_ko": "\"다수\"(רַבִּים)가 두 번 나온다.",
+      "strongest_objection_ko": "뒷부분의 히브리어는 까다롭다. \"재판을/justice\"는 히브리어에 없으며 6절에서 알 수 있다. רַבִּים은 \"힘 있는 이들\"로도 푼다.",
+      "current_opinion_ko": "뜻이 통하도록 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.3",
+      "hebrew_sha256": "b81a6800272993ad8a7817440d32a388b97dffe79764fd911feb7179d401bd73",
+      "translations": {
+        "ko": "또 가난한 이를 그의 다툼에서 편들지 마라.",
+        "en": "And you shall not show favor to a poor man in his dispute."
+      },
+      "reason_ko": "재판은 가난한 이에게도 치우치지 않아야 한다. 6절과 짝을 이룬다.",
+      "strongest_objection_ko": "הָדַר는 \"높이다, 존중하다\"이다.",
+      "current_opinion_ko": "\"편들다/show favor\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.4",
+      "hebrew_sha256": "23658d780642be9e092e41e15b80b61cbbd026a90d4d8d4fe59f5c305d25ca4c",
+      "translations": {
+        "ko": "네 원수의 소나 그의 나귀가 길을 잃고 헤매는 것을 만나거든, 반드시 그것을 그에게 돌려주어라.",
+        "en": "When you come across the ox of your enemy, or his donkey, straying, you must without fail return it to him."
+      },
+      "reason_ko": "원수에게도 이웃의 책임을 다하게 한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.5",
+      "hebrew_sha256": "028dc4f63afa2199a31c6519a1ca1e187427ffaed1a776fa07e785cb4280a155",
+      "translations": {
+        "ko": "너를 미워하는 자의 나귀가 짐에 눌려 엎드려 있는 것을 보거든, 그것을 그에게 버려두지 말고 반드시 그와 함께 풀어 주어라.",
+        "en": "When you see your hater's donkey sprawled beneath its load, hold back from abandoning it to him; you must surely free it together with him."
+      },
+      "reason_ko": "미워하는 이와 \"함께\" 일하게 한다.",
+      "strongest_objection_ko": "עָזַב는 보통 \"버려두다\"이다. 한 절에 세 번 나오는데 뒤의 둘은 \"풀어 주다, 돕다\"로 푼다. 같은 낱말이 반대 뜻으로 쓰인 까닭은 확실하지 않다.",
+      "current_opinion_ko": "문맥에 따라 앞은 \"버려두다\", 뒤는 \"풀어 주다\"로 옮긴다.",
+      "reconsider_if_ko": "עָזַב의 뜻에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"풀어 주어라\"의 히브리어는 보통 \"버려두다\"를 뜻하는 낱말이다.",
+          "en": "\"Free\" translates a Hebrew verb that usually means \"abandon.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.23.6",
+      "hebrew_sha256": "9bee5d63d0e6e39b88184cc7ed3c83ee37aa220da260abd21673a9c65554d4da",
+      "translations": {
+        "ko": "너는 네 가난한 이의 다툼에서 그의 재판을 굽게 하지 마라.",
+        "en": "You shall not bend the judgment of your poor man in his dispute."
+      },
+      "reason_ko": "3절과 맞서 가난한 이가 억울함을 당하지 않게 한다. \"네 가난한 이\"라고 부른다.",
+      "strongest_objection_ko": "여기의 \"가난한 이\"(אֶבְיוֹן)는 3절의 דַּל과 다른 낱말이다.",
+      "current_opinion_ko": "\"굽게 하다/bend\"를 2절과 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.7",
+      "hebrew_sha256": "f1abfcf9b58558a6b1b45cef2af3f08bb62aa5a411dc865bf69c1cd7a10127c4",
+      "translations": {
+        "ko": "거짓된 일을 멀리하여라. 죄 없는 이와 의로운 이를 죽이지 마라. 나는 악한 자를 의롭다고 하지 않기 때문이다.",
+        "en": "Keep far away from a false matter. Do not kill the innocent and the righteous, for I will not declare the wicked righteous."
+      },
+      "reason_ko": "\"의로운 이\"와 \"의롭다고 하다\"가 같은 어근이다.",
+      "strongest_objection_ko": "דְּבַר־שֶׁקֶר는 \"거짓말\"로도 \"거짓된 일(송사)\"로도 읽힌다.",
+      "current_opinion_ko": "\"일/matter\"로 두 뜻을 담는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"너는 뇌물 때문에 악한 자를 의롭다고 하지 마라\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"and you shall not declare the ungodly righteous for the sake of gifts.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.23.8",
+      "hebrew_sha256": "fac5302517bc11b34c89496910cfada5e47c5077405a2176a55b03f2eaeb70c4",
+      "translations": {
+        "ko": "뇌물을 받지 마라. 뇌물은 눈 밝은 이들의 눈을 멀게 하고, 의로운 이들의 말을 뒤틀기 때문이다.",
+        "en": "Do not take a bribe, for a bribe blinds the clear-sighted and twists the words of the righteous."
+      },
+      "reason_ko": "눈과 말을 함께 망가뜨린다.",
+      "strongest_objection_ko": "뒷부분은 \"의로운 이들의 송사를 뒤집다\"로도 읽힌다.",
+      "current_opinion_ko": "\"말/words\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.9",
+      "hebrew_sha256": "141df45062668858af30b012b20af1dd057b3d6b2260ebdb2f62d48afb10c4af",
+      "translations": {
+        "ko": "나그네를 억압하지 마라. 너희는 이집트 땅에서 나그네였으므로 나그네의 마음을 안다.",
+        "en": "Do not oppress a sojourner. You yourselves know the soul of the sojourner, because you were sojourners in the land of Egypt."
+      },
+      "reason_ko": "22:20의 말씀에 \"나그네의 마음을 안다\"가 더해진다.",
+      "strongest_objection_ko": "נֶפֶשׁ는 \"목숨, 목구멍, 마음\"을 두루 뜻한다. \"너\"에서 \"너희\"로 바뀐다.",
+      "current_opinion_ko": "한국어는 \"마음\", 영어는 \"soul\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.10",
+      "hebrew_sha256": "1f98ac4d57a3d74ebbae8a6ab71b53f1a1aa930242c209a3238b8462da4d2896",
+      "translations": {
+        "ko": "너는 여섯 해 동안 네 땅에 씨를 뿌리고 그 소출을 거두어라.",
+        "en": "For six years you are to sow your land and gather in its yield,"
+      },
+      "reason_ko": "21:2의 여섯 해와 일곱째 해의 틀이 땅에 적용된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "11절로 이어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.11",
+      "hebrew_sha256": "01f3d9e894d935203c336adbdb342e6158cec9f96a48d99acdde4ed6409281e4",
+      "translations": {
+        "ko": "그러나 일곱째 해에는 땅을 놓아두고 묵혀, 네 백성의 가난한 이들이 먹게 하고, 그들이 남긴 것은 들짐승이 먹게 하여라. 네 포도원과 네 올리브 밭도 그렇게 하여라.",
+        "en": "but in the seventh you are to release it and leave it alone, so that the poor of your people may eat, and what they leave the animals of the field may eat. You are to do the same with your vineyard and your olive grove."
+      },
+      "reason_ko": "땅의 쉼이 가난한 이와 들짐승을 먹인다.",
+      "strongest_objection_ko": "모든 땅이 한꺼번에 쉬는지, 밭마다 돌아가며 쉬는지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.12",
+      "hebrew_sha256": "fd9798000fec8fd9dc5a874018d2ffabba6f6c9533536dd4317739e4843cef0a",
+      "translations": {
+        "ko": "엿새 동안 네 일을 하고 일곱째 날에는 쉬어라. 네 소와 네 나귀가 쉬고, 네 여종의 아들과 나그네가 숨을 돌리게 하려는 것이다.",
+        "en": "For six days you are to do your work, but on the seventh day you are to stop, so that your ox and your donkey may rest, and the son of your slave woman and the sojourner may catch their breath."
+      },
+      "reason_ko": "20:8-11에서는 창조를, 여기서는 일하는 이들의 쉼을 까닭으로 든다.",
+      "strongest_objection_ko": "\"쉬다\"에 해당하는 히브리어가 셋이다(שׁבת, נוח, נפשׁ). 한국어는 앞의 둘을 모두 \"쉬다\"로 옮겼다.",
+      "current_opinion_ko": "마지막 낱말은 \"숨을 돌리다/catch their breath\"로 가린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.13",
+      "hebrew_sha256": "ce374d2c9bbf73995db438e5be76fc89c259e03dc18edf3dcc1904836f2eb5ed",
+      "translations": {
+        "ko": "내가 너희에게 말한 모든 일에 조심하여라. 다른 신들의 이름을 입에 올리지 마라. 그것이 네 입에서 들려서는 안 된다.",
+        "en": "Take care in everything that I have said to you. You are not to bring up the name of other gods; it is not to be heard from your mouth."
+      },
+      "reason_ko": "\"입에 올리다\"(הִזְכִּיר)는 20:24의 \"내 이름을 기억하게 하다\"와 같은 낱말로, 두 말씀이 맞선다.",
+      "strongest_objection_ko": "הִזְכִּיר는 글자대로 \"기억하게 하다\"이다. \"너희\"에서 \"너\"로 바뀐다.",
+      "current_opinion_ko": "문맥에 맞추어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.14",
+      "hebrew_sha256": "1454d8254496cce2d9bdd36d34d306ef8d44daebab7755ba59ac99cd73a38057",
+      "translations": {
+        "ko": "너는 해마다 세 번 나를 위하여 절기를 지켜라.",
+        "en": "Three times in the year you are to keep a feast for me."
+      },
+      "reason_ko": "15-16절에 세 절기의 이름이 나온다.",
+      "strongest_objection_ko": "רְגָלִים은 \"발\"과 같은 낱말로 여기서는 \"번\"을 뜻한다. 17절의 \"번\"(פְּעָמִים)과 다르다.",
+      "current_opinion_ko": "\"세 번/three times\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.15",
+      "hebrew_sha256": "07d06a261264d5c83e32e7298a292bbee300ba3cd0d09e8caa1a54efc0b495fb",
+      "translations": {
+        "ko": "너는 무교절을 지켜라. 내가 너에게 명령한 대로, 아빕월의 정해진 때에 이레 동안 누룩 없는 빵을 먹어라. 그달에 네가 이집트에서 나왔기 때문이다. 아무도 내 앞에 빈손으로 나타나서는 안 된다.",
+        "en": "You are to keep the Feast of Unleavened Bread. For seven days you are to eat unleavened bread, as I commanded you, at the set time of the month of Abib, because in that month you came out from Egypt. No one is to appear before me empty-handed."
+      },
+      "reason_ko": "12:15-17과 13:4-7의 명령을 되짚는다.",
+      "strongest_objection_ko": "마지막 문장의 히브리어는 \"내 얼굴이 빈손으로 보여서는 안 된다\"이다.",
+      "current_opinion_ko": "\"내 앞에 나타나다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"내 얼굴이 빈손으로 보여서는 안 된다\". \"내 얼굴을 보다\"로 읽을 수 있다는 의견도 있다.",
+          "en": "Hebrew \"my face is not to be seen empty-handed.\" Some would read \"see my face.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.23.16",
+      "hebrew_sha256": "9190864adb2b1c8d621bbeb66a3200113e21faf457c5427915e827eb654e0c6e",
+      "translations": {
+        "ko": "또 네가 밭에 뿌린 것, 곧 네 수고의 첫 열매를 거두는 수확절을 지키고, 해가 끝날 때에 네 수고의 열매를 밭에서 거두어들이는 수장절을 지켜라.",
+        "en": "You are also to keep the Feast of Harvest, the first fruits of your labors, which you sow in the field; and the Feast of Ingathering, at the going out of the year, when you gather in the fruit of your labors from the field."
+      },
+      "reason_ko": "첫 열매를 거둘 때와 한 해의 소출을 다 거두어들일 때에 절기가 놓인다.",
+      "strongest_objection_ko": "\"지키다/keep\"는 15절에서 가져온 말이고, 한국어의 \"거두는\"도 히브리어에 없는 말이다. \"해가 끝날 때\"는 히브리어로 \"해가 나갈 때\"이다. \"열매\"는 히브리어로 \"네 일들\"이다.",
+      "current_opinion_ko": "두 절기의 이름을 뜻으로 옮긴다.",
+      "reconsider_if_ko": "채택본이 절기 이름을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.17",
+      "hebrew_sha256": "b9ae7ed584ba4b581551b9c6a0e25cf6d947948bc9a945ff2361792f0faa9b07",
+      "translations": {
+        "ko": "네 모든 남자는 해마다 세 번 주 여호와 앞에 나타나야 한다.",
+        "en": "Three times in the year all your males are to appear before the Lord, YHWH."
+      },
+      "reason_ko": "14절과 짝을 이루어 절기 규정을 맺는다.",
+      "strongest_objection_ko": "여자가 와서는 안 된다는 말은 아니다. אָדֹן은 \"주인, 주\"이다. \"나타나다\"는 \"(얼굴을) 보다\"로도 읽을 수 있다는 의견이 있다.",
+      "current_opinion_ko": "\"주 여호와/the Lord, YHWH\"로 두 말을 가린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"나타나다\"는 \"(얼굴을) 보다\"로 읽을 수 있다는 의견도 있다.",
+          "en": "Some would read \"see the face of\" instead of \"appear before.\""
+        }
+      ]
+    }
+  ]
+}
