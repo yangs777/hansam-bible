@@ -1,0 +1,340 @@
+{
+  "unit_id": "exod.22.1-15",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:40:06Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.22.1-15.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.22.2",
+        "question_ko": "MT \"반드시 갚아야 한다\"(שַׁלֵּם יְשַׁלֵּם, 도둑이 갚음) 대 열어 본 칠십인역 \"그가 대신 죽어야 한다\"(ἀνταποθανεῖται, 해 뜬 뒤에 도둑을 죽인 이가 죽음). 누구에게 하는 말인지가 달라진다."
+      },
+      {
+        "verses": "Exod.22.4",
+        "question_ko": "케티브 בעירה 대 케레 בְּעִירוֹ. 두 꼴 모두 \"그의 짐승\"으로 읽힌다. 열어 본 칠십인역에는 \"자기 밭에서 그 소출대로 갚아야 한다. 온 밭을 뜯기게 하였으면\"(ἀποτίσει ἐκ τοῦ ἀγροῦ αὐτοῦ κατὰ τὸ γέννημα αὐτοῦ· ἐὰν δὲ πάντα τὸν ἀγρὸν καταβοσκήσῃ)이라는 말이 더 있다. MT에서 비슷한 말끝 때문에 빠졌거나 칠십인역에서 풀어 더한 것일 수 있다. 각주 후보."
+      },
+      {
+        "verses": "Exod.22.7",
+        "question_ko": "열어 본 칠십인역에는 \"맹세하여야 한다\"(ὀμεῖται)가 더 있다. MT 10절의 \"여호와께 하는 맹세\"와 맞춘 것일 수 있다."
+      },
+      {
+        "verses": "Exod.22.12",
+        "question_ko": "MT \"증거를 가져와야 한다\"(עֵד \"증거, 증인\") 대 열어 본 칠십인역 \"그를 찢긴 짐승에게로 데려가야 한다\"(ἄξει αὐτὸν ἐπὶ τὴν θήραν). 같은 자음을 \"~까지\"로 읽은 것일 수 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:38:09.688907+00:00",
+        "excerpt": "Exod.22.1 אֵין לוֹ דָּמִים ; Exod.22.8 אֲשֶׁר יַרְשִׁיעֻן אֱלֹהִים יְשַׁלֵּם שְׁנַיִם לְרֵעֵהוּ ; Exod.22.10 שְׁבֻעַת יְהוָה תִּהְיֶה בֵּין שְׁנֵיהֶם (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 22 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO22.htm",
+        "accessed_utc": "2026-12-23T12:38:16Z",
+        "excerpt": "2 ἔνοχός ἐστιν, ἀνταποθανεῖται ; 4 ἀποτίσει ἐκ τοῦ ἀγροῦ αὐτοῦ κατὰ τὸ γέννημα αὐτοῦ· ἐὰν δὲ πάντα τὸν ἀγρὸν καταβοσκήσῃ, τὰ βέλτιστα τοῦ ἀγροῦ αὐτοῦ ; 7 καὶ ὀμεῖται ; 12 ἄξει αὐτὸν ἐπὶ τὴν θήραν, καὶ οὐκ ἀποτίσει",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따르고 4절은 케레를 본문에 둔다. 4절의 칠십인역에 더 있는 말은 갚는 기준을 바꾸므로 각주 후보로 둔다. 나머지 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "22:3 ko 힘주는 말 누락",
+        "22:1-2 ko \"피의 책임\", \"훔친 값\"",
+        "22:4 각주의 자리, 22:14 노트",
+        "22:8 ko 문장이 꼬임, 각주 차이",
+        "22:10 ko \"여호와의 맹세\"",
+        "22:7 ko/en 어긋남, 22:6 en 대명사",
+        "22:15 ko 두 의무로 나뉘어 읽힘"
+      ],
+      "fixed": [
+        "고침",
+        "고치고 각주를 더함",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "22:2 ko \"그러나\"는 더해진 말",
+        "22:7 맹세 말투 설명이 틀림, 22:5 어근 설명이 OSHB와 다름",
+        "22:1·5·15 en 기존 번역과 비슷(기억에 따른 지적)",
+        "22:7·8·10·3·4"
+      ],
+      "fixed": [
+        "지움",
+        "고침",
+        "새로 씀",
+        "A와 같이 고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.22.1",
+      "hebrew_sha256": "91f5be47edbb9f6e75c946f0821ba0006f05aa5357a064b8758cb3f51956d830",
+      "translations": {
+        "ko": "도둑이 뚫고 들어오다가 들켜 맞아 죽으면, 그에게는 피의 책임이 없다.",
+        "en": "If the thief is caught while tunneling in, and is struck and dies, there is no bloodguilt for him."
+      },
+      "reason_ko": "\"피\"의 복수(דָּמִים)는 피 흘린 책임을 뜻한다. 21:37의 도둑 이야기가 이어진다.",
+      "strongest_objection_ko": "\"그에게\"가 죽은 도둑인지 친 사람인지 갈린다. 도둑의 피를 갚지 않는다는 뜻으로도, 친 이에게 죄가 없다는 뜻으로도 읽히나 결과는 같다. מַחְתֶּרֶת는 벽을 뚫는 일이다.",
+      "current_opinion_ko": "\"그에게/for him\"로 두어 정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:2에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "곧 도둑을 죽인 일에 대한 피의 책임이다.",
+          "en": "That is, bloodguilt for killing the thief."
+        }
+      ]
+    },
+    {
+      "id": "Exod.22.2",
+      "hebrew_sha256": "d548011b0a4cd76b6365d019679ca81dceb38dd7d2d6fb7ee4228206982e4331",
+      "translations": {
+        "ko": "해가 이미 떠 있었으면, 그에게 피의 책임이 있다. 도둑은 반드시 갚아야 한다. 가진 것이 없으면, 훔친 것을 갚기 위하여 그가 팔려야 한다.",
+        "en": "If the sun had risen on him, there is bloodguilt for him. The thief must surely make repayment; if he has nothing, he is to be sold for what he stole."
+      },
+      "reason_ko": "밝은 때에는 도둑의 목숨도 지켜 준다.",
+      "strongest_objection_ko": "\"도둑은\"은 히브리어에 없는 말이다. 뒷부분은 21:37에서 이어지는 갚음의 규정으로 본다.",
+      "current_opinion_ko": "주어가 바뀌는 것을 밝혀 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:3에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.3",
+      "hebrew_sha256": "b33610d56fcb53e8b84d194bf3a618e04a0009fd9f3bc507f69066a2755d7615",
+      "translations": {
+        "ko": "훔친 것이 소든 나귀든 양이든 그의 손에서 참으로 산 채로 발견되면, 그는 갑절로 갚아야 한다.",
+        "en": "If what he stole is in fact found alive in his hand, whether ox or donkey or sheep, he is to repay double."
+      },
+      "reason_ko": "이미 팔거나 잡은 경우(21:37)보다 갚는 값이 적다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "21:37과 견주어 읽히게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:4에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.4",
+      "hebrew_sha256": "45ffb301e7cd6215583d60ef1784de7faea5957cbfde6a9d69af97a38b4b88d7",
+      "translations": {
+        "ko": "어떤 사람이 밭이나 포도원에서 짐승을 먹이다가 자기 짐승을 풀어놓아 남의 밭에서 뜯어 먹게 하면, 그는 자기 밭의 가장 좋은 것과 자기 포도원의 가장 좋은 것으로 갚아야 한다.",
+        "en": "When a man has a field or a vineyard grazed, and lets his animal loose so that it grazes in another's field, he is to repay with the best of his own field and the best of his own vineyard."
+      },
+      "reason_ko": "가장 좋은 것으로 갚게 한다.",
+      "strongest_objection_ko": "동사 בער는 \"뜯어 먹다\"로도 \"불태우다\"로도 읽힌다. 5절에는 불이 나온다.",
+      "current_opinion_ko": "\"짐승\"이 나오므로 뜯어 먹는 일로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:5에 해당한다고 밝힌다. 케티브 בעירה, 케레 בְּעִירוֹ. 끝의 접미사를 적은 방식이 다르며 뜻은 모두 \"그의 짐승\"으로 본다. 본문은 케레를 따른다.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"자기 밭의 가장 좋은 것\" 앞에 \"자기 밭에서 그 소출대로 갚아야 한다. 온 밭을 뜯기게 하였으면\"이라는 말이 더 있다.",
+          "en": "The Septuagint text consulted adds, before \"with the best,\" \"he shall repay from his field according to its produce; but if he has the whole field grazed.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.22.5",
+      "hebrew_sha256": "a2dd1d2ab1ee08bfe7bf5b396cb850a4479b1b3a8ee43206410546657eafcb22",
+      "translations": {
+        "ko": "불이 나서 가시덤불에 옮겨붙어 낟가리나 서 있는 곡식이나 밭을 태우면, 불을 놓은 사람이 반드시 갚아야 한다.",
+        "en": "When a fire gets out and reaches thornbushes, and heaped sheaves or standing grain or the field is burned up, the one who kindled the blaze must surely make repayment."
+      },
+      "reason_ko": "뜻하지 않게 번진 불도 놓은 이가 책임진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"불을 놓은 사람\"의 동사는 4절의 동사와 자음(בער)이 같으나 OSHB는 다른 낱말(1197 a, 1197 b)로 나눈다. 뜻에 맞추어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:6에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.6",
+      "hebrew_sha256": "7f6cbe2abc6ad64fc0676de234e342d73e5d5e75a501deaf0ce2e1217fe50d49",
+      "translations": {
+        "ko": "어떤 사람이 이웃에게 돈이나 물건을 맡겨 지키게 하였는데 그것이 그 사람의 집에서 도둑맞으면, 도둑이 잡힐 경우 그 도둑이 갑절로 갚아야 한다.",
+        "en": "When a man gives his neighbor silver or goods to keep, and they are stolen from the man's house, if the thief is found, the thief is to repay double."
+      },
+      "reason_ko": "맡은 물건에 관한 규정이 시작된다.",
+      "strongest_objection_ko": "\"돈\"은 히브리어로 \"은\"이다.",
+      "current_opinion_ko": "갚는 이가 도둑임을 밝혀 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:7에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.7",
+      "hebrew_sha256": "303ef45f92ae70f99e790daf315bcff6ef5315b49a70a4041d6cb1b0a49d0310",
+      "translations": {
+        "ko": "도둑이 잡히지 않으면, 집주인이 하나님께로 가까이 나아가 자기가 이웃의 물건에 손을 대지 않았음을 밝혀야 한다.",
+        "en": "If the thief is not found, the owner of the house is to draw near to God, to show that he has not laid his hand on his neighbor's property."
+      },
+      "reason_ko": "사람이 알 수 없는 일을 하나님 앞에 가져간다.",
+      "strongest_objection_ko": "הָאֱלֹהִים을 \"재판관들\"로 푸는 이도 있다. \"밝혀야 한다/to show\"는 히브리어에 없는 말이다. אִם־לֹא는 \"~하지 않았는지\"라는 물음으로도, 손대지 않았다는 맹세의 내용으로도 읽힌다.",
+      "current_opinion_ko": "21:6과 같이 \"하나님/God\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:8에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"재판관들에게로\".",
+          "en": "Or \"to the judges.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.22.8",
+      "hebrew_sha256": "19d3932f826b4d5ba2dfbc6531f0e68eed0ca792bcffa1e847243b289db98e7d",
+      "translations": {
+        "ko": "모든 범죄 사건에서, 소든 나귀든 양이든 옷이든, 누가 '이것이 바로 그것이다' 하고 말하는 잃어버린 어떤 것이든, 두 사람의 일은 하나님께로 가야 한다. 하나님께서 죄가 있다고 하시는 사람이 이웃에게 갑절로 갚아야 한다.",
+        "en": "In every matter of wrongdoing, over an ox, over a donkey, over a sheep, over clothing, over any lost thing of which one says, 'This is it,' the matter of the two is to come before God. The one whom God declares guilty is to repay double to his neighbor."
+      },
+      "reason_ko": "서로 제 것이라 하는 다툼으로 넓어진다.",
+      "strongest_objection_ko": "\"죄가 있다고 하다\"의 동사가 복수여서 אֱלֹהִים을 \"재판관들\"로 푸는 근거로 삼기도 한다.",
+      "current_opinion_ko": "7절과 같이 \"하나님/God\"으로 옮기고 각주를 둔다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:9에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"재판관들에게로 … 재판관들이\". 히브리어 동사는 복수이다.",
+          "en": "Or \"before the judges … whom the judges declare guilty.\" The Hebrew verb is plural."
+        }
+      ]
+    },
+    {
+      "id": "Exod.22.9",
+      "hebrew_sha256": "cef2b40b3b258fce359e338e82e7fedf997cd501d3eb5e9c6de724f68b8081ed",
+      "translations": {
+        "ko": "어떤 사람이 이웃에게 나귀나 소나 양이나 그 밖의 어떤 짐승을 맡겨 지키게 하였는데, 그것이 죽거나 다치거나 끌려갔으나 본 사람이 없으면,",
+        "en": "When a man gives his neighbor a donkey or an ox or a sheep, or any animal, to keep, and it dies or is injured or is carried off, with no one seeing it,"
+      },
+      "reason_ko": "10절로 이어진다.",
+      "strongest_objection_ko": "\"다치다\"는 히브리어로 \"부러지다\"이다. \"끌려가다\"는 약탈자에게 사로잡혀 감이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:10에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.10",
+      "hebrew_sha256": "795beca0116c0844143e9020e807f0e3acf03dfa641d62d85e3d275d43fb0340",
+      "translations": {
+        "ko": "맡은 사람이 이웃의 물건에 손을 대지 않았다고 여호와를 두고 하는 맹세가 두 사람 사이에 있어야 한다. 짐승의 주인은 그것을 받아들이고, 맡은 사람은 갚지 않아도 된다.",
+        "en": "an oath by YHWH is to be between the two of them, that he has not laid his hand on his neighbor's property. The animal's owner is to accept it, and the other need not repay."
+      },
+      "reason_ko": "증인이 없는 자리에 여호와의 이름으로 하는 맹세가 선다.",
+      "strongest_objection_ko": "\"그것을 받아들이다\"의 \"그것\"은 히브리어에 없다. 맹세를 받아들인다는 뜻으로도, 남은 짐승을 가져간다는 뜻으로도 읽힌다.",
+      "current_opinion_ko": "맹세를 받아들이는 것으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:11에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.11",
+      "hebrew_sha256": "3c475145b58a21e247a4fce35ec65261e47792b9ca2d374c126adf08192e451c",
+      "translations": {
+        "ko": "그러나 그것이 그의 곁에서 참으로 도둑맞았으면, 그는 짐승의 주인에게 갚아야 한다.",
+        "en": "But if it was in fact stolen from beside him, he is to repay its owner."
+      },
+      "reason_ko": "돈이나 물건(6-7절)과 달리 짐승은 도둑맞으면 맡은 이가 갚는다.",
+      "strongest_objection_ko": "본문은 그 까닭을 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:12에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.12",
+      "hebrew_sha256": "ce6b2b3b81501c8d73bed3603f96d27dbab87c18d9bb3db1fb040b0e158ff6f3",
+      "translations": {
+        "ko": "그것이 참으로 짐승에게 찢겼으면, 그는 그것을 증거로 가져와야 한다. 찢긴 것은 갚지 않아도 된다.",
+        "en": "If it was in fact torn by beasts, he is to bring it as evidence; he need not repay for what was torn."
+      },
+      "reason_ko": "창세기 31:39에서 야곱은 찢긴 것까지 물어냈다고 말한다.",
+      "strongest_objection_ko": "עֵד는 보통 \"증인\"이다.",
+      "current_opinion_ko": "\"증거/evidence\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:13에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.13",
+      "hebrew_sha256": "b8b7e946d2ffa4c71ecd2bb9e4138ba3f5d721119781bb41c25cc8337494ee3a",
+      "translations": {
+        "ko": "어떤 사람이 이웃에게서 짐승을 빌렸는데 그 주인이 함께 있지 않을 때에 그것이 다치거나 죽으면, 그는 반드시 갚아야 한다.",
+        "en": "When a man borrows an animal from his neighbor, and it is injured or dies while its owner is not with it, he must surely make repayment."
+      },
+      "reason_ko": "빌린 이의 책임은 맡은 이보다 무겁다.",
+      "strongest_objection_ko": "\"짐승\"은 히브리어에 없으나 \"다치거나 죽으면\"에서 알 수 있다.",
+      "current_opinion_ko": "뜻이 통하도록 넣는다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:14에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.14",
+      "hebrew_sha256": "37f6798ff5c5c3027ca7e9684c3f7caf9b6931faa575f742f2df21761d0c7742",
+      "translations": {
+        "ko": "그 주인이 함께 있었으면 그는 갚지 않아도 된다. 그것이 세낸 것이면 그 세로 셈이 끝난다.",
+        "en": "If its owner was with it, he need not repay. If it was hired, its hire covers it."
+      },
+      "reason_ko": "주인이 함께 있었으면 빌린 이는 갚지 않는다.",
+      "strongest_objection_ko": "שָׂכִיר는 \"품꾼\"도 뜻하여 \"그가 품꾼이면 그의 품삯에서 셈한다\"로도 읽힌다.",
+      "current_opinion_ko": "세낸 짐승으로 옮기고 다른 읽기를 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:15에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그가 품꾼이면 그의 품삯에서 셈한다\".",
+          "en": "Or \"If he is a hired worker, it comes out of his wages.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.22.15",
+      "hebrew_sha256": "224378062362a6b08dd7e9f6b3ef803855dc0711eb66b48917ac8d8f235fd270",
+      "translations": {
+        "ko": "어떤 사람이 약혼하지 않은 처녀를 꾀어 그와 함께 누우면, 그는 반드시 신부값을 치러 그 처녀를 자기 아내로 삼아야 한다.",
+        "en": "When a man entices an unbetrothed virgin and lies with her, he must surely pay the bride-price to make her his wife."
+      },
+      "reason_ko": "남자에게 책임을 지운다. 16절에서 아버지가 거절할 수 있음을 밝힌다.",
+      "strongest_objection_ko": "처녀 자신의 뜻은 본문에 나오지 않는다. \"꾀다\"가 억지로 하는 일까지 담는지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다. 신부값은 신랑 쪽이 신부의 집에 치르는 값이다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:16에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    }
+  ]
+}
