@@ -1,0 +1,345 @@
+{
+  "unit_id": "exod.22.16-30",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:41:42Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.22.16-30.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.22.17",
+        "question_ko": "MT \"주술하는 여자\"(מְכַשֵּׁפָה, 여성 단수) 대 열어 본 칠십인역 \"주술하는 자들\"(Φαρμακοὺς, 복수). 여자만을 가리키는지가 달라진다. 각주 후보."
+      },
+      {
+        "verses": "Exod.22.19",
+        "question_ko": "MT \"신들에게(또는 하나님께) 제사하는 자\"(זֹבֵחַ לָאֱלֹהִים) 대 열어 본 칠십인역 \"신들에게 제사하는 자\"(Ὁ θυσιάζων θεοῖς)."
+      },
+      {
+        "verses": "Exod.22.24",
+        "question_ko": "MT \"내 백성에게\"(אֶת־עַמִּי) 대 열어 본 칠십인역 \"형제에게\"(τῷ ἀδελφῷ)."
+      },
+      {
+        "verses": "Exod.22.26",
+        "question_ko": "케티브 כסותה 대 케레 כְסוּתוֹ. 두 꼴 모두 \"그의 덮개\"로 읽힌다."
+      },
+      {
+        "verses": "Exod.22.27",
+        "question_ko": "MT \"하나님\"(אֱלֹהִים, \"신들, 재판관들\"로도 풀림) 대 열어 본 칠십인역 \"신들\"(Θεοὺς)."
+      },
+      {
+        "verses": "Exod.22.28",
+        "question_ko": "MT \"네 가득한 것과 네 흘러나오는 것\"(מְלֵאָתְךָ וְדִמְעֲךָ, 드문 말) 대 열어 본 칠십인역 \"네 타작마당과 포도즙 틀의 첫 열매\"(Ἀπαρχὰς ἅλωνος καὶ ληνοῦ σου)."
+      },
+      {
+        "verses": "Exod.22.29",
+        "question_ko": "열어 본 칠십인역에는 \"네 나귀(짐 나르는 짐승)\"(τὸ ὑποζύγιόν σου)가 더 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:40:10.857213+00:00",
+        "excerpt": "Exod.22.20 וְגֵר לֹא־תוֹנֶה וְלֹא תִלְחָצֶנּוּ ; Exod.22.27 אֱלֹהִים לֹא תְקַלֵּל ; Exod.22.28 מְלֵאָתְךָ וְדִמְעֲךָ לֹא תְאַחֵר (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 22 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO22.htm",
+        "accessed_utc": "2026-12-23T12:38:16Z",
+        "excerpt": "17 Φαρμακοὺς οὐ περιποιήσετε ; 19 Ὁ θυσιάζων θεοῖς θανάτῳ ἐξολοθρευθήσεται, πλὴν Κυρίῳ μόνῳ ; 24 Ἐὰν δὲ ἀργύριον ἐκδανείσῃς τῷ ἀδελφῷ ; 27 Θεοὺς οὐ κακολογήσεις ; 28 Ἀπαρχὰς ἅλωνος καὶ ληνοῦ σου οὐ καθυστερήσεις ; 29 τὸν μόσχον σου καὶ τὸ πρόβατόν σου καὶ τὸ ὑποζύγιόν σου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따르고 26절은 케레를 본문에 둔다. 19절과 27절은 אֱלֹהִים을 어떻게 읽느냐가 뜻을 가르므로 각주로 밝힌다. 나머지 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "22:21·26 ko 어색함, 22:29 en 낱말",
+        "22:22 겹친 동사가 드러나지 않음",
+        "22:24 ko/en \"돈/silver\"",
+        "22:17 각주 ko/en 차이",
+        "22:27 ko 조사와 말의 힘",
+        "22:19 말한 각주가 없음, ko \"다른\"은 더해진 말"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고치고 각주를 더함"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "22:26 ko/en \"살/skin\", en \"else\"",
+        "22:28 en \"presses\"는 히브리어에 없는 말",
+        "22:20·28·29 en 기존 번역과 비슷(기억에 따른 지적)",
+        "22:19·27·24"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "새로 씀",
+        "A와 같이 고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.22.16",
+      "hebrew_sha256": "f055713124067353d119889900a686a41b3a4b9bf020982d05687672c57707ef",
+      "translations": {
+        "ko": "그 처녀의 아버지가 딸을 그에게 주기를 굳이 거절하면, 그는 처녀들의 신부값에 해당하는 은을 달아 주어야 한다.",
+        "en": "If her father flatly refuses to give her to him, he is to weigh out silver equal to the bride-price for virgins."
+      },
+      "reason_ko": "15절의 혼인이 저절로 이루어지지 않는다. 거절해도 남자의 책임은 남는다.",
+      "strongest_objection_ko": "딸 자신의 뜻은 본문에 나오지 않는다. 신부값이 얼마인지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:17에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.17",
+      "hebrew_sha256": "894ef9b3fbc19792abf253f27439723d2d11fd338f1c452e0e49ad4ce0e91f8d",
+      "translations": {
+        "ko": "너는 주술하는 여자를 살려 두지 마라.",
+        "en": "You shall not let a sorceress live."
+      },
+      "reason_ko": "7:11에서 바로의 주술사들을 부를 때 같은 어근의 말이 나온다.",
+      "strongest_objection_ko": "왜 여자만 드는지 본문은 밝히지 않는다. 이 말은 후대에 사람을 박해하는 데 잘못 쓰인 일이 있다. 어떤 행위를 가리키는지도 여기서는 풀지 않는다.",
+      "current_opinion_ko": "본문의 가혹함을 누그러뜨리지 않되, 가리키는 바를 넓히지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:18에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 여자에 한정되지 않는 복수 \"주술하는 자들\"로 읽는다.",
+          "en": "The Septuagint text consulted has a plural not limited to women, \"sorcerers.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.22.18",
+      "hebrew_sha256": "3a94c2ed9f6f026494438b55c0d4f19091730b0de66f055b4b4ddc3578d1ef63",
+      "translations": {
+        "ko": "짐승과 함께 눕는 자는 누구든지 반드시 죽임을 당해야 한다.",
+        "en": "Whoever lies with an animal must be put to death."
+      },
+      "reason_ko": "21:12-17의 \"반드시 죽임을 당해야 한다\"와 같은 틀이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:19에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.19",
+      "hebrew_sha256": "b009f8ebc6d5f891c4063dc24255b505e4f4e4dd3aa34d872e762741bde38efd",
+      "translations": {
+        "ko": "여호와 한 분 외에 신들에게 제사하는 자는 완전히 바쳐져 멸망되어야 한다.",
+        "en": "Whoever sacrifices to the gods, except to YHWH alone, must be devoted to destruction."
+      },
+      "reason_ko": "20:3의 말씀이 벌을 정한 규정으로 나온다.",
+      "strongest_objection_ko": "חרם은 하나님께 바쳐 다시 되찾지 못하게 하는 것이다. לָאֱלֹהִים은 \"신들에게\"로도 \"하나님께\"로도 읽을 수 있다.",
+      "current_opinion_ko": "\"완전히 바쳐져 멸망되다/devoted to destruction\"으로 옮긴다.",
+      "reconsider_if_ko": "채택본이 חרם의 번역을 정할 때.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:20에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"하나님께 제사하는 자는\". 열어 본 칠십인역은 \"신들에게\"로 읽는다.",
+          "en": "Or \"to God.\" The Septuagint text consulted has \"to gods.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.22.20",
+      "hebrew_sha256": "47fcd7592ae3f6ec58ec5b56da814b368682b539d012a92003eacae014f07ac1",
+      "translations": {
+        "ko": "너는 나그네를 학대하거나 억압하지 마라. 너희도 이집트 땅에서 나그네였기 때문이다.",
+        "en": "Do not mistreat or oppress a sojourner, because you yourselves were sojourners in the land of Egypt."
+      },
+      "reason_ko": "\"억압하다\"(לחץ)는 3:9에서 이집트가 이스라엘에게 한 일이다.",
+      "strongest_objection_ko": "앞의 \"너\"는 단수, 뒤의 \"너희\"는 복수이다.",
+      "current_opinion_ko": "두 수를 한국어에서 살린다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:21에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.21",
+      "hebrew_sha256": "61ce56a69cb5b19dfee7e80e3404db04a0fe4a64584b64b916783c4fdcdf7fce",
+      "translations": {
+        "ko": "너희는 어떤 과부나 고아도 괴롭히지 마라.",
+        "en": "You are not to afflict any widow or orphan."
+      },
+      "reason_ko": "\"괴롭히다\"(ענה)는 1:11-12에서 이집트가 이스라엘에게 한 일이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "1장의 \"괴롭히다\"와 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:22에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.22",
+      "hebrew_sha256": "9191b7b3c4aed96254eec6b21f685b3c4f122674cb27f704c996867ed342787b",
+      "translations": {
+        "ko": "네가 기어이 그를 괴롭혀 그가 나에게 참으로 부르짖으면, 나는 반드시 그의 부르짖음을 들을 것이다.",
+        "en": "If you do afflict him, and he does cry out to me, I will surely hear his cry."
+      },
+      "reason_ko": "동사를 겹친 말이 세 번 이어진다. 2:23-24처럼 부르짖음을 들으신다.",
+      "strongest_objection_ko": "히브리어 문장은 \"네가 참으로 괴롭히면—그가 참으로 부르짖으면\"으로 끊긴 듯하다. \"그\"는 과부와 고아 어느 쪽이든 가리킨다.",
+      "current_opinion_ko": "두 조건을 이어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:23에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.23",
+      "hebrew_sha256": "aa85d3340ae9e4ee9e204d99f0c48b546865ae9e0f14a2334ff9532830b98e58",
+      "translations": {
+        "ko": "내 진노가 타올라 내가 너희를 칼로 죽일 것이니, 너희 아내들은 과부가 되고 너희 자식들은 고아가 될 것이다.",
+        "en": "My anger will burn, and I will kill you with the sword, and your wives will become widows and your children orphans."
+      },
+      "reason_ko": "괴롭힌 이가 괴롭힘을 받은 이의 자리에 서게 된다.",
+      "strongest_objection_ko": "\"너\"가 다시 \"너희\"로 바뀐다.",
+      "current_opinion_ko": "엄한 말을 그대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:24에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.24",
+      "hebrew_sha256": "9a558e2704144862f5818fb2cfd09a8f9197a324c4aa9885aa0dd36f902dc954",
+      "translations": {
+        "ko": "네가 내 백성에게, 너와 함께 있는 가난한 이에게 돈을 꾸어 주거든, 그에게 빚쟁이처럼 굴지 마라. 너희는 그에게 이자를 물리지 마라.",
+        "en": "If you lend money to my people, to the poor one who is with you, do not be like a creditor to him; you are not to charge him interest."
+      },
+      "reason_ko": "가난한 이를 \"내 백성\"이라 부르신다.",
+      "strongest_objection_ko": "\"너\"에서 \"너희\"로 바뀐다. \"돈\"은 히브리어로 \"은\"이다. נֶשֶׁךְ는 \"물다\"와 자음이 같다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:25에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.25",
+      "hebrew_sha256": "839a1ff86c7efa9fecf485419f704e6ce0c1648d6d0e24f3586e432f1efe8135",
+      "translations": {
+        "ko": "네가 이웃의 겉옷을 담보로 잡거든, 해가 질 때까지 그것을 그에게 돌려주어라.",
+        "en": "If you do take your neighbor's cloak in pledge, you are to return it to him by the time the sun goes down."
+      },
+      "reason_ko": "26절에서 까닭을 밝힌다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "26절과 이어 읽히게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:26에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.26",
+      "hebrew_sha256": "0d5e73d8980697cdaeb74c7510e5cc7a650122f73eef345806b61735224cc6a8",
+      "translations": {
+        "ko": "그것이 그의 하나뿐인 덮개이고, 그의 살갗에 걸치는 겉옷이기 때문이다. 그가 무엇을 덮고 자겠느냐? 그가 나에게 부르짖으면 내가 들을 것이다. 나는 은혜롭기 때문이다.",
+        "en": "For it is his only covering; it is his cloak for his skin. What is he to sleep in? And if he cries out to me, I will hear, for I am gracious."
+      },
+      "reason_ko": "과부와 고아의 부르짖음(22절)처럼 가난한 이의 부르짖음도 들으신다.",
+      "strongest_objection_ko": "\"덮고 자다\"는 히브리어로 \"무엇 안에서 눕다\"이다.",
+      "current_opinion_ko": "자연스럽게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:27에 해당한다고 밝힌다. 케티브 כסותה, 케레 כְסוּתוֹ. 끝의 접미사를 적은 방식이 다르며 뜻은 모두 \"그의 덮개\"로 본다. 본문은 케레를 따른다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.27",
+      "hebrew_sha256": "00afdc68ee7bb913b90fb2a4d879d91ac73fcf79e4f47c5154c097a1f4489bb4",
+      "translations": {
+        "ko": "너는 하나님을 저주하지 마라. 네 백성의 지도자에게 저주를 내리지 마라.",
+        "en": "You shall not curse God, and you shall not call down a curse on a leader of your people."
+      },
+      "reason_ko": "\"저주하다\"(קלל)는 21:17의 말이다. 뒤의 말(ארר)은 다른 낱말이다.",
+      "strongest_objection_ko": "אֱלֹהִים을 \"재판관들\"로 풀어 지도자와 짝을 맞추기도 한다.",
+      "current_opinion_ko": "\"하나님/God\"으로 옮기고 두 동사를 가린다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:28에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"재판관들을\". 열어 본 칠십인역은 \"신들을\"로 읽는다.",
+          "en": "Or \"the judges.\" The Septuagint text consulted has \"gods.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.22.28",
+      "hebrew_sha256": "a375ae5f52ecf0f9b1d21a0c0064820ea405b37004faf884b712a92ff5358a53",
+      "translations": {
+        "ko": "네 넘치는 소출과 네 흘러나오는 즙을 바치기를 늦추지 마라. 네 맏아들을 나에게 바쳐라.",
+        "en": "Do not be late in offering your abundant produce and your flowing juice. You are to give me the firstborn of your sons."
+      },
+      "reason_ko": "13:2의 \"모든 맏이\"가 다시 나온다. 13:13에서는 사람의 맏이를 되찾게 한다.",
+      "strongest_objection_ko": "מְלֵאָה와 דֶמַע는 드문 말로, 곡식과 포도주·기름으로 흔히 푼다. \"바치기를\"은 히브리어에 없다. 여기서는 맏아들을 되찾는 일을 말하지 않는다.",
+      "current_opinion_ko": "드문 두 낱말은 흔한 풀이로 옮기고 각주를 단다.",
+      "reconsider_if_ko": "두 낱말의 뜻에 관한 근거가 더 확인될 때.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:29에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어는 \"네 가득한 것과 네 흘러나오는 것\"이며 뜻이 확실하지 않다.",
+          "en": "Hebrew \"your fullness and your flowing\"; the exact meaning is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.22.29",
+      "hebrew_sha256": "4d2cdbc0243a68d983c630e6ffec0f41e9da7c716cb19134e1aeabe1f5542431",
+      "translations": {
+        "ko": "네 소와 네 양에게도 그렇게 하여라. 이레 동안은 그 어미와 함께 있게 하고, 여드레째 날에 그것을 나에게 바쳐라.",
+        "en": "Do likewise with your cattle and your flock. Seven days it may stay with its mother; on the eighth day you are to give it to me."
+      },
+      "reason_ko": "갓난 것을 곧바로 어미에게서 떼지 않게 한다.",
+      "strongest_objection_ko": "\"그것\"은 짐승의 첫 새끼이다. 까닭은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:30에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.22.30",
+      "hebrew_sha256": "a8d4cd62500348554a9a58883d721c7774348aa94c7cb5787c1ef48add6f38d8",
+      "translations": {
+        "ko": "너희는 나에게 거룩한 사람들이 되어라. 들에서 찢긴 짐승의 고기를 먹지 마라. 그것은 개에게 던져 주어라.",
+        "en": "You are to be holy people to me. You are not to eat meat of an animal torn in the field; you are to throw it to the dogs."
+      },
+      "reason_ko": "19:6의 \"거룩한 민족\"이 먹는 일에까지 이어진다.",
+      "strongest_objection_ko": "\"개\"는 히브리어로 단수이다. \"들에서\"의 자리가 매끄럽지 않다.",
+      "current_opinion_ko": "뜻이 통하게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:31에 해당한다고 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    }
+  ]
+}
