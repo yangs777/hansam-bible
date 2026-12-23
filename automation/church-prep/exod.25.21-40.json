@@ -1,0 +1,369 @@
+{
+  "unit_id": "exod.25.21-40",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:50:26Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.25.21-40.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.25.22",
+        "question_ko": "MT \"내가 너와 만나겠다\"(וְנוֹעַדְתִּי) 대 열어 본 칠십인역 \"내가 너에게 알려지겠다\"(γνωσθήσομαί σοι). 자음이 비슷한 \"알다\"(ידע)로 읽은 것일 수 있다. 각주 후보."
+      },
+      {
+        "verses": "Exod.25.23-24",
+        "question_ko": "MT \"싯딤나무 상\"에 금을 입힌 것 대 열어 본 칠십인역 \"순금으로 된 금 상\"(τράπεζαν χρυσῆν χρυσίου καθαροῦ). 상의 재료가 달라진다."
+      },
+      {
+        "verses": "Exod.25.34-35",
+        "question_ko": "열어 본 칠십인역 35절은 꽃받침을 두 번만 들어 첫째는 \"두 가지 아래\"(ὑπὸ τοὺς δύο καλαμίσκους), 둘째는 \"네 가지 아래\"(ὑπὸ τοὺς τέσσαρας καλαμίσκους)로 적으며, 끝에 34절의 \"잔 넷\"(τέσσαρες κρατῆρες)을 다시 적는다. MT는 \"두 가지 아래\"를 세 번 든다."
+      },
+      {
+        "verses": "Exod.25.39",
+        "question_ko": "MT \"그가(또는 사람이) 순금 한 달란트로 그것을 이 모든 기구와 함께 만들어야 한다\"(יַעֲשֶׂה אֹתָהּ) 대 열어 본 칠십인역 \"이 모든 기구는 순금 한 달란트이다\"(Πάντα τὰ σκεύη ταῦτα τάλαντον)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:48:44.720582+00:00",
+        "excerpt": "Exod.25.22 וְנוֹעַדְתִּי לְךָ שָׁם וְדִבַּרְתִּי אִתְּךָ ; Exod.25.30 לֶחֶם פָּנִים לְפָנַי תָּמִיד ; Exod.25.31 וְעָשִׂיתָ מְנֹרַת זָהָב טָהוֹר (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 25 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO25.htm",
+        "accessed_utc": "2026-12-23T12:47:11Z",
+        "excerpt": "22 Καὶ γνωσθήσομαί σοι ἐκεῖθεν ; 23 Καὶ ποιήσεις τράπεζαν χρυσῆν χρυσίου καθαροῦ ; 34 Καὶ ἐν τῇ λυχνίᾳ τέσσαρες κρατῆρες ; 35 Ὁ σφαιρωτὴρ ὑπὸ τοὺς δύο καλαμίσκους ἐξ αὐτῆς· καὶ σφαιρωτὴρ ὑπὸ τοὺς τέσσαρας καλαμίσκους ἐξ αὐτῆς … καὶ ἐν τῇ λυχνίᾳ τέσσαρες κρατῆρες ἐκτετυπωμένοι καρυΐσκους ; 39 Πάντα τὰ σκεύη ταῦτα τάλαντον χρυσίου καθαροῦ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 22절의 칠십인역은 하나님께서 사람을 \"만나신다\"는 말을 달리 이해한 것으로 보여 각주에 둔다. 나머지 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "25:37 ko/en 어긋남, 노트가 근거 없이 정함",
+        "25:35·33 더해진 말",
+        "25:39 이문 설명이 OSHB 분석과 다름, \"등잔대\" 보충",
+        "25:40 ko 수동과 \"그것들의\" 누락",
+        "25:34-35 이문 설명이 모순됨, 발췌 부족"
+      ],
+      "fixed": [
+        "고침",
+        "고치고 밝힘",
+        "고치고 밝힘",
+        "고침",
+        "고치고 더함"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "25:35 en 가리키는 말, 25:22 각주",
+        "25:34-35·37·39·40",
+        "25:22·27·37 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "A와 같이 고침",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.25.21",
+      "hebrew_sha256": "73b082576f8ed70fcf3e8a6e65bed7c8b50a8a979f0b4be438f364eb378d78f4",
+      "translations": {
+        "ko": "너는 속죄판을 궤 위에 얹고, 내가 너에게 줄 증언을 궤 안에 넣어라.",
+        "en": "You are to put the atonement cover on top of the ark, and into the ark you are to put the Testimony that I will give you."
+      },
+      "reason_ko": "16절의 말씀이 되풀이되어 궤와 속죄판과 증언이 하나로 이어진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "16-17절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.22",
+      "hebrew_sha256": "793750251169f9dd5191d917e4128912cfb2e919daca1e9db2c149c1f60f51ce",
+      "translations": {
+        "ko": "내가 거기서 너와 만나고, 속죄판 위에서, 곧 증언의 궤 위에 있는 두 그룹 사이에서 너와 말하겠다. 내가 너에게 이스라엘 자손을 위하여 명령할 모든 것을 말하겠다.",
+        "en": "I will meet with you there and speak with you from above the atonement cover, from between the two cherubim on the ark of the Testimony: everything that I will command you for the children of Israel."
+      },
+      "reason_ko": "궤를 만드는 까닭이 만나고 말씀하시는 데 있음이 드러난다.",
+      "strongest_objection_ko": "נוֹעַד는 \"정한 때와 곳에서 만나다\"이다. 뒤의 \"회막\"(אֹהֶל מוֹעֵד)과 같은 어근이다. \"말하겠다\"가 히브리어에는 한 번 나온다.",
+      "current_opinion_ko": "\"만나다/meet\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"내가 거기로부터 너에게 알려지겠다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"I will be made known to you from there.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.25.23",
+      "hebrew_sha256": "15a4685ea13b6516450c2e7f7f7226bd31968c903237a31d3a81035a136c072e",
+      "translations": {
+        "ko": "싯딤나무로 상을 만들어라. 길이는 두 규빗, 너비는 한 규빗, 높이는 한 규빗 반이다.",
+        "en": "You are to make a table of acacia wood: two cubits its length, a cubit its width, and a cubit and a half its height."
+      },
+      "reason_ko": "궤에 이어 상을 만든다. 높이가 궤와 같다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "10절과 같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.24",
+      "hebrew_sha256": "4c0bbd02e42cfa21cd6f7e66f184e2e3b452c0da9790252953a6f5fbee978b3d",
+      "translations": {
+        "ko": "그것을 순금으로 입히고, 그 둘레에 금테를 둘러라.",
+        "en": "You are to overlay it with pure gold and make a gold molding around it."
+      },
+      "reason_ko": "11절의 궤와 같은 방식이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "11절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.25",
+      "hebrew_sha256": "d2f0ff39e22d11009950153af57d55c8a0f0131351fb18544b4c7d25104f5a75",
+      "translations": {
+        "ko": "또 그 둘레에 손바닥 너비의 틀을 만들고, 그 틀 둘레에도 금테를 둘러라.",
+        "en": "And you are to make a rim for it, a handbreadth wide, all around, and make a gold molding for the rim all around."
+      },
+      "reason_ko": "상의 가장자리를 두르는 틀이다.",
+      "strongest_objection_ko": "מִסְגֶּרֶת가 상 위의 가장자리인지, 다리 사이를 잇는 가로대인지 갈린다.",
+      "current_opinion_ko": "\"틀/rim\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.26",
+      "hebrew_sha256": "2b7efdb60ac0105253f5c5cd1b7063ea84494cbc02379df022db2ccf2c22d406",
+      "translations": {
+        "ko": "금고리 네 개를 만들어, 그 고리들을 네 다리의 네 모서리에 달아라.",
+        "en": "You are to make four gold rings for it and put the rings on the four corners, those of its four legs."
+      },
+      "reason_ko": "궤의 고리(12절)와 같은 구실을 한다.",
+      "strongest_objection_ko": "פֵּאֹת는 \"모서리, 귀퉁이\"이다. 히브리어는 \"네 다리에 있는 네 모서리\"이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.27",
+      "hebrew_sha256": "c0f8bb4f0230e087ba409aadd4aa83ac595b1dbe7cf9e75038b30d6ee0306fa5",
+      "translations": {
+        "ko": "고리들은 틀 가까이에 있어, 상을 메는 채를 꿰는 자리가 되어야 한다.",
+        "en": "The rings are to be next to the rim, as housings for poles, for carrying the table."
+      },
+      "reason_ko": "고리의 자리와 쓰임을 밝힌다.",
+      "strongest_objection_ko": "\"꿰는 자리\"는 히브리어로 \"집들\"이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.28",
+      "hebrew_sha256": "8a49be4fc486ce73f228b5375c453f7a0fb311fc054df9473c1e591b43f6ab78",
+      "translations": {
+        "ko": "싯딤나무로 채들을 만들어 금으로 입혀라. 그것으로 상을 메어야 한다.",
+        "en": "You are to make the poles of acacia wood and overlay them with gold, and by them the table is to be carried."
+      },
+      "reason_ko": "13-14절과 같은 방식이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "13절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.29",
+      "hebrew_sha256": "2b030594859f482e8ae3a4ab747c7ca85db99bd26514440921641e7ac6593856",
+      "translations": {
+        "ko": "상에 놓을 접시와 향 그릇과, 부어 드리는 데 쓸 주전자와 대접을 만들어라. 그것들을 순금으로 만들어라.",
+        "en": "You are to make its plates and its incense dishes, and its jars and its bowls with which drink offerings are poured; of pure gold you are to make them."
+      },
+      "reason_ko": "상에 딸린 네 가지 그릇이다.",
+      "strongest_objection_ko": "네 그릇의 이름이 정확히 어떤 모양과 쓰임인지 확실하지 않다. \"부어 드리는 데\"가 넷 모두에 걸리는지, 뒤의 둘에만 걸리는지 갈린다.",
+      "current_opinion_ko": "흔한 풀이에 따라 뒤의 둘에 붙인다.",
+      "reconsider_if_ko": "그릇 이름들의 뜻에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.30",
+      "hebrew_sha256": "7f653df4a2f376cfd90a69f8f1ff848fc05f59b015f45b6997e8f9b87861e154",
+      "translations": {
+        "ko": "그 상 위에는 내 앞에 언제나 임재의 빵을 놓아라.",
+        "en": "And on the table you are to set the bread of the Presence before me always."
+      },
+      "reason_ko": "\"앞\"(פָּנִים, 얼굴)이 \"임재의 빵\"과 \"내 앞에\"에 두 번 울린다.",
+      "strongest_objection_ko": "לֶחֶם פָּנִים은 글자대로 \"얼굴의 빵\"이다. 전통적으로 \"진설병\"이라 한다.",
+      "current_opinion_ko": "\"임재의 빵/bread of the Presence\"로 옮긴다.",
+      "reconsider_if_ko": "채택본이 이 말의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"얼굴의 빵\". 전통적으로 \"진설병\".",
+          "en": "Hebrew \"bread of the face\"; traditionally \"showbread.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.25.31",
+      "hebrew_sha256": "37d39c062a696566e8edb99ec4e89490cfb2ab529d7de71e5dc93961ec6ed893",
+      "translations": {
+        "ko": "순금으로 등잔대를 만들어라. 그 등잔대를 두들겨서 만들어야 하며, 그 밑받침과 줄기와 잔과 꽃받침과 꽃이 모두 그것과 한 덩어리여야 한다.",
+        "en": "You are to make a lampstand of pure gold. Of hammered work the lampstand is to be made; its base and its shaft, its cups, its calyxes, and its blossoms are to be of one piece with it."
+      },
+      "reason_ko": "꽃 피는 나무의 모습으로 그려진다.",
+      "strongest_objection_ko": "יָרֵךְ는 \"넓적다리\"로 밑받침을 뜻한다. קָנֶה는 \"줄기, 대\"이며 32절에서는 가지를 뜻한다. כַּפְתֹּר는 \"꽃받침, 둥근 마디\"로 푼다.",
+      "current_opinion_ko": "꽃과 이어지게 \"꽃받침/calyx\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.32",
+      "hebrew_sha256": "cb25e57c0ea4d064146d966d08d9640dceb18392b766db51888d3342a7d9266b",
+      "translations": {
+        "ko": "가지 여섯이 그 양옆에서 뻗어 나와야 한다. 등잔대의 가지 셋은 이쪽에서, 등잔대의 가지 셋은 저쪽에서 나온다.",
+        "en": "Six branches are to go out from its sides: three branches of the lampstand from its one side, and three branches of the lampstand from its other side."
+      },
+      "reason_ko": "가운데 줄기를 더하면 일곱이 된다(37절의 등잔 일곱).",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "되풀이를 줄이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.33",
+      "hebrew_sha256": "f1b58ca6f7ca702aa074de3f7fcd15b0c7cb40b9fa44b4080416cf8d94336476",
+      "translations": {
+        "ko": "한 가지에 감복숭아꽃 모양의 잔 셋을 꽃받침과 꽃과 함께 만들고, 다음 가지에도 감복숭아꽃 모양의 잔 셋을 꽃받침과 꽃과 함께 만들어라. 등잔대에서 뻗어 나온 여섯 가지를 모두 그렇게 하여라.",
+        "en": "Three cups shaped like almond blossoms are to be on the one branch, with calyx and blossom, and three cups shaped like almond blossoms on the next branch, with calyx and blossom; so for the six branches going out from the lampstand."
+      },
+      "reason_ko": "여섯 가지가 모두 같은 모양이다.",
+      "strongest_objection_ko": "מְשֻׁקָּדִים은 \"감복숭아 모양으로 된\"이며, 꽃인지 열매인지는 밝히지 않는다. \"만들어라\"는 히브리어에 없다. \"다음 가지\"도 히브리어로는 앞과 똑같이 \"한 가지\"이다.",
+      "current_opinion_ko": "꽃받침과 꽃이 함께 나오므로 꽃으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.34",
+      "hebrew_sha256": "5201bab2fbf4eff4d2147ee531127cd42a95c0199e7f05791ac2cd025d913d31",
+      "translations": {
+        "ko": "등잔대 줄기에는 감복숭아꽃 모양의 잔 넷이 그 꽃받침과 꽃과 함께 있어야 한다.",
+        "en": "And on the lampstand itself are to be four cups shaped like almond blossoms, with its calyxes and its blossoms."
+      },
+      "reason_ko": "가지마다 셋, 가운데 줄기에는 넷이다.",
+      "strongest_objection_ko": "\"줄기\"는 히브리어에 없으나, 가지와 가려 말하므로 넣었다.",
+      "current_opinion_ko": "뜻이 통하게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.35",
+      "hebrew_sha256": "f6dc5e22a336f0ba3b16431c6ba652016b754d43c7a5f8f705f5d3567e12c503",
+      "translations": {
+        "ko": "가지 둘 아래에 등잔대와 한 덩어리로 된 꽃받침 하나, 다음 가지 둘 아래에 그것과 한 덩어리로 된 꽃받침 하나, 마지막 가지 둘 아래에 그것과 한 덩어리로 된 꽃받침 하나가 있어야 한다. 등잔대에서 뻗어 나온 여섯 가지가 그러하다.",
+        "en": "One calyx is to be under two of the branches, of one piece with the lampstand, and one calyx under the next two branches, of one piece with it, and one calyx under the last two branches, of one piece with it, for the six branches going out from the lampstand."
+      },
+      "reason_ko": "가지가 두 개씩 세 자리에서 뻗는다.",
+      "strongest_objection_ko": "히브리어는 똑같은 말을 세 번 되풀이한다. \"다음, 마지막\"은 히브리어에 없다.",
+      "current_opinion_ko": "세 번의 되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.36",
+      "hebrew_sha256": "d496f55af1cc91b2f6bb9e5e116d1e894fba5061ef87b8adfd09938d5dce1f68",
+      "translations": {
+        "ko": "그 꽃받침들과 가지들은 그것과 한 덩어리여야 하며, 전체가 순금을 두들겨 만든 하나여야 한다.",
+        "en": "Their calyxes and their branches are to be of one piece with it, the whole of it a single hammered work of pure gold."
+      },
+      "reason_ko": "\"한 덩어리\"를 거듭 힘주어 말한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "31절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.37",
+      "hebrew_sha256": "846718203a57d1e55848723fbfea83985389af56dbb82198fdec9392e1ebb93e",
+      "translations": {
+        "ko": "등잔 일곱 개를 만들어라. 그 등잔들을 올려놓아 등잔대 앞쪽을 비추게 해야 한다.",
+        "en": "You are to make its seven lamps; its lamps are to be raised into place, and they are to shine toward the area before it."
+      },
+      "reason_ko": "등잔 일곱은 가지 여섯과 줄기 하나에 하나씩 놓이는 것으로 흔히 이해한다.",
+      "strongest_objection_ko": "הֶעֱלָה \"올리다\"는 등잔을 올려놓는 일로도 불을 켜 올리는 일로도 읽힌다. 동사의 주어는 셋째 사람 단수이다.",
+      "current_opinion_ko": "\"올려놓다/raised into place\"로 옮기고, 주어가 뚜렷하지 않으므로 누가 하는지 정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.38",
+      "hebrew_sha256": "3af4c8140176a3d31322c19c315a5bc6770c152ec1d00d4f32da3c1ab828ef3b",
+      "translations": {
+        "ko": "그 불집게와 불똥 그릇도 순금으로 만들어라.",
+        "en": "And its tongs and its trays are to be of pure gold."
+      },
+      "reason_ko": "등잔을 다루는 도구까지 순금이다.",
+      "strongest_objection_ko": "두 도구의 정확한 쓰임은 확실하지 않다.",
+      "current_opinion_ko": "흔한 풀이를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.39",
+      "hebrew_sha256": "7f1a5317c6695f689f19f87e20b440614270ec80acec302ca96ad034e7395491",
+      "translations": {
+        "ko": "순금 한 달란트로 등잔대와 이 모든 기구를 만들어야 한다.",
+        "en": "Of a talent of pure gold it is to be made, with all these utensils."
+      },
+      "reason_ko": "쓸 금의 무게를 정한다.",
+      "strongest_objection_ko": "한 달란트의 무게는 본문이 밝히지 않는다. \"등잔대\"는 히브리어로 \"그것\"이다. 히브리어 동사는 \"그가 만들 것이다\"로 주어가 뚜렷하지 않다.",
+      "current_opinion_ko": "무게를 오늘의 단위로 바꾸지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.40",
+      "hebrew_sha256": "32237b2ce1750879eb5965e8638cba99bdc3356efd76b77485dd3461e38bbe30",
+      "translations": {
+        "ko": "너는 산에서 너에게 보여 주는 그것들의 본대로 만들도록 주의하여라.",
+        "en": "See to it that you make them after their pattern, which you are being shown on the mountain."
+      },
+      "reason_ko": "9절의 \"본\"으로 돌아와 이 단락을 맺는다.",
+      "strongest_objection_ko": "히브리어는 \"보아라, 그리고 만들어라\"이다.",
+      "current_opinion_ko": "9절과 같은 \"본/pattern\"으로 옮긴다. 말씀은 26장으로 이어진다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
