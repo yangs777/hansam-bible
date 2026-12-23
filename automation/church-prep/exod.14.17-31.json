@@ -1,0 +1,319 @@
+{
+  "unit_id": "exod.14.17-31",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:17:03Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.14.17-31.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.14.17",
+        "question_ko": "MT \"이집트 사람들의 마음\" 대 열어 본 칠십인역 \"바로와 모든 이집트 사람들의 마음\"(τὴν καρδίαν Φαραὼ, καὶ τῶν Αἰγυπτίων πάντων)."
+      },
+      {
+        "verses": "Exod.14.20",
+        "question_ko": "MT \"그것이 밤을 밝혔다\"(וַיָּאֶר אֶת־הַלָּיְלָה) 대 열어 본 칠십인역 \"밤이 지나갔다\"(διῆλθεν ἡ νύξ). MT는 어둠과 빛이 나란히 있어 까다롭다. 각주 후보."
+      },
+      {
+        "verses": "Exod.14.21",
+        "question_ko": "MT \"동풍\"(רוּחַ קָדִים) 대 열어 본 칠십인역 \"남풍\"(ἀνέμῳ νότῳ)."
+      },
+      {
+        "verses": "Exod.14.25",
+        "question_ko": "MT \"바퀴를 벗겨 내셨다\"(וַיָּסַר, 어근 סור) 대 열어 본 칠십인역 \"굴대들을 묶으셨다\"(συνέδησε τοὺς ἄξονας). 칠십인역은 \"묶다\"를 뜻하는 히브리어(어근 אסר)를 읽었거나 그렇게 이해한 것일 수 있다. 각주 후보."
+      },
+      {
+        "verses": "Exod.14.31",
+        "question_ko": "MT \"여호와를 믿었다\"(בַּיהוָה) 대 열어 본 칠십인역 \"하나님을 믿었다\"(τῷ Θεῷ)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:15:21.497391+00:00",
+        "excerpt": "Exod.14.20 וַיְהִי הֶעָנָן וְהַחֹשֶׁךְ וַיָּאֶר אֶת־הַלָּיְלָה ; Exod.14.25 וַיָּסַר אֵת אֹפַן מַרְכְּבֹתָיו ; Exod.14.31 וַיַּאֲמִינוּ בַּיהוָה וּבְמֹשֶׁה עַבְדּוֹ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 14 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO14.htm",
+        "accessed_utc": "2026-12-23T12:13:34Z",
+        "excerpt": "17 τὴν καρδίαν Φαραὼ, καὶ τῶν Αἰγυπτίων πάντων ; 20 καὶ ἐγένετο σκότος καὶ γνόφος· καὶ διῆλθεν ἡ νύξ ; 21 ἐν ἀνέμῳ νότῳ βιαίῳ ; 25 καὶ συνέδησε τοὺς ἄξονας τῶν ἁρμάτων αὐτῶν ; 31 καὶ ἐπίστευσαν τῷ Θεῷ, καὶ Μωυσῇ τῷ θεράποντι αὐτοῦ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 20절과 25절은 장면이 달라지므로 칠십인역을 각주 후보로 둔다. 25절의 \"묶으셨다\"는 뒤의 \"힘겹게 몰게 하셨다\"와 잘 이어지지만, 직접 확인한 히브리어 증거가 없어 본문에 올리지 않는다. 나머지 차이는 기록만 한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:23 ko 보는 자리가 흔들림",
+        "14:17 ko \"이스라엘을\" 보충을 밝히지 않음",
+        "14:28 ko 어순으로 뜻이 좁아짐",
+        "14:31 ko \"행하신 큰 손\"이 어색함",
+        "14:20 ko \"못하였다\"는 더해진 뜻"
+      ],
+      "fixed": [
+        "고침",
+        "밝힘",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:17 ko",
+        "14:25 수 설명이 틀림, 단수 \"달아나자\"를 밝히지 않음",
+        "14:20 ko",
+        "14:21·31 en 기존 번역과 비슷(기억에 따른 지적)",
+        "14:21 \"마른 땅\"에 관한 설명이 영어와 다름"
+      ],
+      "fixed": [
+        "A와 같이 밝힘",
+        "고침",
+        "A와 같이 고침",
+        "새로 씀",
+        "고침. 앞 단위 14:16 영어는 채택 때 맞추도록 적음"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.14.17",
+      "hebrew_sha256": "43f7a30d99af51d2a2b73c31671918e2fd8e30c73acaf68c60b3f31e8680a1a5",
+      "translations": {
+        "ko": "보아라, 나는 이집트 사람들의 마음을 굳게 하겠다. 그들이 이스라엘을 뒤따라 들어갈 것이고, 나는 바로와 그의 온 군대, 그의 병거와 그의 기병을 통하여 내 영광을 드러낼 것이다.",
+        "en": "As for me, I am about to harden the hearts of the Egyptians, and they will go in after them. Then I will show my glory through Pharaoh and through his whole army, through his chariots and his horsemen."
+      },
+      "reason_ko": "4절의 말씀이 되풀이되며, 이번에는 이집트 사람들의 마음이다. \"나는\"이 16절의 \"너는\"과 맞선다.",
+      "strongest_objection_ko": "\"마음\"은 히브리어로 단수이다. 한국어의 \"이스라엘을\"은 히브리어로 \"그들을\"이며, 가리키는 대상을 밝혔다.",
+      "current_opinion_ko": "4절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.18",
+      "hebrew_sha256": "f0378cb822e27f14d8ee3156176ce5bbe53bf423faa4eccc66f75af43a39a91e",
+      "translations": {
+        "ko": "내가 바로와 그의 병거와 그의 기병을 통하여 내 영광을 드러낼 때에, 이집트 사람들이 내가 여호와임을 알 것이다.\"",
+        "en": "And the Egyptians will know that I am YHWH, when I show my glory through Pharaoh, through his chariots and his horsemen.\""
+      },
+      "reason_ko": "\"내가 여호와임을 알 것이다\"가 7:5부터 이어진다.",
+      "strongest_objection_ko": "17절의 \"온 군대\"가 여기에는 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.19",
+      "hebrew_sha256": "e44c2e07510a4b47485f4d509ab34bafda0c31777aa614bd5da84513418665e5",
+      "translations": {
+        "ko": "이스라엘 진 앞에서 가던 하나님의 천사가 자리를 옮겨 그들 뒤로 갔다. 구름 기둥도 그들 앞에서 떠나 그들 뒤로 가서 섰다.",
+        "en": "The angel of God, who had been going ahead of the camp of Israel, moved and went behind them; and the pillar of cloud moved from in front of them and stood behind them."
+      },
+      "reason_ko": "13:21에서 앞서 가시던 이는 여호와이시고, 여기서는 하나님의 천사이다.",
+      "strongest_objection_ko": "천사와 구름 기둥이 같은 것인지 따로인지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "두 문장을 나란히 두고 관계를 정하지 않는다. מַלְאָךְ는 앞 단위들처럼 \"천사/angel\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.20",
+      "hebrew_sha256": "6d430d8ea234fb1611e403ebfa599689a7dadd77832387e8ebf1de8bf86f3c1d",
+      "translations": {
+        "ko": "그것은 이집트의 진과 이스라엘의 진 사이로 들어갔다. 구름과 어둠이 있었고, 그것이 밤을 밝혔다. 밤새도록 어느 쪽도 다른 쪽에 가까이 가지 않았다.",
+        "en": "It came between the camp of Egypt and the camp of Israel. There was the cloud, and the darkness, and it lit up the night; and neither came near the other all night long."
+      },
+      "reason_ko": "어둠과 빛이 한 절에 함께 있다.",
+      "strongest_objection_ko": "누구에게 어둡고 누구에게 밝았는지 적혀 있지 않다. \"밝혔다\"의 주어도 뚜렷하지 않다.",
+      "current_opinion_ko": "채워 넣지 않고 적힌 대로 둔다.",
+      "reconsider_if_ko": "이 구절에 관한 다른 본문 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"어둠과 캄캄함이 있었고, 밤이 지나갔다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"there was darkness and gloom, and the night passed.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.14.21",
+      "hebrew_sha256": "5615e92e6c1b59f274e5f517c2155ae0e457f0c7fc28ff26186855f6029b6a18",
+      "translations": {
+        "ko": "모세가 바다 위로 손을 뻗었다. 여호와께서 밤새도록 거센 동풍으로 바다를 물러가게 하시고, 바다를 마른 바닥으로 만드셨다. 물이 갈라졌다.",
+        "en": "Moses stretched out his hand over the sea, and YHWH made the sea go back with a powerful east wind all night long, and he made the sea into dry ground. The waters were split."
+      },
+      "reason_ko": "\"갈라졌다\"는 16절의 \"갈라라\"와 같은 낱말이다.",
+      "strongest_objection_ko": "여기의 \"마른 바닥\"(חָרָבָה)은 16·22절의 \"마른 땅\"(יַבָּשָׁה)과 다른 낱말이다. 이 단위의 영어는 dry ground와 dry land로 가렸으나, 앞 단위의 16절은 יַבָּשָׁה를 dry ground로 옮겼다.",
+      "current_opinion_ko": "두 언어 모두 두 낱말을 가린다. 채택할 때 16절 영어를 dry land로 맞추는 것이 좋다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.22",
+      "hebrew_sha256": "b15a30ab34c39d45d2cdd4b93546613c4e93f4cfc062f0a62d62763da3e2aec6",
+      "translations": {
+        "ko": "이스라엘 자손이 바다 한가운데로 마른 땅을 밟고 들어갔다. 물은 그들의 오른쪽과 왼쪽에서 그들에게 벽이 되었다.",
+        "en": "The children of Israel went into the midst of the sea on dry land, and the waters were a wall to them on their right and on their left."
+      },
+      "reason_ko": "16절의 말씀이 이루어진다. חֹמָה는 성벽 같은 벽이다.",
+      "strongest_objection_ko": "\"벽\"이 물이 곧추선 모습인지, 지켜 주는 것을 빗댄 말인지 갈린다.",
+      "current_opinion_ko": "\"벽/wall\"로 적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.23",
+      "hebrew_sha256": "0c6e8afbd9fa58d98c3e12cad5cf5aca8a34f072008ddd639ec3b2b823ff3195",
+      "translations": {
+        "ko": "이집트 사람들이 뒤쫓았다. 바로의 모든 말과 그의 병거와 그의 기병이 그들을 뒤따라 바다 한가운데로 들어갔다.",
+        "en": "The Egyptians gave chase and went in after them, every horse of Pharaoh, his chariots, and his horsemen, to the midst of the sea."
+      },
+      "reason_ko": "17절의 \"뒤따라 들어갈 것이다\"가 이루어진다.",
+      "strongest_objection_ko": "히브리어는 \"바로의 모든 말, 그의 병거와 그의 기병\"을 이집트 사람들을 풀이하는 말로 덧붙인다.",
+      "current_opinion_ko": "한국어는 두 문장으로 나눈다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.24",
+      "hebrew_sha256": "fd80abeaeccf27befa1018b970044ff3d0929057937e929b79cc80c94cdf47c7",
+      "translations": {
+        "ko": "새벽녘에 여호와께서 불과 구름의 기둥 가운데서 이집트의 진을 내려다보시고, 이집트의 진을 혼란에 빠뜨리셨다.",
+        "en": "At the morning watch YHWH looked down on the camp of Egypt from within a pillar of fire and cloud, and threw the camp of Egypt into confusion."
+      },
+      "reason_ko": "13:21의 두 기둥이 여기서는 \"불과 구름의 기둥\" 하나로 불린다.",
+      "strongest_objection_ko": "\"새벽 경\"(אַשְׁמֹרֶת הַבֹּקֶר)은 밤을 나눈 때의 마지막이다. 한국어는 \"새벽녘\"으로 풀었다. בְּ는 \"기둥으로\"로도 읽힌다.",
+      "current_opinion_ko": "13:21과 같이 \"가운데서\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.25",
+      "hebrew_sha256": "5c41b2221edcb0ac8440e6691a863f5e08398186205d15382a4bd0bf2f68b777",
+      "translations": {
+        "ko": "그분은 그들의 병거 바퀴를 벗겨 내시고 병거를 힘겹게 몰게 하셨다. 이집트 사람들이 말하였다. \"이스라엘 앞에서 달아나자. 여호와께서 그들을 위하여 이집트와 싸우신다.\"",
+        "en": "He made the wheels of their chariots come off and made them drive with difficulty. And the Egyptians said, \"Let us flee from Israel, for YHWH is fighting for them against Egypt.\""
+      },
+      "reason_ko": "14절의 \"여호와께서 여러분을 위하여 싸우실 것입니다\"를 이제 이집트 사람들이 말한다. \"힘겹게\"(כְּבֵדֻת)는 \"무겁다\"와 같은 어근이다.",
+      "strongest_objection_ko": "바퀴가 빠졌는데 어떻게 몰았는지 까다롭다. 히브리어는 \"바퀴\"와 \"그의\"가 단수이고 \"병거들\"은 복수이다. \"달아나자\"도 \"내가 달아나야겠다\"는 단수로, 이집트를 한 덩어리로 말한다.",
+      "current_opinion_ko": "MT를 따르고 칠십인역을 각주에 둔다.",
+      "reconsider_if_ko": "\"묶다\"로 읽는 히브리어 증거를 직접 확인할 때.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 낱말 꼴이 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본을 그대로 따랐고 OSHB도 그 꼴을 지킨다고만 밝힌다. 케레/케티브 표시는 없다. 어느 낱말을 가리키는지는 적혀 있지 않으며, 절 끝에 소프 파수크(׃)가 없다. 절 뒤에 단락 표시 페(פ)가 있다. 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그들의 병거의 굴대들을 묶으시고\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"he bound the axles of their chariots.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.14.26",
+      "hebrew_sha256": "05131b9929d7d3614b38558a3c2f8f4e3a712323c00958247f1ec7aa857708a2",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"바다 위로 네 손을 뻗어라. 그러면 물이 이집트 사람들 위로, 그들의 병거와 기병 위로 되돌아올 것이다.\"",
+        "en": "YHWH said to Moses, \"Stretch out your hand over the sea, and the waters will come back over the Egyptians, over their chariots and over their horsemen.\""
+      },
+      "reason_ko": "16절의 명령과 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어는 \"그의 병거, 그의 기병\"으로 단수이다.",
+      "current_opinion_ko": "이집트를 받는 말로 보아 \"그들의\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.27",
+      "hebrew_sha256": "e42b1f9f0e0fdc083b1e2c417c3de7c06b15f97cedee39c6828291833ecdf403",
+      "translations": {
+        "ko": "모세가 바다 위로 손을 뻗자, 날이 밝을 무렵 바다가 본디 흐름으로 되돌아왔다. 이집트 사람들은 그 바다를 마주하여 달아나고 있었는데, 여호와께서 이집트 사람들을 바다 한가운데로 떨쳐 넣으셨다.",
+        "en": "Moses stretched out his hand over the sea, and as morning broke the sea came back to its steady flow. The Egyptians were fleeing straight toward it, and YHWH shook the Egyptians off into the midst of the sea."
+      },
+      "reason_ko": "נִעֵר는 옷자락을 털듯 떨쳐 내는 동작이다.",
+      "strongest_objection_ko": "אֵיתָן은 \"늘 그대로인 것, 힘\"이다. \"제 힘으로\"로도 풀 수 있다.",
+      "current_opinion_ko": "\"본디 흐름/steady flow\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.28",
+      "hebrew_sha256": "8946d22394dd91ca00721572c189377b703608c89894aa2abf6848a145bdd0e0",
+      "translations": {
+        "ko": "물이 되돌아와 병거와 기병, 곧 그들을 뒤따라 바다로 들어간 바로의 온 군대를 덮었다. 그들 가운데 한 사람도 남지 않았다.",
+        "en": "The waters came back and covered the chariots and the horsemen, all the army of Pharaoh that had gone into the sea after them. Of these not so much as one remained."
+      },
+      "reason_ko": "10:19의 \"한 마리도 남지 않았다\"와 울림이 같다.",
+      "strongest_objection_ko": "לְכֹל의 לְ는 앞의 병거와 기병을 묶어 말하는 것으로 본다. \"한 사람\"은 히브리어로 \"하나\"이다.",
+      "current_opinion_ko": "묶어 말하는 것으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.29",
+      "hebrew_sha256": "123eb78a53c5a5421a9719d7827acd6bb92bdc55f663603d38239ceb3eb7ed06",
+      "translations": {
+        "ko": "그러나 이스라엘 자손은 바다 한가운데서 마른 땅을 밟고 걸어갔고, 물은 그들의 오른쪽과 왼쪽에서 그들에게 벽이 되었다.",
+        "en": "But the children of Israel walked on dry land through the midst of the sea, and the waters were a wall to them on their right and on their left."
+      },
+      "reason_ko": "22절이 거의 그대로 되풀이된다. 동사가 \"들어갔다\"에서 \"걸어갔다\"로 바뀐다.",
+      "strongest_objection_ko": "문장이 앞선 일을 돌아보는 것(\"걸어갔었다\")일 수 있다.",
+      "current_opinion_ko": "28절과 맞세워 \"그러나/But\"으로 시작한다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 낱말 꼴이 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본을 그대로 따랐고 OSHB도 그 꼴을 지킨다고만 밝힌다. 케레/케티브 표시는 없다. 어느 낱말을 가리키는지는 적혀 있지 않으며, 절 끝에 소프 파수크(׃)가 없다. 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.30",
+      "hebrew_sha256": "20ff518052589e490b91267733b3419e1cec62afefe1c9f9c88eff0a774748fc",
+      "translations": {
+        "ko": "그날 여호와께서 이스라엘을 이집트의 손에서 구원하셨다. 이스라엘은 바닷가에 죽어 있는 이집트 사람들을 보았다.",
+        "en": "On that day YHWH saved Israel from the hand of Egypt, and Israel saw the Egyptians dead on the shore of the sea."
+      },
+      "reason_ko": "\"구원하다\"와 \"보다\"는 13절의 \"구원을 보십시오\"를 받는다.",
+      "strongest_objection_ko": "מֵת는 단수로, 이집트를 한 덩어리로 말한다.",
+      "current_opinion_ko": "두 언어에서는 여러 사람으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.31",
+      "hebrew_sha256": "8c0a9004374501d2c7285542d6814d03a854318f455dfc393ada12f57f3e9aba",
+      "translations": {
+        "ko": "이스라엘은 여호와께서 이집트에 펼치신 큰 손을 보았다. 백성은 여호와를 두려워하였고, 여호와와 그분의 종 모세를 믿었다.",
+        "en": "Israel saw the great hand that YHWH had wielded against Egypt. And the people feared YHWH, and they believed in YHWH and in Moses his servant."
+      },
+      "reason_ko": "10절의 \"두려워하다\"가 여기서 여호와를 향한다. \"믿다\"는 4:31에도 나온다.",
+      "strongest_objection_ko": "\"큰 손\"은 큰 능력, 큰 일을 뜻한다. 히브리어는 \"행하신 큰 손\"이다.",
+      "current_opinion_ko": "\"손\"의 그림을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"이집트에 행하신 큰일을\".",
+          "en": "Or \"the great work that YHWH had done against Egypt.\""
+        }
+      ]
+    }
+  ]
+}
