@@ -1,0 +1,434 @@
+{
+  "unit_id": "exod.5.1-23",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:32:49Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.5.1-23.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.5.2",
+        "question_ko": "MT \"여호와가 누구이기에\"(מִי יְהוָה) 대 열어 본 칠십인역 \"그가 누구이기에\"(τίς ἐστιν). 이 물음에는 \"주\"가 없으나 뒤의 \"나는 주를 알지 못한다\"에는 있다."
+      },
+      {
+        "verses": "Exod.5.3",
+        "question_ko": "MT \"전염병이나 칼로 우리를 치실까\"(בַּדֶּבֶר אוֹ בֶחָרֶב) 대 열어 본 칠십인역 \"죽음이나 살육이 우리에게 닥칠까\"(μή ποτε συναντήσῃ ἡμῖν θάνατος ἢ φόνος). 또 MT \"만나 주셨다\"(נִקְרָא) 대 칠십인역 \"우리를 부르셨다\"(προσκέκληται ἡμᾶς). 같은 자음을 \"부르다\"로 읽은 것일 수 있다."
+      },
+      {
+        "verses": "Exod.5.5",
+        "question_ko": "MT \"이제 이 땅의 백성이 많다\"(רַבִּים עַתָּה עַם הָאָרֶץ) 대 열어 본 칠십인역 \"이제 백성이 많아졌다\"(νῦν πολυπληθεῖ ὁ λαός). \"땅의\"가 없다. 뒤 구절도 \"그러니 우리가 그들을 일에서 쉬게 하지 말자\"(μὴ οὖν καταπαύσωμεν)이다. 각주 후보."
+      },
+      {
+        "verses": "Exod.5.9",
+        "question_ko": "MT \"그것을 하게 하고 … 거짓말을 돌아보지 못하게\"(וְיַעֲשׂוּ … וְאַל־יִשְׁעוּ) 대 열어 본 칠십인역 \"이것들에 마음 쓰게 하고 빈말에 마음 쓰지 못하게\"(μεριμνάτωσαν … μὴ μεριμνάτωσαν). 두 동사를 같은 말로 읽는다."
+      },
+      {
+        "verses": "Exod.5.13",
+        "question_ko": "열어 본 칠십인역은 \"너희에게 짚이 주어지던 때처럼\"(ὅτε τὸ ἄχυρον ἐδίδοτο ὑμῖν)으로 \"너희에게 주어지던\"을 밝힌다."
+      },
+      {
+        "verses": "Exod.5.16",
+        "question_ko": "MT는 어려운 말(וְחָטָאת עַמֶּךָ)로, \"당신이 당신의 백성에게 잘못합니다\"(OSHB 표시는 2인칭)로도, \"당신의 백성이 잘못하였습니다\"로도 읽힌다. 열어 본 칠십인역 \"그러니 당신은 당신의 백성에게 잘못을 하실 것입니다\"(ἀδικήσεις οὖν τὸν λαόν σου). 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:30:34.372248+00:00",
+        "excerpt": "Exod.5.5 הֵן־רַבִּים עַתָּה עַם הָאָרֶץ ; Exod.5.9 וְיַעֲשׂוּ־בָהּ וְאַל־יִשְׁעוּ ; Exod.5.16 וְחָטָאת עַמֶּךָ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 5 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO05.htm",
+        "accessed_utc": "2026-12-23T10:28:41Z",
+        "excerpt": "2 τίς ἐστιν οὗ εἰσακούσομαι τῆς φωνῆς αὐτοῦ … οὐκ οἶδα τὸν Κύριον ; 3 ὁ Θεὸς τῶν Ἐβραίων προσκέκληται ἡμᾶς … μή ποτε συναντήσῃ ἡμῖν θάνατος ἢ φόνος ; 5 ἰδοὺ νῦν πολυπληθεῖ ὁ λαὸς, μὴ οὖν καταπαύσωμεν αὐτοὺς ἀπὸ τῶν ἔργων ; 9 καὶ μεριμνάτωσαν ταῦτα, καὶ μὴ μεριμνάτωσαν ἐν λόγοις κενοῖς ; 13 καθάπερ καὶ ὅτε τὸ ἄχυρον ἐδίδοτο ὑμῖν ; 16 ἀδικήσεις οὖν τὸν λαόν σου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 장에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 16절은 MT의 문법이 어렵다. OSHB의 2인칭 표시와 칠십인역이 함께 \"바로가 백성에게 잘못한다\"를 뒷받침하므로 그 뜻을 본문에 두고, 다른 읽기를 각주에 둔다. 자음을 바꾼 것은 아니다. 5·9절은 두 읽기가 다 뜻이 통하며 MT를 따른다. 2·13절과 3절의 \"죽음이나 살육\"은 풀어 옮긴 것으로 볼 수 있다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "5:3 ko 단정하는 말",
+        "5:7·14 ko \"전처럼\"이 잘못 걸림",
+        "5:12 ko 목적이 결과로 바뀜",
+        "5:14 en 이중 부정",
+        "5:21 ko 까닭과 \"우리 냄새\" 누락",
+        "5:23 en 기존 번역과 비슷(기억에 따른 지적)",
+        "5:9 ko 모호",
+        "5:13 설명",
+        "5:18 en \"full\""
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "새로 씀",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "5:16 OSHB의 2인칭 표시를 다루지 않음",
+        "5:16 각주",
+        "5:3 \"부르셨다\"는 같은 자음의 다른 읽기일 수 있음",
+        "5:3·9·14",
+        "5:8 ko \"지우고\"",
+        "5:6 \"그의\"가 가리키는 이",
+        "5:6 직책 이름의 ko/en 차이",
+        "5:16·23 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "밝히고, 칠십인역과 함께 뒷받침하는 뜻을 본문으로 바꿈",
+        "고침",
+        "고침",
+        "A와 같이",
+        "고침",
+        "밝힘",
+        "\"작업 반장/foremen\"으로 맞춤",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.5.1",
+      "hebrew_sha256": "c98ba5870e2cca9fdc8c5f57d82257296ec637e12af5a5f1868e71b811746475",
+      "translations": {
+        "ko": "그 뒤에 모세와 아론이 가서 바로에게 말하였다. \"이스라엘의 하나님 여호와께서 이렇게 말씀하십니다. '내 백성을 보내어 그들이 광야에서 나를 위하여 절기를 지키게 하여라.'\"",
+        "en": "Afterward Moses and Aaron went in and said to Pharaoh, \"This is what YHWH, the God of Israel, says: 'Let my people go, so that they may keep a feast for me in the wilderness.'\""
+      },
+      "reason_ko": "חָגַג는 절기를 지키는 일이다.",
+      "strongest_objection_ko": "3:18에는 장로들도 함께 가라고 하였으나 여기에는 두 사람만 나온다.",
+      "current_opinion_ko": "본문대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.2",
+      "hebrew_sha256": "bda64ebc57f52752dab3021b92c80a66c7a2bebba7f2f53bdb061b7da203470f",
+      "translations": {
+        "ko": "바로가 말하였다. \"여호와가 누구이기에 내가 그의 말을 듣고 이스라엘을 보내겠느냐? 나는 여호와를 알지 못한다. 이스라엘도 보내지 않겠다.\"",
+        "en": "Pharaoh said, \"Who is YHWH, that I should listen to his voice and let Israel go? I do not know YHWH, and what is more, I will not let Israel go.\""
+      },
+      "reason_ko": "\"알지 못하다\"는 1:8의 왕이 요셉을 알지 못한 것과 같은 말이다.",
+      "strongest_objection_ko": "들어 보지 못했다는 뜻인지 인정하지 않는다는 뜻인지 갈린다.",
+      "current_opinion_ko": "글자대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.3",
+      "hebrew_sha256": "c0df659be77d4a0cb0b6d36d4780d0c3e68057ab288edcc3f877a8135843d302",
+      "translations": {
+        "ko": "그들이 말하였다. \"히브리 사람들의 하나님께서 우리를 만나 주셨습니다. 부디 우리가 광야로 사흘 길을 가서 우리 하나님 여호와께 제사를 드리게 해 주십시오. 그러지 않으면 그분이 전염병이나 칼로 우리를 치실지도 모릅니다.\"",
+        "en": "They said, \"The God of the Hebrews has met with us. Please let us go a three days' journey into the wilderness and sacrifice to YHWH our God, or he may strike us with pestilence or with the sword.\""
+      },
+      "reason_ko": "3:18의 말을 전한다. \"제사하지 않으면 치신다\"는 까닭은 3:18에 없는 말이다.",
+      "strongest_objection_ko": "פָּגַע는 \"마주치다, 덮치다\"이다.",
+      "current_opinion_ko": "\"치다/strike\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.4",
+      "hebrew_sha256": "d9d8605f696c6fd94b82af60f86a9ec99dc793da301c131621e7ab905f46b705",
+      "translations": {
+        "ko": "이집트 왕이 그들에게 말하였다. \"모세와 아론아, 너희가 어찌하여 백성이 일을 놓게 하느냐? 너희의 짐을 지러 가거라.\"",
+        "en": "But the king of Egypt said to them, \"Moses and Aaron, why are you pulling the people away from their work? Go to your burdens!\""
+      },
+      "reason_ko": "\"짐\"은 1:11과 2:11의 סִבְלֹת이다.",
+      "strongest_objection_ko": "\"너희의 짐\"은 모세와 아론까지 함께 부르는 말일 수 있다.",
+      "current_opinion_ko": "글자대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.5",
+      "hebrew_sha256": "75bd8c37460b9807202986281395946ca15713927bb7a12c8d5a785755be1da3",
+      "translations": {
+        "ko": "바로가 또 말하였다. \"보아라, 이제 이 땅의 백성이 많은데, 너희는 그들이 짐을 지는 일을 쉬게 하려는구나.\"",
+        "en": "And Pharaoh said, \"Look, the people of the land are now many, and you would have them rest from their burdens!\""
+      },
+      "reason_ko": "הִשְׁבִּית \"쉬게 하다\"는 안식일과 같은 어근이다. \"많다\"는 1:9의 걱정과 이어진다.",
+      "strongest_objection_ko": "\"이 땅의 백성\"은 흔히 그 땅 주민을 뜻하나 여기서는 이스라엘을 가리키는 것으로 보인다.",
+      "current_opinion_ko": "글자대로 둔다.",
+      "reconsider_if_ko": "\"땅의\"가 없는 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"보아라, 이제 백성이 많아졌다. 그러니 우리가 그들을 일에서 쉬게 하지 말자\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"Look, the people are now numerous; so let us not give them rest from the work.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.5.6",
+      "hebrew_sha256": "fbc72fb3a62f01d3b867335106ca1ea843e9c7e02ca5103a59169875092768dd",
+      "translations": {
+        "ko": "그날 바로는 백성을 부리는 자들과 백성의 작업 반장들에게 명령하였다.",
+        "en": "That same day Pharaoh commanded those who drove the people, and the people's foremen:"
+      },
+      "reason_ko": "נֹגְשִׂים은 3:7의 \"부리는 자들\"과 같은 말이고, שֹׁטְרִים은 14절에서 이스라엘 사람임이 드러난다.",
+      "strongest_objection_ko": "שֹׁטֵר는 글자를 적는 일과 이어지는 말로 보이나 하는 일은 현장 감독에 가깝다. \"그의\"는 백성을 가리킬 수도 있고 바로를 가리킬 수도 있다.",
+      "current_opinion_ko": "하는 일에 맞추어 \"작업 반장/foremen\"으로 옮기고, \"그의\"는 백성으로 본다.",
+      "reconsider_if_ko": "채택본이 שֹׁטֵר의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.7",
+      "hebrew_sha256": "71eeca08838af6c7aeafabe561c2376c879501702b1f26dba224cf6fd2f66c11",
+      "translations": {
+        "ko": "\"너희는 이제부터 백성에게 벽돌 만들 짚을 주지 마라. 전에는 주었으나 더는 안 된다. 그들이 스스로 가서 짚을 모으게 하여라.",
+        "en": "\"You are no longer to give the people straw for making bricks, as before. Let them go and gather straw for themselves."
+      },
+      "reason_ko": "קֹשֵׁשׁ \"줍다, 모으다\"는 12절에 다시 나온다.",
+      "strongest_objection_ko": "כִּתְמוֹל שִׁלְשֹׁם은 \"어제 그제처럼\"이다. 한국어는 \"전처럼 주지 마라\"가 거꾸로 읽히지 않도록 따로 떼어 풀었다.",
+      "current_opinion_ko": "뜻이 통하게 푼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.8",
+      "hebrew_sha256": "0e010360a9d34e9efbe27d4e80b99c7131a156a72a3fa203af8f3ae89f732af4",
+      "translations": {
+        "ko": "그러나 그들이 전에 만들던 벽돌의 수량은 그대로 그들에게 매기고, 거기서 줄이지 마라. 그들은 게으르다. 그래서 '우리가 가서 우리 하나님께 제사를 드리자' 하고 부르짖는 것이다.",
+        "en": "But the quota of bricks that they were making before, you shall lay on them still; do not reduce it. For they are slack. That is why they are crying out, 'Let us go, let us sacrifice to our God!'"
+      },
+      "reason_ko": "\"부르짖다\"(צָעַק)는 3:7에서 하나님이 들으신 부르짖음과 같은 어근이다. 바로는 그것을 게으름 탓으로 돌린다.",
+      "strongest_objection_ko": "נִרְפִּים은 \"느슨한, 늘어진\"이다.",
+      "current_opinion_ko": "\"게으르다/slack\"으로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.9",
+      "hebrew_sha256": "c68c1618ee183f552318964ae7bd4c5b6e3c54b3088ee09d40b877eca49c59b1",
+      "translations": {
+        "ko": "그 사람들 위에 일을 무겁게 하여, 그들이 그 일을 하느라 거짓말에 마음을 쓰지 못하게 하여라.\"",
+        "en": "Let the work lie heavy on the men, so that they are busy with it and pay no attention to lying words.\""
+      },
+      "reason_ko": "כָּבֵד \"무겁다\"는 4:10과 뒤의 바로의 마음에도 쓰이는 어근이다.",
+      "strongest_objection_ko": "영어 \"busy with it\"은 \"그것을 하다\"를 풀어 옮긴 것이다. 바로는 하나님의 말씀을 \"거짓말\"이라 부른다.",
+      "current_opinion_ko": "\"무겁다/heavy\"를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.10",
+      "hebrew_sha256": "7025423f83ff4b9d97bb872c960ae9586c455a044a616100d5578bfda07a4624",
+      "translations": {
+        "ko": "백성을 부리는 자들과 백성의 작업 반장들이 나가서 백성에게 말하였다. \"바로께서 이렇게 말씀하십니다. '나는 너희에게 짚을 주지 않겠다.",
+        "en": "So those who drove the people, and the people's foremen, went out and said to the people, \"This is what Pharaoh says: 'I will not give you straw."
+      },
+      "reason_ko": "\"바로가 이렇게 말한다\"(כֹּה אָמַר)는 1절의 \"여호와께서 이렇게 말씀하신다\"와 같은 틀이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "같은 틀로 옮겨 맞섬을 보인다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.11",
+      "hebrew_sha256": "31326950eacb4b8b281da76493158e2b8428994d315fea4129c8adfb6c84d1fb",
+      "translations": {
+        "ko": "너희가 직접 가서 짚을 찾을 수 있는 곳에서 가져오너라. 그러나 너희의 일은 조금도 줄지 않을 것이다.'\"",
+        "en": "Go yourselves, get straw for yourselves wherever you can find it; but nothing at all will be taken off your work.'\""
+      },
+      "reason_ko": "אַתֶּם \"너희\"가 강조된다.",
+      "strongest_objection_ko": "כִּי는 \"왜냐하면\"이기도 하다. 여기서는 \"그러나\"로 옮겼다.",
+      "current_opinion_ko": "문맥에 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.12",
+      "hebrew_sha256": "e028f13c345ac519b2e4783558d2d68f005bb48fe5f752debee1ee6e5340adaa",
+      "translations": {
+        "ko": "그래서 백성이 짚으로 쓸 그루터기를 모으려고 이집트 온 땅에 흩어졌다.",
+        "en": "So the people scattered through the whole land of Egypt to gather stubble for straw."
+      },
+      "reason_ko": "קַשׁ \"그루터기\"와 תֶּבֶן \"짚\"은 다른 낱말이다. קֹשֵׁשׁ קַשׁ는 소리가 이어진다.",
+      "strongest_objection_ko": "말놀이는 번역에서 드러나지 않는다.",
+      "current_opinion_ko": "두 낱말을 가려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.13",
+      "hebrew_sha256": "722cf9ecce276cb4a0a0197307c4827895e90f390beb5aa4d9ffbf5f0a3e014d",
+      "translations": {
+        "ko": "부리는 자들은 다그치며 말하였다. \"짚이 있을 때처럼 그날그날의 일을 그날에 끝내라.\"",
+        "en": "And the drivers kept pressing them, saying, \"Finish your work, each day's task in its day, just as when there was straw.\""
+      },
+      "reason_ko": "דְּבַר־יוֹם בְּיוֹמוֹ \"그날의 일을 그날에\"는 19절에도 나온다.",
+      "strongest_objection_ko": "영어의 \"them\"은 히브리어에 없다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.14",
+      "hebrew_sha256": "a37da2bfb2e8b81e2c392cbfd2168d455238f58983e882cc1dd648bb87179860",
+      "translations": {
+        "ko": "바로의 부리는 자들이 이스라엘 자손 위에 세운 작업 반장들이 매를 맞으며 이런 말을 들었다. \"어찌하여 너희는 정해진 벽돌 수를 전에 하던 만큼 어제도 오늘도 채우지 못하였느냐?\"",
+        "en": "And the foremen of the children of Israel, whom Pharaoh's drivers had set over them, were beaten and were asked, \"Why have you not completed your set amount of bricks as before, either yesterday or today?\""
+      },
+      "reason_ko": "작업 반장들이 이스라엘 사람임이 여기서 드러난다. נָכָה \"치다\"는 2:11의 \"때리다\"와 같은 동사이다.",
+      "strongest_objection_ko": "히브리어는 \"말하기를\"이라고만 하여 때리고 묻는 이를 밝히지 않는다.",
+      "current_opinion_ko": "수동으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.15",
+      "hebrew_sha256": "57accc0fa4e1674b480bad5306713232f20784cb48789ee8e02b8b75fb69c2e9",
+      "translations": {
+        "ko": "이스라엘 자손의 작업 반장들이 바로에게 가서 부르짖었다. \"어찌하여 왕의 종들에게 이렇게 하십니까?",
+        "en": "The foremen of the children of Israel came and cried out to Pharaoh, \"Why do you treat your servants this way?"
+      },
+      "reason_ko": "\"부르짖다\"는 8절과 같은 말로, 이번에는 바로에게 부르짖는다.",
+      "strongest_objection_ko": "\"왕의\"는 \"당신의\"를 높인 말이다.",
+      "current_opinion_ko": "\"종들\"이 15-16절에 되풀이된다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.16",
+      "hebrew_sha256": "ebe7ff811c6b13a368eb8ff9fc1a682ed282d1b68660821e3ab47f3bc16974f1",
+      "translations": {
+        "ko": "왕의 종들에게 짚은 주지 않으면서 우리에게 '벽돌을 만들어라' 합니다. 보십시오, 왕의 종들이 매를 맞고 있습니다. 왕께서 왕의 백성에게 잘못하시는 것입니다.\"",
+        "en": "No straw is given to your servants, yet they keep telling us, 'Make bricks!' And look, your servants are being beaten; and you are doing wrong to your people.\""
+      },
+      "reason_ko": "짚, 벽돌, 매의 차례로 호소한다.",
+      "strongest_objection_ko": "וְחָטָאת עַמֶּךָ는 문법이 어렵다. OSHB는 동사를 2인칭 남성 단수(\"당신이 잘못하다\")로 표시한다. 그러나 모음이 보통의 2인칭 꼴과 달라 \"당신의 백성이 잘못하였다\"로도 읽힌다. \"왕의 백성\"이 이집트 사람들인지 이스라엘인지도 갈린다.",
+      "current_opinion_ko": "OSHB의 표시와 열어 본 칠십인역이 함께 뒷받침하는 \"왕께서 잘못하시는 것\"을 본문에 두고, 다른 읽기는 각주에 둔다.",
+      "reconsider_if_ko": "이 구절에 관한 다른 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어의 뜻이 확실하지 않다. 또는 \"잘못은 왕의 백성에게 있습니다\".",
+          "en": "The Hebrew is uncertain. Or \"it is your people who are in the wrong.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.5.17",
+      "hebrew_sha256": "450ce6eb108ebd916da09b550be893153390b1d37c52adfa6d35b8211a38c277",
+      "translations": {
+        "ko": "바로가 말하였다. \"너희는 게으르다, 게을러! 그래서 '우리가 가서 여호와께 제사를 드리자' 하는 것이다.",
+        "en": "He said, \"Slack, that is what you are, slack! That is why you say, 'Let us go, let us sacrifice to YHWH.'"
+      },
+      "reason_ko": "נִרְפִּים이 두 번 나와 꾸짖음을 세게 한다.",
+      "strongest_objection_ko": "히브리어에는 \"바로\"가 없다.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.18",
+      "hebrew_sha256": "e400ec25a649399e6cd9836a1a1fe59ce6be12f49ec6bdfb87a15b492483b616",
+      "translations": {
+        "ko": "이제 가서 일하여라. 짚은 너희에게 주지 않겠지만, 너희는 정해진 벽돌 수를 바쳐야 한다.\"",
+        "en": "Now go, work! No straw will be given to you, but you shall deliver the set count of bricks.\""
+      },
+      "reason_ko": "\"가서 일하여라\"가 17절의 \"가서 제사를 드리자\"를 되받는다. עָבַד는 \"섬기다\"이기도 하다.",
+      "strongest_objection_ko": "תֹּכֶן은 8절의 מַתְכֹּנֶת와 같은 어근의 다른 낱말이다.",
+      "current_opinion_ko": "뜻이 통하게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.19",
+      "hebrew_sha256": "17f536cc95d396a7454a06b21685b044538658883600e592ca78ec9982161569",
+      "translations": {
+        "ko": "이스라엘 자손의 작업 반장들은 \"너희 벽돌에서 그날그날의 양을 줄이지 마라\" 하는 말을 듣고, 자기들이 곤경에 빠진 것을 알았다.",
+        "en": "The foremen of the children of Israel saw that they were in trouble when they were told, \"You shall not reduce your bricks, each day's amount in its day.\""
+      },
+      "reason_ko": "רָע \"나쁨\"은 22-23절의 \"해롭게 하다\"와 같은 어근이다.",
+      "strongest_objection_ko": "אֹתָם을 \"자기들\"이 아니라 \"그들(백성)\"로 볼 수도 있다.",
+      "current_opinion_ko": "\"자기들\"로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.20",
+      "hebrew_sha256": "aa0c690f51d1a718ebd47ffb251fd8fe5610c077800bb887b87d69d2d8c3d6c1",
+      "translations": {
+        "ko": "그들이 바로에게서 나오다가, 자기들을 만나려고 서 있는 모세와 아론과 마주쳤다.",
+        "en": "As they came out from Pharaoh, they came upon Moses and Aaron, who were standing there to meet them."
+      },
+      "reason_ko": "פָּגַע \"마주치다\"는 3절의 \"치다\"와 같은 동사이다.",
+      "strongest_objection_ko": "같은 동사임이 번역에서 드러나지 않는다.",
+      "current_opinion_ko": "뜻을 앞세운다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.21",
+      "hebrew_sha256": "7f5af449361c54334f82af836376057e565481aad3e2f75cacf42c5c81d30482",
+      "translations": {
+        "ko": "그들이 두 사람에게 말하였다. \"여호와께서 당신들을 내려다보시고 판단하시기를 바랍니다. 당신들이 바로의 눈과 그 신하들의 눈에 우리 냄새를 역겹게 만들어, 그들의 손에 우리를 죽일 칼을 쥐여 주었기 때문입니다.\"",
+        "en": "They said to them, \"May YHWH look upon you and judge, because you have made our smell a stench in the eyes of Pharaoh and in the eyes of his servants, putting a sword into their hands to kill us.\""
+      },
+      "reason_ko": "\"냄새\"를 \"눈에\"라고 하는 섞인 표현을 그대로 두었다.",
+      "strongest_objection_ko": "הִבְאִישׁ는 \"악취가 나게 하다\"이다.",
+      "current_opinion_ko": "섞인 표현을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.22",
+      "hebrew_sha256": "69d6d38b69b4e9a3bd478e726d4874af984acedffd58067bd6de106fb41fc929",
+      "translations": {
+        "ko": "모세가 여호와께 돌아와 말하였다. \"주님, 어찌하여 이 백성에게 해를 입히셨습니까? 도대체 어찌하여 저를 보내셨습니까?",
+        "en": "Then Moses turned back to YHWH and said, \"My Lord, why have you brought harm on this people? Why is it that you sent me?"
+      },
+      "reason_ko": "모세가 하나님께 직접 따져 묻는다. \"보내다\"는 3-4장의 핵심 낱말이다.",
+      "strongest_objection_ko": "הֲרֵעֹתָה는 \"악을 행하다\"이기도 하다.",
+      "current_opinion_ko": "\"해를 입히다/harm\"로 옮기되 하나님이 주어임을 흐리지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.5.23",
+      "hebrew_sha256": "c50b5862b2bd553b94eef7b62bb97aa5ce3ddb5628ba20a0e84271caadccd4bc",
+      "translations": {
+        "ko": "제가 주의 이름으로 말하려고 바로에게 간 때부터 그가 이 백성에게 해를 입혔습니다. 그런데도 주께서는 주의 백성을 전혀 건져 내지 않으셨습니다.\"",
+        "en": "From the time I came to Pharaoh to speak in your name, he has done this people harm; and as for delivering, you have not delivered your people.\""
+      },
+      "reason_ko": "\"해를 입히다\"가 22절에 이어 다시 나온다. \"건져 내다\"(הִצִּיל)는 3:8의 약속과 같은 말로, 겹친 강조형이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "같은 말을 살려 약속과 맞세운다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
