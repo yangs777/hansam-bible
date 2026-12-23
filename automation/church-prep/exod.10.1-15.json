@@ -1,0 +1,362 @@
+{
+  "unit_id": "exod.10.1-15",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:50:04Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.10.1-15.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.10.1",
+        "question_ko": "MT \"무겁게 하였다\"(הִכְבַּדְתִּי) 대 열어 본 칠십인역 \"굳게 하였다\"(ἐσκλήρυνα)."
+      },
+      {
+        "verses": "Exod.10.2",
+        "question_ko": "MT \"네 아들과 네 아들의 아들의 귀에\"(단수) 대 열어 본 칠십인역 \"너희 자녀들의 귀에, 또 너희 자녀들의 자녀들에게\"(εἰς τὰ ὦτα τῶν τέκνων ὑμῶν, καὶ τοῖς τέκνοις τῶν τέκνων ὑμῶν). 단수와 복수의 차이이다."
+      },
+      {
+        "verses": "Exod.10.12",
+        "question_ko": "열어 본 칠십인역은 \"나무의 모든 열매\"(πάντα τὸν καρπὸν τῶν ξύλων)를 더한다. MT에는 15절에 나온다."
+      },
+      {
+        "verses": "Exod.10.13",
+        "question_ko": "MT \"동풍\"(רוּחַ קָדִים) 대 열어 본 칠십인역 \"남풍\"(ἄνεμον νότον). 또 MT \"이집트 땅 위에 지팡이를 뻗다\" 대 칠십인역 \"하늘을 향하여 지팡이를 들다\"(ἐπῇρε … εἰς τὸν οὐρανόν). 바람만 각주 후보로 둔다."
+      },
+      {
+        "verses": "Exod.10.15",
+        "question_ko": "MT \"땅이 어두워졌다\"(וַתֶּחְשַׁךְ הָאָרֶץ) 대 열어 본 칠십인역 \"땅이 황폐해졌다\"(ἐφθάρη ἡ γῆ). 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:48:04.051664+00:00",
+        "excerpt": "Exod.10.1 כִּי־אֲנִי הִכְבַּדְתִּי אֶת־לִבּוֹ ; Exod.10.13 רוּחַ קָדִים ; Exod.10.15 וַתֶּחְשַׁךְ הָאָרֶץ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 10 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO10.htm",
+        "accessed_utc": "2026-12-23T10:38:24Z",
+        "excerpt": "1 ἐγὼ γὰρ ἐσκλήρυνα αὐτοῦ τὴν καρδίαν ; 2 εἰς τὰ ὦτα τῶν τέκνων ὑμῶν, καὶ τοῖς τέκνοις τῶν τέκνων ὑμῶν ; 12 κατέδεται πᾶσαν βοτάνην τῆς γῆς, καὶ πάντα τὸν καρπὸν τῶν ξύλων ; 13 ἐπῇρε Μωυσῆς τὴν ῥάβδον εἰς τὸν οὐρανὸν, καὶ Κύριος ἐπήγαγεν ἄνεμον νότον ; 15 ἐκάλυψε τὴν ὄψιν τῆς γῆς, καὶ ἐφθάρη ἡ γῆ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 13절의 \"남풍\"과 15절의 다른 읽기는 각주에 두고, 1·2·12절과 13절 지팡이 구절의 차이는 기록만 하고 MT를 따른다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "10:6 주어는 \"집들\"로 봄이 자연스러움",
+        "10:11 쫓아낸 이, \"만\", 물음표",
+        "10:10 조건문으로 푼 것 미표시",
+        "10:7 en \"the men\"",
+        "10:2 ko/en \"마음대로\"",
+        "10:1 ko 까닭과 강조 누락",
+        "10:9 ko \"지켜야\" 더해짐, 5:1 설명",
+        "10:14·15 각주 없음",
+        "10:15 ko 모호",
+        "10:13 각주 범위"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "밝힘",
+        "고침",
+        "맞춤",
+        "고침",
+        "고침",
+        "추가",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "10:2 헬라어 인용이 짧음",
+        "10:13·9·11·6·10",
+        "10:1 단수 각주 없음",
+        "10:10 en 각주 인칭",
+        "10:12 ko/en 목적과 예고",
+        "10:13 ko 부자연"
+      ],
+      "fixed": [
+        "고침",
+        "A와 같이",
+        "추가",
+        "고침",
+        "맞춤",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.10.1",
+      "hebrew_sha256": "b06e98e00cc25b1b56d8b879682d2d9dfdc1f44a939543cee04c4e9d4856d445",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"바로에게 가거라. 그의 마음과 그 신하들의 마음을 무겁게 한 이는 다름 아닌 나이기 때문이다. 이는 내가 나의 이 표징들을 그들 가운데 두려는 것이며,",
+        "en": "YHWH said to Moses, \"Go in to Pharaoh, for it is I who have made his heart heavy, and the heart of his servants, in order to set these signs of mine in their midst,"
+      },
+      "reason_ko": "9:34에서는 바로가, 여기서는 여호와가 \"무겁게 하다\"의 주어이다.",
+      "strongest_objection_ko": "בְּקִרְבּוֹ는 단수로 \"그의 가운데\"이다. 한국어 \"마음을 무겁게 하다\"는 걱정하게 한다는 뜻으로 읽힐 수 있다.",
+      "current_opinion_ko": "주어를 흐리지 않는다. \"그들 가운데\"로 풀고 각주를 둔다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 동사의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "고집스럽게 하였다는 뜻이다.",
+          "en": "That is, made it obstinate."
+        },
+        {
+          "ko": "\"그들 가운데\"는 히브리어로 \"그의 가운데\"(단수)이다.",
+          "en": "\"In their midst\" is singular in Hebrew: \"in his midst.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.10.2",
+      "hebrew_sha256": "006f686c550561935f3277b4bf92bce486046b19bdf42c38ce88c9f70b70a3aa",
+      "translations": {
+        "ko": "또 내가 이집트를 어떻게 마음대로 다루었는지와 내가 그들 가운데 둔 내 표징들을 네가 네 아들과 네 손자의 귀에 들려주게 하려는 것이다. 그러면 너희는 내가 여호와임을 알 것이다.\"",
+        "en": "and in order that you may tell, in the ears of your son and your son's son, how I dealt with Egypt at my will, and the signs of mine that I set among them; and you will all know that I am YHWH.\""
+      },
+      "reason_ko": "표징의 목적이 다음 세대에게 들려주는 일로 넓어진다.",
+      "strongest_objection_ko": "הִתְעַלֵּל בְּ는 \"마음대로 다루다, 조롱하다\"라는 센 말이다.",
+      "current_opinion_ko": "\"마음대로 다루다/at my will\"로 옮기고, 더 센 뜻은 각주로 알린다.",
+      "reconsider_if_ko": "채택본이 이 동사를 세게 옮기기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"이집트를 조롱한 일\".",
+          "en": "Or \"how I made a mockery of Egypt.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.10.3",
+      "hebrew_sha256": "ca560978be0df7f159dcdb1e795fba1a1a64394436250b22eb82465719127005",
+      "translations": {
+        "ko": "모세와 아론이 바로에게 가서 그에게 말하였다. \"히브리 사람들의 하나님 여호와께서 이렇게 말씀하십니다. '너는 언제까지 내 앞에서 자신을 낮추기를 거절하겠느냐? 내 백성을 보내어 그들이 나를 섬기게 하여라.",
+        "en": "So Moses and Aaron went in to Pharaoh and said to him, \"This is what YHWH, the God of the Hebrews, says: 'Until when will you refuse to humble yourself before me? Let my people go, so that they may serve me."
+      },
+      "reason_ko": "לֵעָנֹת \"자신을 낮추다\"는 1:11-12의 \"괴롭히다\"와 같은 어근이다.",
+      "strongest_objection_ko": "같은 어근임이 번역에서 드러나지 않는다.",
+      "current_opinion_ko": "뜻을 앞세운다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.4",
+      "hebrew_sha256": "2f00c541bb12cf60a800b6d66a2ea2eae9681f578074e5ed2846b6b776095a2f",
+      "translations": {
+        "ko": "네가 내 백성을 보내기를 거절하면, 보아라, 내일 내가 네 영토에 메뚜기를 끌어들이겠다.",
+        "en": "If you refuse to let my people go, look, tomorrow I am bringing locusts into your territory."
+      },
+      "reason_ko": "7:27, 9:2와 같은 틀이다.",
+      "strongest_objection_ko": "첫머리의 כִּי는 드러내지 않았다.",
+      "current_opinion_ko": "같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.5",
+      "hebrew_sha256": "0550fb87249e04d21712665ca1fe4c28b7b808df6e8fa8e9798844a13d50cb18",
+      "translations": {
+        "ko": "메뚜기가 땅의 겉을 덮어 아무도 땅을 볼 수 없을 것이다. 그것이 우박을 피하여 너희에게 남겨진 나머지를 먹고, 들에서 자라는 너희의 모든 나무를 먹을 것이다.",
+        "en": "They will cover the eye of the land, so that no one can see the land. They will eat what is left of the remnant that escaped the hail and remains to you, and they will eat every tree of yours that grows in the field."
+      },
+      "reason_ko": "עֵין הָאָרֶץ는 \"땅의 눈\"이라는 표현으로, 땅의 겉면을 뜻한다고 본다.",
+      "strongest_objection_ko": "\"메뚜기\"는 히브리어로 단수이며 떼를 가리킨다. 한국어는 \"눈\"을 드러내지 않는다.",
+      "current_opinion_ko": "영어는 글자를, 한국어는 뜻을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어로 \"땅의 눈\".",
+          "en": "Hebrew idiom; the visible surface of the land."
+        }
+      ]
+    },
+    {
+      "id": "Exod.10.6",
+      "hebrew_sha256": "eb310f922fb32b66ce14fc83d653c081da94b2db4ea444817312e9e5b42a34ff",
+      "translations": {
+        "ko": "네 집들과 네 모든 신하의 집들과 모든 이집트 사람의 집들이 메뚜기로 가득 찰 것이다. 네 아버지들과 네 아버지들의 아버지들도 땅 위에 있게 된 날부터 오늘까지 이런 것을 본 적이 없다.'\" 그리고 그는 돌아서서 바로에게서 나왔다.",
+        "en": "Your houses, the houses of all your servants, and the houses of all the Egyptians will be full of them, a thing that neither your fathers nor your fathers' fathers have seen, from the day they came to be on the soil until this day.'\" Then he turned and went out from Pharaoh."
+      },
+      "reason_ko": "대대로 본 적 없는 일이라는 말이 9:18, 24와 이어진다.",
+      "strongest_objection_ko": "복수 동사 מָלְאוּ의 주어를 \"집들\"로 보았다. 히브리어에는 \"메뚜기로\"가 없다. 끝의 \"그\"는 단수로, 3절의 두 사람 가운데 모세로 본다.",
+      "current_opinion_ko": "\"그/he\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.7",
+      "hebrew_sha256": "5183dc04ba74ccac5492895e319172e7c1355013875677910b5cc25bd4061171",
+      "translations": {
+        "ko": "바로의 신하들이 그에게 말하였다. \"이 사람이 언제까지 우리에게 덫이 되어야 합니까? 그 사람들을 보내어 그들이 자기들의 하나님 여호와를 섬기게 하십시오. 이집트가 망한 것을 아직도 모르십니까?\"",
+        "en": "Pharaoh's servants said to him, \"Until when will this one be a snare to us? Let these people go, so that they may serve YHWH their God. Do you not yet know that Egypt is lost?\""
+      },
+      "reason_ko": "\"언제까지\"가 3절의 말을 되받는다. 신하들이 바로에게 맞선다.",
+      "strongest_objection_ko": "זֶה는 \"이 사람\"도 \"이 일\"도 될 수 있다. הָאֲנָשִׁים은 남자들만인지 온 백성인지 뚜렷하지 않으며, 이는 11절의 다툼과 이어진다.",
+      "current_opinion_ko": "\"이 사람/this one\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"이 일이\".",
+          "en": "Or \"this thing.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.10.8",
+      "hebrew_sha256": "5ca290edd492312c05b76b3ee423c97e830d41f9efad0317ad039d4e5f0f3e5a",
+      "translations": {
+        "ko": "그래서 모세와 아론이 바로에게 다시 불려 오니, 바로가 그들에게 말하였다. \"가서 너희 하나님 여호와를 섬겨라. 그런데 갈 사람이 누구누구냐?\"",
+        "en": "So Moses and Aaron were brought back to Pharaoh, and he said to them, \"Go, serve YHWH your God. But who exactly are the ones going?\""
+      },
+      "reason_ko": "מִי וָמִי \"누구와 누구\"로 갈 사람을 캐묻는다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "되풀이를 \"누구누구/who exactly\"로 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.9",
+      "hebrew_sha256": "0e3f738d2d989af178abbd46180d2382e516251b14ad4f857a7831786ba09513",
+      "translations": {
+        "ko": "모세가 말하였다. \"우리는 우리의 어린이와 노인을 데리고 가겠습니다. 우리의 아들과 딸, 우리의 양 떼와 소 떼를 데리고 가겠습니다. 우리에게 여호와의 절기가 있기 때문입니다.\"",
+        "en": "Moses said, \"With our young and with our old we will go; with our sons and with our daughters, with our flocks and with our herds we will go, because it is YHWH's feast for us.\""
+      },
+      "reason_ko": "\"가겠습니다\"가 두 번 나온다. \"절기\"(חַג)는 5:1의 \"절기를 지키다\"와 같은 어근이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "온 백성과 모든 짐승이 간다는 뜻을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.10",
+      "hebrew_sha256": "f4c5f2bf3d9e7a30ba08464073cc35cdad0d853678f0c99964664ee086ce12b0",
+      "translations": {
+        "ko": "바로가 그들에게 말하였다. \"내가 너희와 너희 어린것들을 보낸다면, 여호와가 너희와 함께 있기를 빈다! 보아라, 악이 너희 얼굴 앞에 있다.",
+        "en": "He said to them, \"May YHWH be with you indeed, if ever I let you and your little ones go! Look, evil is before your faces."
+      },
+      "reason_ko": "축복의 말을 비꼬아 쓴 것으로 보인다.",
+      "strongest_objection_ko": "비꼬는 말임은 문맥에 따른 풀이이다. 글자대로는 \"내가 너희와 너희 어린것들을 보내는 것처럼 그렇게 여호와가 너희와 함께 있기를\"이며, 비꼬는 뜻이 드러나도록 조건문으로 풀었다. רָעָה가 그들이 꾀하는 악인지 그들에게 닥칠 재앙인지 갈린다.",
+      "current_opinion_ko": "두 뜻을 다 담도록 글자대로 둔다.",
+      "reconsider_if_ko": "רָעָה의 뜻을 가릴 근거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "너희가 악을 꾀한다는 뜻일 수도 있고, 너희에게 재앙이 닥친다는 뜻일 수도 있다.",
+          "en": "This may mean that you intend evil, or that disaster awaits you."
+        }
+      ]
+    },
+    {
+      "id": "Exod.10.11",
+      "hebrew_sha256": "94cfc3f7272505c200e28e219052b2f48f05b058f671eee7982fa20ecd4f5339",
+      "translations": {
+        "ko": "그렇게는 안 된다. 너희 남자들이나 가서 여호와를 섬겨라. 너희가 구하는 것이 그것이기 때문이다.\" 그들은 바로 앞에서 쫓겨났다.",
+        "en": "Not so! Go, you men, and serve YHWH, since that is what you are asking for.\" And they were driven out from Pharaoh's presence."
+      },
+      "reason_ko": "바로가 9절에서 말한 온 무리(어린이, 노인, 아들, 딸)를 \"남자들\"로 좁힌다. \"쫓아내다\"는 6:1에서 바로가 이스라엘을 쫓아낼 것이라는 말과 같은 동사이다.",
+      "strongest_objection_ko": "한국어 \"이나\"는 좁히는 뜻을 살린 말이다. 끝 동사는 단수 능동 \"그가 쫓아냈다\"로, 누가 쫓아냈는지 밝히지 않아 두 언어 모두 수동으로 풀었다.",
+      "current_opinion_ko": "뜻에 맞게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.12",
+      "hebrew_sha256": "84c597d4001bf0f83223674f305af1a9c8f226404f6e161cd917e32696406f89",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"메뚜기를 부르도록 이집트 땅 위에 네 손을 뻗어라. 메뚜기가 이집트 땅에 올라와 땅의 모든 푸성귀, 곧 우박이 남긴 모든 것을 먹게 하여라.\"",
+        "en": "YHWH said to Moses, \"Stretch out your hand over the land of Egypt for the locusts, so that they come up over the land of Egypt and eat every plant of the land, all that the hail has left.\""
+      },
+      "reason_ko": "8:1과 9:22의 틀이 이어진다.",
+      "strongest_objection_ko": "בָּאַרְבֶּה는 \"메뚜기로, 메뚜기를 위하여\"로 전치사의 뜻이 뚜렷하지 않다.",
+      "current_opinion_ko": "\"부르도록/for\"으로 푼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.10.13",
+      "hebrew_sha256": "70f11d77006e5388e33e9c87de9307e9e89fcc18f477899e351c7e47b6796865",
+      "translations": {
+        "ko": "모세가 이집트 땅 위에 지팡이를 뻗으니, 여호와께서 그날 온종일 그리고 밤새도록 동풍을 그 땅으로 몰아오셨다. 아침이 되자 동풍이 메뚜기를 실어 왔다.",
+        "en": "Moses stretched out his staff over the land of Egypt, and YHWH drove an east wind into the land all that day and all the night. When morning came, the east wind had carried in the locusts."
+      },
+      "reason_ko": "\"몰다\"(נִהַג)는 3:1에서 모세가 양 떼를 모는 말과 같다.",
+      "strongest_objection_ko": "נָשָׂא는 \"들어 올리다, 나르다\"이다.",
+      "current_opinion_ko": "\"실어 오다/carried in\"으로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"남풍\"으로 읽는다.",
+          "en": "The Septuagint text consulted has \"a south wind.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.10.14",
+      "hebrew_sha256": "e3256c2972a1233508204caa0a2ed02a88b91da9b7a24cc2850028411659e0b4",
+      "translations": {
+        "ko": "메뚜기가 이집트 온 땅 위로 올라와 이집트의 온 영토에 내려앉았는데, 매우 무거웠다. 그전에도 그와 같은 메뚜기가 없었고, 그 뒤에도 그와 같은 것이 없을 것이다.",
+        "en": "The locusts came up over all the land of Egypt and settled in all the territory of Egypt, very heavy. Before them there had never been such locusts, nor will there be such after them."
+      },
+      "reason_ko": "\"매우 무거운\"은 9:3, 18, 24의 말과 같다.",
+      "strongest_objection_ko": "한국어로 메뚜기가 \"무겁다\"는 낯설다. 수가 많고 빽빽하다는 뜻이다.",
+      "current_opinion_ko": "되풀이되는 낱말 כָּבֵד를 살린다.",
+      "reconsider_if_ko": "채택본이 뜻을 풀어 옮기기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "메뚜기 떼가 매우 크고 빽빽하였다는 뜻이다.",
+          "en": "That is, a very large and dense swarm."
+        }
+      ]
+    },
+    {
+      "id": "Exod.10.15",
+      "hebrew_sha256": "62eb62160917ffdcd4e59ea3268a2b9765c7de15fcf244c84837c02d6b4fff2a",
+      "translations": {
+        "ko": "메뚜기가 온 땅의 겉을 덮어 땅이 어두워졌다. 메뚜기는 땅의 모든 푸성귀를 먹고, 나무 열매도 우박이 남긴 것을 모두 먹었다. 이집트 온 땅에서 나무에도 들의 푸성귀에도 푸른 것이라고는 하나도 남지 않았다.",
+        "en": "They covered the eye of all the land, and the land grew dark. They ate every plant of the land and all the fruit of the trees that the hail had spared, and nothing green was left, on tree or on plant of the field, in all the land of Egypt."
+      },
+      "reason_ko": "\"어두워지다\"는 뒤의 어둠 재앙과 같은 어근이다.",
+      "strongest_objection_ko": "\"땅의 겉\"은 히브리어로 \"땅의 눈\"이다.",
+      "current_opinion_ko": "5절과 같은 방식으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"땅이 황폐해졌다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"the land was ruined.\""
+        },
+        {
+          "ko": "\"땅의 겉\"은 히브리어로 \"땅의 눈\"이다(5절).",
+          "en": "\"The eye of the land\": the visible surface of the land, as in verse 5."
+        }
+      ]
+    }
+  ]
+}
