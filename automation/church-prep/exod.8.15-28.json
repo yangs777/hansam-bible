@@ -1,0 +1,359 @@
+{
+  "unit_id": "exod.8.15-28",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:44:04Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.8.15-28.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.8.16",
+        "question_ko": "열어 본 칠십인역은 \"광야에서\"(ἐν τῇ ἐρήμῳ)를 더한다. MT의 이 절에는 없다(7:16에는 있다)."
+      },
+      {
+        "verses": "Exod.8.17-27",
+        "question_ko": "MT עָרֹב은 \"섞인 무리\"로 보이는 말이며 어떤 벌레인지 밝히지 않는다. 열어 본 칠십인역은 \"개파리\"(κυνόμυια)로 옮긴다. 각주 후보."
+      },
+      {
+        "verses": "Exod.8.18",
+        "question_ko": "MT \"구별하겠다\"(וְהִפְלֵיתִי) 대 열어 본 칠십인역 \"영화롭게 하겠다\"(παραδοξάσω)."
+      },
+      {
+        "verses": "Exod.8.18",
+        "question_ko": "MT \"이 땅 한가운데 있는 여호와\"(יְהוָה בְּקֶרֶב הָאָרֶץ) 대 열어 본 칠십인역 \"온 땅의 하나님 주\"(Κύριος ὁ Θεὸς πάσης τῆς γῆς). 각주 후보."
+      },
+      {
+        "verses": "Exod.8.19",
+        "question_ko": "MT \"속량\"(פְדֻת) 대 열어 본 칠십인역 \"구별\"(διαστολήν). 본문 채택을 가르는 물음이다."
+      },
+      {
+        "verses": "Exod.8.20",
+        "question_ko": "MT \"땅이 등에 떼 때문에 황폐해진다\"(미완료 תִּשָּׁחֵת) 대 열어 본 칠십인역 \"땅이 황폐해졌다\"(ἐξωλοθρεύθη)."
+      },
+      {
+        "verses": "Exod.8.22",
+        "question_ko": "MT \"그들이 우리를 돌로 치지 않겠습니까?\"(וְלֹא יִסְקְלֻנוּ) 대 열어 본 칠십인역 \"우리가 돌에 맞을 것입니다\"(λιθοβοληθησόμεθα). 뜻은 통한다."
+      },
+      {
+        "verses": "Exod.8.23",
+        "question_ko": "MT \"우리에게 말씀하시는 대로\"(יֹאמַר, 미완료) 대 열어 본 칠십인역 \"주께서 우리에게 말씀하신 대로\"(εἶπεν Κύριος ἡμῖν). 때가 다르고 주어를 밝힌다."
+      },
+      {
+        "verses": "Exod.8.15-28",
+        "question_ko": "본문 차이가 아니라 절 번호의 차이이다. 히브리어 8:15-28은 많은 한국어·영어 성경의 8:19-32이다(OSHB 주: KJV Exod.8.19-32). 열어 본 칠십인역 페이지는 히브리어와 같이 센다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:42:08.397852+00:00",
+        "excerpt": "Exod.8.15 אֶצְבַּע אֱלֹהִים ; Exod.8.18 כִּי אֲנִי יְהוָה בְּקֶרֶב הָאָרֶץ ; Exod.8.19 וְשַׂמְתִּי פְדֻת בֵּין עַמִּי וּבֵין עַמֶּךָ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 8 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO08.htm",
+        "accessed_utc": "2026-12-23T10:34:55Z",
+        "excerpt": "16 ἵνα μοι λατρεύσωσιν ἐν τῇ ἐρήμῳ ; 17 κυνόμυιαν ; 18 παραδοξάσω … τὴν γῆν Γεσὲμ … ἵνα εἰδῇς ὅτι ἐγώ εἰμι Κύριος ὁ Θεὸς πάσης τῆς γῆς ; 19 Καὶ δώσω διαστολὴν ἀνὰ μέσον τοῦ ἐμοῦ λαοῦ, καὶ ἀνὰ μέσον τοῦ σου λαοῦ ; 20 ἐξωλοθρεύθη ἡ γῆ ἀπὸ τῆς κυνομυίης ; 22 λιθοβοληθησόμεθα ; 23 καθάπερ εἶπεν Κύριος ἡμῖν ; 27 περιεῖλε τὴν κυνόμυιαν ἀπὸ Φαραὼ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "소유자 규칙(더 그럴듯한 읽기를 본문에)에 따라 19절만 칠십인역이 뒷받침하는 \"구별\"을 본문에 두고 MT의 \"속량\"을 각주 후보로 둔다. MT 18절의 \"구별하다\"(וְהִפְלֵיתִי; 이 낱말은 칠십인역이 달리 읽는다)에 곧바로 이어지고 \"내 백성과 네 백성 사이에\"라는 말과 맞기 때문이다. 이것은 채택 때 다시 확인해야 할 판단이다. 나머지는 MT를 따르고 17·18절의 다른 읽기는 각주에 둔다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 모든 절의 complex_markup은 절 번호에 관한 OSHB 주이다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "8:25 ko 금지하는 말이 다른 동사에 붙음",
+        "8:20 ko 이미 끝난 일로 옮김",
+        "8:24 ko \"너무\"",
+        "8:17 \"For\"의 ko/en 차이",
+        "8:22 en \"Look\" 누락",
+        "8:18 en \"standing\"",
+        "8:16·23 대조 항목 부정확"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "맞춤",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "8:20·25·22·18",
+        "8:27 OSHB의 칼형 표시와 다름",
+        "8:24 ko 명령과 허락",
+        "8:23 ko 제사 받는 분",
+        "8:19 표시 설명이 본문 채택과 어긋나 보임",
+        "8:18 παραδοξάσω 차이 누락",
+        "8:21 설명 과함",
+        "8:17 en 끝 구절"
+      ],
+      "fixed": [
+        "A와 같이",
+        "밝히고 각주 추가",
+        "고침",
+        "고침",
+        "고침",
+        "추가",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.8.15",
+      "hebrew_sha256": "0f3f48bc64883ec46ff1040bb27652434fb7a26c70d931def17701319204d9a6",
+      "translations": {
+        "ko": "마술사들이 바로에게 말하였다. \"이것은 하나님의 손가락입니다.\" 그러나 바로의 마음이 굳어져, 그가 그들의 말을 듣지 않았다. 여호와께서 말씀하신 대로였다.",
+        "en": "The magicians said to Pharaoh, \"It is the finger of God.\" But Pharaoh's heart grew hard, and he did not listen to them, just as YHWH had said."
+      },
+      "reason_ko": "마술사들이 스스로 한계를 인정한다. 뒤 구절은 7:13, 22와 같은 틀이다.",
+      "strongest_objection_ko": "אֱלֹהִים은 그들의 말로는 \"신\"이나 \"신들\"일 수도 있다. \"그들의 말\"이 마술사들의 말인지 모세와 아론의 말인지 뚜렷하지 않다.",
+      "current_opinion_ko": "\"하나님\"으로 둔다.",
+      "reconsider_if_ko": "채택본이 이집트 사람들의 말 속 אֱלֹהִים을 달리 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"신의 손가락\".",
+          "en": "Or \"the finger of a god.\""
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:19이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.16",
+      "hebrew_sha256": "8c90164b638753dd4b4cbe9a3c02fab2a115deac6f0032a289e059e0a8f1c985",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"아침 일찍 일어나 바로 앞에 서라. 보아라, 그가 물가로 나올 것이다. 그에게 말하여라. '여호와께서 이렇게 말씀하십니다. \"내 백성을 보내어 그들이 나를 섬기게 하여라.",
+        "en": "YHWH said to Moses, \"Rise early in the morning and present yourself before Pharaoh; look, he will be going out to the water. Say to him, 'This is what YHWH says: \"Let my people go, so that they may serve me."
+      },
+      "reason_ko": "7:15의 자리가 되풀이된다.",
+      "strongest_objection_ko": "הִתְיַצֵּב은 7:15의 נִצַּב과 비슷하나 다른 동사 꼴이다.",
+      "current_opinion_ko": "같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:20이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.17",
+      "hebrew_sha256": "7600075f30870d7f573b52f2de4752f90ccc81862f851eb33a03e4b68da1b8ea",
+      "translations": {
+        "ko": "만일 네가 내 백성을 보내지 않으면, 보아라, 내가 너와 네 신하들과 네 백성과 네 집들에 등에 떼를 보내겠다. 이집트 사람들의 집들과 그들이 딛고 있는 땅까지도 등에 떼로 가득 찰 것이다.",
+        "en": "If you do not let my people go, look, I am letting loose on you, on your servants, on your people, and on your houses a swarm of flies; and the houses of the Egyptians will be full of the swarm, and so will the very ground on which they stand."
+      },
+      "reason_ko": "\"보내다\"(שׁלח)가 백성과 떼에게 함께 쓰인다. 백성을 보내지 않으면 떼를 보내신다.",
+      "strongest_objection_ko": "עָרֹב이 등에인지, 다른 파리인지, 섞인 벌레나 짐승의 무리인지 확실하지 않다. \"딛고 있는\"은 히브리어로 \"그 위에 있는\"이다.",
+      "current_opinion_ko": "\"등에 떼/swarm of flies\"로 두고 각주로 알린다.",
+      "reconsider_if_ko": "낱말의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"아로브\"는 \"섞인 무리\"를 뜻하는 것으로 보이며 어떤 벌레인지 확실하지 않다. 열어 본 칠십인역은 \"개파리\"로 옮긴다.",
+          "en": "The Hebrew word apparently means \"a mixture\" or \"swarm\"; the insect is uncertain. The Septuagint text consulted has \"dog-fly.\""
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:21이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.18",
+      "hebrew_sha256": "66248132bb58b41fefddcd53688c2383cf98bc1dedf0b3983446b1519454be68",
+      "translations": {
+        "ko": "그러나 그날에 나는 내 백성이 머물러 있는 고센 땅을 따로 구별하여, 거기에는 등에 떼가 없게 하겠다. 나 여호와가 이 땅 한가운데 있음을 네가 알게 하려는 것이다.",
+        "en": "But on that day I will set apart the land of Goshen, where my people are staying, so that no swarm will be there, in order that you may know that I, YHWH, am in the midst of the land."
+      },
+      "reason_ko": "재앙이 처음으로 이스라엘과 이집트를 가른다.",
+      "strongest_objection_ko": "כִּי אֲנִי יְהוָה בְּקֶרֶב הָאָרֶץ는 \"이 땅 한가운데서 내가 여호와임을\"로도 읽을 수 있다. הָאָרֶץ는 \"온 세상\"일 수도 있다. \"머물러 있다/staying\"은 히브리어로 \"서 있다\"이다.",
+      "current_opinion_ko": "\"이 땅 한가운데 있음\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"내가 이 땅 한가운데서 여호와임을\". 열어 본 칠십인역은 \"내가 온 땅의 하나님 주임을\"로 읽는다.",
+          "en": "Or \"that I am YHWH in the midst of the land.\" The Septuagint text consulted has \"that I am the Lord, the God of all the earth.\""
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:22이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.19",
+      "hebrew_sha256": "be11ed7c894cd613e8ea1faab0c265f9d0ee3441b333f08775ade7d38fd96540",
+      "translations": {
+        "ko": "내가 내 백성과 네 백성 사이에 구별을 두겠다. 이 표징은 내일 일어날 것이다.\"'\"",
+        "en": "I will put a distinction between my people and your people. Tomorrow this sign will come to be.\"'\""
+      },
+      "reason_ko": "18절의 구별이 다시 말해진다. \"내일\"은 6절의 말과 같다.",
+      "strongest_objection_ko": "MT의 פְדֻת는 보통 \"속량, 구속\"이다. \"속량을 사이에 두다\"는 낯선 말이나 뜻이 없지는 않다. 본문을 바꾸지 않고 \"가름\"으로 풀 수 있다는 견해도 있을 수 있다.",
+      "current_opinion_ko": "칠십인역이 뒷받침하는 \"구별\"을 본문에, MT를 각주에 둔다.",
+      "reconsider_if_ko": "히브리어 증거와 비평판을 직접 확인하여 MT가 더 나은 것으로 드러날 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 마소라 본문은 \"속량\"이다. 본문은 이 낱말에서만 열어 본 칠십인역을 따랐다.",
+          "en": "The Masoretic Hebrew has \"redemption\"; for this word only, the text follows the Septuagint text consulted."
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:23이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다. 이 절의 본문 차이(פְדֻת / διαστολήν)는 textual_basis에 따로 적었다."
+    },
+    {
+      "id": "Exod.8.20",
+      "hebrew_sha256": "e61553bf1c7c141c44091530e74b39b5ea495d2d9f227df2096d66807c428db6",
+      "translations": {
+        "ko": "여호와께서 그대로 하셨다. 무수한 등에 떼가 바로의 집과 그 신하들의 집에 들어왔고, 이집트 온 땅에서 그 땅이 등에 떼 때문에 황폐해져 갔다.",
+        "en": "YHWH did so. A heavy swarm came into the house of Pharaoh and the house of his servants; and in all the land of Egypt the land was being ruined because of the swarm."
+      },
+      "reason_ko": "כָּבֵד \"무거운\"은 바로의 마음에 쓰인 말과 같다. 영어는 이를 살렸다.",
+      "strongest_objection_ko": "한국어 \"무수한\"은 뜻을 푼 것이다. 히브리어의 마지막 동사는 미완료로, 일이 이어짐을 나타낼 수 있다.",
+      "current_opinion_ko": "뜻을 앞세운다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:24이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.21",
+      "hebrew_sha256": "64c0153ad493f65bacfa0a898bf836d3a841931fc6db8d1c02826497bb897b86",
+      "translations": {
+        "ko": "바로가 모세와 아론을 불러 말하였다. \"가서 이 땅에서 너희 하나님께 제사를 드려라.\"",
+        "en": "Pharaoh called for Moses and Aaron and said, \"Go, sacrifice to your God within the land.\""
+      },
+      "reason_ko": "바로가 제사 드릴 곳을 제한한다. 광야가 아니라 이집트 안에서 드리라고 한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"이 땅에서\"를 살려 다음 절과 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:25이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.22",
+      "hebrew_sha256": "09f86a2a0a613cfb0e443341e1e76c4dc4fa1fee022c19fc8bb4e84263d11535",
+      "translations": {
+        "ko": "모세가 말하였다. \"그렇게 하는 것은 옳지 않습니다. 우리가 우리 하나님 여호와께 드리는 제사는 이집트 사람들이 역겨워하는 것이기 때문입니다. 보십시오, 이집트 사람들이 역겨워하는 것을 그들의 눈앞에서 제사로 드리면, 그들이 우리를 돌로 치지 않겠습니까?",
+        "en": "Moses said, \"It is not right to do so, because what we sacrifice to YHWH our God is an abomination to the Egyptians. Look, if we sacrifice before their eyes what is an abomination to the Egyptians, will they not stone us?"
+      },
+      "reason_ko": "창세기 43:32, 46:34에도 이집트 사람들이 역겨워하는 일이 나온다.",
+      "strongest_objection_ko": "תּוֹעֲבַת מִצְרַיִם은 \"이집트 사람들이 역겨워하는 것\"인지 \"이집트의 역겨운 것(그들이 섬기는 짐승)\"인지 갈린다. 마지막 구절은 물음 표시가 없으나 문맥으로 물음이다.",
+      "current_opinion_ko": "\"역겨워하는 것\"으로 옮긴다.",
+      "reconsider_if_ko": "이 표현에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:26이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.23",
+      "hebrew_sha256": "635d6584522bceafe0cdf1e57c0d41576d41228d84fc1279e1bc14fed94704e2",
+      "translations": {
+        "ko": "우리는 광야로 사흘 길을 가서 우리 하나님 여호와께, 그분이 우리에게 말씀하시는 대로 제사를 드려야 합니다.\"",
+        "en": "We must go a three days' journey into the wilderness and sacrifice to YHWH our God, just as he tells us.\""
+      },
+      "reason_ko": "3:18과 5:3의 사흘 길이 다시 나온다.",
+      "strongest_objection_ko": "\"~해야 합니다/must\"는 미완료를 뜻에 맞게 푼 것이다. \"말씀하시는 대로\"는 \"말씀하실 대로\"로도 읽을 수 있다.",
+      "current_opinion_ko": "문맥에 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:27이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.24",
+      "hebrew_sha256": "a903e333483474a213af6e63bc900b3ab960ae2e449a68aca9291c17b271fa7a",
+      "translations": {
+        "ko": "바로가 말하였다. \"내가 너희를 보내겠다. 너희는 광야에서 너희 하나님 여호와께 제사를 드려도 좋다. 다만 결코 멀리 가지는 마라. 나를 위하여 간구하여라.\"",
+        "en": "Pharaoh said, \"I myself will let you go, and you may sacrifice to YHWH your God in the wilderness; only you must not go far, not far at all. Plead for me.\""
+      },
+      "reason_ko": "הַרְחֵק לֹא־תַרְחִיקוּ는 겹친 강조형이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "강조를 \"결코/not far at all\"로 나타낸다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:28이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.25",
+      "hebrew_sha256": "9f748f50277e85930baf55aa35c95debc6495d85add4bfa5df6cbc26b4226e89",
+      "translations": {
+        "ko": "모세가 말하였다. \"보십시오, 제가 왕에게서 나가 여호와께 간구하겠습니다. 그러면 내일 등에 떼가 바로와 그 신하들과 그 백성에게서 떠날 것입니다. 다만 바로께서는, 백성을 보내어 여호와께 제사를 드리게 하지 않으심으로써 다시 속이시는 일이 없게 하십시오.\"",
+        "en": "Moses said, \"Look, I am going out from you, and I will plead with YHWH, and tomorrow the swarm will leave Pharaoh, his servants, and his people. Only let Pharaoh not trifle again by not letting the people go to sacrifice to YHWH.\""
+      },
+      "reason_ko": "모세가 왕을 앞에 두고 \"바로\"라고 셋째 사람으로 부른다.",
+      "strongest_objection_ko": "הָתֵל은 \"속이다, 놀리다\"이다. 영어는 \"놀리다\", 한국어는 \"속이다\"로 옮겼다.",
+      "current_opinion_ko": "셋째 사람으로 부르는 말을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:29이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.26",
+      "hebrew_sha256": "a9cd18c3068a44dfd7c6c41cd3cd95c79141a64fe0d94f6483edb22acdeda22d",
+      "translations": {
+        "ko": "모세가 바로에게서 나와 여호와께 간구하였다.",
+        "en": "Moses went out from Pharaoh and pleaded with YHWH."
+      },
+      "reason_ko": "25절의 말대로 한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "짧은 문장을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:30이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.27",
+      "hebrew_sha256": "e472d9fbc9bb2c21793733bfd5489c3286a0ee584538cb4837f1d20c03a2c3da",
+      "translations": {
+        "ko": "여호와께서 모세의 말대로 하시어, 등에 떼를 바로와 그 신하들과 그 백성에게서 떠나게 하셨다. 하나도 남지 않았다.",
+        "en": "YHWH did as Moses had said and removed the swarm from Pharaoh, from his servants, and from his people. Not one was left."
+      },
+      "reason_ko": "9절의 \"모세의 말대로\"와 같은 틀이다.",
+      "strongest_objection_ko": "וַיָּסַר는 \"떠나게 하셨다\"로도 \"떠났다\"로도 읽을 수 있는 꼴이며, OSHB는 칼형(\"떠났다\")으로 표시한다. 열어 본 칠십인역은 \"떠나게 하셨다\"(περιεῖλε)이다.",
+      "current_opinion_ko": "앞 동사에 이어 여호와를 주어로 보고, 다른 읽기는 각주에 둔다.",
+      "reconsider_if_ko": "칼형으로 볼 근거가 더 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"등에 떼가 바로와 그 신하들과 그 백성에게서 떠났다\".",
+          "en": "Or \"and the swarm left Pharaoh, his servants, and his people.\""
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:31이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    },
+    {
+      "id": "Exod.8.28",
+      "hebrew_sha256": "f4a7650f805291645d6216f9ea72efaaf33016dd3f4ba48f9ada80c8257ac48e",
+      "translations": {
+        "ko": "그러나 바로는 이번에도 자기 마음을 무겁게 하여, 백성을 보내지 않았다.",
+        "en": "But Pharaoh made his heart heavy this time also, and he did not let the people go."
+      },
+      "reason_ko": "11절과 같은 동사로, 주어는 바로이다.",
+      "strongest_objection_ko": "한국어 \"마음을 무겁게 하다\"는 걱정하게 한다는 뜻으로 읽힐 수 있다.",
+      "current_opinion_ko": "11절과 같은 말로 두고 각주로 알린다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 동사의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "고집스럽게 버텼다는 뜻이다.",
+          "en": "That is, he made himself obstinate."
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:32이다. Qere/Ketiv나 본문 차이를 뜻하는 표시가 아니다."
+    }
+  ]
+}
