@@ -1,0 +1,343 @@
+{
+  "unit_id": "exod.17.1-16",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:25:58Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.17.1-16.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.17.6",
+        "question_ko": "MT \"이스라엘의 장로들이 보는 앞에서\"(זִקְנֵי יִשְׂרָאֵל) 대 열어 본 칠십인역 \"이스라엘 자손 앞에서\"(ἐναντίον τῶν υἱῶν Ἰσραήλ). 누가 그 일을 보았는지가 달라진다."
+      },
+      {
+        "verses": "Exod.17.9",
+        "question_ko": "MT \"우리를 위하여\"(לָנוּ) 대 열어 본 칠십인역 \"너 자신을 위하여\"(σεαυτῷ), 또 \"힘 있는\"(δυνατοὺς)이 더 있다."
+      },
+      {
+        "verses": "Exod.17.11",
+        "question_ko": "MT \"그의 손\"(יָדוֹ, 단수) 대 열어 본 칠십인역 \"손\"의 복수(τὰς χεῖρας). 12절에서는 MT도 복수이다."
+      },
+      {
+        "verses": "Exod.17.15",
+        "question_ko": "MT \"여호와 닛시\"(나의 깃발) 대 열어 본 칠십인역 \"주는 나의 피난처\"(Κύριος καταφυγή μου)."
+      },
+      {
+        "verses": "Exod.17.16",
+        "question_ko": "MT כִּי־יָד עַל־כֵּס יָהּ(\"손이 야의 보좌 위에\"로 흔히 푸는 까다로운 말) 대 열어 본 칠십인역 \"주께서 감추어진 손으로 싸우신다\"(ἐν χειρὶ κρυφαίᾳ πολεμεῖ Κύριος). כֵּס는 드문 꼴이며, 15절의 \"깃발\"(נֵס)로 고쳐 읽자는 제안도 있다. 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:24:22.180418+00:00",
+        "excerpt": "Exod.17.7 הֲיֵשׁ יְהוָה בְּקִרְבֵּנוּ אִם־אָיִן ; Exod.17.12 וַיְהִי יָדָיו אֱמוּנָה עַד־בֹּא הַשָּׁמֶשׁ ; Exod.17.16 כִּי־יָד עַל־כֵּס יָהּ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 17 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO17.htm",
+        "accessed_utc": "2026-12-23T12:24:29Z",
+        "excerpt": "6 Ἐποίησε δὲ Μωυσῆς οὕτως ἐναντίον τῶν υἱῶν Ἰσραήλ ; 9 Ἐπίλεξον σεαυτῷ ἄνδρας δυνατοὺς ; 11 ὅταν ἐπῇρε Μωυσῆς τὰς χεῖρας ; 15 Κύριος καταφυγή μου ; 16 Ὅτι ἐν χειρὶ κρυφαίᾳ πολεμεῖ Κύριος ἐπὶ Ἀμαλὴκ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 16절은 뜻이 확실하지 않아 다른 읽기를 각주에 둔다. \"깃발\"로 읽자는 것은 직접 확인한 사본 증거가 없는 제안이므로 본문에 올리지 않는다. 나머지 차이는 기록만 한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "17:1 ko/en \"차례로\"",
+        "17:11 이문 설명의 \"두 손\"이 지나침",
+        "17:9 en 문장 이음",
+        "17:3 ko \"물을 찾았고\"는 더해진 말",
+        "17:14 노트의 풀이가 틀림",
+        "17:16 ko/en 어긋남, en에 까닭이 없음"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "17:6 OSHB 분석과 다른 번역",
+        "17:11 en 히브리어에 없는 말놀이",
+        "17:4·10 en 기존 번역과 비슷(기억에 따른 지적)",
+        "17:3 ko 더해진 말, 목적이 약함",
+        "17:16 본문과 각주 ko/en 어긋남"
+      ],
+      "fixed": [
+        "밝힘",
+        "고침",
+        "새로 씀",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.17.1",
+      "hebrew_sha256": "5139dec4fca0bd2fa87ece6be009d3be0de42071943cc1b491531279024dbdd1",
+      "translations": {
+        "ko": "이스라엘 자손의 온 회중이 여호와의 명령에 따라 신 광야를 떠나 여러 곳을 차례로 거쳐 르비딤에 진을 쳤다. 그러나 백성이 마실 물이 없었다.",
+        "en": "At the command of YHWH the whole congregation of the children of Israel journeyed on from the wilderness of Sin, stage by stage, and camped at Rephidim; but there was no water for the people to drink."
+      },
+      "reason_ko": "여호와의 명령에 따라 간 곳에 물이 없다.",
+      "strongest_objection_ko": "\"명령\"은 히브리어로 \"입\"이다. לְמַסְעֵיהֶם은 \"그들이 떠나는 차례를 따라\"로, 옮겨 간 곳마다의 단계를 말한다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.2",
+      "hebrew_sha256": "66a1700f1bb3dc2b91b78691a1169fd55b278cf94a77dc92e2dc9bc2f2e7b33c",
+      "translations": {
+        "ko": "백성이 모세와 다투며 말하였다. \"우리에게 마실 물을 주십시오.\" 모세가 그들에게 말하였다. \"여러분은 어찌하여 나와 다툽니까? 어찌하여 여호와를 시험합니까?\"",
+        "en": "So the people quarreled with Moses. \"Give us water,\" they said, \"so that we may drink!\" Moses said to them, \"Why do you quarrel with me? Why do you put YHWH to the test?\""
+      },
+      "reason_ko": "\"다투다\"(ריב)와 \"시험하다\"(נסה)가 7절의 두 이름이 된다. \"시험하다\"는 15:25와 16:4에서는 여호와께서 하시는 일이다.",
+      "strongest_objection_ko": "\"주십시오\"는 복수 명령이다. 모세 한 사람만이 아니라 아론에게도 하는 말일 수 있다.",
+      "current_opinion_ko": "두 낱말을 7절과 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.3",
+      "hebrew_sha256": "2d32d14eeb50ab369052dc410a824444f0fa3c15c594a9f0beda91d27c43eb8b",
+      "translations": {
+        "ko": "거기서 백성은 물이 없어 목이 말랐고, 모세에게 불평하며 말하였다. \"도대체 어찌하여 당신은 우리를 이집트에서 데리고 올라와, 나와 내 자식들과 내 가축을 목말라 죽게 하려고 합니까?\"",
+        "en": "But the people thirsted there for water, and the people grumbled against Moses and said, \"Why is it that you brought us up from Egypt, to kill me and my children and my livestock with thirst?\""
+      },
+      "reason_ko": "16:3의 \"굶겨 죽이려고\"가 여기서는 \"목말라\"가 된다.",
+      "strongest_objection_ko": "말이 \"우리를\"에서 \"나와 내 자식들\"로 바뀐다.",
+      "current_opinion_ko": "바뀐 사람을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.4",
+      "hebrew_sha256": "e5cb971fba8996eb0dcd84c0f6736b053aa371cecbc29a0f38387d72fd38da27",
+      "translations": {
+        "ko": "모세가 여호와께 부르짖었다. \"제가 이 백성을 어떻게 해야 합니까? 조금만 더 있으면 그들이 저를 돌로 칠 것입니다.\"",
+        "en": "Moses cried out to YHWH: \"What shall I do for this people? Just a little longer, and they will stone me!\""
+      },
+      "reason_ko": "\"부르짖다\"는 15:25와 같은 말이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "다급한 말투를 살린다. \"~에게, ~을 위하여\"(לְ)는 영어에서 for로 옮겼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.5",
+      "hebrew_sha256": "cc5bd7941e642ced315acfea5f43107b9a8739fd4b898a30e40d44a3858d0bde",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"너는 백성 앞으로 지나가거라. 이스라엘의 장로 몇 사람을 데리고, 네가 나일강을 쳤던 네 지팡이를 손에 들고 가거라.",
+        "en": "YHWH said to Moses, \"Pass on before the people, and take with you some of the elders of Israel; and your staff, with which you struck the Nile, take in your hand and go."
+      },
+      "reason_ko": "7:20에서 물을 피로 만든 지팡이가 이제 물을 내는 일에 쓰인다.",
+      "strongest_objection_ko": "7:19-20에서는 아론이 친 것으로도 읽힌다. \"백성 앞으로\"는 \"앞서서\"로도 읽힌다.",
+      "current_opinion_ko": "적힌 대로 \"네가 쳤던\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.6",
+      "hebrew_sha256": "fc11d340f85386ecf6e23882c33fedb718754b910fe65888d0a9640250844a4c",
+      "translations": {
+        "ko": "보아라, 내가 거기 호렙의 바위 위에서 네 앞에 서 있겠다. 너는 그 바위를 쳐라. 그러면 거기서 물이 나와 백성이 마실 것이다.\" 모세는 이스라엘의 장로들이 보는 앞에서 그대로 하였다.",
+        "en": "Look, I will be standing there before you upon the rock at Horeb. You are to strike the rock, and water will come out of it, and the people will drink.\" And Moses did so before the eyes of the elders of Israel."
+      },
+      "reason_ko": "호렙은 3:1의 산이다. 여호와께서 바위 위에 서신다.",
+      "strongest_objection_ko": "르비딤과 호렙이 얼마나 가까운지는 밝히지 않는다. 물이 나온 장면은 \"그대로 하였다\"로만 적혀 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수로 분석하나, 꼴이 같은 3인칭 남성 단수 \"그것에서\"로 읽어 \"거기서/out of it\"으로 옮긴다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.7",
+      "hebrew_sha256": "6e9ec49751ffe6aebd1a710726d10b902f5428c4d0e1c9238c570a5dccdef49e",
+      "translations": {
+        "ko": "그는 그곳의 이름을 맛사와 므리바라고 하였다. 이스라엘 자손이 다투었고, \"여호와께서 우리 가운데 계시는가, 안 계시는가?\" 하며 여호와를 시험하였기 때문이다.",
+        "en": "He named the place Massah and Meribah, because the children of Israel quarreled and because they put YHWH to the test, saying, \"Is YHWH among us, or is he not?\""
+      },
+      "reason_ko": "2절의 두 낱말이 이름이 된다.",
+      "strongest_objection_ko": "까닭은 이름과 엇갈린 차례로 나온다(므리바–다툼, 맛사–시험).",
+      "current_opinion_ko": "이름은 소리대로 적고 뜻은 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"맛사\"는 \"시험\", \"므리바\"는 \"다툼\"을 뜻한다.",
+          "en": "\"Massah\" means \"testing,\" and \"Meribah\" means \"quarreling.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.17.8",
+      "hebrew_sha256": "11a03cc94c8f5be00b1c473b9d87d10302f53a5e6c96a9ec306e0949a6de8f26",
+      "translations": {
+        "ko": "아말렉이 와서 르비딤에서 이스라엘과 싸웠다.",
+        "en": "Then Amalek came and fought with Israel at Rephidim."
+      },
+      "reason_ko": "아말렉은 창세기 36:12에 나온 이름이다.",
+      "strongest_objection_ko": "싸움의 까닭은 적혀 있지 않다.",
+      "current_opinion_ko": "짧게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.9",
+      "hebrew_sha256": "8c67159665d9e29c3825f36f9b6b1c76a230a143b72a4479512617be0882e655",
+      "translations": {
+        "ko": "모세가 여호수아에게 말하였다. \"우리를 위하여 사람들을 골라, 나가서 아말렉과 싸워라. 내일 나는 하나님의 지팡이를 손에 들고 언덕 꼭대기에 서 있겠다.\"",
+        "en": "Moses said to Joshua, \"Choose men for us, and go out and fight against Amalek. Tomorrow I will be standing on the top of the hill with the staff of God in my hand.\""
+      },
+      "reason_ko": "여호수아가 여기서 처음 나온다. \"하나님의 지팡이\"는 4:20의 말이다.",
+      "strongest_objection_ko": "\"내일\"은 \"나가서 싸워라\"에 붙을 수도 있다.",
+      "current_opinion_ko": "뒤 문장에 붙인다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"내일 나가서 아말렉과 싸워라. 나는 …\".",
+          "en": "Or \"go out and fight against Amalek tomorrow. I will be standing …\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.17.10",
+      "hebrew_sha256": "688c52f5cf6074f16f6b7198a0bccb88d61806f38123e0a5995648b9693272c2",
+      "translations": {
+        "ko": "여호수아는 모세가 말한 대로 하여 아말렉과 싸웠다. 모세와 아론과 훌은 언덕 꼭대기로 올라갔다.",
+        "en": "Joshua did as Moses had told him, fighting against Amalek; and Moses, Aaron, and Hur climbed to the hilltop."
+      },
+      "reason_ko": "훌이 여기서 처음 나온다.",
+      "strongest_objection_ko": "훌이 누구인지 여기서는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.11",
+      "hebrew_sha256": "e49d51c21a81cfd5dbd74a61fce897604387636c6f664290dd8a22d4f92ddac0",
+      "translations": {
+        "ko": "모세가 손을 들고 있으면 이스라엘이 이기고, 손을 내리면 아말렉이 이겼다.",
+        "en": "And so it was: whenever Moses raised his hand, Israel was the stronger, and whenever he let his hand down, Amalek was the stronger."
+      },
+      "reason_ko": "되풀이된 일을 그린다.",
+      "strongest_objection_ko": "손을 드는 것이 기도인지, 지팡이를 드는 것인지 밝히지 않는다.",
+      "current_opinion_ko": "손의 뜻을 풀지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.12",
+      "hebrew_sha256": "fd1a29d220b0dce548e0a7b5ae063a6f4efc8951e1f46c8f5637ed44a1c4986d",
+      "translations": {
+        "ko": "모세의 두 손이 무거워지자, 그들이 돌을 가져다가 그의 밑에 놓았고 그는 그 위에 앉았다. 아론과 훌이 한 사람은 이쪽에서, 한 사람은 저쪽에서 그의 두 손을 받쳤다. 그리하여 그의 두 손은 해가 질 때까지 흔들리지 않았다.",
+        "en": "But the hands of Moses were heavy; so they took a stone and put it under him, and he sat on it. Aaron and Hur held up his hands, one on this side and one on that, and his hands were steady until the sun went down."
+      },
+      "reason_ko": "\"무겁다\"(כָּבֵד)는 바로의 마음에 쓴 말이다. אֱמוּנָה는 \"굳건함, 신실함\"이다.",
+      "strongest_objection_ko": "\"흔들리지 않았다\"는 히브리어로 \"굳건함이었다\"이다. 14:31의 \"믿다\"와 어근이 같으나 번역에는 드러나지 않는다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.13",
+      "hebrew_sha256": "d1a542f346d6c03cc316dc4110ff89397b400856949e3702f4628201a8f32116",
+      "translations": {
+        "ko": "여호수아는 아말렉과 그의 백성을 칼날로 무찔렀다.",
+        "en": "And Joshua laid Amalek and his people low with the edge of the sword."
+      },
+      "reason_ko": "\"칼날\"은 히브리어로 \"칼의 입\"이다.",
+      "strongest_objection_ko": "חָלַשׁ는 드문 말로 \"약하게 하다, 쓰러뜨리다\"이다. 모두 죽였다는 말은 아니다.",
+      "current_opinion_ko": "\"무찌르다/lay low\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.17.14",
+      "hebrew_sha256": "3bfbc98d04f5436cb5de3027ffab3033901b48d719ff64514fc88000a08b40d8",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"이것을 책에 기념으로 써 두고 여호수아의 귀에 들려주어라. 내가 아말렉에 대한 기억을 하늘 아래에서 반드시 지워 버리겠다.\"",
+        "en": "YHWH said to Moses, \"Write this in a scroll as a reminder, and recite it in the hearing of Joshua: I will utterly blot out the memory of Amalek from under heaven.\""
+      },
+      "reason_ko": "\"기념\"(זִכָּרוֹן)과 \"기억\"(זֵכֶר)은 어근이 같다. 글로 쓰라는 명령이 여기 처음 나온다.",
+      "strongest_objection_ko": "כִּי는 \"~라는 것을\"로도 \"~때문이다\"로도 읽힌다.",
+      "current_opinion_ko": "써 둘 내용으로 옮긴다. 하나님의 심판의 말을 누그러뜨리지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"내가 … 지워 버릴 것이기 때문이다\".",
+          "en": "Or \"for I will utterly blot out …\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.17.15",
+      "hebrew_sha256": "8cff1efda4412867f21315ca8d994611651b747239dc52fa60ed6eb688d8c5e9",
+      "translations": {
+        "ko": "모세가 제단을 쌓고 그 이름을 '여호와 닛시'라고 하였다.",
+        "en": "Moses built an altar and named it \"YHWH Is My Banner.\""
+      },
+      "reason_ko": "נֵס는 높이 세운 깃발이나 장대이다. 9절의 지팡이와 이어질 수 있다.",
+      "strongest_objection_ko": "한국어는 이름을 소리대로, 영어는 뜻으로 옮겨 서로 다르다.",
+      "current_opinion_ko": "한국어는 각주로 뜻을 밝힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"여호와는 나의 깃발\"을 뜻한다.",
+          "en": "Hebrew YHWH Nissi."
+        }
+      ]
+    },
+    {
+      "id": "Exod.17.16",
+      "hebrew_sha256": "dbaae51570c3df24b2238365984a9d7b656a0945d5d2bd21f5d15ab30cab5472",
+      "translations": {
+        "ko": "그가 말하였다. \"손이 야의 보좌 위에 있으니, 여호와께서 대대로 아말렉과 싸우실 것이다.\"",
+        "en": "He said, \"Because a hand is upon the throne of Yah, YHWH will have war with Amalek from generation to generation.\""
+      },
+      "reason_ko": "제단 이름의 까닭을 말하는 짧은 시이다. \"야\"는 15:2의 이름이다.",
+      "strongest_objection_ko": "כִּי는 \"~이니\"로도 \"참으로\"로도 읽힌다. 누구의 손인지, 맹세하는 손인지 맞서는 손인지 분명하지 않다. כֵּס가 \"보좌\"라는 것도 확실하지 않다.",
+      "current_opinion_ko": "까다로운 말을 풀지 않고 그대로 둔다.",
+      "reconsider_if_ko": "이 구절에 관한 사본 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어의 뜻은 확실하지 않다. \"손이 야의 깃발 위에 있으니\"로 고쳐 읽자는 제안이 있다. 열어 본 칠십인역은 \"주께서 감추어진 손으로 아말렉과 싸우시기 때문이다\"로 읽는다.",
+          "en": "The meaning of the Hebrew is uncertain. Some propose reading \"A hand upon the banner of Yah.\" The Septuagint text consulted has \"for with a hidden hand the Lord wars against Amalek.\""
+        }
+      ]
+    }
+  ]
+}
