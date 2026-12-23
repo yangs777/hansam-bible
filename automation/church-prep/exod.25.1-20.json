@@ -1,0 +1,392 @@
+{
+  "unit_id": "exod.25.1-20",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:48:40Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.25.1-20.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.25.5",
+        "question_ko": "MT \"타하쉬 가죽\"(עֹרֹת תְּחָשִׁים, 뜻이 확실하지 않음) 대 열어 본 칠십인역 \"푸른(히아신스 빛) 가죽\"(δέρματα ὑακίνθινα), MT \"싯딤나무\"(עֲצֵי שִׁטִּים) 대 열어 본 칠십인역 \"썩지 않는 나무\"(ξύλα ἄσηπτα). 각주 후보."
+      },
+      {
+        "verses": "Exod.25.7",
+        "question_ko": "MT \"가슴받이\"(חֹשֶׁן) 대 열어 본 칠십인역 \"발까지 내려오는 옷\"(τὸν ποδήρη)."
+      },
+      {
+        "verses": "Exod.25.8",
+        "question_ko": "MT \"그들이 만들면 내가 그들 가운데 머물겠다\"(וְשָׁכַנְתִּי בְּתוֹכָם) 대 열어 본 칠십인역 \"네가 만들어라. 내가 너희 가운데 나타나겠다\"(ὀφθήσομαι ἐν ὑμῖν). \"머물다\"와 \"나타나다\"는 뜻이 크게 달라 각주 후보로 둔다."
+      },
+      {
+        "verses": "Exod.25.9",
+        "question_ko": "열어 본 칠십인역에는 \"산에서\"(ἐν τῷ ὄρει)가 더 있다. MT에서는 40절에 나온다."
+      },
+      {
+        "verses": "Exod.25.10",
+        "question_ko": "MT \"그들이 만들어야 한다\"(וְעָשׂוּ) 대 열어 본 칠십인역 \"너는 만들어라\"(ποιήσεις). 칠십인역에는 \"증언의\"(μαρτυρίου)도 더 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:47:06.207587+00:00",
+        "excerpt": "Exod.25.8 וְעָשׂוּ לִי מִקְדָּשׁ וְשָׁכַנְתִּי בְּתוֹכָם ; Exod.25.17 וְעָשִׂיתָ כַפֹּרֶת זָהָב טָהוֹר ; Exod.25.20 וּפְנֵיהֶם אִישׁ אֶל־אָחִיו (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 25 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO25.htm",
+        "accessed_utc": "2026-12-23T12:47:11Z",
+        "excerpt": "5 καὶ δέρματα ὑακίνθινα, καὶ ξύλα ἄσηπτα ; 7 εἰς τὴν ἐπωμίδα, καὶ τὸν ποδήρη ; 8 Καὶ ποιήεις μοι ἁγίασμα, καὶ ὀφθήσομαι ἐν ὑμῖν ; 9 κατὰ πάντα ὅσα σοι δεικνύω ἐν τῷ ὄρει ; 10 Καὶ ποιήσεις κιβωτὸν μαρτυρίου ἐκ ξύλων ἀσήπτων",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 8절의 칠십인역은 하나님께서 사람 가운데 \"머무신다\"는 말을 누그러뜨린 것일 수 있어 각주에 둔다. 5절의 \"푸른 가죽\"도 각주에 적는다. 나머지 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "25:15 노트가 근거 없이 정함, 평가 글이 각주와 다름",
+        "25:4 ko/en \"실/linen\", 25:17 각주 차이",
+        "25:18 창세기 3:24 요약이 부정확함",
+        "25:20 ko 주어가 바뀜",
+        "25:8 칠십인역 발췌 부족",
+        "25:6 ko 두 쓰임이 드러나지 않음"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "더함(연 페이지의 글자 ποιήεις 그대로)",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "25:4 OSHB 분석과 다른 번역",
+        "25:15 ko \"거기서\"가 모호함",
+        "25:17 어근 설명, 25:7 ko \"다른\"",
+        "25:6·15·17·18"
+      ],
+      "fixed": [
+        "밝힘",
+        "고침",
+        "고침",
+        "A와 같이 고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.25.1",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "24:18에서 산에 오른 모세에게 하시는 긴 말씀이 시작된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "14:1과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.2",
+      "hebrew_sha256": "dd61ede4dacf246345afc6cceb5e1be520b540dd4496e850b02e17a35c968500",
+      "translations": {
+        "ko": "\"이스라엘 자손에게 말하여 나에게 바칠 예물을 가져오게 하여라. 마음에서 우러나 바치는 모든 사람에게서 너희는 나의 예물을 받아라.",
+        "en": "\"Tell the children of Israel to bring me a contribution. From everyone whose heart moves him to give, you are to receive my contribution."
+      },
+      "reason_ko": "억지로 거두는 것이 아니라 마음에서 우러난 것이다.",
+      "strongest_objection_ko": "תְּרוּמָה는 \"들어 올린 것, 떼어 놓은 것\"이다. \"가져오다\"와 \"받다\"는 히브리어로 같은 동사(לקח)이다. \"말하여 … 가져오게 하여라\"는 히브리어로 \"말하여라. 그들이 가져오게 하여라\"이다.",
+      "current_opinion_ko": "\"예물/contribution\"으로 옮긴다.",
+      "reconsider_if_ko": "채택본이 תְּרוּמָה의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.3",
+      "hebrew_sha256": "fc23043b8c481e27e645763b388bc33169a53dce1dab61858f0da4c5b508e9fd",
+      "translations": {
+        "ko": "너희가 그들에게서 받을 예물은 이러하다. 금과 은과 청동,",
+        "en": "And this is the contribution that you are to receive from them: gold, silver, and bronze;"
+      },
+      "reason_ko": "값진 쇠붙이부터 차례로 든다.",
+      "strongest_objection_ko": "נְחֹשֶׁת는 구리와 청동을 가리지 않는다.",
+      "current_opinion_ko": "\"청동/bronze\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.4",
+      "hebrew_sha256": "1ab125627ff199cf1b0ed021e8f8c58db564a64380721df81d0219c459e31e54",
+      "translations": {
+        "ko": "청색 실과 자주색 실과 진홍색 실과 고운 아마포와 염소 털,",
+        "en": "blue, purple, and scarlet yarn, fine linen, and goats' hair;"
+      },
+      "reason_ko": "천을 짜는 데 쓸 재료이다.",
+      "strongest_objection_ko": "\"실\"은 히브리어에 없다. OSHB는 שֵׁשׁ를 수사 \"여섯\"으로 분석하지만, 여기서는 꼴이 같은 \"고운 아마\"로 읽는다. 색 이름들은 물들인 재료를 가리킨다. 색의 정확한 빛깔은 확실하지 않다. \"염소 털\"은 히브리어로 \"염소들\"이다.",
+      "current_opinion_ko": "뜻이 통하도록 \"실/yarn\"을 넣는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.5",
+      "hebrew_sha256": "80b8bb6b8e3fffe0d21bd8a88872a4ef009b12c257d65244caf37801e92f171e",
+      "translations": {
+        "ko": "붉게 물들인 숫양 가죽과 타하쉬 가죽과 싯딤나무,",
+        "en": "rams' skins dyed red, tachash skins, and acacia wood;"
+      },
+      "reason_ko": "덮개와 뼈대에 쓸 재료이다.",
+      "strongest_objection_ko": "תַּחַשׁ가 어떤 짐승인지, 짐승이 아니라 가죽을 다루는 방식이나 색인지 확실하지 않다.",
+      "current_opinion_ko": "모르는 것을 정하지 않고 소리대로 옮긴다.",
+      "reconsider_if_ko": "תַּחַשׁ의 뜻에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"타하쉬\"의 뜻은 확실하지 않다. 돌고래나 듀공 따위의 짐승, 또는 물들인 고운 가죽으로 푼다. 열어 본 칠십인역은 \"푸른 가죽\"으로 읽는다.",
+          "en": "The meaning of \"tachash\" is uncertain; it has been taken as a sea animal such as the dolphin or dugong, or as a kind of fine dyed leather. The Septuagint text consulted has \"blue skins.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.25.6",
+      "hebrew_sha256": "c3248981483b21d840fcdea081082bfc78a4d813d8eb0766548ee3f2f14be894",
+      "translations": {
+        "ko": "등잔에 쓸 기름, 기름 붓는 데 쓸 기름에 넣을 향료와 향기로운 향에 넣을 향료,",
+        "en": "oil for the light; spices for the anointing oil and for the fragrant incense;"
+      },
+      "reason_ko": "빛과 향에 쓸 재료이다.",
+      "strongest_objection_ko": "향료는 붓는 기름과 향, 두 가지에 모두 쓰인다.",
+      "current_opinion_ko": "영어처럼 두 쓰임이 드러나게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.7",
+      "hebrew_sha256": "fb5555c762f56ab71aba62187b6ce19f17437aeec62df9d2c35de326f72e822f",
+      "translations": {
+        "ko": "에봇과 가슴받이에 쓸 쇼함 보석과 박아 넣을 보석들이다.",
+        "en": "shoham stones and stones for setting, for the ephod and for the breastpiece."
+      },
+      "reason_ko": "28장에서 만들 제사장 옷의 재료이다.",
+      "strongest_objection_ko": "שֹׁהַם이 어떤 보석인지 확실하지 않다(\"줄마노, 홍옥수\" 등).",
+      "current_opinion_ko": "소리대로 옮기고 각주를 단다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"쇼함\"이 어떤 보석인지는 확실하지 않다. 흔히 줄마노로 본다.",
+          "en": "The identity of \"shoham\" is uncertain; it is often taken as onyx."
+        }
+      ]
+    },
+    {
+      "id": "Exod.25.8",
+      "hebrew_sha256": "515aeff5bc1a2269f8ed62f8f6ace962b96e84bc9a927e94fea0ee42a74efae6",
+      "translations": {
+        "ko": "그들이 나를 위하여 성소를 만들게 하여라. 그러면 내가 그들 가운데 머물겠다.",
+        "en": "And let them make me a sanctuary, and I will dwell among them."
+      },
+      "reason_ko": "성소 \"안에\"가 아니라 그들 \"가운데\" 머물겠다고 하신다. 24:16의 \"머물다\"와 같은 동사이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "24:16과 맞추어 \"머물다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"내가 너희 가운데 나타나겠다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"I will appear among you.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.25.9",
+      "hebrew_sha256": "57c981e2cd76fc331f44cfedead2d73a2964e1269587eb065bab02720fd6d1fc",
+      "translations": {
+        "ko": "내가 너에게 보여 주는 모든 것, 곧 성막의 본과 그 모든 기구의 본에 따라 너희는 그대로 만들어라.",
+        "en": "According to all that I am showing you, the pattern of the tabernacle and the pattern of all its furnishings, so you are to make it."
+      },
+      "reason_ko": "מִשְׁכָּן \"성막\"은 \"머물다\"(שׁכן)와 같은 어근으로 \"머무는 곳\"이다.",
+      "strongest_objection_ko": "תַּבְנִית가 설계도인지, 본뜰 실물인지 밝히지 않는다.",
+      "current_opinion_ko": "\"본/pattern\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.10",
+      "hebrew_sha256": "5320a48fe6d3c638a8ac7844320a64eb4ae47c83c6ee129ac4bcf999f36bb8f0",
+      "translations": {
+        "ko": "그들은 싯딤나무로 궤를 만들어야 한다. 길이는 두 규빗 반, 너비는 한 규빗 반, 높이는 한 규빗 반이다.",
+        "en": "They are to make an ark of acacia wood: two and a half cubits its length, a cubit and a half its width, and a cubit and a half its height."
+      },
+      "reason_ko": "가장 안쪽에 놓일 궤부터 시작한다.",
+      "strongest_objection_ko": "אָרוֹן은 \"상자, 궤\"이다. 노아의 \"방주\"(תֵּבָה)와는 다른 낱말인데 영어는 둘 다 ark이다. 규빗은 팔꿈치에서 손끝까지의 길이로 정확한 값은 확실하지 않다.",
+      "current_opinion_ko": "길이를 오늘의 단위로 바꾸지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.11",
+      "hebrew_sha256": "db4f7c28500eedcb3b2d3c744048dcf3c7186fe6bfbaf1d2453f6e406829c21f",
+      "translations": {
+        "ko": "너는 그것을 순금으로 입히되 안팎으로 입히고, 그 둘레에 금테를 둘러라.",
+        "en": "You are to overlay it with pure gold; inside and outside you are to overlay it, and you are to make a gold molding around it."
+      },
+      "reason_ko": "\"그들\"에서 \"너\"로 바뀐다.",
+      "strongest_objection_ko": "זֵר는 드문 말로 테나 가장자리 장식으로 푼다. 히브리어는 \"그 위에 … 둘레에\"이다.",
+      "current_opinion_ko": "\"테/molding\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.12",
+      "hebrew_sha256": "f7a93f3ce47a10b06858035c6f2b264bb3675ce39a676582c70a070e0d58f533",
+      "translations": {
+        "ko": "금고리 네 개를 부어 만들어 그 네 발에 달되, 고리 둘은 이쪽에, 고리 둘은 저쪽에 달아라.",
+        "en": "You are to cast four gold rings for it and put them on its four feet, two rings on its one side and two rings on its other side."
+      },
+      "reason_ko": "옮길 때 채를 꿰려는 것이다.",
+      "strongest_objection_ko": "פַּעֲמֹת는 \"발\"로도 \"모서리\"로도 푼다.",
+      "current_opinion_ko": "\"발/feet\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"네 모서리에\".",
+          "en": "Or \"its four corners.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.25.13",
+      "hebrew_sha256": "ff3d3798d76860bfe60f2fdbcccb5c5d32df8cc3fea0e9e70a909f7ba4beb9b5",
+      "translations": {
+        "ko": "싯딤나무로 채를 만들어 금으로 입혀라.",
+        "en": "You are to make poles of acacia wood and overlay them with gold."
+      },
+      "reason_ko": "궤를 메는 데 쓴다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"채/poles\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.14",
+      "hebrew_sha256": "3a2161431a8bdfd975373c6c34775023f326babb975215d65b6b604760db0227",
+      "translations": {
+        "ko": "그 채들을 궤 양쪽의 고리에 꿰어 그것으로 궤를 메게 하여라.",
+        "en": "And you are to put the poles into the rings on the sides of the ark, to carry the ark by them."
+      },
+      "reason_ko": "궤에 손을 대지 않고 옮기게 된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.15",
+      "hebrew_sha256": "15316959a2fde5ffec3a9dac68350b9dfa01a3699d6e0b94230a6045b486a3b8",
+      "translations": {
+        "ko": "채들은 궤의 고리에 그대로 있어야 하며, 궤에서 빼내서는 안 된다.",
+        "en": "In the rings of the ark the poles are to stay; they are not to be taken out of it."
+      },
+      "reason_ko": "언제든 옮길 수 있게 하려는 것으로 볼 수 있다.",
+      "strongest_objection_ko": "까닭은 본문에 적혀 있지 않다. 히브리어는 \"떠나지 않을 것이다\"이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.16",
+      "hebrew_sha256": "35b16cde2d439708966395867b5ca4f2f08e29683d93fe8cd85420f68feb7c79",
+      "translations": {
+        "ko": "내가 너에게 줄 증언을 그 궤 안에 넣어라.",
+        "en": "And into the ark you are to put the Testimony that I will give you."
+      },
+      "reason_ko": "16:34의 \"증언\"과 24:12의 돌판이 이어진다.",
+      "strongest_objection_ko": "עֵדֻת는 뒤에서 돌판을 가리킨다.",
+      "current_opinion_ko": "16:34와 같이 \"증언/Testimony\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.17",
+      "hebrew_sha256": "ca9ef637533b0bedcf00e96dbb5548f7b1666f85f7ea45f098ce0badd8ab5d44",
+      "translations": {
+        "ko": "순금으로 속죄판을 만들어라. 길이는 두 규빗 반, 너비는 한 규빗 반이다.",
+        "en": "You are to make an atonement cover of pure gold: two and a half cubits its length and a cubit and a half its width."
+      },
+      "reason_ko": "궤와 길이와 너비가 같다.",
+      "strongest_objection_ko": "כַּפֹּרֶת는 \"속죄하다\"(כפר)와 어근이 같은 말로, \"덮개\"로 푸는 이도 있다. 높이나 두께는 적혀 있지 않다.",
+      "current_opinion_ko": "속죄와 이어지는 뜻을 살려 \"속죄판/atonement cover\"로 옮긴다.",
+      "reconsider_if_ko": "채택본이 כַּפֹּרֶת의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"덮개\". 전통적으로 \"속죄소\" 또는 \"시은좌\"로 옮겼다.",
+          "en": "Or simply \"cover\"; traditionally \"mercy seat.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.25.18",
+      "hebrew_sha256": "ecc7c06be27bfc10d3d9a9ebd2d609f1a6462afc2e07dedb73b9d828afd439c6",
+      "translations": {
+        "ko": "금으로 그룹 둘을 만들어라. 그것들을 두들겨 만들되 속죄판의 양쪽 끝에 만들어라.",
+        "en": "And you are to make two cherubim of gold; of hammered work you are to make them, at the two ends of the atonement cover."
+      },
+      "reason_ko": "창세기 3:24에서 에덴동산 동쪽에 놓여 생명나무로 가는 길을 지키던 그룹이 다시 나온다.",
+      "strongest_objection_ko": "מִקְשָׁה는 두들겨 만든 세공으로 푼다. 그룹의 모습은 자세히 밝히지 않는다.",
+      "current_opinion_ko": "\"두들겨서/hammered\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.19",
+      "hebrew_sha256": "a06796d50c8e41b5f125177acabecbd41c8004f768a07759bb9cf0f74886daff",
+      "translations": {
+        "ko": "그룹 하나는 이쪽 끝에, 그룹 하나는 저쪽 끝에 만들어라. 그룹들을 속죄판과 한 덩어리로 그 양쪽 끝에 만들어야 한다.",
+        "en": "Make one cherub at this end and one cherub at that end; of one piece with the atonement cover you are to make the cherubim, at its two ends."
+      },
+      "reason_ko": "그룹들이 속죄판에 덧붙인 것이 아니라 그 일부이다.",
+      "strongest_objection_ko": "מִן־הַכַּפֹּרֶת \"속죄판에서\"는 \"속죄판과 이어지게\"로 푼다. \"너\"에서 \"너희\"로 바뀐다.",
+      "current_opinion_ko": "\"한 덩어리로/of one piece\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.25.20",
+      "hebrew_sha256": "aa53649501535d1ad709cb12af43584c25336911f1ca5d4d99cd82d6cde63d9a",
+      "translations": {
+        "ko": "그룹들은 날개를 위로 펼쳐 그 날개로 속죄판을 덮고, 얼굴은 서로 마주 보아야 한다. 그룹들의 얼굴은 속죄판을 향해야 한다.",
+        "en": "The cherubim are to spread their wings upward, screening the atonement cover with their wings, their faces toward one another; toward the atonement cover the faces of the cherubim are to be."
+      },
+      "reason_ko": "날개와 얼굴이 모두 속죄판으로 모인다.",
+      "strongest_objection_ko": "서로 마주 보면서 어떻게 속죄판을 향하는지 자세히 밝히지 않는다. \"서로\"는 히브리어로 \"저마다 그 형제에게\"이다.",
+      "current_opinion_ko": "두 방향을 모두 적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
