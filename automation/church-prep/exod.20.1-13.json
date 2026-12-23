@@ -1,0 +1,310 @@
+{
+  "unit_id": "exod.20.1-13",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:32:53Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.20.1-13.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.20.3",
+        "question_ko": "MT \"내 앞에(또는 나 말고)\"(עַל־פָּנָיַ) 대 열어 본 칠십인역 \"나 밖에\"(πλὴν ἐμοῦ). 히브리어를 푼 것일 수 있다."
+      },
+      {
+        "verses": "Exod.20.10",
+        "question_ko": "열어 본 칠십인역에는 \"그날에\"(ἐν αὐτῇ)와 \"네 소와 네 나귀(짐 나르는 짐승)와\"(ὁ βοῦς σου, καὶ τὸ ὑποζύγιόν σου)가 더 있다."
+      },
+      {
+        "verses": "Exod.20.11",
+        "question_ko": "MT \"안식일을 복되게 하시고\"(יוֹם הַשַּׁבָּת) 대 열어 본 칠십인역 \"일곱째 날을 복되게 하시고\"(τὴν ἡμέραν τὴν ἑβδόμην)."
+      },
+      {
+        "verses": "Exod.20.12",
+        "question_ko": "열어 본 칠십인역에는 \"네가 잘되고\"(ἵνα εὖ σοι γένηται)와 땅을 꾸미는 \"좋은\"(τῆς ἀγαθῆς)이 더 있다."
+      },
+      {
+        "verses": "Exod.20.13",
+        "question_ko": "계명의 차례가 다르다. MT 13절은 \"살인하지 마라\"이나, 열어 본 칠십인역 13절은 \"간음하지 마라\"(Οὐ μοιχεύσεις), 14절은 \"도둑질하지 마라\"(Οὐ κλέψεις)이다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:31:13.966232+00:00",
+        "excerpt": "Exod.20.3 לֹא יִהְיֶה־לְךָ אֱלֹהִים אֲחֵרִים עַל־פָּנָיַ ; Exod.20.8 זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ ; Exod.20.13 לֹא תִּרְצָח (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 20 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO20.htm",
+        "accessed_utc": "2026-12-23T12:31:20Z",
+        "excerpt": "3 Οὐκ ἔσονταί σοι θεοὶ ἕτεροι πλὴν ἐμοῦ ; 10 οὐ ποιήσεις ἐν αὐτῇ πᾶν ἔργον … ὁ βοῦς σου, καὶ τὸ ὑποζύγιόν σου ; 11 διὰ τοῦτο εὐλόγησε Κύριος τὴν ἡμέραν τὴν ἑβδόμην ; 12 ἵνα εὖ σοι γένηται, καὶ ἵνα μακροχρόνιος γένῃ ἐπὶ τῆς γῆς τῆς ἀγαθῆς ; 13 Οὐ μοιχεύσεις. 14 Οὐ κλέψεις",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 10절과 12절에 더 있는 말은 다른 곳의 비슷한 말씀에 맞춘 것일 수 있어 기록만 한다. 13절의 차례 차이는 각주 후보로 둔다. 두 벌의 악센트는 절과 계명을 나누는 방식에 관계되며 낱말의 뜻을 바꾸지는 않는다. 계명을 헤아리는 방식은 전통마다 달라 여기서 정하지 않는다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "20:10 BHS 주를 빠뜨림, 20:13 각주 문장",
+        "20:1 ko \"이르시기를\" 누락",
+        "20:6·7 en 어색함, 각주의 수",
+        "20:12 ko 목적이 약함",
+        "20:5 ko 까닭과 \"자손들에게\" 누락",
+        "20:10 ko \"어떤 일도\"의 자리가 옮겨짐",
+        "20:10 en \"On it\"은 히브리어에 없는 말"
+      ],
+      "fixed": [
+        "고침",
+        "각주로 밝힘",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "지움"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "20:10 \"종\" 설명이 본문과 다름",
+        "20:4 en 기존 번역과 비슷(기억에 따른 지적)",
+        "20:10·12·5·6"
+      ],
+      "fixed": [
+        "고침",
+        "새로 씀",
+        "A와 같이 고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.20.1",
+      "hebrew_sha256": "7b47d28e0e9bc5cda3b9ddb11fd409a88407c683a5e54a207ea9d5fcbd502b2b",
+      "translations": {
+        "ko": "하나님께서 이 모든 말씀을 하셨다.",
+        "en": "God spoke all these words, saying,"
+      },
+      "reason_ko": "19:25의 끊긴 말 뒤에 하나님께서 직접 말씀하신다. \"계명\"이 아니라 \"말씀\"이다.",
+      "strongest_objection_ko": "누구에게 하신 말씀인지 이 절은 밝히지 않는다.",
+      "current_opinion_ko": "듣는 이를 채워 넣지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어에는 \"이르시기를\"이 더 있다.",
+          "en": "Hebrew \"saying\" introduces the words that follow."
+        }
+      ]
+    },
+    {
+      "id": "Exod.20.2",
+      "hebrew_sha256": "c17916ee88dbed053605941cc991820927c4153450cc7fca124162f48029827a",
+      "translations": {
+        "ko": "\"나는 너를 이집트 땅, 종살이하던 집에서 이끌어 낸 네 하나님 여호와이다.",
+        "en": "\"I am YHWH your God, who brought you out of the land of Egypt, out of the house of slaves."
+      },
+      "reason_ko": "명령에 앞서 이끌어 내신 일을 말한다. \"너\"는 단수이다.",
+      "strongest_objection_ko": "\"나 여호와가 네 하나님이다\"로도 읽힌다. \"종살이하던 집\"은 히브리어로 \"종들의 집\"이다.",
+      "current_opinion_ko": "13:3과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB는 이 절의 여러 낱말에 다른 악센트(x-accent)를 나란히 적는다. 십계명에는 읽는 단위를 달리 나누는 두 벌의 악센트가 전해진다. 자음과 낱말은 같고 케레/케티브 표시는 없다. 두 벌은 2절을 따로 끊는지 다음 절로 이어 읽는지에 관계된다. 번역에 드러낼 낱말의 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"나 여호와는 너를 … 이끌어 낸 네 하나님이다\".",
+          "en": "Or \"I, YHWH, am your God, who brought you out …\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.20.3",
+      "hebrew_sha256": "3729f2ae840c066feaadb86da4eadf060dfede81ca72d1114f70908299073201",
+      "translations": {
+        "ko": "너에게 나 말고 다른 신들이 있어서는 안 된다.",
+        "en": "You shall have no other gods before me."
+      },
+      "reason_ko": "히브리어는 \"너에게 다른 신들이 있지 않을 것이다\"이다.",
+      "strongest_objection_ko": "עַל־פָּנָיַ는 \"내 앞에, 내 얼굴에 맞서, 나 말고\"로 두루 읽힌다. 한국어는 \"나 말고\", 영어는 \"before me\"로 달리 옮겼다.",
+      "current_opinion_ko": "각주로 서로를 보완한다.",
+      "reconsider_if_ko": "채택본이 이 말의 번역을 정할 때.",
+      "hard_points_ko": "complex_markup 절이다. OSHB는 이 절의 여러 낱말에 다른 악센트(x-accent)를 나란히 적는다. 십계명에는 읽는 단위를 달리 나누는 두 벌의 악센트가 전해진다. 자음과 낱말은 같고 케레/케티브 표시는 없다. OSHB의 다른 주는 BHS가 레닌그라드 사본의 꼴을 그대로 지켰다는 것뿐이다. 번역에 드러낼 낱말의 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"내 앞에\".",
+          "en": "Or \"besides me.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.20.4",
+      "hebrew_sha256": "d01b3018a8a0f30ceed351b53736ff1f81c80ccdd0898c6a2d45c4de8f04c24c",
+      "translations": {
+        "ko": "너는 너를 위하여 새긴 우상을 만들지 마라. 위로 하늘에 있는 것이나, 아래로 땅에 있는 것이나, 땅 아래 물속에 있는 것의 어떤 모습도 만들지 마라.",
+        "en": "You shall not make yourself a carved image, nor any form of what is in the heavens above, what is on the earth below, or what is in the waters under the earth."
+      },
+      "reason_ko": "하늘, 땅, 물이 창세기 1장의 세 자리와 같다.",
+      "strongest_objection_ko": "모든 그림과 조각을 금하는지, 섬기려고 만드는 것을 금하는지는 5절과 함께 읽어야 한다.",
+      "current_opinion_ko": "풀이를 더하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB는 이 절의 여러 낱말에 다른 악센트(x-accent)를 나란히 적는다. 십계명에는 읽는 단위를 달리 나누는 두 벌의 악센트가 전해진다. 자음과 낱말은 같고 케레/케티브 표시는 없다. OSHB의 다른 주는 BHS가 레닌그라드 사본의 꼴을 그대로 지켰다는 것뿐이다. 번역에 드러낼 낱말의 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.20.5",
+      "hebrew_sha256": "f4986a46f6f4e8f10f572078d89950bd43a8286091be20134d01161a72e872ea",
+      "translations": {
+        "ko": "너는 그것들에게 절하지 말고 그것들을 섬기지 마라. 나 네 하나님 여호와는 질투하는 하나님이기 때문이다. 나를 미워하는 이들의 경우에는 아버지들의 죄를 자손들에게, 삼 대와 사 대에 이르기까지 묻는다.",
+        "en": "You shall not bow down to them or serve them, for I, YHWH your God, am a jealous God, who holds children to account for the guilt of the fathers, to the third and the fourth generation of those who hate me,"
+      },
+      "reason_ko": "\"섬기다\"는 이집트를 섬기던 일(14:12)과 같은 낱말이다.",
+      "strongest_objection_ko": "\"나를 미워하는 자들\"이 아버지들인지 자손들인지, 둘 다인지 갈린다. תָעָבְדֵם은 드문 꼴이다.",
+      "current_opinion_ko": "죄를 묻는 범위를 풀지 않고 적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB는 이 절의 여러 낱말에 다른 악센트(x-accent)를 나란히 적는다. 십계명에는 읽는 단위를 달리 나누는 두 벌의 악센트가 전해진다. 자음과 낱말은 같고 케레/케티브 표시는 없다. OSHB의 다른 주는 BHS가 레닌그라드 사본의 꼴을 그대로 지켰다는 것뿐이다. תָעָבְדֵם을 OSHB는 호팔(\"섬기게 되다\")로 분석하나, 뜻은 \"섬기다\"로 옮긴다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.20.6",
+      "hebrew_sha256": "d8045ba40c4e58b9175f329b983667b89db4f72d0b8f59b040e147dcd221af52",
+      "translations": {
+        "ko": "그러나 나를 사랑하고 내 계명을 지키는 이들에게는 수천 대에 이르기까지 인애를 베푼다.",
+        "en": "but shows steadfast love to thousands, to those who love me and keep my commandments."
+      },
+      "reason_ko": "삼 대와 사 대에 맞서 \"수천\"이 나온다.",
+      "strongest_objection_ko": "אֲלָפִים은 \"수천 명\"으로도 \"수천 대\"로도 읽힌다.",
+      "current_opinion_ko": "한국어는 5절의 \"대\"와 맞추고, 영어는 \"thousands\"로 열어 둔다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB는 이 절의 여러 낱말에 다른 악센트(x-accent)를 나란히 적는다. 십계명에는 읽는 단위를 달리 나누는 두 벌의 악센트가 전해진다. 자음과 낱말은 같고 케레/케티브 표시는 없다. 번역에 드러낼 낱말의 차이는 없다. 절 뒤에 단락 표시 사멕(ס)이 있다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"수천 명에게\".",
+          "en": "Or \"to thousands of generations.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.20.7",
+      "hebrew_sha256": "7c1691b25ba04411e86fd853e0fa68d3240cf74899abda6d81f106de8704cfbb",
+      "translations": {
+        "ko": "너는 네 하나님 여호와의 이름을 헛되이 들어 말하지 마라. 여호와는 자기 이름을 헛되이 들어 말하는 자를 죄 없다고 하지 않을 것이기 때문이다.",
+        "en": "You shall not take up the name of YHWH your God in vain, for YHWH will not acquit anyone who takes up his name in vain."
+      },
+      "reason_ko": "נָשָׂא는 \"들어 올리다\"이다. שָׁוְא는 \"헛됨, 거짓\"이다.",
+      "strongest_objection_ko": "거짓 맹세를 가리키는지, 이름을 함부로 부르는 모든 일을 가리키는지 갈린다.",
+      "current_opinion_ko": "좁히지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.20.8",
+      "hebrew_sha256": "e38d3e1c0db260d32c3a4bd91f236cef14eb7f5e031e272b3b04a5be76683563",
+      "translations": {
+        "ko": "안식일을 기억하여 그날을 거룩하게 하여라.",
+        "en": "Remember the Sabbath day, to make it holy."
+      },
+      "reason_ko": "\"기억하다\"는 13:3의 말이다. \"안식일\"은 16:23에 이미 나왔다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "13:3, 19:10과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB는 이 절의 여러 낱말에 다른 악센트(x-accent)를 나란히 적는다. 십계명에는 읽는 단위를 달리 나누는 두 벌의 악센트가 전해진다. 자음과 낱말은 같고 케레/케티브 표시는 없다. OSHB의 다른 주는 BHS가 레닌그라드 사본의 꼴을 그대로 지켰다는 것뿐이다. 번역에 드러낼 낱말의 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.20.9",
+      "hebrew_sha256": "2003857f0cb52e17a5c03635f94c4b3cc5bebb0fe17384f4d534e13a2ed02463",
+      "translations": {
+        "ko": "엿새 동안은 일하며 네 모든 일을 하여라.",
+        "en": "Six days you are to labor and do all your work;"
+      },
+      "reason_ko": "쉬라는 명령 안에 일하라는 말이 함께 있다.",
+      "strongest_objection_ko": "\"일하여도 된다\"로도 읽힌다. 앞의 \"일하다\"(עבד)와 뒤의 \"일\"(מְלָאכָה)은 다른 낱말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB는 이 절의 여러 낱말에 다른 악센트(x-accent)를 나란히 적는다. 십계명에는 읽는 단위를 달리 나누는 두 벌의 악센트가 전해진다. 자음과 낱말은 같고 케레/케티브 표시는 없다. OSHB의 다른 주는 BHS가 레닌그라드 사본의 꼴을 그대로 지켰다는 것뿐이다. 번역에 드러낼 낱말의 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.20.10",
+      "hebrew_sha256": "0ae8f622bcb63f1ffdd7cce3187aee6713dc52444007e16dc519873822b249df",
+      "translations": {
+        "ko": "그러나 일곱째 날은 네 하나님 여호와께 안식일이다. 너나 네 아들이나 네 딸이나, 네 남종이나 네 여종이나 네 가축이나, 네 성문 안에 있는 네 나그네나, 어떤 일도 하지 마라.",
+        "en": "but the seventh day is a Sabbath to YHWH your God. You shall not do any work, you, or your son or your daughter, your male slave or your female slave, or your livestock, or your sojourner who is within your gates."
+      },
+      "reason_ko": "쉼이 종과 가축과 나그네에게까지 미친다.",
+      "strongest_objection_ko": "아내는 따로 나오지 않는다. \"성문\"은 성읍을 가리킨다.",
+      "current_opinion_ko": "빠진 이를 채우지 않는다. עֶבֶד는 13:3의 \"종\"과 같은 낱말이나, 여종과 나란히 나오므로 \"남종\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB는 이 절의 여러 낱말에 다른 악센트(x-accent)를 나란히 적는다. 십계명에는 읽는 단위를 달리 나누는 두 벌의 악센트가 전해진다. 자음과 낱말은 같고 케레/케티브 표시는 없다. OSHB의 다른 주는 BHS가 레닌그라드 사본의 꼴을 그대로 지켰다는 것뿐이다. 번역에 드러낼 낱말의 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.20.11",
+      "hebrew_sha256": "5a4f814f79a5edf3c9ee949c3f21e219846cff113693bdcd71a15e2bf75960d7",
+      "translations": {
+        "ko": "엿새 동안 여호와가 하늘과 땅과 바다와 그 안에 있는 모든 것을 만들고 일곱째 날에 쉬었기 때문이다. 그러므로 여호와가 안식일을 복되게 하고 그날을 거룩하게 하였다.",
+        "en": "For in six days YHWH made the heavens and the earth, the sea, and all that is in them, and he rested on the seventh day. That is why YHWH blessed the Sabbath day and made it holy."
+      },
+      "reason_ko": "창세기 2:2-3으로 돌아간다. 여기의 \"쉬다\"(נוח)는 창세기의 שׁבת와 다른 낱말이다.",
+      "strongest_objection_ko": "여호와께서 자신을 \"여호와\"라고 부르신다.",
+      "current_opinion_ko": "19:11처럼 사람을 바꾸지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.20.12",
+      "hebrew_sha256": "201e095542706db3d57c25acd401895ccda9119df64392c215473e1878f39ff2",
+      "translations": {
+        "ko": "네 아버지와 네 어머니를 공경하여라. 그리하여 네 하나님 여호와가 너에게 주는 땅에서 네 날들이 길어지게 하여라.",
+        "en": "Honor your father and your mother, so that your days may be long on the ground that YHWH your God is giving you."
+      },
+      "reason_ko": "\"공경하다\"(כַּבֵּד)는 \"무겁다\"와 같은 어근이다.",
+      "strongest_objection_ko": "\"네 날들\"이 한 사람의 수명인지, 백성이 그 땅에서 사는 날인지 갈린다. 뒷부분은 히브리어로 \"~하도록\"이라는 목적이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.20.13",
+      "hebrew_sha256": "205aa4e124009e823c8308109abc723148f01d61d0c5eee008e38d501ee38be6",
+      "translations": {
+        "ko": "살인하지 마라.",
+        "en": "You shall not murder."
+      },
+      "reason_ko": "רָצַח는 짐승을 잡거나 싸움에서 죽이는 일에 흔히 쓰는 낱말이 아니다.",
+      "strongest_objection_ko": "\"죽이지 마라\"로 넓게 옮기기도 한다.",
+      "current_opinion_ko": "\"살인하다/murder\"로 옮긴다.",
+      "reconsider_if_ko": "רָצַח의 쓰임을 두루 살핀 근거가 확인될 때.",
+      "hard_points_ko": "complex_markup 절이다. OSHB는 이 절의 여러 낱말에 다른 악센트(x-accent)를 나란히 적는다. 십계명에는 읽는 단위를 달리 나누는 두 벌의 악센트가 전해진다. 자음과 낱말은 같고 케레/케티브 표시는 없다. 번역에 드러낼 낱말의 차이는 없다. 절 뒤에 단락 표시 사멕(ס)이 있다. 14절부터 절 번호가 번역본마다 다를 수 있다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"죽이지 마라\". 열어 본 칠십인역에는 이 자리에 \"간음하지 마라\"가 온다.",
+          "en": "Or \"kill.\" In the Septuagint text consulted, \"You shall not commit adultery\" stands here."
+        }
+      ]
+    }
+  ]
+}
