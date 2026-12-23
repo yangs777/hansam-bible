@@ -1,0 +1,354 @@
+{
+  "unit_id": "exod.16.1-18",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:22:36Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.16.1-18.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.16.2",
+        "question_ko": "케티브 וילינו(OSHB는 히필로 분석) 대 케레 וַיִּלּוֹנוּ(니팔). 두 꼴 모두 \"불평하였다\"이다. 열어 본 칠십인역 διεγόγγυζε도 같은 뜻이다."
+      },
+      {
+        "verses": "Exod.16.7",
+        "question_ko": "케티브 תלונו(OSHB는 니팔로 분석) 대 케레 תַלִּינוּ(히필). 두 꼴 모두 \"너희가 불평한다\"이며, 히필은 \"불평하게 만들다\"로 볼 여지도 있다."
+      },
+      {
+        "verses": "Exod.16.8",
+        "question_ko": "MT \"여호와를 두고(עָלָיו) 불평하는\" 대 열어 본 칠십인역 \"우리를 두고(καθʼ ἡμῶν) 불평하는\". 바로 뒤의 \"우리를 향한 것이 아니다\"와의 이어짐이 달라진다."
+      },
+      {
+        "verses": "Exod.16.13-14",
+        "question_ko": "MT 14절 첫머리 \"이슬 층이 걷히자\"(וַתַּעַל שִׁכְבַת הַטָּל)가 열어 본 칠십인역 14절에는 없고, 13절 끝에 \"이슬이 그치자\"(καταπαυομένης τῆς δρόσου)로 나온다."
+      },
+      {
+        "verses": "Exod.16.14",
+        "question_ko": "MT \"가늘고 비늘 같은 것\"(דַּק מְחֻסְפָּס, 드문 말) 대 열어 본 칠십인역 \"고수처럼 가늘고 흰 것\"(λεπτὸν ὡσεὶ κόριον λευκὸν)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:20:48.881425+00:00",
+        "excerpt": "Exod.16.4 הִנְנִי מַמְטִיר לָכֶם לֶחֶם מִן־הַשָּׁמָיִם ; Exod.16.14 דַּק מְחֻסְפָּס דַּק כַּכְּפֹר ; Exod.16.15 מָן הוּא כִּי לֹא יָדְעוּ מַה־הוּא (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 16 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO16.htm",
+        "accessed_utc": "2026-12-23T12:20:54Z",
+        "excerpt": "2 διεγόγγυζε πᾶσα συναγωγὴ υἱῶν Ἰσραὴλ ; 7 ὅτι διαγογγύζετε καθʼ ἡμῶν ; 8 τὸν γογγυσμὸν ὑμῶν, ὃν ὑμεῖς διαγογγύζετε καθʼ ἡμῶν ; 13 τὸ πρωῒ ἐγένετο καταπαυομένης τῆς δρόσου κύκλῳ τῆς παρεμβολῆς. 14 Καὶ ἰδοὺ ἐπὶ πρόσωπον τῆς ἐρήμου λεπτὸν ὡσεὶ κόριον λευκὸν, ὡσεὶ πάγος ἐπὶ τῆς γῆς ; 15 τί ἐστι τοῦτο",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 2절과 7절의 케레와 케티브는 번역이 같다. 14절의 칠십인역은 뜻을 알기 어려운 드문 말을 쉽게 풀거나 이 장 뒤쪽의 만나 묘사를 끌어온 것일 수 있어 각주에 둔다. 나머지 차이는 기록만 한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "16:16 en 인칭이 흔들림",
+        "16:8 ko \"쏟아 놓는\"은 더해진 그림",
+        "16:10 ko \"보라\" 누락, 노트가 지나침",
+        "16:14 \"고수 씨\"와 \"coriander\"가 다름, ko 겹침",
+        "16:15 ko 각주 \"만나다\"가 다른 말로 읽힘",
+        "16:5 ko/en 어긋남"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "en을 고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "16:16 ko \"식구\"는 더해진 뜻",
+        "16:16 OSHB 분석과 다른 번역을 밝히지 않음",
+        "16:5·14",
+        "16:12·13·14·15 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "밝힘",
+        "A와 같이 고침",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.16.1",
+      "hebrew_sha256": "3f630476e1c681261813ad916021f7a309898de15a38e0fc071d39cac3bad8e9",
+      "translations": {
+        "ko": "이스라엘 자손의 온 회중이 엘림을 떠나, 엘림과 시내 사이에 있는 신 광야에 이르렀다. 그들이 이집트 땅에서 나온 뒤 둘째 달 열닷샛날이었다.",
+        "en": "They set out from Elim, and the whole congregation of the children of Israel came to the wilderness of Sin, which lies between Elim and Sinai, on the fifteenth day of the second month after their going out from the land of Egypt."
+      },
+      "reason_ko": "이집트를 나온 날부터 한 달쯤 지났다(12:18, 12:51 참고).",
+      "strongest_objection_ko": "\"신\"(סִין)은 땅 이름이며, 한국어의 \"신\"(神)이나 영어 sin과는 관계가 없다.",
+      "current_opinion_ko": "이름은 소리대로 적는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.2",
+      "hebrew_sha256": "dd40d963e4593d38caaa069b2fec68c3f92e55d27609411ecb32b5331359e765",
+      "translations": {
+        "ko": "이스라엘 자손의 온 회중이 광야에서 모세와 아론에게 불평하였다.",
+        "en": "There in the wilderness the whole congregation of the children of Israel grumbled against Moses and Aaron."
+      },
+      "reason_ko": "15:24의 \"불평하다\"가 온 회중에게로 넓어진다.",
+      "strongest_objection_ko": "케티브와 케레의 동사 꼴이 다르나 뜻의 차이는 확인하지 못하였다.",
+      "current_opinion_ko": "케레와 케티브 어느 쪽이든 \"불평하다/grumble\"이다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "케티브 וילינו, 케레 וַיִּלּוֹנוּ. OSHB는 케티브를 히필, 케레를 니팔로 분석한다. 번역에 드러날 차이가 없어 본문을 하나로 두되, 두 꼴이 있음을 여기에 밝힌다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.3",
+      "hebrew_sha256": "b03c032b0b7bace65c0128b1331584a86930278df853cbbef7a73eb5ec67cdc3",
+      "translations": {
+        "ko": "이스라엘 자손이 그들에게 말하였다. \"차라리 우리가 이집트 땅에서 여호와의 손에 죽었더라면 좋았을 것입니다! 그때 우리는 고기 솥 곁에 앉아 빵을 배불리 먹었습니다. 그런데 당신들은 이 온 무리를 굶겨 죽이려고 우리를 이 광야로 끌고 나왔습니다.\"",
+        "en": "The children of Israel said to them, \"If only we had died by the hand of YHWH in the land of Egypt, when we sat by the pot of meat, when we ate bread until we were full! But you have brought us out into this wilderness to kill this whole assembly with hunger.\""
+      },
+      "reason_ko": "מִי־יִתֵּן은 이루지 못한 바람을 말하는 꼴이다. \"배불리\"가 8절과 12절에 다시 나온다.",
+      "strongest_objection_ko": "\"회중\"과 비슷한 말이 히브리어로 둘이다. 여기는 קָהָל이고 1·2절은 עֵדָה이다.",
+      "current_opinion_ko": "12:6처럼 קָהָל은 \"무리/assembly\", עֵדָה는 \"회중/congregation\"으로 가린다.",
+      "reconsider_if_ko": "채택본이 קָהָל과 עֵדָה를 가려 옮길 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.4",
+      "hebrew_sha256": "d715224d0993be86e9f48bb5b19f79a7b298ba9b97b7f4f58bd149510800fceb",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"보아라, 내가 너희를 위하여 하늘에서 빵을 비처럼 내리겠다. 백성은 나가서 날마다 그날 몫을 거두어야 한다. 이는 그들이 내 가르침대로 걷는지 걷지 않는지 내가 시험하려는 것이다.",
+        "en": "YHWH said to Moses, \"Look, I am about to rain down bread from heaven for you. The people are to go out and gather each day's portion on its day, so that I may test them, whether they will walk in my instruction or not."
+      },
+      "reason_ko": "\"시험하다\"는 15:25의 말이다. 이집트에 내린 우박의 \"비\"(9:18)와 같은 동사이다.",
+      "strongest_objection_ko": "\"그들\"은 히브리어로 단수 \"그\", 곧 백성이다. תּוֹרָה는 \"법\"으로도 옮긴다.",
+      "current_opinion_ko": "13:9와 같이 \"가르침/instruction\"으로 옮긴다.",
+      "reconsider_if_ko": "채택본이 תּוֹרָה의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.5",
+      "hebrew_sha256": "cffc3efb2d7d76f88bb55e630115e9938f5dfd5ddd102bc2845f111cea7917dd",
+      "translations": {
+        "ko": "여섯째 날에는 그들이 가져온 것을 마련해 두어야 한다. 그것은 날마다 거두는 것의 갑절이 될 것이다.\"",
+        "en": "On the sixth day they are to prepare what they bring in, and it will be double what they gather day by day.\""
+      },
+      "reason_ko": "아직 까닭을 말하지 않은 채 여섯째 날을 따로 말한다. 뒤에서 일곱째 날과 이어진다.",
+      "strongest_objection_ko": "\"마련하다\"가 요리를 뜻하는지 재어 보는 일을 뜻하는지 뚜렷하지 않다.",
+      "current_opinion_ko": "까닭을 앞질러 풀지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.6",
+      "hebrew_sha256": "efaddf41a7e25a329046d4667193b24b73809d047bc32630a956a78b6c206086",
+      "translations": {
+        "ko": "모세와 아론이 온 이스라엘 자손에게 말하였다. \"저녁이 되면 여러분은 이집트 땅에서 여러분을 이끌어 내신 분이 여호와이심을 알게 될 것입니다.",
+        "en": "Moses and Aaron said to all the children of Israel, \"At evening you will know that it was YHWH who brought you out of the land of Egypt,"
+      },
+      "reason_ko": "\"여호와\"가 문장 앞에 놓여 힘을 받는다. 3절의 \"당신들이 끌고 나왔다\"에 대한 대답이다.",
+      "strongest_objection_ko": "\"말하였다\"의 동사는 단수이나 주어는 둘이다.",
+      "current_opinion_ko": "\"이끌어 내신 분이 여호와\"로 힘을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.7",
+      "hebrew_sha256": "7f9ed916bec64c42aea194d238b7c0d64a97097edbc226fceb981fb1a001a9c8",
+      "translations": {
+        "ko": "아침이 되면 여러분은 여호와의 영광을 볼 것입니다. 여러분이 여호와께 불평하는 말을 그분이 들으셨기 때문입니다. 우리가 무엇이라고 여러분이 우리에게 불평합니까?\"",
+        "en": "and in the morning you will see the glory of YHWH, because he has heard your grumblings against YHWH. And we, what are we, that you grumble against us?\""
+      },
+      "reason_ko": "불평이 모세와 아론이 아니라 여호와를 향한 것임을 밝힌다.",
+      "strongest_objection_ko": "בְּשָׁמְעוֹ는 \"들으시므로\"로도 \"들으실 때에\"로도 읽힌다.",
+      "current_opinion_ko": "케레와 케티브 모두 \"불평하다/grumble\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "케티브 תלונו, 케레 תַלִּינוּ. OSHB는 케티브를 니팔, 케레를 히필로 분석한다. 케레의 히필은 \"(백성을) 불평하게 만들다\"로도 풀 수 있으나, 8절의 히필(מַלִּינִם)이 \"불평하다\"로 쓰이므로 같은 뜻으로 옮긴다. 두 꼴이 있음을 여기에 밝힌다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.8",
+      "hebrew_sha256": "bd60840a2edee8ca26db22f68c7ef4acd860886f6483bbf1c61035d7ce3e2651",
+      "translations": {
+        "ko": "모세가 말하였다. \"여호와께서 저녁에는 여러분에게 먹을 고기를 주시고 아침에는 배부르도록 빵을 주실 때에 그리될 것입니다. 여러분이 여호와께 불평하는 그 말을 여호와께서 들으셨기 때문입니다. 우리가 무엇입니까? 여러분의 불평은 우리에게 한 것이 아니라 여호와께 한 것입니다.\"",
+        "en": "Moses said, \"It will be when YHWH gives you meat to eat in the evening and bread to the full in the morning, because YHWH has heard your grumblings with which you grumble against him. And we, what are we? Your grumblings are not against us but against YHWH.\""
+      },
+      "reason_ko": "6-7절의 말을 풀어 준다.",
+      "strongest_objection_ko": "첫 문장에는 주된 동사가 없다. \"그리될 것입니다/It will be\"는 뜻이 통하도록 넣은 말이다.",
+      "current_opinion_ko": "6-7절의 \"알게 될 것, 볼 것\"을 받는 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.9",
+      "hebrew_sha256": "ac58087a969ba4f785d9d666cefc92480fb6f650db190fa4cb387a4c0ab9b51c",
+      "translations": {
+        "ko": "모세가 아론에게 말하였다. \"이스라엘 자손의 온 회중에게 '여호와 앞으로 가까이 나아오십시오. 그분이 여러분의 불평을 들으셨습니다' 하고 말하십시오.\"",
+        "en": "Then Moses said to Aaron, \"Tell the whole congregation of the children of Israel, 'Come near before YHWH, for he has heard your grumblings.'\""
+      },
+      "reason_ko": "4:16에서 아론이 모세의 입이 되리라 하신 대로이다.",
+      "strongest_objection_ko": "\"여호와 앞\"이 어디인지 밝히지 않는다. 성막은 아직 없다.",
+      "current_opinion_ko": "자리를 정하지 않는다. 아론이 형이므로 높임말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.10",
+      "hebrew_sha256": "eed3e021550b7e9229a3dede549e47783f0205a914676225cd355c810b608cd1",
+      "translations": {
+        "ko": "아론이 이스라엘 자손의 온 회중에게 말하고 있을 때, 그들이 광야 쪽으로 몸을 돌리니, 보라, 여호와의 영광이 구름 가운데 나타났다.",
+        "en": "While Aaron was speaking to the whole congregation of the children of Israel, they turned toward the wilderness, and look, the glory of YHWH appeared in the cloud."
+      },
+      "reason_ko": "구름은 13:21과 14:19-20의 구름과 이어진다.",
+      "strongest_objection_ko": "7절은 \"아침\"에 영광을 본다고 하였는데 여기서는 12-13절의 저녁보다 앞서 나타나는 것으로 보인다. 본문은 풀어 주지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.11",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "14:1과 같은 틀이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.12",
+      "hebrew_sha256": "5c4eb08938acb7ae91d164ab781d0053cf2acbb80b1348111995bb356bae0b5f",
+      "translations": {
+        "ko": "\"내가 이스라엘 자손의 불평을 들었다. 그들에게 말하여라. '너희는 해 질 무렵에 고기를 먹고 아침에 빵으로 배부를 것이다. 그러면 너희는 내가 너희 하나님 여호와임을 알 것이다.'\"",
+        "en": "\"I have heard the grumblings of the children of Israel. Speak to them, saying, 'At twilight you will eat meat, and in the morning you will have your fill of bread, and you will know that I am YHWH your God.'\""
+      },
+      "reason_ko": "בֵּין הָעַרְבַּיִם은 12:6의 말이다.",
+      "strongest_objection_ko": "글자대로는 \"두 저녁 사이\"이며, 어느 때인지 갈린다.",
+      "current_opinion_ko": "\"해 질 무렵/twilight\"으로 12:6과 같이 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.13",
+      "hebrew_sha256": "ee8a5b4241ea91eec15efeefc745c6a63b70139ec4b579eb0785e46dc9c74dcd",
+      "translations": {
+        "ko": "저녁이 되자 메추라기가 올라와 진을 덮었고, 아침에는 진 둘레에 이슬이 층을 이루어 내려 있었다.",
+        "en": "When evening came, quail came up and covered the camp; and in the morning a layer of dew lay all around the camp."
+      },
+      "reason_ko": "12절의 저녁과 아침이 차례로 이루어진다.",
+      "strongest_objection_ko": "\"메추라기\"는 히브리어로 단수이며 떼를 가리킨다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.14",
+      "hebrew_sha256": "ad152749465d88d5561d6b721715d6ebfb87af15bb77e6b7e4551f666911eed4",
+      "translations": {
+        "ko": "이슬 층이 걷히자, 보라, 광야 위에 가늘고 비늘 같은 것, 땅 위의 서리처럼 가는 것이 있었다.",
+        "en": "The layer of dew went up, and look, over the face of the wilderness lay something fine, flaky, fine like hoarfrost on the earth."
+      },
+      "reason_ko": "\"가늘다\"(דַּק)가 두 번 나온다. \"올라오다\"(עלה)가 메추라기와 이슬에 함께 쓰였다.",
+      "strongest_objection_ko": "מְחֻסְפָּס는 드문 말로, \"비늘 같은\"은 짐작이다.",
+      "current_opinion_ko": "두 번의 \"가늘다/fine\"을 살린다.",
+      "reconsider_if_ko": "מְחֻסְפָּס의 뜻에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"비늘 같은\"은 히브리어의 뜻이 확실하지 않다. 열어 본 칠십인역은 \"고수처럼 가늘고 흰 것\"으로 읽는다.",
+          "en": "\"Flaky\": the meaning of the Hebrew is uncertain. The Septuagint text consulted has \"something fine like coriander, white.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.16.15",
+      "hebrew_sha256": "520a86728f88c39513848d603da5aaee1e385864f3405e66811969adc1cfd90c",
+      "translations": {
+        "ko": "이스라엘 자손이 보고 서로 \"이것이 무엇이냐?\" 하고 말하였다. 그것이 무엇인지 몰랐기 때문이다. 모세가 그들에게 말하였다. \"이것은 여호와께서 여러분에게 먹으라고 주신 빵입니다.",
+        "en": "The children of Israel saw it and said to each other, \"What is this?\" because they did not know what it was. Moses said to them, \"This is the bread that YHWH has given you for food."
+      },
+      "reason_ko": "\"이것이 무엇이냐\"(מָן הוּא)에서 \"만나\"(מָן)라는 이름이 나온다(31절).",
+      "strongest_objection_ko": "מָן은 보통 \"무엇\"을 뜻하는 말(מָה)이 아니다. \"이것은 만이다\"로도 읽힌다.",
+      "current_opinion_ko": "바로 뒤의 \"그것이 무엇인지 몰랐다\"에 따라 물음으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"만 후\". 또는 \"이것은 만나이다\".",
+          "en": "Hebrew man hu; or \"It is manna.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.16.16",
+      "hebrew_sha256": "f616d1aeb90266ffe7689cfa5799bd7fed28ac230ece52d4e838fa56ad844e78",
+      "translations": {
+        "ko": "여호와께서 명령하신 말씀은 이것입니다. '너희는 저마다 먹을 만큼 그것을 거두어라. 너희 사람 수대로 한 사람에 한 오멜씩, 저마다 자기 천막에 있는 이들을 위하여 가져가거라.'\"",
+        "en": "This is what YHWH has commanded: 'Gather of it, each of you, as much as you eat; an omer a head, by the number of your people, you are to take, each for those who are in his tent.'\""
+      },
+      "reason_ko": "לְפִי אָכְלוֹ \"먹는 만큼\"은 12:4의 말이다.",
+      "strongest_objection_ko": "\"오멜\"의 부피는 36절에서 에바의 십분의 일로 풀린다. \"수대로\"의 히브리어는 \"너희 목숨들의 수\"이다.",
+      "current_opinion_ko": "부피의 이름은 소리대로 적는다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수 \"우리에게서\"로 분석하나, 같은 꼴이 3인칭 남성 단수 \"그것에서\"로도 쓰인다. 문맥상 빵을 가리키므로 \"그것을/of it\"으로 옮긴다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.17",
+      "hebrew_sha256": "1649ca93e30df0de5174f19bcce820ccd797188312a6e4465cc8b186a55eac13",
+      "translations": {
+        "ko": "이스라엘 자손이 그대로 하였다. 많이 거둔 이도 있고 적게 거둔 이도 있었다.",
+        "en": "The children of Israel did so. They gathered, some more, some less."
+      },
+      "reason_ko": "18절의 바탕이 된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "짧게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.18",
+      "hebrew_sha256": "d9a4ace5db0689ce7864f9e4ee322e33e8412e4f7da5058b03ee8a0e7dd8bb57",
+      "translations": {
+        "ko": "그들이 오멜로 되어 보니, 많이 거둔 이도 남지 않았고 적게 거둔 이도 모자라지 않았다. 저마다 먹을 만큼 거둔 것이었다.",
+        "en": "When they measured it by the omer, the one with more had nothing over, and the one with less had no lack. They had gathered, each of them, as much as they ate."
+      },
+      "reason_ko": "16절의 \"먹을 만큼\"이 되풀이되며 맺는다.",
+      "strongest_objection_ko": "어떻게 꼭 맞았는지 본문은 풀어 주지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
