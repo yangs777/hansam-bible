@@ -1,0 +1,340 @@
+{
+  "unit_id": "exod.15.1-14",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:18:54Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.15.1-14.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.15.1",
+        "question_ko": "MT \"내가 노래하겠다\"(אָשִׁירָה, 단수) 대 열어 본 칠십인역 \"우리가 노래하자\"(ᾄσωμεν, 복수)."
+      },
+      {
+        "verses": "Exod.15.2",
+        "question_ko": "MT \"나의 힘과 노래(또는 힘)는 야\"(עָזִּי וְזִמְרָת יָהּ) 대 열어 본 칠십인역 \"도움과 가려 주시는 이\"(Βοηθὸς καὶ σκεπαστὴς). \"야\"라는 이름이 칠십인역에는 드러나지 않는다."
+      },
+      {
+        "verses": "Exod.15.3",
+        "question_ko": "MT \"싸움의 사람\"(אִישׁ מִלְחָמָה) 대 열어 본 칠십인역 \"전쟁들을 부수시는 이\"(συντρίβων πολέμους). 뜻이 크게 달라진다. 각주 후보."
+      },
+      {
+        "verses": "Exod.15.8",
+        "question_ko": "MT \"물이 쌓였다\"(נֶעֶרְמוּ) 대 열어 본 칠십인역 \"물이 갈라졌다\"(διέστη τὸ ὕδωρ). 또 \"더미처럼\" 대 \"벽처럼\"(ὡσεὶ τεῖχος)."
+      },
+      {
+        "verses": "Exod.15.13",
+        "question_ko": "MT \"인애로\"(בְחַסְדְּךָ) 대 열어 본 칠십인역 \"의로\"(τῇ δικαιοσύνῃ σου). 번역어의 차이일 수 있다."
+      },
+      {
+        "verses": "Exod.15.14",
+        "question_ko": "MT \"떨다\"(יִרְגָּזוּן) 대 열어 본 칠십인역 \"분노하였다\"(ὠργίσθησαν). 같은 히브리어 동사가 두 뜻으로 풀릴 수 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:17:07.400971+00:00",
+        "excerpt": "Exod.15.2 עָזִּי וְזִמְרָת יָהּ ; Exod.15.3 יְהוָה אִישׁ מִלְחָמָה יְהוָה שְׁמוֹ ; Exod.15.8 נִצְּבוּ כְמוֹ־נֵד נֹזְלִים (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 15 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO15.htm",
+        "accessed_utc": "2026-12-23T12:17:12Z",
+        "excerpt": "1 ᾄσωμεν τῷ Κυρίῳ, ἐνδόξως γὰρ δεδόξασται ; 2 Βοηθὸς καὶ σκεπαστὴς ἐγένετό μοι εἰς σωτηρίαν ; 3 Κύριος συντρίβων πολέμους, Κύριος ὄνομα αὐτῷ ; 8 διέστη τὸ ὕδωρ· ἐπάγη ὡσεὶ τεῖχος τὰ ὕδατα ; 13 Ὡδήγησας τῇ δικαιοσύνῃ σου τὸν λαόν σου τοῦτον ; 14 Ἤκουσαν ἔθνη, καὶ ὠργίσθησαν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 3절의 칠십인역은 하나님을 \"싸움의 사람\"이라 부르는 말을 피한 풀이일 수 있어 각주에 둔다. 나머지 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "15:10 노트가 본문을 넘어섬",
+        "15:8 \"둑\"과 \"mound\"가 다름",
+        "15:1 ko 상태로 옮겨 en과 다름",
+        "15:1 en 따옴표가 일찍 닫힘",
+        "15:13 \"이 백성/this people\"은 더해진 말"
+      ],
+      "fixed": [
+        "고침",
+        "고치고 각주를 더함",
+        "고침",
+        "확인해 보니 닫혀 있지 않음(지적이 틀림). 노래는 15:18에서 닫음",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "15:6·8·9·10·12 en 기존 번역과 비슷(기억에 따른 지적)",
+        "15:5 ko 시제",
+        "15:6 ko 꾸밈 관계, 남성형을 밝히지 않음",
+        "15:13·8·1"
+      ],
+      "fixed": [
+        "새로 씀. 12절은 과거로 두고 미완료형임을 밝힘",
+        "고침",
+        "고치고 각주를 더함",
+        "A와 같이 고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.15.1",
+      "hebrew_sha256": "fc400ddbbc7b7e1e3771ca10c0bbfed2bb9a900c4fe65e96894aa5c7d82bda36",
+      "translations": {
+        "ko": "그때 모세와 이스라엘 자손이 여호와께 이 노래를 불렀다. 그들은 이렇게 말하였다. \"내가 여호와께 노래하리니, 그분이 높이 솟으셨기 때문이다. 말과 그 탄 자를 바다에 던지셨다.",
+        "en": "Then Moses and the children of Israel sang this song to YHWH. They said: \"Let me sing to YHWH, for he has risen up in majesty; horse and rider he has hurled into the sea."
+      },
+      "reason_ko": "여기서부터 노래이다. גָאֹה גָּאָה는 같은 동사를 겹쳐 \"높이 솟으셨다\"를 힘주어 말한다.",
+      "strongest_objection_ko": "\"탄 자\"는 말을 탄 이일 수도, 병거에 탄 이일 수도 있다.",
+      "current_opinion_ko": "여러 사람이 부르지만 히브리어대로 \"내가\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.2",
+      "hebrew_sha256": "7f496689e691a9560af6b8e027ff780f7208104db455d0606aeb0923ac5be2d4",
+      "translations": {
+        "ko": "야는 나의 힘, 나의 노래이시며, 나에게 구원이 되셨다. 이분이 나의 하나님이시니 내가 그분을 찬미하리라. 내 아버지의 하나님이시니 내가 그분을 높이리라.",
+        "en": "Yah is my strength and my song, and he has become deliverance for me. This is my God, and I will praise him; the God of my father, and I will exalt him."
+      },
+      "reason_ko": "\"야\"(יָהּ)는 여호와의 짧은 이름이다. \"구원\"은 14:13의 말이다.",
+      "strongest_objection_ko": "זִמְרָת는 \"노래\"로도, \"힘, 지키는 이\"로도 푼다. \"나의\"는 \"힘\"에만 붙어 있다. אַנְוֵהוּ는 드문 말이다.",
+      "current_opinion_ko": "흔한 뜻 \"노래\"를 본문에, 다른 뜻을 각주에 둔다.",
+      "reconsider_if_ko": "זִמְרָת와 אַנְוֵהוּ의 뜻에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"야는 나의 힘, 나를 지키시는 이시며\".",
+          "en": "Or \"Yah is my strength and my protection.\""
+        },
+        {
+          "ko": "\"야\"는 여호와의 짧은 이름이다.",
+          "en": "\"Yah\" is a short form of the name YHWH."
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.3",
+      "hebrew_sha256": "9b57849353eaa34a6aa895ba7d11aeb5651d9a04cb68b5c8685cb76d1efe4f78",
+      "translations": {
+        "ko": "여호와는 싸움의 용사이시다. 여호와가 그분의 이름이다.",
+        "en": "YHWH is a man of war; YHWH is his name."
+      },
+      "reason_ko": "14:14와 14:25의 \"여호와께서 싸우신다\"가 노래가 된다.",
+      "strongest_objection_ko": "히브리어는 \"싸움의 사람\"이다. 한국어는 사람이라는 말이 오해를 낳을 수 있어 \"용사\"로 옮겼다.",
+      "current_opinion_ko": "영어는 글자대로, 한국어는 뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"싸움의 사람\". 열어 본 칠십인역은 \"주님은 전쟁들을 부수시는 이\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"the Lord, who shatters wars.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.4",
+      "hebrew_sha256": "aa12bb0399bb27ecfbaf303e8efddcf4936a99598055b03cc2a796e32d11c8d4",
+      "translations": {
+        "ko": "그분이 바로의 병거들과 그의 군대를 바다에 던져 넣으시니, 그의 뽑힌 군관들이 갈대 바다에 잠겼다.",
+        "en": "Pharaoh's chariots and his army he cast into the sea; the pick of his officers were sunk in the Sea of Reeds."
+      },
+      "reason_ko": "\"군관\"은 14:7의 말이다.",
+      "strongest_objection_ko": "1절의 \"던지다\"(רמה)와 여기의 \"던지다\"(ירה)는 다른 동사이다.",
+      "current_opinion_ko": "14:7과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "전통적으로 \"홍해\".",
+          "en": "Traditionally \"Red Sea.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.5",
+      "hebrew_sha256": "a8bb13c46d45800cd2b0d264ed4868a7a9c9aef75bd6f20d130c621f3c0c5f97",
+      "translations": {
+        "ko": "깊은 물이 그들을 덮는다. 그들은 돌처럼 깊은 곳으로 내려갔다.",
+        "en": "The deeps cover them; they went down into the depths like a stone."
+      },
+      "reason_ko": "תְּהֹמֹת는 창세기 1:2의 \"깊음\"(תְּהוֹם)과 같은 낱말의 복수이다.",
+      "strongest_objection_ko": "\"덮다\"는 미완료형이고 \"내려갔다\"는 완료형이다. 시에서는 미완료형도 지난 일을 말할 수 있다.",
+      "current_opinion_ko": "두 언어 모두 시의 시제를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.6",
+      "hebrew_sha256": "b1c818df863b623afad2a3005cae9ab0267950f013e7dc425a20ed37c8760a77",
+      "translations": {
+        "ko": "여호와여, 힘으로 위엄 있는 주의 오른손, 여호와여, 주의 오른손이 원수를 부숩니다.",
+        "en": "Your right hand, O YHWH, majestic in strength, your right hand, O YHWH, crushes the enemy."
+      },
+      "reason_ko": "여기서부터 여호와를 \"주\"로 부른다. 두 줄이 층층이 쌓이는 되풀이이다.",
+      "strongest_objection_ko": "נֶאְדָּרִי가 \"오른손\"을 꾸미는지 \"여호와\"를 꾸미는지 갈린다. OSHB는 이 말을 남성형으로 분석하고 \"오른손\"의 동사(תִּרְעַץ)는 여성형이어서, \"여호와\"를 꾸민다고 볼 근거가 된다.",
+      "current_opinion_ko": "두 줄의 짝을 살려 \"오른손\"에 붙이고, 다른 읽기는 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"힘으로 위엄을 떨치시는 여호와여, 주의 오른손이\".",
+          "en": "Or \"Your right hand, O YHWH who are majestic in strength.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.7",
+      "hebrew_sha256": "6fa075a7bb9135085153a08d753b333d5dd80afc702ff39185b1b46ad8582f04",
+      "translations": {
+        "ko": "주의 큰 위엄으로 주께 맞서 일어난 자들을 무너뜨리십니다. 주께서 주의 진노를 보내시니, 그것이 그들을 지푸라기처럼 삼킵니다.",
+        "en": "In the fullness of your majesty you tear down those who rise against you. You send out your burning anger; it devours them like stubble."
+      },
+      "reason_ko": "진노가 지푸라기를 태우는 불처럼 그려진다. גָּאוֹן은 1절의 \"높으시다\"와 같은 어근이다.",
+      "strongest_objection_ko": "\"지푸라기\"(קַשׁ)는 5:12의 그루터기이다. 히브리어는 \"먹다\"이다.",
+      "current_opinion_ko": "\"삼키다/devour\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.8",
+      "hebrew_sha256": "0ca02a912d2e935149762b3bde76c10009ff1eaa36dbef52abd3981ca1205aad",
+      "translations": {
+        "ko": "주의 콧김에 물이 쌓이고, 흐르는 물이 더미처럼 섰으며, 깊은 물이 바다 한가운데서 엉기었습니다.",
+        "en": "By the breath of your nostrils the waters were heaped up; the flowing waters stood like a mound; the deeps grew thick in the heart of the sea."
+      },
+      "reason_ko": "רוּחַ는 14:21의 \"바람\"과 같은 낱말이다. 시는 그 바람을 여호와의 콧김으로 노래한다.",
+      "strongest_objection_ko": "נֵד의 뜻은 \"더미\"나 \"둑\"으로 푼다. \"바다 한가운데\"는 히브리어로 \"바다의 심장\"이다.",
+      "current_opinion_ko": "그림을 살려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"둑처럼\".",
+          "en": "Or \"like a dam.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.9",
+      "hebrew_sha256": "feeeab6a9c2cc157d11e358efc71d1f0c91f1840b42b89f3a4b6b61281687c43",
+      "translations": {
+        "ko": "원수가 말하였습니다. '내가 뒤쫓아 따라잡으리라. 노획물을 나누리라. 내 욕망이 그들로 가득 차리라. 내가 칼을 뽑으리니, 내 손이 그들을 쫓아내리라.'",
+        "en": "The enemy said, 'I will give chase, I will catch up, I will share out the plunder; my appetite will be filled with them. I will bare my sword; my hand will drive them out.'"
+      },
+      "reason_ko": "짧은 말들이 숨 가쁘게 이어진다. \"뒤쫓다, 따라잡다\"는 14:9의 말이다.",
+      "strongest_objection_ko": "תּוֹרִישֵׁמוֹ는 \"쫓아내다, 빼앗다, 없애다\"로 갈린다. נֶפֶשׁ는 목숨, 목구멍, 욕망을 두루 뜻한다.",
+      "current_opinion_ko": "\"욕망/appetite\", \"쫓아내다/drive out\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"내 손이 그들을 없애리라\".",
+          "en": "Or \"my hand will destroy them.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.10",
+      "hebrew_sha256": "a4b40580ce65ad634a2824ba492107141177bf206ad86ddb856dd72baabfaee8",
+      "translations": {
+        "ko": "주께서 주의 바람을 내부시니 바다가 그들을 덮었고, 그들은 거센 물속에 납처럼 가라앉았습니다.",
+        "en": "With your wind you blew, and the sea covered them; like lead they sank in the mighty waters."
+      },
+      "reason_ko": "원수의 많은 말에 한 번의 바람이 답한다.",
+      "strongest_objection_ko": "רוּחַ는 \"숨\"으로도 옮길 수 있다. 14:21에서는 바람이 바다를 물러가게 하지만, 여기서는 바람을 내부시자 바다가 그들을 덮는다.",
+      "current_opinion_ko": "\"바람/wind\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"주의 숨을\".",
+          "en": "Or \"your breath.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.11",
+      "hebrew_sha256": "b498243d41e53ddeedd21417355febf2ee04db10093cac2b876b2bad8dc31605",
+      "translations": {
+        "ko": "여호와여, 신들 가운데 주와 같은 이가 누구입니까? 거룩함으로 위엄을 떨치시고, 찬양받으실 일로 두려움을 자아내시며, 놀라운 일을 행하시는 주와 같은 이가 누구입니까?",
+        "en": "Who is like you among the gods, O YHWH? Who is like you, majestic in holiness, fearsome in deeds of praise, working wonders?"
+      },
+      "reason_ko": "물음이 두 번 되풀이된다. 12:12에서는 이집트의 신들에게 심판을 내리신다.",
+      "strongest_objection_ko": "אֵלִם은 \"신들\"로도 \"힘센 이들\"로도 읽힌다.",
+      "current_opinion_ko": "\"신들/gods\"로 적힌 대로 옮긴다. 다른 신이 참으로 있다고 말하는지는 정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"힘센 이들 가운데\".",
+          "en": "Or \"among the mighty.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.12",
+      "hebrew_sha256": "4978bf82bea4b6717e05444b62a6efbec2287b0aa5ccbf3b0b31067b91512862",
+      "translations": {
+        "ko": "주께서 주의 오른손을 뻗으시니 땅이 그들을 삼켰습니다.",
+        "en": "You reached out your right hand, and the earth swallowed them."
+      },
+      "reason_ko": "모세가 뻗은 손(14:16)이 여기서는 여호와의 오른손이다.",
+      "strongest_objection_ko": "바다에 빠진 이들을 \"땅\"이 삼켰다고 한다. 땅 밑의 세계를 가리키는 말로 풀기도 한다. \"삼키다\"는 미완료형이나 두 언어 모두 지난 일로 옮겼다.",
+      "current_opinion_ko": "\"땅/earth\"으로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.13",
+      "hebrew_sha256": "0c48ab17cda7410297ea164314b972758d1b3f3e77a06458c1154ec46fb822a0",
+      "translations": {
+        "ko": "주께서 속량하신 백성을 주의 인애로 인도하시고, 주의 힘으로 그들을 주의 거룩한 거처로 이끄셨습니다.",
+        "en": "In your steadfast love you led the people whom you redeemed; in your strength you guided them to your holy abode."
+      },
+      "reason_ko": "\"속량하다\"는 6:6의 말이며, \"인도하다\"는 13:17과 13:21의 말이다.",
+      "strongest_objection_ko": "\"거룩한 거처\"가 시내 산인지, 가나안 땅인지, 성소인지 밝히지 않는다. 시의 완료형은 앞일을 말하는 것일 수도 있다.",
+      "current_opinion_ko": "어디인지 정하지 않고 지난 일로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"인도하실 것이며 … 이끄실 것입니다\".",
+          "en": "Or \"you will lead … you will guide.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.14",
+      "hebrew_sha256": "1f4f7b263f5c20b8d18b1b35b9ea7850757dffd16aa5017078e2639f4566bfae",
+      "translations": {
+        "ko": "민족들이 듣고 떱니다. 고통이 블레셋 주민들을 사로잡았습니다.",
+        "en": "Peoples have heard; they tremble. Writhing has seized those who live in Philistia."
+      },
+      "reason_ko": "바다에서 눈을 돌려 둘레의 민족들을 본다.",
+      "strongest_objection_ko": "חִיל은 해산하는 이의 고통 같은 몸부림이다. 한국어는 \"고통\"으로만 옮겼다.",
+      "current_opinion_ko": "짧게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
