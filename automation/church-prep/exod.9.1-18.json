@@ -1,0 +1,375 @@
+{
+  "unit_id": "exod.9.1-18",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:46:05Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.9.1-18.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.9.3",
+        "question_ko": "MT \"전염병\"(דֶּבֶר) 대 열어 본 칠십인역 \"죽음\"(θάνατος μέγας σφόδρα). 5:3에서도 같은 페이지(EXO05)의 본문이 θάνατος로 옮긴다."
+      },
+      {
+        "verses": "Exod.9.4",
+        "question_ko": "MT \"여호와께서 구별하실 것이다\"(וְהִפְלָה יְהוָה) 대 열어 본 칠십인역 \"내가 그때에 놀랍게 구별하겠다\"(παραδοξάσω ἐγὼ ἐν τῷ καιρῷ ἐκείνῳ). 인칭이 1인칭이고 \"그때에\"가 더 있다."
+      },
+      {
+        "verses": "Exod.9.7",
+        "question_ko": "MT \"바로가 사람을 보내니\"(וַיִּשְׁלַח פַּרְעֹה) 대 열어 본 칠십인역 \"바로가 보고\"(ἰδὼν δὲ Φαραώ)."
+      },
+      {
+        "verses": "Exod.9.15",
+        "question_ko": "MT \"내가 손을 뻗어 칠 수도 있었다\"(완료형 שָׁלַחְתִּי에 와우 연속 미완료형 וָאַךְ, וַתִּכָּחֵד가 이어짐) 대 열어 본 칠십인역 \"이제 내가 손을 뻗어 너를 치고 네 백성을 죽이겠다\"(πατάξω σε, καὶ τὸν λαόν σου θανατώσω). 칠십인역에는 명사 \"전염병\"이 없고 \"죽이겠다\"(θανατώσω)가 그 자리에 있다. 각주 후보."
+      },
+      {
+        "verses": "Exod.9.16",
+        "question_ko": "MT \"내가 너를 세워 두었다\"(הֶעֱמַדְתִּיךָ) 대 열어 본 칠십인역 \"네가 보존되었다\"(διετηρήθης). 또 MT \"너에게 보이려고\"(הַרְאֹתְךָ) 대 칠십인역 \"네 안에서/너를 통하여 보이려고\"(ἐνδείξωμαι ἐν σοί). 각주 후보."
+      },
+      {
+        "verses": "Exod.9.18",
+        "question_ko": "MT \"그것이 세워진 날부터\"(הִוָּסְדָה) 대 열어 본 칠십인역 \"세워진/창조된 날부터\"(ἀφʼ ἧς ἡμέρας ἔκτισται). 실제 차이가 아닐 수 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:44:08.276175+00:00",
+        "excerpt": "Exod.9.15 כִּי עַתָּה שָׁלַחְתִּי אֶת־יָדִי וָאַךְ אוֹתְךָ ; Exod.9.16 בַּעֲבוּר זֹאת הֶעֱמַדְתִּיךָ ; Exod.9.17 עוֹדְךָ מִסְתּוֹלֵל בְּעַמִּי (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 9 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO09.htm",
+        "accessed_utc": "2026-12-23T10:36:37Z",
+        "excerpt": "3 θάνατος μέγας σφόδρα ; 4 παραδοξάσω ἐγὼ ἐν τῷ καιρῷ ἐκείνῳ ἀνὰ μέσον τῶν κτηνῶν ; 7 Ἰδὼν δὲ Φαραὼ ; 15 Νῦν γὰρ ἀποστείλας τὴν χεῖρα πατάξω σε, καὶ τὸν λαόν σου θανατώσω, καὶ ἐκτριβήσῃ ἀπὸ τῆς γῆς ; 16 ἕνεκεν τούτου διετηρήθης, ἵνα ἐνδείξωμαι ἐν σοὶ τὴν ἰσχύν μου ; 18 ἀφʼ ἧς ἡμέρας ἔκτισται",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 15·16절은 칠십인역이 뜻을 달리 읽어 각주에 둔다. 3·4·7·18절의 차이는 기록만 하고 MT를 따른다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "9:18 ko \"이집트에\"가 다른 절에 걸림",
+        "9:15 ko/en 가정과 가능의 차이, ko \"이제\"",
+        "9:14·15 까닭을 잇는 말",
+        "9:15·17·18 en 기존 번역과 비슷(기억에 따른 지적)",
+        "9:17 ko/en 전치사",
+        "9:10 en 9절과 다름",
+        "9:16 칠십인역 \"너를 통하여\" 누락",
+        "9:11 ko",
+        "9:14 en 모호"
+      ],
+      "fixed": [
+        "고침",
+        "맞추고 고침",
+        "15절은 \"사실\", 14절은 밝힘",
+        "새로 씀",
+        "고침",
+        "맞춤",
+        "추가",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "9:15 동사 꼴 설명 부정확",
+        "9:15 칠십인역 설명 단정",
+        "9:18 칠십인역 차이 과장",
+        "9:4 παραδοξάσω 풀이",
+        "9:3 설명 말투와 5:3 근거",
+        "9:15·16·17·18·10"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고치고 8:18 준비 자료의 같은 풀이도 고침",
+        "고침",
+        "A와 같이"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.9.1",
+      "hebrew_sha256": "319ae93ce46bed3be92e2209bcbdd0f1f607dec4e52c83fa8d9c6fe13a8b3e74",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"바로에게 가서 그에게 말하여라. '히브리 사람들의 하나님 여호와께서 이렇게 말씀하십니다. \"내 백성을 보내어 그들이 나를 섬기게 하여라.",
+        "en": "YHWH said to Moses, \"Go in to Pharaoh and speak to him: 'This is what YHWH, the God of the Hebrews, says: \"Let my people go, so that they may serve me."
+      },
+      "reason_ko": "7:16, 26과 같은 요구이다.",
+      "strongest_objection_ko": "여기서는 אָמַר 대신 דִּבֶּר \"말하다\"가 쓰였다.",
+      "current_opinion_ko": "같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.2",
+      "hebrew_sha256": "d0c932a0cee51aa2ab367b85e8382ec8d31c57a1d9424bc765f8a6f44e453144",
+      "translations": {
+        "ko": "네가 보내기를 거절하고 여전히 그들을 붙들고 있으면,",
+        "en": "For if you refuse to let them go and still keep hold of them,"
+      },
+      "reason_ko": "\"붙들다\"(הֶחֱזִיק)는 바로의 마음이 \"굳어졌다\"(חָזַק)와 같은 어근이다.",
+      "strongest_objection_ko": "3절로 문장이 이어진다. 한국어는 첫머리의 כִּי를 드러내지 않았다.",
+      "current_opinion_ko": "조건문으로 두고 3절에 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.3",
+      "hebrew_sha256": "1a0fff2d197cf687e32c11f0f30969cbd1dc5e9130e9b83c25435ff179926a5b",
+      "translations": {
+        "ko": "보아라, 여호와의 손이 들에 있는 네 가축, 곧 말과 나귀와 낙타와 소 떼와 양 떼 위에 있어, 매우 무거운 전염병이 들 것이다.",
+        "en": "look, the hand of YHWH will be upon your livestock in the field, upon the horses, the donkeys, the camels, the herds, and the flocks: a very heavy pestilence."
+      },
+      "reason_ko": "\"무거운\"(כָּבֵד)은 바로의 마음에 쓰인 말과 같다. 마술사들이 말한 \"하나님의 손가락\"(8:15)이 여기서는 \"여호와의 손\"이다.",
+      "strongest_objection_ko": "하나님의 말씀 안에서 여호와를 3인칭으로 부른다.",
+      "current_opinion_ko": "3인칭 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.4",
+      "hebrew_sha256": "0e4f2dce092d5f9539c7ba7b34cd176fc50363af88244bffa2e54612ced72360",
+      "translations": {
+        "ko": "그러나 여호와가 이스라엘의 가축과 이집트의 가축을 구별하여, 이스라엘 자손에게 속한 것은 하나도 죽지 않을 것이다.\"'\"",
+        "en": "But YHWH will set apart the livestock of Israel from the livestock of Egypt, and nothing at all that belongs to the children of Israel will die.\"'\""
+      },
+      "reason_ko": "8:18의 \"구별하다\"와 같은 동사이다.",
+      "strongest_objection_ko": "4절에서 말씀이 끝나는지 5절까지 이어지는지는 표시가 없다. 5절이 이야기의 말투여서 여기서 닫는다.",
+      "current_opinion_ko": "여기서 닫는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.5",
+      "hebrew_sha256": "949fefc21cb6c25338e924c3e7cd5c48f8ae9c372f8a0955973c30247824cad1",
+      "translations": {
+        "ko": "여호와께서 때를 정하여 말씀하셨다. \"내일 여호와가 이 땅에서 이 일을 할 것이다.\"",
+        "en": "And YHWH set a fixed time, saying, \"Tomorrow YHWH will do this thing in the land.\""
+      },
+      "reason_ko": "מוֹעֵד \"정한 때\"는 뒤에 절기를 가리키는 말로도 쓰인다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "글자대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.6",
+      "hebrew_sha256": "11dcf69864cc5c92daefbc4377d68e2ddd45feeb1f74740513fc9292a9d1abd1",
+      "translations": {
+        "ko": "이튿날 여호와께서 이 일을 하시니, 이집트의 가축은 모두 죽었으나 이스라엘 자손의 가축은 하나도 죽지 않았다.",
+        "en": "YHWH did this thing on the next day, and all the livestock of Egypt died, but of the livestock of the children of Israel not one died."
+      },
+      "reason_ko": "4-5절의 말씀이 그대로 이루어진다.",
+      "strongest_objection_ko": "\"모두\"라고 하지만 9·10·19절에 이집트의 짐승이 다시 나온다. 3절의 \"들에 있는\" 가축으로 좁혀 볼 수 있다.",
+      "current_opinion_ko": "적힌 대로 \"모두\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.7",
+      "hebrew_sha256": "09e337775a8ba2b806f1b5f31164a0169d5dca62e1a938be3929602f1afcbf54",
+      "translations": {
+        "ko": "바로가 사람을 보내어 알아보니, 보라, 이스라엘의 가축은 하나도 죽지 않았다. 그러나 바로의 마음이 무거워, 그가 백성을 보내지 않았다.",
+        "en": "Pharaoh sent to inquire, and look, of the livestock of Israel not even one had died. But Pharaoh's heart was heavy, and he did not let the people go."
+      },
+      "reason_ko": "\"보내다\"(שׁלח)가 앞뒤로 나온다. 바로는 사람은 보내면서 백성은 보내지 않는다.",
+      "strongest_objection_ko": "\"사람을\", \"알아보니/to inquire\"는 보충한 말이다. \"무거워\"는 고집스럽다는 뜻이다.",
+      "current_opinion_ko": "7:14와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 동사의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"마음이 무겁다\"는 고집스럽다는 뜻이다.",
+          "en": "\"Heavy\" here means obstinate."
+        }
+      ]
+    },
+    {
+      "id": "Exod.9.8",
+      "hebrew_sha256": "b1fcb8584e9792223f176b8ce0d8032fde1647bed22285e9d07e6531bd28dedf",
+      "translations": {
+        "ko": "여호와께서 모세와 아론에게 말씀하셨다. \"너희는 가마의 그을음을 두 손 가득 움켜쥐어라. 그리고 모세가 바로의 눈앞에서 그것을 하늘로 뿌려라.",
+        "en": "YHWH said to Moses and to Aaron, \"Take for yourselves two full handfuls of soot from a kiln, and let Moses throw it toward the sky before Pharaoh's eyes."
+      },
+      "reason_ko": "미리 알리지 않고 오는 재앙이다.",
+      "strongest_objection_ko": "כִּבְשָׁן은 벽돌이나 그릇을 굽는 가마로 보인다. 벽돌 일과 이어 보는 풀이는 본문에 없다.",
+      "current_opinion_ko": "\"가마/kiln\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.9",
+      "hebrew_sha256": "bd04681b2d78f139c628945eb5ac683f4f05cc9f38dff1fcfbe9e251b03aee19",
+      "translations": {
+        "ko": "그것이 이집트 온 땅 위에 고운 먼지가 되어, 이집트 온 땅에서 사람과 짐승에게 물집으로 터져 나오는 종기가 될 것이다.\"",
+        "en": "It will become fine dust over all the land of Egypt, and on people and animals it will become boils breaking out in blisters, in all the land of Egypt.\""
+      },
+      "reason_ko": "그을음이 먼지로, 먼지가 종기로 변한다.",
+      "strongest_objection_ko": "שְׁחִין이 어떤 병인지 확실하지 않다.",
+      "current_opinion_ko": "\"종기/boils\"로 둔다.",
+      "reconsider_if_ko": "병 이름에 관한 근거가 확인될 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.10",
+      "hebrew_sha256": "bc75e32d3ee52b6353ce1c6b824172814922d7d2a27f30f11fb070741f132abe",
+      "translations": {
+        "ko": "그들이 가마의 그을음을 가지고 바로 앞에 섰다. 모세가 그것을 하늘로 뿌리니, 사람과 짐승에게 물집으로 터져 나오는 종기가 생겼다.",
+        "en": "So they took soot from the kiln and stood before Pharaoh, and Moses threw it toward the sky, and it became boils breaking out in blisters on people and animals."
+      },
+      "reason_ko": "명령이 그대로 이루어진다.",
+      "strongest_objection_ko": "9절과 낱말의 차례가 조금 다르다.",
+      "current_opinion_ko": "같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.11",
+      "hebrew_sha256": "aa2d2098ae35c4125b757466273e6ee2696a2e6791e0e5df2665dd2123e2aa38",
+      "translations": {
+        "ko": "마술사들은 종기 때문에 모세 앞에 설 수 없었다. 종기가 마술사들과 온 이집트에 났기 때문이다.",
+        "en": "The magicians could not stand before Moses because of the boils, for the boils were on the magicians and on all Egypt."
+      },
+      "reason_ko": "\"서다\"가 10절에 이어 나온다. 모세는 바로 앞에 서고, 마술사들은 모세 앞에 서지 못한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"서다\"를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.12",
+      "hebrew_sha256": "c5518536a062c5e65d72dedc1a7df48e6c25bd5ff4fb80ca1a86426d9aa43084",
+      "translations": {
+        "ko": "그러나 여호와께서 바로의 마음을 굳게 하셔서, 그가 그들의 말을 듣지 않았다. 여호와께서 모세에게 말씀하신 대로였다.",
+        "en": "But YHWH hardened Pharaoh's heart, and he did not listen to them, just as YHWH had said to Moses."
+      },
+      "reason_ko": "재앙 이야기에서 여호와가 \"굳게 하다\"의 주어로 나오는 첫 곳이다. 4:21의 말씀이 이루어진다.",
+      "strongest_objection_ko": "앞에서는 바로의 마음이 굳어졌거나 바로가 스스로 무겁게 하였다고 한다.",
+      "current_opinion_ko": "주어를 흐리지 않는다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 동사의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.13",
+      "hebrew_sha256": "cb72c4ca5459ef2dd79df2305feebb60d425886319a41f242d66d5cf20dd9dfe",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"아침 일찍 일어나 바로 앞에 서서 그에게 말하여라. '히브리 사람들의 하나님 여호와께서 이렇게 말씀하십니다. \"내 백성을 보내어 그들이 나를 섬기게 하여라.",
+        "en": "YHWH said to Moses, \"Rise early in the morning, present yourself before Pharaoh, and say to him, 'This is what YHWH, the God of the Hebrews, says: \"Let my people go, so that they may serve me."
+      },
+      "reason_ko": "8:16과 같은 틀이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.14",
+      "hebrew_sha256": "6311efa41e3b2d9b90c3bf87c7a61dc3e641ae04023162ff816fd91dbf6ed615",
+      "translations": {
+        "ko": "이번에는 내가 나의 모든 재앙을 네 마음에, 그리고 네 신하들과 네 백성에게 보내겠다. 온 세상에 나와 같은 이가 없음을 네가 알게 하려는 것이다.",
+        "en": "This time I am sending all my plagues to your very heart, and upon your servants and your people, so that you may know that there is no one like me in all the earth."
+      },
+      "reason_ko": "\"마음\"은 바로의 굳은 마음을 겨눈다. \"보내다\"는 백성을 보내라는 말과 같은 동사이다.",
+      "strongest_objection_ko": "\"나의 모든 재앙\"이 우박 하나인지 남은 재앙 전부인지 뚜렷하지 않다. 첫머리의 כִּי \"왜냐하면\"은 드러내지 않았다. כָּל־הָאָרֶץ는 \"온 땅\"으로, 이집트 땅일 수도 있다.",
+      "current_opinion_ko": "\"온 세상/all the earth\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.15",
+      "hebrew_sha256": "29e8fc49bb56b6f2a5463961aa85f0f31bf5c24086bd3d9725609717c73ff913",
+      "translations": {
+        "ko": "사실 지금쯤 내가 손을 뻗어 너와 네 백성을 전염병으로 칠 수도 있었고, 그랬다면 너는 땅에서 사라졌을 것이다.",
+        "en": "Indeed, by now I might have reached out my hand and struck both you and your people with pestilence, and you would be gone from the earth."
+      },
+      "reason_ko": "하지 않은 일을 말하여 16절의 까닭을 이끈다.",
+      "strongest_objection_ko": "히브리어에는 \"~할 수도 있었다\"가 없다. 완료형과 이어지는 와우 연속 미완료형을 하지 않은 일로 읽는 것은 문맥에 따른 풀이이다.",
+      "current_opinion_ko": "16절의 \"그러나\"에 맞추어 이렇게 읽는다.",
+      "reconsider_if_ko": "동사들을 실제 있었던 일로 볼 근거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"이제 내가 손을 뻗어 너를 치고 네 백성을 죽이겠으니, 너는 땅에서 없어질 것이다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"now I will stretch out my hand and strike you and put your people to death, and you will be destroyed from the earth.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.9.16",
+      "hebrew_sha256": "46768446cde0342161cea3dca72bd42ae9151ee4526d6b45f543c2f5ddbfc932",
+      "translations": {
+        "ko": "그러나 내가 너를 세워 둔 까닭은 바로 이것이다. 너에게 내 힘을 보이고, 내 이름이 온 세상에 전해지게 하려는 것이다.",
+        "en": "But for this very reason I have kept you standing: to show you my power, and so that my name may be told in all the earth."
+      },
+      "reason_ko": "\"서다\"(עָמַד)의 사역형으로, 10-11절의 \"서다\"와 같은 어근이다.",
+      "strongest_objection_ko": "הֶעֱמִיד는 \"세우다\"로, 왕으로 세웠다는 뜻인지 살려 두었다는 뜻인지 갈린다. \"네게 보이다\"는 열어 본 칠십인역은 \"너를 통하여 보이다\"(ἐν σοί)로 읽는다.",
+      "current_opinion_ko": "15절에 이어 살려 두었다는 쪽으로 옮긴다.",
+      "reconsider_if_ko": "왕으로 세웠다는 뜻을 뒷받침하는 근거가 더 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"너를 일으켜 세운\". 열어 본 칠십인역은 \"네가 보존된\", \"너를 통하여 내 힘을 보이려고\"로 읽는다.",
+          "en": "Or \"raised you up.\" The Septuagint text consulted has \"you were preserved, so that I might show my power in you.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.9.17",
+      "hebrew_sha256": "786f7c87df0f62608827a2a0cbc1628a1e1bd88e8e51fa2d3ee36791532e79c3",
+      "translations": {
+        "ko": "너는 아직도 내 백성에게 맞서 스스로를 높이며 그들을 보내지 않는구나.",
+        "en": "Still you set yourself high over my people, refusing to let them go."
+      },
+      "reason_ko": "מִסְתּוֹלֵל은 드문 말로, \"높이다, 쌓다\"의 어근에서 온 것으로 본다.",
+      "strongest_objection_ko": "\"막아서다, 억누르다\"로 볼 수도 있다. 물음으로 읽을 수도 있다.",
+      "current_opinion_ko": "\"스스로를 높이다\"로 둔다.",
+      "reconsider_if_ko": "낱말의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"내 백성을 가로막고\".",
+          "en": "Or \"obstructing my people.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.9.18",
+      "hebrew_sha256": "5a353580a97bbfdad13929c60725c1766ffd15e23823cdd035e6ce0e3a622e60",
+      "translations": {
+        "ko": "보아라, 내일 이맘때에 내가 매우 무거운 우박을 퍼붓겠다. 이집트가 세워진 날부터 지금까지 이집트에 그와 같은 것이 없었다.",
+        "en": "Look, about this time tomorrow I will rain down very heavy hail; nothing like it has been in Egypt from the day of its founding until now."
+      },
+      "reason_ko": "\"무거운\"이 3절에 이어 다시 나온다. \"비처럼 내리다\"는 창세기 19:24에도 쓰인 말이다.",
+      "strongest_objection_ko": "히브리어는 \"그것이 세워진 날\"이며, \"그것\"을 이집트로 밝혔다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
