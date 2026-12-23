@@ -1,0 +1,316 @@
+{
+  "unit_id": "exod.7.1-15",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:38:13Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.7.1-15.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.7.4",
+        "question_ko": "MT \"내 부대들, 내 백성 이스라엘 자손을\"(אֶת־צִבְאֹתַי אֶת־עַמִּי) 대 열어 본 칠십인역 \"내 권능으로 내 백성 이스라엘 자손을\"(σὺν δυνάμει μου). δύναμις는 \"군대\"로도 읽힌다. 또 MT \"큰 심판들로\" 대 칠십인역 \"큰 보응으로\"(σὺν ἐκδικήσει μεγάλῃ)."
+      },
+      {
+        "verses": "Exod.7.9",
+        "question_ko": "MT \"이적을 보여라\"(מוֹפֵת) 대 열어 본 칠십인역 \"표징이나 이적을 우리에게 보여라\"(δότε ἡμῖν σημεῖον ἢ τέρας). 또 칠십인역은 \"그 신하들 앞에\"도 더한다."
+      },
+      {
+        "verses": "Exod.7.9-10,12",
+        "question_ko": "MT \"큰 뱀\"(תַּנִּין) 대 열어 본 칠십인역 \"용, 큰 뱀\"(δράκων). 15절의 \"뱀\"(נָחָשׁ)은 칠십인역에서도 다른 낱말(ὄφις)이다."
+      },
+      {
+        "verses": "Exod.7.13",
+        "question_ko": "MT \"여호와께서 말씀하신 대로\"(דִּבֶּר) 대 열어 본 칠십인역 \"주께서 그들에게 명령하신 대로\"(ἐνετείλατο αὐτοῖς)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:36:31.194525+00:00",
+        "excerpt": "Exod.7.3 אַקְשֶׁה אֶת־לֵב פַּרְעֹה ; Exod.7.4 וְהוֹצֵאתִי אֶת־צִבְאֹתַי אֶת־עַמִּי ; Exod.7.13 וַיֶּחֱזַק לֵב פַּרְעֹה ; Exod.7.14 כָּבֵד לֵב פַּרְעֹה (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 7 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO07.htm",
+        "accessed_utc": "2026-12-23T10:32:59Z",
+        "excerpt": "4 ἐξάξω σὺν δυνάμει μου τὸν λαόν μου τοὺς υἱοὺς Ἰσραὴλ ἐκ γῆς Αἰγύπτου σὺν ἐκδικήσει μεγάλῃ ; 9 δότε ἡμῖν σημεῖον ἢ τέρας … ἐναντίον Φαραὼ, καὶ ἐναντίον τῶν θεραπόντων αὐτοῦ, καὶ ἔσται δράκων ; 10 ἐγένετο δράκων ; 12 ἐγένοντο δράκοντες ; 13 καθάπερ ἐνετείλατο αὐτοῖς Κύριος ; 15 τὴν ῥάβδον τὴν στραφεῖσαν εἰς ὄφιν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 4·9·13절의 칠십인역 차이는 기록만 하고 MT를 따른다. 9·10·12절의 δράκων은 다른 본문이라기보다 낱말을 옮긴 방식의 문제로 본다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 10절의 complex_markup은 낱말 형태에 관한 OSHB 주이다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "7:9 ko \"네 지팡이\"의 소유 누락",
+        "7:9 끝말의 말하는 이가 ko/en에서 다름",
+        "7:9 en \"us\"는 MT에 없음",
+        "7:6 ko 절 나눔",
+        "7:13 en 수동",
+        "7:15 설명이 서로 어긋남",
+        "7:4 낱말 불일치"
+      ],
+      "fixed": [
+        "고침",
+        "아론에게 할 말 안으로 맞춤",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "7:9·6·15·4",
+        "7:10 δράκων 발췌 없음, 평가에 빠짐",
+        "7:11 ko \"그들도\" 누락",
+        "7:2·14 en \"보내다\"가 다름"
+      ],
+      "fixed": [
+        "A와 같이",
+        "추가",
+        "고침",
+        "\"let go\"로 맞춤"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.7.1",
+      "hebrew_sha256": "54c91c9391745f7300aa29492f45097794cbba5647a868f77af2c7090d2cead2",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"보아라, 내가 너를 바로에게 하나님처럼 되게 하였으니, 네 형 아론이 너의 예언자가 될 것이다.",
+        "en": "YHWH said to Moses, \"See, I have made you as God to Pharaoh, and Aaron your brother will be your prophet."
+      },
+      "reason_ko": "4:16의 관계가 바로 앞에서 다시 정해진다. 예언자는 하나님의 말을 전하는 이로 그려진다.",
+      "strongest_objection_ko": "히브리어는 \"너를 바로에게 하나님으로 주었다\"이며, \"처럼/as\"은 빗댄 말임을 드러내려고 넣었다.",
+      "current_opinion_ko": "4:16과 같은 방식으로 옮긴다.",
+      "reconsider_if_ko": "채택본이 4:16의 표현을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어로 \"너를 바로에게 하나님으로 삼았다\".",
+          "en": "Hebrew \"I have made you God to Pharaoh.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.7.2",
+      "hebrew_sha256": "bb367f668fdae7c4d35ed365eaef0c2c21c8eb08d4633890eef2576e6bc750d3",
+      "translations": {
+        "ko": "너는 내가 네게 명령하는 모든 것을 말하고, 네 형 아론은 바로에게 말하여 그가 이스라엘 자손을 자기 땅에서 보내게 하여라.",
+        "en": "You are to speak all that I command you, and Aaron your brother is to speak to Pharaoh, so that he will let the children of Israel go out of his land."
+      },
+      "reason_ko": "말이 하나님, 모세, 아론, 바로의 차례로 전해진다.",
+      "strongest_objection_ko": "\"그가 보낼 것이다\"로도 읽을 수 있다.",
+      "current_opinion_ko": "6:11과 같이 목적으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.3",
+      "hebrew_sha256": "b0b10fc1d7d9a67b4a67f2e3ef70e39ee7be3351a2d7d564dacbc430b1a15b9c",
+      "translations": {
+        "ko": "그러나 나는 바로의 마음을 완고하게 하고, 내 표징과 내 이적을 이집트 땅에 많이 일으키겠다.",
+        "en": "But I myself will make Pharaoh's heart stubborn, and I will multiply my signs and my wonders in the land of Egypt."
+      },
+      "reason_ko": "הִקְשָׁה \"딱딱하게 하다\"는 4:21의 חִזֵּק \"굳게 하다\"와 다른 동사이다.",
+      "strongest_objection_ko": "두 동사의 뜻이 가까워 같은 말로 옮길 수도 있다.",
+      "current_opinion_ko": "한국어 \"완고하게\", 영어 \"stubborn\"으로 가려 옮긴다. 하나님이 주어임을 흐리지 않는다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 세 동사의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.4",
+      "hebrew_sha256": "0c40d2e84947bae24aac82b939dae843dc38c6697aaba2e020a58c6e5197adb4",
+      "translations": {
+        "ko": "바로는 너희의 말을 듣지 않을 것이다. 그러면 나는 내 손을 이집트에 대고, 큰 심판들로 내 부대들, 곧 내 백성 이스라엘 자손을 이집트 땅에서 이끌어 내겠다.",
+        "en": "Pharaoh will not listen to you. Then I will lay my hand on Egypt, and I will bring my divisions, my people, the children of Israel, out of the land of Egypt with great judgments."
+      },
+      "reason_ko": "\"부대들\"은 6:26의 \"부대대로\"와 같은 낱말이고, \"큰 심판들\"은 6:6의 말이다.",
+      "strongest_objection_ko": "한국어 \"손을 대다\"는 약하게 들릴 수 있다. 히브리어는 \"손을 두다\"이다.",
+      "current_opinion_ko": "6:6, 6:26과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.5",
+      "hebrew_sha256": "ccf62fba5b6c461bcc303319e1fadb5fa8a4be19505e4b838423661eac587d65",
+      "translations": {
+        "ko": "내가 이집트 위에 내 손을 뻗고 이스라엘 자손을 그들 가운데서 이끌어 낼 때, 이집트 사람들이 내가 여호와임을 알 것이다.\"",
+        "en": "And the Egyptians will know that I am YHWH, when I stretch out my hand over Egypt and bring the children of Israel out from their midst.\""
+      },
+      "reason_ko": "6:7에서는 이스라엘이, 여기서는 이집트가 안다. 5:2의 \"알지 못한다\"에 대한 답이다.",
+      "strongest_objection_ko": "\"뻗다\"는 נָטָה로, 3:20의 שָׁלַח \"뻗다\"와 다른 동사이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.6",
+      "hebrew_sha256": "0bccd8fa6f915869085c0bdb00116776dd838c0285eea42c56da69094b33e2fe",
+      "translations": {
+        "ko": "모세와 아론이 그렇게 하였다. 여호와께서 자기들에게 명령하신 대로, 그들은 그대로 하였다.",
+        "en": "Moses and Aaron did so; just as YHWH had commanded them, so they did."
+      },
+      "reason_ko": "\"하였다\"가 앞뒤로 두 번 나와 순종을 강조한다.",
+      "strongest_objection_ko": "되풀이가 군더더기로 보일 수 있다.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.7",
+      "hebrew_sha256": "47dcc9d44e1b9d1e44820977959db803b038b7eefecc46d7453be200c2ce6aea",
+      "translations": {
+        "ko": "그들이 바로에게 말할 때에 모세는 여든 살, 아론은 여든세 살이었다.",
+        "en": "Moses was eighty years old, and Aaron eighty-three years old, when they spoke to Pharaoh."
+      },
+      "reason_ko": "아론이 형임이 나이로 드러난다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "숫자를 그대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.8",
+      "hebrew_sha256": "84a6b2384cad4f202428a47ae4c59bdf531f9ca778bca9d6764a156b6481bf99",
+      "translations": {
+        "ko": "여호와께서 모세와 아론에게 말씀하셨다.",
+        "en": "YHWH said to Moses and to Aaron,"
+      },
+      "reason_ko": "말씀을 이끄는 틀이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.9",
+      "hebrew_sha256": "fee84d446819d3f24283ab3b11326e8a2aa779db1b1338a1a4ac74e34297e050",
+      "translations": {
+        "ko": "\"바로가 너희에게 '너희의 이적을 보여라' 하고 말하거든, 너는 아론에게 말하여라. '형님의 지팡이를 들어 바로 앞에 던지십시오. 그것이 큰 뱀이 되게 하십시오.'\"",
+        "en": "\"When Pharaoh speaks to you, saying, 'Produce a wonder of your own,' you shall say to Aaron, 'Take your staff and throw it down before Pharaoh; let it become a serpent.'\""
+      },
+      "reason_ko": "תַּנִּין은 4:3과 15절의 נָחָשׁ \"뱀\"과 다른 낱말로, 더 큰 짐승을 가리킨다.",
+      "strongest_objection_ko": "תַּנִּין은 바다의 큰 짐승이나 악어로 볼 수도 있다. 끝의 동사는 \"그것이 큰 뱀이 되기를\"이라는 꼴로, 모세가 아론에게 할 말인지 하나님이 덧붙이신 말씀인지 갈린다.",
+      "current_opinion_ko": "\"큰 뱀/serpent\"으로 옮겨 \"뱀/snake\"과 가린다. 끝말은 두 언어 모두 아론에게 할 말 안에 둔다.",
+      "reconsider_if_ko": "채택본이 תַּנִּין의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"바다 짐승\", \"악어\". 4:3과 7:15의 \"뱀\"과는 다른 낱말이다.",
+          "en": "Or \"sea creature\" or \"crocodile\"; a different word from \"snake\" in 4:3 and 7:15."
+        }
+      ]
+    },
+    {
+      "id": "Exod.7.10",
+      "hebrew_sha256": "613d41cbcea10ecddda394e1e8cc83c5a681800369ea395bd547b45dc970ab2e",
+      "translations": {
+        "ko": "모세와 아론이 바로에게 가서 여호와께서 명령하신 그대로 하였다. 아론이 자기 지팡이를 바로 앞과 그 신하들 앞에 던지니, 그것이 큰 뱀이 되었다.",
+        "en": "Moses and Aaron went in to Pharaoh and did just as YHWH had commanded. Aaron threw down his staff before Pharaoh and before his servants, and it became a serpent."
+      },
+      "reason_ko": "명령이 그대로 이루어진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "9절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "OSHB 주(complex_markup): 낱말 형태가 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본의 꼴을 그대로 두었고 OSHB도 그것을 따랐다는 설명이다. Qere/Ketiv가 아니며, 뜻에는 영향이 없다고 판단한다(이 준비 자료의 판단)."
+    },
+    {
+      "id": "Exod.7.11",
+      "hebrew_sha256": "fde2c46eb83916db41d19a50bf08cd4b0ac1a60c253a62298e53364cff25aab4",
+      "translations": {
+        "ko": "그러자 바로도 현인들과 주술사들을 불렀고, 그들, 곧 이집트의 마술사들도 자기들의 비술로 그와 같이 하였다.",
+        "en": "Then Pharaoh in turn called for the wise men and the sorcerers; and they too, the magicians of Egypt, did the same by their secret arts."
+      },
+      "reason_ko": "חַרְטֻמִּים은 창세기 41장에서 바로의 꿈을 풀지 못한 이들과 같은 말이다.",
+      "strongest_objection_ko": "לַהֲטֵיהֶם은 22절의 לָטֵיהֶם과 꼴이 조금 다르며 뜻은 \"비밀스러운 재주\"로 본다.",
+      "current_opinion_ko": "그들이 실제로 하였다는 말을 그대로 둔다.",
+      "reconsider_if_ko": "채택본이 חַרְטֻמִּים의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.12",
+      "hebrew_sha256": "e374433fd02f8307d928e398c4716efa2b74d61f764c20659bfd185d3268960a",
+      "translations": {
+        "ko": "그들이 저마다 자기 지팡이를 던지니, 그것들이 큰 뱀들이 되었다. 그러나 아론의 지팡이가 그들의 지팡이들을 삼켰다.",
+        "en": "Each of them threw down his staff, and they became serpents; but Aaron's staff swallowed up their staffs."
+      },
+      "reason_ko": "삼킨 것은 \"뱀\"이 아니라 \"지팡이\"로 적혀 있다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.13",
+      "hebrew_sha256": "ea9ffba7ba67dcbd18cb0b434d6648293b321e99a09992953700a6e854fa1df6",
+      "translations": {
+        "ko": "그러나 바로의 마음이 굳어져, 그가 그들의 말을 듣지 않았다. 여호와께서 말씀하신 대로였다.",
+        "en": "Yet Pharaoh's heart grew hard, and he did not listen to them, just as YHWH had said."
+      },
+      "reason_ko": "חָזַק는 4:21에서 하나님이 \"굳게 하겠다\"고 하신 동사이다.",
+      "strongest_objection_ko": "칼형이라 \"굳어졌다, 굳세었다\"이며 누가 그렇게 하였는지 말하지 않는다.",
+      "current_opinion_ko": "\"굳어져/grew hard\"로 둔다.",
+      "reconsider_if_ko": "채택본이 세 동사의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.7.14",
+      "hebrew_sha256": "e78c1ce84b993f3c7173d22c943e3fece73e3016441ed012fe949bd6ee0c35b9",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"바로의 마음이 무겁다. 그가 백성을 보내기를 거절한다.",
+        "en": "YHWH said to Moses, \"Pharaoh's heart is heavy; he refuses to let the people go."
+      },
+      "reason_ko": "כָּבֵד \"무겁다\"는 바로의 마음에 쓰인 셋째 낱말로, 4:10의 모세의 입과 5:9의 일에도 쓰였다.",
+      "strongest_objection_ko": "한국어 \"마음이 무겁다\"는 걱정스럽다는 뜻으로 잘못 읽힌다.",
+      "current_opinion_ko": "글자를 살리되 각주로 뜻을 알린다.",
+      "reconsider_if_ko": "채택본이 풀어 옮기기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "움직이지 않고 고집스럽다는 뜻이다.",
+          "en": "That is, unmoved and obstinate."
+        }
+      ]
+    },
+    {
+      "id": "Exod.7.15",
+      "hebrew_sha256": "ae2ee17d3ff20d4d748565365977a517cfd9eae20ca534e3f2b5d2d7eaf7b1f0",
+      "translations": {
+        "ko": "아침에 바로에게 가거라. 보아라, 그가 물가로 나올 것이다. 너는 나일강 가에 서서 그를 만나되, 뱀으로 변하였던 지팡이를 손에 잡아라.",
+        "en": "Go to Pharaoh in the morning; look, he will be going out to the water. Take your stand to meet him on the bank of the Nile, and take in your hand the staff that was turned into a snake."
+      },
+      "reason_ko": "נָחָשׁ \"뱀\"은 4:3에서 모세의 지팡이가 변한 \"뱀\"과 같은 낱말이다.",
+      "strongest_objection_ko": "10절에서 던진 것은 아론의 지팡이라 두 지팡이의 관계는 본문이 풀어 주지 않는다.",
+      "current_opinion_ko": "풀지 않고 적힌 대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
