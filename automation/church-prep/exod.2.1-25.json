@@ -1,0 +1,500 @@
+{
+  "unit_id": "exod.2.1-25",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:24:01Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.2.1-25.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.2.1",
+        "question_ko": "MT \"레위의 딸\"(בַּת־לֵוִי) 대 열어 본 칠십인역 \"레위의 딸들 가운데서\"(τῶν θυγατέρων Λευί)."
+      },
+      {
+        "verses": "Exod.2.2-3",
+        "question_ko": "열어 본 칠십인역은 상자를 가져온 이를 \"그의 어머니\"(ἡ μήτηρ αὐτοῦ)로 밝힌다. MT는 동사의 여성형뿐이다. 칠십인역은 2절의 \"보다, 숨기다\"와 3절의 \"할 수 없었다\"를 복수로 읽는다."
+      },
+      {
+        "verses": "Exod.2.6",
+        "question_ko": "열어 본 칠십인역은 \"바로의 딸\"(ἡ θυγάτηρ Φαραώ)을 주어로 밝힌다."
+      },
+      {
+        "verses": "Exod.2.11",
+        "question_ko": "MT \"그날들에\" 대 열어 본 칠십인역 \"그 많은 날들에\"(ταῖς πολλαῖς ἐκείναις). 칠십인역은 \"이스라엘 자손\"도 두 번 더한다."
+      },
+      {
+        "verses": "Exod.2.14",
+        "question_ko": "열어 본 칠십인역에는 \"어제\"(χθές)가 더 있다."
+      },
+      {
+        "verses": "Exod.2.15",
+        "question_ko": "MT는 \"앉다/살다\"(וַיֵּשֶׁב)를 두 번 쓴다. 열어 본 칠십인역은 \"미디안 땅에 살았다. 미디안 땅에 이르러 우물가에 앉았다\"로 읽는다."
+      },
+      {
+        "verses": "Exod.2.16",
+        "question_ko": "열어 본 칠십인역은 제사장의 이름 \"이드로\"(Ἰοθόρ)를 여기서 밝히고, 딸들이 양을 치고 있었다고 한다. MT는 18절에서 \"르우엘\"만 말한다. 각주 후보."
+      },
+      {
+        "verses": "Exod.2.25",
+        "question_ko": "MT \"하나님께서 아셨다\"(וַיֵּדַע אֱלֹהִים) 대 열어 본 칠십인역 \"그들에게 알려지셨다\"(ἐγνώσθη αὐτοῖς). 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:21:22.641452+00:00",
+        "excerpt": "Exod.2.10 כִּי מִן־הַמַּיִם מְשִׁיתִהוּ ; Exod.2.15 וַיֵּשֶׁב בְּאֶרֶץ־מִדְיָן וַיֵּשֶׁב עַל־הַבְּאֵר ; Exod.2.25 וַיֵּדַע אֱלֹהִים (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 2 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO02.htm",
+        "accessed_utc": "2026-12-23T10:21:27Z",
+        "excerpt": "1 τῶν θυγατέρων Λευί ; 2 ἰδόντες … ἐσπέπασαν ; 3 οὐκ ἐδύναντο … ἔλαβεν αὐτῷ ἡ μήτηρ αὐτοῦ θῖβιν ; 6 ἐφείσατο αὐτοῦ ἡ θυγάτηρ Φαραὼ ; 11 ἐν ταῖς ἡμέραις ταῖς πολλαῖς ἐκείναις … τοὺς ἀδελφοὺς αὐτοῦ τοὺς υἱοὺς Ἰσραήλ … τῶν ἑαυτοῦ ἀδελφῶν τῶν υἱῶν Ἰσραήλ ; 14 ἀνεῖλες χθὲς τὸν Αἰγύπτιον ; 15 ᾤκησεν ἐν γῇ Μαδιάμ· ἐλθὼν δὲ εἰς γῆν Μαδιὰμ, ἐκάθισεν ἐπὶ τοῦ φρέατος ; 16 ἑπτὰ θυγατέρες, ποιμαίνουσαι τὰ πρόβατα τοῦ πατρὸς αὐτῶν Ἰοθόρ ; 18 πρὸς Ῥαγουὴλ ; 25 καὶ ἐγνώσθη αὐτοῖς",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 장에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 25절은 MT에 목적어가 없어 어렵지만, 칠십인역의 \"알려지셨다\"는 어려운 말을 푼 것일 수 있어 각주에 둔다. 나머지 칠십인역의 차이는 주어나 이름을 밝히는 것이 많으며, 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 5·10절의 complex_markup은 낱말 형태에 관한 OSHB 주이며 뜻에는 영향이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "2:16 ko 먹이를 주는 말로 읽힘",
+        "2:22 설명과 번역이 어긋남",
+        "2:22 en 기존 번역과 비슷(기억에 따른 지적)",
+        "2:24 설명의 절 범위",
+        "2:2 ko와 각주",
+        "2:6 ko הִנֵּה 누락, en 끊김",
+        "2:21 en 주어 모호",
+        "2:19 en 부자연",
+        "2:20 ko 접속사 누락",
+        "2:5 ko 결과 누락",
+        "2:8 설명 과함",
+        "2:15 관사 처리"
+      ],
+      "fixed": [
+        "고침",
+        "고치고 각주 추가",
+        "새로 씀",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "까닭을 밝힘"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "2:22·24·8 설명",
+        "2:2-3 칠십인역 복수 설명이 발췌와 어긋남",
+        "2:2·16·19",
+        "2:15 ko \"찾았다\", \"머물렀고\"",
+        "2:6 ko \"가운데 하나\" 누락",
+        "2:13 ko \"동족\"",
+        "2:3 ko 파피루스",
+        "2:9·16·20 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "A와 같이",
+        "고침",
+        "A와 같이",
+        "고침",
+        "고침",
+        "\"동료\"",
+        "고침",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.2.1",
+      "hebrew_sha256": "65b6cd427ce6dd42bf7983a79c1ee300f78f02be5c05dee2d70cdacc8936c92b",
+      "translations": {
+        "ko": "레위 집안의 한 남자가 가서 레위의 딸을 아내로 맞았다.",
+        "en": "A man from the house of Levi went and married a daughter of Levi."
+      },
+      "reason_ko": "두 사람의 이름은 여기서 나오지 않는다.",
+      "strongest_objection_ko": "בַּת־לֵוִי는 \"레위의 딸\"이며, 친딸인지 레위 집안의 여인인지 이 절은 말하지 않는다.",
+      "current_opinion_ko": "\"레위의 딸\"을 그대로 둔다.",
+      "reconsider_if_ko": "채택본이 \"레위 집안의 여자\"로 풀기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.2",
+      "hebrew_sha256": "23d3676a30b8c7fe0c9f027de33ee0b0f2a9952ceb40c13319a25932efdee59c",
+      "translations": {
+        "ko": "그 여자가 임신하여 아들을 낳았다. 그는 보기에 아기가 좋았으므로 석 달 동안 숨겼다.",
+        "en": "The woman conceived and bore a son. She saw that he was good, and she hid him for three months."
+      },
+      "reason_ko": "כִּי־טוֹב \"좋다\"는 창세기 1장에서 하나님이 보신 \"좋았다\"와 같은 말이다.",
+      "strongest_objection_ko": "טוֹב는 \"잘생기다, 튼튼하다\"로 풀 수도 있다. 한국어 \"좋다\"는 조금 낯설다.",
+      "current_opinion_ko": "창세기와 이어지도록 \"좋다/good\"을 살리고 각주를 둔다.",
+      "reconsider_if_ko": "채택본이 풀어 옮기기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"아기가 튼튼하고 잘생겨 보였으므로\".",
+          "en": "Or \"that he was a fine child.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.2.3",
+      "hebrew_sha256": "f4870ee77aae4893a172cc01f3397dc3a3ff40e93e00fb6c377fcf48e28b5020",
+      "translations": {
+        "ko": "더는 숨길 수 없게 되자, 그는 아기를 위하여 파피루스 상자를 가져다가 역청과 송진을 발랐다. 그리고 아이를 그 안에 넣어 나일강 가 갈대 사이에 두었다.",
+        "en": "When she could hide him no longer, she took a papyrus ark for him and coated it with bitumen and pitch. She put the child in it and set it among the reeds at the edge of the Nile."
+      },
+      "reason_ko": "תֵּבָה는 노아의 방주와 같은 낱말이다. 영어는 ark로 살렸다.",
+      "strongest_objection_ko": "한국어 \"상자\"는 노아의 \"방주\"와 이어짐을 드러내지 않는다. 상자의 재료 גֹּמֶא는 파피루스이고, 뒤의 \"갈대\" סוּף와 다른 낱말이다. \"송진\"으로 옮긴 זֶפֶת는 \"역청, 피치\"일 수도 있다.",
+      "current_opinion_ko": "뜻이 바로 통하는 \"상자\"를 두고 각주로 알린다.",
+      "reconsider_if_ko": "채택본이 두 곳을 같은 말로 맞추기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"상자\"는 히브리어로 노아의 \"방주\"와 같은 낱말이다.",
+          "en": "The word is the same as for Noah's ark."
+        }
+      ]
+    },
+    {
+      "id": "Exod.2.4",
+      "hebrew_sha256": "405905cd1841b2613d17ece9606f94affeaa7bd9a820ca5387ba692f82c6621c",
+      "translations": {
+        "ko": "아기의 누이는 그에게 무슨 일이 일어날지 알려고 멀찍이 서 있었다.",
+        "en": "His sister stationed herself some way off, to learn what would be done to him."
+      },
+      "reason_ko": "누이의 이름은 나오지 않는다.",
+      "strongest_objection_ko": "\"일어날지\"는 히브리어로 \"행해질지\"라는 수동이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.5",
+      "hebrew_sha256": "d5b02fb64c2084217388f1d3bb7f6de1786873cfc3112c9fc4ac27590be6d04b",
+      "translations": {
+        "ko": "바로의 딸이 씻으러 나일강으로 내려왔고, 그의 시녀들은 나일강 가를 거닐고 있었다. 그가 갈대 사이에 있는 상자를 보고 자기 여종을 보내니, 여종이 그것을 가져왔다.",
+        "en": "Pharaoh's daughter came down to bathe at the Nile, while her young women walked along the riverside. She saw the ark in the midst of the reeds and sent her slave woman, who fetched it."
+      },
+      "reason_ko": "시녀들(נַעֲרֹת)과 여종(אָמָה)은 다른 낱말이라 가려 옮겼다.",
+      "strongest_objection_ko": "마지막 동사 \"그가 그것을 가져왔다\"의 주어는 여종으로 본다. 바로의 딸이 받아 들었다는 뜻일 수도 있다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "OSHB 주(complex_markup): 낱말 형태가 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본의 꼴을 그대로 두었고 OSHB도 그것을 따랐다는 설명이다. Qere/Ketiv가 아니며 뜻은 달라지지 않는다. 이 절은 패킷에 절 끝 표시(׃)가 없다. 뜻에는 영향이 없다."
+    },
+    {
+      "id": "Exod.2.6",
+      "hebrew_sha256": "dbe53c1a1bee18b80b5b45a56f5156bf8051983262e36ce93c67092fd941a8bf",
+      "translations": {
+        "ko": "그가 상자를 열고 그 아이를 보니, 보라, 사내아이가 울고 있었다. 그는 아이를 불쌍히 여기며 말하였다. \"이 아이는 히브리 사람들의 아이 가운데 하나로구나.\"",
+        "en": "She opened it and saw the child, and there was a boy, crying. She took pity on him and said, \"This is one of the Hebrews' children.\""
+      },
+      "reason_ko": "\"그를, 그 아이를 보았다\"는 목적어가 겹치고, הִנֵּה가 놀람을 나타낸다.",
+      "strongest_objection_ko": "נַעַר는 보통 \"소년\"인데 여기서는 젖먹이이다. \"사내아이/boy\"로 옮겼다.",
+      "current_opinion_ko": "두 언어 모두 겹친 목적어를 하나로 줄였다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.7",
+      "hebrew_sha256": "cfc23ae028d8767f7871536f6527222629c8258d340ded27b7f1478ebf0586a2",
+      "translations": {
+        "ko": "아기의 누이가 바로의 딸에게 말하였다. \"제가 가서 히브리 여인들 가운데서 젖 먹이는 여자를 불러다가, 공주님을 위하여 아이에게 젖을 먹이게 할까요?\"",
+        "en": "Then his sister said to Pharaoh's daughter, \"Shall I go and call you a nursing woman from among the Hebrew women, so that she may nurse the child for you?\""
+      },
+      "reason_ko": "לָךְ \"당신을 위하여\"가 두 번 나온다.",
+      "strongest_objection_ko": "\"공주님\"은 히브리어의 \"당신\"을 한국어 높임말로 푼 것이다. 한국어는 두 번 나오는 \"당신을 위하여\"를 한 번만 옮겼다.",
+      "current_opinion_ko": "말투에 맞게 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.8",
+      "hebrew_sha256": "07089181fab8eb37a9e63cd34ea870077568d21153b22c1322ce139fe09891da",
+      "translations": {
+        "ko": "바로의 딸이 그에게 말하였다. \"가거라.\" 그러자 그 소녀가 가서 아이의 어머니를 불러왔다.",
+        "en": "\"Go,\" Pharaoh's daughter said to her. So the young woman went and called the child's mother."
+      },
+      "reason_ko": "불려 온 여인은 아이의 어머니이다. 바로의 딸이 이를 알았는지 본문은 말하지 않는다.",
+      "strongest_objection_ko": "עַלְמָה는 젊은 여자를 뜻한다. 한국어 \"소녀\"는 조금 더 어리게 들린다.",
+      "current_opinion_ko": "누이임을 생각하여 한국어는 \"소녀\"로 둔다.",
+      "reconsider_if_ko": "채택본이 עַלְמָה의 번역을 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.9",
+      "hebrew_sha256": "9eea6765432a65d1ee7f72c598852da9130713908e308f626da8bb37543abe05",
+      "translations": {
+        "ko": "바로의 딸이 그 여자에게 말하였다. \"이 아이를 데려가서 나를 위하여 젖을 먹여라. 내가 네게 삯을 주겠다.\" 그 여자가 아이를 데려다가 젖을 먹였다.",
+        "en": "Pharaoh's daughter said to her, \"Carry this child off and nurse him for me; I myself will pay your wages.\" The woman took the child and nursed him."
+      },
+      "reason_ko": "어머니가 제 아이를 기르며 삯을 받게 된다.",
+      "strongest_objection_ko": "한국어는 강조된 \"나\"(אֲנִי)를 따로 드러내지 않았다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.10",
+      "hebrew_sha256": "aaaff2690a9b1f871cf7535faeea9b84c2411073f67fc8551c7da12592520eb1",
+      "translations": {
+        "ko": "아이가 자라자 그 여자가 그를 바로의 딸에게 데려갔고, 그는 바로의 딸의 아들이 되었다. 바로의 딸은 그의 이름을 모세라 하며 말하였다. \"내가 그를 물에서 건져 냈기 때문이다.\"",
+        "en": "The child grew, and she brought him to Pharaoh's daughter, and he became her son. She named him Moses, saying, \"Because I drew him out of the water.\""
+      },
+      "reason_ko": "מֹשֶׁה와 מָשָׁה \"건져 내다\"의 소리가 통한다.",
+      "strongest_objection_ko": "이름을 지은 이는 문맥으로 바로의 딸이다. 이름의 실제 말뿌리가 이집트 말일 가능성은 이 자료로 다루지 않는다.",
+      "current_opinion_ko": "본문의 이름 풀이만 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"모세\"는 히브리어 \"건져 내다\"와 소리가 비슷하다.",
+          "en": "\"Moses\" sounds like the Hebrew verb \"to draw out.\""
+        }
+      ],
+      "hard_points_ko": "OSHB 주(complex_markup): 낱말 형태가 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본의 꼴을 그대로 두었고 OSHB도 그것을 따랐다는 설명이다. Qere/Ketiv가 아니며 뜻은 달라지지 않는다."
+    },
+    {
+      "id": "Exod.2.11",
+      "hebrew_sha256": "7052f15502b7c7a41b9f3cc3e047f94ab5bf439587df59c904d1e293a7ebef0c",
+      "translations": {
+        "ko": "그 무렵 모세가 장성하여 자기 형제들에게로 나가서 그들이 지는 무거운 짐을 보았다. 그는 또 한 이집트 사람이 자기 형제인 한 히브리 사람을 때리는 것을 보았다.",
+        "en": "In those days, when Moses had grown up, he went out to his brothers and looked on their burdens. He saw an Egyptian striking a Hebrew, one of his brothers."
+      },
+      "reason_ko": "\"형제들\"이 두 번 나와 모세가 히브리 사람들에게 속함을 보인다. \"짐\"은 1:11의 סִבְלֹת이다.",
+      "strongest_objection_ko": "רָאָה בְּ는 마음을 두고 보는 것으로 풀 수 있다. \"무거운\"은 보충한 말이다.",
+      "current_opinion_ko": "\"보다\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.12",
+      "hebrew_sha256": "993f16eadddf6b13cfb3f3f22a7e943e7ddaab5a6ae07668bf4bc1276dcfb3b2",
+      "translations": {
+        "ko": "그가 이리저리 둘러보아 아무도 없는 것을 보고, 그 이집트 사람을 쳐 죽여 모래 속에 숨겼다.",
+        "en": "He turned this way and that and saw that there was no one, and he struck the Egyptian down and hid him in the sand."
+      },
+      "reason_ko": "נָכָה \"치다\"는 11절의 \"때리다\"와 같은 동사이다.",
+      "strongest_objection_ko": "히브리어는 \"쳤다\"이며, 죽였음은 14절의 \"죽이다\"로 분명해진다.",
+      "current_opinion_ko": "뜻이 통하도록 \"쳐 죽이다/struck down\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.13",
+      "hebrew_sha256": "3571dd27db3d482e61811c549b81c6d356f8d87066967cb184b42ecc3c2f483d",
+      "translations": {
+        "ko": "이튿날 그가 나가 보니, 두 히브리 사람이 서로 싸우고 있었다. 그가 잘못한 사람에게 말하였다. \"어찌하여 네 동료를 때리느냐?\"",
+        "en": "He went out the next day, and there were two Hebrew men fighting. He said to the one in the wrong, \"Why do you strike your fellow?\""
+      },
+      "reason_ko": "\"때리다\"가 11·12절에 이어 다시 나온다.",
+      "strongest_objection_ko": "רָשָׁע는 \"악한 자\"이나 여기서는 다툼에서 잘못한 쪽을 뜻한다. רֵעַ는 \"이웃, 동료\"이다.",
+      "current_opinion_ko": "다툼의 자리에 맞게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.14",
+      "hebrew_sha256": "48d0a5f37a07830f70c2b92367e94cff58ce534df2f4b1a42383e58f0ca55c77",
+      "translations": {
+        "ko": "그가 말하였다. \"누가 당신을 우리 위에 우두머리와 재판관으로 세웠소? 그 이집트 사람을 죽인 것처럼 나도 죽일 작정이오?\" 모세가 두려워하며 말하였다. \"정말로 그 일이 알려졌구나.\"",
+        "en": "He said, \"Who set you over us as a leader and judge? Do you mean to kill me the way you killed the Egyptian?\" Moses was afraid and said, \"So the matter is known after all.\""
+      },
+      "reason_ko": "אָכֵן이 깨달음을 나타낸다.",
+      "strongest_objection_ko": "모세의 말은 속으로 한 말일 수 있다.",
+      "current_opinion_ko": "\"말하였다\"로 두어 정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.15",
+      "hebrew_sha256": "b9af768ab0fb9f5db68de7a7228ce8f0e240df3b439c008d779e2ee9ba70f635",
+      "translations": {
+        "ko": "바로가 이 일을 듣고 모세를 죽이려 하였다. 그러나 모세는 바로에게서 달아나 미디안 땅에 자리 잡고 살았으며, 우물가에 앉았다.",
+        "en": "When Pharaoh heard of this matter, he sought to kill Moses; but Moses fled from Pharaoh and settled in the land of Midian, and he sat down by a well."
+      },
+      "reason_ko": "같은 동사 יָשַׁב가 앞에서는 \"자리 잡고 살다\", 뒤에서는 \"앉다\"이다.",
+      "strongest_objection_ko": "미디안에 산 일을 먼저 말하고 우물 이야기로 돌아가는 순서로 보인다. 히브리어는 관사가 있는 \"그 우물\"이나 앞에 나온 적이 없어, 영어는 a well로 옮겼다.",
+      "current_opinion_ko": "동사의 차례를 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.16",
+      "hebrew_sha256": "d561f5b46a25e43d719ab77caae591cc0fbdddc47af44bd588d8ee539ab791e1",
+      "translations": {
+        "ko": "미디안의 제사장에게 딸이 일곱 있었다. 그들이 와서 물을 길어 물통들을 채우고 아버지의 양 떼에게 물을 먹이려 하였다.",
+        "en": "The priest of Midian had seven daughters. They came, drew water, and filled the troughs so that their father's flock could drink."
+      },
+      "reason_ko": "제사장의 이름은 18절에 나온다.",
+      "strongest_objection_ko": "רְהָטִים은 가축에게 물을 먹이는 구유이다. 한국어 \"물통\"은 그 모양까지 드러내지 않는다.",
+      "current_opinion_ko": "물을 먹이는 일이 분명하도록 \"물통\"으로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 이 제사장의 이름을 \"이드로\"로 밝힌다.",
+          "en": "The Septuagint text consulted names the priest here as Jethro."
+        }
+      ]
+    },
+    {
+      "id": "Exod.2.17",
+      "hebrew_sha256": "93c2845f5c98ffa1b43201c83861aabecb40bfbd30ff72fa208fc2ca43285685",
+      "translations": {
+        "ko": "그런데 목자들이 와서 그들을 쫓아냈다. 그러자 모세가 일어나 그들을 구하고 그들의 양 떼에게 물을 먹였다.",
+        "en": "But the shepherds came and drove them away. Moses rose, came to their rescue, and watered their flock."
+      },
+      "reason_ko": "הוֹשִׁיעַ \"구하다\"는 뒤에 하나님의 구원에도 쓰이는 동사이다.",
+      "strongest_objection_ko": "\"그들을 쫓아냈다\"와 \"그들의 양 떼\"의 대명사 꼴은 남성형이지만 문맥상 딸들이다.",
+      "current_opinion_ko": "딸들로 본다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.18",
+      "hebrew_sha256": "67d56497d28b6ce6fbc4f149d38a3a1fa8113b9b9dc75c209430f191e1a080a9",
+      "translations": {
+        "ko": "그들이 아버지 르우엘에게 돌아오니, 그가 말하였다. \"너희가 오늘은 어찌하여 이렇게 빨리 왔느냐?\"",
+        "en": "They came to Reuel their father, and he said, \"Why have you come so quickly today?\""
+      },
+      "reason_ko": "르우엘이라는 이름이 처음 나온다.",
+      "strongest_objection_ko": "3:1과 다른 곳에서는 모세의 장인을 다른 이름으로 부른다. 여기의 \"아버지\"가 할아버지를 뜻한다는 풀이도 있을 수 있다.",
+      "current_opinion_ko": "본문대로 두고 맞추지 않는다.",
+      "reconsider_if_ko": "이름 문제를 채택본 각주에서 다룰 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.19",
+      "hebrew_sha256": "6e9f8939c42286c134aa269991b486045fbefe33d0e789bbf72702368f879103",
+      "translations": {
+        "ko": "그들이 말하였다. \"한 이집트 사람이 우리를 목자들의 손에서 건져 주었습니다. 게다가 우리를 위하여 물까지 길어 양 떼에게 먹여 주었습니다.\"",
+        "en": "They said, \"An Egyptian man delivered us from the hand of the shepherds. He even went so far as to draw water for us, and he watered the flock.\""
+      },
+      "reason_ko": "딸들은 모세를 이집트 사람으로 본다. דָּלֹה דָלָה는 겹친 강조형이다.",
+      "strongest_objection_ko": "한국어는 강조를 \"물까지 길어\"로만 나타냈다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.20",
+      "hebrew_sha256": "02367d0b6775209e87541c89263cf68e3f2f19ce83d220c43ba5e202b22020a7",
+      "translations": {
+        "ko": "그가 딸들에게 말하였다. \"그러면 그 사람이 어디 있느냐? 어찌하여 그 사람을 두고 왔느냐? 그를 불러 음식을 먹게 하여라.\"",
+        "en": "He said to his daughters, \"And where is he? Why is it that you left the man behind? Call him, and let him eat bread.\""
+      },
+      "reason_ko": "짧은 물음 둘과 부탁이 이어진다.",
+      "strongest_objection_ko": "לֶחֶם은 \"빵\"이며 음식 전체를 가리킬 수 있다. 두 언어가 다르게 옮겼다.",
+      "current_opinion_ko": "한국어는 뜻을, 영어는 낱말을 살린다.",
+      "reconsider_if_ko": "채택본이 \"빵\"으로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.21",
+      "hebrew_sha256": "20cf729ca2458793cb8226dc65eda8fbf6e87ff7b7de6861cd4001d4a2964e4e",
+      "translations": {
+        "ko": "모세는 그 사람과 함께 살기로 하였고, 그는 자기 딸 십보라를 모세에게 주었다.",
+        "en": "Moses agreed to stay with the man, and the man gave Zipporah his daughter to Moses."
+      },
+      "reason_ko": "הוֹאִיל은 기꺼이 받아들이는 것이다.",
+      "strongest_objection_ko": "히브리어에는 \"아내로\"가 없다.",
+      "current_opinion_ko": "\"주었다\"로 충분히 통한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.22",
+      "hebrew_sha256": "34b1a01d73153483fa7bd5cc0f0494bce0241213bbbaed743b042ddfba6e1b9f",
+      "translations": {
+        "ko": "십보라가 아들을 낳으니, 모세가 그의 이름을 게르솜이라 하였다. \"내가 낯선 땅에서 나그네가 되었다\" 하고 말하였기 때문이다.",
+        "en": "She bore a son, and he named him Gershom, for he said, \"I have become a sojourner in a land not my own.\""
+      },
+      "reason_ko": "גֵּרְשֹׁם과 גֵּר \"나그네\"의 소리가 통한다. \"나그네\"는 창세기 15:13의 말과 같다.",
+      "strongest_objection_ko": "הָיִיתִי는 \"였다\"로도 읽을 수 있어, 낯선 땅이 미디안인지 이집트인지 갈릴 수 있다. 히브리어에는 \"십보라\"와 \"모세\"라는 이름이 없다.",
+      "current_opinion_ko": "지금의 처지, 곧 미디안 쪽에 가깝게 \"되었다/have become\"으로 두고 다른 읽기는 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"나그네였다\".",
+          "en": "Or \"I was a sojourner.\""
+        },
+        {
+          "ko": "\"게르솜\"은 히브리어 \"나그네\"(게르)와 소리가 비슷하다.",
+          "en": "\"Gershom\" sounds like the Hebrew \"ger,\" sojourner."
+        }
+      ]
+    },
+    {
+      "id": "Exod.2.23",
+      "hebrew_sha256": "7991d469b6d55e972bbbdd21929fa0705e2300b4326ce9e435c7d0756057a0e9",
+      "translations": {
+        "ko": "그 오랜 세월이 지나는 동안 이집트 왕이 죽었다. 이스라엘 자손은 고된 일 때문에 신음하며 부르짖었고, 그 일 때문에 도와 달라고 외치는 소리가 하나님께 올라갔다.",
+        "en": "In the course of those many days the king of Egypt died. The children of Israel groaned because of their labor and cried out, and their cry for help rose up to God because of the labor."
+      },
+      "reason_ko": "עֲבֹדָה \"일\"이 두 번 나온다. 신음, 부르짖음, 도움을 구하는 소리가 서로 다른 낱말이다.",
+      "strongest_objection_ko": "\"고된\"은 보충한 말이다.",
+      "current_opinion_ko": "두 번의 \"일 때문에\"를 모두 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.24",
+      "hebrew_sha256": "b6ec5ee21819cad321fda365db92f41e9e642862bd9ef50563c67985ecd3670e",
+      "translations": {
+        "ko": "하나님께서 그들의 탄식을 들으시고, 아브라함과 이삭과 야곱과 맺으신 자기 언약을 기억하셨다.",
+        "en": "God heard their moaning, and God remembered his covenant with Abraham, with Isaac, and with Jacob."
+      },
+      "reason_ko": "24-25절에서 \"하나님\"이 네 번 주어로 나온다.",
+      "strongest_objection_ko": "한국어는 두 번째 \"하나님\"을 되풀이하지 않았다.",
+      "current_opinion_ko": "한국어 문장에 맞게 줄였다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.2.25",
+      "hebrew_sha256": "ff2f04eda58baef0d0490bfcec73baedf2158146824dc4051326633d680665a8",
+      "translations": {
+        "ko": "하나님께서 이스라엘 자손을 보셨고, 하나님께서 아셨다.",
+        "en": "God saw the children of Israel, and God knew."
+      },
+      "reason_ko": "듣고, 기억하고, 보고, 아는 네 동사로 끝난다.",
+      "strongest_objection_ko": "\"아셨다\"에 목적어가 없어 무엇을 아셨는지 말하지 않는다.",
+      "current_opinion_ko": "비어 있는 대로 둔다.",
+      "reconsider_if_ko": "목적어를 가진 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그들에게 알려지셨다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"and he was made known to them.\""
+        }
+      ]
+    }
+  ]
+}
