@@ -1,0 +1,326 @@
+{
+  "unit_id": "gen.50.1-13",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:16:35Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.50.1-13.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.50.4",
+        "question_ko": "MT \"바로의 집에\"(אֶל־בֵּית פַּרְעֹה) 대 열어 본 칠십인역 \"바로의 유력자들에게\"(πρὸς τοὺς δυνάστας Φαραώ). 칠십인역에는 \"나에 관하여\"(περὶ ἐμοῦ)도 더 있다. 뜻풀이일 수 있다."
+      },
+      {
+        "verses": "Gen.50.5",
+        "question_ko": "MT에 있는 \"보라, 나는 죽는다\"(הִנֵּה אָנֹכִי מֵת)가 열어 본 칠십인역에는 없다. 각주 후보."
+      },
+      {
+        "verses": "Gen.50.8",
+        "question_ko": "MT \"그들의 어린것들\"(טַפָּם) 대 열어 본 칠십인역 \"그의 친족\"(ἡ συγγένεια αὐτοῦ). 칠십인역에서는 이 말이 함께 올라간 쪽에 이어지고, 남겨 둔 것은 양과 소뿐이다. 각주 후보."
+      },
+      {
+        "verses": "Gen.50.11",
+        "question_ko": "땅 이름 אָבֵל מִצְרַיִם을 열어 본 칠십인역은 \"이집트의 애곡\"(Πένθος Αἰγύπτου)으로 옮겼다. 자음은 같고 모음에 따라 뜻이 갈린다. 각주 후보."
+      },
+      {
+        "verses": "Gen.50.12",
+        "question_ko": "MT 끝의 \"그가 그들에게 명령한 대로\"가 열어 본 칠십인역에는 없다."
+      },
+      {
+        "verses": "Gen.50.13",
+        "question_ko": "MT \"막벨라 밭의 굴 … 아브라함이 그 밭을 샀다\" 대 열어 본 칠십인역 \"겹굴 … 아브라함이 그 굴을 샀다\"."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-23T10:14:18.854045+00:00",
+        "excerpt": "Gen.50.5 הִנֵּה אָנֹכִי מֵת ; Gen.50.8 רַק טַפָּם וְצֹאנָם וּבְקָרָם ; Gen.50.11 אָבֵל מִצְרַיִם (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 50 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN50.htm",
+        "accessed_utc": "2026-12-23T10:14:30Z",
+        "excerpt": "4 πρὸς τοὺς δυνάστας Φαραὼ … λαλήσατε περὶ ἐμοῦ εἰς τὰ ὦτα Φαραὼ ; 5 ὁ πατήρ μου ὥρκισέ με, λέγων, ἐν τῷ μνημείῳ, ᾧ ὤρυξα ἐμαυτῷ ; 8 καὶ πᾶσα ἡ πανοικία Ἰωσὴφ, καὶ οἱ ἀδελφοὶ αὐτοῦ, καὶ πᾶσα ἡ οἰκία ἡ πατρικὴ αὐτοῦ, καὶ ἡ συγγένεια αὐτοῦ· καὶ τὰ πρόβατα, καὶ τοὺς βόας ὑπελίποντο ; 11 Πένθος Αἰγύπτου ; 12 Καὶ ἐποίησαν αὐτῷ οὕτως οἱ υἱοὶ αὐτοῦ ; 13 εἰς τὸ σπήλαιον τὸ διπλοῦν, ὃ ἐκτήσατο Ἁβραὰμ τὸ σπήλαιον",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 본문은 모두 MT를 따르고, 뜻이 달라지는 5·8·11절의 다른 읽기는 각주 후보로 둔다. 칠십인역의 차이가 다른 히브리어 본문에서 왔는지 번역 과정에서 생겼는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "50:7 ko/en 동격 처리 불일치",
+        "50:12 en 주어 모호",
+        "50:13 en 수식 위치",
+        "50:5 \"돌아오다\"의 ko/en 차이",
+        "50:5·8 en 각주가 칠십인역 전체로 단정",
+        "50:8 en 각주 불완전, 어순 어색",
+        "50:3 ko 부자연",
+        "50:4 ko 모호",
+        "50:10 en 기존 번역과 비슷(기억에 따른 지적)",
+        "50:6 설명 과함",
+        "50:11 칠십인역 각주 누락"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "ko 고침",
+        "\"consulted\"로 한정",
+        "고침",
+        "고침",
+        "고침",
+        "새로 씀",
+        "고침",
+        "추가"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "50:4 \"나에 관하여\" 발췌 없음",
+        "50:8 발췌 짧음, en 각주 불완전",
+        "50:5·8 en 각주 단정",
+        "50:11 각주 누락",
+        "50:10 en 주어 모호",
+        "50:12 en 주어, כֵּן 누락",
+        "50:13 en 수식 위치",
+        "50:1 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "발췌 추가",
+        "고침",
+        "A와 같이",
+        "A와 같이",
+        "\"Joseph\"로 밝힘",
+        "고침",
+        "A와 같이",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.50.1",
+      "hebrew_sha256": "cb86489ce168ab5d7af7423f06b02cad71483e10d8e449603060b00310fb037f",
+      "translations": {
+        "ko": "요셉이 아버지의 얼굴 위로 엎드려, 그의 위에서 울고 그에게 입 맞추었다.",
+        "en": "Joseph threw himself down on his father's face, weeping over him and kissing him."
+      },
+      "reason_ko": "동사 셋(엎드리다, 울다, 입 맞추다)이 이어진다.",
+      "strongest_objection_ko": "עָלָיו는 \"그 때문에\"로도 읽을 수 있다.",
+      "current_opinion_ko": "엎드린 몸짓에 이어지므로 \"그의 위에서\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.2",
+      "hebrew_sha256": "bb623b393ce6074ffd751110899caa0f3d5025e1fc9b6f2e1545710cb71b23d3",
+      "translations": {
+        "ko": "요셉은 자기 종들인 의사들에게 명령하여 아버지를 방부 처리하게 하였다. 그래서 의사들이 이스라엘을 방부 처리하였다.",
+        "en": "Joseph ordered his servants the physicians to embalm his father, and the physicians embalmed Israel."
+      },
+      "reason_ko": "חָנַט는 시신이 썩지 않게 처리하는 일이다. 화자는 아버지를 \"이스라엘\"로 부른다.",
+      "strongest_objection_ko": "\"방부 처리\"는 현대어 느낌이 있다. \"향 재료를 넣다\"는 히브리어가 밝히지 않은 방법을 더한다.",
+      "current_opinion_ko": "뜻이 분명한 \"방부 처리\"로 둔다.",
+      "reconsider_if_ko": "채택본에서 다른 용어를 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.3",
+      "hebrew_sha256": "f4f714dc929f402500412604003fcf9524472035144e5df1392c64753ac31b17",
+      "translations": {
+        "ko": "그를 위하여 사십 일이 꼬박 걸렸다. 방부 처리에는 그만한 날수가 걸리기 때문이다. 이집트 사람들은 그를 위하여 칠십 일 동안 울었다.",
+        "en": "Forty days were completed for him, since that is how long the days of embalming run; and Egypt wept for him seventy days."
+      },
+      "reason_ko": "מָלֵא \"차다\"가 두 번 나온다. 한국어는 \"걸리다\"로 풀었다.",
+      "strongest_objection_ko": "칠십 일이 사십 일을 포함하는지는 본문이 말하지 않는다. \"이집트 사람들\"은 히브리어로 \"이집트\"이다.",
+      "current_opinion_ko": "포함 여부를 본문에 넣지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.4",
+      "hebrew_sha256": "fc1b6236be4c401f2bfc70946c91f5b58213696524b2fa6aa85a5f314589ba1e",
+      "translations": {
+        "ko": "그를 위하여 우는 날들이 지나자, 요셉이 바로의 집안 사람들에게 말하였다. \"내가 여러분의 눈에 들었다면, 부디 바로의 귀에 이렇게 말해 주십시오.",
+        "en": "When the days of weeping for him had passed, Joseph spoke to Pharaoh's household: \"If I have found favor in your eyes, please speak in Pharaoh's hearing and say,"
+      },
+      "reason_ko": "요셉은 바로에게 직접 말하지 않고 그 집안을 거친다. 까닭은 본문에 없다.",
+      "strongest_objection_ko": "בֵּית פַּרְעֹה는 가족보다 궁정 사람들일 수 있다. 열어 본 칠십인역은 \"유력자들\"이다.",
+      "current_opinion_ko": "\"집안/household\"은 두 쪽을 다 담는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.5",
+      "hebrew_sha256": "820ac4a9d3802cf7e312cb16e5722a3b65eb5d25a26874a05526533d2ab79abe",
+      "translations": {
+        "ko": "'내 아버지가 나에게 맹세하게 하며 말하기를, \"보아라, 나는 죽는다. 내가 가나안 땅에 나를 위하여 파 둔 내 무덤, 거기에 나를 묻어라\" 하였습니다. 그러니 이제 내가 올라가 아버지를 묻게 해 주십시오. 그리고 돌아오겠습니다.'\"",
+        "en": "'My father made me swear, saying, \"Look, I am dying. In my grave, which I dug for myself in the land of Canaan, there you are to bury me.\" So now, please let me go up and bury my father, and I will come back.'\""
+      },
+      "reason_ko": "כָּרָה는 보통 \"파다\"이다. 청유형 동사들이 허락을 구한다.",
+      "strongest_objection_ko": "같은 꼴의 동사 כָּרָה에는 \"사다\"라는 뜻도 있어 \"사 둔 무덤\"으로 볼 수도 있다. 13절은 아브라함이 샀다고 한다.",
+      "current_opinion_ko": "흔한 뜻 \"파다\"를 본문에 두고 \"사다\"는 각주에 둔다. 열어 본 칠십인역도 \"팠다\"(ὤρυξα)이다.",
+      "reconsider_if_ko": "\"사다\"를 뒷받침하는 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"사 둔\".",
+          "en": "Or \"bought.\""
+        },
+        {
+          "ko": "열어 본 칠십인역에는 \"보아라, 나는 죽는다\"가 없다.",
+          "en": "The Septuagint text consulted lacks \"Look, I am dying.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.50.6",
+      "hebrew_sha256": "ddb21f8035a6b45793f3e5c5ecaa4592b8f8f8fb3f2ac03dcf56ff518328c766",
+      "translations": {
+        "ko": "바로가 말하였다. \"올라가서, 그대의 아버지가 그대에게 맹세하게 한 대로 그를 묻으시오.\"",
+        "en": "Pharaoh said, \"Go up and bury your father, just as he made you swear.\""
+      },
+      "reason_ko": "바로는 맹세를 언급하며 허락한다.",
+      "strongest_objection_ko": "한국어의 \"그대\"와 하오체는 히브리어에 없는 높임이다.",
+      "current_opinion_ko": "왕이 고관에게 하는 말투로 둔다.",
+      "reconsider_if_ko": "채택본의 바로 말투가 다를 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.7",
+      "hebrew_sha256": "f62d14c05f12bef8946cf6ceea2959fb18920e70638e5556d389ba0bdc36a4f3",
+      "translations": {
+        "ko": "그리하여 요셉이 아버지를 묻으러 올라갔다. 바로의 모든 신하 곧 그의 집안 장로들, 그리고 이집트 땅의 모든 장로가 그와 함께 올라갔고,",
+        "en": "So Joseph went up to bury his father, and with him went up all Pharaoh's servants—the elders of his household—and all the elders of the land of Egypt,"
+      },
+      "reason_ko": "זִקְנֵי בֵיתוֹ \"그의 집 장로들\"은 \"바로의 모든 신하\" 뒤에 접속사 없이 놓인다.",
+      "strongest_objection_ko": "\"곧\"은 동격으로 푼 것이며, 나란한 목록으로 볼 수도 있다. \"모든\"은 문자 그대로보다 큰 규모를 말할 수 있다.",
+      "current_opinion_ko": "접속사가 없으므로 동격으로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.8",
+      "hebrew_sha256": "bee10f8c122850479516c021bc89faa87e32613737e78cedbb61e905a49c82fb",
+      "translations": {
+        "ko": "요셉의 온 집안과 그의 형제들과 그의 아버지 집안도 함께 올라갔다. 다만 그들의 어린것들과 양 떼와 소 떼는 고센 땅에 남겨 두었다.",
+        "en": "along with all Joseph's household, his brothers, and his father's household. They left only their little ones, their flocks, and their herds in the land of Goshen."
+      },
+      "reason_ko": "동사 \"올라가다\"는 7절에서 이어진다.",
+      "strongest_objection_ko": "אֶחָיו는 형들과 베냐민을 모두 가리킨다. 열어 본 칠십인역은 \"어린것들\" 대신 \"그의 친족\"이 함께 올라갔다고 한다.",
+      "current_opinion_ko": "MT를 따른다.",
+      "reconsider_if_ko": "다른 히브리어 증거가 칠십인역을 뒷받침할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그의 친족도 올라갔고, 양 떼와 소 떼는 남겨 두었다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"his kindred\" among those who went up, in place of \"their little ones\"; only the sheep and cattle were left behind."
+        }
+      ]
+    },
+    {
+      "id": "Gen.50.9",
+      "hebrew_sha256": "2030df85a9e648b30144f2eb3657b3887f384b7d96c1d09da0848046efc35c1b",
+      "translations": {
+        "ko": "병거와 기병도 그와 함께 올라가니, 그 행렬이 매우 컸다.",
+        "en": "Chariots too went up with him, and horsemen as well, and the company was very great."
+      },
+      "reason_ko": "גַּם … גַּם이 병거와 기병을 함께 묶는다.",
+      "strongest_objection_ko": "מַחֲנֶה는 \"진영\"이며, כָּבֵד는 \"무겁다\"이다. 10·11절의 כָּבֵד와 같은 낱말임이 번역에서 드러나지 않는다.",
+      "current_opinion_ko": "움직이는 무리이므로 \"행렬/company\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.10",
+      "hebrew_sha256": "ccbe55abde78a6e5ffa70156b50be743cfbeeb8dcc25ee49e84d1f910184713f",
+      "translations": {
+        "ko": "그들이 요단강 건너편에 있는 고렌하아닷에 이르러, 거기서 매우 크고 무겁게 통곡하였다. 요셉은 아버지를 위하여 이레 동안 애곡하였다.",
+        "en": "They came to Goren ha-Atad, which is across the Jordan, and there they raised a very great and heavy lament; and Joseph observed seven days of mourning for his father."
+      },
+      "reason_ko": "מִסְפֵּד \"통곡\"과 אֵבֶל \"애곡\"을 가려 옮긴다. 뒤 동사는 단수로, \"아버지를 위하여\"에 비추어 주어가 요셉이다.",
+      "strongest_objection_ko": "גֹּרֶן הָאָטָד은 이름이 아니라 \"가시나무 타작마당\"일 수 있다. \"요단강 건너편\"이 동쪽인지 서쪽인지는 말하는 이의 자리에 달려 있다.",
+      "current_opinion_ko": "이름으로 옮기고 뜻은 각주에 둔다. 동·서는 정하지 않는다. 한국어와 영어 모두 주어 \"요셉\"을 밝혔다.",
+      "reconsider_if_ko": "장소에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"아닷의 타작마당\" 또는 \"가시나무 타작마당\"이라는 뜻이다.",
+          "en": "That is, \"the threshing floor of Atad\" or \"the threshing floor of the thornbush.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.50.11",
+      "hebrew_sha256": "0702b25661df961e2f572bdd5285179f49becb1d30780adc7d243a965b6557a9",
+      "translations": {
+        "ko": "그 땅에 사는 가나안 사람들이 고렌하아닷의 애곡을 보고 말하였다. \"이것은 이집트 사람들의 무거운 애곡이다.\" 그래서 그곳 이름을 아벨미스라임이라 하였다. 그곳은 요단강 건너편에 있다.",
+        "en": "The Canaanites living in the land saw the mourning at Goren ha-Atad and said, \"This is a heavy mourning on Egypt's part.\" That is why it was named Abel-mizraim; it is across the Jordan."
+      },
+      "reason_ko": "אֵבֶל \"애곡\"과 이름 속의 אָבֵל이 소리로 이어진다.",
+      "strongest_objection_ko": "אָבֵל은 땅 이름에서 흔히 \"풀밭, 시내\"로 풀이된다. לְמִצְרַיִם은 \"이집트에게\"로, 이집트가 애곡한다는 뜻이다.",
+      "current_opinion_ko": "이름은 소리대로 적고 말놀이는 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "아벨미스라임은 \"이집트의 애곡\"처럼 들린다. 적힌 모음대로는 \"이집트의 풀밭\"으로 풀 수 있다.",
+          "en": "Abel-mizraim sounds like \"mourning of Egypt\"; as vocalized it may mean \"meadow of Egypt.\""
+        },
+        {
+          "ko": "열어 본 칠십인역은 이름을 \"이집트의 애곡\"으로 옮겼다.",
+          "en": "The Septuagint text consulted translates the name as \"Mourning of Egypt.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.50.12",
+      "hebrew_sha256": "b8b6546f9bbc52b5f38b32ab40687ace4ac357d183bcea4e979738c0cbbd9a77",
+      "translations": {
+        "ko": "야곱의 아들들은 그가 명령한 그대로 그에게 하였다.",
+        "en": "Jacob's sons did for him exactly as he had charged them."
+      },
+      "reason_ko": "צִוָּה는 49:29·33의 명령을 받는다.",
+      "strongest_objection_ko": "히브리어는 \"그의 아들들\"이며 \"야곱\"을 말하지 않는다.",
+      "current_opinion_ko": "앞 절의 요셉과 헷갈리지 않게 한국어와 영어 모두 이름을 밝힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.13",
+      "hebrew_sha256": "0be4c14f7075527a6653be04f069670085c17bc7e117870879b433fb57d0fe94",
+      "translations": {
+        "ko": "그의 아들들이 그를 가나안 땅으로 메어다가 막벨라 밭의 굴에 묻었다. 그 밭은 마므레 앞에 있으며, 아브라함이 묘지로 소유하려고 헷 사람 에브론에게서 산 것이다.",
+        "en": "His sons carried him to the land of Canaan and buried him in the cave of the field of Machpelah, the field facing Mamre that Abraham had acquired from Ephron the Hittite as a burial holding."
+      },
+      "reason_ko": "49:30과 거의 같은 말로, 명령이 그대로 이루어졌음을 보인다. \"묘지로 소유하려고\"와 \"메어다가\"는 49:30과 47:30의 말에 맞추었다.",
+      "strongest_objection_ko": "עַל־פְּנֵי מַמְרֵא는 \"동쪽\"을 뜻할 수도 있다. 10-11절의 요단 건너편 길과 이 매장지가 어떻게 이어지는지는 본문이 풀어 주지 않는다.",
+      "current_opinion_ko": "앞 단락과 같은 말로 둔다.",
+      "reconsider_if_ko": "49:30의 번역이 바뀔 때.",
+      "footnote_candidates": []
+    }
+  ]
+}
