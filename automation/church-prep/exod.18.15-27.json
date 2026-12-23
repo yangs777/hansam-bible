@@ -1,0 +1,283 @@
+{
+  "unit_id": "exod.18.15-27",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:29:04Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.18.15-27.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.18.15",
+        "question_ko": "MT \"하나님께 물으려고\"(לִדְרֹשׁ אֱלֹהִים) 대 열어 본 칠십인역 \"하나님에게서 판결을 구하려고\"(ἐκζητῆσαι κρίσιν παρὰ τοῦ Θεοῦ)."
+      },
+      {
+        "verses": "Exod.18.21",
+        "question_ko": "MT \"부당한 이익을 미워하는\"(שֹׂנְאֵי בָצַע) 대 열어 본 칠십인역 \"교만을 미워하는\"(μισοῦντας ὑπερηφανίαν). 또 MT \"진실한 사람들\"(אַנְשֵׁי אֱמֶת) 대 \"의로운 사람들\"(ἄνδρας δικαίους). 지도자를 고르는 조건이 달라진다. 각주 후보."
+      },
+      {
+        "verses": "Exod.18.23",
+        "question_ko": "MT \"하나님께서 자네에게 명령하시면\"(וְצִוְּךָ) 대 열어 본 칠십인역 \"하나님께서 너를 힘 있게 하실 것이다\"(κατισχύσει σε ὁ Θεὸς). 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:27:42.897217+00:00",
+        "excerpt": "Exod.18.18 כִּי־כָבֵד מִמְּךָ הַדָּבָר ; Exod.18.21 אַנְשֵׁי אֱמֶת שֹׂנְאֵי בָצַע ; Exod.18.23 וְצִוְּךָ אֱלֹהִים וְיָכָלְתָּ עֲמֹד (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 18 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO18.htm",
+        "accessed_utc": "2026-12-23T12:26:07Z",
+        "excerpt": "15 ἐκζητῆσαι κρίσιν παρὰ τοῦ Θεοῦ ; 21 ἄνδρας δικαίους, μισοῦντας ὑπερηφανίαν ; 23 Ἐὰν τὸ ῥῆμα τοῦτο ποιήσῃς, κατισχύσει σε ὁ Θεὸς, καὶ δυνήσῃ παραστῆναι",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 21절과 23절은 뜻이 달라지므로 칠십인역을 각주 후보로 둔다. 15절의 차이는 풀이로 볼 수 있어 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "18:26 ko 방향, 노트가 모호함",
+        "18:21 en 어색함",
+        "18:22 ko/en 어색함",
+        "18:21·25 ko 네 등급이 한 사람에게 묶여 읽힘"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "18:21 칠십인역 차이 하나가 빠짐",
+        "18:27 ko \"돌아갔다\"",
+        "18:23·24·25 en 기존 번역과 비슷(기억에 따른 지적)",
+        "18:20 ko/en 말의 힘이 다름",
+        "18:16 ko/en 주어가 다름, \"사람과 이웃\"이 흐려짐",
+        "18:17 en 따옴표가 일찍 닫힘"
+      ],
+      "fixed": [
+        "더함",
+        "고침",
+        "새로 씀",
+        "고침",
+        "고침",
+        "확인해 보니 닫혀 있지 않음(지적이 틀림)"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.18.15",
+      "hebrew_sha256": "0ffca60f82e013a227fcc38e93b089a89ad3015fcc06e752ac2163b0cc0fe3e4",
+      "translations": {
+        "ko": "모세가 장인에게 말하였다. \"백성이 하나님께 물으려고 저에게 오기 때문입니다.",
+        "en": "Moses said to his father-in-law, \"It is because the people come to me to inquire of God."
+      },
+      "reason_ko": "14절의 \"어찌하여\"에 대한 대답이다.",
+      "strongest_objection_ko": "דָּרַשׁ는 \"찾다\"로도 옮긴다.",
+      "current_opinion_ko": "뜻을 물으러 온다는 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.16",
+      "hebrew_sha256": "044f9f38d2fdb9e01a18349b0ebabf4879fe58fa51baadeae19b92b0666285a0",
+      "translations": {
+        "ko": "그들에게 일이 생기면 그 일이 저에게 옵니다. 그러면 제가 사람과 그 이웃 사이를 재판하고, 하나님의 규례와 그분의 가르침을 알려 줍니다.\"",
+        "en": "Whenever they have a matter, it comes to me, and I judge between a man and his neighbor, and I make known the statutes of God and his instructions.\""
+      },
+      "reason_ko": "시내 산 앞에서 이미 \"규례\"와 \"가르침\"을 말한다.",
+      "strongest_objection_ko": "בָּא의 주어가 \"일\"인지 \"사람\"인지 갈린다. 두 언어 모두 단수 동사에 맞추어 일이 오는 것으로 옮겼다.",
+      "current_opinion_ko": "תּוֹרָה는 16:4, 16:28과 같이 \"가르침/instruction\"이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.17",
+      "hebrew_sha256": "f50bae06daa3966b82c2db40aec88e92d82e4b63cbd325aac4919d769e0416ce",
+      "translations": {
+        "ko": "모세의 장인이 그에게 말하였다. \"자네가 하는 이 일은 좋지 않네.",
+        "en": "Moses' father-in-law said to him, \"This thing that you are doing is not good."
+      },
+      "reason_ko": "\"좋지 않다\"는 창세기 2:18의 \"혼자 있는 것이 좋지 않다\"와 울림이 있다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "짧게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.18",
+      "hebrew_sha256": "f976a31011f21880d0fc405c96142ce9a5a2abb0a64fa04d538b137c173cab1e",
+      "translations": {
+        "ko": "자네도, 자네와 함께 있는 이 백성도 틀림없이 지쳐 버릴 것이네. 이 일이 자네에게 너무 무겁기 때문이네. 자네 혼자서는 할 수 없네.",
+        "en": "You will surely wear yourselves out, both you and this people who are with you, for the matter is too heavy for you; you cannot do it alone."
+      },
+      "reason_ko": "\"무겁다\"(כָּבֵד)는 17:12의 모세의 손에 쓴 말이다.",
+      "strongest_objection_ko": "נָבֵל은 \"시들다\"이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.19",
+      "hebrew_sha256": "cfc418e491eea3b72caffe98bd6509345ff01af023f3491d38106d9c0c2e2f76",
+      "translations": {
+        "ko": "이제 내 말을 듣게. 내가 자네에게 조언하겠네. 하나님께서 자네와 함께 계시기를 비네. 자네는 백성을 위하여 하나님 앞에 서서, 그 일들을 하나님께 가져가게.",
+        "en": "Now listen to my voice; I will give you counsel, and may God be with you! You are to stand for the people before God, and you are to bring the matters to God."
+      },
+      "reason_ko": "모세만이 할 일을 먼저 말한다.",
+      "strongest_objection_ko": "וִיהִי는 \"함께 계실 것이다\"로도 읽힌다. מוּל은 \"맞은편, 앞\"이다.",
+      "current_opinion_ko": "바람으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그러면 하나님께서 자네와 함께 계실 것이네\".",
+          "en": "Or \"and God will be with you.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.18.20",
+      "hebrew_sha256": "be45e26bbc83cac6beb5072a5962e3b7c3fa8665c763daf2da22cd58e5a8b4c3",
+      "translations": {
+        "ko": "그들에게 규례와 가르침을 깨우쳐 주고, 그들이 걸어야 할 길과 해야 할 일을 알려 주게.",
+        "en": "Warn them about the statutes and the instructions, and make known to them the way they are to walk and the work they are to do."
+      },
+      "reason_ko": "16절의 \"알려 주다\"가 다시 나온다.",
+      "strongest_objection_ko": "הִזְהִיר는 \"경고하다, 깨우치다\"이다.",
+      "current_opinion_ko": "한국어는 \"깨우치다\", 영어는 \"warn\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.21",
+      "hebrew_sha256": "d17b558ff5d48d3a339b7e55005b4c4f0ad64eae2ec2ab1689214176cd315e1d",
+      "translations": {
+        "ko": "또 자네는 온 백성 가운데서 유능한 사람들, 곧 하나님을 두려워하고 진실하며 부당한 이익을 미워하는 사람들을 살펴 뽑아, 그들을 천 명, 백 명, 쉰 명, 열 명을 각각 거느리는 지도자로 백성 위에 세우게.",
+        "en": "And you, look for capable men from among all the people, men who fear God, men of truth, who hate unjust gain; and set them over the people as chiefs of thousands, chiefs of hundreds, chiefs of fifties, and chiefs of tens."
+      },
+      "reason_ko": "사람됨의 조건이 먼저, 자리가 나중이다.",
+      "strongest_objection_ko": "חַיִל은 \"힘, 재력, 유능함\"이다. שָׂרֵי는 네 번 되풀이되는데 한국어는 한 번으로 묶었다. \"백성 위에\"는 히브리어로 \"그들 위에\"이다.",
+      "current_opinion_ko": "\"유능한/capable\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"부당한 이익\" 대신 \"교만\"으로 읽는다.",
+          "en": "The Septuagint text consulted has \"arrogance\" instead of \"unjust gain.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.18.22",
+      "hebrew_sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+      "translations": {
+        "ko": "그들이 늘 백성을 재판하도록 하게. 큰일은 모두 자네에게 가져오고, 작은 일은 모두 그들이 스스로 재판하도록 하게. 그렇게 하여 자네의 짐을 덜게. 그들이 자네와 함께 짐을 질 것이네.",
+        "en": "Let them judge the people at all times. Every great matter they will bring to you, and every small matter they will judge themselves. So lighten your load, and they will bear it with you."
+      },
+      "reason_ko": "\"무겁다\"에 \"가볍게 하다\"(הָקֵל)가 답한다.",
+      "strongest_objection_ko": "\"짐\"은 히브리어에 없는 말이다. \"가볍게 하다, 함께 지다\"에서 나온 풀이이다.",
+      "current_opinion_ko": "두 언어 모두 \"짐/load\"를 넣어 뜻이 통하게 한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.23",
+      "hebrew_sha256": "f57196dd372f606fa393a25f374b24c1f2a683d5d0f32cb2dffa6543d3a309c5",
+      "translations": {
+        "ko": "자네가 이 일을 하고 하나님께서 자네에게 명령하시면, 자네는 견뎌 낼 수 있을 것이고, 이 온 백성도 평안히 자기 자리로 갈 것이네.\"",
+        "en": "If you do this, and God commands you, you will be able to stand, and this whole people, too, will reach their place in peace.\""
+      },
+      "reason_ko": "이드로는 자기 조언을 하나님의 명령 아래에 둔다.",
+      "strongest_objection_ko": "\"하나님께서 명령하시면\"이 조건인지, \"하나님께서 명령하실 것이다\"라는 결과인지 갈린다. \"자기 자리\"는 집일 수도, 약속의 땅일 수도 있다.",
+      "current_opinion_ko": "조건으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"하나님께서 너를 힘 있게 하실 것이다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"God will strengthen you.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.18.24",
+      "hebrew_sha256": "e61bd4e8ce6ec3e2c8e240abf81d4d99840a1ede8cb768fdf2ace61daf714c97",
+      "translations": {
+        "ko": "모세는 장인의 말을 듣고 그가 말한 대로 모두 하였다.",
+        "en": "Moses heeded the voice of his father-in-law and did everything he had said."
+      },
+      "reason_ko": "19절의 \"내 말을 듣게\"가 이루어진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.25",
+      "hebrew_sha256": "776f03e13805a33f979705ff3366adb1ef3d73f0d1153e0e2846e2a5bf766ec3",
+      "translations": {
+        "ko": "모세는 온 이스라엘 가운데서 유능한 사람들을 뽑아, 그들을 백성 위에 우두머리로, 곧 천 명, 백 명, 쉰 명, 열 명을 각각 거느리는 지도자로 세웠다.",
+        "en": "From all Israel Moses chose capable men and set them as heads over the people: chiefs of thousands, chiefs of hundreds, chiefs of fifties, and chiefs of tens."
+      },
+      "reason_ko": "21절의 말이 되풀이된다.",
+      "strongest_objection_ko": "21절의 다른 조건들은 여기에 되풀이되지 않는다.",
+      "current_opinion_ko": "21절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.26",
+      "hebrew_sha256": "0a218b000e573b9c2ca391d35a74bd8818df3aadd9a9b5b7a3caa4f038bdc5a8",
+      "translations": {
+        "ko": "그들은 늘 백성을 재판하였다. 어려운 일은 모세에게 가져가고, 작은 일은 모두 그들이 스스로 재판하였다.",
+        "en": "And they judged the people at all times: the hard matters they would bring to Moses, and every small matter they would judge themselves."
+      },
+      "reason_ko": "22절의 \"큰일\"이 여기서는 \"어려운 일\"(קָשֶׁה)이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "두 낱말을 구별하여 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.18.27",
+      "hebrew_sha256": "81c4013461ceebc09b7b85ff91c05c3084ae85c9cd60a49a89bc3d640f2c092d",
+      "translations": {
+        "ko": "모세가 장인을 떠나보내니, 그는 자기 땅으로 갔다.",
+        "en": "Then Moses sent his father-in-law on his way, and he went off to his own land."
+      },
+      "reason_ko": "\"떠나보내다\"(שׁלח)는 2절의 \"돌려보내다\"와 같은 어근이다.",
+      "strongest_objection_ko": "이드로가 언제 떠났는지는 밝히지 않는다.",
+      "current_opinion_ko": "자연스럽게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
