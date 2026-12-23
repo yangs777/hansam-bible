@@ -1,0 +1,334 @@
+{
+  "unit_id": "exod.14.1-16",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:15:17Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.14.1-16.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.14.2, 9",
+        "question_ko": "MT의 땅 이름 \"비하히롯\"(פִּי הַחִירֹת) 대 열어 본 칠십인역 \"그 마을(또는 진영) 맞은편\"(ἀπέναντι τῆς ἐπαύλεως). 이름을 뜻으로 푼 것일 수 있다."
+      },
+      {
+        "verses": "Exod.14.3",
+        "question_ko": "MT \"바로가 이스라엘 자손을 두고 말할 것이다\" 대 열어 본 칠십인역 \"바로가 자기 백성에게 말할 것이다, 이스라엘 자손은 …\"(τῷ λαῷ αὐτοῦ). 말을 듣는 이가 달라진다."
+      },
+      {
+        "verses": "Exod.14.8",
+        "question_ko": "열어 본 칠십인역에는 \"바로\"에 이어 \"그의 신하들의\"(καὶ τῶν θεραπόντων αὐτοῦ) 마음도 굳게 하셨다는 말이 더 있다."
+      },
+      {
+        "verses": "Exod.14.10",
+        "question_ko": "MT \"이집트가 뒤따라 떠나오고 있었다\"(נֹסֵעַ) 대 열어 본 칠십인역 \"이집트 사람들이 그들 뒤에 진을 쳤다\"(ἐστρατοπέδευσαν)."
+      },
+      {
+        "verses": "Exod.14.13",
+        "question_ko": "MT \"너희를 위하여\"(לָכֶם) 대 열어 본 칠십인역 \"우리를 위하여\"(ἡμῖν). 그리스어 ὑμῖν(너희를 위하여)과 ἡμῖν은 소리와 글자가 가까워 필사 과정에서 바뀌었을 수 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:13:30.036142+00:00",
+        "excerpt": "Exod.14.3 וְאָמַר פַּרְעֹה לִבְנֵי יִשְׂרָאֵל נְבֻכִים הֵם בָּאָרֶץ ; Exod.14.8 יֹצְאִים בְּיָד רָמָה ; Exod.14.14 יְהוָה יִלָּחֵם לָכֶם וְאַתֶּם תַּחֲרִישׁוּן (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 14 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO14.htm",
+        "accessed_utc": "2026-12-23T12:13:34Z",
+        "excerpt": "2 ἀπέναντι τῆς ἐπαύλεως ; 3 Καὶ ἐρεῖ Φαραὼ τῷ λαῷ αὐτοῦ, οἱ υἱοὶ Ἰσραὴλ πλανῶνται οὗτοι ἐν τῇ γῇ ; 8 Καὶ ἐσκλήρυνε Κύριος τὴν καρδίαν Φαραὼ βασιλέως Αἰγύπτου, καὶ τῶν θεραπόντων αὐτοῦ ; 9 ἀπέναντι τῆς ἐπαύλεως, ἐξεναντίας Βεελσεπφῶν ; 10 καὶ οἱ Αἰγύπτιοι ἐστρατοπέδευσαν ὀπίσω αὐτῶν ; 13 ἣν ποιήσει ἡμῖν σήμερον",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 3절의 칠십인역은 \"두고 말하다\"라는 까다로운 말을 쉽게 한 것일 수 있다. 나머지 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:11 ko 5절과의 짝이 가려짐",
+        "14:13 ko 까닭 누락, 이문 설명 모호",
+        "14:5 ko 모호함, 14:6 ko 동사",
+        "14:7 ko \"타고 있었다\"는 풀이",
+        "14:8 ko 손의 임자를 정함",
+        "14:2 땅 이름은 셋"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:2 땅 이름은 셋",
+        "14:10 2:23의 동사는 다른 꼴",
+        "14:12 ko 까닭 누락",
+        "14:16 ko/en 어긋남",
+        "14:5·7·8·11 ko",
+        "14:4·10 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "밝힘",
+        "고침",
+        "en을 ko에 맞춤",
+        "A와 같이 고침",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.14.1",
+      "hebrew_sha256": "5506518ddedf1da6afd95ac626e4e38dd609c5f88a17859c0d664ff89be59973",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "13:1과 같은 틀이다.",
+      "strongest_objection_ko": "한국어는 \"이르시기를\"(לֵאמֹר)을 따로 옮기지 않았다.",
+      "current_opinion_ko": "13:1과 똑같이 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.2",
+      "hebrew_sha256": "eea27bb0e44211d4d6819c09d4d7809fbc4ce877716b85162dc508770b6fb851",
+      "translations": {
+        "ko": "\"이스라엘 자손에게 돌이켜서 비하히롯 앞, 곧 믹돌과 바다 사이, 바알스본 앞에 진을 치라고 말하여라. 너희는 그 맞은편 바닷가에 진을 쳐라.",
+        "en": "\"Tell the children of Israel to turn back and camp before Pi-hahiroth, between Migdol and the sea, in front of Baal-zephon; opposite it you are to camp, beside the sea."
+      },
+      "reason_ko": "세 곳의 이름과 바다를 들어 진 칠 곳을 정한다.",
+      "strongest_objection_ko": "땅 이름들의 자리는 확실하지 않다. שׁוּב는 \"돌아가다\"이나 어디로 돌아가는지는 말하지 않는다.",
+      "current_opinion_ko": "\"돌이키다/turn back\"으로 옮긴다. 이름은 소리대로 적는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.3",
+      "hebrew_sha256": "e8285c909e9ba8e942c03c11aeba637cb0733983e3fe1a450d161fbaef99e73b",
+      "translations": {
+        "ko": "그러면 바로가 이스라엘 자손을 두고 '그들이 그 땅에서 헤매고 있다. 광야가 그들을 가두어 버렸다' 하고 말할 것이다.",
+        "en": "Then Pharaoh will say of the children of Israel, 'They are wandering lost in the land; the wilderness has shut them in.'"
+      },
+      "reason_ko": "돌이키게 하신 까닭이 드러난다.",
+      "strongest_objection_ko": "לִבְנֵי יִשְׂרָאֵל은 보통 \"이스라엘 자손에게\"이다. 여기서는 \"그들\"이 뒤따르므로 \"~을 두고\"로 읽는다.",
+      "current_opinion_ko": "MT를 따르고 \"~을 두고/of\"로 옮긴다.",
+      "reconsider_if_ko": "\"자기 백성에게\"를 가진 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.4",
+      "hebrew_sha256": "7871c47c5ab21770d39089b04f4ae2219ecf7de58e3d776a0020c2f7e191b7ff",
+      "translations": {
+        "ko": "내가 바로의 마음을 굳게 하겠다. 그가 그들의 뒤를 쫓을 것이고, 나는 바로와 그의 온 군대를 통하여 내 영광을 드러낼 것이다. 그러면 이집트 사람들이 내가 여호와임을 알 것이다.\" 그들은 그대로 하였다.",
+        "en": "I will harden the heart of Pharaoh, and he will pursue them. Then I will show my glory through Pharaoh and through his whole army, and the Egyptians will know that I am YHWH.\" And they did so."
+      },
+      "reason_ko": "חִזֵּק는 앞 단락들처럼 \"굳게 하다/harden\"이다. אִכָּבְדָה는 \"무겁다\"와 같은 어근의 말로, 바로의 \"무거운\" 마음(8-9장)을 떠올리게 한다.",
+      "strongest_objection_ko": "בְּפַרְעֹה는 \"바로를 통하여\"로도 \"바로에게 맞서\"로도 읽힌다.",
+      "current_opinion_ko": "\"통하여/through\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.5",
+      "hebrew_sha256": "6732309679f65bbb45b07a311b1f735460b868bc2134555f6bf2696a17d74d9e",
+      "translations": {
+        "ko": "백성이 달아났다는 소식이 이집트 왕에게 전해지자, 백성을 대하는 바로와 그의 신하들의 마음이 뒤집혔다. 그들이 말하였다. \"이스라엘을 놓아 보내 우리를 섬기지 않게 하다니, 우리가 이 무슨 짓을 하였는가?\"",
+        "en": "When word reached the king of Egypt that the people had fled, the heart of Pharaoh and his servants was overturned concerning the people, and they said, \"What is this we have done, sending Israel away from serving us?\""
+      },
+      "reason_ko": "\"뒤집다\"(הפך)는 지팡이가 뱀으로(7:15), 물이 피로(7:17) 바뀔 때 쓴 말이다.",
+      "strongest_objection_ko": "바로는 이미 떠나라고 하였는데 \"달아났다\"고 한다. 본문은 이 어긋남을 풀어 주지 않는다.",
+      "current_opinion_ko": "\"달아나다/flee\"를 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.6",
+      "hebrew_sha256": "18f15cb123e56a1fa86a8207c8c473a75f14dbd73239b7502a02fae79a066910",
+      "translations": {
+        "ko": "바로는 자기 병거에 말을 메우고 자기 백성을 데리고 나섰다.",
+        "en": "He harnessed his chariot, and his people he took with him."
+      },
+      "reason_ko": "עַם은 여기서 싸움에 나선 무리이다.",
+      "strongest_objection_ko": "רִכְבּוֹ는 단수로 바로의 병거 한 대일 수도, 병거들 전체일 수도 있다.",
+      "current_opinion_ko": "단수로 두고, עַם은 \"백성/people\"으로 옮겨 이스라엘 \"백성\"과 같은 낱말임을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"자기 군사들을\".",
+          "en": "Or \"his troops.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.14.7",
+      "hebrew_sha256": "e8828f3e333b999832213e7041e9f0ebed395425369b5bad3d46408aeee75265",
+      "translations": {
+        "ko": "그는 뽑은 병거 육백 대와 이집트의 모든 병거를 끌고 갔는데, 그 모두에 군관들이 있었다.",
+        "en": "He took six hundred picked chariots, and all the chariots of Egypt, with officers over every one of them."
+      },
+      "reason_ko": "שָׁלִשִׁם은 \"셋\"과 같은 자음을 가진 말로, 싸움에 나선 군관을 가리킨다.",
+      "strongest_objection_ko": "이 말을 \"병거의 셋째 사람\"으로 풀기도 하나 확실하지 않다. עַל־כֻּלּוֹ는 \"그 모두 위에\"로, \"탔다\"인지 \"거느렸다\"인지 갈린다.",
+      "current_opinion_ko": "\"군관/officers\"로 옮긴다.",
+      "reconsider_if_ko": "שָׁלִישׁ의 뜻에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.8",
+      "hebrew_sha256": "079c773b671247a23565f196ba1099837fdc13b2fe2dddaa19d19e98dd8a087c",
+      "translations": {
+        "ko": "여호와께서 이집트 왕 바로의 마음을 굳게 하시니, 그가 이스라엘 자손의 뒤를 쫓았다. 이스라엘 자손은 높이 들린 손으로 나가고 있었다.",
+        "en": "YHWH hardened the heart of Pharaoh king of Egypt, and he pursued the children of Israel, while the children of Israel were going out with a high hand."
+      },
+      "reason_ko": "4절의 말씀이 이루어진다. \"높은 손\"은 거리낌 없이 당당한 모습을 그린다.",
+      "strongest_objection_ko": "\"높은 손\"이 누구의 손인지 밝히지 않는다. 여호와의 손으로 볼 수도 있다.",
+      "current_opinion_ko": "손의 그림을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"당당하게 나가고 있었다\".",
+          "en": "Or \"boldly.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.14.9",
+      "hebrew_sha256": "24c1195cb032529a555919e28348951e3040854250dc5ba9cc591831e538544f",
+      "translations": {
+        "ko": "이집트 사람들이 그들의 뒤를 쫓아가, 바닷가, 곧 바알스본 앞 비하히롯 곁에 진을 치고 있는 그들을 따라잡았다. 바로의 모든 병거 말과 그의 기병과 그의 군대였다.",
+        "en": "The Egyptians pursued them, all Pharaoh's chariot horses, his horsemen, and his army, and overtook them camped by the sea, near Pi-hahiroth, in front of Baal-zephon."
+      },
+      "reason_ko": "2절의 땅 이름들이 다시 나온다.",
+      "strongest_objection_ko": "히브리어에서는 말과 기병과 군대가 문장 가운데에 놓인다. פָּרָשָׁיו는 병거를 모는 이일 수도 있다.",
+      "current_opinion_ko": "두 언어의 문장 흐름에 맞추어 자리를 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.10",
+      "hebrew_sha256": "f653f2c603a5a851698a4a9293919a3b333b5a7307adcaeb0aa9b551bddeb392",
+      "translations": {
+        "ko": "바로가 가까이 다가왔다. 이스라엘 자손이 눈을 들어 보니, 이집트가 자기들을 뒤따라오고 있었다. 이스라엘 자손은 몹시 두려워하며 여호와께 부르짖었다.",
+        "en": "As Pharaoh drew near, the children of Israel lifted up their eyes, and look, Egypt was setting out after them! They were greatly afraid, and the children of Israel cried out to YHWH."
+      },
+      "reason_ko": "\"부르짖다\"(צעק)는 2:23의 비슷한 말(זעק)과 이어지는 울림이 있다.",
+      "strongest_objection_ko": "נֹסֵעַ는 단수이다. 이집트를 한 덩어리로 그린다.",
+      "current_opinion_ko": "\"이집트/Egypt\"로 단수를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.11",
+      "hebrew_sha256": "e0c6114aa544160181f4adddfcf3cde60eebe699c0d4105880940f91cd6e8afb",
+      "translations": {
+        "ko": "그들이 모세에게 말하였다. \"이집트에 무덤이 없어서 당신이 우리를 데려다 광야에서 죽게 하는 것입니까? 우리를 이집트에서 이끌어 내다니, 우리에게 이 무슨 짓을 하였습니까?",
+        "en": "They said to Moses, \"Was it for want of graves in Egypt that you took us off to die in the wilderness? What is this you have done to us, bringing us out of Egypt?"
+      },
+      "reason_ko": "비꼬는 물음이다. \"이 무슨 일을 하였는가\"는 5절 이집트 사람들의 말과 같은 틀이다.",
+      "strongest_objection_ko": "הַמִבְּלִי אֵין은 부정이 겹친 말이다.",
+      "current_opinion_ko": "비꼬는 어조를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.12",
+      "hebrew_sha256": "d73ff6c1e2bfa0a3a3dbc3dec38b8c4e221d8a3a92aeaab8f33669d03c9ea70c",
+      "translations": {
+        "ko": "우리가 이집트에서 당신에게 한 말이 바로 이것이 아닙니까? '우리를 내버려 두십시오. 우리가 이집트를 섬기겠습니다' 하지 않았습니까? 광야에서 죽는 것보다 이집트를 섬기는 것이 우리에게 더 낫기 때문입니다.\"",
+        "en": "Is this not the very thing we told you in Egypt: 'Leave us alone and let us serve Egypt'? For serving Egypt is better for us than dying in the wilderness.\""
+      },
+      "reason_ko": "\"섬기다\"(עבד)가 두 번 나온다. 여호와를 섬길 것인가, 이집트를 섬길 것인가가 이 책의 물음이다.",
+      "strongest_objection_ko": "이런 말을 한 장면은 앞에 그대로 나오지 않는다(5:21, 6:9 참고). 마지막 문장까지 앞서 한 말로 볼 수도 있다.",
+      "current_opinion_ko": "마지막 문장은 지금 하는 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.13",
+      "hebrew_sha256": "cd92c083eda6468c443e3ab615cd44c1c07210e4243be95938599d32cb4e31ad",
+      "translations": {
+        "ko": "모세가 백성에게 말하였다. \"두려워하지 마십시오. 굳게 서서, 여호와께서 오늘 여러분을 위하여 이루실 구원을 보십시오. 여러분이 오늘 보는 이집트 사람들을 다시는 영영 보지 못할 것이기 때문입니다.",
+        "en": "Moses said to the people, \"Do not fear! Take your stand, and see the deliverance that YHWH will work for you today; for the Egyptians whom you see today you will never, ever see again."
+      },
+      "reason_ko": "\"보다\"가 세 번 되풀이된다.",
+      "strongest_objection_ko": "אֲשֶׁר רְאִיתֶם은 \"여러분이 본 것처럼(그런 모습으로는)\"으로도 읽힌다. 30절에서 그들은 죽은 이집트 사람들을 본다.",
+      "current_opinion_ko": "본문에는 흔한 읽기를, 각주에 다른 쪽을 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"여러분이 오늘 이집트 사람들을 본 것과 같이는 다시 영원히 그들을 보지 않을 것입니다\".",
+          "en": "Or \"for as you have seen the Egyptians today, you will never see them again.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.14.14",
+      "hebrew_sha256": "30fe84be1956f71c00cdf55d46f89634370a013fbf85e9a728ce0c2589af12bd",
+      "translations": {
+        "ko": "여호와께서 여러분을 위하여 싸우실 것입니다. 여러분은 잠잠히 있으십시오.\"",
+        "en": "It is YHWH who will fight for you; as for you, be silent.\""
+      },
+      "reason_ko": "여호와와 \"여러분\"이 맞세워진다.",
+      "strongest_objection_ko": "תַּחֲרִישׁוּן은 \"잠잠할 것이다\"로도 \"잠잠하라\"로도 읽힌다.",
+      "current_opinion_ko": "두 언어 모두 권하는 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.15",
+      "hebrew_sha256": "7e5e743183758035757771fbd191ce91ed6ff023866e741b67975cbcb5adf9c7",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"너는 어찌하여 나에게 부르짖느냐? 이스라엘 자손에게 떠나라고 말하여라.",
+        "en": "YHWH said to Moses, \"Why do you cry out to me? Tell the children of Israel to set out."
+      },
+      "reason_ko": "10절에서는 이스라엘이 부르짖었고, 여기서는 \"너\"(단수)에게 물으신다.",
+      "strongest_objection_ko": "모세가 부르짖은 장면은 적혀 있지 않다. 백성을 대표하는 \"너\"일 수 있다.",
+      "current_opinion_ko": "단수를 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.14.16",
+      "hebrew_sha256": "073d1420c83d67f0f032011053cd050af86b21a74d1963c1a9f2e116910dfb5c",
+      "translations": {
+        "ko": "너는 네 지팡이를 들고 네 손을 바다 위로 뻗어 바다를 갈라라. 그러면 이스라엘 자손이 바다 한가운데로 마른 땅을 밟고 들어갈 것이다.",
+        "en": "And you, raise your staff, stretch out your hand over the sea, and split it; then the children of Israel will go into the midst of the sea on dry ground."
+      },
+      "reason_ko": "재앙 이야기에 나온 \"지팡이를 들다, 손을 뻗다\"가 다시 나온다.",
+      "strongest_objection_ko": "가르는 이가 모세로 적혀 있다. 21절에서는 여호와께서 바람으로 바다를 물러가게 하신다.",
+      "current_opinion_ko": "적힌 대로 모세에게 하신 명령으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
