@@ -1,0 +1,459 @@
+{
+  "unit_id": "exod.1.1-22",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:21:18Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.1.1-22.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.1.5",
+        "question_ko": "MT \"일흔 사람\"(שִׁבְעִים) 대 열어 본 칠십인역 \"일흔다섯\"(πέντε καὶ ἑβδομήκοντα). 칠십인역은 \"요셉은 이집트에 있었다\"를 절 앞머리에 둔다. 각주 후보."
+      },
+      {
+        "verses": "Exod.1.11",
+        "question_ko": "열어 본 칠십인역은 비돔과 라암셋에 \"온, 곧 태양의 성\"(Ὢν, ἥ ἐστιν Ἡλιού πολις)을 더하고, \"비축 성읍\" 대신 \"견고한 성읍들\"(πόλεις ὀχυράς)로 읽는다. 각주 후보."
+      },
+      {
+        "verses": "Exod.1.12",
+        "question_ko": "MT는 \"그들이 … 몸서리쳤다\"의 주어를 밝히지 않는다. 열어 본 칠십인역은 \"이집트 사람들\"(οἱ Αἰγύπτιοι)을 적는다."
+      },
+      {
+        "verses": "Exod.1.15",
+        "question_ko": "MT 모음으로는 \"히브리 산파들\" 대 열어 본 칠십인역 \"히브리 사람들의 산파들\"(ταῖς μαίαις τῶν Ἐβραίων). 각주 후보."
+      },
+      {
+        "verses": "Exod.1.17-18",
+        "question_ko": "MT \"아이들\"(הַיְלָדִים) 대 열어 본 칠십인역 \"사내들\"(τὰ ἄρσενα)."
+      },
+      {
+        "verses": "Exod.1.21",
+        "question_ko": "MT \"그가 그들에게 집안을 이루어 주셨다\"(וַיַּעַשׂ לָהֶם בָּתִּים) 대 열어 본 칠십인역 \"그들이 자기들을 위하여 집을 이루었다\"(ἐποίησαν ἑαυταῖς οἰκίας). 각주 후보."
+      },
+      {
+        "verses": "Exod.1.22",
+        "question_ko": "MT \"태어나는 모든 아들\" 대 열어 본 칠십인역 \"히브리 사람들에게 태어나는 모든 사내\"(τοῖς Ἑβραίοις). 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:18:45.663738+00:00",
+        "excerpt": "Exod.1.5 שִׁבְעִים נָפֶשׁ ; Exod.1.21 וַיַּעַשׂ לָהֶם בָּתִּים ; Exod.1.22 כָּל־הַבֵּן הַיִּלּוֹד הַיְאֹרָה תַּשְׁלִיכֻהוּ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 1 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO01.htm",
+        "accessed_utc": "2026-12-23T10:18:59Z",
+        "excerpt": "5 Ἰωσὴφ δὲ ἦν ἐν Αἰγύπτῳ· ἦσαν δὲ πᾶσαι ψυχαὶ ἐξ Ἰακὼβ, πέντε καὶ ἑβδομήκοντα ; 11 πόλεις ὀχυρὰς τῷ Φαραῷ, τήν τε Πειθὼ, καὶ Ῥαμεσσῆ, καὶ Ὢν, ἥ ἐστιν Ἡλιού πολις ; 12 ἐβδελύσσοντο οἱ Αἰγύπτιοι ; 15 ταῖς μαίαις τῶν Ἐβραίων ; 17 ἐζωογόνουν τὰ ἄρσενα ; 18 ἐζωογονεῖτε τὰ ἄρσενα ; 21 ἐποίησαν ἑαυταῖς οἰκίας ; 22 πᾶν ἄρσεν, ὃ ἐὰν τεχθῇ τοῖς Ἑβραίοις",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 장에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 5절은 열어 본 칠십인역과 수가 다르지만 창세기 46:27의 \"일흔\"과 맞는 MT를 따르고 각주에 둔다. 22절의 \"히브리 사람들에게\"는 뜻을 분명히 하려고 덧붙인 말일 수 있어 각주에 둔다. 칠십인역의 차이가 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 3절의 complex_markup은 낱말 형태에 관한 OSHB 주이며 뜻에는 영향이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "1:16 en birthstones가 보석으로 읽힘",
+        "1:1-4 ko 이름 목록의 주어 끊김",
+        "1:20 ko 낱말이 7절과 어긋남",
+        "1:16 ko \"살려 두어라\"",
+        "1:10 ko \"지혜롭게\"",
+        "1:11 en 주어 모호",
+        "1:11 ko \"무거운\" 더해짐",
+        "1:14 ko \"부리다\" 누락",
+        "1:5 표현 겹침",
+        "1:18 ko \"그들에게\" 누락"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "\"살게 두어라\"",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "1:16 en",
+        "1:15 각주는 모음을 달리 읽을 때만 가능",
+        "1:15 칠십인역 항목 누락",
+        "1:7 창세기 1장 연결 과함",
+        "1:10 동사 꼴 난점 누락",
+        "1:10 ko",
+        "1:11 ko, 보충 설명",
+        "1:14 ko/en 부린 방식",
+        "1:16 ko, 22절과 구별",
+        "1:22 설명과 대조 항목",
+        "1:20·22 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "A와 같이",
+        "밝힘",
+        "추가",
+        "고침",
+        "추가",
+        "A와 같이",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.1.1",
+      "hebrew_sha256": "cad8abf070150adb8770409e4e21645d70a5e161c5ca66bd7ae6cfb9f82de082",
+      "translations": {
+        "ko": "이스라엘의 아들들이 저마다 자기 집안을 데리고 야곱과 함께 이집트로 들어갔다. 이집트로 들어간 그들의 이름은 이러하다.",
+        "en": "Now these are the names of the sons of Israel who entered Egypt; they came with Jacob, each man with his household:"
+      },
+      "reason_ko": "한국어는 이름 목록이 바로 이어지도록 두 구절의 차례를 바꾸었다. 첫머리의 וְ가 앞 책의 이야기에 이어 준다. 창세기 46:8의 첫 구절과 거의 같다.",
+      "strongest_objection_ko": "בְּנֵי יִשְׂרָאֵל은 7절부터는 \"이스라엘 자손\"이라는 백성을 뜻한다. 여기서는 바로 뒤에 아들들의 이름이 나온다.",
+      "current_opinion_ko": "1절은 \"아들들\", 7절부터는 \"자손\"으로 옮긴다.",
+      "reconsider_if_ko": "채택본이 한 말로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.2",
+      "hebrew_sha256": "d98def15b2dcf2355a81d92c761086ef989510611e230ec4352f8b8e5150dd5d",
+      "translations": {
+        "ko": "르우벤, 시므온, 레위, 유다,",
+        "en": "Reuben, Simeon, Levi, and Judah;"
+      },
+      "reason_ko": "이름만 이어진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "이름 표기는 창세기 준비 자료와 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.3",
+      "hebrew_sha256": "61ec601aa0ced22fd5f5bacd7d49b99c6354dd9e4207731c6abb6cd807ff57f7",
+      "translations": {
+        "ko": "잇사갈, 스불론, 베냐민,",
+        "en": "Issachar, Zebulun, and Benjamin;"
+      },
+      "reason_ko": "이름만 이어진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "이름 표기는 창세기 준비 자료와 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "OSHB 주(complex_markup): 낱말 형태가 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본의 꼴을 그대로 두었고 OSHB도 그것을 따랐다는 설명이다. Qere/Ketiv가 아니며 뜻은 달라지지 않는다."
+    },
+    {
+      "id": "Exod.1.4",
+      "hebrew_sha256": "d17be8d5369da340ef6aa3c6216035fa4001ee99616628cf5e5df134d103d90c",
+      "translations": {
+        "ko": "단, 납달리, 갓, 아셀이다.",
+        "en": "Dan and Naphtali, Gad and Asher."
+      },
+      "reason_ko": "이름만 이어진다.",
+      "strongest_objection_ko": "요셉이 빠진 까닭은 5절에 나온다.",
+      "current_opinion_ko": "이름 표기는 창세기 준비 자료와 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.5",
+      "hebrew_sha256": "9af5a42ec07d0071d41801516ae0f807fb8ae7ff07707722adf4a3bcfc72e411",
+      "translations": {
+        "ko": "야곱의 몸에서 난 사람은 모두 일흔 명이었다. 요셉은 이미 이집트에 있었다.",
+        "en": "The persons who issued from Jacob's own body were seventy in all; and Joseph was already in Egypt."
+      },
+      "reason_ko": "יֶרֶךְ은 \"허벅지\"로, 자손이 나오는 몸을 가리킨다. 창세기 46:26에 맞추었다.",
+      "strongest_objection_ko": "\"이미/already\"는 뜻이 통하도록 넣은 말이다.",
+      "current_opinion_ko": "MT의 일흔을 따른다.",
+      "reconsider_if_ko": "일흔다섯을 뒷받침하는 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"일흔다섯\"으로 읽는다.",
+          "en": "The Septuagint text consulted has \"seventy-five.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.1.6",
+      "hebrew_sha256": "9befc74a6e3a2a48ee970ef8749a80760d85081715a6c66192bbdf2519b308a5",
+      "translations": {
+        "ko": "그 뒤 요셉이 죽고, 그의 모든 형제와 그 세대 사람들도 다 죽었다.",
+        "en": "Then Joseph died, and so did all his brothers and that whole generation."
+      },
+      "reason_ko": "동사 \"죽다\"는 단수로 한 번만 나오고 주어 셋이 이어진다.",
+      "strongest_objection_ko": "한국어와 영어는 동사를 보충해 되풀이했다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.7",
+      "hebrew_sha256": "773321807089590ee3552c5550f7733d027d43e2814d5b06041a1ed3699409ff",
+      "translations": {
+        "ko": "그러나 이스라엘 자손은 자식을 많이 낳고 떼 지어 불어나며, 수가 많아지고 매우 매우 강해져서 그 땅이 그들로 가득 찼다.",
+        "en": "But the children of Israel were fruitful and swarmed; they multiplied and grew exceedingly, exceedingly strong, and the land was filled with them."
+      },
+      "reason_ko": "동사 넷(פרה, שׁרץ, רבה, עצם)을 모두 살렸다. פרה, שׁרץ, רבה와 뒤의 מלא는 창세기 1장에도 나오는 낱말이다.",
+      "strongest_objection_ko": "שָׁרַץ는 물속 생물이 우글거리는 데 쓰는 말이다. 사람에게 쓰면 낮추는 말로 들릴 수 있으나 여기서는 풍성함을 말한다. \"매우 매우\"는 강해짐만이 아니라 앞 동사 모두에 걸릴 수 있다.",
+      "current_opinion_ko": "네 동사를 다 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.8",
+      "hebrew_sha256": "860ee0776bb8740ed2d1adf0134f279db6dc72fcb1e4515ea5fe3c7bb690803d",
+      "translations": {
+        "ko": "이집트에 새 왕이 일어났는데, 그는 요셉을 알지 못하였다.",
+        "en": "Then a new king arose over Egypt, one who did not know Joseph."
+      },
+      "reason_ko": "왕의 이름은 나오지 않는다.",
+      "strongest_objection_ko": "\"알지 못하다\"는 들어 보지 못했다는 뜻일 수도 있고 인정하지 않았다는 뜻일 수도 있다.",
+      "current_opinion_ko": "풀이하지 않고 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.9",
+      "hebrew_sha256": "1df661c669ed2d86919768cd037afaf20374d3b4b7a1484e4151728a79e02109",
+      "translations": {
+        "ko": "그가 자기 백성에게 말하였다. \"보아라, 이스라엘 자손 백성이 우리보다 많고 강하다.",
+        "en": "He said to his people, \"Look, the people of the children of Israel are more numerous and stronger than we are."
+      },
+      "reason_ko": "רַב וְעָצוּם은 7절의 \"많아지다, 강해지다\"를 받는다.",
+      "strongest_objection_ko": "מִמֶּנּוּ를 \"우리에게는 너무 많고 강하다\"로 읽을 수도 있다.",
+      "current_opinion_ko": "견줌으로 둔다.",
+      "reconsider_if_ko": "견줌이 아니라 지나침으로 볼 근거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"우리에게는 너무 많고 강하다\".",
+          "en": "Or \"too many and too strong for us.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.1.10",
+      "hebrew_sha256": "32f47ca6aa33524563fcfc292cf86405163b9574def73142d9adab02c34e986e",
+      "translations": {
+        "ko": "자, 우리가 꾀를 써서 그들을 다루자. 그러지 않으면 그들이 더 많아져서, 전쟁이 일어날 때에 그들까지 우리를 미워하는 자들 편에 붙어 우리와 싸우고 이 땅에서 올라갈 것이다.\"",
+        "en": "Come, let us deal shrewdly with them, or they will multiply; and if war should break out, they too will join those who hate us, fight against us, and go up from the land.\""
+      },
+      "reason_ko": "히브리어는 백성을 단수 \"그\"로 받으며, 두 언어는 \"그들\"로 옮겼다. נִתְחַכְּמָה는 \"지혜롭게 굴다\"라는 꼴이며, 여기서는 꾀를 쓴다는 뜻이다.",
+      "strongest_objection_ko": "עָלָה מִן־הָאָרֶץ는 이집트를 떠난다는 뜻으로 보이나, 땅을 차지하고 일어선다는 풀이도 있을 수 있다.",
+      "current_opinion_ko": "תִקְרֶאנָה는 여성 복수 꼴인데 주어 \"전쟁\"은 단수여서 문법이 매끄럽지 않다. 뜻은 \"전쟁이 일어나다\"로 본다. \"올라가다\"를 살린다. 뒤에 이집트에서 올라가는 이야기와 이어진다.",
+      "reconsider_if_ko": "다른 풀이의 근거가 확인될 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.11",
+      "hebrew_sha256": "a4c4f7e92702bd8e7d9caaf0ed406f7a169319d8ffbaafa71ab610853c88e898",
+      "translations": {
+        "ko": "그래서 그들은 이스라엘에게 지운 짐으로 그들을 괴롭히려고 그들 위에 강제 노역 감독들을 두었다. 이스라엘은 바로를 위하여 비축 성읍 비돔과 라암셋을 지었다.",
+        "en": "So they set overseers of forced labor over them, to afflict them with their burdens; and Israel built store cities for Pharaoh: Pithom and Raamses."
+      },
+      "reason_ko": "עִנָּה \"괴롭히다\"는 창세기 15:13의 말과 같다.",
+      "strongest_objection_ko": "מִסְכְּנוֹת의 뜻은 \"비축\"으로 보지만 확실하지 않다. 히브리어는 이스라엘을 단수 \"그\"로 받는다.",
+      "current_opinion_ko": "\"비축 성읍/store cities\"로 둔다. 누가 지었는지 밝히려고 두 언어 모두 \"이스라엘\"을 넣었고, 한국어는 앞 문장에도 넣었다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"견고한 성읍들\"로 읽고 \"온, 곧 태양의 성\"을 더한다.",
+          "en": "The Septuagint text consulted has \"fortified cities\" and adds \"and On, which is Heliopolis.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.1.12",
+      "hebrew_sha256": "e650c499e65f5232bd8ee421e936576f572e417cfbb27b774c1a11245e1686c8",
+      "translations": {
+        "ko": "그러나 괴롭힐수록 그들은 더욱 많아지고 더욱 퍼져 나갔다. 그래서 이집트 사람들은 이스라엘 자손 때문에 몸서리쳤다.",
+        "en": "But the more they afflicted them, the more they multiplied and the more they spread, so that the Egyptians came to loathe and dread the children of Israel."
+      },
+      "reason_ko": "כַּאֲשֶׁר … כֵּן … כֵּן의 짜임을 살렸다.",
+      "strongest_objection_ko": "קוּץ מִפְּנֵי는 싫어함과 두려움을 함께 담는다. 영어는 두 낱말로 풀었다. 히브리어에는 주어 \"이집트 사람들\"이 없다.",
+      "current_opinion_ko": "뜻이 통하도록 주어를 넣었다. 열어 본 칠십인역도 주어를 적는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.13",
+      "hebrew_sha256": "54514d2880af9a9062b7a62b08908b6a3ae4e07c94dd0694e03aeaa6e2f619d8",
+      "translations": {
+        "ko": "이집트 사람들은 이스라엘 자손을 가혹하게 부렸다.",
+        "en": "The Egyptians worked the children of Israel ruthlessly."
+      },
+      "reason_ko": "הֶעֱבִיד \"일을 시키다\", בְּפֶרֶךְ \"가혹하게\"이다.",
+      "strongest_objection_ko": "עבד는 \"종으로 부리다\"로도 옮길 수 있다.",
+      "current_opinion_ko": "13-14절에 되풀이되는 어근 עבד를 \"부리다/일\"로 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.14",
+      "hebrew_sha256": "c8644b23bc776051407f68e9445753b8ed148d99d1e63f1b58cf7cc79dcea562",
+      "translations": {
+        "ko": "그들은 진흙과 벽돌을 다루는 고된 일과 들에서 하는 온갖 일로 이스라엘 자손의 삶을 쓰라리게 하였다. 그들은 이 모든 일을 시키며 이스라엘 자손을 가혹하게 부렸다.",
+        "en": "They made their lives bitter with hard work, with clay and with bricks, and with every kind of work in the field; in all the work they made them do, they drove them ruthlessly."
+      },
+      "reason_ko": "בְּפֶרֶךְ \"가혹하게\"가 13절에 이어 다시 나온다. עֲבֹדָה \"일\"이 세 번 나오고 같은 어근의 동사가 이어진다.",
+      "strongest_objection_ko": "마지막 구절은 앞 동사의 목적어로도 볼 수 있어 짜임이 뚜렷하지 않다.",
+      "current_opinion_ko": "마지막 구절을 따로 떼어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.15",
+      "hebrew_sha256": "1dc80ccddb217c354b6330e0062975cae3ccf16eb30aeb7b6d7b6b11d0711c96",
+      "translations": {
+        "ko": "이집트 왕이 히브리 산파들에게 말하였다. 한 사람의 이름은 십브라이고 다른 한 사람의 이름은 부아였다.",
+        "en": "The king of Egypt spoke to the Hebrew midwives, one of whom was named Shiphrah and the other Puah."
+      },
+      "reason_ko": "산파들은 이름이 나오고 왕은 이름이 나오지 않는다.",
+      "strongest_objection_ko": "모음을 달리 읽으면 \"히브리 여인들을 돌보는 산파들\"일 수도 있다. MT에서는 \"산파들\"에 관사가 있어 \"히브리\"가 꾸미는 말이다. 열어 본 칠십인역은 \"히브리 사람들의 산파들\"이다.",
+      "current_opinion_ko": "MT의 모음대로 \"히브리 산파들\"로 둔다.",
+      "reconsider_if_ko": "산파들의 출신에 관한 다른 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "모음을 달리 읽으면 \"히브리 여인들의 산파들\".",
+          "en": "With different vowels, \"the midwives of the Hebrew women.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.1.16",
+      "hebrew_sha256": "4601c1a3e2cabafac91659bced8998c106870329fef152c74c0c08a1f226dbec",
+      "translations": {
+        "ko": "그가 말하였다. \"너희가 히브리 여인들의 해산을 도울 때에 해산하는 자리를 살펴보아라. 아들이면 죽이고, 딸이면 살게 두어라.\"",
+        "en": "He said, \"When you help the Hebrew women give birth, look at the birthing stones: if it is a son, put him to death; but if it is a daughter, she may live.\""
+      },
+      "reason_ko": "הָאָבְנָיִם은 \"두 돌\"이라는 꼴로, 해산할 때 쓰는 자리로 본다.",
+      "strongest_objection_ko": "그 물건이 정확히 무엇인지는 확실하지 않다. 히브리어는 \"딸이면 살 것이다\"로, 22절의 \"살려 두어라\"와 꼴이 다르다.",
+      "current_opinion_ko": "한국어는 \"해산하는 자리\", 영어는 \"birthing stones\"로 옮긴다.",
+      "reconsider_if_ko": "낱말의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어로 \"두 돌\". 해산할 때 쓰던 자리로 보이나 뜻이 확실하지 않다.",
+          "en": "Hebrew \"the two stones,\" apparently a support used in childbirth; the meaning is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.1.17",
+      "hebrew_sha256": "7bc04cc96dc6f09d608a21cf8d93d7532346557dfc11e6e907b3241249036b72",
+      "translations": {
+        "ko": "그러나 산파들은 하나님을 두려워하여, 이집트 왕이 자기들에게 말한 대로 하지 않고 아이들을 살려 주었다.",
+        "en": "But the midwives feared God. They did not do as the king of Egypt had told them; they let the children live."
+      },
+      "reason_ko": "하나님을 두려워함이 왕의 명령보다 앞선다.",
+      "strongest_objection_ko": "הַיְלָדִים은 \"아이들\"이며, 문맥으로는 사내아이들이다.",
+      "current_opinion_ko": "\"아이들\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.18",
+      "hebrew_sha256": "56e417aba712e22518db22b60b0fcc4613210440839cf175866f0c5f1a1b3a13",
+      "translations": {
+        "ko": "이집트 왕이 산파들을 불러 그들에게 말하였다. \"너희가 어찌하여 이런 일을 하여 아이들을 살려 주었느냐?\"",
+        "en": "So the king of Egypt called for the midwives and said to them, \"Why have you done this thing and let the children live?\""
+      },
+      "reason_ko": "17절의 \"아이들을 살려 주었다\"가 왕의 입에서 되풀이된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.19",
+      "hebrew_sha256": "bd2be58d16c67ee9aaefee7b7fa997014e7a7b0e7aca0d3edfa955614e69b441",
+      "translations": {
+        "ko": "산파들이 바로에게 말하였다. \"히브리 여인들은 이집트 여인들과 같지 않기 때문입니다. 그들은 기운이 넘쳐서, 산파가 이르기도 전에 해산해 버립니다.\"",
+        "en": "The midwives said to Pharaoh, \"Because the Hebrew women are not like the Egyptian women. They are full of life; before the midwife gets to them, they have given birth.\""
+      },
+      "reason_ko": "חָיוֹת는 \"살다\"와 이어지는 말로, 17-18절의 \"살려 주다\"와 소리가 통한다.",
+      "strongest_objection_ko": "חָיוֹת는 모음에 따라 \"짐승들\"로도 읽힐 수 있는 드문 꼴이다. 산파들의 말이 사실인지는 화자가 말하지 않는다.",
+      "current_opinion_ko": "\"기운이 넘치다/full of life\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.20",
+      "hebrew_sha256": "9bc2936d366ef32fd7dbe69914f5ed177d2546568a8e73f4be76e0275312d277",
+      "translations": {
+        "ko": "하나님께서 산파들에게 잘해 주셨다. 그리고 그 백성은 많아지고 매우 강해졌다.",
+        "en": "God was good to the midwives, and the people multiplied and became very strong."
+      },
+      "reason_ko": "7절의 \"많아지다, 강해지다\"가 다시 나온다.",
+      "strongest_objection_ko": "동사가 \"많아지다\"는 단수, \"강해지다\"는 복수이나 주어는 모두 백성이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.1.21",
+      "hebrew_sha256": "f807c1af0da6d0a73e256f7434cd7645f706975b429d2b01c8b89f4d53d88c49",
+      "translations": {
+        "ko": "산파들이 하나님을 두려워하였으므로, 하나님께서 그들에게 집안을 이루어 주셨다.",
+        "en": "And because the midwives feared God, he made households for them."
+      },
+      "reason_ko": "בָּתִּים은 \"집들\"이며, 여기서는 집안과 자손을 뜻한다고 본다.",
+      "strongest_objection_ko": "לָהֶם은 남성형이라, 산파들이 아니라 백성을 가리킨다고 볼 여지도 있다.",
+      "current_opinion_ko": "문맥상 산파들로 본다.",
+      "reconsider_if_ko": "남성형을 엄격히 볼 근거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그들이 자기들을 위하여 집을 이루었다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"they made houses for themselves.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.1.22",
+      "hebrew_sha256": "290fb84cc6edf83891472da4789b23424daf5503b9779e5bb7e4c9f6b6e78f6c",
+      "translations": {
+        "ko": "그러자 바로가 자기 온 백성에게 명령하였다. \"태어나는 아들은 모두 나일강에 던지고, 딸은 모두 살려 두어라.\"",
+        "en": "Pharaoh then gave this order to all his people: \"Throw every son who is born into the Nile, but let every daughter live.\""
+      },
+      "reason_ko": "הַיְאֹר은 이집트의 큰 강, 곧 나일강이다. 같은 동사 חיה의 피엘형이 17-18절에 이어진다.",
+      "strongest_objection_ko": "MT는 히브리 사람의 아들이라고 밝히지 않는다. 문맥으로는 히브리 사람의 아들들이다.",
+      "current_opinion_ko": "MT대로 밝히지 않고 각주에 둔다.",
+      "reconsider_if_ko": "\"히브리 사람들에게\"를 가진 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"히브리 사람들에게 태어나는 모든 사내\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"every male that is born to the Hebrews.\""
+        }
+      ]
+    }
+  ]
+}
