@@ -6,7 +6,7 @@
     "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
     "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
   },
-  "executed_at_utc": "2026-12-23T12:18:54Z",
+  "executed_at_utc": "2026-12-23T12:20:43Z",
   "packet_ref": {
     "packet": "automation/church-prep/exod.15.1-14.packet.json",
     "source": {
@@ -90,12 +90,14 @@
       "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
       "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
       "findings_ko": [
+        "15:1 en \"its\" 누락(다음 단위 15:21 검토에서 드러남)",
         "15:6·8·9·10·12 en 기존 번역과 비슷(기억에 따른 지적)",
         "15:5 ko 시제",
         "15:6 ko 꾸밈 관계, 남성형을 밝히지 않음",
         "15:13·8·1"
       ],
       "fixed": [
+        "두 절을 함께 고침",
         "새로 씀. 12절은 과거로 두고 미완료형임을 밝힘",
         "고침",
         "고치고 각주를 더함",
@@ -110,7 +112,7 @@
       "hebrew_sha256": "fc400ddbbc7b7e1e3771ca10c0bbfed2bb9a900c4fe65e96894aa5c7d82bda36",
       "translations": {
         "ko": "그때 모세와 이스라엘 자손이 여호와께 이 노래를 불렀다. 그들은 이렇게 말하였다. \"내가 여호와께 노래하리니, 그분이 높이 솟으셨기 때문이다. 말과 그 탄 자를 바다에 던지셨다.",
-        "en": "Then Moses and the children of Israel sang this song to YHWH. They said: \"Let me sing to YHWH, for he has risen up in majesty; horse and rider he has hurled into the sea."
+        "en": "Then Moses and the children of Israel sang this song to YHWH. They said: \"Let me sing to YHWH, for he has risen up in majesty; the horse and its rider he has hurled into the sea."
       },
       "reason_ko": "여기서부터 노래이다. גָאֹה גָּאָה는 같은 동사를 겹쳐 \"높이 솟으셨다\"를 힘주어 말한다.",
       "strongest_objection_ko": "\"탄 자\"는 말을 탄 이일 수도, 병거에 탄 이일 수도 있다.",

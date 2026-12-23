@@ -1,0 +1,305 @@
+{
+  "unit_id": "exod.15.15-27",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:20:44Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.15.15-27.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.15.16",
+        "question_ko": "MT \"돌처럼 잠잠해진다\"(יִדְּמוּ כָּאָבֶן) 대 열어 본 칠십인역 \"돌이 되게 하소서\"(ἀπολιθωθήτωσαν). 또 칠십인역은 절 첫머리를 \"덮치기를\"(Ἐπιπέσοι)이라는 바람으로 옮긴다."
+      },
+      {
+        "verses": "Exod.15.17",
+        "question_ko": "MT의 둘째 부름은 \"주님\"(אֲדֹנָי)이다. 열어 본 칠십인역은 두 번 다 Κύριε여서 히브리어가 \"여호와\"였는지 \"주님\"이었는지 가릴 수 없다."
+      },
+      {
+        "verses": "Exod.15.21",
+        "question_ko": "MT \"노래하여라\"(שִׁירוּ, 명령) 대 열어 본 칠십인역 \"우리가 노래하자\"(ᾄσωμεν)."
+      },
+      {
+        "verses": "Exod.15.22",
+        "question_ko": "MT \"그들이 나갔다\"(וַיֵּצְאוּ) 대 열어 본 칠십인역 \"그가 그들을 데려갔다\"(ἤγαγεν αὐτοὺς). 열어 본 칠십인역 끝에는 \"마실\"(ὥστε πιεῖν)이 더 있다."
+      },
+      {
+        "verses": "Exod.15.26",
+        "question_ko": "MT \"나는 너를 고치는 여호와이다\" 대 열어 본 칠십인역 \"나는 너를 고치는 주 네 하나님이다\"(Κύριος ὁ Θεός σου ὁ ἰώμενός σε)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:19:00.121832+00:00",
+        "excerpt": "Exod.15.16 עַד־יַעֲבֹר עַם־זוּ קָנִיתָ ; Exod.15.21 שִׁירוּ לַיהוָה כִּי־גָאֹה גָּאָה ; Exod.15.26 כִּי אֲנִי יְהוָה רֹפְאֶךָ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 15 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO15.htm",
+        "accessed_utc": "2026-12-23T12:17:12Z",
+        "excerpt": "16 Ἐπιπέσοι ἐπʼ αὐτοὺς τρόμος καὶ φόβος· μεγέθει βραχίονός σου ἀπολιθωθήτωσαν ; 17 ὃ κατηρτίσω, Κύριε, ἁγίασμα, Κύριε, ὃ ἡτοίμασαν αἱ χεῖρές σου ; 21 ᾄσωμεν τῷ Κυρίῳ ; 22 καὶ ἤγαγεν αὐτοὺς εἰς τὴν ἔρημον Σούρ … καὶ οὐχ ηὕρισκον ὕδωρ, ὥστε πιεῖν ; 26 ἐγὼ γάρ εἰμι Κύριος ὁ Θεός σου ὁ ἰώμενός σε",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 차이들은 이야기의 흐름을 크게 바꾸지 않아 기록만 한다. 다른 히브리어 본문에서 왔는지, 옮긴이가 풀거나 앞뒤를 맞춘 것인지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "15:25 ko \"달게 되었다\"가 어색함",
+        "15:21 en \"its\" 누락",
+        "15:26·22 근거 설명이 지나침",
+        "15:19 ko 까닭이 드러나지 않음",
+        "15:25 en 주어가 모세로 읽힘, ko \"모세가\" 보충",
+        "15:21 칠십인역 1절은 발췌에 없음"
+      ],
+      "fixed": [
+        "고침",
+        "15:1과 함께 고침",
+        "고침",
+        "고침",
+        "고침",
+        "그 문장을 지움"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "15:21·22·25·26",
+        "15:25 ko/en \"나무\"",
+        "15:19 ko/en 어긋남",
+        "15:17·24·26·27·19 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "A와 같이 고침",
+        "각주를 더함",
+        "둘 다 까닭으로 맞춤",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.15.15",
+      "hebrew_sha256": "383f075c1406ed1fd93ffc2be20fdc90e8a882f2d1747a24e747a35c1c37b21d",
+      "translations": {
+        "ko": "그때 에돔의 족장들이 소스라치고, 모압의 힘센 자들은 떨림에 사로잡히며, 가나안의 모든 주민은 녹아내립니다.",
+        "en": "Then the chiefs of Edom were terrified; the strong men of Moab, trembling seizes them; all who live in Canaan melted away."
+      },
+      "reason_ko": "14절의 블레셋에 이어 에돔, 모압, 가나안이 나온다.",
+      "strongest_objection_ko": "אֵילֵי מוֹאָב는 \"모압의 숫양들\"로도 \"힘센 자들\"로도 읽힌다. 동사의 꼴이 완료와 미완료로 섞여 있는데 한국어는 하나로 모았다.",
+      "current_opinion_ko": "영어는 시제의 바뀜을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.16",
+      "hebrew_sha256": "869c64a722a6cecacb4b67314c16146f67dbf81b776e5a9ec9249052fd791277",
+      "translations": {
+        "ko": "공포와 두려움이 그들에게 덮칩니다. 주의 팔의 크신 힘에 그들은 돌처럼 잠잠해집니다. 여호와여, 주의 백성이 지나갈 때까지, 주께서 얻으신 백성이 지나갈 때까지 그러합니다.",
+        "en": "Dread and terror fall on them; at the greatness of your arm they become still as stone, until your people pass by, O YHWH, until the people whom you have acquired pass by."
+      },
+      "reason_ko": "\"~까지 지나가다\"가 두 번 되풀이된다.",
+      "strongest_objection_ko": "קָנָה는 \"사다, 얻다\"로도 \"짓다\"로도 풀린다.",
+      "current_opinion_ko": "13절의 \"속량하다\"와 어울리는 \"얻다/acquire\"로 옮긴다.",
+      "reconsider_if_ko": "קָנָה의 뜻에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"주께서 지으신 백성\".",
+          "en": "Or \"the people whom you created.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.17",
+      "hebrew_sha256": "7ca187ee39a54402187107d5cf59b01e9de2cf9bcc6a1264ff83c0265dbb6e45",
+      "translations": {
+        "ko": "주께서 그들을 데려다가 주의 상속의 산에 심으실 것입니다. 여호와여, 그곳은 주께서 계시려고 만드신 곳, 주님, 주의 손이 세우신 성소입니다.",
+        "en": "You will bring them and plant them in the mountain of your inheritance, a place for you to dwell in, which you have made, O YHWH, a sanctuary, my Lord, which your hands have founded."
+      },
+      "reason_ko": "백성을 나무처럼 심는다고 노래한다. \"상속\"(נַחֲלָה)은 물려받은 몫이다.",
+      "strongest_objection_ko": "어느 산인지 밝히지 않는다. \"만드셨다, 세우셨다\"가 이미 이루어진 일인지 앞일을 노래하는 것인지 갈린다.",
+      "current_opinion_ko": "산을 정하지 않는다. \"여호와\"와 \"주님\"을 가려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.18",
+      "hebrew_sha256": "3fcfa495b9f2a5ff759d5e2687a2c87f6af91ee1d6848a6ce2fe34445f94dc9d",
+      "translations": {
+        "ko": "여호와께서 영원무궁토록 다스리실 것입니다.\"",
+        "en": "YHWH will reign forever and ever!\""
+      },
+      "reason_ko": "노래의 맺음말이다. 1절에서 연 따옴표를 여기서 닫는다.",
+      "strongest_objection_ko": "\"다스리시기를\"이라는 바람으로도 읽힌다. 노래가 19절까지라고 볼 수도 있다.",
+      "current_opinion_ko": "앞일을 말하는 것으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.19",
+      "hebrew_sha256": "0a06eaef07bd19800fe94fdcfc09df931ad22c576cae788fcf041b4438000b07",
+      "translations": {
+        "ko": "이는 바로의 말들이 그의 병거와 기병과 함께 바다로 들어갔고, 여호와께서 바닷물을 그들 위로 되돌리셨기 때문이다. 그러나 이스라엘 자손은 바다 한가운데서 마른 땅을 밟고 걸어갔다.",
+        "en": "For Pharaoh's horses, together with his chariots and horsemen, had entered the sea, and YHWH had turned the sea's waters back upon them; but the children of Israel walked on dry land in the middle of the sea."
+      },
+      "reason_ko": "14:28-29를 간추려 노래를 부른 까닭을 밝힌다.",
+      "strongest_objection_ko": "כִּי는 \"~때문이다\"로도 \"~때\"로도 읽힌다.",
+      "current_opinion_ko": "노래를 부른 까닭을 밝히는 이야기로 옮기고, 다른 읽기는 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"바로의 말들이 그의 병거와 기병과 함께 바다로 들어갔을 때, 여호와께서 바닷물을 그들 위로 되돌리셨다\".",
+          "en": "Or \"When Pharaoh's horses … entered the sea, YHWH turned the sea's waters back upon them.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.20",
+      "hebrew_sha256": "a02bca3da757c4736423b9ef52e84b38c8ac978bc22a0619487b6beb68ae0f90",
+      "translations": {
+        "ko": "아론의 누이인 예언자 미리암이 손에 소고를 들자, 모든 여자가 소고를 들고 춤을 추며 그의 뒤를 따라 나왔다.",
+        "en": "Then Miriam the prophet, the sister of Aaron, took a hand drum in her hand, and all the women went out after her with hand drums and dancing."
+      },
+      "reason_ko": "미리암의 이름이 여기서 처음 나온다. נְבִיאָה는 \"예언자\"의 여성형이다.",
+      "strongest_objection_ko": "모세의 누이라 하지 않고 아론의 누이라 하는 까닭은 밝히지 않는다.",
+      "current_opinion_ko": "성별은 문맥에 드러나므로 \"예언자/prophet\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.21",
+      "hebrew_sha256": "8ccf78419ea3569b0f6ea4400996127fa2807ab48e910f317bda891a208b384c",
+      "translations": {
+        "ko": "미리암이 그들에게 화답하여 노래하였다. \"여호와께 노래하여라. 그분이 높이 솟으셨기 때문이다. 말과 그 탄 자를 바다에 던지셨다.\"",
+        "en": "And Miriam answered them in song: \"Sing to YHWH, for he has risen up in majesty; the horse and its rider he has hurled into the sea.\""
+      },
+      "reason_ko": "1절과 거의 같은 말이다. \"내가 노래하리니\"가 \"노래하여라\"로 바뀌었다.",
+      "strongest_objection_ko": "\"그들\"(לָהֶם)은 남성형이어서 여자들이 아니라 백성 또는 남자들을 가리킬 수 있다. עָנָה는 \"노래하다\"로도 풀린다.",
+      "current_opinion_ko": "\"화답하여 노래하다\"로 두 뜻을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.22",
+      "hebrew_sha256": "c4b540759e0c10791f1c242581c010fcc87ec922ef43078ca7fd569dc1664da2",
+      "translations": {
+        "ko": "모세가 이스라엘을 갈대 바다에서 떠나게 하였다. 그들은 수르 광야로 나가 사흘 동안 광야를 걸었으나 물을 찾지 못하였다.",
+        "en": "Moses had Israel set out from the Sea of Reeds, and they went out to the wilderness of Shur. For three days they walked in the wilderness and found no water."
+      },
+      "reason_ko": "\"사흘\"은 3:18과 5:3에서 바로에게 청한 \"사흘 길\"을 떠올리게 한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "전통적으로 \"홍해\".",
+          "en": "Traditionally \"Red Sea.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.23",
+      "hebrew_sha256": "069d5a27c1d2bc3ec217ffc9b68d374aecab75854ae39f1817ec1861030d19f8",
+      "translations": {
+        "ko": "그들이 마라에 이르렀으나 마라의 물이 써서 마실 수 없었다. 그래서 그곳의 이름을 마라라고 하였다.",
+        "en": "They came to Marah, but they could not drink the water of Marah, because it was bitter; that is why it was named Marah."
+      },
+      "reason_ko": "מָרָה \"쓰다\"와 마라의 소리가 같다.",
+      "strongest_objection_ko": "이름을 붙인 이는 \"그가 불렀다\"로만 적혀 있다.",
+      "current_opinion_ko": "누가 불렀는지 정하지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"마라\"는 \"쓰다\"를 뜻한다.",
+          "en": "\"Marah\" means \"bitter.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.24",
+      "hebrew_sha256": "de1a3e61445904590b83a2043f0751cf189e951f7faad12ee436673430d49849",
+      "translations": {
+        "ko": "백성이 모세에게 불평하여 말하였다. \"우리가 무엇을 마시겠습니까?\"",
+        "en": "The people grumbled at Moses and said, \"What are we to drink?\""
+      },
+      "reason_ko": "לוּן \"불평하다\"가 여기서 처음 나온다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "뒤에 되풀이될 낱말이므로 \"불평하다/grumble\"로 정해 둔다.",
+      "reconsider_if_ko": "채택본이 이 낱말의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.25",
+      "hebrew_sha256": "d8fb0e31be104edebeb4544bf1da3baf597b3d09ff6199f98227e57ca3232665",
+      "translations": {
+        "ko": "그가 여호와께 부르짖으니, 여호와께서 그에게 나무 하나를 보여 주셨다. 그가 그것을 물에 던지자 물이 달아졌다. 거기서 여호와께서 이스라엘에게 규례와 법도를 세우시고, 거기서 그들을 시험하셨다.",
+        "en": "He cried out to YHWH, and YHWH directed him to a piece of wood. He threw it into the water, and the water turned sweet. There YHWH set a statute and a rule for them, and there he put them to the test."
+      },
+      "reason_ko": "וַיּוֹרֵהוּ는 \"가르치다, 가리켜 보이다\"로, \"가르침\"(תּוֹרָה)과 어근이 같다.",
+      "strongest_objection_ko": "\"그에게 세우고, 그를 시험하였다\"는 단수로, 모세를 가리킬 수도 이스라엘을 가리킬 수도 있다. 시험하신 이가 여호와라는 것도 문맥으로 안 것이다.",
+      "current_opinion_ko": "26절이 백성에게 하는 말로 이어지므로 이스라엘로 본다. 세우고 시험하신 이는 여호와로 보며, 히브리어에는 주어가 따로 적혀 있지 않다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"그에게 … 그를\".",
+          "en": "Hebrew \"for him … him.\""
+        },
+        {
+          "ko": "\"나무 하나\"는 \"나무토막 하나\"로도 옮길 수 있다.",
+          "en": "\"A piece of wood\": or \"a tree.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.15.26",
+      "hebrew_sha256": "ad1eb1c1f027d8c0503f79b3ed0898a0818e55ba13e74a752e533a328af99006",
+      "translations": {
+        "ko": "그분이 말씀하셨다. \"네가 네 하나님 여호와의 목소리를 잘 듣고, 그분이 보시기에 옳은 일을 하고, 그분의 계명에 귀를 기울이고, 그분의 모든 규례를 지키면, 내가 이집트에 내린 어떤 병도 너에게 내리지 않겠다. 나는 너를 고치는 여호와이기 때문이다.\"",
+        "en": "He said, \"If you listen, truly listen, to the voice of YHWH your God, do what is upright in his eyes, heed his commandments, and keep all his statutes, I will not lay on you any of the sickness that I laid on Egypt; for I am YHWH, the one who heals you.\""
+      },
+      "reason_ko": "\"고치다\"는 쓴물이 달아진 일(25절)과 이어 읽을 수 있다.",
+      "strongest_objection_ko": "\"너\"는 단수로 이스라엘을 한 사람처럼 부른다. 여호와께서 자신을 \"여호와, 그분\"이라 하시다가 \"나\"로 바뀐다.",
+      "current_opinion_ko": "사람이 바뀌는 것을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.15.27",
+      "hebrew_sha256": "6134d6ee123b4a4ae994d56e181b8ec3be598e6d006595d9bf2a4b7304358d38",
+      "translations": {
+        "ko": "그들이 엘림에 이르렀다. 거기에는 물샘 열두 개와 종려나무 일흔 그루가 있었다. 그들은 거기 물가에 진을 쳤다.",
+        "en": "They arrived at Elim. Twelve springs of water were there, and seventy date palms, and there by the water they made camp."
+      },
+      "reason_ko": "쓴물 다음에 넉넉한 물이 나온다.",
+      "strongest_objection_ko": "열둘과 일흔이 이스라엘의 지파와 장로를 뜻하는지 본문은 말하지 않는다.",
+      "current_opinion_ko": "수의 뜻을 풀지 않고 적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
