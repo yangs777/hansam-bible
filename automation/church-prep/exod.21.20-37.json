@@ -1,0 +1,345 @@
+{
+  "unit_id": "exod.21.20-37",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:38:05Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.21.20-37.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.21.22-23",
+        "question_ko": "MT \"그의 아이들이 나오되 해가 없으면\"(וְיָצְאוּ יְלָדֶיהָ וְלֹא יִהְיֶה אָסוֹן) 대 열어 본 칠십인역 \"그의 아이가 꼴을 갖추지 않은 채 나오면\"(ἐξέλθῃ τὸ παιδίον αὐτῆς μὴ ἐξεικονισμένον). MT는 \"해\"가 있었는지를, 칠십인역은 태아가 꼴을 갖추었는지를 기준으로 삼는다. 뜻이 크게 달라 각주 후보로 둔다."
+      },
+      {
+        "verses": "Exod.21.29, 36",
+        "question_ko": "MT \"그를 지키지 않아\"(וְלֹא יִשְׁמְרֶנּוּ) 대 열어 본 칠십인역 \"그것을 없애지 않아\"(μὴ ἀφανίσῃ αὐτὸν). 주인에게 요구되는 일이 달라진다. 36절의 칠십인역에는 주인에게 경고하였다는 말도 더 있다."
+      },
+      {
+        "verses": "Exod.21.32",
+        "question_ko": "MT \"은 서른 세겔\"(שְׁלֹשִׁים שְׁקָלִים) 대 열어 본 칠십인역 \"은 서른 디드라크마\"(τριάκοντα δίδραχμα). 단위를 옮긴 것일 수 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:36:27.515793+00:00",
+        "excerpt": "Exod.21.21 כִּי כַסְפּוֹ הוּא ; Exod.21.22 וְנָגְפוּ אִשָּׁה הָרָה וְיָצְאוּ יְלָדֶיהָ וְלֹא יִהְיֶה אָסוֹן ; Exod.21.24 עַיִן תַּחַת עַיִן (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 21 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO21.htm",
+        "accessed_utc": "2026-12-23T12:34:43Z",
+        "excerpt": "22 καὶ ἐξέλθῃ τὸ παιδίον αὐτῆς μὴ ἐξεικονισμένον, ἐπιζήμιον ζημιωθήσεται ; 23 Ἐὰν δὲ ἐξεικονισμένον ᾖ, δώσει ψυχὴν ἀντὶ ψυχῆς ; 29 καὶ μὴ ἀφανίσῃ αὐτὸν, ἀνέλῃ δὲ ἄνδρα ἢ γυναῖκα ; 32 ἀργυρίου τριάκοντα δίδραχμα δώσει ; 36 καὶ διαμεμαρτυρημένοι ὦσι τῷ κυρίῳ αὐτοῦ· καὶ μὴ ἀφανίσῃ αὐτὸν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 22-23절의 칠십인역은 다른 기준을 말하므로 각주에 두되, MT의 뜻을 칠십인역으로 풀지 않는다. 나머지 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "21:31·21 노트, 21:37 ko 모호함",
+        "21:30 ko \"속죄금\"",
+        "21:35 ko/en 동사",
+        "21:36 ko \"그러나\"",
+        "21:22 노트가 다친 이를 정함, 각주 범위가 틀림, ko 조사",
+        "21:23 ko 문장이 끝나 24절과 끊김"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "21:25·28 en 기존 번역과 비슷(기억에 따른 지적)",
+        "21:23·36·35·22·30"
+      ],
+      "fixed": [
+        "고침",
+        "A와 같이 고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.21.20",
+      "hebrew_sha256": "e370e32ab1732f760ad14ef160db3cc4abaf86d8e7077d7944bec082f455677b",
+      "translations": {
+        "ko": "어떤 사람이 자기 남종이나 여종을 막대기로 쳐서 그 손 아래에서 죽게 하면, 반드시 그 죽음을 갚아야 한다.",
+        "en": "When a man strikes his male slave or his female slave with a rod, and the slave dies under his hand, it must surely be avenged."
+      },
+      "reason_ko": "종의 죽음도 갚아야 할 죽음으로 다룬다.",
+      "strongest_objection_ko": "נָקַם \"갚다\"가 12절처럼 사형을 뜻하는지는 밝히지 않는다.",
+      "current_opinion_ko": "어떤 벌인지 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.21",
+      "hebrew_sha256": "1c693e6c46ae3384c17b6ed312716cf7641a7187598f06edc38c0e0de7f10ccd",
+      "translations": {
+        "ko": "그러나 그가 하루나 이틀을 견디면 갚지 않는다. 그는 그 사람의 은이기 때문이다.",
+        "en": "But if the slave survives a day or two, it is not to be avenged, for he is his silver."
+      },
+      "reason_ko": "곧바로 죽지 않으면 죽이려 한 뜻이 없었다고 보는 듯하나, 본문은 \"그의 은\"이라는 까닭만 든다.",
+      "strongest_objection_ko": "종을 \"은\", 곧 재산으로 부르는 말이다. \"견디다\"(עמד)는 본디 \"서다\"로, 회복을 뜻하는지, 하루 이틀 더 살다 죽는 것을 뜻하는지 갈린다.",
+      "current_opinion_ko": "사람을 재산으로 부르는 말을 누그러뜨리지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"은\"은 곧 그의 돈, 재산을 뜻한다.",
+          "en": "\"Silver,\" that is, his money or property."
+        }
+      ]
+    },
+    {
+      "id": "Exod.21.22",
+      "hebrew_sha256": "4ca46caba95ca094ca107f52eb914107d6d1bb3118b8a75257522aaf582cb60c",
+      "translations": {
+        "ko": "사람들이 싸우다가 임신한 여자에게 부딪쳐 그의 아이들이 나오게 되었으나 해가 없으면, 반드시 벌금을 물어야 한다. 여자의 남편이 그에게 매기는 대로, 재판관들을 거쳐 내야 한다.",
+        "en": "When men fight and knock against a pregnant woman, so that her children come out, but there is no harm, he must surely be fined; he is to pay as the woman's husband lays upon him, through the judges."
+      },
+      "reason_ko": "싸움에 끼이지 않은 임신한 여자가 부딪혀 아이들이 나오게 된 경우이다.",
+      "strongest_objection_ko": "\"아이들이 나오다\"가 유산인지 일찍 낳는 것인지, \"해\"(אָסוֹן)가 여자에게 미친 것인지 아이에게 미친 것인지 본문은 밝히지 않는다. פְּלִלִים은 드문 말로 \"재판관들\"로 푼다. \"사람들\"이 \"그\"로 바뀐다.",
+      "current_opinion_ko": "어느 쪽으로도 채우지 않고 적힌 대로 옮긴다.",
+      "reconsider_if_ko": "אָסוֹן과 פְּלִלִים의 뜻에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그의 아이들이 나오게 되었으나 해가 없으면\" 대신 \"그의 아이가 꼴을 갖추지 않은 채 나오면\"으로 읽는다.",
+          "en": "Instead of \"her children come out, but there is no harm,\" the Septuagint text consulted has \"her child comes out not fully formed.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.21.23",
+      "hebrew_sha256": "d0d1fdef4c93a06cc21daf10f87e6944e3cfe97e4937e373dabcae5143f81435",
+      "translations": {
+        "ko": "그러나 해가 있으면, 너는 목숨에는 목숨으로,",
+        "en": "But if there is harm, you are to give life for life,"
+      },
+      "reason_ko": "24-25절까지 이어지는 갚음의 목록이 시작된다.",
+      "strongest_objection_ko": "\"너\"가 누구인지 밝히지 않는다. 히브리어는 \"목숨 대신 목숨을 주어라\"이다.",
+      "current_opinion_ko": "여기서 끝맺지 않고 24절로 이어지는 목록으로 본다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.24",
+      "hebrew_sha256": "2b364e8b0f8966054f273184758c90945f8a6bd4c3faeb92eabd49b7f5fb5a00",
+      "translations": {
+        "ko": "눈에는 눈으로, 이에는 이로, 손에는 손으로, 발에는 발로,",
+        "en": "eye for eye, tooth for tooth, hand for hand, foot for foot,"
+      },
+      "reason_ko": "해를 입은 만큼만 갚게 하는 틀이다.",
+      "strongest_objection_ko": "글자대로 행하라는 것인지 값으로 갚으라는 것인지 갈린다. 26-27절에서는 눈과 이의 값으로 종을 놓아준다.",
+      "current_opinion_ko": "풀이를 더하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.25",
+      "hebrew_sha256": "304de2bd363cc28119601ef8cacfa59d2e93fed7d824be8e5b13de9b850caa56",
+      "translations": {
+        "ko": "덴 데에는 덴 것으로, 상처에는 상처로, 매 자국에는 매 자국으로 갚아야 한다.",
+        "en": "burn for burn, wound for wound, welt for welt."
+      },
+      "reason_ko": "23절에서 시작한 목록이 끝난다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "한국어에는 문장을 맺는 동사를 넣는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.26",
+      "hebrew_sha256": "5fee61dd27e60667312d5dc8cbaf09fc1fe492a9aa749fea0ca7ff3e825b1d86",
+      "translations": {
+        "ko": "어떤 사람이 자기 남종의 눈이나 여종의 눈을 쳐서 못 쓰게 하면, 그 눈의 값으로 그를 자유로운 몸으로 보내야 한다.",
+        "en": "When a man strikes the eye of his male slave, or the eye of his female slave, and ruins it, he is to send the slave away free in return for the eye."
+      },
+      "reason_ko": "24절의 \"눈\"이 종에게는 놓임으로 이어진다.",
+      "strongest_objection_ko": "\"~대신\"(תַּחַת)은 23-25절과 같은 말이다.",
+      "current_opinion_ko": "뜻이 통하도록 \"값으로/in return for\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.27",
+      "hebrew_sha256": "72f2b9e93673bfc5e7bf15685483b23b09fadc507c10e8fbb3e1f8312fee3e9b",
+      "translations": {
+        "ko": "또 자기 남종의 이나 여종의 이를 쳐서 빠지게 하면, 그 이의 값으로 그를 자유로운 몸으로 보내야 한다.",
+        "en": "And if he knocks out the tooth of his male slave or the tooth of his female slave, he is to send the slave away free in return for the tooth."
+      },
+      "reason_ko": "이 하나로도 종이 놓인다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "26절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.28",
+      "hebrew_sha256": "ed86573481881a9d246c7955675a893255e3c2c49f18f57d192fcb41daf2781c",
+      "translations": {
+        "ko": "소가 남자나 여자를 들이받아 죽게 하면, 그 소는 반드시 돌로 쳐 죽여야 하고 그 고기는 먹지 말아야 한다. 그러나 소의 주인은 벌을 받지 않는다.",
+        "en": "When an ox gores a man or a woman, and the person dies, the ox must surely be stoned, and its flesh is not to be eaten; but the owner of the ox is clear."
+      },
+      "reason_ko": "사람의 목숨을 빼앗은 짐승은 먹을거리가 되지 못한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"벌을 받지 않다/clear\"는 19절의 말이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.29",
+      "hebrew_sha256": "4d6e7eb9d1337ee64e2686b18fcaae1e44d3317ce58cf9085cb52730ab53e1dc",
+      "translations": {
+        "ko": "그러나 그 소가 전부터 들이받는 소였고 그 주인이 경고를 받고도 소를 지키지 않아서 소가 남자나 여자를 죽였으면, 그 소는 돌로 쳐 죽이고 그 주인도 죽임을 당해야 한다.",
+        "en": "But if the ox was a gorer from before, and its owner had been warned but did not guard it, and it killed a man or a woman, the ox is to be stoned, and its owner too is to be put to death."
+      },
+      "reason_ko": "알고도 막지 않은 책임을 묻는다.",
+      "strongest_objection_ko": "\"전부터\"는 히브리어로 \"어제와 그제부터\"이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.30",
+      "hebrew_sha256": "30cdd56a0938da26275eef3fe17d3ce24a28c1fb2f238b2688c722ff6329684c",
+      "translations": {
+        "ko": "만일 그에게 몸값이 매겨지면, 그는 자기 목숨을 되찾는 값으로 매겨진 대로 모두 내야 한다.",
+        "en": "If a ransom is laid on him, he is to give, as the redemption price for his life, all that is laid on him."
+      },
+      "reason_ko": "29절의 죽음을 돈으로 갈음할 길이 열린다.",
+      "strongest_objection_ko": "누가 매기는지는 밝히지 않는다. כֹּפֶר와 פִּדְיֹן은 다른 낱말이다.",
+      "current_opinion_ko": "두 낱말을 가려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.31",
+      "hebrew_sha256": "c40c74969643301fc4ceb1e0850f98052649f8a05a9d76eab79c22c2cd67f7ab",
+      "translations": {
+        "ko": "소가 아들을 들이받든 딸을 들이받든, 이 법규대로 그에게 하여야 한다.",
+        "en": "Whether it gores a son or gores a daughter, it is to be done to him according to this rule."
+      },
+      "reason_ko": "아들이나 딸의 목숨도 같은 법규로 다룬다.",
+      "strongest_objection_ko": "\"그에게\"는 소의 주인이다.",
+      "current_opinion_ko": "1절의 \"법규/rule\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.32",
+      "hebrew_sha256": "c7e960edd7c453b509235523105cd2a61a5f1a69f8c93ed752839acff7bf4952",
+      "translations": {
+        "ko": "소가 남종이나 여종을 들이받으면, 소의 주인은 그 종의 주인에게 은 서른 세겔을 주고, 그 소는 돌로 쳐 죽여야 한다.",
+        "en": "If the ox gores a male slave or a female slave, the owner is to give thirty shekels of silver to the slave's master, and the ox is to be stoned."
+      },
+      "reason_ko": "소를 돌로 치는 것은 28절과 같으나, 주인의 책임은 돈으로 끝난다.",
+      "strongest_objection_ko": "종과 자유인을 달리 다루는 규정이다. 히브리어에는 \"소의 주인\"이 따로 적혀 있지 않다.",
+      "current_opinion_ko": "차이를 가리지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.33",
+      "hebrew_sha256": "c2ab5e9879d18ef95a5c19b91d5f735b7885eb1949e022aa152356083d758867",
+      "translations": {
+        "ko": "어떤 사람이 구덩이를 열어 놓거나, 구덩이를 파고서 덮지 않아 소나 나귀가 거기에 빠지면,",
+        "en": "When a man opens a pit, or when a man digs a pit and does not cover it, and an ox or a donkey falls into it,"
+      },
+      "reason_ko": "34절로 이어진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "두 경우를 살려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.34",
+      "hebrew_sha256": "b7ce2f8adc6f164bc596327438a4e7659b5b4b05efa35cb623fbdac49d10f816",
+      "translations": {
+        "ko": "구덩이의 주인이 물어 주어야 한다. 그는 짐승의 주인에게 돈을 갚고, 죽은 짐승은 그의 것이 된다.",
+        "en": "the owner of the pit is to make it good. He is to pay money to the animal's owner, and the dead animal will be his."
+      },
+      "reason_ko": "손해를 갚는 일이 이 뒤 규정들의 뼈대가 된다.",
+      "strongest_objection_ko": "죽은 짐승이 누구의 것이 되는지 히브리어 \"그의 것\"만으로는 모호하나, 값을 치른 구덩이 주인으로 본다.",
+      "current_opinion_ko": "\"그\"를 구덩이의 주인으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.35",
+      "hebrew_sha256": "14924773a171ef5a91b602b463f5bcb568c88f7e5bbdbcbee086f67df1a7548a",
+      "translations": {
+        "ko": "어떤 사람의 소가 이웃의 소를 떠받아 죽게 하면, 그들은 살아 있는 소를 팔아 그 돈을 나누고, 죽은 소도 나누어야 한다.",
+        "en": "When a man's ox butts his neighbor's ox and it dies, they are to sell the live ox and divide its price, and the dead one too they are to divide."
+      },
+      "reason_ko": "뜻밖의 손해를 두 사람이 반씩 진다.",
+      "strongest_objection_ko": "\"나누다\"(חצה)는 반으로 나누는 것이다. \"떠받다\"(נגף)는 28절의 \"들이받다\"(נגח)와 다른 낱말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.36",
+      "hebrew_sha256": "b174aa44d8fc4031c22817e40fd125bd4b28d4e3528c7796459f83facc68e93a",
+      "translations": {
+        "ko": "또는 그 소가 전부터 들이받는 소로 알려져 있었는데도 그 주인이 지키지 않았으면, 그는 반드시 소는 소로 갚아야 하고, 죽은 소는 그의 것이 된다.",
+        "en": "Or if it was known that the ox was a gorer from before, and its owner did not guard it, he must surely repay ox for ox, and the dead one will be his."
+      },
+      "reason_ko": "29절과 같은 기준이 여기에도 쓰인다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "29절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.37",
+      "hebrew_sha256": "4023a068af67b23c8cf3ece09f21b91a9c11a8237e0ca7d743c74140eb2ff0d1",
+      "translations": {
+        "ko": "어떤 사람이 소나 양을 훔쳐서 도살하거나 팔면, 그는 소 한 마리에 소 다섯 마리로, 양 한 마리에 양 네 마리로 갚아야 한다.",
+        "en": "When a man steals an ox or a sheep and slaughters it or sells it, he is to repay five cattle for the ox and four of the flock for the sheep."
+      },
+      "reason_ko": "훔친 짐승을 이미 없앤 경우에 갚는 값이다.",
+      "strongest_objection_ko": "히브리어 절 번호로는 21:37이나, 많은 번역본에서는 22:1이다. שֶׂה는 양이나 염소 한 마리이다.",
+      "current_opinion_ko": "패킷의 절 번호를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 이 절이 KJV의 출애굽기 22:1에 해당한다고만 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "많은 번역본에서는 이 절이 22:1이다.",
+          "en": "Many versions number this verse 22:1."
+        }
+      ]
+    }
+  ]
+}
