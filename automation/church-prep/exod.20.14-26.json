@@ -6,7 +6,7 @@
     "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
     "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
   },
-  "executed_at_utc": "2026-12-23T12:34:33Z",
+  "executed_at_utc": "2026-12-23T12:35:28Z",
   "packet_ref": {
     "packet": "automation/church-prep/exod.20.14-26.packet.json",
     "source": {
@@ -86,11 +86,13 @@
       "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
       "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
       "findings_ko": [
+        "(작성자가 다음 단위를 쓰다가) 20:26 안쪽 따옴표가 닫히지 않음",
         "20:25 가리키는 말이 제단이 아니라 돌",
         "20:21·22·24·25 en 기존 번역과 비슷(기억에 따른 지적)",
         "20:18·20·23·14-15"
       ],
       "fixed": [
+        "고침",
         "고침",
         "새로 씀",
         "A와 같이 고침"
@@ -271,12 +273,12 @@
       "id": "Exod.20.26",
       "hebrew_sha256": "de301825dfb645c864907ce3391dd5578cc85e91bf1c9bc048408d261df3302f",
       "translations": {
-        "ko": "너는 계단으로 내 제단에 올라가지 마라. 그 위에서 네 벗은 몸이 드러나지 않게 하려는 것이다.",
-        "en": "You are not to go up to my altar by steps, so that your nakedness is not exposed on it."
+        "ko": "너는 계단으로 내 제단에 올라가지 마라. 그 위에서 네 벗은 몸이 드러나지 않게 하려는 것이다.'",
+        "en": "You are not to go up to my altar by steps, so that your nakedness is not exposed on it.'"
       },
       "reason_ko": "제단 위에서 몸이 드러나지 않게 한다.",
       "strongest_objection_ko": "עֶרְוָה는 \"벗은 몸, 부끄러운 곳\"이다. 28장의 제사장 옷 규정과 견줄 수 있다.",
-      "current_opinion_ko": "점잖고 분명하게 \"벗은 몸/nakedness\"로 옮긴다. 22절에서 연 말씀은 21장으로 이어지므로 따옴표를 여기서 닫지 않는다.",
+      "current_opinion_ko": "점잖고 분명하게 \"벗은 몸/nakedness\"로 옮긴다. 22절에서 연 안쪽 따옴표는 여기서 닫고, 21:1은 여호와께서 모세에게 이어 하시는 말씀(바깥 따옴표)으로 본다.",
       "reconsider_if_ko": "없음.",
       "footnote_candidates": []
     }

@@ -1,0 +1,368 @@
+{
+  "unit_id": "exod.21.1-19",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:36:23Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.21.1-19.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.21.6",
+        "question_ko": "MT \"하나님께로\"(אֶל־הָאֱלֹהִים) 대 열어 본 칠십인역 \"하나님의 재판정으로\"(πρὸς τὸ κριτήριον τοῦ Θεοῦ)."
+      },
+      {
+        "verses": "Exod.21.8",
+        "question_ko": "케티브 לא \"아니\"(그를 정하지 않았다) 대 케레 לוֹ \"자기에게\"(자기 짝으로 정하였다). 열어 본 칠십인역 \"자기에게 약속한\"(ἣ αὐτῷ καθωμολογήσατο)은 케레와 같다. 뜻이 반대가 될 수 있어 각주 후보로 둔다."
+      },
+      {
+        "verses": "Exod.21.10",
+        "question_ko": "MT עֹנָתָהּ(뜻이 확실하지 않은 드문 말) 대 열어 본 칠십인역 \"그 여자와의 어울림\"(τὴν ὁμιλίαν αὐτῆς)."
+      },
+      {
+        "verses": "Exod.21.16",
+        "question_ko": "MT \"사람\"(אִישׁ) 대 열어 본 칠십인역 \"이스라엘 자손 가운데 누구\"(τινὰ τῶν υἱῶν Ἰσραὴλ). 칠십인역에는 \"억누르고\"(καταδυναστεύσας)도 더 있다. 사람을 훔친 죄가 누구에게까지 미치는지가 달라진다."
+      },
+      {
+        "verses": "Exod.21.16-17",
+        "question_ko": "두 절의 차례가 다르다. 열어 본 칠십인역은 부모를 저주하는 이(16절)를 사람을 훔치는 이(17절)보다 앞에 둔다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:34:37.270584+00:00",
+        "excerpt": "Exod.21.2 כִּי תִקְנֶה עֶבֶד עִבְרִי שֵׁשׁ שָׁנִים יַעֲבֹד ; Exod.21.10 שְׁאֵרָהּ כְּסוּתָהּ וְעֹנָתָהּ לֹא יִגְרָע ; Exod.21.16 וְגֹנֵב אִישׁ וּמְכָרוֹ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 21 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO21.htm",
+        "accessed_utc": "2026-12-23T12:34:43Z",
+        "excerpt": "6 πρὸς τὸ κριτήριον τοῦ Θεοῦ ; 8 Ἐὰν μὴ εὐαρεστήσῃ τῷ κυρίῳ αὐτῆς, ἣ αὐτῷ καθωμολογήσατο ; 10 τὰ δέοντα καὶ τὸν ἱματισμὸν καὶ τὴν ὁμιλίαν αὐτῆς οὐκ ἀποστερήσει ; 16 Ὁ κακολογῶν πατέρα αὐτοῦ ἢ μητέρα αὐτοῦ, τελευτήσει θανάτῳ. 17 Ὃς ἐὰν κλέψῃ τις τινὰ τῶν υἱῶν Ἰσραὴλ, καὶ καταδυναστεύσας αὐτὸν ἀποδῶται",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "8절은 케레를 본문에 둔다. 9절의 \"자기 아들에게 정하면\"과 짝이 맞고 열어 본 칠십인역도 케레와 같기 때문이다. 케티브는 각주 후보로 둔다. 나머지는 MT를 따르고 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "21:16 노트가 좁음, 21:1 ko \"또\", 21:9 ko",
+        "21:6 ko/en \"언제까지나/for life\", 대명사",
+        "21:8 케티브 설명이 두 가지, 없는 말을 듦",
+        "21:10 칠십인역 풀이의 대명사",
+        "21:14 ko \"죽였으면\"이 히브리어·en과 다름"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "21:2·4·5·8·9·14 en 기존 번역과 비슷(기억에 따른 지적)",
+        "21:13 en \"let\"이 히브리어보다 약함",
+        "21:16 ko \"발견되다\" 누락",
+        "21:14·8"
+      ],
+      "fixed": [
+        "새로 씀",
+        "고침",
+        "고침",
+        "A와 같이 고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.21.1",
+      "hebrew_sha256": "74699c84006f37fcd158fd9457031ddce65a452feab55c778704ad9a50e9b3b9",
+      "translations": {
+        "ko": "또 네가 그들 앞에 내놓을 법규들은 이러하다.",
+        "en": "And these are the rules that you are to set before them."
+      },
+      "reason_ko": "מִשְׁפָּט는 재판에서 쓰이는 법규이다. \"앞에 내놓다\"는 19:7의 말이다.",
+      "strongest_objection_ko": "20:22에서 모세에게 하신 말씀이 이어진다.",
+      "current_opinion_ko": "\"법규/rules\"로 옮긴다. 15:25에서는 같은 낱말의 단수를 \"법도/rule\"로 옮겼다.",
+      "reconsider_if_ko": "채택본이 מִשְׁפָּט의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.2",
+      "hebrew_sha256": "92f27ea14af0a6d4e0fa54873d676bfebb5cbeafba3f4d20f814b939c0c8759b",
+      "translations": {
+        "ko": "네가 히브리 사람을 종으로 사면, 그는 여섯 해 동안 섬기고, 일곱째 해에는 값을 치르지 않고 자유로운 몸으로 나갈 것이다.",
+        "en": "If you buy a Hebrew slave, six years he is to serve; in the seventh he is to leave as a free man, without payment."
+      },
+      "reason_ko": "종살이에서 나온 백성에게 주는 첫 법규가 종을 놓아주는 일이다.",
+      "strongest_objection_ko": "\"히브리 종\"이 이스라엘 사람만을 가리키는지는 갈린다. 사람을 사고파는 제도를 전제로 한다.",
+      "current_opinion_ko": "제도를 가리지 않고 \"종/slave\"으로 적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.3",
+      "hebrew_sha256": "11048ff708def09379a92670dd506175d82f59cd855f993677ac83a108f53b0d",
+      "translations": {
+        "ko": "그가 홀몸으로 왔으면 홀몸으로 나가고, 아내가 있는 사람이면 아내도 그와 함께 나갈 것이다.",
+        "en": "If he comes in by himself, he is to go out by himself; if he is the husband of a wife, his wife is to go out with him."
+      },
+      "reason_ko": "들어올 때와 나갈 때가 짝을 이룬다.",
+      "strongest_objection_ko": "בְּגַפּוֹ는 드문 말로 \"자기 몸만으로\"로 푼다.",
+      "current_opinion_ko": "\"홀몸/by himself\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.4",
+      "hebrew_sha256": "0af494fe035602631be77057e1ddcfba19c5cd47e2009c85f21dbf539809badb",
+      "translations": {
+        "ko": "그의 주인이 그에게 아내를 주어 그 여자가 그에게 아들이나 딸을 낳았으면, 그 여자와 그 자녀는 여자의 주인에게 속하고 그는 홀몸으로 나갈 것이다.",
+        "en": "If it is his master who gives him a wife, and she bears him sons or daughters, the woman and her children will be her master's, and he is to go out by himself."
+      },
+      "reason_ko": "여기의 \"주인\"은 여자의 주인이기도 하다.",
+      "strongest_objection_ko": "오늘의 눈으로 보기에 무거운 규정이다. 본문은 까닭을 밝히지 않는다.",
+      "current_opinion_ko": "누그러뜨리지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.5",
+      "hebrew_sha256": "5b7337c5a66925686a79432518945cdbbf99e30abb68cb0fcf214bd2bf57548f",
+      "translations": {
+        "ko": "그러나 그 종이 '나는 내 주인과 내 아내와 내 자식들을 사랑하니, 자유로운 몸으로 나가지 않겠습니다' 하고 분명히 말하면,",
+        "en": "But if the slave declares outright, 'I love my master and my wife and my children; I will not leave as a free man,'"
+      },
+      "reason_ko": "동사를 겹쳐(אָמֹר יֹאמַר) 분명한 뜻을 나타낸다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"분명히/outright\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.6",
+      "hebrew_sha256": "37f2186a8ae253e068ebe272e6cddd822802dc9e7048248fa1b4593ad0d88178",
+      "translations": {
+        "ko": "그의 주인은 그를 하나님께로 데리고 가서 문이나 문설주에 다가서게 하고, 송곳으로 그의 귀를 뚫을 것이다. 그러면 그 종은 평생 주인을 섬길 것이다.",
+        "en": "then his master is to bring him to God, and bring him to the door or to the doorpost; and his master is to pierce his ear with an awl, and he shall serve him for life."
+      },
+      "reason_ko": "귀를 뚫는 일이 표가 된다.",
+      "strongest_objection_ko": "הָאֱלֹהִים을 \"재판관들\"로 푸는 이도 있다. 문이 성소의 문인지 주인집의 문인지 갈린다. לְעֹלָם은 \"영원히\"이나 사람의 일생을 뜻할 수 있다.",
+      "current_opinion_ko": "\"하나님/God\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"재판관들에게로\". \"평생\"은 히브리어로 \"영원히\"이다.",
+          "en": "Or \"to the judges.\" \"For life\" is Hebrew \"forever.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.21.7",
+      "hebrew_sha256": "4a6c068d3a22dbd9893e5cbe325a17db935dd7565fa946efd3de193e43ba4897",
+      "translations": {
+        "ko": "어떤 사람이 자기 딸을 여종으로 팔면, 그 여자는 남종들이 나가듯이 나가지 못할 것이다.",
+        "en": "When a man sells his daughter as a female slave, she is not to go out as the male slaves go out."
+      },
+      "reason_ko": "2절의 규정이 그대로 적용되지 않음을 밝히고, 8-11절에서 여자를 보호하는 규정이 이어진다.",
+      "strongest_objection_ko": "여기의 팔림은 8-9절로 보아 아내로 삼는 일과 이어진다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.8",
+      "hebrew_sha256": "dba87121719098a0e0f8d5f4d8f68468ae431ab4eb82fd95efbe8a6fdc21844d",
+      "translations": {
+        "ko": "그 여자를 자기 짝으로 정한 주인이 보기에 그 여자가 마음에 들지 않으면, 주인은 그 여자를 값을 받고 풀어 주어야 한다. 그에게는 여자를 낯선 백성에게 팔 권한이 없다. 그가 여자를 배신하였기 때문이다.",
+        "en": "If she is displeasing in the eyes of her master, who had assigned her to himself, he must allow her to be bought free. He has no power to sell her to a foreign people, because he has betrayed her."
+      },
+      "reason_ko": "배신한 쪽은 주인이라고 밝힌다.",
+      "strongest_objection_ko": "케티브로 읽으면 \"그 여자를 짝으로 정하지 않은 주인\"이 된다. \"값을 받고 풀어 주다\"(פדה 히필)에서 값을 치르는 이가 누구인지 적혀 있지 않다.",
+      "current_opinion_ko": "케레를 본문에, 케티브를 각주에 둔다.",
+      "reconsider_if_ko": "케티브를 뒷받침하는 다른 증거를 직접 확인할 때.",
+      "hard_points_ko": "케티브 לא \"아니\", 케레 לוֹ \"자기에게\". 자음이 달라 뜻이 바뀐다. 본문은 케레를 따르고 케티브를 각주로 밝힌다.",
+      "footnote_candidates": [
+        {
+          "ko": "케레를 따랐다. 케티브는 \"그 여자를 짝으로 정하지 않은 주인\"으로 읽는다.",
+          "en": "Following the Qere. The Ketiv reads \"who had not assigned her.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.21.9",
+      "hebrew_sha256": "099b27484f4cb7158a5c312b7b233c4fbff5873446d1fda5174273d1729949d4",
+      "translations": {
+        "ko": "그가 그 여자를 자기 아들의 짝으로 정하면, 그 여자를 딸에게 적용되는 법규대로 대하여야 한다.",
+        "en": "And if it is to his son that he assigns her, he must treat her by the rule for daughters."
+      },
+      "reason_ko": "여종이 아니라 딸로 대하게 한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"법규/rule\"은 1절의 말이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.10",
+      "hebrew_sha256": "fd9aa24e49692aa9b0026fd0460897206b39a11334654eb066daab12fe9cf8c6",
+      "translations": {
+        "ko": "그가 다른 여자를 맞아들이더라도, 첫 여자의 양식과 옷과 부부의 도리를 줄여서는 안 된다.",
+        "en": "If he takes another woman for himself, he shall not reduce the first one's food, her clothing, or her marital rights."
+      },
+      "reason_ko": "여자가 받을 세 가지를 지킨다.",
+      "strongest_objection_ko": "עֹנָה의 뜻은 확실하지 않다. \"부부의 동침\"으로도 \"거처\"로도 \"기름\"으로도 푼다. שְׁאֵר는 보통 \"살, 고기\"이다.",
+      "current_opinion_ko": "흔한 풀이를 본문에 두고 각주를 단다.",
+      "reconsider_if_ko": "עֹנָה의 뜻에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"부부의 도리\"의 히브리어는 뜻이 확실하지 않다.",
+          "en": "The meaning of the Hebrew for \"marital rights\" is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.21.11",
+      "hebrew_sha256": "0ec4decfa90e831c2626707e4995f6a46a9cdd63c310591ce988cb87438c5e6f",
+      "translations": {
+        "ko": "그가 이 세 가지를 그 여자에게 해 주지 않으면, 그 여자는 값을 치르지 않고, 돈을 내지 않고 나갈 것이다.",
+        "en": "And if he does not do these three things for her, she is to go out without payment, without money."
+      },
+      "reason_ko": "2절의 \"값을 치르지 않고\"(חִנָּם)가 다시 나온다.",
+      "strongest_objection_ko": "\"이 세 가지\"가 10절의 세 가지인지, 8-10절의 세 길인지 갈린다.",
+      "current_opinion_ko": "정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.12",
+      "hebrew_sha256": "f8bddafffe8d9dd25a27a1d8c05958e17368db94926740352fad73e003c04e08",
+      "translations": {
+        "ko": "사람을 쳐서 죽게 한 자는 반드시 죽임을 당해야 한다.",
+        "en": "Whoever strikes a man so that he dies must be put to death."
+      },
+      "reason_ko": "20:13의 \"살인하지 마라\"에 이어지는 규정이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "19:12와 같은 말(מוֹת יוּמָת)로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.13",
+      "hebrew_sha256": "31ec4dd187371002e4d5467c6d2f9707d4c31868563920a8878f0b7af0dbd40e",
+      "translations": {
+        "ko": "그러나 그가 숨어서 노린 것이 아니라 하나님께서 그의 손에 닥치게 하신 일이면, 내가 너에게 그가 달아날 곳을 정해 주겠다.",
+        "en": "But if he did not lie in wait, but God brought it to his hand, I will set a place for you where he can flee."
+      },
+      "reason_ko": "뜻하지 않은 죽음을 가른다.",
+      "strongest_objection_ko": "본문은 뜻밖의 일을 하나님께서 닥치게 하신 일로 말한다. 그곳이 어디인지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.14",
+      "hebrew_sha256": "3ab6391f1e32fe32cccca3c420c18e513b445622d40557b7e52c2a13c96f756e",
+      "translations": {
+        "ko": "어떤 사람이 일부러 이웃에게 덤벼들어 교묘한 꾀로 그를 죽이려 하였으면, 너는 그를 내 제단에서라도 끌어내어 죽여야 한다.",
+        "en": "But if a man acts presumptuously against his neighbor, to kill him by cunning, from my very altar you must take him to die."
+      },
+      "reason_ko": "제단도 일부러 죽인 자를 지켜 주지 못한다.",
+      "strongest_objection_ko": "\"죽이려\"는 실제로 죽인 경우를 말하는 것으로 보인다. זוּד는 \"교만하게 굴다\"로 18:11의 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.15",
+      "hebrew_sha256": "1e7a59f98ab62c781f5e53bce1c82cda4203139d3c9aab4a00ddeb81cc19db37",
+      "translations": {
+        "ko": "아버지나 어머니를 치는 자는 반드시 죽임을 당해야 한다.",
+        "en": "Whoever strikes his father or his mother must be put to death."
+      },
+      "reason_ko": "20:12의 \"공경하여라\"에 이어진다. 12절과 달리 \"죽게 한\"이 없다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.16",
+      "hebrew_sha256": "8f4d877702719001077a1d17a0e5976b16eb0231c4a2485e0f74565afe462dc2",
+      "translations": {
+        "ko": "사람을 훔친 자는, 그를 팔았든 그가 그 손에서 발견되었든, 반드시 죽임을 당해야 한다.",
+        "en": "Whoever steals a man, whether he has sold him or he is found in his hand, must be put to death."
+      },
+      "reason_ko": "사람을 훔치는 일을, 팔았든 아직 데리고 있든, 죽을죄로 다룬다.",
+      "strongest_objection_ko": "\"팔고, 그리고 그의 손에서 발견되면\"으로 이어 읽을 수도 있다.",
+      "current_opinion_ko": "두 경우로 나누어 옮긴다. 사람을 이스라엘 사람으로 좁히지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.17",
+      "hebrew_sha256": "2ba164038faa68c40916783c57f78d91570227ed0b068e31540f4c00fd50ccb4",
+      "translations": {
+        "ko": "아버지나 어머니를 저주하는 자는 반드시 죽임을 당해야 한다.",
+        "en": "Whoever curses his father or his mother must be put to death."
+      },
+      "reason_ko": "15절과 짝을 이룬다.",
+      "strongest_objection_ko": "קִלֵּל은 \"가벼이 여기다, 업신여기다\"도 뜻한다. 20:12의 \"공경하다\"(무겁게 여기다)와 맞선다.",
+      "current_opinion_ko": "\"저주하다/curse\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.18",
+      "hebrew_sha256": "ee68203024ce1fa210c32ebc995465a7cadb7e63d009d3ef3520a46ade43cb6a",
+      "translations": {
+        "ko": "사람들이 다투다가 한 사람이 돌이나 주먹으로 이웃을 쳤는데, 그가 죽지는 않고 자리에 눕게 되었다가,",
+        "en": "When men quarrel and one strikes his neighbor with a stone or with his fist, and he does not die but is confined to his bed,"
+      },
+      "reason_ko": "\"다투다\"는 17:2의 말이다.",
+      "strongest_objection_ko": "אֶגְרֹף는 드문 말로 \"주먹\"으로 푼다.",
+      "current_opinion_ko": "19절로 이어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.21.19",
+      "hebrew_sha256": "dff487b10244b66b112bc69c760cac4f26e5152899efc0b7ef46409ca3e5f9af",
+      "translations": {
+        "ko": "일어나 지팡이를 짚고 밖에 나다니게 되면, 친 사람은 벌을 면할 것이다. 다만 그가 쉬는 동안의 손해를 물어 주고, 그를 온전히 낫게 해야 한다.",
+        "en": "then, if he gets up and walks about outside on his staff, the one who struck him shall be clear; only, he is to pay for the time he lost, and he is to have him fully healed."
+      },
+      "reason_ko": "앙갚음 대신 손해를 갚고 낫게 하는 책임을 지운다.",
+      "strongest_objection_ko": "שִׁבְתּוֹ는 \"그의 앉아 있음\"으로, 일하지 못한 때를 뜻한다. \"낫게 하다\"는 15:26의 \"고치다\"와 같은 낱말이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
