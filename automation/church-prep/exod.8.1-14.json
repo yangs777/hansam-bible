@@ -1,0 +1,340 @@
+{
+  "unit_id": "exod.8.1-14",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:42:04Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.8.1-14.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.8.4",
+        "question_ko": "MT \"여호와께서 개구리들을 떠나게 하시도록\"의 뜻은 같으나, 열어 본 칠십인역은 \"나를 위하여 기도하라\"(εὔξασθε περὶ ἐμοῦ)로 \"나를 위하여\"를 밝히고, 백성을 \"그들을\"(αὐτούς)로 받는다."
+      },
+      {
+        "verses": "Exod.8.5",
+        "question_ko": "MT \"저를 두고 영광을 누리십시오\"(הִתְפָּאֵר עָלַי) 대 열어 본 칠십인역 \"나에게 정해 주십시오\"(τάξαι πρός με). 각주 후보."
+      },
+      {
+        "verses": "Exod.8.6",
+        "question_ko": "MT \"여호와 우리 하나님 같은 이가 없다\"(אֵין כַּיהוָה אֱלֹהֵינוּ) 대 열어 본 칠십인역 \"주밖에 다른 이가 없다\"(οὐκ ἔστιν ἄλλος πλὴν Κυρίου). 각주 후보."
+      },
+      {
+        "verses": "Exod.8.8",
+        "question_ko": "MT \"그가 바로에게 두신/정한 개구리 일로\"(אֲשֶׁר־שָׂם לְפַרְעֹה) 대 열어 본 칠십인역 \"바로가 정한 대로 개구리의 기한에 관하여\"(περὶ τοῦ ὁρισμοῦ τῶν βατράχων, ὡς ἐτάξατο Φαραώ). 각주 후보."
+      },
+      {
+        "verses": "Exod.8.12",
+        "question_ko": "열어 본 칠십인역은 \"사람과 네발짐승에게도\"(ἔν τε τοῖς ἀνθρώποις, καὶ ἐν τοῖς τετράποσι)를 더한다. MT에는 13절에 가서 나온다."
+      },
+      {
+        "verses": "Exod.8.1-14",
+        "question_ko": "본문 차이가 아니라 절 번호의 차이이다. 히브리어 8:1-14는 많은 한국어·영어 성경의 8:5-18이다(OSHB 주: KJV Exod.8.5-18). 열어 본 칠십인역 페이지는 히브리어와 같이 센다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:40:16.264436+00:00",
+        "excerpt": "Exod.8.5 הִתְפָּאֵר עָלַי ; Exod.8.6 כִּי־אֵין כַּיהוָה אֱלֹהֵינוּ ; Exod.8.8 אֲשֶׁר־שָׂם לְפַרְעֹה ; Exod.8.11 וְהַכְבֵּד אֶת־לִבּוֹ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 8 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO08.htm",
+        "accessed_utc": "2026-12-23T10:34:55Z",
+        "excerpt": "4 εὔξασθε περὶ ἐμοῦ πρὸς Κύριον, καὶ περιελέτω τοὺς βατράχους ἀπʼ ἐμοῦ, καὶ ἀπὸ τοῦ ἐμοῦ λαοῦ· καὶ ἐξαποστελῶ αὐτοὺς ; 5 τάξαι πρὸς με πότε εὔξομαι περὶ σοῦ ; 6 ἵνα εἰδῇς ὅτι οὐκ ἔστιν ἄλλος πλὴν Κυρίου ; 8 περὶ τοῦ ὁρισμοῦ τῶν βατράχων, ὡς ἐτάξατο Φαραώ ; 12 καὶ ἔσονται σκνίφες ἔν τε τοῖς ἀνθρώποις, καὶ ἐν τοῖς τετράποσι, καὶ ἐν πάσῃ γῇ Αἰγύπτου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 5·6·8절은 칠십인역이 뜻을 달리 읽어 각주에 둔다. 4·12절의 차이는 기록만 하고 MT를 따른다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 모든 절의 complex_markup은 절 번호에 관한 OSHB 주이며 본문 차이가 아니다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "8:4 ko 떠나게 하는 이가 뒤바뀜",
+        "8:5 ko 명령형을 진술로 바꿈, \"언제로\"",
+        "8:5 en 부자연",
+        "8:6 en 말하는 이",
+        "8:8 en 주어 모호",
+        "8:8 설명 문장",
+        "8:9 en 부자연",
+        "8:13·14 같은 구절을 달리 옮김",
+        "8:14 en 하였다가 못 하였다로 읽힘",
+        "8:1-3 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "맞춤",
+        "고침",
+        "2·3절을 새로 씀. 1절은 7:19와 맞추려고 둠"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "8:8·13·14·6·9",
+        "8:4 헬라어 발췌가 끊김",
+        "8:3·4 en 기존 번역과 비슷(기억에 따른 지적)",
+        "8:5 en, 설명 단정"
+      ],
+      "fixed": [
+        "A와 같이",
+        "늘림",
+        "새로 씀",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.8.1",
+      "hebrew_sha256": "7ad6eceda56d7b0d8731c62e1cc3cfb9d33b866f0179158487a9194cf5d1bb5a",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"아론에게 말하여라. '형님의 지팡이를 든 손을 강들과 수로들과 못들 위에 뻗어, 개구리들이 이집트 땅으로 올라오게 하십시오.'\"",
+        "en": "YHWH said to Moses, \"Say to Aaron, 'Stretch out your hand with your staff over the rivers, over the canals, and over the pools, and bring up the frogs onto the land of Egypt.'\""
+      },
+      "reason_ko": "7:19의 강, 수로, 못이 다시 나온다.",
+      "strongest_objection_ko": "히브리어는 \"네 지팡이로 네 손을 뻗어라\"이다.",
+      "current_opinion_ko": "7:19와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:5이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.2",
+      "hebrew_sha256": "5d3bf434bb80c36a6331018ccd56eed33f932e293bf58cf058e71c8acccbee1e",
+      "translations": {
+        "ko": "아론이 이집트의 물 위에 손을 뻗으니, 개구리들이 올라와 이집트 땅을 덮었다.",
+        "en": "So Aaron held out his hand over the waters of Egypt, and up came the frogs, until they covered the land of Egypt."
+      },
+      "reason_ko": "명령이 그대로 이루어진다.",
+      "strongest_objection_ko": "히브리어는 여기서 \"개구리\"를 단수로 써서 떼 전체를 가리킨다.",
+      "current_opinion_ko": "복수로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:6이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.3",
+      "hebrew_sha256": "3366ccacce07f26f795b2fb05e7e1fa081dcc35c54e0e9ede63414b351a8c42f",
+      "translations": {
+        "ko": "그러나 마술사들도 자기들의 비술로 그와 같이 하여, 개구리들을 이집트 땅으로 올라오게 하였다.",
+        "en": "Yet the magicians, too, did so with their secret arts and brought frogs up onto the land of Egypt."
+      },
+      "reason_ko": "7:22와 같은 틀이다. 마술사들은 개구리를 없애지 않고 더 올라오게 한다.",
+      "strongest_objection_ko": "\"그러나\"는 뜻을 이으려고 고른 말이다.",
+      "current_opinion_ko": "같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:7이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.4",
+      "hebrew_sha256": "b4883c83ee211aa8495d7d2db29e7b83705e56c6783e8f8cd228351b93f51895",
+      "translations": {
+        "ko": "바로가 모세와 아론을 불러 말하였다. \"여호와께 간구하여, 그분이 나와 내 백성에게서 개구리들을 떠나게 하시도록 하여라. 그러면 내가 이 백성을 보내어 그들이 여호와께 제사를 드리게 하겠다.\"",
+        "en": "Then Pharaoh called for Moses and Aaron and said, \"Entreat YHWH to remove the frogs from me and from my people; then I will let the people go, and they may sacrifice to YHWH.\""
+      },
+      "reason_ko": "\"여호와를 알지 못한다\"던 바로(5:2)가 처음으로 여호와께 간구해 달라고 한다.",
+      "strongest_objection_ko": "\"떠나게 하다\"의 주어는 여호와이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:8이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.5",
+      "hebrew_sha256": "d5c859714f95f78c2ff5bd4eb6dcff9df04f7a8d026bb9d33bceb5137d4ee4b5",
+      "translations": {
+        "ko": "모세가 바로에게 말하였다. \"저를 두고 영광을 누리십시오. 제가 왕과 왕의 신하들과 왕의 백성을 위하여 언제로 정하여 간구하면, 개구리들이 왕과 왕의 집들에서 끊어지고 나일강에만 남겠습니까?\"",
+        "en": "Moses said to Pharaoh, \"The honor over me is yours: for what time shall I plead for you and for your servants and for your people, so that the frogs be cut off from you and from your houses, and be left only in the Nile?\""
+      },
+      "reason_ko": "때를 바로가 정하게 한다. 그 목적은 6절의 \"아시게 하려는 것\"에 나온다.",
+      "strongest_objection_ko": "הִתְפָּאֵר עָלַי는 \"나를 두고 자랑하라\"로, 정중한 양보인지 비꼬는 말인지 갈린다.",
+      "current_opinion_ko": "정중한 양보로 옮긴다.",
+      "reconsider_if_ko": "이 관용구에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "언제로 할지 정할 영예를 양보하는 말로 보인다. 열어 본 칠십인역은 \"저에게 정해 주십시오\"로 읽는다.",
+          "en": "Hebrew \"glory over me,\" apparently yielding the choice of time. The Septuagint text consulted has \"appoint for me.\""
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:9이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.6",
+      "hebrew_sha256": "69d2bd2ae2c4df5d0d4e682f7491da4ed4b43d6a891adafd31f8ea3ef007aead",
+      "translations": {
+        "ko": "바로가 말하였다. \"내일로 하여라.\" 모세가 말하였다. \"왕의 말씀대로 될 것입니다. 여호와 우리 하나님 같은 분이 없음을 왕께서 아시게 하려는 것입니다.",
+        "en": "Pharaoh said, \"For tomorrow.\" And Moses said, \"It will be as you say, so that you may know that there is no one like YHWH our God."
+      },
+      "reason_ko": "\"알다\"가 5:2, 7:17에 이어 다시 나온다.",
+      "strongest_objection_ko": "히브리어에는 \"바로\"와 \"모세\"라는 이름이 없다.",
+      "current_opinion_ko": "말하는 이를 밝힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"주밖에 다른 이가 없음을\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"that there is no other besides the Lord.\""
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:10이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.7",
+      "hebrew_sha256": "dc01400c3ac19b15f9c7216a50722d54523cb033bc44bfdca277b9d57e48d9a3",
+      "translations": {
+        "ko": "개구리들이 왕과 왕의 집들과 왕의 신하들과 왕의 백성에게서 떠나고, 나일강에만 남을 것입니다.\"",
+        "en": "The frogs will leave you and your houses and your servants and your people; only in the Nile will they be left.\""
+      },
+      "reason_ko": "5절의 말이 약속으로 바뀐다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "네 대상을 다 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:11이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.8",
+      "hebrew_sha256": "d9ad22b3bfd9893fb4170f89a8b3a5959752d763ee9d8f9dc4131d1d534fc460",
+      "translations": {
+        "ko": "모세와 아론이 바로에게서 나왔다. 모세는 여호와께서 바로에게 두신 개구리들의 일로 여호와께 부르짖었다.",
+        "en": "Moses and Aaron went out from Pharaoh, and Moses cried out to YHWH about the matter of the frogs that YHWH had set upon Pharaoh."
+      },
+      "reason_ko": "\"부르짖다\"(צָעַק)는 5:8, 15에서 이스라엘 사람들의 부르짖음에 쓰인 말이다.",
+      "strongest_objection_ko": "אֲשֶׁר־שָׂם의 주어가 여호와인지 모세인지 밝히지 않는다. 모세가 바로에게 정해 준 때를 가리킬 수도 있다.",
+      "current_opinion_ko": "여호와로 보아 이름을 보충하고, 각주에 다른 읽기를 둔다.",
+      "reconsider_if_ko": "주어를 가릴 근거가 더 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그가 바로와 정한 대로\". 열어 본 칠십인역은 \"바로가 정한 대로, 개구리의 기한에 관하여\"로 읽는다.",
+          "en": "Or \"as he had agreed with Pharaoh.\" The Septuagint text consulted has \"about the time set for the frogs, as Pharaoh had appointed.\""
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:12이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.9",
+      "hebrew_sha256": "3899427dc3cffaead26d7007dbf72b462a52dc0b0fd2109275f9a491ea797aaf",
+      "translations": {
+        "ko": "여호와께서 모세의 말대로 하시니, 집들과 뜰들과 밭들에서 개구리들이 죽었다.",
+        "en": "YHWH did as Moses had said, and the frogs in the houses, in the courtyards, and in the fields died."
+      },
+      "reason_ko": "6절의 \"왕의 말씀대로\"가 \"모세의 말대로\"로 이어진다.",
+      "strongest_objection_ko": "\"떠난다\"던 개구리들이 죽어서 없어진다.",
+      "current_opinion_ko": "적힌 대로 둔다. 글자대로는 \"집들에서, 뜰들에서, 밭들에서 죽었다\"이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:13이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.10",
+      "hebrew_sha256": "9b86f0cac45116956e1f2f35de445d2c59a84184c64d677be5f8e4f426d3324b",
+      "translations": {
+        "ko": "사람들이 그것들을 무더기 무더기로 쌓으니, 땅이 악취를 냈다.",
+        "en": "They piled them up, heaps upon heaps, and the land stank."
+      },
+      "reason_ko": "\"악취\"는 7:18, 21의 나일강과 같은 말이다.",
+      "strongest_objection_ko": "\"사람들이\"는 보충한 주어이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:14이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.11",
+      "hebrew_sha256": "1897bef527218ba22afcc3701d57e58cbe04aaed724c6ed9c2210808604b5a0c",
+      "translations": {
+        "ko": "그러나 바로는 숨 돌릴 틈이 생긴 것을 보고 자기 마음을 무겁게 하여, 그들의 말을 듣지 않았다. 여호와께서 말씀하신 대로였다.",
+        "en": "But when Pharaoh saw that there was relief, he made his heart heavy and did not listen to them, just as YHWH had said."
+      },
+      "reason_ko": "הַכְבֵּד \"무겁게 하다\"의 주어는 여기서 바로 자신이다. 7:14의 \"무겁다\"와 같은 어근이다.",
+      "strongest_objection_ko": "한국어 \"마음을 무겁게 하다\"는 걱정하게 한다는 뜻으로 읽힐 수 있다.",
+      "current_opinion_ko": "7:14와 같은 말로 두고 각주로 알린다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 동사의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "고집스럽게 버텼다는 뜻이다.",
+          "en": "That is, he made himself obstinate."
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:15이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.12",
+      "hebrew_sha256": "52f768afe0a1dd805fde87cef8cd8f687f266fa54169612d33afb82a2c30d467",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"아론에게 말하여라. '형님의 지팡이를 뻗어 땅의 티끌을 치십시오.' 그러면 그것이 이집트 온 땅에서 작은 벌레가 될 것이다.\"",
+        "en": "YHWH said to Moses, \"Say to Aaron, 'Stretch out your staff and strike the dust of the ground,' and it will become gnats in all the land of Egypt.\""
+      },
+      "reason_ko": "바로에게 미리 알리지 않고 재앙이 온다.",
+      "strongest_objection_ko": "כִּנִּם이 각다귀인지 이인지 모기인지 확실하지 않다. 끝말이 아론에게 할 말에 드는지도 표시가 없다.",
+      "current_opinion_ko": "한국어는 넓게 \"작은 벌레\", 영어는 \"gnats\"로 둔다.",
+      "reconsider_if_ko": "낱말의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "어떤 벌레인지 확실하지 않다. \"이\"나 \"모기\"로 보기도 한다.",
+          "en": "The exact insect is uncertain; \"lice\" and \"mosquitoes\" have also been proposed."
+        }
+      ],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:16이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.13",
+      "hebrew_sha256": "d840c5e62f948d9e55e73c212dbb7f38ba80d7ea497fe37bcc390c6142cd2094",
+      "translations": {
+        "ko": "그들이 그대로 하였다. 아론이 지팡이를 든 손을 뻗어 땅의 티끌을 치니, 작은 벌레가 사람과 짐승에게 있게 되었다. 이집트 온 땅에서 땅의 티끌이 모두 작은 벌레가 되었다.",
+        "en": "They did so. Aaron stretched out his hand with his staff and struck the dust of the ground, and gnats were upon people and animals. All the dust of the ground became gnats in all the land of Egypt."
+      },
+      "reason_ko": "\"티끌\"과 \"이집트 온 땅\"이 12절에 이어 되풀이된다.",
+      "strongest_objection_ko": "הַכִּנָּם은 단수로 떼를 가리키고, 뒤에는 복수가 쓰인다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:17이다. Qere/Ketiv나 본문 차이가 아니다."
+    },
+    {
+      "id": "Exod.8.14",
+      "hebrew_sha256": "2aebc395f9f390266e2448b1672484fa6709cb08bd86f86f401f12d934b57e16",
+      "translations": {
+        "ko": "마술사들도 자기들의 비술로 작은 벌레를 나오게 하려고 그와 같이 하였으나, 하지 못하였다. 작은 벌레가 사람과 짐승에게 있었다.",
+        "en": "The magicians, too, tried with their secret arts to bring forth gnats, but they could not. And the gnats were upon people and animals."
+      },
+      "reason_ko": "마술사들이 처음으로 실패한다. 끝 구절은 13절과 같은 말이다. 히브리어는 \"그와 같이 하였으나\"이며, 영어는 \"tried\"로 풀었다.",
+      "strongest_objection_ko": "הוֹצִיא는 \"나오게 하다\"이며 \"몰아내다\"로도 읽을 수 있다.",
+      "current_opinion_ko": "앞에서 흉내 낸 일들과 같이 \"나오게 하다\"로 본다.",
+      "reconsider_if_ko": "\"몰아내다\"로 볼 근거가 있을 때.",
+      "footnote_candidates": [],
+      "hard_points_ko": "complex_markup은 절 번호에 관한 OSHB 주이다. 이 절은 많은 한국어·영어 성경에서 8:18이다. Qere/Ketiv나 본문 차이가 아니다."
+    }
+  ]
+}
