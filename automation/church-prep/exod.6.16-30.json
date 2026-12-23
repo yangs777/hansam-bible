@@ -1,0 +1,320 @@
+{
+  "unit_id": "exod.6.16-30",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:36:26Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.6.16-30.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.6.20",
+        "question_ko": "MT \"그의 고모 요게벳\"(דֹּדָתוֹ) 대 열어 본 칠십인역 \"그의 아버지의 형제의 딸 요게벳\"(θυγατέρα τοῦ ἀδελφοῦ τοῦ πατρὸς αὐτοῦ). 각주 후보."
+      },
+      {
+        "verses": "Exod.6.20",
+        "question_ko": "열어 본 칠십인역은 태어난 이에 \"그들의 누이 미리암\"(Μαριὰμ τὴν ἀδελφὴν αὐτῶν)을 더한다. 각주 후보."
+      },
+      {
+        "verses": "Exod.6.20",
+        "question_ko": "아므람의 나이: MT \"백삼십칠 년\" 대 열어 본 칠십인역 \"백삼십이 년\"(ἑκατὸν τριάκοντα δύο). 각주 후보."
+      },
+      {
+        "verses": "Exod.6.27",
+        "question_ko": "MT \"바로 이 모세와 아론\" 대 열어 본 칠십인역 \"아론 자신과 모세\"(αὐτὸς Ἀαρὼν καὶ Μωυσὴς). 이름의 차례가 다르다. 또 MT \"이끌어 내려고\" 대 칠십인역 \"그들이 이끌어 냈다\"(ἐξήγαγον), MT \"이집트에서\" 대 칠십인역 \"이집트 땅에서\"(ἐκ γῆς Αἰγύπτου)."
+      },
+      {
+        "verses": "Exod.6.30",
+        "question_ko": "MT \"입술에 할례받지 못한\"(עֲרַל שְׂפָתַיִם) 대 열어 본 칠십인역 \"목소리가 약한\"(ἰσχνόφωνος). 칠십인역은 12절(ἄλογος)과 다른 낱말을 쓴다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:34:50.571960+00:00",
+        "excerpt": "Exod.6.20 וַיִּקַּח עַמְרָם אֶת־יוֹכֶבֶד דֹּדָתוֹ לוֹ לְאִשָּׁה ; Exod.6.20 שֶׁבַע וּשְׁלֹשִׁים וּמְאַת שָׁנָה ; Exod.6.27 הוּא מֹשֶׁה וְאַהֲרֹן (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 6 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO06.htm",
+        "accessed_utc": "2026-12-23T10:30:39Z",
+        "excerpt": "12 ἐγὼ δὲ ἄλογός εἰμι ; 20 τὴν Ἰωχαβὲδ, θυγατέρα τοῦ ἀδελφοῦ τοῦ πατρὸς αὐτοῦ, ἑαυτῷ εἰς γυναῖκα … τόν τε Ἀαρὼν καὶ τὸν Μωυσῆν, καὶ Μαριὰμ τὴν ἀδελφὴν αὐτῶν· τὰ δὲ ἔτη τῆς ζωῆς Ἀμβρὰμ, ἑκατὸν τριάκοντα δύο ἔτη ; 27 καὶ ἐξήγαγον τοὺς υἱοὺς Ἰσραὴλ ἐκ γῆς Αἰγύπτου αὐτὸς Ἀαρὼν καὶ Μωυσὴς ; 30 ἰδοὺ ἐγὼ ἰσχνόφωνός εἰμι",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 20절에서 칠십인역은 요게벳을 고모가 아니라 사촌으로 읽는다. 뒤의 율법에 비추어 껄끄러운 혼인을 피한 것일 수 있으므로 MT의 \"고모\"를 따르고 각주에 둔다. 미리암의 이름과 아므람의 나이도 각주에 둔다. 27·30절의 차이는 기록만 하고 MT를 따른다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "6:26 ko \"그들에게\" 누락, 말하는 이가 뒤바뀌어 읽힘",
+        "6:25 en 뜻 불분명, ko/en 차이",
+        "6:28 en 문장이 끝나지 않음",
+        "6:17-24 en 동사 없음, 기존 번역과 비슷(기억에 따른 지적)",
+        "6:19·25 ko 부사 걸림",
+        "6:20 고모로 본 까닭이 약함",
+        "6:27·30 평가 없음",
+        "6:30 12절 헬라어 발췌 없음"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "새로 씀",
+        "고침",
+        "고침",
+        "추가",
+        "추가"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "6:26·25·20·27·30",
+        "6:28 단락 표시(פ) 언급 없음",
+        "6:27 \"이집트 땅\" 차이 누락",
+        "6:23 ko 이름 묶음"
+      ],
+      "fixed": [
+        "A와 같이",
+        "밝힘",
+        "추가",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.6.16",
+      "hebrew_sha256": "f2b21de76ce80fe2e6cb501cb14dec34db260e2789bbd90a0bdc8783e1fedbe0",
+      "translations": {
+        "ko": "레위의 아들들의 이름은 그 계보대로 이러하다. 게르손과 고핫과 므라리이다. 레위가 산 햇수는 백삼십칠 년이었다.",
+        "en": "These are the names of the sons of Levi by their generations: Gershon and Kohath and Merari. The years of Levi's life were one hundred and thirty-seven years."
+      },
+      "reason_ko": "르우벤, 시므온에 이어 레위에 이르러 나이까지 적는다.",
+      "strongest_objection_ko": "תּוֹלְדֹת는 \"계보, 난 차례\"이다.",
+      "current_opinion_ko": "\"계보/generations\"로 둔다.",
+      "reconsider_if_ko": "채택본이 תּוֹלְדֹת의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.17",
+      "hebrew_sha256": "60252f74d197e582d63c5e7b0004ec0956eaec05b22b09bbf2c7a76ad54bbb1a",
+      "translations": {
+        "ko": "게르손의 아들들은 그 가문대로 립니와 시므이이다.",
+        "en": "Gershon's sons, by their clans, were Libni and Shimei."
+      },
+      "reason_ko": "\"가문대로\"는 14-15절의 \"가문들\"과 같은 낱말이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "이름만 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.18",
+      "hebrew_sha256": "8c886d36c1cae077d14593d52ba9ff46063895f58af9cf25b4caae570f1366f0",
+      "translations": {
+        "ko": "고핫의 아들들은 아므람과 이스할과 헤브론과 웃시엘이다. 고핫이 산 햇수는 백삼십삼 년이었다.",
+        "en": "Kohath's sons were Amram and Izhar and Hebron and Uzziel. The years of Kohath's life were one hundred and thirty-three years."
+      },
+      "reason_ko": "아므람의 계열로 좁혀 간다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "이름만 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.19",
+      "hebrew_sha256": "163bbb2600d86f017e5b4f0be7587b8c4a55766edfcb629df8f2fda91af97c42",
+      "translations": {
+        "ko": "므라리의 아들들은 말리와 무시이다. 이들이 계보에 따른 레위 사람의 가문들이다.",
+        "en": "Merari's sons were Mahli and Mushi. These are the clans of the Levites by their generations."
+      },
+      "reason_ko": "16절의 \"계보대로\"가 되풀이되어 앞뒤를 묶는다.",
+      "strongest_objection_ko": "הַלֵּוִי는 단수로 \"레위 사람\"이다.",
+      "current_opinion_ko": "집합을 뜻하는 단수로 본다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.20",
+      "hebrew_sha256": "c966f5f9492f45200391dad5999e43eb00859cf925211623e70429601afeecb7",
+      "translations": {
+        "ko": "아므람은 자기 고모 요게벳을 아내로 맞았고, 요게벳은 그에게 아론과 모세를 낳아 주었다. 아므람이 산 햇수는 백삼십칠 년이었다.",
+        "en": "Amram took Jochebed, his father's sister, as his wife, and she bore him Aaron and Moses. The years of Amram's life were one hundred and thirty-seven years."
+      },
+      "reason_ko": "2:1에서 이름 없이 나온 두 사람의 이름이 여기서 밝혀진다.",
+      "strongest_objection_ko": "דֹּדָה는 \"아버지의 누이\"나 \"아버지 형제의 아내\"를 뜻할 수 있다. 2:1이 그를 \"레위의 딸\"이라 하므로 아버지의 누이일 가능성이 더 크다고 본다.",
+      "current_opinion_ko": "MT를 따른다.",
+      "reconsider_if_ko": "다른 읽기를 가진 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그의 아버지의 형제의 딸 요게벳\"으로 읽는다.",
+          "en": "The Septuagint text consulted has \"Jochebed, daughter of his father's brother.\""
+        },
+        {
+          "ko": "열어 본 칠십인역은 \"그들의 누이 미리암\"을 더하고, 아므람의 나이를 \"백삼십이 년\"으로 읽는다.",
+          "en": "The Septuagint text consulted adds \"and Miriam their sister\" and gives Amram's years as one hundred and thirty-two."
+        }
+      ]
+    },
+    {
+      "id": "Exod.6.21",
+      "hebrew_sha256": "4186d0ba4b020ec5d13052ad9b21ca83b71c3c51cfbf7a54491566ac0b23178d",
+      "translations": {
+        "ko": "이스할의 아들들은 고라와 네벡과 시그리이다.",
+        "en": "Izhar's sons were Korah and Nepheg and Zichri."
+      },
+      "reason_ko": "고라의 이름이 여기서 처음 이스라엘 족보에 나온다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "이름만 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.22",
+      "hebrew_sha256": "650a78091a6514b811b5e59ac444668326fe0a38af9136ed8c222b8d8d3d1412",
+      "translations": {
+        "ko": "웃시엘의 아들들은 미사엘과 엘사반과 시드리이다.",
+        "en": "Uzziel's sons were Mishael and Elzaphan and Sithri."
+      },
+      "reason_ko": "18절의 차례에서 헤브론의 아들들은 나오지 않는다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "이름만 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.23",
+      "hebrew_sha256": "74d1a1087ee5390105b5067bf97b1f4ff914ce979e52c336ab1333d2d85bbd76",
+      "translations": {
+        "ko": "아론은 암미나답의 딸이며 나손의 누이인 엘리세바를 아내로 맞았고, 엘리세바는 그에게 나답과 아비후, 엘르아살과 이다말을 낳아 주었다.",
+        "en": "Aaron took Elisheba, daughter of Amminadab and sister of Nahshon, as his wife, and she bore him Nadab and Abihu, Eleazar and Ithamar."
+      },
+      "reason_ko": "혼인과 낳음의 말이 20절과 같은 틀이다.",
+      "strongest_objection_ko": "אָחוֹת는 누나인지 여동생인지 밝히지 않는다.",
+      "current_opinion_ko": "\"누이/sister\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.24",
+      "hebrew_sha256": "10330462c59670fae3f5bc1228e0f86a25c6841907bb77a298eb2f860deba5ab",
+      "translations": {
+        "ko": "고라의 아들들은 앗실과 엘가나와 아비아삽이다. 이들이 고라 사람의 가문들이다.",
+        "en": "Korah's sons were Assir and Elkanah and Abiasaph. These are the clans of the Korahites."
+      },
+      "reason_ko": "21절의 고라에서 이어진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "이름만 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.25",
+      "hebrew_sha256": "b80eb50fdb48a01ceea44a99d7f9f76df611ba9bfddc6f5d1afe63b33c8bc22e",
+      "translations": {
+        "ko": "아론의 아들 엘르아살은 부디엘의 딸들 가운데 한 사람을 아내로 맞았고, 그 여자는 그에게 비느하스를 낳아 주었다. 이들이 레위 사람들의 가문별 조상 집안 우두머리들이다.",
+        "en": "Eleazar, Aaron's son, took one of the daughters of Putiel as his wife, and she bore him Phinehas. These are the heads of the fathers' houses of the Levites, by their clans."
+      },
+      "reason_ko": "14절의 \"조상 집안의 우두머리들\"로 돌아가 족보를 닫는다.",
+      "strongest_objection_ko": "히브리어는 \"아버지들의 우두머리들\"로 \"집안\"이 없다. 두 언어 모두 14절에 맞추어 보충했다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.26",
+      "hebrew_sha256": "e029931362b1f534356a79152dd80b6571ec3b6be60f7a4df1a0a9b44fdefa2f",
+      "translations": {
+        "ko": "여호와께서 \"이스라엘 자손을 그 부대대로 이집트 땅에서 이끌어 내어라\" 하고 말씀하신 것은 바로 이 아론과 모세에게였다.",
+        "en": "It is this Aaron and Moses to whom YHWH said, \"Bring the children of Israel out of the land of Egypt by their divisions.\""
+      },
+      "reason_ko": "족보의 목적이 드러난다. 여기서는 아론이 먼저이다.",
+      "strongest_objection_ko": "צְבָאוֹת는 \"군대, 부대\"이다. 대명사 הוּא는 단수인데 두 사람을 받는다.",
+      "current_opinion_ko": "\"부대대로/by their divisions\"로 둔다.",
+      "reconsider_if_ko": "채택본이 7:4와 12장의 같은 낱말을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.27",
+      "hebrew_sha256": "70f33d276e576d03d27109cf20aaf064de99d50c5c42e0d48fa553cfd134606d",
+      "translations": {
+        "ko": "이스라엘 자손을 이집트에서 이끌어 내려고 이집트 왕 바로에게 말한 이들이 그들이다. 바로 이 모세와 아론이다.",
+        "en": "They are the ones who spoke to Pharaoh king of Egypt, to bring the children of Israel out of Egypt: this Moses and Aaron."
+      },
+      "reason_ko": "26절과 이름의 차례가 뒤바뀌어 앞뒤로 감싼다.",
+      "strongest_objection_ko": "הַמְדַבְּרִים은 분사로 \"말하는 이들\"이다.",
+      "current_opinion_ko": "지난 일로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.28",
+      "hebrew_sha256": "9d11b649815f2d782bcf0c3bfb0eb27be13edf13059fccd6102b9a66dd89331f",
+      "translations": {
+        "ko": "여호와께서 이집트 땅에서 모세에게 말씀하시던 날이었다.",
+        "en": "This was on the day when YHWH spoke to Moses in the land of Egypt."
+      },
+      "reason_ko": "족보에서 이야기로 돌아온다.",
+      "strongest_objection_ko": "문장이 끝나지 않고 29절로 이어진다고 볼 수도 있다. 다만 패킷에는 28절 뒤에 단락 표시(פ)가 있다.",
+      "current_opinion_ko": "단락 표시에 따라 두 언어 모두 끊는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.29",
+      "hebrew_sha256": "52026a2ac39a079f147399156648555b069c31fe1cae00affdad590c5a69b761",
+      "translations": {
+        "ko": "여호와께서 모세에게 이르셨다. \"나는 여호와이다. 내가 너에게 말하는 모든 것을 이집트 왕 바로에게 말하여라.\"",
+        "en": "YHWH spoke to Moses, saying, \"I am YHWH. Speak to Pharaoh king of Egypt everything that I am speaking to you.\""
+      },
+      "reason_ko": "2절의 \"나는 여호와이다\"와 11절의 명령이 되풀이된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "되풀이되는 말을 같게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.30",
+      "hebrew_sha256": "34dc6182b0f67d106176ac66efde3e70f94232218dbfd7070bd0f64211e847d8",
+      "translations": {
+        "ko": "모세가 여호와 앞에서 말하였다. \"보십시오, 저는 입술에 할례받지 못한 사람입니다. 바로가 어떻게 제 말을 듣겠습니까?\"",
+        "en": "But Moses said before YHWH, \"Look, I am a man of uncircumcised lips; how then will Pharaoh listen to me?\""
+      },
+      "reason_ko": "12절의 말이 차례를 바꾸어 되풀이된다.",
+      "strongest_objection_ko": "\"사람/man\"은 보충한 말이다.",
+      "current_opinion_ko": "12절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "채택본이 12절을 풀어 옮기기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "말을 제대로 하지 못한다는 뜻으로 보인다.",
+          "en": "That is, apparently, unable to speak well."
+        }
+      ]
+    }
+  ]
+}
