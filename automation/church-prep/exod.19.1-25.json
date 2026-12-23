@@ -1,0 +1,463 @@
+{
+  "unit_id": "exod.19.1-25",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:31:08Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.19.1-25.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.19.3",
+        "question_ko": "MT \"하나님께로 올라갔다\"(אֶל־הָאֱלֹהִים) 대 열어 본 칠십인역 \"하나님의 산으로 올라갔다\"(εἰς τὸ ὄρος τοῦ Θεοῦ)."
+      },
+      {
+        "verses": "Exod.19.5-6",
+        "question_ko": "MT \"귀한 소유\"(סְגֻלָּה) 대 열어 본 칠십인역 \"특별한 소유의 백성\"(λαὸς περιούσιος), MT \"제사장들의 나라\"(מַמְלֶכֶת כֹּהֲנִים) 대 열어 본 칠십인역 \"왕의(또는 왕다운) 제사장단\"(βασίλειον ἱεράτευμα). 뒤의 것은 각주 후보."
+      },
+      {
+        "verses": "Exod.19.13",
+        "question_ko": "MT \"숫양 뿔 소리가 길게 울릴 때\"(בִּמְשֹׁךְ הַיֹּבֵל) 대 열어 본 칠십인역 \"소리들과 나팔들과 구름이 산에서 떠날 때\"(ὅταν αἱ φωναὶ καὶ αἱ σάλπιγγες καὶ ἡ νεφέλη ἀπέλθῃ ἀπὸ τοῦ ὄρους). 언제 산에 오를 수 있는지가 달라진다."
+      },
+      {
+        "verses": "Exod.19.18",
+        "question_ko": "MT \"온 산이 크게 떨었다\"(כָּל־הָהָר) 대 열어 본 칠십인역 \"온 백성이 크게 놀랐다\"(ἐξέστη πᾶς ὁ λαὸς σφόδρα). 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:29:09.617644+00:00",
+        "excerpt": "Exod.19.6 וְאַתֶּם תִּהְיוּ־לִי מַמְלֶכֶת כֹּהֲנִים וְגוֹי קָדוֹשׁ ; Exod.19.13 בִּמְשֹׁךְ הַיֹּבֵל הֵמָּה יַעֲלוּ בָהָר ; Exod.19.18 וַיֶּחֱרַד כָּל־הָהָר מְאֹד (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 19 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO19.htm",
+        "accessed_utc": "2026-12-23T12:29:16Z",
+        "excerpt": "3 Καὶ Μωυσῆς ἀνέβη εἰς τὸ ὄρος τοῦ Θεοῦ ; 5 ἔσεσθέ μοι λαὸς περιούσιος ἀπὸ πάντων τῶν ἐθνῶν ; 6 Ὑμεῖς δὲ ἔσεσθέ μοι βασίλειον ἱεράτευμα καὶ ἔθνος ἅγιον ; 13 ὅταν αἱ φωναὶ καὶ αἱ σάλπιγγες καὶ ἡ νεφέλη ἀπέλθῃ ἀπὸ τοῦ ὄρους ; 18 καὶ ἐξέστη πᾶς ὁ λαὸς σφόδρα",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 장은 모두 MT를 따른다. 6절과 18절은 뜻이 크게 달라 칠십인역을 각주 후보로 둔다. 18절의 \"백성\"은 16절과 맞춘 것일 수 있다. 3절은 사람이 하나님께로 올라갔다는 말을 누그러뜨린 것일 수 있다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "19:1·24 en 어색함",
+        "19:4 ko 힘주는 \"너희\"",
+        "19:15 ko \"사흘을\"",
+        "19:6 노트가 다른 읽기와 어긋남",
+        "19:13 ko 까닭 누락, 노트가 지나침, en 대명사",
+        "19:8 ko \"모두\"의 자리가 모호함"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "19:21 OSHB 분석과 다른 번역",
+        "19:25 en 끊긴 말이 가려짐",
+        "19:12 ko/en 말의 힘이 다름, 19:1 \"바로\"",
+        "19:15 ko, 다른 읽기",
+        "19:13 \"산으로\"와 12절의 \"산에\"가 달라 어긋남이 가려짐",
+        "19:4·6·17·18 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "밝힘",
+        "고침",
+        "고침",
+        "고치고 각주를 더함",
+        "고침",
+        "새로 씀"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.19.1",
+      "hebrew_sha256": "34ca74e612d915e144eb114f725eee9247d08bc05bdfc71f53763889475c84b6",
+      "translations": {
+        "ko": "이스라엘 자손이 이집트 땅에서 나온 뒤 셋째 달, 그날에 그들이 시내 광야에 이르렀다.",
+        "en": "In the third month after the children of Israel went out from the land of Egypt, on that day, they came to the wilderness of Sinai."
+      },
+      "reason_ko": "16:1처럼 이집트를 나온 때부터 헤아린다.",
+      "strongest_objection_ko": "\"그날\"(히브리어 \"이날\")이 셋째 달의 초하루인지 밝히지 않는다. חֹדֶשׁ는 \"초하루\"도 뜻한다.",
+      "current_opinion_ko": "날짜를 정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.2",
+      "hebrew_sha256": "f06e3b1e8d1889d6ea315f4aef36af56390aae03cc2e155b7e0e6d14d5f1ed7b",
+      "translations": {
+        "ko": "그들은 르비딤을 떠나 시내 광야에 이르러 그 광야에 진을 쳤다. 이스라엘은 거기 산 맞은편에 진을 쳤다.",
+        "en": "They set out from Rephidim, came to the wilderness of Sinai, and camped in the wilderness; and there Israel camped, facing the mountain."
+      },
+      "reason_ko": "\"진을 치다\"가 두 번 나온다. 앞은 복수, 뒤는 단수이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "되풀이를 줄이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.3",
+      "hebrew_sha256": "f6bd504f2efb0783be3f50ab9700c85af72156db8952c01431e219f5b0998410",
+      "translations": {
+        "ko": "모세가 하나님께로 올라가니, 여호와께서 산에서 그를 불러 말씀하셨다. \"너는 야곱의 집에 이렇게 말하고, 이스라엘 자손에게 알려라.",
+        "en": "Moses went up to God, and YHWH called to him from the mountain: \"This is what you are to say to the house of Jacob and declare to the children of Israel:"
+      },
+      "reason_ko": "\"야곱의 집\"과 \"이스라엘 자손\"이 짝을 이룬다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "MT를 따라 \"하나님께로\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.4",
+      "hebrew_sha256": "ef29001995483e7b726514f044ce6d6b2c75684960a9a35a417e857fed193fa6",
+      "translations": {
+        "ko": "'내가 이집트에 한 일과, 내가 너희를 독수리 날개 위에 싣고 나에게로 데려온 것을 너희가 직접 보았다.",
+        "en": "'You have seen for yourselves what I did to Egypt, and how I carried you on the wings of eagles and brought you to me."
+      },
+      "reason_ko": "데려온 곳이 산이 아니라 \"나에게로\"이다.",
+      "strongest_objection_ko": "נֶשֶׁר는 독수리로도 큰 수리로도 푼다.",
+      "current_opinion_ko": "\"독수리/eagles\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.5",
+      "hebrew_sha256": "8867191dcc8e345cab6694816140ee213a2f14fea97705c1eff200489a26d20e",
+      "translations": {
+        "ko": "이제 너희가 참으로 내 목소리를 듣고 내 언약을 지키면, 너희는 모든 민족 가운데서 나의 귀한 소유가 될 것이다. 온 땅이 내 것이기 때문이다.",
+        "en": "And now, if you will truly listen to my voice and keep my covenant, you will be my treasured possession out of all the peoples; for all the earth is mine."
+      },
+      "reason_ko": "סְגֻלָּה는 따로 간직한 귀한 재산이다. 온 땅이 여호와의 것이라는 말과 함께 나온다.",
+      "strongest_objection_ko": "כִּי는 \"비록 온 땅이 내 것이지만\"으로도 읽힌다.",
+      "current_opinion_ko": "까닭으로 옮기고 다른 읽기를 각주에 둔다. 다른 민족을 낮추는 말은 본문에 없다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"온 땅이 내 것이지만\".",
+          "en": "Or \"though all the earth is mine.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.19.6",
+      "hebrew_sha256": "4526d3036bcf928bd5709262fd98a6cf01bbd6ec77d8ff91470f8fa41f5f4851",
+      "translations": {
+        "ko": "그리고 너희는 나에게 제사장들의 나라, 거룩한 민족이 될 것이다.' 이것이 네가 이스라엘 자손에게 할 말이다.\"",
+        "en": "And you, you will be to me a kingdom of priests, a holy nation.' These are the words for you to speak to the children of Israel.\""
+      },
+      "reason_ko": "\"너희\"는 온 백성을 가리키며, \"제사장들의 나라\"와 \"거룩한 민족\"이 나란히 놓인다.",
+      "strongest_objection_ko": "מַמְלֶכֶת כֹּהֲנִים은 \"제사장들로 이루어진 나라\"로도 \"제사장들이 다스리는 나라\"로도 읽힌다.",
+      "current_opinion_ko": "\"제사장들의 나라/kingdom of priests\"로 두 뜻을 열어 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"왕의 제사장단\"으로 읽는다.",
+          "en": "The Septuagint text consulted has \"a royal priesthood.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.19.7",
+      "hebrew_sha256": "a97dde9001fed3075b0f240186902fb50b1b0ccfa1f4d4be172eaf9fff283f11",
+      "translations": {
+        "ko": "모세가 가서 백성의 장로들을 부르고, 여호와께서 그에게 명령하신 이 모든 말씀을 그들 앞에 내놓았다.",
+        "en": "So Moses came and called the elders of the people, and set before them all these words that YHWH had commanded him."
+      },
+      "reason_ko": "장로들이 백성을 대신하여 듣는다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"앞에 내놓다/set before\"의 그림을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.8",
+      "hebrew_sha256": "59396af1f8dbb9d358accaca059d26420d79e3108a92cd0ababad38e42832fc2",
+      "translations": {
+        "ko": "온 백성이 다 함께 대답하였다. \"여호와께서 말씀하신 모든 것을 우리가 하겠습니다.\" 모세가 백성의 말을 여호와께 전하였다.",
+        "en": "All the people answered as one and said, \"All that YHWH has spoken we will do.\" And Moses brought the words of the people back to YHWH."
+      },
+      "reason_ko": "언약의 내용을 자세히 듣기 전에 백성이 대답한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.9",
+      "hebrew_sha256": "893829b5bab9df9ebea666be9d12fb912dc874da8dd9caa807ac65099da3cc64",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"보아라, 내가 짙은 구름 가운데서 너에게 온다. 이는 내가 너와 말할 때에 백성이 듣고, 또 너를 영원히 믿게 하려는 것이다.\" 모세가 백성의 말을 여호와께 알렸다.",
+        "en": "YHWH said to Moses, \"Look, I am coming to you in the thickness of the cloud, so that the people may hear when I speak with you, and may also believe in you forever.\" Then Moses told the words of the people to YHWH."
+      },
+      "reason_ko": "\"믿다\"는 14:31의 말이다. 거기서도 백성이 모세를 믿었다.",
+      "strongest_objection_ko": "마지막 문장은 8절 끝과 거의 같다. 되풀이인지 다른 말을 전한 것인지 밝히지 않는다.",
+      "current_opinion_ko": "되풀이를 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.10",
+      "hebrew_sha256": "cca90a90b2874fbd4f3b6eaa9253d0ffcf72c1204500dcadecbff2d8d7d4d530",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"백성에게 가서 오늘과 내일 그들을 거룩하게 하고, 그들이 옷을 빨게 하여라.",
+        "en": "YHWH said to Moses, \"Go to the people and make them holy today and tomorrow, and have them wash their clothes."
+      },
+      "reason_ko": "\"거룩하게 하다\"는 13:2의 말이며 6절의 \"거룩한 민족\"과 이어진다.",
+      "strongest_objection_ko": "어떻게 거룩하게 하는지는 옷을 빠는 일과 15절의 말 밖에는 밝히지 않는다.",
+      "current_opinion_ko": "\"거룩하게 하다/make holy\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.11",
+      "hebrew_sha256": "f093ec9cede2a222398050c22b8b36d6833f16438a67f6a123e87c0c0ac93c42",
+      "translations": {
+        "ko": "그들은 셋째 날을 위하여 준비하고 있어야 한다. 셋째 날에 온 백성이 보는 앞에서 여호와가 시내 산에 내려올 것이기 때문이다.",
+        "en": "They are to be ready for the third day, for on the third day YHWH will come down on Mount Sinai before the eyes of all the people."
+      },
+      "reason_ko": "3:8의 \"내려왔다\"처럼 여호와께서 내려오신다.",
+      "strongest_objection_ko": "여호와께서 자신을 \"여호와\"라고 부르신다.",
+      "current_opinion_ko": "사람을 바꾸지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.12",
+      "hebrew_sha256": "a6752f389d1a85fa29b63c828a8b3168f240439e8313deb28f034a8c382d9a30",
+      "translations": {
+        "ko": "너는 백성을 위하여 둘레에 경계를 정하고 이렇게 말하여라. '너희는 산에 오르거나 그 끝자락에 닿지 않도록 조심하여라. 산에 닿는 사람은 누구든지 반드시 죽임을 당해야 한다.",
+        "en": "You are to set bounds for the people all around, saying, 'Take care not to go up the mountain or touch its edge. Anyone who touches the mountain must be put to death."
+      },
+      "reason_ko": "거룩한 자리와 백성 사이에 경계가 선다.",
+      "strongest_objection_ko": "히브리어는 \"백성에게 경계를 두르다\"이고, 23절은 \"산에 경계를 두르다\"이다.",
+      "current_opinion_ko": "\"백성을 위하여\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.13",
+      "hebrew_sha256": "a2495e7f8afa08dc4edf57ea58f5cee63617ef515de5a609e7d88bcb5377b787",
+      "translations": {
+        "ko": "그에게 손을 대지 마라. 반드시 돌로 치거나 쏘아야 하기 때문이다. 짐승이든 사람이든 살지 못할 것이다.' 숫양 뿔 소리가 길게 울릴 때에는 그들이 산에 올라가도 된다.\"",
+        "en": "No hand is to touch him, for he must surely be stoned or shot; whether animal or human, he shall not live.' When the ram's horn sounds a long blast, they may go up the mountain.\""
+      },
+      "reason_ko": "בּוֹ를 \"그 사람\"으로 보면, 손을 대지 않고 멀리서 죽이라는 말로 읽힌다.",
+      "strongest_objection_ko": "בּוֹ가 \"그 사람\"인지 \"산\"인지 갈린다. \"쏘다\"의 도구는 적혀 있지 않다. 23-24절과 달리 여기서는 백성이 올라갈 수 있다고 한다. \"그들\"이 누구인지도 뚜렷하지 않다.",
+      "current_opinion_ko": "\"그 사람\"으로 보고, 어긋남을 풀지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그에게\"는 \"그것에\", 곧 \"산에\"로도 읽힌다.",
+          "en": "Or \"touch it,\" that is, the mountain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.19.14",
+      "hebrew_sha256": "10d9c0149c104cdd9a3266d8f6c8e567afc7bd2c7519fa234229ecd54a198673",
+      "translations": {
+        "ko": "모세가 산에서 백성에게 내려가 백성을 거룩하게 하였고, 그들은 옷을 빨았다.",
+        "en": "Moses came down from the mountain to the people and made the people holy, and they washed their clothes."
+      },
+      "reason_ko": "10절의 명령대로 한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "10절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.15",
+      "hebrew_sha256": "8ad4d96baf90b6ba096c8f39c6f7b6c6ad4a662724180c9f225c6d40fa6099e2",
+      "translations": {
+        "ko": "그가 백성에게 말하였다. \"사흘 동안 준비하고 있으십시오. 여자를 가까이하지 마십시오.\"",
+        "en": "He said to the people, \"Be ready for three days. Do not go near a woman.\""
+      },
+      "reason_ko": "성관계를 삼가라는 말로 흔히 읽는다.",
+      "strongest_objection_ko": "여호와의 말씀(10-13절)에는 이 말이 없다. 말은 \"백성\"에게 하지만 남자들에게 하는 꼴이다. לִשְׁלֹשֶׁת יָמִים은 \"셋째 날에 맞추어\"로도 읽힌다.",
+      "current_opinion_ko": "본문에 없는 까닭을 더하지 않고 적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"셋째 날에 맞추어\".",
+          "en": "Or \"by the third day.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.19.16",
+      "hebrew_sha256": "cc7142e759e8d5fa126d39926997631125783ec445a37f1ecdcc756681a8669b",
+      "translations": {
+        "ko": "셋째 날 아침이 되자, 천둥소리와 번개와 무거운 구름이 산 위에 있었고, 뿔나팔 소리가 매우 크게 울렸다. 진에 있던 온 백성이 떨었다.",
+        "en": "On the third day, as morning came, there was thunder and lightning and a heavy cloud upon the mountain, and the sound of a horn, very strong; and all the people in the camp trembled."
+      },
+      "reason_ko": "\"소리\"(קוֹל)가 천둥과 뿔나팔에 함께 쓰인다. \"무거운\"은 9장의 우박에 쓴 말이다.",
+      "strongest_objection_ko": "קֹלֹת는 \"소리들\"이며 문맥상 천둥이다.",
+      "current_opinion_ko": "\"천둥소리/thunder\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.17",
+      "hebrew_sha256": "2f5f81a0d2bae0f2bee23e149ab3f99c0bc3606ffa5eaaba881bdc73ec9c16eb",
+      "translations": {
+        "ko": "모세가 하나님을 맞이하도록 백성을 진에서 이끌고 나오니, 그들이 산기슭에 섰다.",
+        "en": "Moses brought the people out from the camp to meet God, and they stationed themselves at the base of the mountain."
+      },
+      "reason_ko": "사람을 맞으러 나가듯(18:7) 하나님을 맞으러 나간다.",
+      "strongest_objection_ko": "תַּחְתִּית은 \"아래쪽\"이다.",
+      "current_opinion_ko": "\"산기슭/base\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.18",
+      "hebrew_sha256": "018dbc38ade808bb4dd5201be9b2bbf50976f51cc84794d98e3fd11658fe84ac",
+      "translations": {
+        "ko": "시내 산은 온통 연기에 싸였다. 여호와께서 불 가운데서 그 위에 내려오셨기 때문이다. 그 연기가 가마의 연기처럼 치솟았고, 온 산이 크게 떨었다.",
+        "en": "Mount Sinai was all in smoke, because YHWH had come down on it in fire. Its smoke rose like smoke from a kiln, and all the mountain trembled greatly."
+      },
+      "reason_ko": "16절에서 백성이 떨었고 여기서는 산이 떤다. 같은 동사(חרד)이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "MT를 따르고 \"떨다/tremble\"을 맞춘다.",
+      "reconsider_if_ko": "\"온 백성\"으로 읽는 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"온 백성이 크게 놀랐다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"all the people were greatly astonished.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.19.19",
+      "hebrew_sha256": "a74fa697cfa5819f527054524d76e675ea24feae2c079f16d674327166df6f63",
+      "translations": {
+        "ko": "뿔나팔 소리는 갈수록 더욱 커졌다. 모세가 말하면 하나님께서 소리로 그에게 대답하셨다.",
+        "en": "The sound of the horn grew stronger and stronger. Moses would speak, and God would answer him with a voice."
+      },
+      "reason_ko": "되풀이된 일을 그린다.",
+      "strongest_objection_ko": "בְקוֹל은 \"소리로, 음성으로\"이며 \"천둥으로\"로도 읽힌다.",
+      "current_opinion_ko": "\"소리로/with a voice\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"천둥으로\".",
+          "en": "Or \"in thunder.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.19.20",
+      "hebrew_sha256": "cb8c3cbbbd21299460b7fb6ad6f66db4b0876ec22c531666170fb073bd171b71",
+      "translations": {
+        "ko": "여호와께서 시내 산 위, 산꼭대기에 내려오셨다. 여호와께서 모세를 산꼭대기로 부르시니, 모세가 올라갔다.",
+        "en": "YHWH came down on Mount Sinai, to the top of the mountain; and YHWH called Moses to the top of the mountain, and Moses went up."
+      },
+      "reason_ko": "내려오심과 올라감이 꼭대기에서 만난다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"산꼭대기\"의 되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.21",
+      "hebrew_sha256": "0f7973c4dc6a786f41139f0c5398db3353a50bb56c78762f1c5cd4dba95dd104",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"내려가서 백성에게 경고하여라. 그들이 보려고 여호와에게로 뚫고 나오다가 그들 가운데 많은 이가 쓰러지는 일이 없게 하여라.",
+        "en": "YHWH said to Moses, \"Go down, warn the people, or they may break through to YHWH to look, and many of them will fall."
+      },
+      "reason_ko": "보려는 마음이 위험이 된다.",
+      "strongest_objection_ko": "הָרַס는 \"허물다\"이며 여기서는 경계를 허물고 나아감이다.",
+      "current_opinion_ko": "\"뚫고 나오다/break through\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수로 분석하나, 꼴이 같은 3인칭 남성 단수(백성)로 읽어 \"그들 가운데/of them\"으로 옮긴다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.22",
+      "hebrew_sha256": "bb0e700b045bb2a1623333972c6ca047c668fb01efa49c90eb4d45e97f25243c",
+      "translations": {
+        "ko": "여호와에게 가까이 나아오는 제사장들도 자신을 거룩하게 하여야 한다. 그러지 않으면 여호와가 그들을 치고 나올 것이다.\"",
+        "en": "The priests too, who come near to YHWH, must make themselves holy, or YHWH will burst out against them.\""
+      },
+      "reason_ko": "가까이 나아오는 이일수록 더 조심해야 한다.",
+      "strongest_objection_ko": "제사장 제도는 28-29장에서야 세워지므로 이 제사장들이 누구인지 뚜렷하지 않다. \"치고 나오다\"(פרץ)는 21절의 \"뚫고 나오다\"(הרס)와 다른 낱말이다.",
+      "current_opinion_ko": "누구인지 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.23",
+      "hebrew_sha256": "1cade9d67ac897543a114de4e4f02d4bfc8d780b653689c7d30da79ac9c86ae2",
+      "translations": {
+        "ko": "모세가 여호와께 말하였다. \"백성은 시내 산에 올라올 수 없습니다. 주께서 친히 저희에게 경고하여 '산에 경계를 정하고 그것을 거룩하게 하여라' 하고 말씀하셨기 때문입니다.\"",
+        "en": "Moses said to YHWH, \"The people cannot come up Mount Sinai, for you yourself warned us, saying, 'Set bounds around the mountain and make it holy.'\""
+      },
+      "reason_ko": "모세가 앞서 받은 명령을 되짚는다.",
+      "strongest_objection_ko": "12절에서는 백성에게 경계를 두르라 하셨고, 산을 거룩하게 하라는 말은 거기 없다.",
+      "current_opinion_ko": "모세의 말대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.24",
+      "hebrew_sha256": "2eff50ab9b33b3d9b4a9eee8e267408da18d39757d815d4a41384526d65f6593",
+      "translations": {
+        "ko": "여호와께서 그에게 말씀하셨다. \"가거라, 내려가거라. 그리고 너는 아론과 함께 올라오너라. 그러나 제사장들과 백성은 여호와에게로 올라오려고 뚫고 나와서는 안 된다. 그러지 않으면 여호와가 그들을 치고 나올 것이다.\"",
+        "en": "YHWH said to him, \"Go, go down; then come up, you and Aaron with you. But the priests and the people must not break through to come up to YHWH, or he will burst out against them.\""
+      },
+      "reason_ko": "21-22절의 두 낱말이 함께 나온다.",
+      "strongest_objection_ko": "\"제사장들\"을 앞에 붙여 \"너와 아론과 제사장들\"로 읽을 수도 있으나, 히브리어 악센트는 여기서 끊는다.",
+      "current_opinion_ko": "21-22절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.19.25",
+      "hebrew_sha256": "651353b9d36ed42b43e5a453060a18d4c58426dee9c29b00a57faaf28c5748c4",
+      "translations": {
+        "ko": "모세가 백성에게 내려가 그들에게 말하였다.",
+        "en": "So Moses went down to the people and spoke to them."
+      },
+      "reason_ko": "20:1로 이어진다.",
+      "strongest_objection_ko": "히브리어 וַיֹּאמֶר는 보통 뒤에 말한 내용이 따르나 여기에는 없다.",
+      "current_opinion_ko": "끊긴 대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
