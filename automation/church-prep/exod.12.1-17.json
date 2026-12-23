@@ -1,0 +1,363 @@
+{
+  "unit_id": "exod.12.1-17",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:55:46Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.12.1-17.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.12.3",
+        "question_ko": "MT \"이스라엘의 온 회중\"(כָּל־עֲדַת יִשְׂרָאֵל) 대 열어 본 칠십인역 \"이스라엘 자손의 온 회중\"(πᾶσαν συναγωγὴν υἱῶν Ἰσραήλ). 6절도 같다. 또 MT \"너희는 말하여라\"(דַּבְּרוּ, 복수) 대 칠십인역 \"말하여라\"(Λάλησον, 단수)."
+      },
+      {
+        "verses": "Exod.12.10",
+        "question_ko": "열어 본 칠십인역은 \"그것의 뼈를 꺾지 마라\"(καὶ ὀστοῦν οὐ συντρίψετε ἀπʼ αὐτοῦ)를 더한다. MT에는 12:46에 나온다. 각주 후보."
+      },
+      {
+        "verses": "Exod.12.13",
+        "question_ko": "MT \"너희를 넘어가겠다\"(וּפָסַחְתִּי עֲלֵכֶם) 대 열어 본 칠십인역 \"너희를 덮어 보호하겠다\"(σκεπάσω ὑμᾶς). 낱말의 뜻을 달리 본 것이다. 각주 후보."
+      },
+      {
+        "verses": "Exod.12.17",
+        "question_ko": "MT \"무교절을 지켜라\"로 풀이되는 \"무교병들을 지켜라\"(וּשְׁמַרְתֶּם אֶת־הַמַּצּוֹת) 대 열어 본 칠십인역 \"이 명령을 지켜라\"(φυλάξετε τὴν ἐντολὴν ταύτην). 비슷한 꼴인 \"명령\"(מצוה)으로 읽은 것일 수 있으나, 칠십인역은 단수이고 \"이\"가 더 있어 자음만으로는 설명되지 않는다. 또 MT \"이끌어 냈다\" 대 칠십인역 \"이끌어 내겠다\"(ἐξάξω). 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:53:42.507256+00:00",
+        "excerpt": "Exod.12.11 פֶּסַח הוּא לַיהוָה ; Exod.12.13 וּפָסַחְתִּי עֲלֵכֶם ; Exod.12.17 וּשְׁמַרְתֶּם אֶת־הַמַּצּוֹת (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 12 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO12.htm",
+        "accessed_utc": "2026-12-23T10:46:15Z",
+        "excerpt": "3 Λάλησον πρὸς πᾶσαν συναγωγὴν υἱῶν Ἰσραὴλ ; 6 πᾶν τὸ πλῆθος συναγωγῆς υἱῶν Ἰσραὴλ ; 10 καὶ ὀστοῦν οὐ συντρίψετε ἀπʼ αὐτοῦ ; 13 ὄψομαι τὸ αἷμα, καὶ σκεπάσω ὑμᾶς ; 17 φυλάξετε τὴν ἐντολὴν ταύτην· ἐν γὰρ τῇ ἡμέρᾳ ταύτῃ ἐξάξω τὴν δύναμιν ὑμῶν ἐκ γῆς Αἰγύπτου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 10절의 더한 말은 46절에서 온 것일 수 있어 각주에 둔다. 13절은 פָּסַח의 뜻 문제이며, 17절은 비슷한 꼴의 낱말을 달리 읽은 것일 수 있어 둘 다 각주에 둔다. 17절의 때 차이(\"이끌어 냈다/이끌어 내겠다\")도 각주에 적는다. 3·6절의 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "12:7 \"그것\"이 피로 읽힘",
+        "12:6 ko 주어 바뀜",
+        "12:5 ko \"양\"이 겹침",
+        "12:15 ko 까닭 누락",
+        "12:16 ko \"너희를 위하여\"",
+        "12:13 ko 자리",
+        "12:3·4 ko/en",
+        "12:11 ko \"여호와의\"",
+        "12:5·7·9 en 기존 번역과 비슷(기억에 따른 지적)",
+        "12:17 \"같은 자음\" 설명 부정확"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "새로 씀",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "12:17·5·11·15·3",
+        "12:17 때 차이가 각주에 없음",
+        "12:3 복수와 단수 차이 누락",
+        "12:11·12 en 기존 번역과 비슷(기억에 따른 지적)",
+        "12:9 ko 부분과 머리",
+        "12:13 풀이",
+        "12:14·17 \"영원한/lasting\""
+      ],
+      "fixed": [
+        "A와 같이",
+        "추가",
+        "추가",
+        "새로 씀",
+        "고침",
+        "고침",
+        "맞춤"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.12.1",
+      "hebrew_sha256": "670fa39deba457a95006535f0c8b8fab7c9689199553e7b989edb7539b475a01",
+      "translations": {
+        "ko": "여호와께서 이집트 땅에서 모세와 아론에게 말씀하셨다.",
+        "en": "In the land of Egypt YHWH spoke to Moses and to Aaron, saying,"
+      },
+      "reason_ko": "이야기에서 규정으로 넘어간다. \"이집트 땅에서\"라는 자리를 밝힌다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.2",
+      "hebrew_sha256": "389e8a75aa81c63c7fcf39cba4331bf66ae161a4b1e1e75e35bee10d1b9bc5c2",
+      "translations": {
+        "ko": "\"이 달을 너희에게 달들의 머리로 삼아라. 이 달이 너희에게 한 해의 달들 가운데 첫째이다.",
+        "en": "\"This month is to be for you the head of the months; it is the first for you of the months of the year."
+      },
+      "reason_ko": "רֹאשׁ \"머리\"와 רִאשׁוֹן \"첫째\"가 같은 어근이다.",
+      "strongest_objection_ko": "한국어 \"삼아라\"는 명령으로 푼 것이다. 히브리어는 \"이 달은 너희에게 달들의 머리이다\"이다.",
+      "current_opinion_ko": "\"머리/head\"를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.3",
+      "hebrew_sha256": "fd33ba79aa556536e0e6afaff4369b9a4fc339f77f6080883d8bc13de195355e",
+      "translations": {
+        "ko": "너희는 이스라엘의 온 회중에게 말하여라. 이 달 열흘째 날에 그들은 저마다 조상의 집안을 따라 양 한 마리, 곧 한 집에 양 한 마리를 마련하여야 한다.",
+        "en": "Tell the whole congregation of Israel, both of you, that on the tenth of this month they are to take for themselves, each man, an animal of the flock for each ancestral house, an animal for each household."
+      },
+      "reason_ko": "\"회중\"(עֵדָה)이 여기서 처음 나온다.",
+      "strongest_objection_ko": "שֶׂה는 양과 염소를 함께 이르는 말이다. 5절에서 밝혀진다. 한국어 \"양\"은 좁다. \"말하여라\"는 모세와 아론 두 사람에게 하는 복수 명령이다.",
+      "current_opinion_ko": "한국어는 \"양\"으로 두고 각주로 알린다.",
+      "reconsider_if_ko": "채택본이 שֶׂה의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어는 양과 염소를 함께 이르는 말이다(5절).",
+          "en": "The Hebrew word covers both sheep and goats (verse 5)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.12.4",
+      "hebrew_sha256": "8180484ef8852a4a42255dfd5de18ac3d3a97dcea51fb2a0f61c149f72a99da4",
+      "translations": {
+        "ko": "집안 식구가 양 한 마리를 먹기에 너무 적으면, 그는 자기 집에서 가장 가까운 이웃과 함께 사람 수에 따라 마련하여야 한다. 너희는 저마다 먹는 만큼 헤아려 양의 몫을 정하여야 한다.",
+        "en": "If the household is too small for an animal of the flock, then he and the neighbor nearest his house are to take one according to the number of persons; according to what each one eats you are to make your count for the animal."
+      },
+      "reason_ko": "מִכְסָה \"수, 셈\"과 תָּכֹסּוּ \"셈하다\"가 같은 어근이다.",
+      "strongest_objection_ko": "\"몫을 정하다\"는 \"셈하다\"를 푼 말이다. 히브리어는 \"그와 그의 이웃\"이다.",
+      "current_opinion_ko": "뜻이 통하게 푼다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.5",
+      "hebrew_sha256": "9d4b068fc466898960bdd49fb8e3d6de631dbdc70104ea20f3b08649a961ba41",
+      "translations": {
+        "ko": "너희가 고를 짐승은 흠 없는 일 년 된 수컷이어야 한다. 양이나 염소 가운데서 골라라.",
+        "en": "Your animal is to be without blemish, a male, a year old; choose it from among the sheep or the goats."
+      },
+      "reason_ko": "תָּמִים은 창세기 6:9, 17:1에서 \"온전한\"으로 옮긴 말이다.",
+      "strongest_objection_ko": "בֶּן־שָׁנָה는 \"한 살 된\"인지 \"한 살이 안 된\"인지 풀이가 갈린다. 히브리어는 \"양과 염소에서\"로 \"그리고\"를 쓴다.",
+      "current_opinion_ko": "\"일 년 된\"으로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.6",
+      "hebrew_sha256": "a087fd1355d4c089b59a87e1b2cbf3424ab9e8d1a769f66bff99ba034e38fc6e",
+      "translations": {
+        "ko": "너희는 그것을 이 달 열나흘째 날까지 간직하여라. 그 뒤에 이스라엘 회중의 온 무리가 해 질 무렵에 그것을 잡아야 한다.",
+        "en": "You are to keep it until the fourteenth day of this month, and then the whole assembly of the congregation of Israel is to slaughter it at twilight."
+      },
+      "reason_ko": "각 집에서 하는 일을 온 회중이 함께 한다.",
+      "strongest_objection_ko": "בֵּין הָעַרְבַּיִם은 \"두 저녁 사이\"로, 해가 기울 때부터인지 해가 진 뒤부터인지 갈린다.",
+      "current_opinion_ko": "\"해 질 무렵/twilight\"으로 옮기고 각주를 둔다.",
+      "reconsider_if_ko": "때에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어로 \"두 저녁 사이에\".",
+          "en": "Hebrew \"between the two evenings.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.12.7",
+      "hebrew_sha256": "73b69ca63e1c29b63117638ecb6729c861d628456f76aa14abc44a60157807d9",
+      "translations": {
+        "ko": "그리고 그 피를 얼마쯤 가져다가, 그 고기를 먹는 집들의 두 문설주와 문 윗틀에 발라야 한다.",
+        "en": "They are to take from the blood and set it on both doorposts and on the lintel of the houses where the animal is eaten."
+      },
+      "reason_ko": "피가 13절에서 표징이 된다.",
+      "strongest_objection_ko": "נָתַן은 \"두다, 주다\"이며 \"바르다\"는 문맥에 맞춘 말이다. 히브리어는 \"그것을 먹는\"이며, \"그것\"은 피가 아니라 짐승이다.",
+      "current_opinion_ko": "뜻에 맞게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.8",
+      "hebrew_sha256": "8592bd6fb25b5ae0ea2856d79e6cbd56cf6cfa7b535d37a82e25c552c4dffb55",
+      "translations": {
+        "ko": "그들은 그날 밤에 그 고기를 불에 구워서 먹어야 한다. 누룩 없는 빵을 쓴 나물과 함께 먹어야 한다.",
+        "en": "They are to eat the meat that night, roasted over fire; with unleavened bread, on bitter herbs, they are to eat it."
+      },
+      "reason_ko": "고기, 누룩 없는 빵, 쓴 나물이 한 끼를 이룬다.",
+      "strongest_objection_ko": "문장의 나눔에 따라 \"고기를 누룩 없는 빵과 쓴 나물에 곁들여 먹는다\"로도 읽힌다. 히브리어는 \"이 밤\"이다.",
+      "current_opinion_ko": "세 가지를 함께 먹는다는 뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.9",
+      "hebrew_sha256": "e37c76065daa81c05663d3c67eb712c1dffcf041b7cef4aacc6eb382ce4e0bff",
+      "translations": {
+        "ko": "그것을 조금도 날것으로 먹거나 물에 삶아 먹지 마라. 머리를 다리와 내장이 달린 채로 불에 구워서만 먹어라.",
+        "en": "Do not eat any of it raw, or boiled at all in water, but only roasted over fire, head, legs, and entrails together."
+      },
+      "reason_ko": "8절의 \"불에 구워서\"가 되풀이된다.",
+      "strongest_objection_ko": "בָּשֵׁל מְבֻשָּׁל은 \"삶다\"가 겹친 말로, 영어만 at all로 나타냈다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.10",
+      "hebrew_sha256": "4f157dd1da6c72186333adc5e7b1e91f05e859d476af7107f4a54f381fd1e5d1",
+      "translations": {
+        "ko": "아침까지 그것을 조금도 남기지 마라. 아침까지 남은 것은 불에 태워라.",
+        "en": "You shall not leave any of it until morning; whatever of it is left until morning you shall burn in the fire."
+      },
+      "reason_ko": "\"남기다\"가 두 번 나온다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그것의 뼈를 꺾지 마라\"를 더한다(12:46 비교).",
+          "en": "The Septuagint text consulted adds \"and you shall not break a bone of it\" (compare 12:46)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.12.11",
+      "hebrew_sha256": "48a3d2f71607785606c2886092b0fb2746018d5d9a445e98b7320a732f85f488",
+      "translations": {
+        "ko": "너희는 그것을 이렇게 먹어야 한다. 허리에 띠를 띠고, 발에 신을 신고, 손에 지팡이를 들고, 서둘러 먹어라. 이것은 여호와께 드리는 유월절이다.",
+        "en": "This is how you are to eat it: belt at your waist, sandals on your feet, staff in hand; and you are to eat it hurriedly. It is a Passover to YHWH."
+      },
+      "reason_ko": "먹는 모습 자체가 길 떠남을 나타낸다.",
+      "strongest_objection_ko": "פֶּסַח는 절기 이름이면서 잡는 짐승도 가리킨다.",
+      "current_opinion_ko": "\"유월절/Passover\"로 두고 13절에서 말놀이를 알린다.",
+      "reconsider_if_ko": "채택본이 פֶּסַח의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.12",
+      "hebrew_sha256": "ebb157ac9e63f2dd29c1a8aa1e3dccc32bc8ac322d07bcf463fbe534fcef1464",
+      "translations": {
+        "ko": "그날 밤에 내가 이집트 땅을 지나가며, 사람부터 짐승까지 이집트 땅의 모든 맏이를 치고, 이집트의 모든 신에게 심판을 내리겠다. 나는 여호와이다.",
+        "en": "I will pass through the land of Egypt that night, and I will strike down every firstborn in the land of Egypt, from people to animals; and I will bring judgments upon all the gods of Egypt. I am YHWH."
+      },
+      "reason_ko": "심판이 이집트의 신들에게까지 미친다. \"나는 여호와이다\"로 맺는다.",
+      "strongest_objection_ko": "여기의 \"지나가다\"(עָבַר)는 13절의 \"넘어가다\"(פָּסַח)와 다른 동사이다.",
+      "current_opinion_ko": "두 동사를 가려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.13",
+      "hebrew_sha256": "57e5a0a5164aa7e5a605162ffd3aed0a15ebbfce194f987ee042ea7d5efdd4f9",
+      "translations": {
+        "ko": "그 피는 너희가 있는 집들에서 너희를 위한 표징이 될 것이다. 내가 피를 보고 너희를 넘어갈 것이니, 내가 이집트 땅을 칠 때에 너희에게는 멸하는 재앙이 없을 것이다.",
+        "en": "The blood will be a sign for you on the houses where you are. When I see the blood, I will pass over you, and there will be no destroying plague among you when I strike the land of Egypt."
+      },
+      "reason_ko": "פָּסַח \"넘어가다\"와 פֶּסַח \"유월절\"의 소리가 이어진다.",
+      "strongest_objection_ko": "פָּסַח가 \"건너뛰다\"인지 \"보호하다\"인지 갈린다. לְמַשְׁחִית는 \"멸하는 자의 (재앙)\"으로도 읽힌다.",
+      "current_opinion_ko": "\"넘어가다/pass over\"로 두고 각주를 둔다.",
+      "reconsider_if_ko": "낱말의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"넘어가다\"는 히브리어로 \"유월절\"과 소리가 이어진다. \"보호하다\"로 보기도 하며, 열어 본 칠십인역은 \"덮어 보호하겠다\"로 읽는다.",
+          "en": "The Hebrew verb sounds like \"Passover.\" It may also mean \"protect\"; the Septuagint text consulted has \"I will shelter you.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.12.14",
+      "hebrew_sha256": "7f84ba282f5a52611f1c82c9f744ca5641801b567355a67030fb5b3c5ebd0c3a",
+      "translations": {
+        "ko": "이날은 너희에게 기념일이 될 것이다. 너희는 이날을 여호와께 드리는 절기로 지켜라. 너희 대대로 영원한 규례로 지켜라.",
+        "en": "This day will be a memorial for you, and you are to celebrate it as a feast to YHWH; throughout your generations, as an everlasting statute, you are to celebrate it."
+      },
+      "reason_ko": "חָגַג \"절기를 지키다\"는 5:1의 말이다.",
+      "strongest_objection_ko": "עוֹלָם은 \"영원\"이기도 하고 \"길이 이어지는 때\"이기도 하다.",
+      "current_opinion_ko": "창세기 17:7과 같이 \"영원한/everlasting\"으로 둔다.",
+      "reconsider_if_ko": "채택본이 עוֹלָם의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.15",
+      "hebrew_sha256": "efd0c818b3f1ec8e79be72724178fd8d6f39f6120ab8190795a0704a7a8b80d9",
+      "translations": {
+        "ko": "너희는 이레 동안 누룩 없는 빵을 먹어야 한다. 바로 첫째 날에 너희 집에서 누룩을 치워라. 첫째 날부터 일곱째 날까지 누룩 든 것을 먹는 사람은 누구든지 이스라엘에서 끊어질 것이기 때문이다.",
+        "en": "For seven days you are to eat unleavened bread. On the very first day you are to clear the leaven out of your houses; for anyone who eats what is leavened, from the first day to the seventh day, that person shall be cut off from Israel."
+      },
+      "reason_ko": "הִשְׁבִּית \"치우다, 그치게 하다\"는 5:5의 \"쉬게 하다\"와 같은 동사이다.",
+      "strongest_objection_ko": "\"끊어지다\"가 죽음인지 쫓겨남인지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "풀이하지 않고 \"끊어지다/cut off\"로 둔다.",
+      "reconsider_if_ko": "채택본이 נִכְרַת의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.16",
+      "hebrew_sha256": "ce8e8c42dd41eae4646693b8b5c184c73e4af1c388ab7d35f714b7cf1f24ffde",
+      "translations": {
+        "ko": "첫째 날에 거룩한 모임이 있고, 일곱째 날에도 너희에게 거룩한 모임이 있을 것이다. 이 두 날에는 아무 일도 하지 마라. 다만 각 사람이 먹을 것, 그것만은 너희를 위하여 장만하여도 된다.",
+        "en": "On the first day there is to be a holy gathering, and on the seventh day a holy gathering for you. No work at all is to be done on them; only what every person eats, that alone may be prepared for you."
+      },
+      "reason_ko": "\"거룩한 모임\"이 두 번 나온다.",
+      "strongest_objection_ko": "מִקְרָא־קֹדֶשׁ는 \"거룩하게 불러 모음, 선포\"이다. נֶפֶשׁ가 짐승까지 담는지 갈릴 수 있다. לָכֶם은 \"너희가\"로도 읽힌다.",
+      "current_opinion_ko": "\"거룩한 모임/holy gathering\"으로 둔다.",
+      "reconsider_if_ko": "채택본이 레위기 23장의 같은 말을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.12.17",
+      "hebrew_sha256": "aa9207a510557178c54b7dfca53d69ba55f7148a271d40befa9208f47179cb3e",
+      "translations": {
+        "ko": "너희는 무교절을 지켜라. 바로 이날에 내가 너희 부대들을 이집트 땅에서 이끌어 냈기 때문이다. 너희는 이날을 대대로 영원한 규례로 지켜라.",
+        "en": "You are to keep the Feast of Unleavened Bread, for on this very day I brought your divisions out of the land of Egypt. You are to keep this day throughout your generations as an everlasting statute."
+      },
+      "reason_ko": "\"부대\"는 6:26, 7:4의 말이다. \"지키다\"가 두 번 나온다.",
+      "strongest_objection_ko": "הַמַּצּוֹת는 \"누룩 없는 빵들\"로, \"절기\"라는 말은 없다. 아직 나가기 전인데 \"이끌어 냈다\"고 한다.",
+      "current_opinion_ko": "절기를 뜻하는 것으로 옮긴다.",
+      "reconsider_if_ko": "\"명령\"으로 읽는 히브리어 증거를 직접 확인할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어로 \"누룩 없는 빵들을 지켜라\". 열어 본 칠십인역은 \"이 명령을 지켜라. 바로 이날에 내가 너희 군대를 이끌어 낼 것이기 때문이다\"로 읽는다.",
+          "en": "Hebrew \"keep the unleavened loaves.\" The Septuagint text consulted has \"keep this commandment, for on this day I will bring out your force.\""
+        }
+      ]
+    }
+  ]
+}
