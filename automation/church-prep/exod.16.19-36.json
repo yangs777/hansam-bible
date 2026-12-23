@@ -1,0 +1,355 @@
+{
+  "unit_id": "exod.16.19-36",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:24:17Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.16.19-36.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.16.29",
+        "question_ko": "MT \"저마다 제자리에 머물러라\"(תַּחְתָּיו) 대 열어 본 칠십인역 \"저마다 너희 집에 앉아 있어라\"(εἰς τοὺς οἴκους ὑμῶν). 안식일에 어디까지 다닐 수 있는지에 관한 이해가 달라질 수 있다."
+      },
+      {
+        "verses": "Exod.16.31",
+        "question_ko": "MT \"이스라엘 집\"(בֵית־יִשְׂרָאֵל) 대 열어 본 칠십인역 \"이스라엘 자손\"(οἱ υἱοὶ Ἰσραὴλ)."
+      },
+      {
+        "verses": "Exod.16.32",
+        "question_ko": "MT \"내가 너희에게 먹인 빵\"(הֶאֱכַלְתִּי) 대 열어 본 칠십인역 \"너희가 먹은 빵\"(ὃν ἐφάγετε ὑμεῖς). 또 \"내가 이끌어 낼 때\" 대 \"주께서 이끌어 내셨을 때\"(ὡς ἐξήγαγεν ὑμᾶς Κύριος). 말하는 이가 여호와인지 모세인지가 달라진다."
+      },
+      {
+        "verses": "Exod.16.33",
+        "question_ko": "MT \"항아리\"(צִנְצֶנֶת) 대 열어 본 칠십인역 \"금 항아리\"(στάμνον χρυσοῦν). 각주 후보."
+      },
+      {
+        "verses": "Exod.16.35",
+        "question_ko": "MT \"가나안 땅의 끝\"(קְצֵה אֶרֶץ כְּנָעַן) 대 열어 본 칠십인역 \"페니키아 지방\"(εἰς μέρος τῆς Φοινίκης)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:22:41.017078+00:00",
+        "excerpt": "Exod.16.29 שְׁבוּ ׀ אִישׁ תַּחְתָּיו ; Exod.16.31 וְהוּא כְּזֶרַע גַּד לָבָן ; Exod.16.33 קַח צִנְצֶנֶת אַחַת (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 16 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO16.htm",
+        "accessed_utc": "2026-12-23T12:20:54Z",
+        "excerpt": "29 καθίσεσθε ἕκαστος εἰς τοὺς οἴκους ὑμῶν ; 31 Καὶ ἐπωνόμασαν αὐτὸ οἱ υἱοὶ Ἰσραὴλ τὸ ὄνομα αὐτοῦ, Μάν ; 32 ἵνα ἴδωσι τὸν ἄρτον, ὃν ἐφάγετε ὑμεῖς ἐν τῇ ἐρήμῳ, ὡς ἐξήγαγεν ὑμᾶς Κύριος ἐκ γῆς Αἰγύπτου ; 33 λάβε στάμνον χρυσοῦν ἕνα ; 35 ἕως παρεγένοντο εἰς μέρος τῆς Φοινίκης",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 33절의 \"금\"은 더해진 설명일 수 있어 각주에 둔다. 32절의 칠십인역은 인용문 안에서 말하는 이를 모세로 맞춘 것일 수 있다. 나머지 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "16:24 en 어색함, 16:20 ko 약함",
+        "16:26·31 노트가 지나침",
+        "16:25 ko 23절과 다름",
+        "16:23 ko \"여러분을 위하여\" 누락"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "16:19·20·32 OSHB 분석과 다른 번역을 밝히지 않음",
+        "16:21·24·25·29 en 기존 번역과 비슷(기억에 따른 지적)",
+        "16:20 ko \"얼마쯤\" 누락",
+        "16:23·25 ko",
+        "16:25 en 따옴표가 일찍 닫힘"
+      ],
+      "fixed": [
+        "19절에 밝힘",
+        "새로 씀",
+        "고침",
+        "A와 같이 고침",
+        "확인해 보니 닫혀 있지 않음(지적이 틀림)"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.16.19",
+      "hebrew_sha256": "fcead4adf299dea51570a6dd624c02552b3012388b9b3f4055883256fd0b534e",
+      "translations": {
+        "ko": "모세가 그들에게 말하였다. \"아무도 그것을 아침까지 남겨 두지 마십시오.\"",
+        "en": "Moses said to them, \"No one is to leave any of it over until morning.\""
+      },
+      "reason_ko": "12:10의 \"아침까지 남겨 두지 마라\"와 울림이 같다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "짧은 금지로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ의 접미사를 1인칭 복수로 분석하지만, 꼴이 같은 3인칭 남성 단수 \"그것에서\"로 읽었다. 20절과 32절도 같다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.20",
+      "hebrew_sha256": "7326855596c2c1757c893ec7f0e29a5dee5061443eba9489d912fbf8d530bd81",
+      "translations": {
+        "ko": "그러나 그들은 모세의 말을 듣지 않았고, 몇 사람이 그것을 아침까지 얼마쯤 남겨 두었다. 그러자 벌레가 들끓고 악취가 났다. 모세가 그들에게 크게 화를 냈다.",
+        "en": "But they did not listen to Moses. Some of them left part of it until morning, and it swarmed with worms and stank; and Moses was furious with them."
+      },
+      "reason_ko": "\"악취가 나다\"(באש)는 7:18의 나일강에 쓴 말이다.",
+      "strongest_objection_ko": "וַיָּרֻם תּוֹלָעִים은 글자대로 \"벌레들로 솟아올랐다\"이다.",
+      "current_opinion_ko": "\"들끓다/swarm\"으로 뜻을 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.21",
+      "hebrew_sha256": "b56ff591ecf3dc43cedd869c2264f775e8e7f2abb7617d6f75d77b18e767532e",
+      "translations": {
+        "ko": "그들은 아침마다 저마다 먹을 만큼 그것을 거두었고, 해가 뜨거워지면 그것은 녹았다.",
+        "en": "They gathered it every morning, each according to what he ate; and once the sun was hot, it melted."
+      },
+      "reason_ko": "\"아침\"이 두 번 겹쳐 \"아침마다\"가 된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "되풀이된 습관으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.22",
+      "hebrew_sha256": "b5046cd8c9a58baca822d9f2c0b62f46bdd4d22c31c504f08957d8a90b9609b3",
+      "translations": {
+        "ko": "여섯째 날이 되자 그들은 빵을 갑절로, 한 사람에 두 오멜씩 거두었다. 회중의 모든 지도자가 와서 모세에게 알렸다.",
+        "en": "When the sixth day came, they gathered double the bread, two omers for each one; and all the leaders of the congregation came and reported it to Moses."
+      },
+      "reason_ko": "5절의 말씀대로 된다.",
+      "strongest_objection_ko": "지도자들이 왜 알리러 왔는지는 적혀 있지 않다.",
+      "current_opinion_ko": "까닭을 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.23",
+      "hebrew_sha256": "86e9c4aa27ce228cee1238ea41196e23a3c895959491de6848750e9bd693095d",
+      "translations": {
+        "ko": "모세가 그들에게 말하였다. \"이것이 여호와께서 하신 말씀입니다. 내일은 쉬는 날, 여호와께 거룩한 안식일입니다. 구울 것은 굽고 삶을 것은 삶으십시오. 남는 것은 모두 여러분을 위하여 아침까지 간직해 두십시오.\"",
+        "en": "He told them, \"This is what YHWH has spoken: tomorrow is a day of rest, a holy Sabbath to YHWH. Whatever you would bake, bake; whatever you would boil, boil; and all that is left over, set aside for yourselves to be kept until the morning.\""
+      },
+      "reason_ko": "\"안식일\"(שַׁבָּת)이라는 이름이 성경에서 여기 처음 나온다.",
+      "strongest_objection_ko": "שַׁבָּתוֹן은 \"안식일\"과 같은 어근의 말로 \"온전히 쉼\"으로도 푼다. 여호와의 말씀이 어디까지인지 뚜렷하지 않다.",
+      "current_opinion_ko": "שַׁבָּתוֹן은 \"쉬는 날/day of rest\", שַׁבָּת는 \"안식일/Sabbath\"로 가린다.",
+      "reconsider_if_ko": "채택본이 שַׁבָּתוֹן의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.24",
+      "hebrew_sha256": "9843af2c899e8137981c8b4c53497f62c5084c9fcd3ca5a9b32ae8db5744e41e",
+      "translations": {
+        "ko": "그들이 모세가 명령한 대로 그것을 아침까지 두었으나, 악취가 나지 않았고 그 안에 구더기도 생기지 않았다.",
+        "en": "They left it until the morning, as Moses had commanded; it did not stink, and no maggots were in it."
+      },
+      "reason_ko": "20절과 맞선다.",
+      "strongest_objection_ko": "\"구더기\"(רִמָּה)는 20절의 \"벌레\"(תּוֹלָעִים)와 다른 낱말이다.",
+      "current_opinion_ko": "두 낱말을 가린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.25",
+      "hebrew_sha256": "ba80d7344b7fb763e16544c95f6e5131f898a70245f66fd465a8b312f2ddc850",
+      "translations": {
+        "ko": "모세가 말하였다. \"오늘은 그것을 먹으십시오. 오늘은 여호와께 안식일이기 때문입니다. 오늘은 들에서 그것을 찾지 못할 것입니다.",
+        "en": "Moses said, \"Eat it today, because today is a Sabbath to YHWH. Out in the field today you will not find it."
+      },
+      "reason_ko": "\"오늘\"이 세 번 되풀이된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "세 번을 모두 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.26",
+      "hebrew_sha256": "d8502e29b602ec149f8b626554c4b1d5b35fb7d33deb2555648a63d56a18610d",
+      "translations": {
+        "ko": "엿새 동안은 그것을 거두십시오. 그러나 일곱째 날은 안식일입니다. 그날에는 그것이 없을 것입니다.\"",
+        "en": "For six days you are to gather it, but on the seventh day, a Sabbath, there will be none.\""
+      },
+      "reason_ko": "엿새 동안 거두고 일곱째 날에는 거두지 못한다는 틀을 모세가 말로 풀어 준다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.27",
+      "hebrew_sha256": "2a91fd5a2a285ab6e50ef2ea1db744489c4a7741c5d5de7eb3279c24f8fdd17a",
+      "translations": {
+        "ko": "일곱째 날에 백성 가운데 몇 사람이 거두러 나갔으나 찾지 못하였다.",
+        "en": "On the seventh day some of the people did go out to gather, but they found nothing."
+      },
+      "reason_ko": "25절의 \"찾지 못할 것입니다\"가 이루어진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.28",
+      "hebrew_sha256": "a6d3009f5aef9e4385f208cd77958338f50baa7b59e64cac916117cddf00fb4b",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"너희는 언제까지 내 계명과 내 가르침을 지키기를 거부하려느냐?",
+        "en": "YHWH said to Moses, \"How long will you all refuse to keep my commandments and my instructions?"
+      },
+      "reason_ko": "\"언제까지 거부하려느냐\"는 10:3에서 바로에게 하신 말씀과 울림이 같다.",
+      "strongest_objection_ko": "모세에게 하신 말씀이나 \"너희\"는 복수로 백성을 가리킨다.",
+      "current_opinion_ko": "4절과 같이 תּוֹרָה를 \"가르침/instruction\"으로 옮긴다. 여기서는 복수이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.29",
+      "hebrew_sha256": "46b5f80c60290dfd217b36dbd545b3cea8268742dae798ee2a86c53e45d1dbd6",
+      "translations": {
+        "ko": "보아라, 여호와가 너희에게 안식일을 주었다. 그래서 그가 여섯째 날에는 너희에게 이틀 치 빵을 준다. 너희는 저마다 제자리에 머물러라. 일곱째 날에는 아무도 자기 있는 곳에서 나가지 마라.\"",
+        "en": "See, YHWH has given you the Sabbath; so he himself gives you two days' bread on the sixth day. Stay, each of you, where you are; no one is to leave his place on the seventh day.\""
+      },
+      "reason_ko": "안식일은 여호와께서 \"주신\" 것이다.",
+      "strongest_objection_ko": "여호와께서 자신을 \"여호와, 그\"라고 부르신다. 이 절을 모세의 말로 볼 수도 있다. 자리의 범위는 밝히지 않는다.",
+      "current_opinion_ko": "28절에서 이어지는 여호와의 말씀으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "이 절은 모세의 말로도 읽힌다.",
+          "en": "This verse may also be read as spoken by Moses."
+        }
+      ]
+    },
+    {
+      "id": "Exod.16.30",
+      "hebrew_sha256": "7a34e1ef5dffd6b8a6fb93edf6ef0a754bc085bc5017e1e928636c017094e58a",
+      "translations": {
+        "ko": "그래서 백성은 일곱째 날에 쉬었다.",
+        "en": "So the people rested on the seventh day."
+      },
+      "reason_ko": "\"쉬다\"(שׁבת)는 \"안식일\"과 같은 어근이며 창세기 2:2-3의 말이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"쉬다/rest\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.31",
+      "hebrew_sha256": "97f2e40b3bc29eb18267ef15af7d77acf8f8f7fa06855fb497a582e5124e0081",
+      "translations": {
+        "ko": "이스라엘 집은 그것의 이름을 만나라고 하였다. 그것은 고수 씨 같고 희었으며, 맛은 꿀을 넣은 과자 같았다.",
+        "en": "The house of Israel named it manna. It was like coriander seed, white, and it tasted like a wafer made with honey."
+      },
+      "reason_ko": "15절의 물음 \"만 후\"와 이어지는 이름으로 보인다.",
+      "strongest_objection_ko": "히브리어 이름은 \"만\"(מָן)이다. גַּד는 고수로, צַפִּיחִת는 납작한 과자로 풀지만 드문 말들이다.",
+      "current_opinion_ko": "널리 알려진 \"만나/manna\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"만\". 15절의 \"무엇\"과 소리가 같다.",
+          "en": "Hebrew man, which sounds like \"what\" in verse 15."
+        }
+      ]
+    },
+    {
+      "id": "Exod.16.32",
+      "hebrew_sha256": "e14b710e6dd49cf82ef4f78ffcbb692c8f41a59f712ccd84666058affa6d2a50",
+      "translations": {
+        "ko": "모세가 말하였다. \"여호와께서 명령하신 말씀은 이것입니다. '그것을 한 오멜 가득 담아 너희 대대로 간직하여라. 내가 너희를 이집트 땅에서 이끌어 낼 때에 광야에서 너희에게 먹인 빵을 그들이 볼 수 있게 하려는 것이다.'\"",
+        "en": "Moses said, \"This is what YHWH has commanded: 'A full omer of it is to be kept throughout your generations, so that they may see the bread that I fed you in the wilderness when I brought you out of the land of Egypt.'\""
+      },
+      "reason_ko": "13장에서처럼 뒤 세대가 기억하게 한다.",
+      "strongest_objection_ko": "\"그들\"은 뒤에 올 세대들이다. 히브리어에는 \"담아\"에 해당하는 동사가 없다.",
+      "current_opinion_ko": "여호와의 말씀을 따옴표로 가린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.33",
+      "hebrew_sha256": "b364b8d5cf85ad14256d98f6c308dead8516fcf64545af1e45790cf821056646",
+      "translations": {
+        "ko": "모세가 아론에게 말하였다. \"항아리 하나를 가져다가 거기에 만나를 한 오멜 가득 담으십시오. 그것을 여호와 앞에 두어 여러분 대대로 간직하게 하십시오.\"",
+        "en": "Moses said to Aaron, \"Take a jar and put a full omer of manna in it, and set it before YHWH, to be kept throughout your generations.\""
+      },
+      "reason_ko": "32절의 명령을 아론에게 맡긴다.",
+      "strongest_objection_ko": "צִנְצֶנֶת는 드문 말로, 그릇의 재료나 모양은 밝히지 않는다.",
+      "current_opinion_ko": "\"항아리/jar\"로 옮기고 칠십인역을 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"금 항아리\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"a golden jar.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.16.34",
+      "hebrew_sha256": "fbb5ef09a62a07fe5eb1f9c2f40f5dfcef721a36b7a69e90019f7571912224a3",
+      "translations": {
+        "ko": "여호와께서 모세에게 명령하신 대로, 아론은 그것을 증언 앞에 두어 간직하게 하였다.",
+        "en": "Just as YHWH had commanded Moses, Aaron set it before the Testimony to be kept."
+      },
+      "reason_ko": "\"간직하다\"(מִשְׁמֶרֶת)가 23, 32, 33절에 이어 나온다.",
+      "strongest_objection_ko": "הָעֵדֻת는 \"증언, 증거\"이다. 뒤에 나올 돌판이나 궤를 가리키는 것으로 보이나, 여기까지는 아직 나오지 않았다.",
+      "current_opinion_ko": "뒤의 일을 미리 적은 것으로 보아 옮긴다.",
+      "reconsider_if_ko": "채택본이 עֵדֻת의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.35",
+      "hebrew_sha256": "df9b499e15b8c8a1adcf7a92e6bfc5e3bd277c9cc084519df841b1b8226c1f83",
+      "translations": {
+        "ko": "이스라엘 자손은 사람 사는 땅에 이를 때까지 사십 년 동안 만나를 먹었다. 그들은 가나안 땅의 끝에 이를 때까지 만나를 먹었다.",
+        "en": "The children of Israel ate the manna for forty years, until they came to a land where people lived; they ate the manna until they came to the edge of the land of Canaan."
+      },
+      "reason_ko": "\"먹었다 … 이를 때까지\"가 두 번 되풀이된다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "되풀이를 줄이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.16.36",
+      "hebrew_sha256": "17f6d3e02b2cca0af8c8a2816815189d3d17b70f0106a134fe6bfd9eba69ce5f",
+      "translations": {
+        "ko": "한 오멜은 십분의 일 에바이다.",
+        "en": "An omer is a tenth of an ephah."
+      },
+      "reason_ko": "뒤의 독자를 위한 풀이이다.",
+      "strongest_objection_ko": "에바의 크기는 본문이 밝히지 않는다.",
+      "current_opinion_ko": "부피를 오늘의 단위로 바꾸지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
