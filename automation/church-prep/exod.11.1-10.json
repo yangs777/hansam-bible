@@ -1,0 +1,257 @@
+{
+  "unit_id": "exod.11.1-10",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:53:37Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.11.1-10.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.11.2",
+        "question_ko": "열어 본 칠십인역은 \"가만히\"(κρυφῇ)와 \"옷\"(καὶ ἱματισμόν)을 더하고, \"여자가 이웃 여자에게\"를 따로 말하지 않는다. MT에서 옷은 3:22에 나온다. 각주 후보."
+      },
+      {
+        "verses": "Exod.11.3",
+        "question_ko": "열어 본 칠십인역은 \"그들이 그들에게 꾸어 주었다\"(καὶ ἔχρησαν αὐτοῖς)를 더하고, \"바로의 앞에서\"(ἐναντίον Φαραὼ)도 더한다. MT \"이집트 땅에서\" 자리에는 \"이집트 사람들 앞에서\"(ἐναντίον τῶν Αἰγυπτίων)가 있고, MT의 끝 \"백성의 눈에\"는 없다. 각주 후보."
+      },
+      {
+        "verses": "Exod.11.8",
+        "question_ko": "MT \"당신을 따르는 온 백성\"(כָל־הָעָם אֲשֶׁר־בְּרַגְלֶיךָ) 대 열어 본 칠십인역 \"당신이 이끄는 당신의 온 백성\"(πᾶς ὁ λαός σου, οὗ σὺ ἀφηγῇ)."
+      },
+      {
+        "verses": "Exod.11.9-10",
+        "question_ko": "열어 본 칠십인역은 9절에서 \"내 표징과 이적\"(τὰ σημεῖα, καὶ τὰ τέρατα)을, 10절에서도 \"표징과 이적\"을 읽는다. MT는 두 절 모두 \"이적\"만 있다. 또 10절 끝에서 MT \"자기 땅에서\" 대 칠십인역 \"이집트 땅에서\"(ἐκ γῆς Αἰγύπτου)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:51:54.844695+00:00",
+        "excerpt": "Exod.11.1 כְּשַׁלְּחוֹ כָּלָה גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה ; Exod.11.2 כְּלֵי־כֶסֶף וּכְלֵי זָהָב ; Exod.11.7 אֲשֶׁר יַפְלֶה יְהוָה (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 11 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO11.htm",
+        "accessed_utc": "2026-12-23T10:46:15Z",
+        "excerpt": "2 Λάλησον οὖν κρυφῇ εἰς τὰ ὦτα τοῦ λαοῦ, καὶ αἰτησάτω ἕκαστος παρὰ τοῦ πλησίον σκεύη ἀργυρᾶ καὶ χρυσὰ καὶ ἱματισμόν ; 3 καὶ ἔχρησαν αὐτοῖς· καὶ ὁ ἄνθρωπος Μωυσῆς μέγας ἐγενήθη σφόδρα ἐναντίον τῶν Αἰγυπτίων, καὶ ἐναντίον Φαραὼ, καὶ ἐναντίον τῶν θεραπόντων ἀτοῦ [페이지 표기대로, 절 끝] ; 8 ἔξελθε σὺ, καὶ πᾶς ὁ λαός σου, οὗ σὺ ἀφηγῇ ; 9 πληθυνῶ μου τὰ σημεῖα, καὶ τὰ τέρατα ; 10 πάντα τὰ σημεῖα καὶ τὰ τέρατα ταῦτα … ἐκ γῆς Αἰγύπτου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 장에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 칠십인역 2절의 \"옷\"은 3:22와 맞춘 것일 수 있다. 2·3절의 더한 말만 각주에 두고 나머지는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 8절의 complex_markup은 낱말 형태에 관한 OSHB 주이다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "11:7 ko 조사 누락, \"날름거리다\"",
+        "11:4 ko \"쯤\" 누락",
+        "11:1·8 ko \"뒤에야\"",
+        "11:1 en 부자연",
+        "11:3 ko 조사, 각주의 \"백성에게\"",
+        "3:21-22와 맞추었다는 평가 과함",
+        "11:8 횟수",
+        "11:9 설명 모호",
+        "11:10 en 기존 번역과 비슷(기억에 따른 지적)",
+        "11:6 성이 맞지 않음"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "새로 씀",
+        "밝힘"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "11:4·7·3·8·9와 평가",
+        "11:1 ko/en \"완전히\"의 자리",
+        "11:3 헬라어 발췌가 짧고 차이 누락",
+        "11:10 ko \"바로 앞에서\" 모호"
+      ],
+      "fixed": [
+        "A와 같이",
+        "맞춤",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.11.1",
+      "hebrew_sha256": "ff8f0235af6e8886966ecf975c84e70fbf275278797f259293f52ddaab70c761",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"내가 바로와 이집트에 재앙 하나를 더 내리겠다. 그 뒤에 그가 너희를 여기서 보낼 것이다. 그가 너희를 완전히 보낼 때에는, 너희를 여기서 반드시 쫓아낼 것이다.",
+        "en": "YHWH said to Moses, \"One more blow I will bring upon Pharaoh and upon Egypt; after that he will let you go from here. When he lets you go completely, he will surely drive you out from here."
+      },
+      "reason_ko": "\"쫓아내다\"는 6:1과 10:11의 동사이며 겹친 강조형이다.",
+      "strongest_objection_ko": "כָּלָה가 \"완전히\"인지, 앞말에 붙는지 뒷말에 붙는지 갈린다. נֶגַע는 9:14의 מַגֵּפָה와 다른 낱말로 \"침, 타격\"이다.",
+      "current_opinion_ko": "앞의 \"보내다\"에 붙여 \"완전히/completely\"로 옮긴다.",
+      "reconsider_if_ko": "이 낱말의 구실에 관한 근거가 확인될 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.11.2",
+      "hebrew_sha256": "764c653af7f4437a78f84f9da0e45d0148056f3f32bdda76192164b3d6f8bd37",
+      "translations": {
+        "ko": "백성의 귀에 말하여, 남자는 자기 이웃 남자에게, 여자는 자기 이웃 여자에게 은붙이와 금붙이를 달라고 하게 하여라.\"",
+        "en": "Speak now in the ears of the people, that they ask, each man of his neighbor and each woman of hers, for articles of silver and articles of gold.\""
+      },
+      "reason_ko": "3:22의 말씀이 이어진다. 3:22에는 여자들만 나오고, 여기에는 남자도 나온다.",
+      "strongest_objection_ko": "한국어는 부탁하는 말 נָא를 드러내지 않았다. \"이웃\"이 이집트 사람인지 여기서는 말하지 않는다.",
+      "current_opinion_ko": "3:22와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "채택본이 3:22와 12:35-36의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"옷\"도 더한다.",
+          "en": "The Septuagint text consulted adds \"and clothing.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.11.3",
+      "hebrew_sha256": "3dc2cad2d16f64939dfef0396c5931c0f2115b63541f81e8d35f1e2a3ce9ebb5",
+      "translations": {
+        "ko": "여호와께서 그 백성이 이집트 사람들의 눈에 들게 하셨다. 또 그 사람 모세는 이집트 땅에서, 바로의 신하들의 눈에도 백성의 눈에도 매우 위대하였다.",
+        "en": "YHWH gave the people favor in the eyes of the Egyptians. The man Moses, too, was very great in the land of Egypt, in the eyes of Pharaoh's servants and in the eyes of the people."
+      },
+      "reason_ko": "3:21의 약속이 이루어진다.",
+      "strongest_objection_ko": "끝의 \"백성\"이 이집트 백성인지 이스라엘 백성인지 뚜렷하지 않다.",
+      "current_opinion_ko": "\"백성\"으로 두어 정하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그들이 그들에게 꾸어 주었다\"를 더한다.",
+          "en": "The Septuagint text consulted adds \"and they lent to them.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.11.4",
+      "hebrew_sha256": "36dfd38897875a8845515d0246b0e38a732855d5ce5c6cc4343a135c7d73f144",
+      "translations": {
+        "ko": "모세가 말하였다. \"여호와께서 이렇게 말씀하십니다. '한밤중쯤에 내가 이집트 가운데로 나아가겠다.",
+        "en": "Moses said, \"This is what YHWH says: 'About midnight I am going out into the midst of Egypt,"
+      },
+      "reason_ko": "여호와께서 직접 나가신다. \"나가다\"는 이스라엘이 나가는 일에 쓰는 동사와 같다.",
+      "strongest_objection_ko": "누구에게 하는 말인지 여기서는 밝히지 않으나, 8절에서 바로 앞임이 드러난다. 어느 날의 한밤중인지 말하지 않는다. כַּחֲצֹת는 \"한밤중쯤\"이다.",
+      "current_opinion_ko": "적힌 대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.11.5",
+      "hebrew_sha256": "614c53849897cb131cc094777ef95f96ba63009de44c0d37f996fb75d4c4477e",
+      "translations": {
+        "ko": "그러면 이집트 땅의 모든 맏아들이, 왕좌에 앉은 바로의 맏아들부터 맷돌 뒤에 있는 여종의 맏아들까지 죽고, 짐승의 모든 맏배도 죽을 것이다.",
+        "en": "and every firstborn in the land of Egypt will die, from the firstborn of Pharaoh, who sits on his throne, to the firstborn of the slave woman who is behind the millstones, and every firstborn of the animals."
+      },
+      "reason_ko": "4:23의 \"네 맏아들을 죽이겠다\"가 온 이집트로 넓어진다.",
+      "strongest_objection_ko": "\"왕좌에 앉은\"이 바로를 꾸미는지 맏아들을 꾸미는지 갈린다. בְּכוֹר는 남성형으로, 맏아들로 본다.",
+      "current_opinion_ko": "\"왕좌에 앉은\"은 바로에 붙여 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.11.6",
+      "hebrew_sha256": "955883a54290abda5bf9f57a7aebb2c44519181414f2d985e8ddc66998cda6c0",
+      "translations": {
+        "ko": "이집트 온 땅에 크게 부르짖는 소리가 있을 것이다. 그와 같은 것은 있은 적이 없고, 다시는 없을 것이다.",
+        "en": "There will be a great outcry in all the land of Egypt, such as has not happened before and will not come again."
+      },
+      "reason_ko": "\"부르짖음\"(צְעָקָה)은 3:7, 9에서 이스라엘이 부르짖은 말과 같다. 이제 이집트가 부르짖는다.",
+      "strongest_objection_ko": "כָּמֹהוּ \"그와 같은 것\"은 남성형인데 \"부르짖음\"은 여성형이어서, 부르짖음만이 아니라 그 일을 두루 가리킬 수 있다.",
+      "current_opinion_ko": "같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.11.7",
+      "hebrew_sha256": "f7ec6435f4040135df853890b57ffa5ab8a34394dea8cea305d25a01b360a5e9",
+      "translations": {
+        "ko": "그러나 이스라엘 자손에게는 사람에게도 짐승에게도 개 한 마리도 혀를 날카롭게 하지 않을 것이다. 이는 여호와가 이집트와 이스라엘을 구별하는 것을 너희가 알게 하려는 것이다.'",
+        "en": "But against any of the children of Israel, not a dog will sharpen its tongue, against person or animal, so that you may all know that YHWH sets Egypt apart from Israel.'"
+      },
+      "reason_ko": "큰 부르짖음과 개 짖는 소리조차 없는 고요가 맞선다. \"구별하다\"는 8:18, 9:4와 같은 동사이다.",
+      "strongest_objection_ko": "יֶחֱרַץ לְשֹׁנוֹ는 \"혀를 날카롭게 하다/움직이다\"라는 관용구로, 짖거나 으르렁거리지 않는다는 뜻으로 본다. 여호와의 말씀이 어디서 끝나는지 표시가 없다.",
+      "current_opinion_ko": "두 언어 모두 \"혀를 날카롭게 하다/sharpen\"으로 그림을 살리고 뜻은 각주에 둔다. 8절 앞에서 말씀을 닫는다.",
+      "reconsider_if_ko": "말씀이 끝나는 곳을 달리 볼 근거가 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "개가 짖지도 않는다는 뜻이다.",
+          "en": "That is, not even a dog will growl or bark."
+        }
+      ]
+    },
+    {
+      "id": "Exod.11.8",
+      "hebrew_sha256": "05967576765bd432d9cec8961a52adb030200231f321580c10e297170bc83a58",
+      "translations": {
+        "ko": "그러면 왕의 이 모든 신하가 저에게 내려와 저에게 엎드려 '당신과 당신을 따르는 온 백성은 나가 주십시오' 하고 말할 것입니다. 그 뒤에 제가 나가겠습니다.\" 그는 몹시 화가 나서 바로에게서 나왔다.",
+        "en": "Then all these servants of yours will come down to me and bow to me, saying, 'Go out, you and all the people who follow you.' And after that I will go out.\" And he went out from Pharaoh in burning anger."
+      },
+      "reason_ko": "\"나가다\"가 이 절에 세 번, 4절까지 치면 네 번 나온다. 4절에서는 여호와가, 여기서는 모세와 백성이 나간다.",
+      "strongest_objection_ko": "\"당신을 따르는\"은 히브리어로 \"당신의 발에 있는\"이다. 10:29의 \"다시는 왕의 얼굴을 보지 않겠다\"와 이 만남의 차례가 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 차례대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "OSHB 주(complex_markup): 낱말 형태가 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본의 꼴을 그대로 두었고 OSHB도 그것을 따랐다는 설명이다. Qere/Ketiv가 아니며, 뜻에는 영향이 없다고 판단한다(이 준비 자료의 판단)."
+    },
+    {
+      "id": "Exod.11.9",
+      "hebrew_sha256": "8e73741775107cafaef3fb91de1f3c82015faa33c212498ae69b882a963195f3",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"바로는 너희의 말을 듣지 않을 것이다. 이는 내 이적이 이집트 땅에 많아지게 하려는 것이다.\"",
+        "en": "YHWH said to Moses, \"Pharaoh will not listen to you, in order that my wonders may be many in the land of Egypt.\""
+      },
+      "reason_ko": "7:3-4의 말씀이 되풀이되며 재앙 이야기를 닫는다.",
+      "strongest_objection_ko": "\"말씀하셨다\"는 \"전에 말씀하셨다\"로 볼 수도 있다.",
+      "current_opinion_ko": "이야기 차례대로 \"말씀하셨다\"로 옮기고 \"전에\"는 넣지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.11.10",
+      "hebrew_sha256": "0efa0b1f1e5398c1a6044899d96a21f33114568d76c5b1afde550ebf471dcaef",
+      "translations": {
+        "ko": "모세와 아론은 바로의 앞에서 이 모든 이적을 행하였다. 그러나 여호와께서 바로의 마음을 굳게 하셔서, 그가 이스라엘 자손을 자기 땅에서 보내지 않았다.",
+        "en": "All these wonders Moses and Aaron performed in front of Pharaoh; but YHWH hardened Pharaoh's heart, and he did not let the children of Israel go out of his land."
+      },
+      "reason_ko": "4:21의 말씀대로 되었음을 밝히며 맺는다. 9:12, 10:20, 27과 같은 말이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "주어를 흐리지 않는다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 동사의 번역을 정할 때.",
+      "footnote_candidates": []
+    }
+  ]
+}
