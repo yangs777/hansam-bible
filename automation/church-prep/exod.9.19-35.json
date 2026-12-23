@@ -1,0 +1,357 @@
+{
+  "unit_id": "exod.9.19-35",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:47:59Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.9.19-35.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.9.20-21",
+        "question_ko": "MT \"자기 종들과 가축을\"(אֶת־עֲבָדָיו וְאֶת־מִקְנֵהוּ) 대 열어 본 칠십인역 \"가축을\"(20절 τὰ κτήνη αὐτοῦ, 21절 τὰ κτήνη). 두 절 모두 \"종들\"이 없다. 20절의 \"모았다\"(συνήγαγε, MT \"피하게 하였다\")와 21절의 복수 \"들들\"은 옮긴 방식의 차이일 수 있다. 각주 후보."
+      },
+      {
+        "verses": "Exod.9.28",
+        "question_ko": "열어 본 칠십인역은 \"우레와 우박\"에 \"불\"(καὶ πῦρ)을 더한다."
+      },
+      {
+        "verses": "Exod.9.29",
+        "question_ko": "열어 본 칠십인역은 \"우박\"에 \"비\"(καὶ ὁ ὑετός)를 더한다."
+      },
+      {
+        "verses": "Exod.9.30",
+        "question_ko": "MT \"여호와 하나님\"(יְהוָה אֱלֹהִים) 대 열어 본 칠십인역 \"주\"(τὸν Κύριον). 각주 후보."
+      },
+      {
+        "verses": "Exod.9.35",
+        "question_ko": "MT \"모세를 통하여\"(בְּיַד־מֹשֶׁה) 대 열어 본 칠십인역 \"모세에게\"(τῷ Μωυσῇ)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:46:09.257040+00:00",
+        "excerpt": "Exod.9.20 הֵנִיס אֶת־עֲבָדָיו וְאֶת־מִקְנֵהוּ ; Exod.9.30 כִּי טֶרֶם תִּירְאוּן מִפְּנֵי יְהוָה אֱלֹהִים ; Exod.9.34 וַיַּכְבֵּד לִבּוֹ ; Exod.9.35 וַיֶּחֱזַק לֵב פַּרְעֹה (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 9 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO09.htm",
+        "accessed_utc": "2026-12-23T10:36:37Z",
+        "excerpt": "20 συνήγαγε τὰ κτήνη αὐτοῦ εἰς τοὺς οἴκους ; 21 ἀφῆκε τὰ κτήνη ἐν τοῖς πεδίοις ; 28 παυσάσθω τοῦ γενηθῆναι φωνὰς Θεοῦ, καὶ χάλαζαν, καὶ πῦρ ; 29 ἡ χὰλαζα καὶ ὁ ὑετὸς οὐκ ἔσται ἔτι ; 30 ἐπίσταμαι ὅτι οὐδέπω πεφόβησθε τὸν Κύριον ; 35 καθάπερ ἐλάλησε Κύριος τῷ Μωυσῇ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 20-21·30절의 다른 읽기는 각주에 두고, 28·29·35절의 차이는 기록만 하고 MT를 따른다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "9:25-34 en 여러 절이 기존 번역과 비슷(기억에 따른 지적)",
+        "9:28 ko/en 허락과 진술의 차이",
+        "9:27 ko/en 뜻이 갈림",
+        "9:20-21 헬라어 인용 부정확",
+        "9:33 \"비\" 설명"
+      ],
+      "fixed": [
+        "25-26·28-34절을 새로 씀",
+        "맞춤",
+        "맞추고 다른 뜻은 각주",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "9:26-34 en",
+        "9:21 7:23과 동사가 다름",
+        "9:34 단수 동사 처리",
+        "9:24 ko \"나라가 된\"",
+        "9:20-21 다른 차이 누락",
+        "9:22 설명",
+        "9:33 \"더는\" 더해짐"
+      ],
+      "fixed": [
+        "A와 같이",
+        "고침",
+        "고침",
+        "고침",
+        "추가",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.9.19",
+      "hebrew_sha256": "78a3f13a08beca9cb47a64e82463845a49ee870332a34d2b5a92839fe54567af",
+      "translations": {
+        "ko": "그러니 이제 사람을 보내어 네 가축과 들에 있는 네 모든 것을 안전한 곳으로 피하게 하여라. 들에 있다가 집으로 들어오지 못한 사람과 짐승은 모두, 그 위에 우박이 쏟아져 죽을 것이다.\"'\"",
+        "en": "So now, send and bring to safety your livestock and all that you have in the field. Every person and animal that is found in the field and is not gathered into the house—the hail will come down upon them, and they will die.\"'\""
+      },
+      "reason_ko": "재앙을 앞두고 피할 길을 알려 준다.",
+      "strongest_objection_ko": "הָעֵז는 \"안전한 곳으로 피하게 하다\"로 본다. \"사람을\"은 보충한 말이다.",
+      "current_opinion_ko": "뜻에 맞게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.20",
+      "hebrew_sha256": "f133aebe2bc010160cc7175364a4dbd688a6a63eecdd0afebbce10880035c469",
+      "translations": {
+        "ko": "바로의 신하들 가운데 여호와의 말씀을 두려워한 사람은 자기 종들과 가축을 집으로 급히 피하게 하였다.",
+        "en": "Whoever among Pharaoh's servants feared the word of YHWH hurried his slaves and his livestock into the houses."
+      },
+      "reason_ko": "\"신하들\"과 \"종들\"은 히브리어로 같은 낱말이다. 이집트 사람 가운데 여호와의 말씀을 두려워하는 이가 처음 나온다.",
+      "strongest_objection_ko": "같은 낱말임이 번역에서 드러나지 않는다.",
+      "current_opinion_ko": "맡은 일에 맞게 가려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 이 절과 다음 절에 \"종들\"이 없이 \"가축\"만 있다.",
+          "en": "The Septuagint text consulted mentions only livestock, not slaves, in this verse and the next."
+        }
+      ]
+    },
+    {
+      "id": "Exod.9.21",
+      "hebrew_sha256": "a010b6aa57d5c9c2419842523d3c05e1f9082f8abb67a4e4b4a9ac60c0d9ac0a",
+      "translations": {
+        "ko": "그러나 여호와의 말씀에 마음을 두지 않은 사람은 자기 종들과 가축을 들에 그대로 두었다.",
+        "en": "But whoever did not set his heart on the word of YHWH left his slaves and his livestock in the field."
+      },
+      "reason_ko": "\"마음을 두다\"는 7:23에서 바로에게 쓴 말과 비슷하다. 동사는 다르다(여기는 שׂים, 7:23은 שׁית).",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "7:23과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.22",
+      "hebrew_sha256": "56c8da53aa50bf6ff3861394f1cd5197752e26fd27c5b45434c1001023a08ffc",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"하늘을 향하여 네 손을 뻗어라. 그러면 이집트 온 땅에 우박이 내릴 것이다. 이집트 땅의 사람과 짐승과 들의 모든 푸성귀 위에 내릴 것이다.\"",
+        "en": "YHWH said to Moses, \"Stretch out your hand toward the sky, and let there be hail in all the land of Egypt, on people and on animals and on every plant of the field in the land of Egypt.\""
+      },
+      "reason_ko": "\"이집트 땅\"이 두 번 나온다.",
+      "strongest_objection_ko": "\"내릴 것이다\"는 히브리어로 \"있게 하여라\"이다. עֵשֶׂב는 창세기 1장의 \"푸른 풀, 채소\"이다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.23",
+      "hebrew_sha256": "93782729a4841d51b94aa25e6d1a5d73cde7a13758747b1e5be095a07594591a",
+      "translations": {
+        "ko": "모세가 하늘을 향하여 지팡이를 뻗으니, 여호와께서 우레와 우박을 보내셨고 불이 땅으로 내달렸다. 여호와께서 이집트 땅에 우박을 퍼부으셨다.",
+        "en": "Moses stretched out his staff toward the sky, and YHWH sent thunder and hail, and fire ran down to the earth. YHWH rained hail on the land of Egypt."
+      },
+      "reason_ko": "18절의 \"퍼붓다\"가 이루어진다.",
+      "strongest_objection_ko": "קֹלֹת는 \"소리들\"로, 우레를 뜻한다. \"불\"은 번개로 볼 수 있으나 본문은 \"불\"이라 한다. 22절의 \"손\"이 여기서는 \"지팡이\"이다.",
+      "current_opinion_ko": "\"불/fire\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"우레\"는 히브리어로 \"소리들\"이다.",
+          "en": "\"Thunder\" is literally \"voices\" or \"sounds.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.9.24",
+      "hebrew_sha256": "f088ba61abd59b5507eb2840c8d3f4209678e5376d0370cdf78b57f792b7ef9d",
+      "translations": {
+        "ko": "우박이 내렸고, 그 우박 가운데서 불이 번쩍번쩍 타올랐다. 우박이 매우 무거워, 이집트가 한 나라가 된 뒤로 이집트 온 땅에 그와 같은 것이 없었다.",
+        "en": "There was hail, and fire flashing back and forth in the midst of the hail. It was very heavy; nothing like it had been in all the land of Egypt since it became a nation."
+      },
+      "reason_ko": "18절의 예고와 거의 같은 말이다.",
+      "strongest_objection_ko": "מִתְלַקַּחַת는 \"서로 붙잡는\"이라는 꼴로, 불이 이어지며 번쩍이는 모양으로 본다.",
+      "current_opinion_ko": "모양을 살려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.25",
+      "hebrew_sha256": "a8a71535e7af06292f231473c309123896763d8ff54d5a5d6356864b4f2c8e55",
+      "translations": {
+        "ko": "우박이 이집트 온 땅에서 사람부터 짐승까지 들에 있는 모든 것을 쳤다. 우박은 들의 모든 푸성귀를 치고 들의 모든 나무를 부러뜨렸다.",
+        "en": "Throughout the land of Egypt the hail struck all that was in the field, from people to animals; the hail struck every plant of the field and shattered every tree of the field."
+      },
+      "reason_ko": "\"치다\"(הִכָּה)가 두 번 나온다. \"들\"이 세 번 나온다.",
+      "strongest_objection_ko": "\"모든\"이 되풀이되지만 32절에는 남은 곡식이 나온다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.26",
+      "hebrew_sha256": "c2e789da3958f91e245138fcef98e69763faa10f7dd906b3a0acfd30b7cbc7c8",
+      "translations": {
+        "ko": "다만 이스라엘 자손이 있는 고센 땅에는 우박이 없었다.",
+        "en": "But in the land of Goshen, where the children of Israel were, no hail fell."
+      },
+      "reason_ko": "8:18과 9:4의 구별이 이어진다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "짧은 문장을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.27",
+      "hebrew_sha256": "d5126081404283eb3abe881d00d66b88641e32c2151cfb64c2ca7a86bb2978ce",
+      "translations": {
+        "ko": "바로가 사람을 보내어 모세와 아론을 불러 그들에게 말하였다. \"이번에는 내가 죄를 지었다. 여호와는 의로우시고, 나와 내 백성은 악하다.",
+        "en": "Pharaoh sent and called for Moses and Aaron and said to them, \"This time I have sinned. YHWH is the righteous one, and I and my people are the wicked ones."
+      },
+      "reason_ko": "바로가 처음으로 자기 죄를 말한다.",
+      "strongest_objection_ko": "צַדִּיק와 רָשָׁע는 재판에서 옳은 쪽과 그른 쪽을 가리키는 말이기도 하다. \"이번에는\"이라는 말이 뉘우침을 좁힌다.",
+      "current_opinion_ko": "\"의롭다/악하다\"로 옮기고 재판의 뜻은 각주에 둔다.",
+      "reconsider_if_ko": "채택본이 두 낱말의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"여호와가 옳으시고, 나와 내 백성이 그르다\".",
+          "en": "Or \"YHWH is in the right, and I and my people are in the wrong.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.9.28",
+      "hebrew_sha256": "a0edb30fe395f00cc7f7d9d34a452ac1b71395ddd712212023e9863fc68131be",
+      "translations": {
+        "ko": "여호와께 간구하여라. 하나님의 우레와 우박은 이것으로 충분하다. 내가 너희를 보내겠다. 너희는 더 머물지 않아도 될 것이다.\"",
+        "en": "Plead with YHWH; God's thunder and hail have been more than enough. I will let you go, and you will not have to go on staying.\""
+      },
+      "reason_ko": "\"하나님의 우레\"는 히브리어로 \"하나님의 소리들\"이다.",
+      "strongest_objection_ko": "קֹלֹת אֱלֹהִים은 \"엄청난 우레\"를 뜻하는 표현으로 볼 수도 있다.",
+      "current_opinion_ko": "\"하나님의\"를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.29",
+      "hebrew_sha256": "96b6f506496c7f08630b5fa554b003726a8b90e526210cddc4478f1f1157b298",
+      "translations": {
+        "ko": "모세가 그에게 말하였다. \"제가 이 성을 나가는 대로 여호와를 향하여 제 손을 펴겠습니다. 그러면 우레가 그치고 우박이 더는 없을 것입니다. 땅이 여호와의 것임을 왕께서 아시게 하려는 것입니다.",
+        "en": "Moses said to him, \"Once I leave the city, I will spread out my hands to YHWH. The thunder will stop and the hail will be no more, so that you may know that the earth is YHWH's."
+      },
+      "reason_ko": "\"알게 하다\"가 14절에 이어 다시 나온다.",
+      "strongest_objection_ko": "הָאָרֶץ는 \"온 땅(세상)\"인지 \"이 땅(이집트)\"인지 갈린다. 영어는 earth로 넓게 옮겼다.",
+      "current_opinion_ko": "한국어 \"땅\"은 두 뜻을 다 담는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.30",
+      "hebrew_sha256": "3186d2e343673bacec22ca986a12855f3f350df312fbb88328d28a6a762db707",
+      "translations": {
+        "ko": "그러나 왕과 왕의 신하들이 아직도 여호와 하나님을 두려워하지 않는다는 것을 저는 압니다.\"",
+        "en": "But you and your servants, I know, still do not fear YHWH God.\""
+      },
+      "reason_ko": "20절의 \"여호와의 말씀을 두려워한 사람\"과 맞선다. \"여호와 하나님\"은 창세기 2-3장에 자주 나온 이름이다.",
+      "strongest_objection_ko": "טֶרֶם은 \"아직 ~않다\"이며, \"두려워하기 전에\"로 읽을 수도 있다.",
+      "current_opinion_ko": "\"아직도\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"주를\"로만 읽는다.",
+          "en": "The Septuagint text consulted has only \"the Lord.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.9.31",
+      "hebrew_sha256": "e5eb8082476bbca3b532b293a4fba6f2fede239a51113c6d9f7868e56e820094",
+      "translations": {
+        "ko": "아마와 보리는 맞아 못 쓰게 되었다. 보리는 이삭이 패었고 아마는 꽃봉오리가 맺혔기 때문이다.",
+        "en": "The flax and the barley were struck, because the barley had come into ear and the flax had budded."
+      },
+      "reason_ko": "이야기 가운데 끼어든 설명이다. \"맞다\"는 25절의 \"치다\"와 같은 동사이다.",
+      "strongest_objection_ko": "גִּבְעֹל은 여기에만 나오는 말로, \"꽃봉오리\"인지 \"씨주머니\"인지 확실하지 않다. \"못 쓰게 되었다\"는 뜻을 푼 것이다.",
+      "current_opinion_ko": "\"꽃봉오리/budded\"로 둔다.",
+      "reconsider_if_ko": "낱말의 뜻에 관한 근거가 확인될 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.32",
+      "hebrew_sha256": "eb287e78917f0f0621cf8d3d9aa13a38c4e0cbc1f528412e89bd9d3cf3ea6b25",
+      "translations": {
+        "ko": "그러나 밀과 엠머밀은 맞지 않았다. 그것들은 늦게 자라기 때문이다.",
+        "en": "But the wheat and the emmer were not struck, because they are late crops."
+      },
+      "reason_ko": "10장에서 메뚜기가 먹을 곡식이 남는다.",
+      "strongest_objection_ko": "כֻּסֶּמֶת는 밀의 한 갈래로 본다. 한국어에는 널리 쓰는 이름이 없다.",
+      "current_opinion_ko": "\"엠머밀/emmer\"로 둔다.",
+      "reconsider_if_ko": "채택본이 곡식 이름을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.33",
+      "hebrew_sha256": "ec9698a5276f063d86bf55774b4b5711a0b741100b28d36f1eb08c568c76a5c7",
+      "translations": {
+        "ko": "모세가 바로에게서 나와 성을 벗어나서 여호와를 향하여 손을 폈다. 그러자 우레와 우박이 그치고, 비도 땅에 쏟아지지 않았다.",
+        "en": "Moses went out from Pharaoh, out of the city, and spread out his hands to YHWH. The thunder and the hail stopped, and no rain poured down on the earth."
+      },
+      "reason_ko": "29절의 말대로 이루어진다.",
+      "strongest_objection_ko": "명사 \"비\"(מָטָר)는 이 재앙 이야기에서 여기 처음 나온다. 18·23절의 \"퍼붓다\"와 같은 어근이다.",
+      "current_opinion_ko": "적힌 대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.9.34",
+      "hebrew_sha256": "59a7242257390649c62f6ace36562f87cc680a8cffab892dd2956fe5b24b0ed9",
+      "translations": {
+        "ko": "바로는 비와 우박과 우레가 그친 것을 보고 다시 죄를 짓고 자기 마음을 무겁게 하였다. 그도 그의 신하들도 그러하였다.",
+        "en": "Pharaoh saw that the rain and the hail and the thunder had stopped, and he went on sinning and made his heart heavy, he and his servants."
+      },
+      "reason_ko": "27절의 \"내가 죄를 지었다\"가 \"다시 죄를 지었다\"로 돌아온다. \"무겁게 하다\"는 단수로 바로가 주어이고, \"그와 그의 신하들\"이 뒤에 덧붙는다.",
+      "strongest_objection_ko": "한국어 \"마음을 무겁게 하다\"는 걱정하게 한다는 뜻으로 읽힐 수 있다.",
+      "current_opinion_ko": "8:11, 28과 같은 말로 두고 각주로 알린다.",
+      "reconsider_if_ko": "채택본이 바로의 마음에 관한 동사의 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "고집스럽게 버텼다는 뜻이다.",
+          "en": "That is, he made himself obstinate, and so did his servants."
+        }
+      ]
+    },
+    {
+      "id": "Exod.9.35",
+      "hebrew_sha256": "409319111562ab615e6691232478604a37dd0762907cf932aad82976ea7d8107",
+      "translations": {
+        "ko": "바로의 마음이 굳어져, 그가 이스라엘 자손을 보내지 않았다. 여호와께서 모세를 통하여 말씀하신 대로였다.",
+        "en": "Pharaoh's heart grew hard, and he did not let the children of Israel go, just as YHWH had said through Moses."
+      },
+      "reason_ko": "34절의 \"무겁게 하다\"와 35절의 \"굳어지다\"가 나란히 나온다.",
+      "strongest_objection_ko": "\"모세를 통하여\"는 히브리어로 \"모세의 손으로\"이다.",
+      "current_opinion_ko": "두 동사를 가려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
