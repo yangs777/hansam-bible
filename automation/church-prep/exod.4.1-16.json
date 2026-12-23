@@ -1,0 +1,358 @@
+{
+  "unit_id": "exod.4.1-16",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:28:32Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.4.1-16.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.4.1",
+        "question_ko": "MT \"그들이 저를 믿지 않을 것입니다\"(וְהֵן לֹא־יַאֲמִינוּ לִי) 대 열어 본 칠십인역 \"만일 그들이 믿지 않으면 … 제가 그들에게 무엇이라 말합니까?\"(τί ἐρῶ πρὸς αὐτούς). 또 \"여호와\" 대 \"하나님\"(ὁ Θεός). 각주 후보."
+      },
+      {
+        "verses": "Exod.4.2",
+        "question_ko": "Ketiv מזה와 Qere מַה־זֶּה의 차이는 낱말을 붙여 쓰고 띄어 쓴 것이며 뜻은 \"이것이 무엇이냐\"로 같다. 열어 본 칠십인역도 \"무엇이냐\"(τί τοῦτό ἐστι)이다."
+      },
+      {
+        "verses": "Exod.4.5",
+        "question_ko": "MT \"여호와, 그들의 조상들의 하나님\" 대 열어 본 칠십인역 \"그들의 조상들의 하나님\". 여호와에 해당하는 말이 없다."
+      },
+      {
+        "verses": "Exod.4.6",
+        "question_ko": "MT \"악성 피부병에 걸려 눈처럼\"(מְצֹרַעַת כַּשָּׁלֶג) 대 열어 본 칠십인역 \"눈처럼\"(ὡσεὶ χιών). 병 이름이 없다. 각주 후보."
+      },
+      {
+        "verses": "Exod.4.12,15",
+        "question_ko": "MT \"네 입과 함께 있겠다\" 대 열어 본 칠십인역 \"네 입을 열겠다\"(ἀνοίξω τὸ στόμα σου). 15절에도 같은 차이가 있다."
+      },
+      {
+        "verses": "Exod.4.13",
+        "question_ko": "MT \"주께서 보내실 이의 손으로 보내소서\"(שְׁלַח־נָא בְּיַד־תִּשְׁלָח) 대 열어 본 칠십인역 \"주께서 보내실, 능력 있는 다른 이를 뽑으소서\"(προχείρισαι δυνάμενον ἄλλον, ὃν ἀποστελεῖς)."
+      },
+      {
+        "verses": "Exod.4.16",
+        "question_ko": "MT \"너는 그에게 하나님이 될 것이다\"(לֵאלֹהִים) 대 열어 본 칠십인역 \"너는 하나님께 관한 일에서 그를 위하여 있을 것이다\"(τὰ πρὸς τὸν Θεόν). 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:26:41.151770+00:00",
+        "excerpt": "Exod.4.2 Ketiv מזה / Qere מַה־זֶּה ; Exod.4.6 מְצֹרַעַת כַּשָּׁלֶג ; Exod.4.16 וְאַתָּה תִּהְיֶה־לּוֹ לֵאלֹהִים (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 4 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO04.htm",
+        "accessed_utc": "2026-12-23T10:26:46Z",
+        "excerpt": "1 ἐὰν μὴ πιστεύσωσί μοι … ὅτι οὐκ ὦπταί σοι ὁ Θεὸς, τί ἐρῶ πρὸς αὐτούς; ; 2 τί τοῦτό ἐστι τὸ ἐν τῇ χειρί σου ; 5 ὦπταί σοι ὁ Θεὸς τῶν πατέρων αὐτῶν ; 6 ἐγενήθη ἡ χεὶρ αὐτοῦ ὡσεὶ χιών ; 12 ἐγὼ ἀνοίξω τὸ στόμα σου ; 13 προχείρισαι δυνάμενον ἄλλον, ὃν ἀποστελεῖς ; 15 ἐγὼ ἀνοίξω τὸ στόμα σου καὶ τὸ στόμα αὐτοῦ ; 16 σὺ δὲ αὐτῷ ἔσῃ τὰ πρὸς τὸν Θεόν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 1절의 칠십인역은 거친 말을 매끄럽게 한 것일 수 있고, 6·12·13·15·16절은 어려운 표현을 푼 것으로 보이며, 5절은 이름이 빠진 차이이다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 2절은 Ketiv/Qere, 10절의 complex_markup은 낱말 형태에 관한 OSHB 주이며 둘 다 뜻에는 영향이 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "4:6 en \"scaly\" 더해짐",
+        "4:10 ko 오해할 표현, 까닭 누락",
+        "4:10 en 이중 부정",
+        "4:7 ko 주어 없음, ko/en 차이, 말하는 이",
+        "4:13 ko \"만한\", en 옛말투",
+        "4:11 ko \"또는\" 누락",
+        "4:6 병 이름 불일치"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "4:6-7 en \"cloak\"은 본문에 없음",
+        "4:6·7·10·13",
+        "4:7 שׁוּב 어간 설명",
+        "4:8 \"소리\" 연결 설명 과함",
+        "4:10 OSHB 주가 붙은 낱말 미표시",
+        "4:13·16 칠십인역 풀이 부정확",
+        "일부 칠십인역 차이에 평가 없음"
+      ],
+      "fixed": [
+        "\"bosom\"",
+        "A와 같이",
+        "고침",
+        "고침",
+        "밝힘",
+        "고침",
+        "추가"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.4.1",
+      "hebrew_sha256": "a1f9922b6431daad01abcfb550eb0838714dbbdfa87e3dfabaa966612a52526a",
+      "translations": {
+        "ko": "모세가 대답하였다. \"그러나 보십시오, 그들은 저를 믿지 않고 제 말을 듣지 않을 것입니다. '여호와께서 너에게 나타나지 않으셨다' 하고 말할 것이기 때문입니다.\"",
+        "en": "Moses answered, \"But look, they will not believe me or listen to my voice, because they will say, 'YHWH did not appear to you.'\""
+      },
+      "reason_ko": "하나님이 3:18에서 \"그들이 네 말을 들을 것이다\" 하신 것에 맞서는 말이다.",
+      "strongest_objection_ko": "הֵן은 \"만일\"로 읽을 수도 있다.",
+      "current_opinion_ko": "단정하는 말로 둔다.",
+      "reconsider_if_ko": "הֵן을 가정으로 볼 근거가 더 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"만일 그들이 저를 믿지 않으면 어떻게 합니까?\". 열어 본 칠십인역은 \"제가 그들에게 무엇이라 말합니까?\"를 더한다.",
+          "en": "Or \"What if they will not believe me?\" The Septuagint text consulted adds \"what shall I say to them?\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.4.2",
+      "hebrew_sha256": "2bf367e995db6a56fefa2704797c0187b53995ef1ee1d0b03a39cede0de3d8da",
+      "translations": {
+        "ko": "여호와께서 그에게 말씀하셨다. \"네 손에 있는 이것이 무엇이냐?\" 그가 말하였다. \"지팡이입니다.\"",
+        "en": "YHWH said to him, \"What is this in your hand?\" And he said, \"A staff.\""
+      },
+      "reason_ko": "짧은 물음과 대답이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "Qere대로 읽으며 뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [],
+      "hard_points_ko": "Ketiv는 מזה로 붙여 썼고 Qere는 מַה־זֶּה로 띄어 읽는다. 둘 다 \"이것이 무엇이냐\"이다. 붙여 쓴 꼴은 \"이것으로부터\"로도 보일 수 있으나 문맥에 맞지 않는다. OSHB에는 레닌그라드 사본과 BHS가 표시하지 않은 Qere 맞춤에 관한 주(a)도 있다."
+    },
+    {
+      "id": "Exod.4.3",
+      "hebrew_sha256": "e799ed672f6b899529718cf6e9fdd5ef943f6db3f5ece48f67ae911063696999",
+      "translations": {
+        "ko": "여호와께서 말씀하셨다. \"그것을 땅에 던져라.\" 그가 그것을 땅에 던지니 뱀이 되었다. 모세는 그 앞에서 달아났다.",
+        "en": "He said, \"Throw it to the ground.\" He threw it to the ground, and it became a snake, and Moses fled from it."
+      },
+      "reason_ko": "명령과 실행이 같은 말로 이어진다.",
+      "strongest_objection_ko": "히브리어에는 \"여호와\"가 없고 \"그가 말씀하셨다\"이다.",
+      "current_opinion_ko": "한국어는 말하는 이를 밝힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.4",
+      "hebrew_sha256": "76a1a877c5cde61b5f54ec190b046c2ed7f0fa095912c9329f972270cfeedb48",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"네 손을 뻗어 그 꼬리를 잡아라.\" 그가 손을 뻗어 그것을 붙드니, 그의 손바닥에서 지팡이가 되었다.",
+        "en": "Then YHWH said to Moses, \"Reach out your hand and grasp its tail.\" He reached out his hand and took firm hold of it, and it became a staff in his palm."
+      },
+      "reason_ko": "\"잡다\"(אחז)와 \"붙들다\"(חזק)는 다른 동사라 달리 옮겼다. \"손을 뻗다\"는 3:20과 같은 말이다.",
+      "strongest_objection_ko": "חזק 히필형은 그냥 \"잡다\"일 수도 있다. 영어의 \"firm\"은 그 어근의 뜻을 살린 것이다.",
+      "current_opinion_ko": "두 동사를 가려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.5",
+      "hebrew_sha256": "6311fd2a5eba55856e5291f4005e7a3d2e63de1f849f564c0f2d69ee8a3d8c20",
+      "translations": {
+        "ko": "\"이는 그들의 조상들의 하나님, 곧 아브라함의 하나님, 이삭의 하나님, 야곱의 하나님이신 여호와가 너에게 나타났음을 그들이 믿게 하려는 것이다.\"",
+        "en": "\"This is so that they may believe that YHWH, the God of their fathers, the God of Abraham, the God of Isaac, and the God of Jacob, has appeared to you.\""
+      },
+      "reason_ko": "1절의 \"나타나지 않으셨다\"에 대한 답이다.",
+      "strongest_objection_ko": "히브리어는 \"~하도록\"으로 시작하며 앞 절의 명령에 이어진다. \"이는/This is\"는 보충한 말이다.",
+      "current_opinion_ko": "따로 떼어 하나님의 말씀으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.6",
+      "hebrew_sha256": "f80d248cda34e68399cae948cda55a5f10fc09620ba7c918927121cec5a5912b",
+      "translations": {
+        "ko": "여호와께서 또 그에게 말씀하셨다. \"네 손을 품에 넣어라.\" 그가 손을 품에 넣었다가 꺼내니, 보라, 그의 손이 악성 피부병에 걸려 눈처럼 되어 있었다.",
+        "en": "YHWH said to him again, \"Bring your hand to your bosom.\" He brought his hand to his bosom, and when he drew it out, look, his hand was diseased, like snow."
+      },
+      "reason_ko": "צרע는 피부에 생기는 병을 가리킨다.",
+      "strongest_objection_ko": "오늘날의 한센병과 같다고 볼 수 없다. \"눈처럼\"이 흰색인지 비늘 같은 모양인지 본문은 말하지 않는다. חֵיק는 \"품\"이며 옷은 말하지 않는다.",
+      "current_opinion_ko": "병 이름을 \"나병\"으로 못 박지 않는다.",
+      "reconsider_if_ko": "채택본이 레위기의 צָרַעַת 번역을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 병을 말하지 않고 \"눈처럼 되었다\"로만 읽는다.",
+          "en": "The Septuagint text consulted says only that his hand \"became like snow.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.4.7",
+      "hebrew_sha256": "94310047fe88b76c67dde14ab3798771c1dd1e8247d6f15ae3de426d6db71a49",
+      "translations": {
+        "ko": "여호와께서 말씀하셨다. \"네 손을 다시 품에 넣어라.\" 그가 손을 다시 품에 넣었다가 품에서 꺼내니, 보라, 그 손이 그의 다른 살과 같이 되돌아와 있었다.",
+        "en": "Then he said, \"Return your hand to your bosom.\" He returned his hand to his bosom, and when he drew it out from his bosom, look, it had turned back, like the rest of his flesh."
+      },
+      "reason_ko": "같은 어근 שׁוּב가 세 번 나온다. 히필 \"되돌리다\"가 두 번, 칼 \"돌아오다\"가 한 번이다.",
+      "strongest_objection_ko": "\"다른/the rest of\"는 뜻이 통하도록 보충한 말이다. 히브리어에는 \"여호와\"가 없다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.8",
+      "hebrew_sha256": "f9b0905e06b8745473c77e27cfd5397e10473aac8d5644332b3514dbd4c5b229",
+      "translations": {
+        "ko": "\"그들이 너를 믿지 않고 첫째 표징의 소리를 듣지 않더라도, 나중 표징의 소리는 믿을 것이다.",
+        "en": "\"If they do not believe you and do not listen to the voice of the first sign, they will believe the voice of the later sign."
+      },
+      "reason_ko": "표징이 \"소리\"를 가진 것처럼 말한다.",
+      "strongest_objection_ko": "קוֹל הָאֹת는 \"표징이 전하는 말\"로 풀 수 있다.",
+      "current_opinion_ko": "\"소리/voice\"를 살린다. 1·9절의 \"말\"도 히브리어로는 같은 낱말 קוֹל인데, 한국어에서는 드러나지 않는다.",
+      "reconsider_if_ko": "채택본이 풀어 옮기기로 할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.9",
+      "hebrew_sha256": "450f4cf009c7db9a34301545aac7e1b0c12c3ca5a7cc72cdfcebdfd813551359",
+      "translations": {
+        "ko": "그들이 이 두 표징도 믿지 않고 네 말을 듣지 않거든, 너는 나일강 물을 떠다가 마른땅에 부어라. 그러면 네가 나일강에서 떠 온 물이 마른땅에서 피가 될 것이다.\"",
+        "en": "But if they do not believe even these two signs and do not listen to your voice, then take some of the water of the Nile and pour it on the dry land; and the water that you take from the Nile will become blood on the dry ground.\""
+      },
+      "reason_ko": "הָיוּ가 두 번 나오는 겹친 짜임을 한 번으로 옮겼다.",
+      "strongest_objection_ko": "יַבָּשָׁה와 יַבֶּשֶׁת는 조금 다른 꼴이며, 영어는 land와 ground로 가렸다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.10",
+      "hebrew_sha256": "3794d5bcaaaacaa0e69c8d1be151096720b0c1d5b06195e544f142ae5e0cc375",
+      "translations": {
+        "ko": "모세가 여호와께 말하였다. \"주님, 부디 용서하십시오. 저는 말을 잘하는 사람이 아닙니다. 어제도 그제도 그러하였고, 주께서 주의 종에게 말씀하신 뒤로도 그러합니다. 저는 입이 둔하고 혀가 둔한 사람이기 때문입니다.\"",
+        "en": "Moses said to YHWH, \"Please, my Lord, I am not a man of words; I was not yesterday or the day before, nor have I been since you spoke to your servant, for I am heavy of mouth and heavy of tongue.\""
+      },
+      "reason_ko": "כָּבֵד \"무겁다\"가 두 번 나온다. 뒤에 바로의 마음에도 쓰이는 말이다.",
+      "strongest_objection_ko": "무엇이 어려운지, 말더듬인지 말솜씨인지 본문은 밝히지 않는다. 한국어로 \"입이 무겁다\"고 하면 비밀을 지킨다는 뜻이 되어 쓰지 않았다.",
+      "current_opinion_ko": "한국어는 \"둔하다\"로 풀고 글자 뜻은 각주에, 영어는 글자대로 둔다.",
+      "reconsider_if_ko": "채택본이 글자대로 옮기기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어로 \"입이 무겁고 혀가 무거운\".",
+          "en": "That is, speech is slow and difficult for him."
+        }
+      ],
+      "hard_points_ko": "OSHB 주(complex_markup): 낱말 형태가 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본의 꼴을 그대로 두었고 OSHB도 그것을 따랐다는 설명이다. 주는 דַּבֶּרְךָ(דבר 피엘 부정사+2인칭 접미) 자리에 붙어 있다. Qere/Ketiv가 아니며 뜻은 달라지지 않는다."
+    },
+    {
+      "id": "Exod.4.11",
+      "hebrew_sha256": "5d50f99a442c751cee1ad9f3143c999c50d4260bff2e84bac6fd64c7f38a025b",
+      "translations": {
+        "ko": "여호와께서 그에게 말씀하셨다. \"누가 사람에게 입을 주었느냐? 또 누가 사람을 말 못 하게 하거나 듣지 못하게 하며, 보게 하거나 보지 못하게 하느냐? 바로 나 여호와가 아니냐?",
+        "en": "YHWH said to him, \"Who gave a human being a mouth? Or who makes a person mute or deaf, seeing or blind? Is it not I, YHWH?"
+      },
+      "reason_ko": "네 가지 상태가 \"또는\"으로 이어진다.",
+      "strongest_objection_ko": "שׂוּם은 \"두다\"이다. \"입을 두다\"를 \"입을 주다\"로 옮겼다. פִּקֵּחַ는 \"눈이 열린\"이다.",
+      "current_opinion_ko": "장애를 낮추어 부르는 옛말을 쓰지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.12",
+      "hebrew_sha256": "7528ae4131c8cfb7d1bf4cbd602b642875d1656d3c8defb4a0bfcc5356a8f6f2",
+      "translations": {
+        "ko": "그러니 이제 가거라. 내가 네 입과 함께 있어, 네가 할 말을 가르쳐 주겠다.\"",
+        "en": "So now, go. I myself will be with your mouth and will teach you what you are to speak.\""
+      },
+      "reason_ko": "אֶהְיֶה עִם은 3:12의 \"내가 너와 함께 있겠다\"와 같은 말이다.",
+      "strongest_objection_ko": "\"입과 함께 있다\"는 낯선 표현이다.",
+      "current_opinion_ko": "3:12와 이어지도록 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.13",
+      "hebrew_sha256": "b94c3ebc11b89a89d8f0a817f55c0ba144a3c027651e38f6ec0ca0da8503e9ae",
+      "translations": {
+        "ko": "그가 말하였다. \"주님, 부디 용서하십시오. 주께서 보내실 이를 보내십시오.\"",
+        "en": "But he said, \"Please, my Lord, send by whomever you will send.\""
+      },
+      "reason_ko": "שָׁלַח가 두 번 나온다. 겉으로는 하나님께 맡기는 말이나 실제로는 사양하는 말로 들린다.",
+      "strongest_objection_ko": "히브리어는 \"다른 사람\"이라고 말하지 않는다. 글자대로는 \"보내실 이의 손으로 보내소서\"이며, 두 언어 모두 \"손\"을 드러내지 않았다.",
+      "current_opinion_ko": "\"다른\"을 본문에 넣지 않고 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "곧 \"다른 사람을 보내십시오\"라는 뜻으로 보인다.",
+          "en": "That is, apparently, \"send someone else.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.4.14",
+      "hebrew_sha256": "313d6bb26e378efdea8f6881eb2488741955a1740ea1e57bdeb1c839633c5b5b",
+      "translations": {
+        "ko": "여호와께서 모세에게 진노하여 말씀하셨다. \"네 형 레위 사람 아론이 있지 않으냐? 나는 그가 말을 잘하는 것을 안다. 게다가 보아라, 그가 너를 만나러 나오고 있다. 그가 너를 보면 마음으로 기뻐할 것이다.",
+        "en": "Then YHWH's anger burned against Moses, and he said, \"Is there not Aaron your brother, the Levite? I know that he can certainly speak. And look, he is even now on his way out to meet you, and when he sees you he will be glad in his heart."
+      },
+      "reason_ko": "דַבֵּר יְדַבֵּר는 겹친 강조형이다.",
+      "strongest_objection_ko": "히브리어 אָח는 \"형제\"이며, 아론이 형임은 7:7의 나이로 안다. \"그가 반드시 말할 것이다\"로도 읽을 수 있다.",
+      "current_opinion_ko": "말하는 능력으로 읽는다. 10절의 사양에 대한 답이기 때문이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.15",
+      "hebrew_sha256": "b59b976c3cb31317b455ad72193867b3ab8028c0474d6d6976f76918fbd8ab4e",
+      "translations": {
+        "ko": "너는 그에게 말하여 그의 입에 할 말을 넣어 주어라. 내가 네 입과 함께 있고 그의 입과 함께 있어, 너희가 할 일을 너희에게 가르쳐 주겠다.",
+        "en": "You shall speak to him and put the words in his mouth; and I myself will be with your mouth and with his mouth, and I will teach you both what you are to do."
+      },
+      "reason_ko": "12절의 약속이 두 사람에게로 넓어진다.",
+      "strongest_objection_ko": "12절은 \"할 말\", 여기는 \"할 일\"이다.",
+      "current_opinion_ko": "차이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.4.16",
+      "hebrew_sha256": "0bf9e4d393bde7c07cc2b889b8671f4812ae3292120facc42cc47ae763e4cc22",
+      "translations": {
+        "ko": "그가 너를 대신하여 백성에게 말할 것이다. 그는 너에게 입이 되고, 너는 그에게 하나님처럼 될 것이다.",
+        "en": "He will speak for you to the people. He will be a mouth for you, and you will be as God to him."
+      },
+      "reason_ko": "말하는 이와 전하는 이의 관계를 하나님과 그 입에 빗댄다.",
+      "strongest_objection_ko": "히브리어는 \"하나님이 될 것이다\"에 가깝다. \"처럼/as\"은 빗댄 말임을 드러내려고 넣었다.",
+      "current_opinion_ko": "빗댄 말로 옮기고 칠십인역은 각주에 둔다.",
+      "reconsider_if_ko": "채택본이 7:1의 같은 표현을 정할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"너는 하나님께 관한 일에서 그를 위하여 있을 것이다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"you will be for him in things pertaining to God.\""
+        }
+      ]
+    }
+  ]
+}
