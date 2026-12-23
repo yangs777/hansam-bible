@@ -1,0 +1,338 @@
+{
+  "unit_id": "gen.50.14-26",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:18:41Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/gen.50.14-26.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+      "file_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Gen.xml sha256 0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Gen.50.14",
+        "question_ko": "MT 끝의 \"그가 아버지를 묻은 뒤에\"가 열어 본 칠십인역에는 없다."
+      },
+      {
+        "verses": "Gen.50.16",
+        "question_ko": "MT \"그들이 요셉에게 명령하였다/전하게 하였다\"(וַיְצַוּ) 대 열어 본 칠십인역 \"요셉에게 와서 말하였다\"(παραγενόμενοι πρὸς Ἰωσὴφ εἶπαν). 또 \"네 아버지가 명령하였다\" 대 \"네 아버지가 맹세하게 하였다\"(ὥρκισε). 각주 후보."
+      },
+      {
+        "verses": "Gen.50.19",
+        "question_ko": "MT \"내가 하나님을 대신하는가?\"(הֲתַחַת אֱלֹהִים אָנִי) 대 열어 본 칠십인역 \"나는 하나님께 속하였기 때문이다\"(τοῦ γὰρ Θεοῦ εἰμι ἐγώ). 각주 후보."
+      },
+      {
+        "verses": "Gen.50.21",
+        "question_ko": "MT \"여러분의 어린것들\"(טַפְּכֶם) 대 열어 본 칠십인역 \"여러분의 집안들\"(τὰς οἰκίας ὑμῶν)."
+      },
+      {
+        "verses": "Gen.50.22",
+        "question_ko": "MT \"그와 그의 아버지 집안\" 대 열어 본 칠십인역 \"그와 그의 형제들과 그의 아버지의 온 집안\"."
+      },
+      {
+        "verses": "Gen.50.24",
+        "question_ko": "MT \"맹세하신\"의 주어는 문맥상 하나님이며, 열어 본 칠십인역은 \"하나님\"과 \"우리 조상들에게\"를 밝혀 적는다."
+      },
+      {
+        "verses": "Gen.50.25",
+        "question_ko": "열어 본 칠십인역에는 끝에 \"여러분과 함께\"(μεθʼ ὑμῶν)가 더 있다."
+      },
+      {
+        "verses": "Gen.50.26",
+        "question_ko": "MT \"방부 처리하고 … 관에 넣었다\" 대 열어 본 칠십인역 \"묻고(ἔθαψαν) … 관에 넣었다\". 각주 후보."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Gen.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml",
+        "accessed_utc": "2026-12-23T10:16:40.589638+00:00",
+        "excerpt": "Gen.50.16 וַיְצַוּ אֶל־יוֹסֵף ; Gen.50.19 הֲתַחַת אֱלֹהִים אָנִי ; Gen.50.26 וַיִּישֶׂם בָּאָרוֹן (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Genesis 50 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/GEN50.htm",
+        "accessed_utc": "2026-12-23T10:14:30Z",
+        "excerpt": "14 καὶ οἱ συναναβάντες θάψαι τὸν πατέρα αὐτοῦ. [절 끝] ; 16 Καὶ παραγενόμενοι πρὸς Ἰωσὴφ εἶπαν, ὁ πατήρ σου ὥρκισε ; 19 τοῦ γὰρ Θεοῦ εἰμι ἐγώ ; 21 καὶ τὰς οἰκίας ὑμῶν ; 22 αὐτὸς καὶ οἱ ἀδελφοὶ αὐτοῦ, καὶ πᾶσα ἡ πανοικία τοῦ πατρὸς αὐτοῦ ; 24 ἣν ὤμοσεν ὁ Θεὸς τοῖς πατράσιν ἡμῶν ; 25 ἐντεῦθεν μεθʼ ὑμῶν ; 26 καὶ ἔθαψαν αὐτὸν, καὶ ἔθηκαν ἐν τῇ σορῷ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 본문은 모두 MT를 따르고, 뜻이 뚜렷이 달라지는 16·19·26절의 다른 읽기는 각주 후보로 둔다. 칠십인역의 차이가 다른 히브리어 본문에서 왔는지 번역 과정에서 생겼는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "50:20 ko \"오늘 이렇게\" 걸림",
+        "50:17 설명의 5절 언급 틀림",
+        "50:17 ko \"그에게 말할 때\" 누락",
+        "50:17 ko \"당신\" 누락",
+        "50:19 כִּי 누락",
+        "50:19 칠십인역 풀이에 \"사람\" 더해짐",
+        "50:16 각주 불완전",
+        "50:23·24 en 기존 번역과 비슷(기억에 따른 지적)",
+        "50:24-25 ko 말투",
+        "50:15·17 en 어색"
+      ],
+      "fixed": [
+        "고침",
+        "14절로 고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "새로 씀",
+        "\"저/제\"로 고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "50:17 설명의 5절 언급",
+        "50:20 en 기존 번역과 비슷(기억에 따른 지적)",
+        "50:20 ko",
+        "50:19 칠십인역 풀이",
+        "50:16 각주",
+        "50:14 발췌에 절 끝 표시 없음",
+        "50:17 ko 간청하는 말 하나 누락",
+        "50:24-25 ko 말투",
+        "50:26 ko 주어 처리 미표시",
+        "50:22·26 en 숫자 표기"
+      ],
+      "fixed": [
+        "A와 같이",
+        "새로 씀",
+        "A와 같이",
+        "A와 같이",
+        "A와 같이",
+        "표시함",
+        "\"제발 부디\"",
+        "A와 같이",
+        "밝힘",
+        "통일"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Gen.50.14",
+      "hebrew_sha256": "4e7579af1e6e40c69b79e0a768b55a44c4ea1a912773a465223608f1d9a8119e",
+      "translations": {
+        "ko": "요셉은 아버지를 묻은 뒤에, 형제들과 또 아버지를 묻으러 자기와 함께 올라갔던 모든 사람과 더불어 이집트로 돌아왔다.",
+        "en": "After he had buried his father, Joseph returned to Egypt, he and his brothers and everyone who had gone up with him for the burial of his father."
+      },
+      "reason_ko": "\"아버지를 묻다\"가 두 번 나오며 둘 다 살렸다.",
+      "strongest_objection_ko": "히브리어에서는 \"아버지를 묻은 뒤에\"가 끝에 온다.",
+      "current_opinion_ko": "두 언어 모두 앞에 두어 읽기 쉽게 한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.15",
+      "hebrew_sha256": "559892c18d7f59e8375786052656132a48a6c258da779f6066bb4988fb11083e",
+      "translations": {
+        "ko": "요셉의 형들은 아버지가 죽은 것을 보고 말하였다. \"혹시 요셉이 우리에게 원한을 품고, 우리가 그에게 저지른 모든 악을 고스란히 되갚으면 어떻게 하나?\"",
+        "en": "When Joseph's brothers saw that their father was dead, they said, \"What if Joseph holds a grudge against us and pays us back in full for all the evil we did to him?\""
+      },
+      "reason_ko": "לוּ가 두려운 가정을 이끈다. 부정사와 정동사가 겹친 הָשֵׁב יָשִׁיב를 \"고스란히/in full\"로 나타냈다.",
+      "strongest_objection_ko": "לוּ는 보통 바람이나 사실과 다른 가정을 이끈다. 여기서는 문맥에 따라 걱정으로 읽는다. 히브리어는 \"형제들\"이다.",
+      "current_opinion_ko": "걱정하는 물음으로 둔다. 요셉을 해친 이들이므로 한국어는 \"형들\"로 옮긴다.",
+      "reconsider_if_ko": "לוּ의 쓰임을 달리 볼 근거가 있을 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.16",
+      "hebrew_sha256": "ad0dca724c2a517e50c62f91427e36794a2fa007ea754f9e7a05bb255d7ca4f6",
+      "translations": {
+        "ko": "그래서 그들은 요셉에게 말을 전하게 하였다. \"아버지께서 돌아가시기 전에 이렇게 명령하셨습니다.",
+        "en": "So they sent word to Joseph, saying, \"Before he died, your father gave this command:"
+      },
+      "reason_ko": "צִוָּה가 두 번 나온다. 앞의 것은 \"말을 전하게 하다\", 뒤의 것은 \"명령하다\"로 옮겼다.",
+      "strongest_objection_ko": "같은 동사임이 번역에서 드러나지 않는다. 야곱이 정말 이렇게 명령했는지 화자는 확인해 주지 않는다. 한국어는 \"당신의 아버지\"의 \"당신의\"를 뺐다.",
+      "current_opinion_ko": "사실 여부는 판단하지 않고 형들의 말로만 전한다.",
+      "reconsider_if_ko": "다른 히브리어 증거가 칠십인역을 뒷받침할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그들이 요셉에게 와서 말하였다. '당신의 아버지가 맹세하게 하였습니다'\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"they came to Joseph and said, 'Your father made us swear'\" (\"us\" is supplied)."
+        }
+      ]
+    },
+    {
+      "id": "Gen.50.17",
+      "hebrew_sha256": "d9f2afcb6a6f1fd91ff62c7a788c3e4cb65e98910922d29f7692d2846ef1c39d",
+      "translations": {
+        "ko": "'너희는 요셉에게 이렇게 말하여라. \"네 형제들이 너에게 악을 저질렀으니, 제발 부디 그들의 허물과 죄를 용서하여라.\"' 그러니 이제 당신 아버지의 하나님의 종들의 허물을 부디 용서해 주십시오.\" 그들이 그에게 말할 때 요셉이 울었다.",
+        "en": "'This is what you are to say to Joseph: \"Please, I beg you, forgive the offense of your brothers and their sin, for they did evil to you.\"' So now, please forgive the offense of the servants of your father's God.\" And Joseph wept as they spoke to him."
+      },
+      "reason_ko": "נָשָׂא פֶשַׁע \"허물을 들어 옮기다\"는 용서한다는 말이다. \"저지르다/did\"는 15절과 같은 동사 גָּמַל이다.",
+      "strongest_objection_ko": "\"형제들\"은 14절처럼 넓은 말이다. 16절은 전갈인데 여기서는 \"그들이 그에게 말할 때\"라고 하여, 전한 이가 형들인지 심부름꾼인지 뚜렷하지 않다.",
+      "current_opinion_ko": "그 모호함을 풀지 않고 \"그들\"로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.18",
+      "hebrew_sha256": "a4e0ad686d8f5c76a32fb4769d9e0be811b470326a7284f923de97c8a4f56ed4",
+      "translations": {
+        "ko": "그의 형들도 가서 그 앞에 엎드려 말하였다. \"보십시오, 우리는 당신의 종입니다.\"",
+        "en": "Then his brothers went too, and fell down before him and said, \"Here we are, your slaves.\""
+      },
+      "reason_ko": "엎드림은 37장의 꿈을 떠올리게 하지만, 본문은 그 꿈을 말하지 않는다.",
+      "strongest_objection_ko": "עֲבָדִים은 \"종\"이면서 \"노예\"이다. 17절의 \"하나님의 종들\"과 같은 낱말인데 영어는 servants와 slaves로 갈린다.",
+      "current_opinion_ko": "영어에서는 스스로를 노예로 내놓는 뜻을 살린다.",
+      "reconsider_if_ko": "채택본이 한 낱말로 통일할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.19",
+      "hebrew_sha256": "6fb76a3e8864a1f5cdbe8839ca97967a04f84960d2ffe755ecadeffd92496bc0",
+      "translations": {
+        "ko": "요셉이 그들에게 말하였다. \"두려워하지 마십시오. 제가 하나님을 대신하기라도 한단 말입니까?",
+        "en": "Joseph said to them, \"Do not be afraid. For am I in the place of God?"
+      },
+      "reason_ko": "답이 \"아니다\"인 물음이다. כִּי \"왜냐하면\"은 영어에서 For로, 한국어에서는 되묻는 말투로 나타냈다. 30:2에도 같은 표현이 있다.",
+      "strongest_objection_ko": "תַּחַת는 \"대신\"과 \"아래\"를 다 뜻할 수 있다.",
+      "current_opinion_ko": "\"대신\"으로 둔다.",
+      "reconsider_if_ko": "칠십인역 읽기를 뒷받침하는 히브리어 증거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"나는 하나님께 속하였기 때문입니다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"for I am God's.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.50.20",
+      "hebrew_sha256": "4b8ff627f9f331fd616955e4a46e627ac5640469e6e7edce6ac17c6cb72aa8d7",
+      "translations": {
+        "ko": "형님들은 저를 해치려고 악을 꾀하였으나, 하나님께서는 그것을 선이 되도록 꾀하셨습니다. 오늘 이렇게 이루어진 대로, 많은 백성을 살리시려는 것이었습니다.",
+        "en": "What you planned against me was evil, but God planned it for good, so as to bring about what is so today: keeping a great many people alive."
+      },
+      "reason_ko": "חָשַׁב가 두 번 나온다. 사람과 하나님에게 같은 동사를 쓴 것이 이 말의 핵심이라 두 언어 모두 되풀이했다.",
+      "strongest_objection_ko": "한국어 \"꾀하다\"는 하나님께 쓰기에 나쁜 느낌이 있을 수 있다. עַם־רָב은 \"많은 백성\" 또는 \"큰 민족\"이다.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "채택본이 하나님께 다른 동사를 쓰기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"꾀하였다\"와 \"꾀하셨다\"는 히브리어로 같은 동사이다.",
+          "en": "The same Hebrew verb is used for what the brothers planned and what God planned."
+        }
+      ]
+    },
+    {
+      "id": "Gen.50.21",
+      "hebrew_sha256": "5ba1014decda77dab6225060716dd690b25a2a82cd0469eb3187224392998095",
+      "translations": {
+        "ko": "그러니 이제 두려워하지 마십시오. 제가 형님들과 형님들의 어린것들을 먹여 살리겠습니다.\" 그는 그들을 위로하며 그들의 마음에 와닿게 말하였다.",
+        "en": "So now, do not be afraid. I myself will provide for you and your little ones.\" And he comforted them and spoke to their hearts."
+      },
+      "reason_ko": "\"두려워하지 말라\"가 19절에 이어 되풀이된다. דִּבֶּר עַל־לֵב \"마음에 대고 말하다\"는 다정하게 달래는 말이다.",
+      "strongest_objection_ko": "\"마음에 와닿게\"는 결과까지 말하는 것처럼 들릴 수 있다.",
+      "current_opinion_ko": "관용구의 \"마음\"을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.22",
+      "hebrew_sha256": "f38cc07862c1167b0d3d44035873b54996656110370f12d443a8a23452690dfe",
+      "translations": {
+        "ko": "요셉은 아버지의 집안과 함께 이집트에 살았다. 요셉은 백십 년을 살았다.",
+        "en": "Joseph stayed on in Egypt, he and his father's household, and Joseph lived a hundred and ten years."
+      },
+      "reason_ko": "앞의 \"살다\"는 거주(יָשַׁב), 뒤는 수명(חָיָה)이다.",
+      "strongest_objection_ko": "한국어로는 두 동사가 같은 말이 된다.",
+      "current_opinion_ko": "문맥으로 갈린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.23",
+      "hebrew_sha256": "a0fa8edcd7d5c3efc766fb52ee19ddf963e4f7d27be26fc243b349a1246ef6b8",
+      "translations": {
+        "ko": "요셉은 에브라임의 삼대 자손까지 보았다. 므낫세의 아들 마길의 아들들도 요셉의 무릎 위에서 태어났다.",
+        "en": "Joseph lived to see Ephraim's descendants to the third generation; the sons of Machir son of Manasseh were also born on Joseph's knees."
+      },
+      "reason_ko": "\"무릎 위에서 태어나다\"는 문자 그대로 옮겼다. 자기 자손으로 받아들이는 몸짓일 수 있다(30:3, 48:12 비교).",
+      "strongest_objection_ko": "בְּנֵי שִׁלֵּשִׁים은 에브라임의 손자 대인지 증손 대인지 세는 법이 갈린다.",
+      "current_opinion_ko": "세는 법을 정하지 않고, 받아들임의 뜻은 각주로만 알린다.",
+      "reconsider_if_ko": "세대 계산의 근거가 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "요셉이 그들을 자기 자손으로 받아들였다는 뜻일 수 있다.",
+          "en": "This may mean that Joseph acknowledged them as his own."
+        }
+      ]
+    },
+    {
+      "id": "Gen.50.24",
+      "hebrew_sha256": "110e2c3c5d51fd6b0ec641156ac59e0bed3a1bc9b66fe6c306adf01a8a17c154",
+      "translations": {
+        "ko": "요셉이 형제들에게 말하였다. \"저는 이제 죽습니다. 그러나 하나님께서 반드시 여러분을 돌아보시고, 여러분을 이 땅에서 아브라함과 이삭과 야곱에게 맹세하신 땅으로 올라가게 하실 것입니다.\"",
+        "en": "Joseph said to his brothers, \"I am dying, but God will surely visit you, and he will take you up from this land to the one he promised on oath to Abraham, Isaac, and Jacob.\""
+      },
+      "reason_ko": "פָּקֹד יִפְקֹד는 강조형이며, 21:1과 같은 \"돌아보다/visit\"로 옮겼다.",
+      "strongest_objection_ko": "영어 \"visit\"은 오늘날 \"찾아가다\"로 들릴 수 있다.",
+      "current_opinion_ko": "21:1과 같은 말로 둔다.",
+      "reconsider_if_ko": "채택본이 פָּקַד의 번역을 정할 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Gen.50.25",
+      "hebrew_sha256": "3e9442866f5bd922e88b52e75e4aefaca9e03b480015a492d41e1f5f953b0799",
+      "translations": {
+        "ko": "요셉은 이스라엘의 아들들에게 맹세하게 하며 말하였다. \"하나님께서 반드시 여러분을 돌아보실 것입니다. 그때 여러분은 제 뼈를 여기서 가지고 올라가야 합니다.\"",
+        "en": "Then Joseph made the sons of Israel swear, saying, \"God will surely visit you, and you are to carry my bones up from here.\""
+      },
+      "reason_ko": "24절의 \"반드시 돌아보시다\"와 \"올라가다\"가 되풀이된다.",
+      "strongest_objection_ko": "בְּנֵי יִשְׂרָאֵל은 야곱의 아들들일 수도 있고 이스라엘 자손일 수도 있다. \"그때\"는 접속사를 푼 것이다.",
+      "current_opinion_ko": "형제들에게 말하던 자리이므로 \"이스라엘의 아들들\"로 둔다.",
+      "reconsider_if_ko": "채택본이 \"이스라엘 자손\"으로 통일할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"이스라엘 자손\".",
+          "en": "Or \"the Israelites.\""
+        }
+      ]
+    },
+    {
+      "id": "Gen.50.26",
+      "hebrew_sha256": "3f8c52acf6226d666de352b5a61185f6c8caa0d023b25ce5adb9d0656ff73679",
+      "translations": {
+        "ko": "요셉은 백십 세에 죽었다. 사람들이 그를 방부 처리하고, 이집트에서 관에 넣었다.",
+        "en": "So Joseph died, a hundred and ten years old. They embalmed him, and he was laid in a coffin in Egypt."
+      },
+      "reason_ko": "창세기는 \"이집트에서\"라는 말로 끝난다. 영어는 이 어순을 살렸다.",
+      "strongest_objection_ko": "וַיִּישֶׂם은 단수 능동으로 보이는 꼴이라 \"누군가가 넣었다\"로 읽는다. 영어는 수동으로 풀었고, 한국어는 앞 동사의 주어 \"사람들\"에 이어 놓았다. אָרוֹן은 \"궤\"이기도 하다.",
+      "current_opinion_ko": "매장했다는 말은 MT에 없으므로 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"방부 처리하고\" 대신 \"묻고\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"buried\" instead of \"embalmed.\""
+        }
+      ]
+    }
+  ]
+}
