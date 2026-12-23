@@ -1,0 +1,353 @@
+{
+  "unit_id": "exod.26.1-19",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:52:03Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.26.1-19.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.26.14",
+        "question_ko": "MT \"타하쉬 가죽\"(עֹרֹת תְּחָשִׁים) 대 열어 본 칠십인역 \"푸른(히아신스 빛) 가죽\"(δέρματα ὑακίνθινα). 25:5와 같은 차이이다. 각주 후보."
+      },
+      {
+        "verses": "Exod.26.15",
+        "question_ko": "MT \"널판\"(קְרָשִׁים) 대 열어 본 칠십인역 \"기둥\"(στύλους), MT \"싯딤나무\" 대 열어 본 칠십인역 \"썩지 않는 나무\"(ξύλων ἀσήπτων). 뼈대의 모양에 대한 이해가 달라진다."
+      },
+      {
+        "verses": "Exod.26.18",
+        "question_ko": "MT \"네게브 쪽, 남쪽\"(נֶגְבָּה תֵימָנָה) 대 열어 본 칠십인역 \"북쪽\"(πρὸς Βοῤῥᾶν). 방향이 반대이다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:50:30.219649+00:00",
+        "excerpt": "Exod.26.6 וְהָיָה הַמִּשְׁכָּן אֶחָד ; Exod.26.14 וּמִכְסֵה עֹרֹת תְּחָשִׁים מִלְמָעְלָה ; Exod.26.18 לִפְאַת נֶגְבָּה תֵימָנָה (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 26 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO26.htm",
+        "accessed_utc": "2026-12-23T12:50:36Z",
+        "excerpt": "14 καὶ ἐπικαλύμματα δέρματα ὑακίνθινα ἐπάνωθεν ; 15 Καὶ ποιήσεις στύλους τῆς σκηνῆς ἐκ ξύλων ἀσήπτων ; 18 εἴκοσι στύλους ἐκ τοῦ κλίτους τοῦ πρὸς Βοῤῥᾶν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 14절은 뜻이 확실하지 않은 말이라 각주에 둔다. 18절의 방향 차이는 까닭을 이 자료만으로 가릴 수 없어 기록만 한다. 나머지 차이도 기록만 한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "26:4 두 낱말을 밝히지 않음, 26:4·10 en \"first\"",
+        "26:1·2·7·8 ko \"폭\"이 모호함",
+        "26:10 노트의 문법 설명이 틀림",
+        "26:15 ko 세우라는 명령이 더해짐"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "26:12 ko 동사의 주어",
+        "26:15·10·4"
+      ],
+      "fixed": [
+        "고침",
+        "A와 같이 고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.26.1",
+      "hebrew_sha256": "4ee3a12ee8a0daf94e8529b9394d2ee8972a3ce5b98cf8ce77a3c58c2604be23",
+      "translations": {
+        "ko": "성막은 천 열 폭으로 만들어라. 가늘게 꼰 아마 실과 청색 실과 자주색 실과 진홍색 실로 짜고, 그룹들을 정교하게 짜 넣어 만들어라.",
+        "en": "The tabernacle you are to make of ten curtains of fine twisted linen, with blue, purple, and scarlet yarn; with cherubim, the work of a skilled weaver, you are to make them."
+      },
+      "reason_ko": "25장의 기구들을 덮을 성막 자체로 넘어간다. 그룹은 25:18의 말이다.",
+      "strongest_objection_ko": "מַעֲשֵׂה חֹשֵׁב는 \"궁리하는 이의 솜씨\"로, 무늬를 짜 넣는 일로 푼다. 수를 놓는 일(36절)과 다르다.",
+      "current_opinion_ko": "25:4의 재료 이름과 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.2",
+      "hebrew_sha256": "7f25ad6824e1678ca9e3f30082179ff6513aaa345f5cfb66849ce87d44158f95",
+      "translations": {
+        "ko": "천 한 폭의 길이는 스물여덟 규빗, 너비는 네 규빗으로, 모든 폭의 크기가 같아야 한다.",
+        "en": "The length of each curtain is to be twenty-eight cubits, and the width of each curtain four cubits; all the curtains are to have one measure."
+      },
+      "reason_ko": "치수를 하나로 맞춘다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "단위를 바꾸지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.3",
+      "hebrew_sha256": "0edefdfc2829dad7d7837103d8679697b10c92b25fd343ce04faf0b0a0fc391b",
+      "translations": {
+        "ko": "다섯 폭을 서로 잇고, 다른 다섯 폭도 서로 이어라.",
+        "en": "Five of the curtains are to be joined to one another, and the other five curtains joined to one another."
+      },
+      "reason_ko": "열 폭이 두 벌로 나뉜다.",
+      "strongest_objection_ko": "\"서로\"는 히브리어로 \"여자가 그 자매에게\"이다. \"폭\"이 여성 명사이기 때문이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.4",
+      "hebrew_sha256": "1d524e55de13372822a0bafa489110bb2930f6c5650d2b47c4c1e242c699cc98",
+      "translations": {
+        "ko": "이어 놓은 한 벌의 맨 끝 폭 가장자리에 청색 고리를 만들고, 이어 놓은 둘째 벌의 맨 끝 폭 가장자리에도 그렇게 만들어라.",
+        "en": "You are to make loops of blue on the edge of the one curtain, at the end of the one set, and you are to do the same on the edge of the outermost curtain in the second set."
+      },
+      "reason_ko": "두 벌을 잇기 위한 고리이다.",
+      "strongest_objection_ko": "\"이어 놓은 한 벌\"은 히브리어로 \"이음\"(חֹבֶרֶת)이다. 둘째 벌에는 어근이 같은 다른 낱말 מַחְבֶּרֶת를 쓰지만(5절도 같다) 같은 말로 옮긴다.",
+      "current_opinion_ko": "뜻이 통하게 옮긴다. לֻלָאֹת는 25장의 금고리(טַבָּעֹת)와 다른 낱말이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.5",
+      "hebrew_sha256": "025ad9de510a9d9f668d99b25c3b261221fde7801c63a4906beac0eaf01ad54b",
+      "translations": {
+        "ko": "한 폭에 고리 쉰 개를 만들고, 둘째 벌에 있는 폭의 끝에도 고리 쉰 개를 만들어, 고리들이 서로 마주 보게 하여라.",
+        "en": "Fifty loops you are to make on the one curtain, and fifty loops you are to make on the end of the curtain that is in the second set, with the loops facing one another."
+      },
+      "reason_ko": "고리들이 짝을 이루게 한다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.6",
+      "hebrew_sha256": "e16dcc1c502bb1a4441c9f7e2d63a1534da58b3da658a211f9cf195fa6780cae",
+      "translations": {
+        "ko": "금 갈고리 쉰 개를 만들어 그 갈고리들로 폭들을 서로 이어라. 그러면 성막이 하나가 될 것이다.",
+        "en": "You are to make fifty gold clasps and join the curtains to one another with the clasps; so the tabernacle will be one."
+      },
+      "reason_ko": "\"하나\"로 맺는다. 이 말은 11절에도 나온다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "\"하나가 되다/be one\"을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.7",
+      "hebrew_sha256": "bf57b5f055fcbd3c887828077b7c2c50d9210e46a89db9935677beafd566c3b9",
+      "translations": {
+        "ko": "성막 위에 덮을 천막으로 염소 털 천을 만들어라. 모두 열한 폭을 만들어라.",
+        "en": "You are to make curtains of goats' hair for a tent over the tabernacle; eleven curtains you are to make."
+      },
+      "reason_ko": "안쪽 \"성막\"과 그 위의 \"천막\"이 갈린다.",
+      "strongest_objection_ko": "\"염소 털\"은 히브리어로 \"염소들\"이다.",
+      "current_opinion_ko": "25:4와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.8",
+      "hebrew_sha256": "2d650e64a5c1e5ac86a3201fd7e377e7c280304743ffc791be391f8932a1e744",
+      "translations": {
+        "ko": "천 한 폭의 길이는 서른 규빗, 너비는 네 규빗으로, 열한 폭의 크기가 같아야 한다.",
+        "en": "The length of each curtain is to be thirty cubits, and the width of each curtain four cubits; the eleven curtains are to have one measure."
+      },
+      "reason_ko": "안쪽 폭보다 두 규빗 길다. 13절에서 그 까닭이 드러난다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "2절과 같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.9",
+      "hebrew_sha256": "0d63e54e57392c4deccf7b98fb058596c17c73435fd24bf0976d75856986ea43",
+      "translations": {
+        "ko": "다섯 폭을 따로 잇고 여섯 폭을 따로 이어, 여섯째 폭을 천막 앞쪽에서 접어 겹쳐라.",
+        "en": "You are to join five of the curtains by themselves and six of the curtains by themselves, and you are to double over the sixth curtain at the front of the tent."
+      },
+      "reason_ko": "한 폭이 더 많아 앞쪽에서 겹친다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.10",
+      "hebrew_sha256": "88558ecfec82fcff345099ad4ab89e1544446a2233a72bfd945032787729e5f3",
+      "translations": {
+        "ko": "이어 놓은 한 벌의 맨 끝 폭 가장자리에 고리 쉰 개를 만들고, 이어 놓은 둘째 벌의 폭 가장자리에도 고리 쉰 개를 만들어라.",
+        "en": "You are to make fifty loops on the edge of the one curtain that is outermost in the one set, and fifty loops on the edge of the curtain of the second set."
+      },
+      "reason_ko": "4-5절과 같은 방식이다.",
+      "strongest_objection_ko": "히브리어 끝부분은 \"그 폭, 둘째 이음\"으로 두 말을 나란히 놓았다. \"둘째 벌의 폭\"은 뜻으로 푼 것이다.",
+      "current_opinion_ko": "4절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.11",
+      "hebrew_sha256": "7976e81ac9acd2ec3f8a67784e5a4720c1061c08a312c4b9c607243043fc45cf",
+      "translations": {
+        "ko": "청동 갈고리 쉰 개를 만들어 그 갈고리들을 고리에 꿰고 천막을 이어라. 그러면 그것이 하나가 될 것이다.",
+        "en": "You are to make fifty bronze clasps, put the clasps into the loops, and join the tent together; so it will be one."
+      },
+      "reason_ko": "안쪽은 금, 바깥쪽은 청동이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "6절과 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.12",
+      "hebrew_sha256": "4283f2bce559dffa01ba393a951c05d178890c6273da959cd4c6d8f6676903d4",
+      "translations": {
+        "ko": "천막 폭의 남아 늘어지는 부분, 곧 남는 반 폭은 성막 뒤쪽에 늘어져야 한다.",
+        "en": "As for the overhang that is left over in the curtains of the tent, the half curtain that is left over is to hang over the back of the tabernacle."
+      },
+      "reason_ko": "9절에서 겹친 뒤에 남는 부분을 말한다.",
+      "strongest_objection_ko": "겹친 반 폭과 남는 반 폭의 셈이 어떻게 맞는지 자세히 밝히지 않는다.",
+      "current_opinion_ko": "셈을 풀지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.13",
+      "hebrew_sha256": "545baf13ebb74b74479129c5c536d55fd2245f3118d9477d81409652c50dde42",
+      "translations": {
+        "ko": "천막 폭들의 길이에서 남는 것은 이쪽 한 규빗과 저쪽 한 규빗씩 성막 양옆에 늘어져 성막을 덮어야 한다.",
+        "en": "And the cubit on this side and the cubit on that side, of what is left over in the length of the curtains of the tent, are to hang over the sides of the tabernacle, on this side and on that, to cover it."
+      },
+      "reason_ko": "8절의 두 규빗이 양쪽으로 하나씩 나뉜다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.14",
+      "hebrew_sha256": "6f20f0bae2d62002cdd06c4d85d1ab5a4217f43c807265ce5604da75908ce914",
+      "translations": {
+        "ko": "천막을 덮을 덮개를 붉게 물들인 숫양 가죽으로 만들고, 그 위에 덮을 덮개를 타하쉬 가죽으로 만들어라.",
+        "en": "You are to make a covering for the tent of rams' skins dyed red, and above it a covering of tachash skins."
+      },
+      "reason_ko": "25:5의 두 가죽이 쓰인다. 모두 네 겹이 된다.",
+      "strongest_objection_ko": "\"타하쉬\"가 무엇인지 확실하지 않다.",
+      "current_opinion_ko": "25:5와 같이 소리대로 옮긴다.",
+      "reconsider_if_ko": "תַּחַשׁ의 뜻에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "\"타하쉬\"의 뜻은 확실하지 않다(25:5 참고). 열어 본 칠십인역은 \"푸른 가죽\"으로 읽는다.",
+          "en": "The meaning of \"tachash\" is uncertain (see 25:5). The Septuagint text consulted has \"blue skins.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.26.15",
+      "hebrew_sha256": "07047d6fcced918b0c3065c0209391caf3403309ac7aac31abd7ac1076126bb8",
+      "translations": {
+        "ko": "성막에 쓸 널판을 싯딤나무로 만들되, 곧게 서는 것으로 만들어라.",
+        "en": "You are to make the boards for the tabernacle of acacia wood, standing upright."
+      },
+      "reason_ko": "폭들을 받칠 뼈대이다.",
+      "strongest_objection_ko": "קֶרֶשׁ가 통널판인지 짜 맞춘 틀인지 갈린다.",
+      "current_opinion_ko": "\"널판/board\"로 옮기고 다른 풀이를 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"틀\".",
+          "en": "Or \"frames.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.26.16",
+      "hebrew_sha256": "a73116bec2002aceff3a622e67b9e94d9e4c55b5c2b66bcf5d237a4aacf14cea",
+      "translations": {
+        "ko": "널판의 길이는 열 규빗, 널판 하나의 너비는 한 규빗 반이다.",
+        "en": "Ten cubits is to be the length of a board, and a cubit and a half the width of each board."
+      },
+      "reason_ko": "널판의 높이가 성막의 높이가 된다.",
+      "strongest_objection_ko": "두께는 적혀 있지 않다.",
+      "current_opinion_ko": "빠진 치수를 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.17",
+      "hebrew_sha256": "ff8e3ed90bfa057a1eed9b2491ef20cf4fbda8799616ef191fc2e3d20ed26049",
+      "translations": {
+        "ko": "널판 하나에 서로 맞물리는 촉 두 개를 두어라. 성막의 모든 널판을 그렇게 만들어라.",
+        "en": "Each board is to have two tenons, fitted to one another; so you are to do for all the boards of the tabernacle."
+      },
+      "reason_ko": "촉이 19절의 받침에 꽂힌다.",
+      "strongest_objection_ko": "촉은 히브리어로 \"손\"이다. מְשֻׁלָּבֹת는 드문 말로 \"맞물리는, 나란히 이어진\"으로 푼다.",
+      "current_opinion_ko": "\"촉/tenons\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"손 두 개\".",
+          "en": "Hebrew \"two hands.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.26.18",
+      "hebrew_sha256": "8936aae2333bafc77390098a9b97441e29528c3e8994035df095090feed4aff1",
+      "translations": {
+        "ko": "성막에 쓸 널판을 만들되, 남쪽에 스무 널판을 만들어라.",
+        "en": "You are to make the boards for the tabernacle: twenty boards for the south side."
+      },
+      "reason_ko": "남쪽부터 세 면을 차례로 말한다.",
+      "strongest_objection_ko": "히브리어는 \"네게브 쪽, 남쪽\"으로 남쪽을 두 말로 적는다.",
+      "current_opinion_ko": "하나로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.26.19",
+      "hebrew_sha256": "c43bb6222b9a6a88fc3bd5b7a8f031b0932b626afcfbce08d5a765824b180651",
+      "translations": {
+        "ko": "그 스무 널판 밑에 은받침 마흔 개를 만들어라. 한 널판 밑에 그 두 촉을 끼울 받침 두 개, 다음 널판 밑에도 그 두 촉을 끼울 받침 두 개를 두어라.",
+        "en": "And you are to make forty silver bases under the twenty boards: two bases under one board for its two tenons, and two bases under the next board for its two tenons."
+      },
+      "reason_ko": "널판마다 받침이 둘씩이다.",
+      "strongest_objection_ko": "히브리어는 똑같은 말을 되풀이하며 \"다음\"은 없다. \"끼울\"도 뜻이 통하도록 넣은 말이다.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
