@@ -1,0 +1,346 @@
+{
+  "unit_id": "exod.6.1-15",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T10:34:46Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.6.1-15.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.6.1",
+        "question_ko": "MT \"강한 손으로\"(בְיָד חֲזָקָה)가 두 번 나온다. 열어 본 칠십인역은 뒤쪽을 \"높이 든 팔로\"(ἐν βραχίονι ὑψηλῷ)로 읽는다."
+      },
+      {
+        "verses": "Exod.6.3",
+        "question_ko": "MT \"엘 샤다이로 나타났다\"(בְּאֵל שַׁדָּי) 대 열어 본 칠십인역 \"그들의 하나님으로서 나타났다\"(Θεὸς ὢν αὐτῶν). 또 MT \"내가 알려지지 않았다\"(נוֹדַעְתִּי) 대 칠십인역 \"내가 알리지 않았다\"(οὐκ ἐδήλωσα). 각주 후보."
+      },
+      {
+        "verses": "Exod.6.5",
+        "question_ko": "MT \"내 언약\"(בְּרִיתִי) 대 열어 본 칠십인역 \"너희의 언약\"(τῆς διαθήκης ὑμῶν)."
+      },
+      {
+        "verses": "Exod.6.6-7",
+        "question_ko": "MT \"짐 아래에서\"(מִתַּחַת סִבְלֹת) 대 열어 본 칠십인역 \"지배에서\"(6절 δυναστείας, 7절 καταδυναστείας). 또 6절에서 MT \"뻗은 팔\" 대 \"높이 든 팔\"(ἐν βραχίονι ὑψηλῷ), MT \"큰 심판들\"(복수) 대 \"큰 심판\"(κρίσει μεγάλῃ, 단수)."
+      },
+      {
+        "verses": "Exod.6.12",
+        "question_ko": "MT \"입술에 할례받지 못한\"(עֲרַל שְׂפָתָיִם) 대 열어 본 칠십인역 \"말을 못 하는\"(ἄλογος)."
+      },
+      {
+        "verses": "Exod.6.13",
+        "question_ko": "MT \"이스라엘 자손과 이집트 왕 바로에게\"(אֶל־בְּנֵי יִשְׂרָאֵל וְאֶל־פַּרְעֹה) 대 열어 본 칠십인역 \"이집트 왕 바로에게\". \"이스라엘 자손에게\"가 없다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T10:32:53.770487+00:00",
+        "excerpt": "Exod.6.3 וָאֵרָא … בְּאֵל שַׁדָּי וּשְׁמִי יְהוָה לֹא נוֹדַעְתִּי לָהֶם ; Exod.6.12 וַאֲנִי עֲרַל שְׂפָתָיִם (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exodus 6 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO06.htm",
+        "accessed_utc": "2026-12-23T10:30:39Z",
+        "excerpt": "1 ἐν γὰρ χειρὶ κραταίᾳ ἐξαποστελεῖ αὐτούς, καὶ ἐν βραχίονι ὑψηλῷ ἐκβαλεῖ αὐτοὺς ; 3 Θεὸς ὢν αὐτῶν· καὶ τὸ ὄνομά μου Κύριος οὐκ ἐδήλωσα αὐτοῖς ; 5 ἐμνήσθην τῆς διαθήκης ὑμῶν ; 6 ἐξάξω ὑμᾶς ἀπὸ τῆς δυναστείας τῶν Αἰγυπτίων … ἐν βραχίονι ὑψηλῷ καὶ κρίσει μεγάλῃ ; 7 ἐκ τῆς καταδυναστείας τῶν Αἰγυπτίων ; 12 ἐγὼ δὲ ἄλογός εἰμι ; 13 συνέταξεν αὐτοῖς πρὸς Φαραὼ βασιλέα Αἰγύπτου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락에서 MT를 떠날 만큼 분명한 근거는 보지 못했다. 3절의 칠십인역은 \"엘 샤다이\" 대신 \"그들의 하나님\"으로, 동사는 능동으로 읽으며, 이를 각주에 둔다. 1·5·6·7·12·13절의 차이도 MT를 따른다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 6절의 complex_markup은 낱말 형태에 관한 OSHB 주이다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "6:1 까닭을 잇는 말 누락",
+        "6:3 니팔형 처리",
+        "6:3 en 각주 동사 없음",
+        "6:3·7·13 en 기존 번역과 비슷(기억에 따른 지적)",
+        "6:13 다른 읽기 각주 없음",
+        "6:7 ko 얽힘",
+        "6:5 \"나도\"",
+        "6:4 ko 차례 뒤바뀜",
+        "6:2 ko 겹침",
+        "6:15 en 접속사"
+      ],
+      "fixed": [
+        "고침",
+        "\"알려지지 않았다\"로 고침",
+        "고침",
+        "새로 씀",
+        "추가",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "6:1·3·4·7·13",
+        "6:3 전치사 보충 미표시",
+        "6:3 평가가 단정적",
+        "6:6 칠십인역 단수 누락, 절 표시",
+        "6:6 en 기존 번역과 비슷(기억에 따른 지적)",
+        "6:9 ko 부자연",
+        "검토자가 앞뒤 절 대조를 위해 다른 준비 자료의 번역 몇 절도 보았다고 알림"
+      ],
+      "fixed": [
+        "A와 같이",
+        "밝힘",
+        "고침",
+        "고침",
+        "새로 씀",
+        "고침",
+        "기록함"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.6.1",
+      "hebrew_sha256": "8864c271441cfe9ed87202db931596c238c28e515d027d0c8e0e514d74a0ce34",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"내가 바로에게 할 일을 이제 네가 볼 것이다. 강한 손 때문에 그가 그들을 보내고, 강한 손 때문에 그들을 자기 땅에서 쫓아낼 것이기 때문이다.\"",
+        "en": "YHWH said to Moses, \"Now you will see what I am about to do to Pharaoh, for because of a strong hand he will send them out, and because of a strong hand he will drive them from his land.\""
+      },
+      "reason_ko": "\"강한 손\"이 두 번 나와 3:19를 이어받는다. \"보내다\"에서 \"쫓아내다\"로 세진다.",
+      "strongest_objection_ko": "בְיָד חֲזָקָה는 \"강한 손으로\"이며, 바로 자신이 강한 손으로 내보낸다는 뜻으로도 읽힌다.",
+      "current_opinion_ko": "하나님의 강한 손에 밀려 그렇게 한다는 뜻으로 옮기고, 다른 읽기는 각주에 둔다.",
+      "reconsider_if_ko": "강한 손의 주인이 바로라는 근거가 더 있을 때.",
+      "footnote_candidates": [
+        {
+          "ko": "글자대로는 \"강한 손으로\". 바로의 손으로 볼 수도 있다.",
+          "en": "Literally \"with a strong hand\"; the hand could also be Pharaoh's."
+        }
+      ]
+    },
+    {
+      "id": "Exod.6.2",
+      "hebrew_sha256": "16086c2ebe077c0f09e0079ef187067e6b46bc2b54b159d858615464360f3f33",
+      "translations": {
+        "ko": "하나님께서 모세에게 말씀하여 이르셨다. \"나는 여호와이다.",
+        "en": "God spoke to Moses and said to him, \"I am YHWH."
+      },
+      "reason_ko": "\"나는 여호와이다\"가 2·6·8절에서 말씀의 틀을 이루고, 7절에도 나온다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "되풀이되는 말을 같게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.3",
+      "hebrew_sha256": "3f946774e044365448da3eb86647ab2716bd60b5d71525a5704706251438e0a3",
+      "translations": {
+        "ko": "나는 아브라함과 이삭과 야곱에게 엘 샤다이로 나타났으나, 내 이름 여호와로는 그들에게 알려지지 않았다.",
+        "en": "I appeared to Abraham, to Isaac, and to Jacob as El Shaddai, but by my name YHWH I was not known to them."
+      },
+      "reason_ko": "엘 샤다이는 창세기 17:1, 35:11, 48:3의 이름이다.",
+      "strongest_objection_ko": "창세기에는 조상들이 이름 여호와를 쓰는 대목이 있어 이 말과 어떻게 어울리는지가 오래된 물음이다. 의문문 \"알려지지 않았느냐?\"로 보는 풀이도 있을 수 있다. 히브리어는 \"내 이름 여호와, 나는 알려지지 않았다\"로 이어져 있어 \"~로는/by\"는 보충한 말이다.",
+      "current_opinion_ko": "글자대로 두고 앞뒤를 맞추려 바꾸지 않는다.",
+      "reconsider_if_ko": "채택본 각주에서 이 물음을 다룰 때.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그들의 하나님으로서 나타났고, 내 이름 '주'를 그들에게 알리지 않았다\"로 읽는다.",
+          "en": "The Septuagint text consulted has \"I appeared … being their God, and my name Lord I did not make known to them.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.6.4",
+      "hebrew_sha256": "96dba330948be7171e8f8c82b59976b1e0da6eed7056fe9c341f3af36485d448",
+      "translations": {
+        "ko": "나는 또 그들과 내 언약을 세워, 가나안 땅, 곧 그들이 나그네로 머물며 살던 땅을 그들에게 주기로 하였다.",
+        "en": "I also established my covenant with them, to give them the land of Canaan, the land of their sojournings, in which they sojourned."
+      },
+      "reason_ko": "창세기 17:7-8의 말을 이어받는다. \"나그네로 살다\"의 어근이 두 번 나온다.",
+      "strongest_objection_ko": "한국어는 되풀이되는 두 낱말을 \"나그네로 머물며 살던\"으로 합쳤다.",
+      "current_opinion_ko": "한국어 문장에 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.5",
+      "hebrew_sha256": "4c27fb374fa6ccb74faf132131e19105415b62d9b7b738e5c9c841e875fb3cb0",
+      "translations": {
+        "ko": "나도 이집트 사람들이 종으로 부리는 이스라엘 자손의 탄식을 직접 들었고, 내 언약을 기억하였다.",
+        "en": "I too have heard the moaning of the children of Israel, whom the Egyptians are forcing to serve, and I have remembered my covenant."
+      },
+      "reason_ko": "2:24의 \"탄식을 들으시고 언약을 기억하셨다\"를 하나님이 직접 말씀하신다.",
+      "strongest_objection_ko": "הֶעֱבִיד는 1:13에서 \"부렸다\"로 옮긴 말이다. \"종으로\"는 뜻을 밝히려고 넣었다.",
+      "current_opinion_ko": "뜻은 같다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.6",
+      "hebrew_sha256": "8c48b163615f25ba64d3dc3642da0341d1bfa9dbf0916fdd32a4a3be7ae2a6fc",
+      "translations": {
+        "ko": "그러므로 이스라엘 자손에게 말하여라. '나는 여호와이다. 내가 너희를 이집트의 짐 아래에서 이끌어 내고, 그들을 섬기는 일에서 건져 내고, 뻗은 팔과 큰 심판들로 너희를 속량하겠다.",
+        "en": "Therefore say to the children of Israel: 'I am YHWH. I will bring you out from under the burdens of Egypt, and I will deliver you from serving them, and I will redeem you with arm outstretched and with great judgments."
+      },
+      "reason_ko": "이끌어 내다, 건져 내다, 속량하다가 이어진다. \"짐\"은 1:11의 말이다.",
+      "strongest_objection_ko": "גָּאַל은 친족이 값을 치르고 되찾아 오는 일에 쓰는 말이다. 여기에 값은 나오지 않는다.",
+      "current_opinion_ko": "\"속량하다/redeem\"으로 둔다.",
+      "reconsider_if_ko": "채택본이 גָּאַל의 번역을 정할 때.",
+      "footnote_candidates": [],
+      "hard_points_ko": "OSHB 주(complex_markup): 낱말 형태가 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본의 꼴을 그대로 두었고 OSHB도 그것을 따랐다는 설명이다. Qere/Ketiv가 아니며, 뜻에는 영향이 없다고 판단한다(이 준비 자료의 판단)."
+    },
+    {
+      "id": "Exod.6.7",
+      "hebrew_sha256": "e34b56f418325eb7706af623a4d236f5e11e906550b19e63560d9e28fa878a44",
+      "translations": {
+        "ko": "내가 너희를 내 백성으로 삼고 너희의 하나님이 되겠다. 그러면 너희는 내가 여호와 너희 하나님, 곧 너희를 이집트의 짐 아래에서 이끌어 내는 이임을 알 것이다.",
+        "en": "I will take you to myself as a people, and I will be God to you; and you will know that I am YHWH your God, the one who brings you out from under the burdens of Egypt."
+      },
+      "reason_ko": "\"알다\"는 5:2에서 바로가 \"여호와를 알지 못한다\" 한 것과 맞선다.",
+      "strongest_objection_ko": "הַמּוֹצִיא는 분사로 \"이끌어 내는 이\"이며, 때를 못 박지 않는다.",
+      "current_opinion_ko": "현재로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.8",
+      "hebrew_sha256": "61f27bc3610c71079b8f6176ef4d6906d920c176091a68c8b3cdaf6f814dcc75",
+      "translations": {
+        "ko": "내가 너희를 데리고, 아브라함과 이삭과 야곱에게 주기로 손을 들어 맹세한 그 땅으로 들어가겠다. 내가 그 땅을 너희에게 소유로 주겠다. 나는 여호와이다.'\"",
+        "en": "And I will bring you into the land that I raised my hand in oath to give to Abraham, to Isaac, and to Jacob, and I will give it to you as a possession. I am YHWH.'\""
+      },
+      "reason_ko": "\"손을 들다\"는 맹세하는 몸짓이다. 말씀이 시작한 말 \"나는 여호와이다\"로 끝난다.",
+      "strongest_objection_ko": "\"맹세한/in oath\"는 몸짓의 뜻을 밝히려고 넣은 말이다. מוֹרָשָׁה는 \"물려받은 소유\"로도 풀 수 있다.",
+      "current_opinion_ko": "몸짓과 뜻을 함께 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.9",
+      "hebrew_sha256": "fa52874af6297b3857477c54b1be35b6765aec794a49bfb460b65fcf72f1c820",
+      "translations": {
+        "ko": "모세가 이스라엘 자손에게 그대로 말하였으나, 그들은 기가 꺾이고 일이 고되어 모세의 말을 듣지 않았다.",
+        "en": "Moses spoke this way to the children of Israel, but they did not listen to Moses, because their spirit was stifled and the work was hard."
+      },
+      "reason_ko": "\"고된 일\"은 1:14와 같은 말이다.",
+      "strongest_objection_ko": "קֹצֶר רוּחַ는 \"숨이 짧음\"으로, 조급함이나 기가 꺾임을 뜻할 수 있다.",
+      "current_opinion_ko": "한국어는 뜻을 풀고, 글자 뜻은 각주에 둔다.",
+      "reconsider_if_ko": "이 표현에 관한 근거가 더 확인될 때.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어로 \"숨(영)이 짧아서\".",
+          "en": "Hebrew \"from shortness of breath (spirit).\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.6.10",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 이르셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "말씀을 이끄는 틀이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.11",
+      "hebrew_sha256": "a10c80c5e7e7a95705d034c14f9e16183fd924a0e36308eb16db89f9b493b2d9",
+      "translations": {
+        "ko": "\"가서 이집트 왕 바로에게 말하여, 그가 이스라엘 자손을 자기 땅에서 보내게 하여라.\"",
+        "en": "\"Go in, speak to Pharaoh king of Egypt, so that he will send the children of Israel out of his land.\""
+      },
+      "reason_ko": "5장의 거절 뒤에 다시 보내신다.",
+      "strongest_objection_ko": "\"그가 보낼 것이다\"로도 읽을 수 있다.",
+      "current_opinion_ko": "목적으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.12",
+      "hebrew_sha256": "e1a4f8aac0176ce2e961487905145536934c069f8bbc532cdf9641096ac9e262",
+      "translations": {
+        "ko": "모세가 여호와 앞에서 말하였다. \"보십시오, 이스라엘 자손도 제 말을 듣지 않았는데 바로가 어떻게 제 말을 듣겠습니까? 저는 입술에 할례받지 못한 사람입니다.\"",
+        "en": "But Moses spoke before YHWH, saying, \"Look, the children of Israel have not listened to me; how then will Pharaoh listen to me? I am a man of uncircumcised lips.\""
+      },
+      "reason_ko": "4:10의 \"입이 둔하다\"를 다른 그림으로 말한다.",
+      "strongest_objection_ko": "\"할례받지 못한\"은 낯설지만 풀면 그림이 사라진다. \"사람/man\"은 보충한 말이다.",
+      "current_opinion_ko": "글자대로 두고 뜻을 각주에 둔다.",
+      "reconsider_if_ko": "채택본이 풀어 옮기기로 할 때.",
+      "footnote_candidates": [
+        {
+          "ko": "말을 제대로 하지 못한다는 뜻으로 보인다.",
+          "en": "That is, apparently, unable to speak well."
+        }
+      ]
+    },
+    {
+      "id": "Exod.6.13",
+      "hebrew_sha256": "45324d9b07076e2349ae888486fff209fe243dfd160cd9d8769cdb915ef67f6a",
+      "translations": {
+        "ko": "여호와께서 모세와 아론에게 이르시고, 이스라엘 자손을 이집트 땅에서 이끌어 내도록 이스라엘 자손과 이집트 왕 바로에 관하여 그들에게 명령하셨다.",
+        "en": "YHWH spoke to Moses and to Aaron and commanded them regarding the children of Israel and Pharaoh king of Egypt, to bring the children of Israel out of the land of Egypt."
+      },
+      "reason_ko": "뒤의 족보로 넘어가는 맺음말이다.",
+      "strongest_objection_ko": "אֶל은 \"~에게\"이며, \"이스라엘 자손에게, 바로에게 가라고 명령하셨다\"로 볼 수도 있다.",
+      "current_opinion_ko": "\"~에 관하여\"로 옮기고 다른 읽기는 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"이스라엘 자손과 이집트 왕 바로에게 전할 명령을 그들에게 주셨다\".",
+          "en": "Or \"gave them a command for the children of Israel and for Pharaoh king of Egypt.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.6.14",
+      "hebrew_sha256": "08340ca0d6612801c2c0d2f10e70ed8c2614d5ee8551392a32236428b27cd3c2",
+      "translations": {
+        "ko": "그들 조상 집안의 우두머리들은 이러하다. 이스라엘의 맏아들 르우벤의 아들들은 하녹과 발루와 헤스론과 갈미이다. 이들이 르우벤의 가문들이다.",
+        "en": "These are the heads of their fathers' houses. The sons of Reuben, Israel's firstborn: Hanoch and Pallu, Hezron and Carmi; these are the clans of Reuben."
+      },
+      "reason_ko": "족보가 레위에 이르려고 르우벤과 시므온에서 시작한다. 이름은 창세기 46:9와 같다.",
+      "strongest_objection_ko": "\"그들\"이 누구를 가리키는지 바로 앞에 나오지 않는다. 이스라엘 자손으로 본다.",
+      "current_opinion_ko": "이름 표기는 창세기 준비 자료를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.6.15",
+      "hebrew_sha256": "ca04db1d3e108527c2c24b8ec7b30906ea9adeecf4a821cfee52b4b41d1fdaca",
+      "translations": {
+        "ko": "시므온의 아들들은 여무엘과 야민과 오핫과 야긴과 스할과 가나안 여자의 아들 사울이다. 이들이 시므온의 가문들이다.",
+        "en": "The sons of Simeon: Jemuel and Jamin and Ohad and Jachin and Zohar, and Shaul, the son of the Canaanite woman; these are the clans of Simeon."
+      },
+      "reason_ko": "이름은 창세기 46:10과 같다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "이름 표기는 창세기 준비 자료를 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
