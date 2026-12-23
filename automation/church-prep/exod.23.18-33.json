@@ -1,0 +1,332 @@
+{
+  "unit_id": "exod.23.18-33",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-23T12:45:18Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.23.18-33.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.23.18",
+        "question_ko": "열어 본 칠십인역에는 절 첫머리에 \"내가 네 앞에서 민족들을 쫓아내고 네 영토를 넓힐 때에\"(Ὅταν γὰρ ἐκβάλω τὰ ἔθνη)가 더 있다."
+      },
+      {
+        "verses": "Exod.23.21",
+        "question_ko": "MT \"그가 너희의 거역을 용서하지 않을 것이다\"(כִּי לֹא יִשָּׂא לְפִשְׁעֲכֶם) 대 열어 본 칠십인역 \"그가 너를 봐주지 않을 것이다\"(οὐ γὰρ μὴ ὑποστείληταί σε)."
+      },
+      {
+        "verses": "Exod.23.22",
+        "question_ko": "열어 본 칠십인역에는 19:5-6과 거의 같은 말(λαὸς περιούσιος … βασίλειον ἱεράτευμα, καὶ ἔθνος ἅγιον)이 이 절에 길게 더 있다."
+      },
+      {
+        "verses": "Exod.23.23",
+        "question_ko": "MT의 여섯 민족 대 열어 본 칠십인역의 일곱 민족(Γεργεσαῖον이 더 있음)."
+      },
+      {
+        "verses": "Exod.23.25",
+        "question_ko": "MT \"그분이 복을 주실 것이다\"(וּבֵרַךְ) 대 열어 본 칠십인역 \"내가 복을 주겠다\"(εὐλογήσω). MT는 뒤이어 \"내가\"로 바뀐다. 칠십인역에는 \"네 포도주\"(τὸν οἶνόν σου)도 더 있다."
+      },
+      {
+        "verses": "Exod.23.28",
+        "question_ko": "열어 본 칠십인역에는 \"아모리 사람들\"(τοὺς Ἀμοῤῥαίους)이 더 있고, 쫓아내는 이가 \"너\"(ἐκβαλεῖς)이다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-23T12:43:39.520273+00:00",
+        "excerpt": "Exod.23.19 לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ ; Exod.23.21 כִּי שְׁמִי בְּקִרְבּוֹ ; Exod.23.30 מְעַט מְעַט אֲגָרְשֶׁנּוּ מִפָּנֶיךָ (accents omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 23 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO23.htm",
+        "accessed_utc": "2026-12-23T12:41:53Z",
+        "excerpt": "18 Ὅταν γὰρ ἐκβάλω τὰ ἔθνη ἀπὸ προσώπου σου, καὶ ἐμπλατύνω τὰ ὅριά σου ; 21 οὐ γὰρ μὴ ὑποστείληταί σε ; 22 ἔσεσθέ μοι λαὸς περιούσιος ἀπὸ πάντων τῶν ἐθνῶν· ἐμὴ γάρ ἐστι πᾶσα ἡ γῆ· ὑμεῖς δὲ ἔσεσθέ μοι βασίλειον ἱεράτευμα, καὶ ἔθνος ἅγιον ; 23 καὶ Γεργεσαῖον ; 25 καὶ εὐλογήσω τὸν ἄρτον σου καὶ τὸν οἶνόν σου ; 28 καὶ ἐκβαλεῖς τοὺς Ἀμοῤῥαίους",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 18절과 22절에 더 있는 긴 말은 각각 34:24와 19:5-6의 말씀을 끌어온 것일 수 있어 기록만 한다. 25절의 사람이 바뀌는 것은 MT대로 둔다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "23:27 ko/en \"달아나다\"",
+        "23:23 ko 첫 낱말을 드러내지 않음",
+        "23:22·24 ko 맞서는 말 누락",
+        "23:33·21 ko 까닭 누락",
+        "23:31 노트가 28절과 다름, ko 까닭이 다른 말에 붙음"
+      ],
+      "fixed": [
+        "ko에 두고 까닭을 밝힘",
+        "밝힘",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "23:19·27·30·33 en 기존 번역과 비슷(기억에 따른 지적)",
+        "23:31·21·22·24",
+        "23:29 ko/en \"맞서\"",
+        "23:18 ko 명령으로 바뀜"
+      ],
+      "fixed": [
+        "새로 씀",
+        "A와 같이 고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.23.18",
+      "hebrew_sha256": "ca7174fc5ec80d007758092e06fedcdfa1759f9674b6e3d2360e70051e380eb1",
+      "translations": {
+        "ko": "너는 내 제물의 피를 누룩 든 것과 함께 바치지 마라. 내 절기의 기름이 아침까지 밤새 남아 있어서는 안 된다.",
+        "en": "You shall not offer the blood of my sacrifice together with anything leavened, and the fat of my feast is not to stay overnight until morning."
+      },
+      "reason_ko": "12:10의 \"아침까지 남기지 마라\"와 이어진다.",
+      "strongest_objection_ko": "유월절 제물만을 가리키는지 모든 제물을 가리키는지 밝히지 않는다.",
+      "current_opinion_ko": "좁히지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.19",
+      "hebrew_sha256": "883efd5e8dbb4ca02e98c6291917e8e5e6a3b8c253d1b4e57015645c5d5cd68c",
+      "translations": {
+        "ko": "네 땅의 첫 열매 가운데 가장 좋은 것을 네 하나님 여호와의 집에 가져오너라. 새끼 염소를 그 어미의 젖에 삶지 마라.",
+        "en": "Bring the best of the first fruits of your soil to the house of YHWH your God. Do not cook a kid in its mother's milk."
+      },
+      "reason_ko": "두 말씀이 절기 규정을 맺는다.",
+      "strongest_objection_ko": "רֵאשִׁית는 \"처음 것\"으로도 \"가장 좋은 것\"으로도 읽힌다. 새끼 염소를 젖에 삶는 일을 금한 까닭은 밝히지 않는다. \"여호와의 집\"은 아직 세워지지 않았다.",
+      "current_opinion_ko": "까닭을 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"가장 좋은 것\"은 \"맨 처음 것\"으로도 읽힌다.",
+          "en": "\"The best\": or \"the very first.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.23.20",
+      "hebrew_sha256": "9f1607cd9e842100c05c8ef76fd57df4d324bff9654a4fb7938906230478bbaa",
+      "translations": {
+        "ko": "보아라, 내가 네 앞에 천사를 보내어, 길에서 너를 지키고 내가 마련한 곳으로 너를 데려가게 하겠다.",
+        "en": "Look, I am sending an angel ahead of you, to guard you on the way and to bring you to the place that I have prepared."
+      },
+      "reason_ko": "14:19의 \"하나님의 천사\"와 견줄 수 있다.",
+      "strongest_objection_ko": "מַלְאָךְ는 \"보냄을 받은 이, 사자\"이다.",
+      "current_opinion_ko": "앞 단위들처럼 \"천사/angel\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.21",
+      "hebrew_sha256": "c5d798996d4293f4af4bc583440a4b01774aa71b7a5e158c9860810944bcb129",
+      "translations": {
+        "ko": "그의 앞에서 조심하고 그의 목소리를 들어라. 그에게 거역하지 마라. 그는 너희의 거역을 용서하지 않을 것이니, 내 이름이 그 안에 있기 때문이다.",
+        "en": "Be on your guard before him and listen to his voice. Do not rebel against him, for he will not pardon your rebellion, since my name is within him."
+      },
+      "reason_ko": "여호와의 이름이 그 안에 있다고 하여 그의 말에 무게를 둔다.",
+      "strongest_objection_ko": "이 천사가 누구인지 본문은 더 밝히지 않는다. \"거역하다\"(מרר/מרה)의 어근이 뚜렷하지 않고, 뒤의 \"거역\"(פֶּשַׁע)은 다른 낱말이다.",
+      "current_opinion_ko": "누구인지 풀지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.22",
+      "hebrew_sha256": "d323aa664278372feee920cabf243d02bc230344b526153ca917a9bd3cac77d1",
+      "translations": {
+        "ko": "그러나 네가 그의 목소리를 참으로 듣고 내가 말하는 모든 것을 행하면, 나는 네 원수들에게 원수가 되고 너를 괴롭히는 자들을 괴롭히겠다.",
+        "en": "But if you truly listen to his voice and do everything that I say, I will be an enemy to your enemies and a foe to your foes."
+      },
+      "reason_ko": "\"그의 목소리\"와 \"내가 말하는 것\"이 한가지로 나온다. 같은 어근을 겹쳐 쓴 말이 두 번 나온다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "겹친 말의 울림을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.23",
+      "hebrew_sha256": "f28dafebab890d58be710bcfe9149cf838be0c7faa363f5d5ba26807f4223da6",
+      "translations": {
+        "ko": "내 천사가 네 앞에서 가서 너를 아모리 사람과 헷 사람과 브리스 사람과 가나안 사람과 히위 사람과 여부스 사람에게로 데려갈 것이고, 나는 그들을 없애겠다.",
+        "en": "For my angel will go ahead of you and bring you to the Amorites, the Hittites, the Perizzites, the Canaanites, the Hivites, and the Jebusites, and I will wipe them out."
+      },
+      "reason_ko": "3:8의 여섯 민족이 차례를 달리하여 다시 나온다.",
+      "strongest_objection_ko": "כִּי는 \"~때\"로도 읽히며, 한국어에는 드러내지 않았다. \"그들을\"은 히브리어로 단수 \"그를\"이다. כחד의 히필은 \"없애다, 사라지게 하다\"이다. 28-30절은 \"쫓아내다\"라고 말한다.",
+      "current_opinion_ko": "가혹한 말을 누그러뜨리지 않고, 그 까닭이나 오늘의 쓰임을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.24",
+      "hebrew_sha256": "30ac05cd26c8d6b9b4255207fda02e2439e61d963cc2cae0220d4e8598b8152f",
+      "translations": {
+        "ko": "너는 그들의 신들에게 절하지 말고 그것들을 섬기지 마라. 그들이 하는 대로 하지 마라. 오히려 너는 그것들을 반드시 허물고 그들의 돌기둥들을 반드시 부수어라.",
+        "en": "You shall not bow down to their gods or serve them, or act as they act. Rather, you are to tear them down utterly and shatter their standing stones to pieces."
+      },
+      "reason_ko": "20:5의 말씀이 그 땅의 신들에게 적용된다.",
+      "strongest_objection_ko": "\"그것들\"이 신상들인지 민족들인지 뚜렷하지 않으나, 돌기둥이 뒤따르므로 신상들로 본다.",
+      "current_opinion_ko": "두 동사의 겹침을 \"반드시\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.25",
+      "hebrew_sha256": "2ad7d855d2a5c2b0b55a44a1016e85015ed3051776c1e1429d393a1df933b90b",
+      "translations": {
+        "ko": "너희는 너희 하나님 여호와를 섬겨라. 그러면 그분이 네 빵과 네 물에 복을 주실 것이고, 나는 네 가운데서 병을 없애겠다.",
+        "en": "You are to serve YHWH your God, and he will bless your bread and your water; and I will take sickness away from your midst."
+      },
+      "reason_ko": "\"병\"은 15:26의 말이다.",
+      "strongest_objection_ko": "\"너희\"가 \"너\"로, \"그분\"이 \"나\"로 바뀐다.",
+      "current_opinion_ko": "사람이 바뀌는 것을 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.26",
+      "hebrew_sha256": "0309cd7da62dfee2f7504faa3dd02f0859f4e0efc893ac0eb8f036f07bd4aedf",
+      "translations": {
+        "ko": "네 땅에는 아이를 잃는 여자도, 아이를 낳지 못하는 여자도 없을 것이다. 나는 네 날수를 채워 주겠다.",
+        "en": "No woman in your land will lose her young or be unable to bear. I will make the number of your days full."
+      },
+      "reason_ko": "빵과 물, 몸, 아이, 날수로 복이 이어진다.",
+      "strongest_objection_ko": "짐승까지 담는 말일 수 있다. מְשַׁכֵּלָה는 유산하거나 아이를 여읜 이를 가리킨다.",
+      "current_opinion_ko": "여자로 옮긴다. 이 약속을 아이를 잃은 이의 잘못으로 돌리는 말은 본문에 없다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.27",
+      "hebrew_sha256": "f9331555f35a2741cca63d57c7d3ff7586518d4ff96486701cd5db7e1cd989fe",
+      "translations": {
+        "ko": "나는 나에 대한 공포를 네 앞에 보내어, 네가 그 가운데로 들어갈 모든 백성을 혼란에 빠뜨리고, 네 모든 원수가 너에게 등을 돌리고 달아나게 하겠다.",
+        "en": "I will send the dread of me ahead of you and throw into confusion every people among whom you come, and I will give you the backs of all your enemies."
+      },
+      "reason_ko": "\"공포\"는 15:16의 말이고, \"혼란에 빠뜨리다\"는 14:24의 말이다.",
+      "strongest_objection_ko": "\"등\"은 히브리어로 \"목덜미\"이다. 한국어의 \"달아나다\"는 히브리어에 없으나, \"등을 돌리다\"만으로는 저버린다는 뜻으로 읽힐 수 있어 넣었다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.28",
+      "hebrew_sha256": "dd605ceb3a61a9b075c600c63a77352403f1ce16ed6437dc34a9fa340c43684a",
+      "translations": {
+        "ko": "나는 말벌을 네 앞에 보내어, 히위 사람과 가나안 사람과 헷 사람을 네 앞에서 쫓아내게 하겠다.",
+        "en": "I will send the hornet ahead of you, and it will drive out the Hivites, the Canaanites, and the Hittites from before you."
+      },
+      "reason_ko": "27절의 \"공포\"와 짝을 이룬다.",
+      "strongest_objection_ko": "צִרְעָה는 드문 말로 \"말벌\"로도 \"두려움, 낙심\"으로도 푼다.",
+      "current_opinion_ko": "\"말벌/hornet\"로 옮기고 각주를 단다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어의 뜻은 확실하지 않다. \"두려움\"으로 풀기도 한다.",
+          "en": "The meaning of the Hebrew is uncertain; some take it as \"terror.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.23.29",
+      "hebrew_sha256": "5eba8b9d5fe5039328d80772403d5304eb55278e6517557b3ca57fece6c19ec2",
+      "translations": {
+        "ko": "나는 그들을 한 해 안에 네 앞에서 쫓아내지는 않겠다. 그 땅이 황무지가 되고 들짐승이 너에게 맞서 많아지지 않게 하려는 것이다.",
+        "en": "I will not drive them out from before you in a single year, or the land would become desolate and the animals of the field would multiply against you."
+      },
+      "reason_ko": "땅과 짐승의 형편까지 헤아린다.",
+      "strongest_objection_ko": "들짐승이 너에게 \"맞서\" 많아진다는 것은 사람을 해칠 만큼 많아진다는 뜻으로 보인다.",
+      "current_opinion_ko": "뜻이 통하게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.30",
+      "hebrew_sha256": "7e8e1dcd11db20b3172b91c5ef906b032e47f6c8eec01679147a214129ad1184",
+      "translations": {
+        "ko": "네가 번성하여 그 땅을 물려받을 때까지, 나는 그들을 네 앞에서 조금씩 조금씩 쫓아내겠다.",
+        "en": "Bit by bit I will drive them out from before you, until you are fruitful and take the land as your inheritance."
+      },
+      "reason_ko": "\"번성하다\"(פרה)는 1:7의 말이다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "되풀이된 \"조금씩\"을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.31",
+      "hebrew_sha256": "e1509fb2decc5ca343040c2aba18013c9a3c5d4ccf68dec3b5a91bdf62f1dec6",
+      "translations": {
+        "ko": "나는 네 경계를 갈대 바다에서 블레셋 바다까지, 광야에서 그 강까지로 정하겠다. 내가 그 땅의 주민들을 너희 손에 넘겨주고, 네가 그들을 네 앞에서 쫓아낼 것이기 때문이다.",
+        "en": "I will set your boundary from the Sea of Reeds to the sea of the Philistines, and from the wilderness to the River; for I will give the inhabitants of the land into your hand, and you will drive them out from before you."
+      },
+      "reason_ko": "쫓아내는 이가 28절에서는 말벌, 29-30절에서는 여호와이고, 여기서는 \"너\"이다.",
+      "strongest_objection_ko": "\"그 강\"은 흔히 유프라테스강으로 본다. 고대의 경계를 말하는 본문이며, 어디인지 모두 뚜렷하지는 않다.",
+      "current_opinion_ko": "이름을 채워 넣지 않고 적힌 대로 옮긴다. 오늘의 땅에 관한 주장을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"갈대 바다\"는 전통적으로 \"홍해\". \"그 강\"은 흔히 유프라테스강으로 본다.",
+          "en": "Sea of Reeds: traditionally \"Red Sea.\" The River: usually taken as the Euphrates."
+        }
+      ]
+    },
+    {
+      "id": "Exod.23.32",
+      "hebrew_sha256": "f680b2dab375c9e689cc42c11c87e55e38faa633700b7aedea9de48f0345b89d",
+      "translations": {
+        "ko": "너는 그들과도, 그들의 신들과도 언약을 맺지 마라.",
+        "en": "You shall not make a covenant with them or with their gods."
+      },
+      "reason_ko": "19:5의 \"내 언약\"과 맞선다.",
+      "strongest_objection_ko": "따로 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.23.33",
+      "hebrew_sha256": "91d038f8677a1c5f142aa35b65b9aea2bd2294b854e07dcef043d8e70d664d40",
+      "translations": {
+        "ko": "그들은 네 땅에 살아서는 안 된다. 그러지 않으면 그들이 너로 하여금 나에게 죄를 짓게 할 것이다. 네가 그들의 신들을 섬기면, 그것이 참으로 너에게 덫이 될 것이기 때문이다.\"",
+        "en": "They are not to live in your land, or they will make you sin against me; for should you serve their gods, that will indeed be a snare for you.\""
+      },
+      "reason_ko": "신들을 섬기는 일이 덫이 된다는 것이 까닭으로 나온다. \"덫\"은 10:7의 말이다.",
+      "strongest_objection_ko": "כִּי가 두 번 이어져 문장의 짜임이 뚜렷하지 않다.",
+      "current_opinion_ko": "20:22에서 연 말씀을 여기서 닫는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
