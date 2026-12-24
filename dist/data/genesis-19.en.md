@@ -46,29 +46,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 두 초기안과 기�
 
 Counterargument (Korean): מַלְאָךְ의 기본 어휘 의미는 ‘사자/전령(messenger)’이며, 5·8·10절에서 성읍 사람들과 서술자가 이들을 ‘그 사람들(הָאֲנָשִׁים)’이라 지칭하므로 1절에서도 ‘두 사자/two messengers’로 중립 번역해야 인물의 외관 인식과 서사적 긴장이 보존된다는 반론이 가장 유력하다. 또한 절하는 동작과 맞물려 롯의 인식 수준이 본문 문면만으로는 확정되지 않는다는 지적이 가능하다.
 
-Previous v0.4.66
-
-The two angels came to Sodom in the evening. Lot was sitting at the gate of Sodom; when he saw them, he rose to meet them and bowed with his face to the ground.
-
-Previous v0.4.67
-
-The two angels came to Sodom in the evening. Lot was sitting at the gate of Sodom; when he saw them, he rose to meet them and bowed with his face to the ground.
-
-Previous v0.4.68
-
-The two angels came to Sodom in the evening. Lot was sitting at the gate of Sodom; when he saw them, he rose to meet them and bowed with his face to the ground.
-
-Previous v0.4.69
-
-The two angels came to Sodom in the evening. Lot was sitting at the gate of Sodom; when he saw them, he rose to meet them and bowed with his face to the ground.
-
-Previous v0.4.70
-
-The two angels came to Sodom in the evening. Lot was sitting at the gate of Sodom; when he saw them, he rose to meet them and bowed with his face to the ground.
-
-Previous v0.4.71
-
-The two angels came to Sodom in the evening. Lot was sitting at the gate of Sodom; when he saw them, he rose to meet them and bowed with his face to the ground.
+This verse first appeared in v0.4.66, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 2 · HYB.GEN.019.002
 
@@ -104,29 +82,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 복수호칭과 복수
 
 Counterargument (Korean): 전통적 읽기나 일부 마소라·해석 전승과 맞물려 אֲדֹנַי를 단수 신적·경외 호칭(‘주여’)과 연결할 여지가 제기되고, OSHB 모음 비교 주석이 실제로는 어느 모음을 가리키는지 BHS 직접 대조 없이는 확인할 수 없다는 점이 가장 강한 반론이다. 아울러 רְחוֹב을 ‘광장’ 대신 일상적 ‘거리(street)’로 옮기는 편이 낫고, 문두의 הִנֶּה נָּא(‘보십시오, 부디’)의 감탄적 어조가 다소 축약되었다는 지적도 가능하다.
 
-Previous v0.4.66
-
-He said, “My lords, please turn aside to your servant’s house, spend the night, and wash your feet. Then you can rise early and go on your way.” They said, “No, we will spend the night in the square.”
-
-Previous v0.4.67
-
-He said, “My lords, please turn aside to your servant’s house, spend the night, and wash your feet. Then you can rise early and go on your way.” They said, “No, we will spend the night in the square.”
-
-Previous v0.4.68
-
-He said, “My lords, please turn aside to your servant’s house, spend the night, and wash your feet. Then you can rise early and go on your way.” They said, “No, we will spend the night in the square.”
-
-Previous v0.4.69
-
-He said, “My lords, please turn aside to your servant’s house, spend the night, and wash your feet. Then you can rise early and go on your way.” They said, “No, we will spend the night in the square.”
-
-Previous v0.4.70
-
-He said, “My lords, please turn aside to your servant’s house, spend the night, and wash your feet. Then you can rise early and go on your way.” They said, “No, we will spend the night in the square.”
-
-Previous v0.4.71
-
-He said, “My lords, please turn aside to your servant’s house, spend the night, and wash your feet. Then you can rise early and go on your way.” They said, “No, we will spend the night in the square.”
+This verse first appeared in v0.4.66, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 3 · HYB.GEN.019.003
 
@@ -162,29 +118,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 강한권유와9절 �
 
 Counterargument (Korean): מִשְׁתֶּה는 어원상 ‘마시다(שׁתה)’와 연결되고 직접 확인된 Elpenor도 πότον(술자리/마시는 연회)을 사용하므로 ‘잔치 / feast’는 과장이라는 반론이 유력하다. 또한 פצר 동사가 9절의 폭력적 압박과 같은 어근이므로 ‘간곡히 권하자’보다 더 강한 ‘강권하자/우겨대자’가 원어의 집요함을 살리며, 한국어에서 מַצּוֹת의 전통 역어 ‘무교병’ 대신 ‘누룩 넣지 않은 빵’을 택해 구약 어휘 통일성이 약화된다는 반론도 가능하다.
 
-Previous v0.4.66
-
-He urged them strongly, so they turned aside to him and entered his house. He prepared a feast for them and baked unleavened bread, and they ate.
-
-Previous v0.4.67
-
-He urged them strongly, so they turned aside to him and entered his house. He prepared a feast for them and baked unleavened bread, and they ate.
-
-Previous v0.4.68
-
-He urged them strongly, so they turned aside to him and entered his house. He prepared a feast for them and baked unleavened bread, and they ate.
-
-Previous v0.4.69
-
-He urged them strongly, so they turned aside to him and entered his house. He prepared a feast for them and baked unleavened bread, and they ate.
-
-Previous v0.4.70
-
-He urged them strongly, so they turned aside to him and entered his house. He prepared a feast for them and baked unleavened bread, and they ate.
-
-Previous v0.4.71
-
-He urged them strongly, so they turned aside to him and entered his house. He prepared a feast for them and baked unleavened bread, and they ate.
+This verse first appeared in v0.4.66, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 4 · HYB.GEN.019.004
 
@@ -220,29 +154,7 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini의 하나도빠
 
 Counterargument (Korean): מִקָּצֶה는 문자적으로 ‘끝에서부터’라는 공간 기점 표현이므로 ‘온 사방에서(from every quarter)’보다 ‘성읍 끝에서 끝까지 / 하나도 빠짐없이(to the last man)’가 총체성을 더 잘 드러낸다는 반론과, 반대로 הָעָם을 ‘온 백성/모든 사람’이라 하면 앞선 주어 אַנְשֵׁי(남자들)와 달리 여성·아동까지 포함된 인상을 줄 수 있다는 반론이 맞선다. 한국어 제안 본문이 ‘모든’을 빠뜨린 점은 원어 כָּל־הָעָם 및 영어 본문과 불일치한다는 비판이 타당하다.
 
-Previous v0.4.66
-
-Before they lay down, the men of the city, the men of Sodom, surrounded the house, young and old, all the people from every quarter.
-
-Previous v0.4.67
-
-Before they lay down, the men of the city, the men of Sodom, surrounded the house, young and old, all the people from every quarter.
-
-Previous v0.4.68
-
-Before they lay down, the men of the city, the men of Sodom, surrounded the house, young and old, all the people from every quarter.
-
-Previous v0.4.69
-
-Before they lay down, the men of the city, the men of Sodom, surrounded the house, young and old, all the people from every quarter.
-
-Previous v0.4.70
-
-Before they lay down, the men of the city, the men of Sodom, surrounded the house, young and old, all the people from every quarter.
-
-Previous v0.4.71
-
-Before they lay down, the men of the city, the men of Sodom, surrounded the house, young and old, all the people from every quarter.
+This verse first appeared in v0.4.66, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 5 · HYB.GEN.019.005
 
@@ -278,29 +190,7 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini 상관하다·�
 
 Counterargument (Korean): 원어가 완곡어법 ידע(‘알다’)를 사용하여 8절의 ‘남자를 알지 못한(לֹא־יָדְעוּ אִישׁ)’과 정확한 어휘 메아리를 이루므로, 본문에서도 ‘성관계를 갖겠다 / have sex with them’ 대신 완곡어법(‘상관하게 하라 / know them’)을 유지하고 성적·강압적 의미 설명은 각주에 맡겨야 문학적 연결과 직역 충실도가 산다는 반론이 가장 강하다. 또한 단순 ‘신원 확인·심문’ 해석 가능성과 반대로 본문에 ‘성폭력/강제’를 더 직접 드러내야 한다는 반대 방향의 반론도 공존한다.
 
-Previous v0.4.66
-
-They called to Lot and said, “Where are the men who came to you tonight? Bring them out to us, so that we may have sex with them.”
-
-Previous v0.4.67
-
-They called to Lot and said, “Where are the men who came to you tonight? Bring them out to us, so that we may have sex with them.”
-
-Previous v0.4.68
-
-They called to Lot and said, “Where are the men who came to you tonight? Bring them out to us, so that we may have sex with them.”
-
-Previous v0.4.69
-
-They called to Lot and said, “Where are the men who came to you tonight? Bring them out to us, so that we may have sex with them.”
-
-Previous v0.4.70
-
-They called to Lot and said, “Where are the men who came to you tonight? Bring them out to us, so that we may have sex with them.”
-
-Previous v0.4.71
-
-They called to Lot and said, “Where are the men who came to you tonight? Bring them out to us, so that we may have sex with them.”
+This verse first appeared in v0.4.66, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 6 · HYB.GEN.019.006
 
@@ -336,29 +226,7 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini의 문을 닫�
 
 Counterargument (Korean): 사마리아 전사의 סגרו(복수형 또는 3인칭 남성 단수 접미사형 가능)와 הפתח 차이가 다른 히브리 저본을 반영할 수 있고, הַפֶּתְחָה의 방향격 의미를 살려 '문간으로/문 밖으로'와 'at the entrance/to the doorway' 사이의 어휘 선택을 달리 볼 수 있으나, 현대 비평장치와 사마리아 원영상 미열람 상태에서 현행 잠정 본문을 뒤집을 직접 증거는 없다.
 
-Previous v0.4.66
-
-Lot went out to them at the entrance and shut the door behind him.
-
-Previous v0.4.67
-
-Lot went out to them at the entrance and shut the door behind him.
-
-Previous v0.4.68
-
-Lot went out to them at the entrance and shut the door behind him.
-
-Previous v0.4.69
-
-Lot went out to them at the entrance and shut the door behind him.
-
-Previous v0.4.70
-
-Lot went out to them at the entrance and shut the door behind him.
-
-Previous v0.4.71
-
-Lot went out to them at the entrance and shut the door behind him.
+This verse first appeared in v0.4.66, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 7 · HYB.GEN.019.007
 
@@ -394,29 +262,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 형제호소와 거류
 
 Counterargument (Korean): 한국어 본문의 '이런 악을'에서 '이런'은 히브리어 원문에 없는 지시어 보충이며, 7절을 단독 절로 표시할 때 닫는 따옴표가 빠져 미완결처럼 보일 수 있다. 또한 תָּרֵעוּ를 '해를 끼치다(do harm)'로 옮겨 9절 נָרַע와 어휘를 맞추자는 대안도 가능하다.
 
-Previous v0.4.66
-
-He said, “Please, my brothers, do not act wickedly.
-
-Previous v0.4.67
-
-He said, “Please, my brothers, do not act wickedly.
-
-Previous v0.4.68
-
-He said, “Please, my brothers, do not act wickedly.
-
-Previous v0.4.69
-
-He said, “Please, my brothers, do not act wickedly.
-
-Previous v0.4.70
-
-He said, “Please, my brothers, do not act wickedly.
-
-Previous v0.4.71
-
-He said, “Please, my brothers, do not act wickedly.
+This verse first appeared in v0.4.66, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 8 · HYB.GEN.019.008
 
@@ -452,29 +298,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 기존Claude 완곡법
 
 Counterargument (Korean): 사마리아 전사 הוציא가 1인칭과 다른 저본을 반영할 가능성, כִּי־עַל־כֵּן을 '바로 그 때문에 / 이 목적을 위해'로 더 강하게 옮겨야 한다는 견해, 그리고 לֹא־יָדְעוּ אִישׁ를 완곡 직역('남자를 알지 못한')으로 두어야 한다는 반론이 있다.
 
-Previous v0.4.66
-
-Look, I have two daughters who have not had relations with a man. Let me bring them out to you, and do to them as you see fit. Only do nothing to these men, for they have come under the shelter of my roof.”
-
-Previous v0.4.67
-
-Look, I have two daughters who have not had relations with a man. Let me bring them out to you, and do to them as you see fit. Only do nothing to these men, for they have come under the shelter of my roof.”
-
-Previous v0.4.68
-
-Look, I have two daughters who have not had relations with a man. Let me bring them out to you, and do to them as you see fit. Only do nothing to these men, for they have come under the shelter of my roof.”
-
-Previous v0.4.69
-
-Look, I have two daughters who have not had relations with a man. Let me bring them out to you, and do to them as you see fit. Only do nothing to these men, for they have come under the shelter of my roof.”
-
-Previous v0.4.70
-
-Look, I have two daughters who have not had relations with a man. Let me bring them out to you, and do to them as you see fit. Only do nothing to these men, for they have come under the shelter of my roof.”
-
-Previous v0.4.71
-
-Look, I have two daughters who have not had relations with a man. Let me bring them out to you, and do to them as you see fit. Only do nothing to these men, for they have come under the shelter of my roof.”
+This verse first appeared in v0.4.66, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 9 · HYB.GEN.019.009
 
@@ -510,29 +334,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 부정사강조를 반
 
 Counterargument (Korean): גֶּשׁ־הָלְאָה의 문자적 방향('이리로 더 가까이/저쪽으로 가라')과 Elpenor의 2인칭 전환(εἰσῆλθες παροικεῖν)이 다른 히브리 저본이나 번역 풀이를 반영할 수 있으며, 제공된 textual_basis의 short_excerpts에는 19.9 Elpenor 명령 동사 원문이 직접 발췌되지 않아(inspection_ko에는 '9절 이인칭비난·명령'으로만 기록) 각주의 구체 번역어('거기서 물러나라')는 열람 요약에 의존한다.
 
-Previous v0.4.66
-
-They said, “Stand back!” Then they said, “This fellow came to live here as a foreigner, and now he insists on acting as judge! Now we will treat you worse than them.” They pressed hard against Lot and came forward to break down the door.
-
-Previous v0.4.67
-
-They said, “Stand back!” Then they said, “This fellow came to live here as a foreigner, and now he insists on acting as judge! Now we will treat you worse than them.” They pressed hard against Lot and came forward to break down the door.
-
-Previous v0.4.68
-
-They said, “Stand back!” Then they said, “This fellow came to live here as a foreigner, and now he insists on acting as judge! Now we will treat you worse than them.” They pressed hard against Lot and came forward to break down the door.
-
-Previous v0.4.69
-
-They said, “Stand back!” Then they said, “This fellow came to live here as a foreigner, and now he insists on acting as judge! Now we will treat you worse than them.” They pressed hard against Lot and came forward to break down the door.
-
-Previous v0.4.70
-
-They said, “Stand back!” Then they said, “This fellow came to live here as a foreigner, and now he insists on acting as judge! Now we will treat you worse than them.” They pressed hard against Lot and came forward to break down the door.
-
-Previous v0.4.71
-
-They said, “Stand back!” Then they said, “This fellow came to live here as a foreigner, and now he insists on acting as judge! Now we will treat you worse than them.” They pressed hard against Lot and came forward to break down the door.
+This verse first appeared in v0.4.66, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 10 · HYB.GEN.019.010
 
@@ -568,29 +370,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 집안 손님이 주�
 
 Counterargument (Korean): 9절 끝의 주어가 소돔 무리이므로 10절 첫머리의 '그 남자들이 / the men'이 집 안의 두 방문자임을 본문만으로는 즉시 알아보기 어렵다는 가독성 반론이 있으며, 한국어 본문의 '끌어들이고' 역시 '들어오게 하고'(בוא Hiphil)보다 의역이라는 지적이 가능하다.
 
-Previous v0.4.66
-
-Then the men reached out their hands, brought Lot into the house with them, and shut the door.
-
-Previous v0.4.67
-
-Then the men reached out their hands, brought Lot into the house with them, and shut the door.
-
-Previous v0.4.68
-
-Then the men reached out their hands, brought Lot into the house with them, and shut the door.
-
-Previous v0.4.69
-
-Then the men reached out their hands, brought Lot into the house with them, and shut the door.
-
-Previous v0.4.70
-
-Then the men reached out their hands, brought Lot into the house with them, and shut the door.
-
-Previous v0.4.71
-
-Then the men reached out their hands, brought Lot into the house with them, and shut the door.
+This verse first appeared in v0.4.66, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 11 · HYB.GEN.019.011
 
@@ -626,25 +406,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 시각장애와 범위
 
 Counterargument (Korean): '눈멀게 했다 / blindness'는 독자에게 영구적 실명으로 오해될 수 있어 문을 찾느라 지쳤다는 후반절 문맥에 비추어 '앞을 못 보게/눈이 어두워지게 했다'가 낫고, 'מִקָּטֹן וְעַד־גָּדוֹל'도 연령 관용구('어린 자부터 어른까지')로 풀어야 자연스럽다는 반론이 가장 강하다.
 
-Previous v0.4.67
-
-They struck the men at the entrance of the house with blindness, from small to great, and they wore themselves out trying to find the entrance.
-
-Previous v0.4.68
-
-They struck the men at the entrance of the house with blindness, from small to great, and they wore themselves out trying to find the entrance.
-
-Previous v0.4.69
-
-They struck the men at the entrance of the house with blindness, from small to great, and they wore themselves out trying to find the entrance.
-
-Previous v0.4.70
-
-They struck the men at the entrance of the house with blindness, from small to great, and they wore themselves out trying to find the entrance.
-
-Previous v0.4.71
-
-They struck the men at the entrance of the house with blindness, from small to great, and they wore themselves out trying to find the entrance.
+This verse first appeared in v0.4.67, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 12 · HYB.GEN.019.012
 
@@ -680,25 +442,7 @@ Final opinion (Korean original): GPT 실제 최종의견: GPT의 가정적 열�
 
 Counterargument (Korean): 'וְכֹל אֲשֶׁר־לְךָ בָּעִיר'는 문법적으로 재산·가솔 전체를 포괄하는데 '당신의 사람들 / everyone who belongs to you'로 사람에만 한정해 번역했으며, 단수 'חָתָן'을 14절의 복수 사위들과 맞춰 범주적 복수('사위들이나')로 풀지 않고 가정적 열거('~든')로 처리한 것은 본문 해석을 앞당긴 것이라는 반론이 유력하다.
 
-Previous v0.4.67
-
-The men said to Lot, “Do you have anyone else here? A son-in-law, your sons or your daughters—bring everyone who belongs to you in the city out of this place.
-
-Previous v0.4.68
-
-The men said to Lot, “Do you have anyone else here? A son-in-law, your sons or your daughters—bring everyone who belongs to you in the city out of this place.
-
-Previous v0.4.69
-
-The men said to Lot, “Do you have anyone else here? A son-in-law, your sons or your daughters—bring everyone who belongs to you in the city out of this place.
-
-Previous v0.4.70
-
-The men said to Lot, “Do you have anyone else here? A son-in-law, your sons or your daughters—bring everyone who belongs to you in the city out of this place.
-
-Previous v0.4.71
-
-The men said to Lot, “Do you have anyone else here? A son-in-law, your sons or your daughters—bring everyone who belongs to you in the city out of this place.
+This verse first appeared in v0.4.67, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 13 · HYB.GEN.019.013
 
@@ -734,25 +478,7 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini 한국어 멸�
 
 Counterargument (Korean): 'צַעֲקָתָם'은 형태상 중립적인 '그들의 부르짖음(their outcry)'이므로, 본문에서 미리 '이들에 대한 / against them'으로 속격을 단정해 소돔 주민 자신의 소란·외침이라는 주격 속격 가능성을 닫기보다 본문은 직역을 두고 해석은 각주로 넘겨야 한다는 반론이 가장 강하다.
 
-Previous v0.4.67
-
-For we are about to destroy this place, because the outcry against them has become great before the LORD, and the LORD has sent us to destroy it.”
-
-Previous v0.4.68
-
-For we are about to destroy this place, because the outcry against them has become great before the LORD, and the LORD has sent us to destroy it.”
-
-Previous v0.4.69
-
-For we are about to destroy this place, because the outcry against them has become great before the LORD, and the LORD has sent us to destroy it.”
-
-Previous v0.4.70
-
-For we are about to destroy this place, because the outcry against them has become great before the LORD, and the LORD has sent us to destroy it.”
-
-Previous v0.4.71
-
-For we are about to destroy this place, because the outcry against them has become great before the LORD, and the LORD has sent us to destroy it.”
+This verse first appeared in v0.4.67, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 14 · HYB.GEN.019.014
 
@@ -788,25 +514,7 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini와 기존Claude
 
 Counterargument (Korean): 'חֲתָנָיו'(그의 사위들)라는 호칭, 롯이 집 밖으로 나가 말한 점('וַיֵּצֵא לוֹט'), 12절의 복수 자녀 언급, 15절의 '여기 있는(הַנִּמְצָאֹת) 두 딸' 한정, 그리고 Elpenor의 완료분사 'τοὺς εἰληφότας'가 모두 성 안에 이미 출가한 다른 딸들과 기혼 사위들이 있었음을 가리키므로 '결혼한 사위들(who had married)'이 1차 읽기여야 한다는 반론이 매우 강하다.
 
-Previous v0.4.67
-
-Lot went out and spoke to his sons-in-law, who were to marry his daughters. “Get up and leave this place,” he said, “for the LORD is about to destroy the city.” But to his sons-in-law he seemed to be joking.
-
-Previous v0.4.68
-
-Lot went out and spoke to his sons-in-law, who were to marry his daughters. “Get up and leave this place,” he said, “for the LORD is about to destroy the city.” But to his sons-in-law he seemed to be joking.
-
-Previous v0.4.69
-
-Lot went out and spoke to his sons-in-law, who were to marry his daughters. “Get up and leave this place,” he said, “for the LORD is about to destroy the city.” But to his sons-in-law he seemed to be joking.
-
-Previous v0.4.70
-
-Lot went out and spoke to his sons-in-law, who were to marry his daughters. “Get up and leave this place,” he said, “for the LORD is about to destroy the city.” But to his sons-in-law he seemed to be joking.
-
-Previous v0.4.71
-
-Lot went out and spoke to his sons-in-law, who were to marry his daughters. “Get up and leave this place,” he said, “for the LORD is about to destroy the city.” But to his sons-in-law he seemed to be joking.
+This verse first appeared in v0.4.67, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 15 · HYB.GEN.019.015
 
@@ -842,25 +550,7 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini는 벌, GPT와�
 
 Counterargument (Korean): 'בַּעֲוֺן הָעִיר'는 문맥상 '성읍의 죄에 대한 형벌 속에서'라는 환유이며, 한국어 '휩쓸려 멸망할'과 '데리고 가십시오'(원문 'קַח'는 '데리고/취하다')는 Elpenor처럼 가다/멸망이라는 설명 요소를 고정 본문보다 덧붙인 의역이라는 반론이 성립한다.
 
-Previous v0.4.67
-
-As dawn broke, the angels urged Lot, saying, “Get up! Take your wife and your two daughters who are here, lest you be swept away because of the city’s guilt.”
-
-Previous v0.4.68
-
-As dawn broke, the angels urged Lot, saying, “Get up! Take your wife and your two daughters who are here, lest you be swept away because of the city’s guilt.”
-
-Previous v0.4.69
-
-As dawn broke, the angels urged Lot, saying, “Get up! Take your wife and your two daughters who are here, lest you be swept away because of the city’s guilt.”
-
-Previous v0.4.70
-
-As dawn broke, the angels urged Lot, saying, “Get up! Take your wife and your two daughters who are here, lest you be swept away because of the city’s guilt.”
-
-Previous v0.4.71
-
-As dawn broke, the angels urged Lot, saying, “Get up! Take your wife and your two daughters who are here, lest you be swept away because of the city’s guilt.”
+This verse first appeared in v0.4.67, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 16 · HYB.GEN.019.016
 
@@ -896,25 +586,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 세초기안 모두 �
 
 Counterargument (Korean): (1) 네 사람의 손을 잡았고 17절 첫머리가 복수 목적어('אֹתָם')인데도 16절 끝을 단수 '그를 / him'으로 직역하면 아내와 딸들은 성 안에 남겨진 듯한 오독을 부를 수 있어 대표 단수('그와 가족을' 또는 '그들을')로 풀어야 한다는 반론과, (2) Elpenor의 복수 '당황했다'·구출 절 부재가 17절 'כְהוֹצִיאָם'과의 중복·수 불일치를 피한 것이 아니라 오히려 확장 이전의 더 짧은 히브리어 저본을 반영할 수 있다는 반론이 가장 강하다.
 
-Previous v0.4.67
-
-But he lingered. The men took hold of his hand, his wife’s hand, and the hands of his two daughters, because the LORD had compassion on him. They brought him out and set him outside the city.
-
-Previous v0.4.68
-
-But he lingered. The men took hold of his hand, his wife’s hand, and the hands of his two daughters, because the LORD had compassion on him. They brought him out and set him outside the city.
-
-Previous v0.4.69
-
-But he lingered. The men took hold of his hand, his wife’s hand, and the hands of his two daughters, because the LORD had compassion on him. They brought him out and set him outside the city.
-
-Previous v0.4.70
-
-But he lingered. The men took hold of his hand, his wife’s hand, and the hands of his two daughters, because the LORD had compassion on him. They brought him out and set him outside the city.
-
-Previous v0.4.71
-
-But he lingered. The men took hold of his hand, his wife’s hand, and the hands of his two daughters, because the LORD had compassion on him. They brought him out and set him outside the city.
+This verse first appeared in v0.4.67, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 17 · HYB.GEN.019.017
 
@@ -950,25 +622,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 기존Claude와Gemini�
 
 Counterargument (Korean): 원문 'וַיֹּאמֶר'에는 '한 사람(אֶחָד)'이라는 어휘가 없으므로 '한 사람이 말했다 / one said'는 주어를 두 사자 중 한 명으로 한정해 해석하는 편향이며, 생략 주어 단수 '그가 말했다 / he said'를 유지해야 두 사자의 대표 발화뿐 아니라 여호와 자신의 직접 발화 가능성까지 보존할 수 있다는 반론이 가장 강하다. 또한 ko의 '함께 휩쓸려 멸망할'에는 원문에 없는 '함께'·'멸망'이 부가되었고 'הָהָרָה'는 단수 '산으로'가 직역에 가깝다는 지적도 가능하다.
 
-Previous v0.4.67
-
-When they had brought them outside, one said, “Escape for your life! Do not look behind you or stop anywhere in the plain. Escape to the hills, lest you be swept away.”
-
-Previous v0.4.68
-
-When they had brought them outside, one said, “Escape for your life! Do not look behind you or stop anywhere in the plain. Escape to the hills, lest you be swept away.”
-
-Previous v0.4.69
-
-When they had brought them outside, one said, “Escape for your life! Do not look behind you or stop anywhere in the plain. Escape to the hills, lest you be swept away.”
-
-Previous v0.4.70
-
-When they had brought them outside, one said, “Escape for your life! Do not look behind you or stop anywhere in the plain. Escape to the hills, lest you be swept away.”
-
-Previous v0.4.71
-
-When they had brought them outside, one said, “Escape for your life! Do not look behind you or stop anywhere in the plain. Escape to the hills, lest you be swept away.”
+This verse first appeared in v0.4.67, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 18 · HYB.GEN.019.018
 
@@ -1004,21 +658,7 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 
 Counterargument (Korean): 앞선 수신자 표기가 복수(“그들에게”, אֲלֵהֶם)이고 모음 부호 없는 자음 본문(אדני)은 단수 신적 칭호와 복수 세속 호칭(“나의 주인들이여”, אֲדֹנַי) 모두와 양립한다. 만약 마소라의 카메츠(אֲדֹנָי)가 신적 호칭이 아니라 휴지 위치의 장음화이거나 후대 신학적 모음화라면, 본문을 “주님”으로 옮길 경우 롯의 대상이 하나님으로 고정되어 복수 천사들을 향한 장면 문맥과 충돌할 수 있다. 또한 한국어 “주님”은 영어 “my lord”보다 신적 호칭 색채가 강하다는 반론도 가능하다.
 
-Previous v0.4.68
-
-Lot said to them, “No, please, my lord.
-
-Previous v0.4.69
-
-Lot said to them, “No, please, my lord.
-
-Previous v0.4.70
-
-Lot said to them, “No, please, my lord.
-
-Previous v0.4.71
-
-Lot said to them, “No, please, my lord.
+This verse first appeared in v0.4.68, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 19 · HYB.GEN.019.019
 
@@ -1054,21 +694,7 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 
 Counterargument (Korean): Elpenor 그리스어가 חסד 대신 δικαιοσύνην(“의로움”)을 제시하므로, 번역상의 관용 대응인지 히브리어 저본의 차이인지를 확정할 비평장치가 미열람 상태라는 점이 남는다. 또한 문맥상 구원 행위를 강조할 때 한국어 “인애”보다 “자비”나 “은총”이 가독성이 높고, הָהָרָה도 단수 특정 봉우리가 아니라 집합적 지형(“산지”)이므로 한국어 본문 역시 “산” 대신 “산지”로 맞추는 편이 영어 “the hills”와 일관된다는 반론이 성립한다.
 
-Previous v0.4.68
-
-Your servant has found favor in your sight, and you have shown me great kindness by keeping me alive. But I cannot escape to the hills, lest the disaster overtake me and I die.
-
-Previous v0.4.69
-
-Your servant has found favor in your sight, and you have shown me great kindness by keeping me alive. But I cannot escape to the hills, lest the disaster overtake me and I die.
-
-Previous v0.4.70
-
-Your servant has found favor in your sight, and you have shown me great kindness by keeping me alive. But I cannot escape to the hills, lest the disaster overtake me and I die.
-
-Previous v0.4.71
-
-Your servant has found favor in your sight, and you have shown me great kindness by keeping me alive. But I cannot escape to the hills, lest the disaster overtake me and I die.
+This verse first appeared in v0.4.68, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 20 · HYB.GEN.019.020
 
@@ -1104,21 +730,7 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 
 Counterargument (Korean): Elpenor 그리스어의 추가 어구 “당신 때문에”(ἕνεκέν σου)가 단순한 번역가의 보충이 아니라 초기 히브리어 전승의 일부였을 가능성을 미열람 비평장치 없이 배제할 수 없다. 또한 הָעִיר הַזֹּאת의 지시사를 직역하면 “이 성” / “this city”인데 “저 성” / “that city”로 옮겨 원근 직시감이 달라졌고, מִצְעָר를 “작은 것/사소한 것”(a little one) 대신 “작은 곳”으로 장소화하여 간청의 축소·겸양 어조가 약화되었다는 반론이 가능하다. 보충검토: Swete 1901 판본은 구판의 한정된 그리스어 장치이므로 D에 해당하는 개별 사본의 원영상과 현대 괴팅겐·BHS/BHQ 비평장치 전체를 직접 대조하기 전까지는 그리스어 내 생략의 전승사적 비중을 단정할 수 없다.
 
-Previous v0.4.68
-
-Look, this city is near enough to flee to, and it is small. Please let me escape there—is it not a small place? Then my life will be spared.”
-
-Previous v0.4.69
-
-Look, this city is near enough to flee to, and it is small. Please let me escape there—is it not a small place? Then my life will be spared.”
-
-Previous v0.4.70
-
-Look, this city is near enough to flee to, and it is small. Please let me escape there—is it not a small place? Then my life will be spared.”
-
-Previous v0.4.71
-
-Look, this city is near enough to flee to, and it is small. Please let me escape there—is it not a small place? Then my life will be spared.”
+This verse first appeared in v0.4.68, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 21 · HYB.GEN.019.021
 
@@ -1154,21 +766,7 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 
 Counterargument (Korean): נָשָׂאתִי פָנֶיךָ의 “얼굴/낯” 이미지를 본문에서 지우면 성경 히브리어 특유의 신체 관용구 문체가 약해지고, 한국어 본문은 히브리어 אֵלָיו(“그에게”)를 “롯에게”로 명시화한 반면 영어 본문은 “to him”으로 두어 명시화 수준이 다르며, 완료형을 영어 현재(“I grant”)로 옮겨 시제 표지가 달라진다는 반론이 성립한다.
 
-Previous v0.4.68
-
-He said to him, “Very well, I grant your request in this matter too: I will not overthrow the city you have spoken of.
-
-Previous v0.4.69
-
-He said to him, “Very well, I grant your request in this matter too: I will not overthrow the city you have spoken of.
-
-Previous v0.4.70
-
-He said to him, “Very well, I grant your request in this matter too: I will not overthrow the city you have spoken of.
-
-Previous v0.4.71
-
-He said to him, “Very well, I grant your request in this matter too: I will not overthrow the city you have spoken of.
+This verse first appeared in v0.4.68, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 22 · HYB.GEN.019.022
 
@@ -1204,21 +802,7 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 
 Counterargument (Korean): 문맥상 소알(“작음”)이라는 명칭은 20절에서 그 성을 “작다”(מִצְעָר)고 부른 롯이나 직전 문장의 단수 화자를 주어로 삼아 “그가 불렀다”로 읽을 수 있고, 실제 전승·역본에서도 수동형이나 복수 주어로 해석하는 경우가 있어 비인칭 처리가 원문의 단수 동사 문법을 가린다는 반론이 가능하다. 또한 לֹא אוּכַל의 함의를 설명하지 않으면 독자가 절대적 무능력으로 오해할 수 있다는 반론도 제기될 수 있으나, 본문 미명시 신학적 원인을 추정해 서술하는 것은 금지 원칙에 위배되므로 각주 유지가 타당하다. 보충검토: 명명 동사의 주어가 서사 문맥상 롯인지 화자(여호와/사자)인지에 대한 해석 논의가 남아 있으며, 구판 한정장치 기호 DE의 실제 사본 근거는 개별 원영상 직접 열람 전까지 확인되지 않는다.
 
-Previous v0.4.68
-
-Hurry, escape there, for I can do nothing until you arrive there.” That is why the city was called Zoar.
-
-Previous v0.4.69
-
-Hurry, escape there, for I can do nothing until you arrive there.” That is why the city was called Zoar.
-
-Previous v0.4.70
-
-Hurry, escape there, for I can do nothing until you arrive there.” That is why the city was called Zoar.
-
-Previous v0.4.71
-
-Hurry, escape there, for I can do nothing until you arrive there.” That is why the city was called Zoar.
+This verse first appeared in v0.4.68, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 23 · HYB.GEN.019.023
 
@@ -1254,21 +838,7 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 
 Counterargument (Korean): 히브리어 원문(הַשֶּׁמֶשׁ יָצָא עַל־הָאָרֶץ וְלוֹט בָּא צֹעֲרָה)에는 종속 접속사가 없고 두 주어 선행 완료절이 וְ로 병치되어 있으므로, '~했을 때/when'이라는 시간 종속절 처리 자체가 이미 해석적 개입이며 대등절('해가 땅 위에 떠올랐고 롯은 소알에 들어갔다')로 열어 두어야 두 사건의 선후·동시성을 보존할 수 있다는 반론이 가장 강하다. 또한 יָצָא의 문자적 의미('나오다')와 הָאָרֶץ의 '온 땅(earth)' 해석도 대안으로 남는다.
 
-Previous v0.4.68
-
-The sun had risen over the land when Lot entered Zoar.
-
-Previous v0.4.69
-
-The sun had risen over the land when Lot entered Zoar.
-
-Previous v0.4.70
-
-The sun had risen over the land when Lot entered Zoar.
-
-Previous v0.4.71
-
-The sun had risen over the land when Lot entered Zoar.
+This verse first appeared in v0.4.68, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 24 · HYB.GEN.019.024
 
@@ -1304,21 +874,7 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 
 Counterargument (Korean): 첫째, מֵאֵת יְהוָה를 단순한 히브리 수사적 명사 반복(같은 여호와로부터의 출처 강조)으로 보는지, 두 인격/주체를 구별하는 표현으로 보는지 해석이 갈리므로 한국어에서 두 신명을 모두 직역하면 부자연스럽거나 특정 신학 해석을 유발할 수 있다는 반론이 있다. 둘째, גָּפְרִית וָאֵשׁ를 중언법(hendiadys)으로 보아 '불타는 유황' 또는 '유황불'이라는 단일 개념으로 옮겨야 한다는 반론도 성립한다. 보충검토: E의 ‘ο θς’ 추가가 두 주체 구분이나 신명 반복에 대한 고대 그리스어 전승 내 해석적 보충을 반영할 여지는 있으나, 구판 한정장치의 단일 기호만으로는 전승 전체의 변이 분포를 확정할 수 없다.
 
-Previous v0.4.68
-
-The LORD rained sulfur and fire on Sodom and Gomorrah, from the LORD out of heaven.
-
-Previous v0.4.69
-
-The LORD rained sulfur and fire on Sodom and Gomorrah, from the LORD out of heaven.
-
-Previous v0.4.70
-
-The LORD rained sulfur and fire on Sodom and Gomorrah, from the LORD out of heaven.
-
-Previous v0.4.71
-
-The LORD rained sulfur and fire on Sodom and Gomorrah, from the LORD out of heaven.
+This verse first appeared in v0.4.68, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 25 · HYB.GEN.019.025
 
@@ -1354,21 +910,7 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 
 Counterargument (Korean): '온 평야'(כָּל־הַכִּכָּר)와 '모든 주민'(כָּל־יֹשְׁבֵי הֶעָרִים)이라는 총체적 표현이 앞선 21–22절에서 보존이 허락된 소알과 문맥상 충돌하는 것처럼 보이므로, '그 성들'(הֶעָרִים הָאֵל)이 심판 대상 성읍들로 한정되고 '온 평야'가 수사적 총칭임을 본문이나 각주에서 더 분명히 해야 한다는 반론, 그리고 근칭 지시형 הָאֵל을 '그/those' 대신 '이/these'로 옮겨야 한다는 반론이 가장 강하다.
 
-Previous v0.4.68
-
-He overthrew those cities and the entire plain, all the inhabitants of the cities and what grew from the ground.
-
-Previous v0.4.69
-
-He overthrew those cities and the entire plain, all the inhabitants of the cities and what grew from the ground.
-
-Previous v0.4.70
-
-He overthrew those cities and the entire plain, all the inhabitants of the cities and what grew from the ground.
-
-Previous v0.4.71
-
-He overthrew those cities and the entire plain, all the inhabitants of the cities and what grew from the ground.
+This verse first appeared in v0.4.68, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 26 · HYB.GEN.019.026
 
@@ -1404,21 +946,7 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 
 Counterargument (Korean): 첫째, '롯의/Lot’s'는 원문 אִשְׁתּוֹ('그의 아내')에 없는 고유명사 보충이라는 형식적 반론이 있다. 둘째, מֵאַחֲרָיו를 롯의 후방 위치('그의 뒤에서')로 보지 않고 시선이 향한 방향('그의 뒤를/뒤쪽을') 또는 '자기 뒤를 돌아보았다'는 관용적 재귀 부사구로 읽어야 하며, Elpenor의 εἰς τὰ ὀπίσω 역시 접미사 없는 다른 히브리 저본을 반영할 수 있다는 반론이 가장 강하다. 셋째, נְצִיב를 일반 '기둥'(מַצֵּבָה)과 구별해 '소금 덩어리/우뚝 선 소금 형상'으로 옮겨야 한다는 견해도 있다. 보충검토: 그리스어 전승에서 후방구 접미사가 나타나지 않는 현상과 E의 소유대명사 생략이 번역 문체 때문인지 다른 히브리어 저본 때문인지는 Swete 구판 장치와 본문 대조만으로는 최종 판별되지 않는다.
 
-Previous v0.4.68
-
-Lot’s wife looked back from behind him, and she became a pillar of salt.
-
-Previous v0.4.69
-
-Lot’s wife looked back from behind him, and she became a pillar of salt.
-
-Previous v0.4.70
-
-Lot’s wife looked back from behind him, and she became a pillar of salt.
-
-Previous v0.4.71
-
-Lot’s wife looked back from behind him, and she became a pillar of salt.
+This verse first appeared in v0.4.68, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 27 · HYB.GEN.019.027
 
@@ -1454,21 +982,7 @@ Final opinion (Korean original): 고정저본·직접열람근거 및 실제최�
 
 Counterargument (Korean): 원문에는 '가다'(הָלַךְ)에 해당하는 별도의 이동 동사가 없고, וַיַּשְׁכֵּם 자체가 '일찍 출발하다/향하다'라는 이동 함의를 품어 방향 전치사 אֶל과 직접 결합하는 함축 구문이므로, '일어나 ... 갔다/rose ... and went'처럼 두 동사로 풀기보다 '아침 일찍 여호와 앞에 서 있던 곳으로 향했다'와 같이 단일 동사로 압축하는 편이 원문의 간결함에 더 가깝다는 반론이 가장 강하다.
 
-Previous v0.4.68
-
-Abraham rose early in the morning and went to the place where he had stood before the LORD.
-
-Previous v0.4.69
-
-Abraham rose early in the morning and went to the place where he had stood before the LORD.
-
-Previous v0.4.70
-
-Abraham rose early in the morning and went to the place where he had stood before the LORD.
-
-Previous v0.4.71
-
-Abraham rose early in the morning and went to the place where he had stood before the LORD.
+This verse first appeared in v0.4.68, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 28 · HYB.GEN.019.028
 
@@ -1504,17 +1018,7 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): 본문이 וַיַּשְׁקֵף와 וַיַּרְא וְהִנֵּה를 ‘내려다보니’/‘looked down ... and saw’로 압축해 ‘보라’의 감탄 표지를 생략했고, קִיטֹר(짙은 연기/김)와 כִּבְשָׁן(가마/용광로)의 대안 및 그리스어 ‘불꽃(φλὸξ)’이 다른 히브리어 저본을 반영할 가능성이 남아 있다.
 
-Previous v0.4.69
-
-He looked down toward Sodom and Gomorrah and over all the land of the plain, and saw smoke rising from the land like smoke from a kiln.
-
-Previous v0.4.70
-
-He looked down toward Sodom and Gomorrah and over all the land of the plain, and saw smoke rising from the land like smoke from a kiln.
-
-Previous v0.4.71
-
-He looked down toward Sodom and Gomorrah and over all the land of the plain, and saw smoke rising from the land like smoke from a kiln.
+This verse first appeared in v0.4.69, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 29 · HYB.GEN.019.029
 
@@ -1550,17 +1054,7 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): ko 본문이 הֲפֵכָה(‘뒤엎음’)와 בַּהֲפֹךְ(‘뒤엎으실 때’)의 동족 어근 반복을 ‘멸망/뒤엎으실 때’로 달리 옮겨 원문의 어근 말놀이를 약화했고, 관계절의 복수 성읍(עָרִים/בָּהֵן)은 롯의 단일 거주지 문맥과 긴장을 이룬다. 또한 그리스어의 신명(‘주님’) 및 Swete E의 첫 신명 생략이 별도 전승을 반영할 수 있다.
 
-Previous v0.4.69
-
-When God destroyed the cities of the plain, God remembered Abraham and sent Lot out from the midst of the overthrow, when he overthrew the cities where Lot had lived.
-
-Previous v0.4.70
-
-When God destroyed the cities of the plain, God remembered Abraham and sent Lot out from the midst of the overthrow, when he overthrew the cities where Lot had lived.
-
-Previous v0.4.71
-
-When God destroyed the cities of the plain, God remembered Abraham and sent Lot out from the midst of the overthrow, when he overthrew the cities where Lot had lived.
+This verse first appeared in v0.4.69, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 30 · HYB.GEN.019.030
 
@@ -1596,17 +1090,7 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): בַּמְּעָרָה의 정관사(הַ)를 ‘a cave’ 대신 지시적 ‘the cave’로 살려야 한다는 반론과, ko가 이유절(‘소알에 살기가 두려워’)을 앞세워 원문의 절 순서를 바꾼 점이 지적될 수 있다. 또한 사마리아 전사 끝의 עמו 및 Swete 본문 끝의 ‘그와 함께’ 반복 대 Swete D의 긴 생략 중 어느 쪽이 이차적 확장·탈락인지 단정하기 어렵다.
 
-Previous v0.4.69
-
-Lot went up from Zoar and settled in the hills with his two daughters, because he was afraid to live in Zoar. He and his two daughters lived in a cave.
-
-Previous v0.4.70
-
-Lot went up from Zoar and settled in the hills with his two daughters, because he was afraid to live in Zoar. He and his two daughters lived in a cave.
-
-Previous v0.4.71
-
-Lot went up from Zoar and settled in the hills with his two daughters, because he was afraid to live in Zoar. He and his two daughters lived in a cave.
+This verse first appeared in v0.4.69, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 31 · HYB.GEN.019.031
 
@@ -1642,17 +1126,7 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): ko가 לָבוֹא עָלֵינוּ를 ‘우리와 동침할’로 풀어 32절의 שׁכב עִם(‘동침하여’)과 어휘 구별을 없앴고, בָּאָרֶץ(‘이 땅’)와 כָּל־הָאָרֶץ(‘온 세상’)를 다른 명사로 옮겨 원문의 אֶרֶץ 반복을 흐렸다. 반대로 직역(‘우리에게 들어올’·‘온 땅’)은 현대 한국어 독해에서 성관계·세상 관례 뉘앙스를 약화할 수 있다.
 
-Previous v0.4.69
-
-The older daughter said to the younger, “Our father is old, and there is no man in the land to come in to us as is the custom of all the earth.
-
-Previous v0.4.70
-
-The older daughter said to the younger, “Our father is old, and there is no man in the land to come in to us as is the custom of all the earth.
-
-Previous v0.4.71
-
-The older daughter said to the younger, “Our father is old, and there is no man in the land to come in to us as is the custom of all the earth.
+This verse first appeared in v0.4.69, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 32 · HYB.GEN.019.032
 
@@ -1688,17 +1162,7 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): 히브리어 זֶרַע(‘씨’)와 חיה(Piel ‘살리다’)의 결합을 ko ‘자손을 이어 가자’·en ‘preserve offspring’으로 옮기면서 생물학적 ‘씨를 살리다’의 직설적 어감이 누그러졌고, en ‘through our father’는 מֵאָבִינוּ(‘from our father’)의 출처 의미를 수단으로 옮겼다. 또한 사마리아 여성형 권유(לכי)가 마소라 남성형 관용 표기(לְכָה)와 형태상 대비된다.
 
-Previous v0.4.69
-
-Come, let us give our father wine to drink and lie with him, so that we may preserve offspring through our father.”
-
-Previous v0.4.70
-
-Come, let us give our father wine to drink and lie with him, so that we may preserve offspring through our father.”
-
-Previous v0.4.71
-
-Come, let us give our father wine to drink and lie with him, so that we may preserve offspring through our father.”
+This verse first appeared in v0.4.69, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 33 · HYB.GEN.019.033
 
@@ -1734,17 +1198,7 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): ko가 וַתִּשְׁכַּב을 '동침했지만'으로 옮겨 뒤의 בְּשִׁכְבָהּ('눕는 것')과의 שׁכב 어근 반복을 가리고 대명사 주어를 '두 딸은·아버지는·큰딸이'로 명료화한 점, 그리고 각주의 비인지·특별점 판단이 BHS/BHQ 및 특별점 전통 전체장치 미열람 상태라는 점이 가장 강한 반론이다.
 
-Previous v0.4.69
-
-That night they gave their father wine to drink. The older daughter went in and lay with her father, but he did not know when she lay down or when she rose.
-
-Previous v0.4.70
-
-That night they gave their father wine to drink. The older daughter went in and lay with her father, but he did not know when she lay down or when she rose.
-
-Previous v0.4.71
-
-That night they gave their father wine to drink. The older daughter went in and lay with her father, but he did not know when she lay down or when she rose.
+This verse first appeared in v0.4.69, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 34 · HYB.GEN.019.034
 
@@ -1780,17 +1234,7 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): הֵן을 '보아라'로 옮긴 문어적 명령 어조가 이어지는 해체('동침했어·동침해')와 어긋나고, ko가 אָבִי('내 아버지')의 '내'와 מֵאָבִינוּ('우리 아버지')의 '우리'를 생략해 각주의 1인칭 단수 유지 설명과 충돌한다는 점이 가장 강한 반론이다.
 
-Previous v0.4.69
-
-The next day the older daughter said to the younger, “Look, I lay with my father last night. Let us give him wine to drink tonight as well. Go in and lie with him, so that we may preserve offspring through our father.”
-
-Previous v0.4.70
-
-The next day the older daughter said to the younger, “Look, I lay with my father last night. Let us give him wine to drink tonight as well. Go in and lie with him, so that we may preserve offspring through our father.”
-
-Previous v0.4.71
-
-The next day the older daughter said to the younger, “Look, I lay with my father last night. Let us give him wine to drink tonight as well. Go in and lie with him, so that we may preserve offspring through our father.”
+This verse first appeared in v0.4.69, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 35 · HYB.GEN.019.035
 
@@ -1826,17 +1270,7 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): 33절(וַתָּבֹא·אֶת־אָבִיהָ)과 달리 35절은 וַתָּקָם('일어나')·עִמּוֹ('그와')를 쓰는데 ko가 עִמּוֹ를 33절과 동일하게 '아버지와'로 풀어 문체 차이를 지운 점, 그리고 각주가 근거 기록에 미기재된 사마리아·그리스어 동사 차이를 사실처럼 인용한 점이 가장 강한 반론이다.
 
-Previous v0.4.69
-
-That night too they gave their father wine to drink. The younger daughter rose and lay with him, but he did not know when she lay down or when she rose.
-
-Previous v0.4.70
-
-That night too they gave their father wine to drink. The younger daughter rose and lay with him, but he did not know when she lay down or when she rose.
-
-Previous v0.4.71
-
-That night too they gave their father wine to drink. The younger daughter rose and lay with him, but he did not know when she lay down or when she rose.
+This verse first appeared in v0.4.69, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 36 · HYB.GEN.019.036
 
@@ -1872,17 +1306,7 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): ko '이렇게'와 en 'both / Thus'가 원문에 없는 요약 접속사와 전체 강조('both')를 덧붙였고('the two daughters'가 직역에 더 가까움), 각주가 근거 기록에 없는 사마리아·그리스어 36절 증언을 인용하며 en 본문 표현과 어긋난 점이 가장 강한 반론이다.
 
-Previous v0.4.69
-
-Thus both of Lot’s daughters became pregnant by their father.
-
-Previous v0.4.70
-
-Thus both of Lot’s daughters became pregnant by their father.
-
-Previous v0.4.71
-
-Thus both of Lot’s daughters became pregnant by their father.
+This verse first appeared in v0.4.69, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 37 · HYB.GEN.019.037
 
@@ -1918,17 +1342,7 @@ Final opinion (Korean original): 고정저본·직접 열람한 자료·실제 �
 
 Counterargument (Korean): 둘째 מוֹאָב을 '모압 족속 / Moabites'로 풀어 히브리어 동일 어휘 반복(모압... 모압의 아버지)을 약화한 점, 그리고 Swete 31쪽과 Elpenor가 공통으로 전하는 '내 아버지에게서'(ἐκ τοῦ πατρός μου) 어원 구절이 히브리어 원형에서 탈락했을 가능성을 본문에서 배제한 점이 가장 강한 반론이다.
 
-Previous v0.4.69
-
-The older daughter bore a son and named him Moab. He is the ancestor of the Moabites to this day.
-
-Previous v0.4.70
-
-The older daughter bore a son and named him Moab. He is the ancestor of the Moabites to this day.
-
-Previous v0.4.71
-
-The older daughter bore a son and named him Moab. He is the ancestor of the Moabites to this day.
+This verse first appeared in v0.4.69, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 38 · HYB.GEN.019.038
 
@@ -1964,13 +1378,7 @@ Final opinion (Korean original): 여성 명명주어와 벤암미 고유명사, 
 
 Counterargument (Korean): 그리스어 증언('암만'과 '내 혈족의 아들' 설명, λέγουσα 및 관사 유무 차이 포함)이 단순한 후대 해설 확장이 아니라, MT·사마리아 계열에서 생략되거나 축약된 더 오래된 히브리어 저본(예: 직전 37절 모압 기원 서술과 평행을 이루는 어원 구문)을 보존했을 가능성을 배제할 수 없다. 두 히브리어 전승의 일치나 짧은 읽기만으로 최초 본문이나 전승 방향을 단정할 수 없으며, 현대 전체 비평장치·사마리아 원사본 영상·독립 사본 전면대조가 미완료여서 이를 최종 검증하지 못했다. 또한 직역성 측면에서 본절에는 '딸(בַּת)' 어휘가 없고, אֲבִי는 직역 시 '아버지', 영어 'the Ammonites'는 히브리어 בְנֵי־עַמּוֹן('암몬 자손')의 직역 구조를 가린다는 반론이 성립한다.
 
-Previous v0.4.70
-
-The younger daughter also bore a son and named him Ben-ammi. He is the ancestor of the Ammonites to this day.
-
-Previous v0.4.71
-
-The younger daughter also bore a son and named him Ben-ammi. He is the ancestor of the Ammonites to this day.
+This verse first appeared in v0.4.70, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 

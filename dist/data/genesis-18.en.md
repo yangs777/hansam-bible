@@ -46,37 +46,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 나무는 테레빈나무로도 옮긴다. 수종과 정확한 시각은 확정하지 않음.
 
-Previous v0.4.64
-
-The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
-
-Previous v0.4.65
-
-The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
-
-Previous v0.4.66
-
-The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
-
-Previous v0.4.67
-
-The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
-
-Previous v0.4.68
-
-The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
-
-Previous v0.4.69
-
-The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
-
-Previous v0.4.70
-
-The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
-
-Previous v0.4.71
-
-The LORD appeared to him by the oaks of Mamre as he sat at the entrance of the tent in the heat of the day.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 2 · HYB.GEN.018.002
 
@@ -112,37 +82,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): עליו는 맞은편으로도 해석. 세 사람의 정체나 경배의 신학을 미리 확정하지 않는다.
 
-Previous v0.4.64
-
-He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
-
-Previous v0.4.65
-
-He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
-
-Previous v0.4.66
-
-He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
-
-Previous v0.4.67
-
-He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
-
-Previous v0.4.68
-
-He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
-
-Previous v0.4.69
-
-He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
-
-Previous v0.4.70
-
-He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
-
-Previous v0.4.71
-
-He looked up and saw—there were three men standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 3 · HYB.GEN.018.003
 
@@ -178,37 +118,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 모음 없는 자음은 나의 주인들이라는 독해도 가능. 손님 대표를 향한 공손한 단수 호칭 해석은 각주에서 검토.
 
-Previous v0.4.64
-
-He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
-
-Previous v0.4.65
-
-He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
-
-Previous v0.4.66
-
-He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
-
-Previous v0.4.67
-
-He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
-
-Previous v0.4.68
-
-He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
-
-Previous v0.4.69
-
-He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
-
-Previous v0.4.70
-
-He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
-
-Previous v0.4.71
-
-He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 4 · HYB.GEN.018.004
 
@@ -244,37 +154,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 기대어 쉬다로도 옮길 수 있으며 물을 누가 가져오는지는 명시되지 않음.
 
-Previous v0.4.64
-
-Let a little water be brought; wash your feet and rest under the tree.
-
-Previous v0.4.65
-
-Let a little water be brought; wash your feet and rest under the tree.
-
-Previous v0.4.66
-
-Let a little water be brought; wash your feet and rest under the tree.
-
-Previous v0.4.67
-
-Let a little water be brought; wash your feet and rest under the tree.
-
-Previous v0.4.68
-
-Let a little water be brought; wash your feet and rest under the tree.
-
-Previous v0.4.69
-
-Let a little water be brought; wash your feet and rest under the tree.
-
-Previous v0.4.70
-
-Let a little water be brought; wash your feet and rest under the tree.
-
-Previous v0.4.71
-
-Let a little water be brought; wash your feet and rest under the tree.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 5 · HYB.GEN.018.005
 
@@ -310,37 +190,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): כי על כן은 바로 이를 위해라고도 옮김. 손님의 실제 방문 목적을 확정하지 않는 관용적 이유절 선택.
 
-Previous v0.4.64
-
-Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
-
-Previous v0.4.65
-
-Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
-
-Previous v0.4.66
-
-Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
-
-Previous v0.4.67
-
-Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
-
-Previous v0.4.68
-
-Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
-
-Previous v0.4.69
-
-Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
-
-Previous v0.4.70
-
-Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
-
-Previous v0.4.71
-
-Let me bring a little bread, so you can refresh yourselves; afterward you may go on, since you have come by your servant.” They said, “Do as you have said.”
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 6 · HYB.GEN.018.006
 
@@ -376,37 +226,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 밀가루의 곡종은 원어 명시가 약함. 둥근 빵/납작한 빵도 가능하나 굽는 방식·정확한 리터 환산은 추가하지 않음.
 
-Previous v0.4.64
-
-Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
-
-Previous v0.4.65
-
-Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
-
-Previous v0.4.66
-
-Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
-
-Previous v0.4.67
-
-Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
-
-Previous v0.4.68
-
-Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
-
-Previous v0.4.69
-
-Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
-
-Previous v0.4.70
-
-Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
-
-Previous v0.4.71
-
-Abraham hurried into the tent to Sarah and said, “Quickly, take three seahs of fine flour, knead it, and make cakes.”
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 7 · HYB.GEN.018.007
 
@@ -442,37 +262,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 요리의 가까운 주어는 젊은 종. נער는 청년·시종으로도 옮기며 도살·요리 절차는 명시하지 않는다.
 
-Previous v0.4.64
-
-Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
-
-Previous v0.4.65
-
-Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
-
-Previous v0.4.66
-
-Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
-
-Previous v0.4.67
-
-Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
-
-Previous v0.4.68
-
-Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
-
-Previous v0.4.69
-
-Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
-
-Previous v0.4.70
-
-Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
-
-Previous v0.4.71
-
-Abraham ran to the herd, took a tender, good calf, and gave it to the young servant, who hurried to prepare it.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 8 · HYB.GEN.018.008
 
@@ -508,37 +298,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): חמאה는 응유/버터 대안. עשה의 생략 주어를 영어 수동으로 풀되 준비 주체를 확정하지 않음.
 
-Previous v0.4.64
-
-He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
-
-Previous v0.4.65
-
-He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
-
-Previous v0.4.66
-
-He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
-
-Previous v0.4.67
-
-He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
-
-Previous v0.4.68
-
-He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
-
-Previous v0.4.69
-
-He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
-
-Previous v0.4.70
-
-He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
-
-Previous v0.4.71
-
-He took curds and milk and the calf that had been prepared and set them before them. He stood by them under the tree while they ate.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 9 · HYB.GEN.018.009
 
@@ -574,37 +334,7 @@ Final opinion (Korean original): GPT 실제 최종의견: Gemini 최종 본문 �
 
 Counterargument (Korean): 복수 발화와 단수 응답. אליו의 특별점은 지우지 않으며 단어 삭제 지시로 해석하지 않음.
 
-Previous v0.4.64
-
-They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
-
-Previous v0.4.65
-
-They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
-
-Previous v0.4.66
-
-They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
-
-Previous v0.4.67
-
-They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
-
-Previous v0.4.68
-
-They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
-
-Previous v0.4.69
-
-They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
-
-Previous v0.4.70
-
-They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
-
-Previous v0.4.71
-
-They said to him, “Where is Sarah your wife?” He said, “There, in the tent.”
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 10 · HYB.GEN.018.010
 
@@ -640,37 +370,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): כעת חיה는 내년 같은 때/생명이 돌아올 때. והוא는 남성인 어귀를 가리킬 수 있으며 그리스어의 사라 주어와 구별.
 
-Previous v0.4.64
-
-He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
-
-Previous v0.4.65
-
-He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
-
-Previous v0.4.66
-
-He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
-
-Previous v0.4.67
-
-He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
-
-Previous v0.4.68
-
-He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
-
-Previous v0.4.69
-
-He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
-
-Previous v0.4.70
-
-He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
-
-Previous v0.4.71
-
-He said, “I will certainly return to you at this time next year, and behold, Sarah your wife will have a son.” Sarah was listening at the tent entrance, which was behind him.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 11 · HYB.GEN.018.011
 
@@ -706,37 +406,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 월경을 가리키는 완곡어를 유지. 의학적 진단·수정 방식은 보충하지 않음.
 
-Previous v0.4.64
-
-Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
-
-Previous v0.4.65
-
-Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
-
-Previous v0.4.66
-
-Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
-
-Previous v0.4.67
-
-Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
-
-Previous v0.4.68
-
-Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
-
-Previous v0.4.69
-
-Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
-
-Previous v0.4.70
-
-Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
-
-Previous v0.4.71
-
-Abraham and Sarah were old, advanced in years; the way of women had ceased for Sarah.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 12 · HYB.GEN.018.012
 
@@ -772,37 +442,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): עדנה는 즐거움·성적 기쁨/출산의 즐거움. 남편 호칭 אדני는 신명이 아님.
 
-Previous v0.4.64
-
-Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
-
-Previous v0.4.65
-
-Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
-
-Previous v0.4.66
-
-Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
-
-Previous v0.4.67
-
-Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
-
-Previous v0.4.68
-
-Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
-
-Previous v0.4.69
-
-Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
-
-Previous v0.4.70
-
-Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
-
-Previous v0.4.71
-
-Sarah laughed to herself, saying, “After I have grown worn out, shall I have pleasure, with my lord also old?”
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 13 · HYB.GEN.018.013
 
@@ -838,37 +478,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 12절 남편의 늙음과 다른 인용을 그대로 보존. 아이는 출산 동사의 생략 대상 보충.
 
-Previous v0.4.64
-
-The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
-
-Previous v0.4.65
-
-The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
-
-Previous v0.4.66
-
-The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
-
-Previous v0.4.67
-
-The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
-
-Previous v0.4.68
-
-The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
-
-Previous v0.4.69
-
-The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
-
-Previous v0.4.70
-
-The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
-
-Previous v0.4.71
-
-The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child, now that I am old?’
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 14 · HYB.GEN.018.014
 
@@ -904,37 +514,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 근거요약 누락을
 
 Counterargument (Korean): פלא는 놀랍다·불가능하다 대안. 신명3인칭에서1인칭 전환과10절 시간관용구 보존.
 
-Previous v0.4.64
-
-Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
-
-Previous v0.4.65
-
-Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
-
-Previous v0.4.66
-
-Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
-
-Previous v0.4.67
-
-Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
-
-Previous v0.4.68
-
-Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
-
-Previous v0.4.69
-
-Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
-
-Previous v0.4.70
-
-Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
-
-Previous v0.4.71
-
-Is anything too difficult for the LORD? At the appointed time, at this time next year, I will return to you, and Sarah will have a son.”
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 15 · HYB.GEN.018.015
 
@@ -970,37 +550,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 근거요약 누락을
 
 Counterargument (Korean): 부인 이유를 서술자에 남기고 마지막 화자를 원문처럼 대명사 유지.
 
-Previous v0.4.64
-
-Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
-
-Previous v0.4.65
-
-Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
-
-Previous v0.4.66
-
-Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
-
-Previous v0.4.67
-
-Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
-
-Previous v0.4.68
-
-Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
-
-Previous v0.4.69
-
-Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
-
-Previous v0.4.70
-
-Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
-
-Previous v0.4.71
-
-Sarah denied it, saying, “I did not laugh,” for she was afraid. He said, “No, you did laugh.”
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 16 · HYB.GEN.018.016
 
@@ -1036,37 +586,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 내려다봄과 배웅. 지형·인원·정체를 보충하지 않음.
 
-Previous v0.4.64
-
-The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
-
-Previous v0.4.65
-
-The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
-
-Previous v0.4.66
-
-The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
-
-Previous v0.4.67
-
-The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
-
-Previous v0.4.68
-
-The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
-
-Previous v0.4.69
-
-The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
-
-Previous v0.4.70
-
-The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
-
-Previous v0.4.71
-
-The men rose from there and looked down toward Sodom. Abraham was walking with them to see them on their way.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 17 · HYB.GEN.018.017
 
@@ -1102,37 +622,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 독백/대화 수신자 미명시. 실제 말한 문장 구조만 보존.
 
-Previous v0.4.64
-
-The LORD said, “Shall I hide from Abraham what I am about to do?
-
-Previous v0.4.65
-
-The LORD said, “Shall I hide from Abraham what I am about to do?
-
-Previous v0.4.66
-
-The LORD said, “Shall I hide from Abraham what I am about to do?
-
-Previous v0.4.67
-
-The LORD said, “Shall I hide from Abraham what I am about to do?
-
-Previous v0.4.68
-
-The LORD said, “Shall I hide from Abraham what I am about to do?
-
-Previous v0.4.69
-
-The LORD said, “Shall I hide from Abraham what I am about to do?
-
-Previous v0.4.70
-
-The LORD said, “Shall I hide from Abraham what I am about to do?
-
-Previous v0.4.71
-
-The LORD said, “Shall I hide from Abraham what I am about to do?
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 18 · HYB.GEN.018.018
 
@@ -1168,37 +658,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 니팔의 수동/재귀 복을 빌다 대안. 인물·후손·신학적 성취를 덧붙이지 않음.
 
-Previous v0.4.64
-
-Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
-
-Previous v0.4.65
-
-Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
-
-Previous v0.4.66
-
-Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
-
-Previous v0.4.67
-
-Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
-
-Previous v0.4.68
-
-Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
-
-Previous v0.4.69
-
-Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
-
-Previous v0.4.70
-
-Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
-
-Previous v0.4.71
-
-Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed through him.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 19 · HYB.GEN.018.019
 
@@ -1234,37 +694,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): ידע는 알다/택하다 관계적 해석. 두 למען 목적과 신명3인칭 보존. 선택 동사는 의미풀이임.
 
-Previous v0.4.64
-
-For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
-
-Previous v0.4.65
-
-For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
-
-Previous v0.4.66
-
-For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
-
-Previous v0.4.67
-
-For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
-
-Previous v0.4.68
-
-For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
-
-Previous v0.4.69
-
-For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
-
-Previous v0.4.70
-
-For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
-
-Previous v0.4.71
-
-For I have known him, so that he may command his children and his household after him to keep the way of the LORD by doing righteousness and justice, so that the LORD may bring upon Abraham what he has spoken concerning him.”
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 20 · HYB.GEN.018.020
 
@@ -1300,37 +730,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 속격은 두 도시에서/그들을 향한 부르짖음 대안. 고발·억압의 구체적 사건을 보충하지 않음.
 
-Previous v0.4.64
-
-The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
-
-Previous v0.4.65
-
-The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
-
-Previous v0.4.66
-
-The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
-
-Previous v0.4.67
-
-The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
-
-Previous v0.4.68
-
-The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
-
-Previous v0.4.69
-
-The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
-
-Previous v0.4.70
-
-The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
-
-Previous v0.4.71
-
-The LORD said, “The outcry against Sodom and Gomorrah is great, and their sin is very grave.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 21 · HYB.GEN.018.021
 
@@ -1366,37 +766,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): כלה를 완전히 행함으로 잠정해석. 완전멸망의 조건·결과 읽기도 유력 반론. 신적 인식 이론은 본문에 보충하지 않음.
 
-Previous v0.4.64
-
-I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
-
-Previous v0.4.65
-
-I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
-
-Previous v0.4.66
-
-I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
-
-Previous v0.4.67
-
-I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
-
-Previous v0.4.68
-
-I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
-
-Previous v0.4.69
-
-I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
-
-Previous v0.4.70
-
-I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
-
-Previous v0.4.71
-
-I will go down now and see whether they have acted altogether as the outcry against it that has reached me says; and if not, I will know.”
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 22 · HYB.GEN.018.022
 
@@ -1432,37 +802,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 기록된 주어 아브라함 유지. 소페림 수정으로 역순을 재구성하는 주장은 실제 증인검증과 구별.
 
-Previous v0.4.64
-
-The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
-
-Previous v0.4.65
-
-The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
-
-Previous v0.4.66
-
-The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
-
-Previous v0.4.67
-
-The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
-
-Previous v0.4.68
-
-The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
-
-Previous v0.4.69
-
-The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
-
-Previous v0.4.70
-
-The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
-
-Previous v0.4.71
-
-The men turned from there and went toward Sodom, while Abraham was still standing before the LORD.
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 23 · HYB.GEN.018.023
 
@@ -1498,37 +838,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): 의인·악인 대비와 항변 의문 보존. 개별 무죄와 완전무결을 동일시하지 않음.
 
-Previous v0.4.64
-
-Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
-
-Previous v0.4.65
-
-Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
-
-Previous v0.4.66
-
-Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
-
-Previous v0.4.67
-
-Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
-
-Previous v0.4.68
-
-Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
-
-Previous v0.4.69
-
-Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
-
-Previous v0.4.70
-
-Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
-
-Previous v0.4.71
-
-Abraham drew near and said, “Will you really sweep away the righteous with the wicked?
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 24 · HYB.GEN.018.024
 
@@ -1564,37 +874,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): נשא는 용서/살려두다. 장소 전체를 위한 중보와50 반복 보존.
 
-Previous v0.4.64
-
-Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
-
-Previous v0.4.65
-
-Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
-
-Previous v0.4.66
-
-Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
-
-Previous v0.4.67
-
-Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
-
-Previous v0.4.68
-
-Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
-
-Previous v0.4.69
-
-Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
-
-Previous v0.4.70
-
-Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
-
-Previous v0.4.71
-
-Suppose there are fifty righteous people within the city. Will you still sweep it away and not spare the place for the sake of the fifty righteous people within it?
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 25 · HYB.GEN.018.025
 
@@ -1630,37 +910,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 원문과 실제 모�
 
 Counterargument (Korean): חלילה 반복과 공의 의문. 주님은2인칭 수신자 경칭풀이. 인용은33절까지 계속되지만 이번범위에서는 발언 끝 문장까지 닫음.
 
-Previous v0.4.64
-
-Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
-
-Previous v0.4.65
-
-Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
-
-Previous v0.4.66
-
-Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
-
-Previous v0.4.67
-
-Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
-
-Previous v0.4.68
-
-Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
-
-Previous v0.4.69
-
-Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
-
-Previous v0.4.70
-
-Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
-
-Previous v0.4.71
-
-Far be it from you to do such a thing, to kill the righteous with the wicked, so that the righteous fare like the wicked. Far be it from you! Shall the Judge of all the earth not do justice?”
+This verse first appeared in v0.4.64, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 26 · HYB.GEN.018.026
 
@@ -1696,33 +946,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 영어는 독립Gemini
 
 Counterargument (Korean): ‘בִסְדֹם ... בְּתוֹךְ הָעִיר’의 이중 장소 표현이 한국어 ‘소돔 성 안에서’와 영어 ‘within the city of Sodom’으로 합쳐졌고, 장소를 목적어로 삼은 ‘forgive the whole place’는 영어 문맥상 Gemini·Claude 초안의 ‘spare’보다 부자연스럽다.
 
-Previous v0.4.65
-
-The LORD said, “If I find fifty righteous people within the city of Sodom, I will spare the whole place for their sake.”
-
-Previous v0.4.66
-
-The LORD said, “If I find fifty righteous people within the city of Sodom, I will spare the whole place for their sake.”
-
-Previous v0.4.67
-
-The LORD said, “If I find fifty righteous people within the city of Sodom, I will spare the whole place for their sake.”
-
-Previous v0.4.68
-
-The LORD said, “If I find fifty righteous people within the city of Sodom, I will spare the whole place for their sake.”
-
-Previous v0.4.69
-
-The LORD said, “If I find fifty righteous people within the city of Sodom, I will spare the whole place for their sake.”
-
-Previous v0.4.70
-
-The LORD said, “If I find fifty righteous people within the city of Sodom, I will spare the whole place for their sake.”
-
-Previous v0.4.71
-
-The LORD said, “If I find fifty righteous people within the city of Sodom, I will spare the whole place for their sake.”
+This verse first appeared in v0.4.65, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 27 · HYB.GEN.018.027
 
@@ -1758,33 +982,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 27–28절 발언연�
 
 Counterargument (Korean): אֲדֹנָי(OSHB lemma 136)를 한국어는 ‘주님’으로 옮긴 반면 영어는 1인칭 접미사 형태를 살려 ‘my Lord’로 옮겨 Gemini·Claude 초안 및 Swete의 ‘the Lord’(소유대명사 없음)와 달리 ko/en 어감이 엇갈리며, ‘וַיַּעַן … וַיֹּאמַר’ 두 동사를 ‘대답했다’로 축약했다.
 
-Previous v0.4.65
-
-Abraham answered, “Look, I have ventured to speak to my Lord, though I am dust and ashes.
-
-Previous v0.4.66
-
-Abraham answered, “Look, I have ventured to speak to my Lord, though I am dust and ashes.
-
-Previous v0.4.67
-
-Abraham answered, “Look, I have ventured to speak to my Lord, though I am dust and ashes.
-
-Previous v0.4.68
-
-Abraham answered, “Look, I have ventured to speak to my Lord, though I am dust and ashes.
-
-Previous v0.4.69
-
-Abraham answered, “Look, I have ventured to speak to my Lord, though I am dust and ashes.
-
-Previous v0.4.70
-
-Abraham answered, “Look, I have ventured to speak to my Lord, though I am dust and ashes.
-
-Previous v0.4.71
-
-Abraham answered, “Look, I have ventured to speak to my Lord, though I am dust and ashes.
+This verse first appeared in v0.4.65, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 28 · HYB.GEN.018.028
 
@@ -1820,33 +1018,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 최종반론을 수용
 
 Counterargument (Korean): 한국어에서 ‘모자라면 어떻게 하시겠습니까?’로 원문에 없는 귀결 의문절을 보충했고, ‘בַּחֲמִשָּׁה’를 ‘그 다섯 명 때문에’/‘because of those five’로 옮겨 정관사 및 부족 함의를 해석적으로 구체화했다.
 
-Previous v0.4.65
-
-What if the fifty righteous people are five short? Will you destroy the whole city because of those five?” He said, “I will not destroy it if I find forty-five there.”
-
-Previous v0.4.66
-
-What if the fifty righteous people are five short? Will you destroy the whole city because of those five?” He said, “I will not destroy it if I find forty-five there.”
-
-Previous v0.4.67
-
-What if the fifty righteous people are five short? Will you destroy the whole city because of those five?” He said, “I will not destroy it if I find forty-five there.”
-
-Previous v0.4.68
-
-What if the fifty righteous people are five short? Will you destroy the whole city because of those five?” He said, “I will not destroy it if I find forty-five there.”
-
-Previous v0.4.69
-
-What if the fifty righteous people are five short? Will you destroy the whole city because of those five?” He said, “I will not destroy it if I find forty-five there.”
-
-Previous v0.4.70
-
-What if the fifty righteous people are five short? Will you destroy the whole city because of those five?” He said, “I will not destroy it if I find forty-five there.”
-
-Previous v0.4.71
-
-What if the fifty righteous people are five short? Will you destroy the whole city because of those five?” He said, “I will not destroy it if I find forty-five there.”
+This verse first appeared in v0.4.65, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 29 · HYB.GEN.018.029
 
@@ -1882,33 +1054,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 최종반론을 수용
 
 Counterargument (Korean): 한국어 본문이 원문의 무명시 화자(3ms)에 ‘아브라함이’를 보충하고 ‘אוּלַי’(‘혹시’)를 생략한 채 휴지 구문(aposiopesis) 뒤에 ‘어떻게 하시겠습니까?’를 덧붙여, 생략 문체를 보존한 Gemini·Claude 초안보다 해석 보충이 크다.
 
-Previous v0.4.65
-
-He spoke to him yet again and said, “What if forty are found there?” He said, “For the sake of the forty, I will not do it.”
-
-Previous v0.4.66
-
-He spoke to him yet again and said, “What if forty are found there?” He said, “For the sake of the forty, I will not do it.”
-
-Previous v0.4.67
-
-He spoke to him yet again and said, “What if forty are found there?” He said, “For the sake of the forty, I will not do it.”
-
-Previous v0.4.68
-
-He spoke to him yet again and said, “What if forty are found there?” He said, “For the sake of the forty, I will not do it.”
-
-Previous v0.4.69
-
-He spoke to him yet again and said, “What if forty are found there?” He said, “For the sake of the forty, I will not do it.”
-
-Previous v0.4.70
-
-He spoke to him yet again and said, “What if forty are found there?” He said, “For the sake of the forty, I will not do it.”
-
-Previous v0.4.71
-
-He spoke to him yet again and said, “What if forty are found there?” He said, “For the sake of the forty, I will not do it.”
+This verse first appeared in v0.4.65, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 30 · HYB.GEN.018.030
 
@@ -1944,33 +1090,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 의지형은 공손한
 
 Counterargument (Korean): 3인칭 지시형 ‘אַל־נָא יִחַר לַאדֹנָי’를 2인칭 호격 명령(‘주님, 노여워하지 마십시오’)으로 전환했고, 한국어에 ‘아브라함이’, ‘더’, ‘어떻게 하시겠습니까?’를 보충하면서 ‘אוּלַי’를 생략했으며, 27절과 같이 영어 ‘my Lord’가 한국어 ‘주님’과 어감이 다르다.
 
-Previous v0.4.65
-
-He said, “Please do not be angry, my Lord, and let me speak. What if thirty are found there?” He said, “I will not do it if I find thirty there.”
-
-Previous v0.4.66
-
-He said, “Please do not be angry, my Lord, and let me speak. What if thirty are found there?” He said, “I will not do it if I find thirty there.”
-
-Previous v0.4.67
-
-He said, “Please do not be angry, my Lord, and let me speak. What if thirty are found there?” He said, “I will not do it if I find thirty there.”
-
-Previous v0.4.68
-
-He said, “Please do not be angry, my Lord, and let me speak. What if thirty are found there?” He said, “I will not do it if I find thirty there.”
-
-Previous v0.4.69
-
-He said, “Please do not be angry, my Lord, and let me speak. What if thirty are found there?” He said, “I will not do it if I find thirty there.”
-
-Previous v0.4.70
-
-He said, “Please do not be angry, my Lord, and let me speak. What if thirty are found there?” He said, “I will not do it if I find thirty there.”
-
-Previous v0.4.71
-
-He said, “Please do not be angry, my Lord, and let me speak. What if thirty are found there?” He said, “I will not do it if I find thirty there.”
+This verse first appeared in v0.4.65, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 31 · HYB.GEN.018.031
 
@@ -2006,33 +1126,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 27절의 감히·호�
 
 Counterargument (Korean): 히브리어 ‘לֹא אַשְׁחִית’에는 목적어가 명시되어 있지 않아 영어 번역의 ‘it’ 보충이 한국어 무목적어 번역과 비대칭을 이루며, ‘אוּלַי’를 ‘어떻게 하시겠습니까? / What if’ 의문문으로 전환하고 한국어에서 화자 ‘아브라함이’를 명시한 것은 문맥적 명료화 보충에 해당한다. 또한 Swete의 이유형 접속사(Ἐπειδὴ)와 Elpenor의 응답부(‘스무 명을 찾으면’)가 다른 히브리어 저본이나 번역 관용을 반영할 가능성을 현대 비평장치 없이 완전히 배제할 수 없다.
 
-Previous v0.4.65
-
-He said, “Look, I have ventured to speak to my Lord. What if twenty are found there?” He said, “For the sake of the twenty, I will not destroy it.”
-
-Previous v0.4.66
-
-He said, “Look, I have ventured to speak to my Lord. What if twenty are found there?” He said, “For the sake of the twenty, I will not destroy it.”
-
-Previous v0.4.67
-
-He said, “Look, I have ventured to speak to my Lord. What if twenty are found there?” He said, “For the sake of the twenty, I will not destroy it.”
-
-Previous v0.4.68
-
-He said, “Look, I have ventured to speak to my Lord. What if twenty are found there?” He said, “For the sake of the twenty, I will not destroy it.”
-
-Previous v0.4.69
-
-He said, “Look, I have ventured to speak to my Lord. What if twenty are found there?” He said, “For the sake of the twenty, I will not destroy it.”
-
-Previous v0.4.70
-
-He said, “Look, I have ventured to speak to my Lord. What if twenty are found there?” He said, “For the sake of the twenty, I will not destroy it.”
-
-Previous v0.4.71
-
-He said, “Look, I have ventured to speak to my Lord. What if twenty are found there?” He said, “For the sake of the twenty, I will not destroy it.”
+This verse first appeared in v0.4.65, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 32 · HYB.GEN.018.032
 
@@ -2068,33 +1162,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 30절 청원과 열·�
 
 Counterargument (Korean): 원문 ‘אַךְ־הַפַּעַם’에는 ‘더(more)’에 해당하는 어휘가 없어 엄격한 직역(‘이번만’)과 차이가 발생하며, ‘אוּלַי’ 절을 의문문으로 완결하고 한국어에 화자 ‘아브라함이’를 보충한 점, 형태상 단수 수사 ‘עֲשָׂרָה’와 복수 동사 ‘יִמָּצְאוּן’의 집단적 호응을 별도 문법 주석 없이 처리한 점이 반론의 여지로 남는다.
 
-Previous v0.4.65
-
-He said, “Please do not be angry, my Lord, and let me speak just this once more. What if ten are found there?” He said, “For the sake of the ten, I will not destroy it.”
-
-Previous v0.4.66
-
-He said, “Please do not be angry, my Lord, and let me speak just this once more. What if ten are found there?” He said, “For the sake of the ten, I will not destroy it.”
-
-Previous v0.4.67
-
-He said, “Please do not be angry, my Lord, and let me speak just this once more. What if ten are found there?” He said, “For the sake of the ten, I will not destroy it.”
-
-Previous v0.4.68
-
-He said, “Please do not be angry, my Lord, and let me speak just this once more. What if ten are found there?” He said, “For the sake of the ten, I will not destroy it.”
-
-Previous v0.4.69
-
-He said, “Please do not be angry, my Lord, and let me speak just this once more. What if ten are found there?” He said, “For the sake of the ten, I will not destroy it.”
-
-Previous v0.4.70
-
-He said, “Please do not be angry, my Lord, and let me speak just this once more. What if ten are found there?” He said, “For the sake of the ten, I will not destroy it.”
-
-Previous v0.4.71
-
-He said, “Please do not be angry, my Lord, and let me speak just this once more. What if ten are found there?” He said, “For the sake of the ten, I will not destroy it.”
+This verse first appeared in v0.4.65, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 33 · HYB.GEN.018.033
 
@@ -2130,33 +1198,7 @@ Final opinion (Korean original): GPT 실제 최종의견: 최종반론의 전치
 
 Counterargument (Korean): 한국어 번역이 원문 어순(‘떠나셨다 → 마치셨을 때’)을 도치해 ‘말씀을 마치시고 떠나셨다’로 옮겼고, ‘לְדַבֵּר אֶל־אַבְרָהָם’(‘아브라함에게 말하기를’)을 ‘아브라함과 말씀을’로 상호적 대화 표현으로 푼 것은 직역과의 간격이 있다. 또한 앞선 27–32절에서 아브라함이 주도적으로 청원했기 때문에 ‘כִּלָּה’의 주어를 문맥상 아브라함으로 오해하거나 그 대안을 더 중시하는 해석도 제기될 수 있다.
 
-Previous v0.4.65
-
-The LORD departed when he had finished speaking to Abraham, and Abraham returned to his place.
-
-Previous v0.4.66
-
-The LORD departed when he had finished speaking to Abraham, and Abraham returned to his place.
-
-Previous v0.4.67
-
-The LORD departed when he had finished speaking to Abraham, and Abraham returned to his place.
-
-Previous v0.4.68
-
-The LORD departed when he had finished speaking to Abraham, and Abraham returned to his place.
-
-Previous v0.4.69
-
-The LORD departed when he had finished speaking to Abraham, and Abraham returned to his place.
-
-Previous v0.4.70
-
-The LORD departed when he had finished speaking to Abraham, and Abraham returned to his place.
-
-Previous v0.4.71
-
-The LORD departed when he had finished speaking to Abraham, and Abraham returned to his place.
+This verse first appeared in v0.4.65, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 

@@ -1,6 +1,6 @@
 """Publication checks for provenance survival, Hebrew integrity and usable static routes."""
 import hashlib, json, pathlib, re, urllib.parse, xml.etree.ElementTree as ET
-import edition_archive
+import edition_archive, edition_history, edition_store
 from html.parser import HTMLParser
 from html import escape as html_escape
 R=pathlib.Path(__file__).resolve().parents[1]; D=R/'dist'
@@ -11,6 +11,18 @@ records=[json.loads(s) for s in (D/'data/hansam-bible.jsonl').read_text(encoding
 expected_count=sum(len(p['verses']) for p in E)
 assert len(records)==expected_count and len({r['id'] for r in records})==expected_count
 assert json.loads((D/'data/hansam-bible.json').read_text(encoding='utf-8'))['records']==records
+editions=edition_store.versions(); place={v:n for n,v in enumerate(editions+[C['version']])}
+ledger=edition_history.ledger(); stale='data/edition-history.json does not fit data/releases. '+edition_history.REPAIR
+assert ledger['editions']==editions,stale
+# The newest superseded edition tells its whole past, so the ledger must hold exactly that for every verse still present.
+told={}
+for r in edition_history.compact_records(edition_store.load(editions[-1])['records'],editions[-1],editions[:-1]):
+    past=r['decision_trace']['edition_history']; told[r['id']]=[*past['earlier_wordings'],edition_history.run({'from':past['wording_since']},r)]
+assert {vid:runs for vid,runs in ledger['verses'].items() if 'to' not in runs[-1]}==told,stale
+# An independent list: without it an edition missing in both data/releases and the ledger would be gone unnoticed.
+assert sorted(e['version'] for e in json.loads((R/'data/updates.json').read_text(encoding='utf-8'))['entries'] if e['kind']=='edition')==sorted(place), \
+    'data/updates.json and data/releases do not have the same editions: restore what is missing from Git; in the Pages job the commit lacks it, commit it'
+archived=json.loads((R/'data/releases/v0.1.0.json').read_text(encoding='utf-8'))
 for r in records:
     assert r['project_author']=='Hansam Yang' and r['translation_status']=='draft'
     assert r['human_specialist_review']=='pending'
@@ -43,21 +55,28 @@ for r in records:
         note=next(n for n in r['hebrew_layer']['source_notes'] if n['type']=='reviewed_upstream_form_comment')
         assert hashlib.sha256(note['text'].encode()).hexdigest()=='acf2c7fbd7b2f4e011464e699bd884c0d660fe3f979c44c5be9da7287353bfc3'
         assert 'אֶֽעֱשֶׂהּ' in r['hebrew_layer']['hebrew']
-    if not r['id'].startswith('HYB.GEN.'):
-        assert {x['version'] for x in trace['previous_editions']} >= {'0.1.0','0.2.0'}
+    # Each earlier wording once: runs of known editions in their order, the present wording last. A verse may have been absent in between.
+    past=trace['edition_history']; runs=[*past['earlier_wordings'],{'from':past['wording_since'],'to':C['version']}]; after=0
+    assert 'previous_editions' not in trace and past==edition_history.for_verse(ledger,r['id'],*edition_history.wording(r),C['version']),f'{r["id"]}: dist was built with another history; run python tools/build.py again'
+    assert runs[0]['from']==past['first_edition'] and (past['first_edition']=='0.1.0')==(r['id'] in {v['id'] for v in archived['records']}),r['id']
+    for w in runs:
+        assert after<=place[w['from']]<=place[w['to']],f'{r["id"]}: overlap or wrong order at v{w["from"]}'
+        after=place[w['to']]+1
     for lang in ('ko','en','es'):
         assert r['translations'][lang] and 'Hansam Yang' in r['citations'][lang]
         assert r['version'] in r['citations'][lang] and r['canonical_urls'][lang].startswith(C['origin'])
 for p in E:
     for v in p['verses']: assert v['review_status']=='human_specialist_pending'
-archived=json.loads((R/'data/releases/v0.1.0.json').read_text(encoding='utf-8'))
 site_bytes=edition_archive.verify(D,C['version'])
+for v in editions[-2:]: assert (D/f'data/releases/v{v}.json').read_bytes()==edition_store.load_bytes(v),f'v{v}: the site copy differs from the edition'
+edition_store.check(3)
 assert len(archived['records'])==10 and all(v['version']=='0.1.0' for v in archived['records'])
 assert 'sons of Israel' in archived['records'][-1]['translations']['en']
 assert 'sons of God' in records[-1]['translations']['en']
 assert 'editorial reconstruction' in records[-1]['basis'].lower()
 assert 'sons of Israel' in records[-1]['decision_trace']['selection']['mt_display_translation']['en']
-assert json.loads((D/f'data/releases/v{C["version"]}.json').read_text(encoding='utf-8'))['records']==records
+old_form=edition_history.key(C['version'])<edition_history.key(edition_history.COMPACT_SINCE)
+assert json.loads((D/f'data/releases/v{C["version"]}.json').read_text(encoding='utf-8'))['records']==(edition_history.expand_records(records,editions) if old_form else records)
 deut=next(p for p in E if p['slug']=='deuteronomy-32-8')
 assert deut['variant']['not_a_complete_verse'] is True
 assert deut['variant']['en']=='sons of God' and len(deut['readings'])==3

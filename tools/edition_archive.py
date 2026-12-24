@@ -4,6 +4,8 @@ data/releases/ stays the complete, immutable source. This tool only decides what
 carries: the current edition, the newest KEEP_PREVIOUS superseded ones, and a small "moved" JSON at the
 old address of every edition whose archived copy was uploaded, downloaded again and compared.
 An edition that is not in the ledger is always published in full, so nothing disappears by accident.
+The newer files in data/releases/ hold only what changed. Site, ZIP and hashes are always those of the
+full edition that was published, as tools/edition_store.py gives it back.
 
   python tools/edition_archive.py            # archive every superseded edition that is already public
   python tools/edition_archive.py --check    # download every archived file again and compare hashes
@@ -12,6 +14,8 @@ tools/adopt.py runs the first form after each adoption. Normal builds only read 
 """
 import argparse, hashlib, io, json, pathlib, subprocess, tempfile, time, urllib.request, zipfile
 from datetime import datetime, timezone
+import edition_store
+import update_log
 
 R = pathlib.Path(__file__).resolve().parents[1]
 REPO = 'yangs777/hansam-bible'
@@ -25,6 +29,7 @@ SITE_LIMIT = 900_000_000  # GitHub Pages: a published site may be no larger than
 def sha(data): return hashlib.sha256(data).hexdigest()
 def order(name): return tuple(int(x) for x in name.lstrip('v').split('.'))
 def sources(): return {p.stem: p for p in (R/'data/releases').glob('v*.json')}
+def full(name): return edition_store.load_bytes(name.lstrip('v'))
 
 
 def ledger():
@@ -57,14 +62,15 @@ def publish(dist, write, origin, version):
         if name in gone: write(f'data/releases/{name}.json', stub(name, origin))
         else:
             target = dist/'data/releases'/path.name
-            target.parent.mkdir(parents=True, exist_ok=True); target.write_bytes(path.read_bytes())
+            target.parent.mkdir(parents=True, exist_ok=True); target.write_bytes(full(name))
     rows = []
     for name in sorted(set(sources()) | {'v'+version}, key=order, reverse=True):
-        raw = (sources().get(name) or dist/'data/releases'/f'{name}.json').read_bytes()
         archived = known.get(name)
+        if name in gone: digest, size = archived['json_sha256'], archived['json_bytes']  # verify() compares them with the source
+        else: raw = (dist/'data/releases'/f'{name}.json').read_bytes(); digest, size = sha(raw), len(raw)
         rows.append({'version': name.lstrip('v'), 'on_site': name not in gone,
                      'url': archived['url'] if name in gone else f'{origin}/data/releases/{name}.json',
-                     'sha256': sha(raw), 'bytes': len(raw),
+                     'sha256': digest, 'bytes': size,
                      'archive': {k: archived[k] for k in ('url', 'zip_sha256', 'zip_bytes')} if archived else None})
     write('data/releases/index.json', json.dumps({'current_version': version, 'archive': PAGE, 'editions': rows}, ensure_ascii=False, indent=2)+'\n')
     return rows
@@ -80,11 +86,12 @@ def edition_list(rows):
 def verify(dist, version):
     known, gone, origin = ledger()['editions'], moved(), json.loads((R/'config.json').read_text(encoding='utf-8'))['origin']
     for name, path in sources().items():
-        raw = path.read_bytes()
-        if name in known: assert sha(raw) == known[name]['json_sha256'], f'{name}: source differs from its archived copy'
+        if name in known: assert edition_store.facts(name.lstrip('v')) == (known[name]['json_sha256'], known[name]['json_bytes']), f'{name}: source differs from its archived copy; restore data/releases/{name}.json from Git'
         published = (dist/'data/releases'/path.name).read_bytes()
-        assert published == (stub(name, origin).encode('utf-8') if name in gone else raw), f'{name}: published copy is wrong'
-    assert set(known) <= set(sources()), 'An archived edition is missing from data/releases'
+        assert published == (stub(name, origin).encode('utf-8') if name in gone else full(name)), f'{name}: published copy is wrong; run python tools/build.py again'
+    assert set(known) <= set(sources()), f'Archived edition missing from data/releases, restore it from Git: {sorted(set(known)-set(sources()))}'
+    stray = {p.stem for p in (dist/'data/releases').glob('v*.json')}-set(sources())-{'v'+version}
+    assert not stray, f'dist/data/releases has files of editions that do not exist, delete them: {sorted(stray)}'
     index = json.loads((dist/'data/releases/index.json').read_text(encoding='utf-8'))
     assert [e['version'] for e in index['editions']] == [n.lstrip('v') for n in sorted(set(sources()) | {'v'+version}, key=order, reverse=True)]
     size = sum(p.stat().st_size for p in dist.rglob('*') if p.is_file())
@@ -92,7 +99,10 @@ def verify(dist, version):
     return size
 
 
-def run(*args): return subprocess.run(args, cwd=R, check=True, capture_output=True, text=True, encoding='utf-8').stdout
+def run(*args):
+    done = subprocess.run(args, cwd=R, capture_output=True, text=True, encoding='utf-8')
+    if done.returncode: raise RuntimeError(f'{" ".join(args[:3])} failed: {done.stderr.strip()[-300:]}')
+    return done.stdout
 
 
 def packed(name, raw):
@@ -125,12 +135,19 @@ def public_blobs():
     return {(line.split('\t')[1].rsplit('/', 1)[1][:-5], line.split()[2]) for line in out.splitlines() if line.endswith('.json')}
 
 
+def blob(raw):
+    """The Git object ID of a file with exactly these bytes."""
+    return hashlib.sha1(b'blob %d\0' % len(raw)+raw).hexdigest()
+
+
 def archive():
     book = ledger(); todo = [n for n in sorted(sources(), key=order) if n not in book['editions']]
     if not todo: print('Edition archive is complete'); return
     public = public_blobs(); ready = []
     for name in todo:
-        if (name, run('git', 'hash-object', '--no-filters', str(sources()[name])).strip()) in public: ready.append(name)
+        # The full edition itself must be public; a public change-only file would not prove that. The site carries every
+        # edition in full from the day it is current until it is archived, so main has it in dist/data/releases.
+        if (name, blob(full(name))) in public: ready.append(name)
         else: print(f'{name}: not in the public main branch yet; it stays on the site')
     if not ready: return
     if TAG not in run('gh', 'release', 'list', '-R', REPO, '-L', '200', '--json', 'tagName'):
@@ -138,18 +155,19 @@ def archive():
             '이전 판본을 내용 변경 없이 하나씩 압축해 보관합니다. 각 ZIP에는 판본 JSON 파일 하나가 들어 있습니다. SHA-256 목록은 SHA256SUMS.txt에 있습니다.\n\n'
             'Every superseded edition, unchanged, one JSON file per ZIP. SHA-256 values are in SHA256SUMS.txt. '
             'The translations are AI-assisted research drafts; specialist review is pending.\n\nhttps://yangs777.github.io/hansam-bible/data/')
-    present = {a['name'] for a in json.loads(run('gh', 'release', 'view', TAG, '-R', REPO, '--json', 'assets'))['assets']}
+    present = {a['name']: a['state'] for a in json.loads(run('gh', 'release', 'view', TAG, '-R', REPO, '--json', 'assets'))['assets']}
     with tempfile.TemporaryDirectory() as temp:
         for name in ready:
-            raw = sources()[name].read_bytes()
-            if name+'.zip' not in present:  # an existing file is never replaced, only checked below
+            raw = full(name); state = present.get(name+'.zip')
+            if state != 'uploaded':  # a complete file is never replaced, only checked below
                 path = pathlib.Path(temp)/(name+'.zip'); path.write_bytes(packed(name, raw))
-                run('gh', 'release', 'upload', TAG, str(path), '-R', REPO); path.unlink()
+                # Any other state is the unusable rest of an interrupted upload and blocks the name.
+                run('gh', 'release', 'upload', TAG, str(path), '-R', REPO, *(['--clobber'] if state else [])); path.unlink()
             got = download(BASE+name+'.zip')
             assert unpack(name, got) == raw, f'{name}: downloaded archive differs from data/releases'
             book['editions'][name] = {'url': BASE+name+'.zip', 'json_sha256': sha(raw), 'json_bytes': len(raw), 'zip_sha256': sha(got),
                                       'zip_bytes': len(got), 'verified_at': datetime.now(timezone.utc).isoformat(timespec='seconds')}
-            (R/'data/edition-archive.json').write_text(json.dumps(book, ensure_ascii=False, indent=2)+'\n', encoding='utf-8', newline='\n')
+            update_log.replace_file(R/'data/edition-archive.json', (json.dumps(book, ensure_ascii=False, indent=2)+'\n').encode('utf-8'))
             print(f'{name}: archived and compared, {len(raw):,} -> {len(got):,} bytes', flush=True)
         sums = pathlib.Path(temp)/'SHA256SUMS.txt'
         sums.write_text(''.join(f'{e["zip_sha256"]}  {n}.zip\n{e["json_sha256"]}  {n}.json\n' for n, e in book['editions'].items()), encoding='utf-8', newline='\n')
@@ -159,7 +177,7 @@ def archive():
 def check():
     for name, e in ledger()['editions'].items():
         got = download(e['url']); raw = unpack(name, got)
-        assert sha(got) == e['zip_sha256'] and sha(raw) == e['json_sha256'] and raw == sources()[name].read_bytes(), f'{name}: archive differs'
+        assert sha(got) == e['zip_sha256'] and sha(raw) == e['json_sha256'] and raw == full(name), f'{name}: archive differs'
     print(f'{len(ledger()["editions"])} archived editions match data/releases')
 
 

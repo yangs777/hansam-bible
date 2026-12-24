@@ -35,7 +35,7 @@ python tools/verify.py
 
 The adoption tool checks source/published-data agreement, preserves the old edition in data/releases/, rejects reuse of the current version and refuses to alter an existing archive. Reading URLs stay stable; versioned JSON and Git retain previous wording. [Archived v0.1.0](data/releases/v0.1.0.json).
 
-Every superseded edition stays unchanged in `data/releases/`. To keep the GitHub Pages site under its 1 GB limit, the site itself carries the current edition and the two before it; older ones are ZIP files in the [edition archive](https://github.com/yangs777/hansam-bible/releases/tag/edition-archive), and their old site addresses return a small JSON pointing there. `tools/adopt.py` does this through `tools/edition_archive.py`, which uploads, downloads again and compares SHA-256 before `data/edition-archive.json` lets the build leave an edition out. `python tools/edition_archive.py --check` compares every archived file again.
+Every superseded edition is kept in `data/releases/`: up to v0.4.73 as the full published file, from v0.4.74 on as a change-only file that holds just its new and changed verses. To keep the GitHub Pages site under its 1 GB limit, the site itself carries the current edition and the two before it; older ones are ZIP files in the [edition archive](https://github.com/yangs777/hansam-bible/releases/tag/edition-archive), and their old site addresses return a small JSON pointing there. `tools/adopt.py` does this through `tools/edition_archive.py`, which uploads, downloads again and compares SHA-256 before `data/edition-archive.json` lets the build leave an edition out. `python tools/edition_archive.py --check` compares every archived file again. For a complete old edition, download its ZIP there or run `python tools/edition_store.py --rebuild VERSION OUT.json`, which gives the published file byte for byte.
 
 Requires Python 3.10+, no third-party packages. Normal builds need no network. tools/prepare.py imports pinned upstream XML, checks cached hashes and rejects unsupported variant/nested markup. tools/pages_mirror.py packages GitHub Pages.
 
@@ -52,8 +52,11 @@ Suggested citation: Hansam Yang. Original Bible, [passage], [language], research
 - data/editorial.json: current texts and passage notes.
 - data/decisions.json: selections, reasons, bases, counterarguments and reconsideration conditions.
 - data/model-reviews/v0.3.0/: actual proposals, prompts, final opinions and execution metadata.
-- data/releases/: immutable superseded editions.
+- data/releases/: immutable superseded editions, full files up to v0.4.73 and change-only files from v0.4.74 on.
+- data/edition-history.json: the wording of every verse in every superseded edition, stored once; written by tools/adopt.py, not by hand.
 - dist/data/: JSON, JSONL, Markdown, TSV, checksums, ZIP and versioned datasets.
+
+In the public JSON and JSONL, `decision_trace.edition_history` gives the past of each verse: `first_edition` is the edition in which it first appeared, `wording_since` the edition since which its present wording (translations, basis and decision) has stood, and `earlier_wordings` lists the wordings before that, each with `from` and `to`, the first and last edition that had it. Since 2026-12-24 this replaces `previous_editions`, which repeated the verse once for every earlier edition; the edition files v0.2.0 to v0.4.72 keep the old field.
 
 Report corrections with passage ID, version, source and proposed change. Static HTML, canonical/language links, sitemap and factual structured data support retrieval. Access does not guarantee indexing, AI citation or training inclusion. See [REVIEW.md](REVIEW.md) and [CHANGELOG.md](CHANGELOG.md).
 

@@ -44,6 +44,8 @@ Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, 
 
 Counterargument (Korean): הַנֶּגֶב는 정관사를 동반하므로 고유 지명 '네게브'가 아니라 일반 방위명사 '남쪽 땅(남방)으로' 읽을 수 있고, 방향 접미사(-ָה)를 '으로(to)'가 아니라 '쪽을 향하여(toward)'로 옮겨야 한다는 반론이 성립한다. 또한 וַיֵּשֶׁב(가데스–술 사이)과 וַיָּגָר(그랄)를 포괄 거주지와 구체 체류지의 병렬이 아니라 시간상 순차 사건('살다가 그 뒤에 그랄로 옮겨 머물렀다')으로 읽거나, 반대로 두 동사를 단순한 '거주/체류' 변주로 보아 구별을 약화할 여지도 있다. 현대 전체 비평장치(BHS/BHQ·괴팅겐) 및 독립 원사본 전면 대조는 미완료다.
 
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## 2 · HYB.GEN.020.002
 
 Hebrew display (MT/WLC): וַיֹּ֧אמֶר אַבְרָהָ֛ם אֶל־שָׂרָ֥ה אִשְׁתּ֖וֹ אֲחֹ֣תִי הִ֑וא וַיִּשְׁלַ֗ח אֲבִימֶ֨לֶךְ֙ מֶ֣לֶךְ גְּרָ֔ר וַיִּקַּ֖ח אֶת־שָׂרָֽה׃
@@ -77,6 +79,8 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, church PC worker 기록을 실제 대조했다. 두 초기안 모두 사라에 관하여로 일치. 그리스어의 두려움 추가는 직접 증거로 확인하였고 각주로만 둔다. 고정 히브리어 잠정저본 및 직접 열람 자료의 범위를 넘는 최초형태 확정은 하지 않는다. 실제 Gemini 최종의견을 다시 읽고 제안된 수정과 반론을 대조했다. 
 
 Counterargument (Korean): 전치사 אֶל은 통상 수신 대상을 가리키므로 '아브라함이 자기 아내 사라에게 말하였다'로 직역해야 한다는 반론이 가장 강하다(13절의 상호 약조 문맥과 연결해 아브라함이 사라에게 대외적 입장을 지시했거나, 전승 결합 과정에서 대명사 시점이 어긋났을 가능성). 아울러 Swete1901 31쪽·Elpenor 20:2의 그리스어 본문은 '아내라 말하기를 두려워해 성읍 사람들이 자기를 죽일까 함'이라는 이유절을 포함하고 있어, 단순한 11절 유추 확장이 아니라 다른 히브리어 저본의 흔적일 가능성을 완전히 배제할 수 없다. 현대 전체 비평장치(BHS/BHQ·괴팅겐) 및 독립 원사본 전면 대조는 미완료다.
+
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 3 · HYB.GEN.020.003
 
@@ -112,6 +116,8 @@ Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, 
 
 Counterargument (Korean): הִנְּךָ מֵת의 분사 구문은 단순 미래('죽게 될 것이다')보다 이미 사형 선고가 내려진 상태('보라, 너는 죽은 목숨이다')라는 확정적 긴박감을 지니며 הִנֵּה 생략은 이를 누그러뜨린다. 또한 בְּעֻלַת בָּעַל은 수동분사+동근명사 구문으로서 단순한 기혼('남편이 있는 여자')보다 남편의 권속·성적 결합 아래 있는 몸('남편에게 매인 여자')을 직설적으로 가리키고, 상황절 וְהִוא에 en만 'for'를 넣어 인과를 고정하는 것은 원문의 여지를 좁힌다는 반론이 가능하다. 사마리아 학술 전사의 על אדות와 WLC על 차이에 대해 사마리아 원사본 영상과 현대 전체 비평장치 대조가 미완료다.
 
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## 4 · HYB.GEN.020.004
 
 Hebrew display (MT/WLC): וַאֲבִימֶ֕לֶךְ לֹ֥א קָרַ֖ב אֵלֶ֑יהָ וַיֹּאמַ֕ר אֲדֹנָ֕י הֲג֥וֹי גַּם־צַדִּ֖יק תַּהֲרֹֽג׃
@@ -145,6 +151,8 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, church PC worker 기록을 실제 대조했다. 가까이함의 성적 완곡어, 민족의 집단 범위와 주님 호칭을 유지. 그리스어의 무지한 추가는 각주. 고정 히브리어 잠정저본 및 직접 열람 자료의 범위를 넘는 최초형태 확정은 하지 않는다. 실제 Gemini 최종의견을 다시 읽고 제안된 수정과 반론을 대조했다. 최종 반론에 따라 배경시점과 여자 지시대상을 명료화했다.
 
 Counterargument (Korean): 3절에서 하나님이 아비멜렉 개인에게만 '너는 죽는다'고 경고하셨는데 4절이 개인이 아닌 גּוֹי('민족')의 멸절을 묻는 것은 문맥상 긴장을 빚으며, 이를 7·9절의 왕실·나라 연대 책임이 아니라 아비멜렉 개인 또는 특정 집단을 가리키는 예외적·개정 대상 어휘로 보는 반론이 있다. 더불어 גַּם־צַדִּיק을 '의로운 민족까지도(even)'가 아니라 '이 일에서 역시 무죄한(또한 의로운) 민족'으로 읽는 해석과, Swete 31쪽·Elpenor가 증언하는 '무지한 그리고 의로운 민족'이 5절의 선의 항변과 결합된 오래된 저본일 가능성도 배제할 수 없다. 현대 전체 비평장치 및 독립 원사본 전면 대조는 미완료다.
+
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 5 · HYB.GEN.020.005
 
@@ -180,6 +188,8 @@ Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, 
 
 Counterargument (Korean): בְּתָם־לְבָבִי를 '온전한 마음(integrity of heart)'으로 옮기면 아비멜렉이 일반적 도덕 완전함을 주장하는 것처럼 과장될 수 있으며, 문맥상 사실 오인에 기인한 '악의 없는 진실한 속마음(good faith)'을 뜻한다는 반론이 가장 강하다. 또한 וְהִיא־גַם־הִוא를 '그 여자도 스스로'로 옮기면 '스스로(voluntarily)'의 자발성 뉘앙스가 개입하고, 사마리아 학술 전사(SP7.5.0)에는 뒤의 대명사 הִוא가 빠져 있어 WLC의 이중 강조가 후대 강화일 가능성도 남는다. 손의 깨끗함(נִקְיֹן כַּפַּי) 역시 은유를 풀지 않으면 행위적 무고함(접촉하지 않음)이 약화될 수 있다. 현대 전체 비평장치 및 원사본 전면 대조는 미완료다.
 
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## 6 · HYB.GEN.020.006
 
 Hebrew display (MT/WLC): וַיֹּאמֶר֩ אֵלָ֨יו הָֽאֱלֹהִ֜ים בַּחֲלֹ֗ם גַּ֣ם אָנֹכִ֤י יָדַ֨עְתִּי֙ כִּ֤י בְתָם־לְבָבְךָ֙ עָשִׂ֣יתָ זֹּ֔את וָאֶחְשֹׂ֧ךְ גַּם־אָנֹכִ֛י אֽוֹתְךָ֖ מֵחֲטוֹ־לִ֑י עַל־כֵּ֥ן לֹא־נְתַתִּ֖יךָ לִנְגֹּ֥עַ אֵלֶֽיהָ׃
@@ -213,6 +223,8 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, church PC worker 기록을 실제 대조했다. 손의 깨끗함을 하나님 발화에 보충하지 않는다. 질병·불능의 구체적 기제는 본문에 넣지 않는다. 고정 히브리어 잠정저본 및 직접 열람 자료의 범위를 넘는 최초형태 확정은 하지 않는다. 실제 Gemini 최종의견을 다시 읽고 제안된 수정과 반론을 대조했다. 최종 모델이 제안한 번역 수정 및 필요한 각주 보완을 수용한다. 
 
 Counterargument (Korean): וָאֶחְשֹׂךְ … מֵחֲטוֹ־לִי와 עַל־כֵּן לֹא־נְתַתִּיךָ의 인과 구조를 보면, 앞 절이 단순한 동시 진술이 아니라 '내가 너를 붙잡아 막았기 때문에(17절 치유 맥락이 시사하는 신체적 제약을 포함해) 그녀에게 손대는 것을 허락하지 않았다'는 결과·인과 연쇄가 강하다. 또한 לִנְגֹּעַ אֵלֶיהָ는 성적 접촉 완곡어이나 일반 접촉까지 완전히 배제하지는 않으며, Swete(LXX)의 '아꼈다(ἐφεισάμην 계열)' 읽기는 하나님이 죄를 막으셨다는 뜻은 통하더라도 다른 히브리어 저본 가능성을 남긴다. 현대 BHS/BHQ·괴팅겐 전체 장치와 독립 원사본 전면 대조는 미완료다.
+
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 7 · HYB.GEN.020.007
 
@@ -248,6 +260,8 @@ Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, 
 
 Counterargument (Korean): 족장 시대의 נָבִיא를 '예언자'로 옮기면 후대 고전 예언자 직제가 소급 투영될 수 있으므로 '하나님의 대언자/중보자'가 문맥에 더 맞다는 반론이 있다. 또한 וְיִתְפַּלֵּל בַּעַדְךָ וֶחְיֵה는 조건 약속('기도할 것이고 너는 살 것이다')보다 명령 연쇄('그가 너를 위해 기도하게 하라, 그리하여 살라') 또는 목적 연쇄('기도하도록 하라, 그러면 살 것이다')에 가깝고, 반대로 '모든 것(all that is yours)'으로 넓히면 가축·소유물까지 '죽는다'는 동사와 다소 거칠게 결합한다는 반론도 성립한다. 현대 전체 비평장치와 원사본 이미지 열람은 미완료다.
 
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## 8 · HYB.GEN.020.008
 
 Hebrew display (MT/WLC): וַיַּשְׁכֵּ֨ם אֲבִימֶ֜לֶךְ בַּבֹּ֗קֶר וַיִּקְרָא֙ לְכָל־עֲבָדָ֔יו וַיְדַבֵּ֛ר אֶת־כָּל־הַדְּבָרִ֥ים הָאֵ֖לֶּה בְּאָזְנֵיהֶ֑ם וַיִּֽירְא֥וּ הָאֲנָשִׁ֖ים מְאֹֽד׃
@@ -281,6 +295,8 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, church PC worker 기록을 실제 대조했다. 신하는 왕에게 불린 관리 기능을 나타내고 실제 예속민일 가능성을 부정하지 않는다. 모든사람 추가 차이는 각주. 고정 히브리어 잠정저본 및 직접 열람 자료의 범위를 넘는 최초형태 확정은 하지 않는다. 실제 Gemini 최종의견을 다시 읽고 제안된 수정과 반론을 대조했다. 
 
 Counterargument (Korean): וַיְדַבֵּר אֶת־כָּל־הַדְּבָרִים הָאֵלֶּה בְּאָזְנֵיהֶם에서 '그들의 귀에(in their ears)'는 왕실 신하들 앞에서 숨김없이 공식 선포한 현장성을 담는 관용구인데 채택제안 ko/en이 이를 모두 생략했다. 아울러 14절의 매매·증여 대상인 עֲבָדִים과 8절의 궁정 회의 대상인 עֲבָדָיו를 어휘적으로 구별해야 한다는('신하들') 입장과, 고대 근동 왕정에서 신하 역시 왕의 종속 신분(עֶבֶד)이라는 연속성을 살려야 한다는('종들/servants') 입장이 충돌하며, הַדְּבָרִים도 '말씀'과 '일' 중 선택의 여지가 있다.
+
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 9 · HYB.GEN.020.009
 
@@ -316,6 +332,8 @@ Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, 
 
 Counterargument (Korean): וּמֶה־חָטָאתִי לָךְ는 병렬 질문 מֶה־עָשִׂיתָ לָּנוּ와 짝을 이루므로 영어의 'How have I sinned'보다 문자적 'What have I sinned(내가 당신에게 무슨 잘못을 했기에)'에 가깝고, חֲטָאָה גְדֹלָה는 행위로서의 '큰 죄'뿐 아니라 국가에 닥친 '큰 죄책·재앙' 함의를 가진다. 또한 Swete 32쪽과 Elpenor의 1인칭 복수('우리가 당신에게 죄를 지었느냐') 읽기가 왕의 대표성 의역이 아니라 히브리어 복수 저본을 반영할 가능성도 완전히 배제되지 않는다. 현대 비평장치와 원사본 전면 대조는 미완료다.
 
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## 10 · HYB.GEN.020.010
 
 Hebrew display (MT/WLC): וַיֹּ֥אמֶר אֲבִימֶ֖לֶךְ אֶל־אַבְרָהָ֑ם מָ֣ה רָאִ֔יתָ כִּ֥י עָשִׂ֖יתָ אֶת־הַדָּבָ֥ר הַזֶּֽה׃
@@ -349,6 +367,8 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, church PC worker 기록을 실제 대조했다. 보았다는 동사를 유지하고 계시·배우자외모 등 추측 목적어를 추가하지 않는다. 고정 히브리어 잠정저본 및 직접 열람 자료의 범위를 넘는 최초형태 확정은 하지 않는다. 실제 Gemini 최종의견을 다시 읽고 제안된 수정과 반론을 대조했다. 사마리아 את 추가라는 앞선 근거는 사실 오류였다. 고정 WLC אֶת־הַדָּבָר와 사마리아 את ה דבר를 직접 다시 확인하여 두 전사 모두 목적격 표지가 있음을 확인하고 수정했다. 의미이문으로 주장하지 않는다.
 
 Counterargument (Korean): מָה רָאִיתָ כִּי עָשִׂיתָ는 문자적 목격('무엇을 보았느냐')이 아니라 내적 판단·의도를 묻는 히브리어 관용문('무슨 생각으로 / 무엇을 보고')이며, 바로 이어지는 11절 아브라함의 답변('이곳에는 하나님을 두려워함이 없다고 생각하여')과 직접 호응하므로 직역 '무엇을 보았기에'는 한국어 독자에게 문자적 목격 사건을 묻는 말로 오해될 여지가 크다. 또한 채택제안 ko '이런 일'과 en 'this'는 원문의 지시어 '이 일(הַדָּבָר הַזֶּה)'을 약화한다.
+
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 11 · HYB.GEN.020.011
 
@@ -384,6 +404,8 @@ Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, 
 
 Counterargument (Korean): רַק אֵין־יִרְאַת אֱלֹהִים에서 רַק을 '전혀'로 강하게 녹여 쓰기보다 제한사 '단지/다만(only)' 또는 담화 부사 '분명(surely)'으로 구분하고, וַהֲרָגוּנִי의 '사람들이' 보충을 줄여야 히브리어 아브라함의 궁색한 변명조와 3인칭 비인칭 복수 구문이 더 정확히 산다는 반론이 가장 강하다. 아울러 SP의 כי יראתי('내가 두려워했기 때문이다')가 그리스어 2절의 두려움 추가처럼 후대 설명적 확장인지 아니면 탈락 전 원문 요소인지가 BHS/BHQ·괴팅겐 전체 장치와 독립 사본 미열람 상태에서는 최종 판정되지 않았다.
 
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## 12 · HYB.GEN.020.012
 
 Hebrew display (MT/WLC): וְגַם־אָמְנָ֗ה אֲחֹתִ֤י בַת־אָבִי֙ הִ֔וא אַ֖ךְ לֹ֣א בַת־אִמִּ֑י וַתְּהִי־לִ֖י לְאִשָּֽׁה׃
@@ -415,6 +437,8 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, church PC worker 기록을 실제 대조했다. Gemini의 그래서 내 아내가 되었다는 인과 보충을 배제하고 단순 연결을 택한다. 이복관계 원문을 그대로 보존한다. 고정 히브리어 잠정저본 및 직접 열람 자료의 범위를 넘는 최초형태 확정은 하지 않는다. 실제 Gemini 최종의견을 다시 읽고 제안된 수정과 반론을 대조했다. 별도 의미변이를 확인하지 않은 이 절에는 각주 없는 잠정채택으로 판정을 정확히 한다. 원문 동사·직접 인용·문맥의 이유로 유지하며 모델 일치 자체는 증거로 삼지 않는다.
 
 Counterargument (Korean): בַת־אָבִי를 직계 '아버지의 딸'로 두면 한국어 독자에게는 곧바로 '이복누이(동부이모)'로 읽히나, 창세기 11:29(하란의 딸 밀가/이스가)과 셈족 친족어 용법에서는 손녀·조카 등 확대 부계 후손을 '딸(בַּת)'로 부를 여지가 있어 친족 범위가 단정될 수 있다는 반론과, וַתְּהִי־לִי לְאִשָּׁה의 와우 연속이 단순 나열('그리고')이 아니라 결과('그리하여') 또는 양보('그런데도')를 함축한다는 통사적 반론이 존재한다.
+
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 13 · HYB.GEN.020.013
 
@@ -450,6 +474,8 @@ Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, 
 
 Counterargument (Korean): WLC 본문에 복수 동사 הִתְעוּ가 명백히 보존되어 있고 아브라함이 이방 왕 아비멜렉 앞에서 그의 다신론적·외교적 언어에 맞추어 말하거나 원초적 다신 관념의 흔적이 남은 난해한 읽기(lectio difficilior)라는 점에서, 사마리아 전사(התעה)와 그리스어 역본(ὁ θεὸς ἐξήγαγέν)의 단수화는 신학적 평탄화(facilitation)일 가능성이 높으므로 본문 자체를 '신들이 나를 떠돌게 했을 때(when the gods caused me to wander)'로 옮겨야 한다는 반론이 가장 강하다. 반대로 본문 비평 차원에서는 단수 전승(SP·LXX)이 원형이고 WLC가 אֱלֹהִים의 복수 형태에 끌린 후대 문법적 오기라는 상반된 반론도 맞선다.
 
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## 14 · HYB.GEN.020.014
 
 Hebrew display (MT/WLC): וַיִּקַּ֨ח אֲבִימֶ֜לֶךְ צֹ֣אן וּבָקָ֗ר וַעֲבָדִים֙ וּשְׁפָחֹ֔ת וַיִּתֵּ֖ן לְאַבְרָהָ֑ם וַיָּ֣שֶׁב ל֔וֹ אֵ֖ת שָׂרָ֥ה אִשְׁתּֽוֹ׃
@@ -484,6 +510,8 @@ Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, 
 
 Counterargument (Korean): 고대 근동 가부장제 하의 가내 예속민 עֲבָדִים וּשְׁפָחֹת를 현대어 '노예/slaves'로 옮기면 고전 로마식·근대 플랜테이션 노예제와 동일시하는 시대착오를 부를 수 있어 전통적 '남종과 여종'이 낫다는 반론, 반대로 본문이 '양 떼(צֹאן)'로만 번역해 염소를 배제하고 원문에 없는 '사라도/also'를 덧붙여 아내 반환의 독자성을 흐렸다는 반론, 그리고 SP와 70인역이 공히 14절 앞머리에 은 천 개를 증언하므로 WLC가 14절에서 이를 누락했을 가능성을 가볍게 볼 수 없다는 본문 비평적 반론이 제기된다.
 
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## 15 · HYB.GEN.020.015
 
 Hebrew display (MT/WLC): וַיֹּ֣אמֶר אֲבִימֶ֔לֶךְ הִנֵּ֥ה אַרְצִ֖י לְפָנֶ֑יךָ בַּטּ֥וֹב בְּעֵינֶ֖יךָ שֵֽׁב׃
@@ -515,6 +543,8 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, church PC worker 기록을 실제 대조했다. 관용어를 좋게 여기는 곳에로 자연스럽게 옮기며 토지 소유권 양도를 주장하지 않는다. 고정 히브리어 잠정저본 및 직접 열람 자료의 범위를 넘는 최초형태 확정은 하지 않는다. 실제 Gemini 최종의견을 다시 읽고 제안된 수정과 반론을 대조했다. 별도 의미변이를 확인하지 않은 이 절에는 각주 없는 잠정채택으로 판정을 정확히 한다. 원문 동사·직접 인용·문맥의 이유로 유지하며 모델 일치 자체는 증거로 삼지 않는다.
 
 Counterargument (Korean): בַּטּוֹב בְּעֵינֶיךָ를 '당신이 좋게 여기는 곳에 / wherever you please'로 의역하면 히브리어 신체 관용어 '네 눈에 좋은 곳(in your eyes)'이 지닌 창세기 내부 문체 연결(예: 16:6, 19:8)이 가려지며, 특히 영어 'wherever you please'는 원문의 도덕적·판단적 어휘 טוֹב('선한/좋은')의 울림을 단순 기호로 축소한다는 반론이 있다. 또한 שֵׁב는 일시적 체류('머무르다')와 정주('정착하다/살다') 사이에서 아브라함의 거류민(גֵּר) 지위와 관련한 해석 폭을 남긴다.
+
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 16 · HYB.GEN.020.016
 
@@ -550,6 +580,8 @@ Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, 
 
 Counterargument (Korean): 구문상 파격적인 이중 וְ(וְאֵת כֹּל וְנֹכָחַת)에서 יכח 니팔형 וְנֹכָחַת는 '정당성이 입증되었다'가 아니라 아비멜렉이 사라도 거짓 공모에 가담한 점을 꼬집는 '책망·교정을 받았다'(you are reproved/corrected) 또는 완료형으로 읽힐 강력한 근거가 있으며, אֵת כֹּל 역시 '모든 사람 앞에서'가 아니라 '모든 일에서/모든 것에 대하여'일 수 있다. 또한 הוּא의 지시대상은 은 천 개가 아니라 아브라함('그가 네 눈을 가려 주는 자다')일 수 있고, Swete 32쪽(및 같은 그리스어 전통의 Elpenor 웹전사)은 '얼굴의 값/명예', '너와 함께 있는 모든 여자(여성 복수)', '모든 일에서 진실을 말하라(명령)'를 읽어 마소라 본문과 뉘앙스·구문이 갈린다. 현대 BHS/BHQ·괴팅겐 전체 장치와 독립 원사본·사마리아 원영상 전면 대조는 미완료 상태다.
 
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## 17 · HYB.GEN.020.017
 
 Hebrew display (MT/WLC): וַיִּתְפַּלֵּ֥ל אַבְרָהָ֖ם אֶל־הָאֱלֹהִ֑ים וַיִּרְפָּ֨א אֱלֹהִ֜ים אֶת־אֲבִימֶ֧לֶךְ וְאֶת־אִשְׁתּ֛וֹ וְאַמְהֹתָ֖יו וַיֵּלֵֽדוּ׃
@@ -583,6 +615,8 @@ Traducción al español en pausa: por ahora se traducen primero el coreano y el 
 Final opinion (Korean original): 독립 GPT·Gemini 초기안과 기존 Claude, church PC worker 기록을 실제 대조했다. Gemini가 유지한 혼합복수주어보다 여성들의 출산을 명시해 오해를 줄인다. 아비멜렉을 포함한 자녀를 얻었다는 넓은 대안을 각주에 보존한다. 고정 히브리어 잠정저본 및 직접 열람 자료의 범위를 넘는 최초형태 확정은 하지 않는다. 실제 Gemini 최종의견을 다시 읽고 제안된 수정과 반론을 대조했다. 
 
 Counterargument (Korean): 히브리어 וַיֵּלֵדוּ는 직전 목적어인 아비멜렉(남성 단수)·그의 아내(여성 단수)·그의 여종들(여성 복수)을 받는 3인칭 남성 복수 동사이며, 원문에는 '여자들은'(הַנָּשִׁים)이라는 별도 명사가 없다. 또한 치유(וַיִּרְפָּא)의 첫째 대상이 아비멜렉이고 Qal ילד는 남성의 '자녀를 얻다/낳게 하다'에도 쓰이므로, 본문에 '여자들은'을 명시하면 아비멜렉의 생식 회복을 포함한 가문 전체의 출산('그들이 자녀를 얻었다')이라는 본문 문법상 가능한 의미를 지나치게 좁힌다는 반론이 가장 강하다. 반대로 18절이 '모든 태'를 닫으신 사건을 다루므로 생물학적 출산 주체인 여성들을 밝히는 편이 정확하다는 논거와 팽팽히 맞선다. 현대 전체 장치·독립 원사본 전면 대조·인간 전문가 검수는 미완료다.
+
+Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 

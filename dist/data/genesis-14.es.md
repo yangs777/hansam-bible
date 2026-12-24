@@ -46,65 +46,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 고임은 고유명사로 잠정 음역. 민족들의 왕이라는 해석도 가능. 네 왕을 다음 절 주어로 연결한다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 2 · HYB.GEN.014.002
 
@@ -140,65 +82,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 이름 없는 벨라 왕을 포함한 다섯 왕. 스보임 케티브·케레를 표시문 밖에서 구별할 필요.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 3 · HYB.GEN.014.003
 
@@ -234,65 +118,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 이들은 가까운 다섯 왕으로 이해. 골짜기와 소금바다의 서술상 대응이며 지질 연대 추정은 덧붙이지 않는다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 4 · HYB.GEN.014.004
 
@@ -328,65 +154,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 십이 년의 복속과 십삼 년째를 문맥상 구별. 히브리어 십삼 년을 기간으로 읽을 여지도 있다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 5 · HYB.GEN.014.005
 
@@ -422,65 +190,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 수심을 대명사나 거인으로 치환하지 않고 민족명으로 유지. 지명과 민족명 불확실.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 6 · HYB.GEN.014.006
 
@@ -516,65 +226,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 6절은 5절 동사의 목적어 계속. 엘바란을 수목명으로 번역하는 대안 가능.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 7 · HYB.GEN.014.007
 
@@ -610,65 +262,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 들판을 친다는 환유. 후대 민족명 사용의 역사성은 번역에서 해결하지 않는다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 8 · HYB.GEN.014.008
 
@@ -704,65 +298,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 9절에서 상대 네 왕 명시. 주어 다섯과 상대 넷을 뒤집지 않는다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 9 · HYB.GEN.014.009
 
@@ -798,65 +334,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 8절 목적어의 계속임을 한국어에서는 문장으로 풀었다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 10 · HYB.GEN.014.010
 
@@ -892,65 +370,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 반복 구덩이의 다수를 표현. 빠짐을 사망으로 단정하지 않아 17절 소돔 왕과 억지 조화하지 않는다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 11 · HYB.GEN.014.011
 
@@ -986,65 +406,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 승리한 네 왕이 약탈 주체. 재산과 식량을 보존.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 12 · HYB.GEN.014.012
 
@@ -1080,65 +442,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 형제의 아들을 조카로 옮기며 친족관계 보존.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 13 · HYB.GEN.014.013
 
@@ -1174,65 +478,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 도망자를 특정 인물로 꾸미지 않는다. אלני 수종 불확실·복수. 세 형제가 동맹 주체.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 14 · HYB.GEN.014.014
 
@@ -1268,65 +514,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 형제는 롯의 친족 호칭. וירק 소집/무장/끌어냄 및 חניך 훈련의 어휘 불확실. 318 숫자.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 15 · HYB.GEN.014.015
 
@@ -1362,65 +550,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 왼쪽을 동쪽을 향한 방위 기준의 북쪽으로 풀이. 분할의 목적을 과도한 전술로 재구성하지 않는다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 16 · HYB.GEN.014.016
 
@@ -1456,65 +586,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 회복 동사와 반복도 포함. נשים와 עם을 원문의 병렬로 보존.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 17 · HYB.GEN.014.017
 
@@ -1550,65 +622,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 치다를 죽이다로 좁히지 않는다. 왕의 골짜기 지리 동정 미확정.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 18 · HYB.GEN.014.018
 
@@ -1644,65 +658,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 엘 엘리온 호칭 번역. 살렘을 예루살렘으로 확정하지 않고 의식·성찬 해석을 본문에 넣지 않는다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 19 · HYB.GEN.014.019
 
@@ -1738,65 +694,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): קנה의 만들다/소유하다 경쟁. 본문 maker를 잠정 선호하되 소유자를 각주에 남겨야 한다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 20 · HYB.GEN.014.020
 
@@ -1832,65 +730,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 찬송의 하나님과 사람 축복 구별. 마지막 주어 원문 생략, 문맥상 아브람·받는 이 멜기세덱 선택은 각주에 공개. 전리품이라고 한정하지 않는다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 21 · HYB.GEN.014.021
 
@@ -1926,65 +766,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): נפש 집합적 사람들, 영혼으로 이분법화하지 않는다.
 
-Previous v0.4.57
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.57. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 22 · HYB.GEN.014.022
 
@@ -2020,61 +802,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): 히브리어 완료형 הֲרִימֹתִי를 ko에서 수행적 현재(‘맹세하오’)로 옮기고 en에서는 완료형(‘I have raised’)으로 두어 두 언어의 시제 인상이 갈리며, ‘손을 들었다’가 가리키는 맹세가 발화 순간의 맹세인지 앞선 맹세의 인용인지 단정할 수 없다. 또한 קֹנֵה의 기본 어휘 영역은 ‘얻다·소유하다’이므로 ‘소유하신(possessor)’이 더 1차적이고, 신명 자리 역시 Swete(Κύριον 부재)와 사마리아 학술 전사(ה אלהים)가 달라 יְהוָה를 최초 원문으로 확정할 수 없다. 손을 들었다만 직역하면 맹세 기능이 흐려진다. 맹세 명시는 해석적 명확화이며 소유하신도 유력하다. 신명 부재 이문 주장은 실제 증인 확인이 필요.
 
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.58. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 23 · HYB.GEN.014.023
 
@@ -2110,61 +838,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): אִם 반복의 원형은 조건형 맹세 관용구이므로 단순 부정 확언으로 옮기면 생략된 자기 저주의 수사적 무게가 약해지며, וְלֹא תֹאמַר 역시 원문 형태는 부정을 동반한 미래 서술(‘그리고 그대는 말하지 않을 것이오’)이므로 목적절 처리가 해석적 개입에 해당한다. 또한 사마리아 학술 전사의 대명사 אנכי 및 동사 철자 차이와 OSHB의 לָךְ 여성형 주석에 대한 현대 비평장치의 형태·철자 판정은 미열람 상태다. 목적 관계는 וְלֹא תֹאמַר의 문맥적 해석이다. לָךְ 여성형 주석은 남성 왕에게 하는 발화와 구별해 보존한다.
 
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.58. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 24 · HYB.GEN.014.024
 
@@ -2200,61 +874,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: G
 
 Counterargument (Korean): בִּלְעָדַי 뒤의 두 항목을 모두 앞선 거절의 예외로 묶으면, וְחֵלֶק הָאֲנָשִׁים 이하를 독립된 화제(제시어)로 끊어 ‘오직 젊은이들이 먹은 것뿐이고, 나와 함께 간 사람들의 몫으로 말하자면 아넬·에스골·마므레 그들이 자기 몫을 취할 것이다’로 읽는 구문 분석이 본문에서 가려진다. 또한 יִקְחוּ는 자음상 미완료형과 같아 단순 미래(‘그들이 자기 몫을 받을 것이다’)로 읽을 여지가 있고, 이름 순서·철자(에스골·아우난·마므레 및 ענרם)의 전승 선후는 Swete 하단 약호의 원사본과 현대 장치 미열람으로 미확정이다. 예외가 개인 몫 거절과 생략적으로 연결된다. 동맹의 몫까지 포기한 것으로 옮기지 않는다. 이름은 앞선 절과 통일 필요.
 
-Previous v0.4.58
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.59
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.60
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.61
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.62
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.63
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.64
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.65
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.66
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.67
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.68
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.69
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.70
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
-
-Previous v0.4.71
-
-Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+Este versículo apareció por primera vez en la edición v0.4.58. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 
