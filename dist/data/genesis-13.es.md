@@ -46,69 +46,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 히브리어 הַנֶּגְבָּה를 고유 지명 '네게브'가 아니라 일반 방위 '남쪽으로'로 옮길 수 있고, 직접 열람한 Swete 1901 1권 20쪽도 '광야로'를 증언한다. 또한 한국어 본문의 '아내와 모든 소유를 이끌고'와 '롯도 그와 함께 갔다'는 히브리어 명사구 동격 나열(הוּא וְאִשְׁתּוֹ וְכָל־אֲשֶׁר־לוֹ וְלוֹט עִמּוֹ)을 자연스러운 술어로 풀어 원문보다 문장 구조가 다소 확장되었다는 반론이 가능하다.
 
-Previous v0.4.56
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.57
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.58
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.59
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.60
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.61
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.62
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.63
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.64
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.65
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.66
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.67
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.68
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.69
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.70
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
-
-Previous v0.4.71
-
-Abram subió de Egipto al Négueb con su esposa y todo lo que tenía, y Lot fue con él.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 2 · HYB.GEN.013.002
 
@@ -142,69 +80,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): כָּבֵד의 문자적 의미('무겁다')가 12:10의 기근 묘사(כָּבֵד הָרָעָב)와 같은 어근으로 연결되므로 '매우 많았다/very rich/muy rico'로 옮기면 서사 내 어휘 공명이 가려진다는 반론이 있다. 또한 문두 접속사 וְ와 주어 선행이 만드는 배경 전환('한편 아브람은')이 한국어 본문에 명시되지 않았다.
 
-Previous v0.4.56
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.57
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.58
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.59
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.60
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.61
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.62
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.63
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.64
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.65
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.66
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.67
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.68
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.69
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.70
-
-Abram era muy rico en ganado, plata y oro.
-
-Previous v0.4.71
-
-Abram era muy rico en ganado, plata y oro.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 3 · HYB.GEN.013.003
 
@@ -240,69 +116,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 케티브 표시 자음 אהלה는 고대 철자의 3인칭 남성 단수 접미사(-ōh) 외에 형태상 3인칭 여성 단수 접미사(-āh, '그녀의 천막')로도 읽힐 여지가 있다. 또한 מִנֶּגֶב에 정관사가 없어 고유 지명 '네게브' 대신 '남쪽에서부터'로 볼 수 있으며, Swete 20쪽도 '그가 광야로 갔던 곳에서'로 옮겨 지명 해석에 차이가 있다.
 
-Previous v0.4.56
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.57
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.58
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.59
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.60
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.61
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.62
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.63
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.64
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.65
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.66
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.67
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.68
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.69
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.70
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
-
-Previous v0.4.71
-
-Viajó por etapas desde el Négueb hasta Betel, al lugar entre Betel y Ay donde había estado su tienda al principio.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 4 · HYB.GEN.013.004
 
@@ -338,69 +152,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): אֶל־מְקוֹם은 3절의 동사 וַיֵּלֶךְ에 매이는 전치사구이므로 한국어·영어·스페인어에서 독립 문장('그곳은 ... 곳이었다 / It was the place / Era el lugar')으로 분리하면 원문의 긴 접속 호흡이 끊어진다. 또한 한국어 '쌓았던'은 히브리어 עָשָׂה('만들다', en 'made', es 'hecho')와 12:7–8의 בָּנָה('쌓다') 구별을 지운다는 반론이 가능하며, Swete 20쪽의 '천막(τὴν σκηνήν)' 읽기는 3절과의 문맥 조화인지 다른 저본인지 미확정이다.
 
-Previous v0.4.56
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.57
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.58
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.59
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.60
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.61
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.62
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.63
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.64
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.65
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.66
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.67
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.68
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.69
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.70
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
-
-Previous v0.4.71
-
-Era el lugar donde antes había hecho un altar. Allí Abram invocó el nombre del SEÑOR.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 5 · HYB.GEN.013.005
 
@@ -436,69 +188,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 직접 열람한 Swete 20쪽은 마지막 항목을 '천막들'이 아닌 κτήνη('가축들')로 증언하여 소유의 성격 자체가 달라진다. 반대로 히브리어 אֹהָלִים을 보존하더라도 한국어에서는 무생물 복수 접미사 '-들'을 붙인 '천막들'이 부자연스럽거나 문맥상 '식솔/캠프'의 환유로 보아야 한다는 반론이 제기될 수 있다.
 
-Previous v0.4.56
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.57
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.58
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.59
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.60
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.61
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.62
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.63
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.64
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.65
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.66
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.67
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.68
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.69
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.70
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
-
-Previous v0.4.71
-
-Lot, que viajaba con Abram, también tenía rebaños de ovejas y cabras, ganado vacuno y tiendas.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 6 · HYB.GEN.013.006
 
@@ -532,69 +222,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 첫째, 한국어는 원인절(כִּי־הָיָה רְכוּשָׁם רָב)을 문장 맨 앞으로 이동해 원문의 '땅의 감당 불가 → 이유(재산 많음) → 결과(함께 거주 불가)' 순서를 재구성했고, '함께 살도록 감당할 수 없었다'라는 어휘 결합이 다소 부자연스럽게 들릴 여지가 있다. 둘째, 영어(so great that)와 스페인어(tantos que)는 원문의 단순 병렬(וְלֹא יָכְלוּ)을 정도·결과 구문으로 바꾸어 문장 결속력을 원문보다 강하게 해석했다.
 
-Previous v0.4.56
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.57
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.58
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.59
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.60
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.61
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.62
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.63
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.64
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.65
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.66
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.67
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.68
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.69
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.70
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
-
-Previous v0.4.71
-
-La tierra no podía sustentarlos viviendo juntos, pues sus bienes eran tantos que no podían vivir juntos.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 7 · HYB.GEN.013.007
 
@@ -628,69 +256,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 원문의 집합 단수 명사(הַכְּנַעֲנִי, הַפְּרִזִּי)와 단수 분사(יֹשֵׁב)를 한·영·스 모두 복수 민족 명사('사람들', 'Canaanites/Perizzites', 'cananeos/ferezeos')로 옮겨 원문의 집합 단수 문체를 드러내지 못했고, 스페인어는 בָּאָרֶץ('그 땅에')를 지시형 'aquella tierra'로 조금 구체화했다. 또한 הַפְּרִזִּי를 민족명이 아닌 '성벽 없는 마을 거주민'으로 보는 해석 가능성도 존재한다.
 
-Previous v0.4.56
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.57
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.58
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.59
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.60
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.61
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.62
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.63
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.64
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.65
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.66
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.67
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.68
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.69
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.70
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
-
-Previous v0.4.71
-
-Surgió una disputa entre los pastores del ganado de Abram y los del ganado de Lot. En aquel tiempo los cananeos y los ferezeos habitaban aquella tierra.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 8 · HYB.GEN.013.008
 
@@ -726,69 +292,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 첫째, אֲנָשִׁים אַחִים을 '친족'으로 의역하면 11절의 אָחִיו('그의 형제')와의 어휘적 연결과 '형제'라는 직역의 수사적 호소력이 약화된다는 반론이 강하다. 둘째, 원문 '나와 너 사이에'(בֵּינִי וּבֵינֶיךָ)의 어순을 영어('you and me')·스페인어('tú y yo')가 2인칭 우선 관용으로 뒤집었고, 영어는 두 번째 וּבֵין('그리고 ~ 사이에')을 부정 문맥의 'or'로 옮겼다. 셋째, 한국어의 '한 친족'은 원문 אֲנָשִׁים אַחִים에 없는 수사 '한'이 덧붙은 느낌을 줄 수 있다.
 
-Previous v0.4.56
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.57
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.58
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.59
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.60
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.61
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.62
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.63
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.64
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.65
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.66
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.67
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.68
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.69
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.70
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
-
-Previous v0.4.71
-
-Abram dijo a Lot: «Que no haya, por favor, disputa entre tú y yo, ni entre mis pastores y los tuyos, pues somos parientes».
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 9 · HYB.GEN.013.009
 
@@ -822,69 +326,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 원문 הִפָּרֶד נָא מֵעָלָי는 2인칭 남성 단수 니팔 명령형('나에게서 갈라서라')이며 영어('Please separate from me')와 스페인어('Sepárate de mí, por favor')도 2인칭 명령법을 유지했는데, 한국어만 1인칭 복수 청유형('부디 나와 갈라서자')으로 옮겨 문법적 인칭·법과 3개 언어 간 어조 일치가 어긋난다. 또한 조건절의 동사 생략 구문에 '가면/go/vas'를 보충한 점에 대해 '택하면'이 더 중립적이라는 반론이 가능하다.
 
-Previous v0.4.56
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.57
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.58
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.59
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.60
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.61
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.62
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.63
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.64
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.65
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.66
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.67
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.68
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.69
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.70
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
-
-Previous v0.4.71
-
-«¿No está toda la tierra ante ti? Sepárate de mí, por favor. Si vas a la izquierda, yo iré a la derecha; si vas a la derecha, yo iré a la izquierda».
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 10 · HYB.GEN.013.010
 
@@ -920,69 +362,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 첫째, 원문 문장 말미에 놓인 בֹּאֲכָה צֹעַר를 앞선 주절('요르단 온 들판') 쪽으로 끌어올리고 가운데 삽입절을 끝으로 옮겨 놓아, 원문이 남긴 통사적 열린 상태('이집트 땅'을 수식하는 읽기 포함)와 화자의 회고적 끼어들기 효과를 본문 어순상 약화시켰다. 둘째, 영어와 스페인어는 כָּל־כִּכַּר הַיַּרְדֵּן כִּי כֻלָּהּ מַשְׁקֶה에서 두 번째 '그 전체가'(כֻלָּהּ)를 한국어('어디나')처럼 따로 살리지 않고 'whole/toda' 한 번으로 압축했다.
 
-Previous v0.4.56
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.57
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.58
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.59
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.60
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.61
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.62
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.63
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.64
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.65
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.66
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.67
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.68
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.69
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.70
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
-
-Previous v0.4.71
-
-Lot alzó la vista y vio que toda la llanura del Jordán, hasta Sóar, estaba bien regada, como el jardín del SEÑOR, como la tierra de Egipto. Esto fue antes de que el SEÑOR destruyera Sodoma y Gomorra.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 11 · HYB.GEN.013.011
 
@@ -1018,69 +398,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 가장 강한 반론은 מִקֶּדֶם의 형태적 직역과 고대 그리스어 역본의 일치다. 전치사 מִן의 기본 의미(‘~로부터’)에 따르면 ‘동쪽에서’로 읽히며, 편집자가 직접 열람한 Swete 1901 21쪽 역시 ἀπὸ ἀνατολῶν(‘동쪽에서’)으로 옮긴다. 또한 ‘서로 갈라졌다’는 원문의 상호 분리 관용구 אִישׁ מֵעַל אָחִיו(‘각 사람 그 형제로부터’)의 ‘형제’ 어휘를 생략해 친족·유대 해체 어조가 다소 약화되며, ‘요르단’·‘들판’ 역어는 문맥적 선택이지 유일한 어휘 대응은 아니다.
 
-Previous v0.4.56
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.57
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.58
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.59
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.60
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.61
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.62
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.63
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.64
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.65
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.66
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.67
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.68
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.69
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.70
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
-
-Previous v0.4.71
-
-Lot escogió para sí toda la llanura del Jordán y se trasladó hacia el este. Así se separaron el uno del otro.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 12 · HYB.GEN.013.012
 
@@ -1116,69 +434,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): Swete 21쪽이 단수 ‘성읍에서(ἐν πόλει)’와 ‘소돔에서 천막을 쳤다(ἐσκήνωσεν ἐν Σοδόμοις)’로 전하여 히브리어의 복수 ‘성읍들’ 및 ‘까지(עַד)’ 범위와 어긋난다는 점이 최강 반론이다. 또한 파생 동사 אהל은 성·수를 명시하지 않은 동사임에도 영어·스페인어 후보 번역이 ‘his tents’·‘sus tiendas’처럼 목적어를 복수(‘천막들’)로 보충했고, 한국어의 ‘옮겨 갔다’ 역시 ‘장막을 쳤다’는 동사 동작을 이동 중심으로 의역한 측면이 있다.
 
-Previous v0.4.56
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.57
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.58
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.59
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.60
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.61
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.62
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.63
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.64
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.65
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.66
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.67
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.68
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.69
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.70
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
-
-Previous v0.4.71
-
-Abram habitó en la tierra de Canaán, mientras Lot habitó entre las ciudades de la llanura y fue trasladando sus tiendas hasta Sodoma.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 13 · HYB.GEN.013.013
 
@@ -1214,69 +470,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 첫째, 히브리어 אַנְשֵׁי(‘~의 사람들/남자들’)를 ‘사람들/people/habitantes’로 포괄 번역하고 명사·형용사적 형태인 חַטָּאִים(‘죄인들’)을 영어·스페인어에서 동사구(‘sinned greatly’ / ‘pecaban gravemente’)로 풀어 직역성이 낮아졌다는 반론이 있다. 둘째, WLC 본문에서 아트나흐 악센트가 חַטָּאִים에 놓여 לַיהוָה מְאֹד가 뒤따르므로, ‘매우(מְאֹד)’가 ‘죄인들’뿐 아니라 앞의 ‘악하고(רָעִים)’까지 함께 수식한다는 구문 해석(‘매우 악하고 여호와께 큰 죄인이었다’)도 유력하다. 셋째, Swete 21쪽이 신명 대신 ‘하나님 앞에서’를 쓰는 점 역시 대안 전승 또는 역자 치환 가능성을 남긴다.
 
-Previous v0.4.56
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.57
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.58
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.59
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.60
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.61
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.62
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.63
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.64
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.65
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.66
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.67
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.68
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.69
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.70
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
-
-Previous v0.4.71
-
-Los habitantes de Sodoma eran malvados y pecaban gravemente contra el SEÑOR.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 14 · HYB.GEN.013.014
 
@@ -1312,69 +506,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 첫째, 명령 완곡·강조 소사 נָא(‘부디/자/이제’)가 세 언어 본문 모두에서 명시적 어휘 없이 생략되어 어조가 다소 단조로워졌다는 반론이 있다. 둘째, 히브리어 어순은 ‘여호와께서 말씀하셨다’를 먼저 두고 시간절 אַחֲרֵי הִפָּרֶד־לוֹט מֵעִמּוֹ를 뒤에 배치하는데, 후보 번역은 시간절을 문두로 옮겼고 한국어에서 מֵעִמּוֹ(‘그에게서’)를 ‘아브람과’로 풀어 명사화했다. 셋째, ‘네 눈을 들어(שָׂא עֵינֶיךָ)’를 영어·스페인어에서 ‘Look up / Alza la vista’로 축약하고, 1·3절의 지명 ‘네게브’와 같은 어근인 נֶגְבָּה를 ‘남쪽’으로, 직역 ‘바다 쪽(יָמָּה)’을 ‘서쪽’으로 옮겼으며, 인용이 15–17절까지 이어짐에도 14절 끝에서 따옴표를 닫아 조판 시 인용부호 통일이 필요하다는 점이 반론으로 남는다.
 
-Previous v0.4.56
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.57
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.58
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.59
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.60
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.61
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.62
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.63
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.64
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.65
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.66
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.67
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.68
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.69
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.70
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
-
-Previous v0.4.71
-
-Después de que Lot se separó de él, el SEÑOR dijo a Abram: «Alza la vista y mira desde donde estás hacia el norte, el sur, el este y el oeste».
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 15 · HYB.GEN.013.015
 
@@ -1410,69 +542,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): עַד־עוֹלָם은 절대적·형이상학적 무한 시간뿐 아니라 ‘기한이 명시되지 않은 영속적·항구적 기간’을 가리키므로, 땅 약속 문맥에서는 ‘영원히 / forever / para siempre’보다 ‘영구히’ 또는 ‘대대로’가 원어의 어휘 범위에 더 부합한다는 반론이 가장 강하다. 또한 각주가 의미 범위 대안을 밝히면서도 BHS·BHQ·Göttingen 등 현대 비평장치와 사해사본·타르굼·페쉬타·사마리아 원사본 사진 미열람 공백을 절 단위 각주 안에 더 명시해야 한다는 지적이 가능하다.
 
-Previous v0.4.56
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.57
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.58
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.59
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.60
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.61
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.62
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.63
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.64
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.65
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.66
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.67
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.68
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.69
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.70
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
-
-Previous v0.4.71
-
-«Porque daré toda la tierra que ves a ti y a tu descendencia para siempre».
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 16 · HYB.GEN.013.016
 
@@ -1508,69 +578,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 히브리어 אֲשֶׁר אִם־יוּכַל ... גַּם־זַרְעֲךָ יִמָּנֶה에서 앞절의 אֲשֶׁר(‘그리하여 / so that / de modo que’)는 티끌 비유의 요점이 ‘셀 수 없음’임을 연결하는 접속사인데 후보안 세 언어 모두 마침표로 문장을 끊어 연결이 약화되었다는 반론과, 영어·스페인어가 ‘could be counted / se podría contar’처럼 가능·가정법을 살린 것과 달리 한국어 ‘세어질 것이다’는 가능 뉘앙스(יִמָּנֶה의 잠재적 수동)를 덜 드러낸다는 반론이 제기될 수 있다. 또한 현대 비평장치 및 사마리아 원영상 미열람으로 인해 Swete의 ἄμμον(모래) 뒤에 다른 히브리어 저본이 있었는지 여부는 여전히 미확정이다.
 
-Previous v0.4.56
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.57
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.58
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.59
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.60
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.61
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.62
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.63
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.64
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.65
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.66
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.67
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.68
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.69
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.70
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
-
-Previous v0.4.71
-
-«Haré que tu descendencia sea como el polvo de la tierra. Si alguien pudiera contar el polvo de la tierra, también se podría contar tu descendencia».
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 17 · HYB.GEN.013.017
 
@@ -1606,69 +614,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 명령형 קוּם을 독립 동작 ‘일어나’가 아니라 후속 명령 הִתְהַלֵּךְ를 재촉하는 보조 어구로 보아야 한다는 반론과, 3인칭 여성 접미사(-נָּה)가 가리키는 대상을 한국어가 ‘그것을’ 대신 ‘이 땅을’로 반복하여 원문 대명사 지시와 조금 다르다는 반론이 있다. 본문 전승 면에서는 Swete 21쪽의 긴 읽기(‘네 자손에게 영원히’ 추가)가 15절에서의 2차 확장이 아니라 오히려 히브리어 전승에서 동어 탈락 등으로 짧아지기 전의 더 이른 형태일 수 있다는 반론이 가장 강하며, 편집자 기록상 Swete 하단 한정장치에 추가 없음(D 약호) 보고가 있으나 해당 원사본 대조와 현대 비평장치 열람이 이루어지지 않아 전승 방향을 확정할 수 없다.
 
-Previous v0.4.56
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.57
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.58
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.59
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.60
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.61
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.62
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.63
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.64
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.65
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.66
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.67
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.68
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.69
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.70
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
-
-Previous v0.4.71
-
-«Levántate y recorre la tierra a lo largo y a lo ancho, porque te la daré».
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 18 · HYB.GEN.013.018
 
@@ -1704,69 +650,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 첫째, 수종 판단에 대한 강한 반론이다. 원문에서 직접 확인되는 사실은 WLC/OSHB상의 복수 연계형 אֵלֹנֵי(lemma 436)와 사마리아 전사의 אלוני(복수), 그리고 편집자가 Swete 1901(21쪽)에서 확인한 그리스어 단수 τὴν δρῦν('참나무/상수리나무' 계열 어휘)까지이다. 반면 '큰 나무들/great trees/grandes árboles'로 옮기자는 판단은 수종 오판을 피하려는 모델·편집자의 해석 주장인데, אֵלוֹן은 '크다'는 일반 수식어가 아니라 특정 거목 수종(참나무·상수리나무 또는 테레빈나무)을 가리키는 고유 명사이므로 '큰 나무들'이 원어 어휘의 구체적 수종 정보를 지워 일반화한다는 반론이 성립한다. 둘째, 천막 동사 וַיֶּאֱהַל(lemma 167)은 원문 형태상 명사 '천막(אֹהֶל)'에서 파생된 동사일 뿐 복수 목적어나 '옮기다'라는 동작 방향이 형태소에 직접 드러나지 않는다. '천막을 옮겨'는 뒤따르는 도착(וַיָּבֹא)·거주(וַיֵּשֶׁב) 문맥에 기대어 풀어낸 모델 해석이며, 특히 영어 'his tents'와 스페인어 'sus tiendas'의 복수 표기와 스페인어 'fue'(원문 '오다'와 시점 차이)는 직역에서 한 걸음 더 나아간 처리라는 이견이 가능하다. 셋째, 그리스어 단수 τὴν δρῦν이 단순 역자의 지명/단수 해석인지 서로 다른 히브리어 저본의 흔적인지는 Swete 학술판 본문만으로 판정할 수 없다.
 
-Previous v0.4.56
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.57
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.58
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.59
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.60
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.61
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.62
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.63
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.64
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.65
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.66
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.67
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.68
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.69
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.70
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
-
-Previous v0.4.71
-
-Abram trasladó sus tiendas y fue a vivir junto a los grandes árboles de Mamré, en Hebrón. Allí construyó un altar al SEÑOR.
+Este versículo apareció por primera vez en la edición v0.4.56 y su redacción no ha cambiado desde entonces. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 

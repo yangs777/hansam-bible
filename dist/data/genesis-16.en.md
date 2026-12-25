@@ -46,53 +46,7 @@ Final opinion (Korean original): GPT 실제 최종 의견: Gemini·기존 Claude
 
 Counterargument (Korean): 가장 강한 반론은 세 가지다. 첫째, 창 11:30에서 이미 사래의 불임이 전제된 서사 흐름상 '낳은 일이 없었다'보다 '낳아 주지 못했다'가 한국어 문맥 연결에 더 자연스럽다는 반론이다. 둘째, en을 'slave woman'으로 명확히 한 데 비해 ko '여종'은 현대 독자에게 여전히 시녀·고용 하녀처럼 약하게 들릴 수 있으므로 '여자 노예'로 통일해야 한다는 반론이다. 셋째, 편집자가 기록한 Swete 판 70인역의 미완료형(οὐκ ἔτικτεν)과 이름 표기(Σάρα)가 단순 번역 관습인지 더 이른 히브리어/전승 차이를 반영하는지는 BHS/BHQ 및 괴팅겐 비평장치 미열람 상태에서 완전히 배제할 수 없다. 그러나 본문에는 원문의 사실 부정과 전통적·법적 균형('여종/slave woman')을 두고, 불능 해석과 그리스어 역본 차이 및 장치 공백을 각주에 투명하게 밝히는 현 채택안이 가장 절제되고 방어 가능하다.
 
-Previous v0.4.60
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.61
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.62
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.63
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.64
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.65
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.66
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.67
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.68
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.69
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.70
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
-
-Previous v0.4.71
-
-Now Sarai, Abram’s wife, had borne him no children. She had an Egyptian slave woman named Hagar.
+This verse first appeared in v0.4.60, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 2 · HYB.GEN.016.002
 
@@ -128,49 +82,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 자녀를 얻다는 자연스러우나 건축 은유가 사라진다. OSHB 모음 비교 주석은 독립 비평장치 열람이 아니다.
 
-Previous v0.4.61
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
-
-Previous v0.4.62
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
-
-Previous v0.4.63
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
-
-Previous v0.4.64
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
-
-Previous v0.4.65
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
-
-Previous v0.4.66
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
-
-Previous v0.4.67
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
-
-Previous v0.4.68
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
-
-Previous v0.4.69
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
-
-Previous v0.4.70
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
-
-Previous v0.4.71
-
-Sarai said to Abram, “Look, the LORD has kept me from bearing children. Please go in to my slave woman; perhaps I can build a family through her.” Abram listened to Sarai.
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 3 · HYB.GEN.016.003
 
@@ -206,49 +118,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): as his wife는 가능하나 사래와 동등한 법적 지위를 확정하지 않는다.
 
-Previous v0.4.61
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
-
-Previous v0.4.62
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
-
-Previous v0.4.63
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
-
-Previous v0.4.64
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
-
-Previous v0.4.65
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
-
-Previous v0.4.66
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
-
-Previous v0.4.67
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
-
-Previous v0.4.68
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
-
-Previous v0.4.69
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
-
-Previous v0.4.70
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
-
-Previous v0.4.71
-
-After Abram had lived in the land of Canaan for ten years, Sarai, Abram’s wife, took Hagar the Egyptian, her slave woman, and gave her to her husband Abram as a wife.
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 4 · HYB.GEN.016.004
 
@@ -284,49 +154,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 하갈의 멸시는 서술되지만 구체적 행동이나 임신 자체의 도덕평가는 보충하지 않는다.
 
-Previous v0.4.61
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
-
-Previous v0.4.62
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
-
-Previous v0.4.63
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
-
-Previous v0.4.64
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
-
-Previous v0.4.65
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
-
-Previous v0.4.66
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
-
-Previous v0.4.67
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
-
-Previous v0.4.68
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
-
-Previous v0.4.69
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
-
-Previous v0.4.70
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
-
-Previous v0.4.71
-
-He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became contemptible in her eyes.
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 5 · HYB.GEN.016.005
 
@@ -362,49 +190,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 하갈의 폭력을 단정하지 않는다. 마지막 대명사의 특별점은 원문 표시를 보존해야 한다.
 
-Previous v0.4.61
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
-
-Previous v0.4.62
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
-
-Previous v0.4.63
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
-
-Previous v0.4.64
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
-
-Previous v0.4.65
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
-
-Previous v0.4.66
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
-
-Previous v0.4.67
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
-
-Previous v0.4.68
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
-
-Previous v0.4.69
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
-
-Previous v0.4.70
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
-
-Previous v0.4.71
-
-Sarai said to Abram, “The wrong done to me is on you! I put my slave woman in your embrace, but when she saw that she had conceived, I became contemptible in her eyes. May the LORD judge between me and you!”
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 6 · HYB.GEN.016.006
 
@@ -440,49 +226,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 처리 권한을 돌려준 발언이지 서술자의 학대 승인으로 일반화하지 않는다.
 
-Previous v0.4.61
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
-
-Previous v0.4.62
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
-
-Previous v0.4.63
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
-
-Previous v0.4.64
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
-
-Previous v0.4.65
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
-
-Previous v0.4.66
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
-
-Previous v0.4.67
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
-
-Previous v0.4.68
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
-
-Previous v0.4.69
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
-
-Previous v0.4.70
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
-
-Previous v0.4.71
-
-Abram said to Sarai, “Your slave woman is in your hands. Do to her what seems good to you.” Sarai treated her harshly, and she fled from her.
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 7 · HYB.GEN.016.007
 
@@ -518,49 +262,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 천사는 전통적으로 가능하지만 인물의 존재론을 보충하지 않는다. 수르의 현대 위치 미확정.
 
-Previous v0.4.61
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
-
-Previous v0.4.62
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
-
-Previous v0.4.63
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
-
-Previous v0.4.64
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
-
-Previous v0.4.65
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
-
-Previous v0.4.66
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
-
-Previous v0.4.67
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
-
-Previous v0.4.68
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
-
-Previous v0.4.69
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
-
-Previous v0.4.70
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
-
-Previous v0.4.71
-
-The messenger of the LORD found her by a spring of water in the wilderness, the spring on the road to Shur.
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 8 · HYB.GEN.016.008
 
@@ -596,49 +298,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 히브리어는 말한 주체 대명사이고 앞절 사자가 선행사다.
 
-Previous v0.4.61
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
-
-Previous v0.4.62
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
-
-Previous v0.4.63
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
-
-Previous v0.4.64
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
-
-Previous v0.4.65
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
-
-Previous v0.4.66
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
-
-Previous v0.4.67
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
-
-Previous v0.4.68
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
-
-Previous v0.4.69
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
-
-Previous v0.4.70
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
-
-Previous v0.4.71
-
-He said, “Hagar, Sarai’s slave woman, where have you come from, and where are you going?” She said, “I am fleeing from Sarai my mistress.”
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 9 · HYB.GEN.016.009
 
@@ -674,49 +334,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 고난을 감수하라는 대안도 가능하며 모든 피해자에게 일반 명령으로 확장하지 않는다.
 
-Previous v0.4.61
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
-
-Previous v0.4.62
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
-
-Previous v0.4.63
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
-
-Previous v0.4.64
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
-
-Previous v0.4.65
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
-
-Previous v0.4.66
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
-
-Previous v0.4.67
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
-
-Previous v0.4.68
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
-
-Previous v0.4.69
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
-
-Previous v0.4.70
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
-
-Previous v0.4.71
-
-The messenger of the LORD said to her, “Return to your mistress and submit under her hands.”
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 10 · HYB.GEN.016.010
 
@@ -752,49 +370,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 메신저와 화자의 관계에 관한 신학적 결론은 번역에 추가하지 않는다.
 
-Previous v0.4.61
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
-
-Previous v0.4.62
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
-
-Previous v0.4.63
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
-
-Previous v0.4.64
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
-
-Previous v0.4.65
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
-
-Previous v0.4.66
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
-
-Previous v0.4.67
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
-
-Previous v0.4.68
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
-
-Previous v0.4.69
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
-
-Previous v0.4.70
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
-
-Previous v0.4.71
-
-The messenger of the LORD said to her, “I will greatly multiply your descendants, so that they cannot be counted for their multitude.”
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 11 · HYB.GEN.016.011
 
@@ -830,49 +406,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): heard your cry는 자연스럽지만 외침이라는 목적어를 보충한다.
 
-Previous v0.4.61
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
-
-Previous v0.4.62
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
-
-Previous v0.4.63
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
-
-Previous v0.4.64
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
-
-Previous v0.4.65
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
-
-Previous v0.4.66
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
-
-Previous v0.4.67
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
-
-Previous v0.4.68
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
-
-Previous v0.4.69
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
-
-Previous v0.4.70
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
-
-Previous v0.4.71
-
-The messenger of the LORD said to her, “Look, you are pregnant and will bear a son. You shall name him Ishmael, because the LORD has heard your affliction.
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 12 · HYB.GEN.016.012
 
@@ -908,49 +442,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 마지막 구는 대적하여/동쪽에라는 해석도 가능. 후대 민족 전체에 대한 성격 판정으로 일반화하지 않는다.
 
-Previous v0.4.61
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
-
-Previous v0.4.62
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
-
-Previous v0.4.63
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
-
-Previous v0.4.64
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
-
-Previous v0.4.65
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
-
-Previous v0.4.66
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
-
-Previous v0.4.67
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
-
-Previous v0.4.68
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
-
-Previous v0.4.69
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
-
-Previous v0.4.70
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
-
-Previous v0.4.71
-
-He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him. He will dwell opposite all his brothers.”
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 13 · HYB.GEN.016.013
 
@@ -986,49 +478,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 당신은 보임의 하나님/내가 나를 보는 분의 뒤를 보았는가/이전에도 보셨는가 대안 검토 필요. 최초원문 복원 주장 금지.
 
-Previous v0.4.61
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
-
-Previous v0.4.62
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
-
-Previous v0.4.63
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
-
-Previous v0.4.64
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
-
-Previous v0.4.65
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
-
-Previous v0.4.66
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
-
-Previous v0.4.67
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
-
-Previous v0.4.68
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
-
-Previous v0.4.69
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
-
-Previous v0.4.70
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
-
-Previous v0.4.71
-
-She called the LORD who spoke to her, “You are the God who sees me,” for she said, “Have I even here seen the one who sees me and remained alive?”
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 14 · HYB.GEN.016.014
 
@@ -1064,49 +514,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 하갈이 이름붙였다고 특정할 수 있지만 문법에 명시되지 않는다.
 
-Previous v0.4.61
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
-
-Previous v0.4.62
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
-
-Previous v0.4.63
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
-
-Previous v0.4.64
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
-
-Previous v0.4.65
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
-
-Previous v0.4.66
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
-
-Previous v0.4.67
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
-
-Previous v0.4.68
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
-
-Previous v0.4.69
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
-
-Previous v0.4.70
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
-
-Previous v0.4.71
-
-Therefore the well was called Beer-lahai-roi. It is between Kadesh and Bered.
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 15 · HYB.GEN.016.015
 
@@ -1142,49 +550,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 11절 하갈의 명명 지시와 15절 아브람 명명은 조화문을 보충하지 않는다.
 
-Previous v0.4.61
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
-
-Previous v0.4.62
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
-
-Previous v0.4.63
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
-
-Previous v0.4.64
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
-
-Previous v0.4.65
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
-
-Previous v0.4.66
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
-
-Previous v0.4.67
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
-
-Previous v0.4.68
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
-
-Previous v0.4.69
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
-
-Previous v0.4.70
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
-
-Previous v0.4.71
-
-Hagar bore Abram a son, and Abram named his son, whom Hagar had borne, Ishmael.
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 16 · HYB.GEN.016.016
 
@@ -1220,49 +586,7 @@ Final opinion (Korean original): GPT 실제 교차검토: Gemini 초기안과 �
 
 Counterargument (Korean): 하갈의 나이를 추정하거나 후대 연대 체계로 보정하지 않는다.
 
-Previous v0.4.61
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
-
-Previous v0.4.62
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
-
-Previous v0.4.63
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
-
-Previous v0.4.64
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
-
-Previous v0.4.65
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
-
-Previous v0.4.66
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
-
-Previous v0.4.67
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
-
-Previous v0.4.68
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
-
-Previous v0.4.69
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
-
-Previous v0.4.70
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
-
-Previous v0.4.71
-
-Abram was eighty-six years old when Hagar bore Ishmael to Abram.
+This verse first appeared in v0.4.61, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 

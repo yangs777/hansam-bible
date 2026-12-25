@@ -13,7 +13,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
@@ -27,12 +27,15 @@ jobs:
           python tools/test_updates.py
           python tools/test_support.py
           python tools/test_edition_archive.py
+          python tools/test_edition_history.py
+          python tools/test_edition_store.py
       - name: Build from committed selected evidence
         run: python tools/build.py
       - name: Check public data and links
         run: |
           python tools/verify.py
           python tools/test_reader.py
+          python tools/test_reading_ui.py EditionHistoryPages
           python tools/test_chapter_sources.py
       - name: Adapt links to the project subpath
         run: python tools/pages_mirror.py

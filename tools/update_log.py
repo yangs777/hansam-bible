@@ -1,6 +1,14 @@
 """Durable public update records. Never import private account or quota snapshots."""
-import copy, json, pathlib, re
+import copy, json, os, pathlib, re
 from datetime import datetime, timezone
+
+def replace_file(path, data):
+    """Swap a complete file in: an interrupted run or a full disk leaves the old file, never half a new one."""
+    path.parent.mkdir(parents=True,exist_ok=True);temp=path.with_name(path.name+'.tmp')
+    try:
+        with temp.open('wb') as f:f.write(data);f.flush();os.fsync(f.fileno())
+        os.replace(temp,path)
+    finally:temp.unlink(missing_ok=True)
 
 def read_log(root):
     path=pathlib.Path(root)/'data/updates.json'
@@ -22,8 +30,7 @@ def append_entry(root, entry):
             return False
     log['entries'].append(entry)
     log['entries'].sort(key=lambda x:(timestamp(x['recorded_at']),x['id']),reverse=True)
-    path=pathlib.Path(root)/'data/updates.json';path.parent.mkdir(parents=True,exist_ok=True)
-    path.write_text(json.dumps(log,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
+    replace_file(pathlib.Path(root)/'data/updates.json',(json.dumps(log,ensure_ascii=False,indent=2)+'\n').encode('utf-8'))
     return True
 
 def edition_entry(version, previous, passages, decisions, root, now=None):

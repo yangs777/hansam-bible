@@ -46,73 +46,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): מולדת를 혈연 집단('친족')이 아니라 '태어난 곳·고향'으로 읽어 앞 항 '땅'을 구체화하는 표현으로 해석할 여지가 남아 있으며, 현대 히브리어·괴팅겐 비평장치와 독립 사본 원영상 전면 대조가 이루어지지 않아 본문과 어휘 선택 모두 잠정적이라는 점이다.
 
-Previous v0.4.55
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.56
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.57
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.58
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.59
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.60
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.61
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.62
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.63
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.64
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.65
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.66
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.67
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.68
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.69
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.70
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
-
-Previous v0.4.71
-
-The LORD said to Abram, “Leave your land, your relatives, and your father’s household, and go to the land I will show you.”
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 2 · HYB.GEN.012.002
 
@@ -148,73 +82,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): Swete 19쪽이 미래 수혜 표현(ἔσῃ εὐλογητός)을 제시하고, 히브리어 통사론에서도 앞선 1인칭 약속에 이어지는 명령형 והיה를 결과('그리하여 너는 복을 받은 이/복이 될 것이다')로 읽는 해석이 유력하다는 점이다.
 
-Previous v0.4.55
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.56
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.57
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.58
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.59
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.60
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.61
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.62
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.63
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.64
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.65
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.66
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.67
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.68
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.69
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.70
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
-
-Previous v0.4.71
-
-“I will make you a great nation, bless you, and make your name great. Be a blessing.”
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 3 · HYB.GEN.012.003
 
@@ -250,73 +118,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 직접 확인한 Swete 19쪽(τοὺς καταρωμένους)과 사마리아오경 학술 전사(ומקלליך)가 함께 복수를 지지하여 고정 히브리어 단수(ומקללך)와 대립한다는 점과, 니팔 נברכו를 재귀·중간태('너를 들어 스스로 복을 빌 것이다')로 해석하는 견해가 유력하다는 점이다.
 
-Previous v0.4.55
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.56
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.57
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.58
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.59
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.60
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.61
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.62
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.63
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.64
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.65
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.66
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.67
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.68
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.69
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.70
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
-
-Previous v0.4.71
-
-“I will bless those who bless you, and whoever treats you with contempt I will curse. All the families of the earth will be blessed through you.”
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 4 · HYB.GEN.012.004
 
@@ -350,73 +152,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 고정 WLC 전자전사만으로 본절의 모든 고대 사본·역본 증인 일치를 확정할 수 없으며, 현대 히브리어·괴팅겐 비평장치와 독립 사본 원영상 대조가 미완료라는 점이다.
 
-Previous v0.4.55
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.56
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.57
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.58
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.59
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.60
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.61
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.62
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.63
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.64
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.65
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.66
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.67
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.68
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.69
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.70
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
-
-Previous v0.4.71
-
-Abram went as the LORD had told him, and Lot went with him. Abram was seventy-five years old when he left Haran.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 5 · HYB.GEN.012.005
 
@@ -452,73 +188,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): הנפש אשר עשו의 문자적 표현('만든 생명들')과 해석적 범위(종속 가솔·개종자·노예 등)가 본절 어휘만으로 완전히 좁혀지지 않으며, 현대 비평장치와 독립 그리스어·히브리어 사본 원영상 미열람으로 인해 Elpenor 표시문의 도착절 부재 배경을 전승 전체에서 최종 확인하지 못했다는 점이다.
 
-Previous v0.4.55
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.56
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.57
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.58
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.59
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.60
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.61
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.62
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.63
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.64
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.65
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.66
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.67
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.68
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.69
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.70
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
-
-Previous v0.4.71
-
-Abram took his wife Sarai, his nephew Lot, all the possessions they had gathered, and the people they had acquired in Haran. They set out for the land of Canaan and arrived there.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 6 · HYB.GEN.012.006
 
@@ -554,73 +224,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): Swete 1901 1권 19쪽이 δρῦν τὴν ὑψηλήν('높은 참나무')을 제시하고 사마리아오경 학술 전사가 מורא로 적는 만큼, 본문에서 אֵלוֹן을 중립적 '큰 나무'로, מוֹרֶה를 음차 고유명사 '모레'로 고정한 선택은 구체적 수종('상수리나무/테레빈나무') 및 신탁·교훈적 어의 해석 가능성을 약화시킬 수 있다. 현대 히브리어·괴팅겐 비평장치와 사본 원영상 대조가 미완료이므로 이 선택은 잠정적이다.
 
-Previous v0.4.55
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.56
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.57
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.58
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.59
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.60
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.61
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.62
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.63
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.64
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.65
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.66
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.67
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.68
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.69
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.70
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
-
-Previous v0.4.71
-
-Abram passed through the land as far as the site of Shechem, to the great tree of Moreh. At that time the Canaanites were in the land.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 7 · HYB.GEN.012.007
 
@@ -654,73 +258,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 고정 히브리어 וַיִּבֶן은 이름 없이 3인칭 남성 단수 주어만 가지므로 '아브람은 / Abram'으로 주어를 명시한 번역은 원문 표면 구조를 넘어선 해석적 보충이라는 반론이 가능하며, זֶרַע 역시 '씨(seed)' 직역을 요구할 수 있다. 또한 고정 WLC는 최초 원문 확정이 아니며 현대 비평장치와 12:7 관련 사본 원영상은 직접 대조하지 못했다.
 
-Previous v0.4.55
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.56
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.57
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.58
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.59
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.60
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.61
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.62
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.63
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.64
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.65
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.66
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.67
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.68
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.69
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.70
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
-
-Previous v0.4.71
-
-The LORD appeared to Abram and said, “I will give this land to your offspring.” Abram built an altar there to the LORD who had appeared to him.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 8 · HYB.GEN.012.008
 
@@ -756,73 +294,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): אהלה의 철자·케티브·케레와 관련해 고정 XML의 q 주석 방향 및 실제 BHS·현대 히브리어·괴팅겐 비평장치를 직접 검증하지 못했고, 사마리아 전사 역시 사본 원영상 직접 판독이 아니므로 문법·전승 판단은 잠정적이다. 아울러 בְּשֵׁם יְהוָה를 단순 '이름을 불렀다'가 아니라 '여호와의 이름으로 예배했다/선포했다'로 번역해야 한다는 이견도 있다.
 
-Previous v0.4.55
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.56
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.57
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.58
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.59
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.60
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.61
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.62
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.63
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.64
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.65
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.66
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.67
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.68
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.69
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.70
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
-
-Previous v0.4.71
-
-From there he moved to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. He built an altar there to the LORD and called on the name of the LORD.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 9 · HYB.GEN.012.009
 
@@ -858,73 +330,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): הַנֶּגְבָּה를 고유 지명 '네게브'가 아닌 순수 방위 '남쪽'으로 옮겨야 한다는 반론과, 직접 열람한 Swete 1901 1권 19쪽의 ἐν τῇ ἐρήμῳ('광야에서')가 별도의 히브리어 Vorlage 차이를 반영할 가능성이 경합하지만, 현대 비평장치를 열람하지 못해 양쪽을 최종 판별할 수 없다.
 
-Previous v0.4.55
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.56
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.57
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.58
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.59
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.60
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.61
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.62
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.63
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.64
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.65
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.66
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.67
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.68
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.69
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.70
-
-Abram continued his journey toward the Negeb.
-
-Previous v0.4.71
-
-Abram continued his journey toward the Negeb.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 10 · HYB.GEN.012.010
 
@@ -958,73 +364,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 고정 히브리어 끝부분 כִּי־כָבֵד הָרָעָב בָּאָרֶץ의 בָּאָרֶץ('그 땅에')가 영어 채택 본문에는 포함되어 있으나 한국어와 스페인어 채택 본문에는 누락되어 3개 언어 간 일관성과 원문 반복 구조 보존이 깨져 있다. 또한 고정 WLC는 최초 원문 확정이 아니며, Swete 1901·사마리아 전사의 12:10 세부 및 현대 비평장치·사본 원영상은 직접 대조하지 못했다.
 
-Previous v0.4.55
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.56
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.57
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.58
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.59
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.60
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.61
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.62
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.63
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.64
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.65
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.66
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.67
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.68
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.69
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.70
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
-
-Previous v0.4.71
-
-There was a famine in the land. Abram went down to Egypt to stay there for a time, because the famine in the land was severe.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 11 · HYB.GEN.012.011
 
@@ -1058,73 +398,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 원문 요소(הִנֵּה־נָא, מַרְאֶה, הִקְרִיב לָבוֹא)의 누락 외에도, יָדַעְתִּי를 현재 상태(‘알고 있소’)가 아니라 새로운 깨달음(‘이제야 알았소’)으로 읽는 문법적 대안이 존재하며, 현대 비평장치와 독립 사본 원영상을 열람하지 못해 본문 전승의 변이 가능성을 확정할 수 없다.
 
-Previous v0.4.55
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.56
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.57
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.58
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.59
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.60
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.61
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.62
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.63
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.64
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.65
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.66
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.67
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.68
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.69
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.70
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
-
-Previous v0.4.71
-
-When he drew near to enter Egypt, he said to his wife Sarai, “Look now, I know that you are a woman beautiful in appearance.”
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 12 · HYB.GEN.012.012
 
@@ -1158,73 +432,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): יְחַיּוּ(피엘)와 אִשְׁתּוֹ זֹאת의 번역에서 ‘그의 아내’ 대신 ‘저 사람의 아내’로 옮긴 한국어 표현이나 영어의 교차 어순(‘나를 … 당신은’) 약화가 논점이 될 수 있으며, 현대 비평장치와 독립 사본 원영상 미열람으로 인해 사본 간 미세 변이 여부는 확인되지 않았다.
 
-Previous v0.4.55
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.56
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.57
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.58
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.59
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.60
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.61
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.62
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.63
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.64
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.65
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.66
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.67
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.68
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.69
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.70
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
-
-Previous v0.4.71
-
-“When the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but let you live.”
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 13 · HYB.GEN.012.013
 
@@ -1258,73 +466,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): יִיטַב־לִי를 ‘내가 잘되다’ 대신 ‘좋은 대우를 받다’로 좁혀 옮겨 행위자의 대우를 덧붙인 해석과, 한국어 끝부분의 ‘해 주시오’ 보충, 그리고 현대 비평장치 및 고대 사본 원영상 미열람이 가장 강한 반론이다.
 
-Previous v0.4.55
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.56
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.57
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.58
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.59
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.60
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.61
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.62
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.63
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.64
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.65
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.66
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.67
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.68
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.69
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.70
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
-
-Previous v0.4.71
-
-“Please say that you are my sister, so that I may be treated well because of you and my life may be spared on your account.”
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 14 · HYB.GEN.012.014
 
@@ -1358,73 +500,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 선제 구문의 어순을 그대로 나누어 직역하지 않고 합친 점, 스페인어의 지시사(‘aquella’) 사용, 그리고 현대 비평장치와 독립 사본 원영상을 직접 대조하지 못했다는 점이 가장 강한 반론이다.
 
-Previous v0.4.55
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.56
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.57
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.58
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.59
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.60
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.61
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.62
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.63
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.64
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.65
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.66
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.67
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.68
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.69
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.70
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
-
-Previous v0.4.71
-
-When Abram entered Egypt, the Egyptians saw that the woman was very beautiful.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 15 · HYB.GEN.012.015
 
@@ -1460,73 +536,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): ‘데려가졌다’는 한국어 수동 표현이 어색하고 19절과 연결해 왕실 후궁 편입의 함의를 더 분명히 드러내야 한다는 해석이 가능하며, 현대 히브리어·괴팅겐 비평장치와 독립 사본 원영상(사마리아 원사본 사진 포함)을 직접 대조하지 못한 점이 잠정성의 근거가 된다.
 
-Previous v0.4.55
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.56
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.57
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.58
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.59
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.60
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.61
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.62
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.63
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.64
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.65
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.66
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.67
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.68
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.69
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.70
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
-
-Previous v0.4.71
-
-Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 16 · HYB.GEN.012.016
 
@@ -1562,73 +572,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 고정 히브리어는 암나귀(אֲתֹנֹת)를 포함한 일곱 항목 순서를 제시하나, 직접 열람한 Swete 1901 p.20 주본문은 대응 자리에 ἡμίονοι('노새들')를 두고 하단 한정장치에도 변이 약호(παῖδες 관련 상첨가 등)가 있으며, 직접 읽은 CACCHT 사마리아 학술 전사는 מקנה כבד מאד('매우 많은 가축')를 추가하고 종과 나귀의 배열을 달리한다. 또한 고정 WLC와 모델들(Gemini·Claude)의 일치는 최초 원문 확정의 근거가 될 수 없고, 사마리아 전사 역시 Chester Beatty 751의 원영상 판독이 아니며 Elpenor 판의 보고를 그리스어 전체 전승으로 일반화할 수도 없다.
 
-Previous v0.4.55
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.56
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.57
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.58
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.59
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.60
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.61
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.62
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.63
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.64
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.65
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.66
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.67
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.68
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.69
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.70
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
-
-Previous v0.4.71
-
-Pharaoh treated Abram well because of her, and Abram came to have flocks, cattle, male donkeys, male and female slaves, female donkeys, and camels.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 17 · HYB.GEN.012.017
 
@@ -1664,73 +608,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 직접 열람한 Swete 1901 p.20 주본문은 주어를 여호와가 아닌 ὁ θεός('하나님')로 제시하고 재앙에도 형용사를 하나 더 덧붙여 '크고 심한'으로 전한다. 고정 히브리어와 사마리아 학술 전사의 신명 일치가 후대 전승에서 일어난 것인지, 반대로 그리스어가 신명을 대체·확대 번역한 것인지 결정할 현대 히브리어·괴팅겐 비평장치와 사본 원영상을 직접 검토하지 못했으므로 고정 히브리어 선택은 잠정적일 수밖에 없다.
 
-Previous v0.4.55
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.56
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.57
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.58
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.59
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.60
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.61
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.62
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.63
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.64
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.65
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.66
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.67
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.68
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.69
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.70
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
-
-Previous v0.4.71
-
-The LORD struck Pharaoh and his household with severe afflictions because of Sarai, Abram’s wife.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 18 · HYB.GEN.012.018
 
@@ -1764,73 +642,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 고정 WLC 전사는 최초 원문 확정이 아니며 모델들 간의 합의 역시 증인 근거가 될 수 없다. 직접 열람한 자료가 Swete 1901(pp.19–20) 인쇄판 스캔과 CACCHT 사마리아 학술 전사(Chester Beatty 751 기반)로 한정되어 있고 현대 히브리어·괴팅겐 비평장치 및 독립 사본 원영상을 전수 대조하지 않았으므로, 확인되지 않은 미세 변이가 존재할 가능성을 완전히 배제할 수는 없다. 또한 한국어 '어찌하여 내게 이런 일을 했느냐'는 히브리어 직역('네가 내게 한 이것이 무엇이냐')보다 의역에 가깝다.
 
-Previous v0.4.55
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.56
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.57
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.58
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.59
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.60
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.61
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.62
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.63
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.64
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.65
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.66
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.67
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.68
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.69
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.70
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
-
-Previous v0.4.71
-
-Pharaoh summoned Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?”
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 19 · HYB.GEN.012.019
 
@@ -1866,73 +678,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 문법적으로 וָאֶקַּח אֹתָהּ לִי לְאִשָּׁה를 결과 종속절 대신 독립된 과거 서술('그리하여 내가 그녀를 내 아내로 삼았다')이나 미완 시도('삼으려 했다')로 읽을 수 있다는 해석상 반론이 존재한다. 아울러 한국어 번역에서 원문의 וְעַתָּה('그리고 이제')와 לִי('내게')가 명시적 어휘 대신 담화 표지('자,')와 문맥으로 흡수된 점, 그리고 현대 히브리어·괴팅겐 비평장치 및 원사본 영상이 미열람 상태라는 점이 한계로 남는다.
 
-Previous v0.4.55
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.56
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.57
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.58
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.59
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.60
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.61
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.62
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.63
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.64
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.65
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.66
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.67
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.68
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.69
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.70
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
-
-Previous v0.4.71
-
-“Why did you say, ‘She is my sister,’ so that I took her as my wife? Now, here is your wife. Take her and go.”
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 20 · HYB.GEN.012.020
 
@@ -1968,73 +714,7 @@ Final opinion (Korean original): 현재 GPT 편집자의 실제 최종 의견: �
 
 Counterargument (Korean): 직접 열람한 Swete 1901 p.20 주본문('καὶ Λὼτ μετ᾽ αὐτοῦ', '그리고 롯도 그와 함께')과 직접 읽은 CACCHT 사마리아 오경 학술 전사('ולוט עמו')가 동일하게 롯의 동행을 덧붙인다. 서로 다른 계통으로 취급되는 두 전통이 일치한다는 점은 고정 히브리어의 단일 누락 가능성을 제기하는 강력한 반론이며, Swete의 συμπροπέμψαι('함께 호송했다') 역시 단순 추방과 어조가 다르다.
 
-Previous v0.4.55
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.56
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.57
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.58
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.59
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.60
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.61
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.62
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.63
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.64
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.65
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.66
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.67
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.68
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.69
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.70
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
-
-Previous v0.4.71
-
-Pharaoh gave men orders concerning Abram, and they sent him away with his wife and everything he had.
+This verse first appeared in v0.4.55, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 
