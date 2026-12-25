@@ -1,0 +1,310 @@
+{
+  "unit_id": "exod.37.1-15",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:32:24Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.37.1-15.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.37.1-9",
+        "question_ko": "이 단락은 열어 본 칠십인역에서 38:1-8에 나온다. 거기에는 싯딤나무, 궤와 속죄판의 치수, 금테가 없고, 그룹들이 서로 마주 보고 속죄판을 향한다는 말도 없다. 궤의 채를 만든 일(MT 4절)은 38:11에 상의 채와 함께 나온다."
+      },
+      {
+        "verses": "Exod.37.8",
+        "question_ko": "케티브 קצוותו 대 케레 קְצוֹתָיו. 둘 다 \"그 끝들\"로, 뜻의 차이는 거의 없다."
+      },
+      {
+        "verses": "Exod.37.10-15",
+        "question_ko": "열어 본 칠십인역 38:9-11에는 상의 치수와 금테와 손바닥 너비의 틀이 없다. MT는 상을 싯딤나무로 만들어 금으로 입혔다고 하나, 칠십인역은 \"순금으로\" 만들었다고 한다. 채는 궤의 것과 상의 것을 함께 말한다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:30:43.067038+00:00",
+        "excerpt": "Exod.37.7 מקשה עשה אתם ; Exod.37.8 Ketiv קצוותו / Qere קצותיו ; Exod.37.12 ויעש לו מסגרת טפח סביב (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 38 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO38.htm",
+        "accessed_utc": "2026-12-25T00:28:17Z",
+        "excerpt": "1 Καὶ ἐποίησε Βεσελεὴλ τὴν κιβωτόν, 2 καὶ κατεχρύσωσεν αὐτὴν χρωσίῳ [sic] καθαρῷ ἔσωθεν καὶ ἔξωθεν· 3 καὶ ἐχώνευσεν αὐτῇ τέσσαρας δακτυλίους χρυσοῦς· δύο ἐπὶ τὸ κλίτος τὸ ἓν, καὶ δύο ἐπὶ τὸ κλίτος τὸ δεύτερον, 4 εὐρεῖς τοῖς διωστῆρσιν, ὥστε αἴρειν αὐτὴν ἐν αὐτοῖς. 5 Καὶ ἐποίησε τὸ ἱλαστήριον ἐπάνωθεν τῆς κιβωτοῦ ἐκ χρυσίου καθαροῦ, 6 καὶ τοὺς δύο χερουβεὶμ χρυσοῦς· 7 χεροὺβ ἕνα ἐπὶ τὸ ἄκρον τοῦ ἱλαστηρίου τὸ ἓν, καὶ χεροὺβ ἕνα ἐπὶ τὸ ἄκρον τοῦ ἱλαστηρίου τὸ δεύτερον, 8 σκιάζοντα ταῖς πτέρυξιν αὐτῶν ἐπὶ τὸ ἱλαστήριον. 9 Καὶ ἐποίησε τὴν τράπεζαν τὴν προκειμένην ἐκ χρυσίου καθαροῦ, 10 καὶ ἐχώνευσεν αὐτῇ τέσσαρας δακτυλίους, δύο ἐπὶ τοῦ κλίτους τοῦ ἑνὸς, καὶ δύο ἐπὶ τοῦ κλίτους τοῦ δευτέρου, εὐρεῖς, ὥστε αἴρειν τοῖς διωστῆρσιν ἐν αὐτοῖς. 11 Καὶ τοὺς διωστῆρας τῆς κιβωτοῦ καὶ τῆς τραπέζης ἐποίησε, καὶ κατεχρύσωσεν αὐτοὺς χρυσίῳ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따르고 8절은 케레를 본문에 둔다. 칠십인역이 더 짧은 것은 기록하고 1절과 10절에 각주로 알린다. 어느 쪽이 먼저인지 이 자료만으로는 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "이문 설명의 근거가 줄임표에 가림",
+        "37:5·15 ko 목적의 뜻",
+        "37:3·13 ko 빠진 말",
+        "37:9 en",
+        "37:8 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "38:6-8, 38:10을 다 옮겨 적음",
+        "고침",
+        "고침",
+        "고침",
+        "25:19에서 정한 말이므로 그대로 둠"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "37:12 틀/rim",
+        "37:6·7·10 노트",
+        "궤의 채가 38:11에 나옴",
+        "38:2 철자",
+        "37:3·9·13·14 (A와 같은 지적 포함)"
+      ],
+      "fixed": [
+        "각주를 더함",
+        "고침",
+        "더함",
+        "페이지 그대로이며 [sic]를 붙임",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.37.1",
+      "hebrew_sha256": "076d65e731a26a219138042e210de267f809a5a824a6ae088e12881d3f8cb543",
+      "translations": {
+        "ko": "브살렐은 싯딤나무로 궤를 만들었다. 길이는 두 규빗 반, 너비는 한 규빗 반, 높이는 한 규빗 반이었다.",
+        "en": "Bezalel made the ark of acacia wood: two and a half cubits its length, a cubit and a half its width, and a cubit and a half its height."
+      },
+      "reason_ko": "25:10과 짝을 이룬다. 만든 이를 브살렐이라고 밝힌다.",
+      "strongest_objection_ko": "없음. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에서는 1-15절의 내용이 38:1-11에 더 짧게 나온다.",
+          "en": "In the Septuagint text consulted, the matter of verses 1-15 stands in 38:1-11 and is shorter."
+        }
+      ]
+    },
+    {
+      "id": "Exod.37.2",
+      "hebrew_sha256": "43cf839b35ea47718c5fb9505bc9e574fb56b86766a94f5e3d145115fcebdb50",
+      "translations": {
+        "ko": "그는 그것을 안팎으로 순금으로 입히고, 그 둘레에 금테를 둘렀다.",
+        "en": "He overlaid it with pure gold inside and outside, and he made a gold molding for it all around."
+      },
+      "reason_ko": "25:11과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.3",
+      "hebrew_sha256": "707236e58529ad425a2a293d7405c865413bd5f8b7024ecf46ae5a2da3939d02",
+      "translations": {
+        "ko": "궤에 달 금고리 네 개를 부어 만들어 궤의 네 발에 달았으니, 고리 둘은 이쪽에, 고리 둘은 저쪽에 있었다.",
+        "en": "He cast four gold rings for it, on its four feet: two rings on its one side and two rings on its other side."
+      },
+      "reason_ko": "25:12와 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어에는 \"달다\"라는 동사가 없이 \"그 네 발에\"라고만 한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.4",
+      "hebrew_sha256": "e5ed3221388b4b56cac8ce4e4f653372481e1bb0dded0624fbfa6b2eccbde376",
+      "translations": {
+        "ko": "그는 싯딤나무로 채를 만들어 금으로 입히고,",
+        "en": "He made poles of acacia wood and overlaid them with gold,"
+      },
+      "reason_ko": "25:13과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.5",
+      "hebrew_sha256": "b57c3acb6c9fa8d89b0a9de629c06264cd21ef0e3337a2ed8a0ed782d5d0aed7",
+      "translations": {
+        "ko": "그 채들을 궤 양쪽의 고리에 꿰어 궤를 멜 수 있게 하였다.",
+        "en": "and he put the poles into the rings on the sides of the ark, to carry the ark."
+      },
+      "reason_ko": "25:14와 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.6",
+      "hebrew_sha256": "cd4bdf15fe830bff71914547c12dca89ae4d6a0e3c247fa1f616b8b675da45bd",
+      "translations": {
+        "ko": "그는 순금으로 속죄판을 만들었다. 길이는 두 규빗 반, 너비는 한 규빗 반이었다.",
+        "en": "He made an atonement cover of pure gold: two and a half cubits its length and a cubit and a half its width."
+      },
+      "reason_ko": "25:17과 짝을 이룬다.",
+      "strongest_objection_ko": "כַּפֹּרֶת를 \"속죄\"와 이을지 단순히 \"덮개\"로 볼지 갈릴 수 있다. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.7",
+      "hebrew_sha256": "4be192b5f9b04c82999c7a74d6e13bdc61510aeb65f39e1a4dc2bfa9f64f5bd2",
+      "translations": {
+        "ko": "그는 금으로 그룹 둘을 만들었다. 그것들을 두들겨 만들되 속죄판의 양쪽 끝에 만들었다.",
+        "en": "And he made two cherubim of gold; of hammered work he made them, at the two ends of the atonement cover:"
+      },
+      "reason_ko": "25:18과 짝을 이룬다.",
+      "strongest_objection_ko": "מִקְשָׁה의 만드는 방식은 이 본문만으로 확정하기 어렵다. 두들겨 만든 것으로 본다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.8",
+      "hebrew_sha256": "253ee571d0a36e37eaadd58f6232cc4634a6da6950af3fbe8855849b05907ce3",
+      "translations": {
+        "ko": "그룹 하나는 이쪽 끝에, 그룹 하나는 저쪽 끝에 있었다. 그는 그룹들을 속죄판과 한 덩어리로 그 양쪽 끝에 만들었다.",
+        "en": "one cherub at this end and one cherub at that end; of one piece with the atonement cover he made the cherubim, at its two ends."
+      },
+      "reason_ko": "25:19와 짝을 이룬다.",
+      "strongest_objection_ko": "\"한 덩어리로\"는 히브리어 \"속죄판에서\"(מִן)의 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. 케티브 קצוותו, 케레 קְצוֹתָיו. 케레를 본문에 둔다. 둘 다 \"그 끝들\"이어서 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.9",
+      "hebrew_sha256": "e786bf0e24175f91693f22f87e852d6effd7aa14aa9ce4277b4d4490ed9b0561",
+      "translations": {
+        "ko": "그룹들은 날개를 위로 펼쳐 그 날개로 속죄판을 덮고, 얼굴은 서로 마주 보았다. 그룹들의 얼굴은 속죄판을 향하였다.",
+        "en": "The cherubim had their wings spread upward, screening the atonement cover with their wings, their faces toward one another; the faces of the cherubim were toward the atonement cover."
+      },
+      "reason_ko": "25:20과 짝을 이룬다.",
+      "strongest_objection_ko": "서로 마주 보는 것과 속죄판을 향하는 것이 어떻게 함께 되는지 본문은 그려 보이지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.10",
+      "hebrew_sha256": "b42dc8c94f7659c70b972ee21e08be564bfb367cb963655e042d4b3c26436482",
+      "translations": {
+        "ko": "그는 싯딤나무로 상을 만들었다. 길이는 두 규빗, 너비는 한 규빗, 높이는 한 규빗 반이었다.",
+        "en": "He made the table of acacia wood: two cubits its length, a cubit its width, and a cubit and a half its height."
+      },
+      "reason_ko": "25:23과 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어에는 주어가 따로 적혀 있지 않다. 1절의 브살렐로 이어 읽는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"순금으로\" 상을 만들었다고 한다.",
+          "en": "The Septuagint text consulted says that he made the table \"of pure gold.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.37.11",
+      "hebrew_sha256": "97a12aa51190fc22a15e8a37ac4e050a934f6335e8b00bab29ac721ed389cdd2",
+      "translations": {
+        "ko": "그것을 순금으로 입히고, 그 둘레에 금테를 둘렀다.",
+        "en": "He overlaid it with pure gold and made a gold molding for it all around."
+      },
+      "reason_ko": "25:24와 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.12",
+      "hebrew_sha256": "9c9989fdb7d76a45dbf29c345b060a1c8377c3f813bbdd0fe131430de82e756e",
+      "translations": {
+        "ko": "또 그 둘레에 손바닥 너비의 틀을 만들고, 그 틀 둘레에도 금테를 둘렀다.",
+        "en": "And he made a rim for it, a handbreadth wide, all around, and made a gold molding for its rim all around."
+      },
+      "reason_ko": "25:25와 짝을 이룬다.",
+      "strongest_objection_ko": "מִסְגֶּרֶת가 상판의 테두리인지 다리를 잇는 틀인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"틀\"은 또는 \"테두리\".",
+          "en": "\"Rim\" may also be \"frame.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.37.13",
+      "hebrew_sha256": "9b8a0c7858d2f616b36f7d309ca05aba6ef8f12d6d977832f80e085331d38d5e",
+      "translations": {
+        "ko": "상에 달 금고리 네 개를 부어 만들어, 그 고리들을 상의 네 다리의 네 모서리에 달았다.",
+        "en": "He cast four gold rings for it and put the rings on the four corners, those of its four legs."
+      },
+      "reason_ko": "25:26과 짝을 이룬다. 거기서는 \"만들다\", 여기서는 \"부어 만들다\"이다.",
+      "strongest_objection_ko": "없음. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.14",
+      "hebrew_sha256": "e0976b81effb3dc9f4b0d2ceefeeb26fe38ba5a783ed3c76fc33982ef3970cf5",
+      "translations": {
+        "ko": "고리들은 틀 가까이에 있어, 상을 메도록 채를 꿰는 자리가 되었다.",
+        "en": "The rings were next to the rim, housings for the poles, for carrying the table."
+      },
+      "reason_ko": "25:27과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.15",
+      "hebrew_sha256": "2fd8fcf7c68c0344b52f3a2858f8a29afd1716faf8b4b7befd4b6d099973516a",
+      "translations": {
+        "ko": "그는 싯딤나무로 상을 멜 채들을 만들어 금으로 입혔다.",
+        "en": "He made the poles of acacia wood and overlaid them with gold, for carrying the table."
+      },
+      "reason_ko": "25:28과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
