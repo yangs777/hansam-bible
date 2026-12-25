@@ -1,0 +1,363 @@
+{
+  "unit_id": "exod.35.19-35",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:29:37Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.35.19-35.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.35.19",
+        "question_ko": "MT \"성소에서 섬길 때 입을 세라드(שְׂרָד, 뜻이 확실하지 않음)의 옷\" 대 열어 본 칠십인역 \"그들이 섬길 때 입을 옷\". 칠십인역에서는 아론의 거룩한 옷이 먼저 나온다. 칠십인역은 절 끝에 기름과 향을 더 든다."
+      },
+      {
+        "verses": "Exod.35.22",
+        "question_ko": "MT \"남자들이 여자들과 함께(עַל) 왔다\" 대 열어 본 칠십인역 \"남자들이 여자들에게서 가져왔다\"(παρὰ τῶν γυναικῶν). 장신구도 MT는 네 가지, 칠십인역은 다섯 가지이다."
+      },
+      {
+        "verses": "Exod.35.23",
+        "question_ko": "MT는 청색·자주색·진홍색 실과 염소 털도 들지만, 열어 본 칠십인역의 이 절에는 이것들이 없고, 금 예물과 아마와 가죽이 나온다."
+      },
+      {
+        "verses": "Exod.35.28",
+        "question_ko": "MT \"등잔에 쓸 기름\"에 해당하는 말이 열어 본 칠십인역의 이 절에는 없다."
+      },
+      {
+        "verses": "Exod.35.30",
+        "question_ko": "MT \"여호와\" 대 열어 본 칠십인역 \"하나님\"(ὁ Θεὸς)."
+      },
+      {
+        "verses": "Exod.35.31",
+        "question_ko": "MT \"하나님의 영\" 대 열어 본 칠십인역 \"신적인 영\"(πνεῦμα θεῖον). 번역 방식의 차이일 수 있다."
+      },
+      {
+        "verses": "Exod.35.35",
+        "question_ko": "MT는 청색·자주색·진홍색 실과 아마 실을 들지만, 열어 본 칠십인역은 진홍색 실과 아마 실만 든다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:27:32.185591+00:00",
+        "excerpt": "Exod.35.21 כל איש אשר נשאו לבו וכל אשר נדבה רוחו אתו ; Exod.35.22 ויבאו האנשים על הנשים … חח ונזם וטבעת וכומז ; Exod.35.35 חרש וחשב ורקם … וארג (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 35 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO35.htm",
+        "accessed_utc": "2026-12-25T00:25:59Z",
+        "excerpt": "19 καὶ τὰς στολὰς τὰς ἁγίας Ἀαρὼν τοῦ ἱερέως, καὶ τὰς στολὰς ἐν αἷς λειτουργήσουσιν ἐν αὐταῖς, καὶ τοὺς χιτῶνας τοῖς υἱοῖς Ἀαρὼν τῆς ἱερατίας, καὶ τὸ ἔλαιον τοῦ χρίσματος, καὶ τὸ θυμίαμα τῆς συνθέσεως ; 22 Καὶ ἤνεγκαν οἱ ἄνδρες παρὰ τῶν γυναικῶν … σφραγίδας, καὶ ἐνώτια, καὶ δακτυλίους, καὶ ἐμπλόκια, καὶ περιδέξια ; 23 Καὶ πάντες ὅσοι ἤνεγκαν ἀφαιρέματα χρυσίου Κυρίῳ, καὶ παρʼ ᾧ εὑρέθη βύσσος· καὶ δέρματα ὑακίνθινα καὶ δέρματα κριῶν ἠρυθροδανωμένα ἤνεγκαν ; 28 καὶ τὰς συνθέσεις, καὶ εἰς τὸ ἔλαιον τῆς χρίσεως, καὶ τὴν συνθεσιν τοῦ θυμιάματος ; 30 ἀνακέκληκεν ὁ Θεὸς ἐξ ὀνόματος ; 31 πνεῦμα θεῖον σοφίας καὶ συνέσεως, καὶ ἐπιστήμης πάντων ; 35 τὰ ὑφαντὰ καὶ ποικιλτὰ ὑφάναι τῷ κοκκίνῳ, καὶ τῇ βύσσῳ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 22절은 누가 가져왔는지가 달라져 각주로 알린다. 나머지는 품목이나 호칭의 차이로 여기에만 적는다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "35:23 칠십인역 설명이 발췌와 어긋남",
+        "35:29 ko 주어",
+        "35:24 ko 빠진 말",
+        "35:22 ko/en 구문",
+        "35:23 ko \"이나\"",
+        "35:21 ko/en 차이와 더한 말",
+        "35:31 이문 빠짐",
+        "35:34 en"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "더함",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "35:29 \"모세를 통하여\"의 자리",
+        "35:28 ko",
+        "35:19 ko \"과\"와 이문 설명",
+        "35:34 ko",
+        "35:22 장신구 이름 ko/en",
+        "35:21·22·23·24·29 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.35.19",
+      "hebrew_sha256": "92df7cc340a0775258d69b921a3602f4e3c09517c21c80e633684f2d77aae9d0",
+      "translations": {
+        "ko": "성소에서 섬길 때 입을 짜서 만든 옷, 제사장 아론의 거룩한 옷과, 제사장으로 섬길 때 입을 그의 아들들의 옷입니다.\"",
+        "en": "the woven garments for ministering in the holy place, the holy garments for Aaron the priest, and the garments of his sons for serving as priests.\""
+      },
+      "reason_ko": "31:10의 말과 맞춘다. 35:4에서 시작한 말이 여기서 끝난다.",
+      "strongest_objection_ko": "שְׂרָד의 뜻은 확실하지 않으며 \"짜서 만든\"은 추정이다. 여기서는 둘째 옷 앞에 \"과\"(וְ)가 없어, 같은 옷을 다시 말하는 것으로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"짜서 만든\"으로 옮긴 히브리어의 뜻은 확실하지 않다.",
+          "en": "The meaning of the Hebrew word rendered \"woven\" is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.35.20",
+      "hebrew_sha256": "fe9ffecd82893f95d83db1284b607a11269dc6029cc3f5e166e2e18c286ffbcb",
+      "translations": {
+        "ko": "이스라엘 자손의 온 회중이 모세 앞에서 물러나왔다.",
+        "en": "Then the whole congregation of the children of Israel went out from before Moses."
+      },
+      "reason_ko": "1절의 모임이 흩어진다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.21",
+      "hebrew_sha256": "aa1b8bd83c3e5e0a6e1543cace792c2c0f6b6201fba28fce1a41458826971822",
+      "translations": {
+        "ko": "그리고 마음이 움직인 사람이 모두 왔고, 영이 북돋운 사람이 모두 회막의 일과 그 모든 섬김과 거룩한 옷을 위하여 여호와의 예물을 가져왔다.",
+        "en": "And they came, everyone whose heart lifted him up, and everyone whose spirit moved him brought YHWH's contribution for the work of the tent of meeting, for all its service, and for the holy garments."
+      },
+      "reason_ko": "\"마음이 그를 들어 올리다\"와 \"영이 그를 북돋우다\"가 짝을 이룬다.",
+      "strongest_objection_ko": "רוּחַ는 \"영\"이면서 사람의 \"마음, 기운\"이다. 여기서는 사람 자신의 것이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.22",
+      "hebrew_sha256": "a7c0947bd3b94cc6d9a212b4c0f56adbcffab00894db4b4917554914b613c08d",
+      "translations": {
+        "ko": "남자들이 여자들과 함께 왔다. 마음에서 우러난 사람은 모두 장식 핀과 고리와 인장 반지와 목걸이 같은 온갖 금붙이를 가져왔고, 여호와께 금을 흔들어 바치는 제물로 드린 사람도 모두 그리하였다.",
+        "en": "The men came along with the women. All whose hearts were willing brought brooches, rings, signet rings, and necklaces, every kind of gold article; and so did everyone who presented a wave offering of gold to YHWH."
+      },
+      "reason_ko": "תְּנוּפָה는 29:24의 말과 맞춘다.",
+      "strongest_objection_ko": "장신구 이름은 확실하지 않으며, 특히 כּוּמָז는 드문 말이다. נֶזֶם은 32:2에서는 귀에 거는 고리였다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "장신구 이름은 정확한 뜻이 확실하지 않다.",
+          "en": "The exact meaning of the names of the ornaments is uncertain."
+        },
+        {
+          "ko": "열어 본 칠십인역은 \"남자들이 여자들에게서 가져왔다\".",
+          "en": "The Septuagint text consulted has \"the men brought from the women.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.35.23",
+      "hebrew_sha256": "734abbcf0ec08ac7147f85578c8459e945d88a4b9dd4fc6a562dfb85c7641ef2",
+      "translations": {
+        "ko": "청색 실이나 자주색 실이나 진홍색 실이나 고운 아마포나 염소 털이나 붉게 물들인 숫양 가죽이나 타하쉬 가죽을 가진 사람은 저마다 그것을 가져왔다.",
+        "en": "And everyone who had with him blue, purple, or scarlet yarn, fine linen, goats' hair, rams' skins dyed red, or tachash skins brought them."
+      },
+      "reason_ko": "35:6-7의 물건이다.",
+      "strongest_objection_ko": "히브리어는 \"그에게서 발견된\"이다. \"가진\"은 풀이이다. 히브리어는 모두 \"과\"로 이으나 24절과 같은 까닭으로 \"이나\"로 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.24",
+      "hebrew_sha256": "fdb46ef4fa1412485d3430624d2b0f0f3a98e3a9b6f9eb44426c528f93b22314",
+      "translations": {
+        "ko": "은이나 청동을 예물로 바치는 사람은 모두 그것을 여호와의 예물로 가져왔고, 섬기는 일의 어떤 작업에든 쓸 싯딤나무를 가진 사람도 모두 그것을 가져왔다.",
+        "en": "Everyone who made a contribution of silver or bronze brought it as YHWH's contribution; and everyone who had with him acacia wood, for any work of the service, brought it."
+      },
+      "reason_ko": "35:5, 7의 물건이다.",
+      "strongest_objection_ko": "히브리어는 \"은과 청동\"이다. 바치는 사람마다 둘 가운데 하나일 수 있어 \"이나\"로 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.25",
+      "hebrew_sha256": "0ecbb6972ba5e6c2f49a5f1841bca54be55859a707fa7ed0e7904e79828d6d68",
+      "translations": {
+        "ko": "마음이 지혜로운 여자는 모두 손수 실을 자아, 자은 청색 실과 자주색 실과 진홍색 실과 고운 아마 실을 가져왔다.",
+        "en": "Every woman who was wise of heart spun with her own hands, and they brought what they had spun: the blue, the purple, the scarlet yarn, and the fine linen."
+      },
+      "reason_ko": "\"마음이 지혜로운\"(28:3)을 여기서는 여자에게 쓴다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.26",
+      "hebrew_sha256": "a63349aa8b5e40748d2cc731f666cfaa6f0b55c96d529ee36b4699c442b93c40",
+      "translations": {
+        "ko": "또 지혜로 마음이 움직인 여자들은 모두 염소 털로 실을 자았다.",
+        "en": "And all the women whose hearts lifted them up in wisdom spun the goats' hair."
+      },
+      "reason_ko": "21절의 \"마음이 들어 올리다\"가 다시 나온다.",
+      "strongest_objection_ko": "\"지혜로\"가 마음이 움직임에 걸리는지 실을 자음에 걸리는지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.27",
+      "hebrew_sha256": "b2fbafc5fb267f24a112afaa35a66e415247dece71b0f751913c624ff3030ebd",
+      "translations": {
+        "ko": "지도자들은 에봇과 가슴받이에 쓸 쇼함 보석과 박아 넣을 보석을 가져왔고,",
+        "en": "The leaders brought the shoham stones and the stones for setting, for the ephod and for the breastpiece,"
+      },
+      "reason_ko": "נָשִׂיא는 16:22, 34:31처럼 \"지도자\"로 옮긴다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.28",
+      "hebrew_sha256": "b994dbccb3957b4ecc2cf5440412550d6a8f05241215c701458b64adf0fed6d9",
+      "translations": {
+        "ko": "향료와 기름도 가져왔다. 등잔을 켜고, 기름 붓는 데 쓸 기름을 만들고, 향기로운 향을 만드는 데 쓸 것이었다.",
+        "en": "and the spices and the oil, for the light and for the anointing oil and for the fragrant incense."
+      },
+      "reason_ko": "35:8의 물건이다.",
+      "strongest_objection_ko": "향료와 기름이 세 쓰임에 어떻게 나뉘는지는 밝히지 않는다. \"켜고\"와 \"만들고\"는 풀어 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.29",
+      "hebrew_sha256": "8f5013dd1e44e1348c06885ba449236c554dee4d340763b4e80df1fe76423315",
+      "translations": {
+        "ko": "여호와께서 만들라고 모세를 통하여 명령하신 모든 일을 위하여 가져오도록 마음이 북돋운 모든 남자와 여자, 곧 이스라엘 자손이 여호와께 자원하는 예물을 가져왔다.",
+        "en": "Every man and woman whose heart moved them to bring for all the work that YHWH had commanded through Moses to be done: the children of Israel brought it as a freewill offering to YHWH."
+      },
+      "reason_ko": "21절부터의 이야기를 맺는다.",
+      "strongest_objection_ko": "\"모든 남자와 여자\"와 \"이스라엘 자손\"이 저마다 주어처럼 놓여 있다. 뒤의 말이 앞의 말을 다시 가리키는 것으로 본다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.30",
+      "hebrew_sha256": "1ac4ba7c650af205c7985fac0b1c5afd8b080fcd08cd784b4cc1b2a170734593",
+      "translations": {
+        "ko": "모세가 이스라엘 자손에게 말하였다. \"보십시오, 여호와께서 유다 지파 사람 브살렐, 곧 훌의 손자이며 우리라는 사람의 아들을 이름을 들어 부르시고,",
+        "en": "Then Moses said to the children of Israel, \"See, YHWH has called by name Bezalel son of Uri, son of Hur, of the tribe of Judah,"
+      },
+      "reason_ko": "31:2의 말을 모세가 백성에게 전한다.",
+      "strongest_objection_ko": "히브리어는 \"우리의 아들, 훌의 아들\"이다. \"라는 사람\"은 이름이 대명사로 읽히지 않도록 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.31",
+      "hebrew_sha256": "08e1fff594e4d13c6b5013f26b9161eea315ff6ca7ecb94d480a3cbd3677e095",
+      "translations": {
+        "ko": "그를 하나님의 영으로 채워, 지혜와 총명과 지식과 온갖 일솜씨를 갖추게 하셨습니다.",
+        "en": "and has filled him with the spirit of God, with wisdom, with understanding, with knowledge, and with every kind of craft,"
+      },
+      "reason_ko": "31:3과 맞춘다.",
+      "strongest_objection_ko": "רוּחַ אֱלֹהִים을 \"신적인 재능\"으로 보는 이해도 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"신적인 영\".",
+          "en": "Or \"a divine spirit.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.35.32",
+      "hebrew_sha256": "9ae671ac1a532abc824dc34ba963fad7977c41e4f392f099bfc160d82179083a",
+      "translations": {
+        "ko": "그리하여 그가 솜씨 있는 것을 고안하여 금과 은과 청동으로 만들고,",
+        "en": "and to think out designs, working in gold, in silver, and in bronze,"
+      },
+      "reason_ko": "31:4와 맞춘다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.33",
+      "hebrew_sha256": "9a2d705e5e50e514c5a37f41b6829f440db3f8025276b89af21e094864ca5958",
+      "translations": {
+        "ko": "박아 넣을 보석을 깎고 나무를 새기며, 솜씨 있는 온갖 일을 하게 하셨습니다.",
+        "en": "and in the craft of stone for settings and the craft of wood, doing every work of skilled design."
+      },
+      "reason_ko": "31:5와 비슷하나 끝에 מַחֲשָׁבֶת가 더 있다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.34",
+      "hebrew_sha256": "288a8fd03d4ea21601073241a9fd2017224a4eb044332e790ac42f36f0d496b2",
+      "translations": {
+        "ko": "또 그의 마음에 가르치는 힘도 주셨으니, 그 사람과 오홀리압 두 사람에게 주셨습니다. 오홀리압은 단 지파 사람 아히사막의 아들입니다.",
+        "en": "And he has put it in his heart to teach, in his and in that of Oholiab son of Ahisamach, of the tribe of Dan."
+      },
+      "reason_ko": "31장에는 없던 \"가르침\"이 나온다.",
+      "strongest_objection_ko": "히브리어는 \"그의 마음에 가르치기를 주셨다\"이다. \"힘\"은 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.35",
+      "hebrew_sha256": "ea0123e0f295ee205588b94bdf7b44415c8f0c306f7ef73964bb9da7b82167fd",
+      "translations": {
+        "ko": "여호와께서 그들을 지혜로운 마음으로 채워, 장인과 정교하게 짜는 이의 온갖 일과, 청색 실과 자주색 실과 진홍색 실과 고운 아마 실로 수놓는 이의 일과, 천 짜는 이의 일을 하게 하셨습니다. 그들은 온갖 일을 하며 솜씨 있는 것을 고안하는 사람들입니다.",
+        "en": "He has filled them with wisdom of heart to do every work of the craftsman and of the skilled weaver, of the embroiderer in blue, purple, and scarlet yarn and in fine linen, and of the weaver, as doers of every kind of work and devisers of designs."
+      },
+      "reason_ko": "חֹשֵׁב, רֹקֵם, אֹרֵג는 26:1, 26:36, 28:32의 말과 맞춘다.",
+      "strongest_objection_ko": "חָרָשׁ는 돌, 나무, 쇠를 다루는 이를 두루 가리킨다. 28:11에서는 보석을 새기는 이였다.",
+      "current_opinion_ko": "모세의 말은 36:1까지 이어지는 것으로 보아 따옴표를 닫지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
