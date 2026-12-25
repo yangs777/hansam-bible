@@ -1,0 +1,478 @@
+{
+  "unit_id": "exod.29.24-46",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:17:34Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.29.24-46.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.29.24-25",
+        "question_ko": "MT \"흔들다, 흔들어 바치는 제물\" 대 열어 본 칠십인역 \"따로 떼다\"(ἀφοριεῖς … ἀφόρισμα). MT \"제단에서 번제물 위에\" 대 칠십인역 \"번제 제단 위에\"."
+      },
+      {
+        "verses": "Exod.29.36",
+        "question_ko": "MT לַיּוֹם \"날마다/그날에\" 대 열어 본 칠십인역 \"정결하게 하는 날에\"(τῇ ἡμέρᾳ τοῦ καθαρισμοῦ)."
+      },
+      {
+        "verses": "Exod.29.38",
+        "question_ko": "열어 본 칠십인역에는 \"흠 없는\"(ἀμώμους)과 \"늘 드리는 제물\"(κάρπωμα ἐνδελεχισμοῦ)이 더 있다."
+      },
+      {
+        "verses": "Exod.29.42",
+        "question_ko": "MT \"내가 너희와 만나\"(אִוָּעֵד לָכֶם) 대 열어 본 칠십인역 \"내가 너에게 알려질\"(γνωσθήσομαί σοι)."
+      },
+      {
+        "verses": "Exod.29.43",
+        "question_ko": "MT \"(그곳이) 거룩해질 것이다\"(וְנִקְדַּשׁ, 3인칭, 주어 없음) 대 열어 본 칠십인역 \"내가 거룩히 여김을 받을 것이다\"(ἁγιασθήσομαι, 1인칭). 앞의 MT \"만날 것이다\"도 칠십인역은 τάξομαι \"정하겠다, 명하겠다\"이다."
+      },
+      {
+        "verses": "Exod.29.45-46",
+        "question_ko": "MT \"머물다\"(שׁכן) 대 열어 본 칠십인역 \"부름을 받다\"(ἐπικληθήσομαι, ἐπικληθῆναι). 46절 끝의 \"나는 여호와 그들의 하나님이다\"도 열어 본 칠십인역에서는 \"그들의 하나님이 되려고\"이다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:14:49.714060+00:00",
+        "excerpt": "Exod.29.36 תעשה ליום על הכפרים וחטאת על המזבח ; Exod.29.42 אשר אועד לכם שמה לדבר אליך שם ; Exod.29.43 ונעדתי שמה … ונקדש בכבדי (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 29 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO29.htm",
+        "accessed_utc": "2026-12-25T00:11:57Z",
+        "excerpt": "24 ἀφοριεῖς αὐτὰ ἀφόρισμα ἔναντι Κυρίου ; 25 ἐπὶ τὸ θυσιαστήριον τῆς ὁλοκαυτώσεως ; 36 τῇ ἡμέρᾳ τοῦ καθαρισμοῦ ; 38 ἀμνοὺς ἐνιαυσίους ἀμώμους δύο τὴν ἡμέραν ἐπὶ τὸ θυσιαστήριον ἐνδελεχῶς, κάρπωμα ἐνδελεχισμοῦ ; 42 ἐν οἷς γνωσθήσομαί σοι ἐκεῖθεν, ὥστε λαλῆσαί σοι ; 43 Καὶ τάξομαι ἐκεῖ τοῖς υἱοῖς Ἰσραὴλ, καὶ ἁγιασθήσομαι ἐν δόξῃ μου ; 45 Καὶ ἐπικληθήσομαι ἐν τοῖς υἱοῖς Ἰσραὴλ ; 46 ἐπικληθῆναι αὐτοῖς, καὶ εἶναι αὐτῶν Θεός",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 42, 43, 45-46절의 차이는 뜻이 달라지는 것이어서 43절과 45절은 각주로 알린다. 다른 히브리어 본문에서 왔는지 번역자의 풀이인지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "29:26-27 ko 누구의 것인지가 달라짐",
+        "29:24 각주가 27-28절 말과 겹침",
+        "29:41 접미사 설명, ko/en",
+        "29:45 각주 ko/en 차이",
+        "29:36·24·25 이문 빠짐",
+        "29:43 \"그곳\"은 더한 말",
+        "29:38 발췌의 줄임",
+        "29:29 각주"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "더함",
+        "각주로 밝힘",
+        "구절을 채움",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "29:27 빠진 말",
+        "29:33 ko 수동",
+        "29:40 en 에바",
+        "29:43 주어",
+        "29:39-40 같은 말의 불일치",
+        "29:33·35 관용구 각주 없음",
+        "29:43 칠십인역 τάξομαι"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "더함",
+        "더함"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.29.24",
+      "hebrew_sha256": "055d0d4c8b273040d28246c40a45fd61783d9633699333ba4a5fcae5b846ed03",
+      "translations": {
+        "ko": "그 모든 것을 아론의 두 손바닥과 그의 아들들의 두 손바닥에 올려놓고, 여호와 앞에서 그것들을 흔들어 바치는 제물로 흔들어라.",
+        "en": "You are to set all of it on the palms of Aaron and on the palms of his sons, and wave them as a wave offering before YHWH."
+      },
+      "reason_ko": "22-23절의 부위와 빵이다.",
+      "strongest_objection_ko": "תְּנוּפָה가 흔드는 동작인지 들어 올려 바치는 것인지 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"높이 들어 보이는 제물로 드려라\".",
+          "en": "Or \"present them as an elevation offering.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.25",
+      "hebrew_sha256": "cd6fdf381fea26b7e396cf7adc6b6e03972e5b758484e8e436ed01f1559342dd",
+      "translations": {
+        "ko": "그런 다음 그것들을 그들의 손에서 받아, 제단에서 번제물 위에 얹어 살라 연기로 올려라. 여호와 앞에 향기로운 냄새가 되게 하여라. 그것은 여호와께 살라 바치는 제물이다.",
+        "en": "Then you are to take them from their hands and turn them into smoke on the altar, on top of the burnt offering, for a pleasing aroma before YHWH; it is an offering by fire to YHWH."
+      },
+      "reason_ko": "18절의 말을 되풀이한다.",
+      "strongest_objection_ko": "עַל־הָעֹלָה는 \"번제물과 함께\"로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.26",
+      "hebrew_sha256": "0d324fd4a1447debff4f88b0a2bf8e5f903f67bfffcbdce77a492107705010cd",
+      "translations": {
+        "ko": "아론의 것인 위임식 숫양의 가슴을 가져다가 여호와 앞에서 흔들어 바치는 제물로 흔들어라. 그것은 네 몫이 될 것이다.",
+        "en": "You are to take the breast of the ram of ordination that is Aaron's and wave it as a wave offering before YHWH; and it is to be your portion."
+      },
+      "reason_ko": "\"네 몫\"은 이 의식을 맡은 모세의 몫이다.",
+      "strongest_objection_ko": "28절에서 가슴과 넓적다리가 아론의 몫이 되는 것과 달라 보인다. 본문은 둘을 따로 설명하지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.27",
+      "hebrew_sha256": "ad4cb0f7bed2a0b62be6a25e57a2e3d1a507c92d19c849d5272ae3fb6d61ddc7",
+      "translations": {
+        "ko": "너는 위임식의 숫양 가운데서, 곧 아론의 것과 그의 아들들의 것 가운데서, 흔들어 바치는 제물로 흔든 가슴과 들어 바치는 제물로 들어 올린 넓적다리를 거룩하게 구별하여라.",
+        "en": "You are to consecrate the breast of the wave offering, which was waved, and the thigh of the contribution, which was lifted up, from the ram of ordination, from what is Aaron's and from what is his sons'."
+      },
+      "reason_ko": "תְּרוּמָה는 25:2에서 \"예물/contribution\"으로 옮긴 말이다. 여기서는 \"들어 올린\"(הוּרָם)과 짝을 이룬다.",
+      "strongest_objection_ko": "한국어가 25:2의 \"예물\"과 달라진다.",
+      "current_opinion_ko": "동사와 짝을 살리려고 \"들어 바치는 제물\"로 옮긴다.",
+      "reconsider_if_ko": "28절과 30:13의 같은 말을 함께 볼 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.28",
+      "hebrew_sha256": "514846e36e0221658db94a56414b49b2d13f51c241e2a4227e59598071362e35",
+      "translations": {
+        "ko": "그것은 이스라엘 자손에게서 아론과 그의 아들들이 받을 영원한 몫이다. 그것은 들어 바치는 제물이기 때문이다. 그것은 이스라엘 자손이 바치는 화목제물 가운데서 들어 바치는 제물, 곧 여호와께 들어 바치는 그들의 제물이 되어야 한다.",
+        "en": "It is to belong to Aaron and his sons as a perpetual due from the children of Israel, for it is a contribution. A contribution it is to be from the children of Israel, from the sacrifices of their peace offerings, their contribution to YHWH."
+      },
+      "reason_ko": "חֹק은 여기서 정해진 몫이다.",
+      "strongest_objection_ko": "\"영원한 규례\"로도 옮길 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"영원한 규례\".",
+          "en": "Or \"a statute forever.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.29",
+      "hebrew_sha256": "3ed7f919d073b97cfe586ac02289150ffb81fe32a3d14219ac7d40da23ebd05e",
+      "translations": {
+        "ko": "아론의 거룩한 옷은 그의 뒤를 이을 아들들의 것이 되어야 한다. 그들은 그 옷을 입고 기름 부음을 받고 직분을 맡아야 한다.",
+        "en": "Aaron's holy garments are to pass to his sons after him, for them to be anointed in and ordained in."
+      },
+      "reason_ko": "\"손을 채우다\"를 28:41처럼 풀어 옮긴다.",
+      "strongest_objection_ko": "בָּהֶם은 \"그 옷을 입고\" 또는 \"그 옷으로\"이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"그것들을 입고 그들의 손을 채우다\".",
+          "en": "Hebrew \"to fill their hand in them.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.30",
+      "hebrew_sha256": "7c4f551b23fdaf20fa2a80b2a38ba27af5ccb17e822c5349bd26fa0424ae84cd",
+      "translations": {
+        "ko": "그의 아들들 가운데서 그를 이어 제사장이 되어, 성소에서 섬기려고 회막에 들어가는 이는 이레 동안 그 옷을 입어야 한다.",
+        "en": "Seven days the one of his sons who is priest in his place, who comes into the tent of meeting to minister in the holy place, is to wear them."
+      },
+      "reason_ko": "대제사장직을 잇는 아들을 말한다.",
+      "strongest_objection_ko": "아들 하나인지 여러 대의 후손인지는 문맥으로 헤아린다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.31",
+      "hebrew_sha256": "9af130643253916429ef7a859c5ec1618deca322d4998519e0a0c08a5067b8fd",
+      "translations": {
+        "ko": "위임식의 숫양을 가져다가 그 고기를 거룩한 곳에서 삶아라.",
+        "en": "You are to take the ram of ordination and boil its flesh in a holy place."
+      },
+      "reason_ko": "태우지 않은 나머지 고기이다.",
+      "strongest_objection_ko": "거룩한 곳이 어디인지는 32절의 회막 어귀로 헤아린다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.32",
+      "hebrew_sha256": "74bfb576bb2c091eebd412f787f8cb82b85683878235c75ca9f4b71848933f87",
+      "translations": {
+        "ko": "아론과 그의 아들들은 회막 어귀에서 그 숫양의 고기와 바구니에 있는 빵을 먹어야 한다.",
+        "en": "Aaron and his sons are to eat the ram's flesh and the bread that is in the basket, at the entrance of the tent of meeting."
+      },
+      "reason_ko": "3절의 바구니이다.",
+      "strongest_objection_ko": "23절에서 덜어 낸 나머지 빵인지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.33",
+      "hebrew_sha256": "df70a47899218fbbde43464e457b78d3cb85600da5f2f999799fe7f0d94f9c64",
+      "translations": {
+        "ko": "그들은 자기들이 직분을 받고 거룩하게 구별되도록 속죄하는 데 쓰인 그것들을 먹어야 한다. 다른 사람은 먹지 못한다. 그것들은 거룩하기 때문이다.",
+        "en": "They are to eat those things by which atonement was made, to ordain them and to consecrate them; but no outsider is to eat of them, for they are holy."
+      },
+      "reason_ko": "זָר는 여기서 제사장 집안이 아닌 사람이다.",
+      "strongest_objection_ko": "כֻּפַּר의 뜻이 \"속죄\"인지 \"정결하게 함\"인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"직분을 받다\"는 히브리어로 \"손을 채우다\"이다.",
+          "en": "\"Ordain\" is literally \"fill their hand.\""
+        },
+        {
+          "ko": "\"다른 사람\"은 제사장이 아닌 사람을 말한다.",
+          "en": "\"Outsider\" here means anyone who is not a priest."
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.34",
+      "hebrew_sha256": "59d32fe9f3af43cd2042bf516e169e3247116f829556ffcb5ac13e145d4428f4",
+      "translations": {
+        "ko": "위임식의 고기나 빵이 아침까지 남으면, 그 남은 것을 불에 태워라. 그것은 거룩하므로 먹어서는 안 된다.",
+        "en": "If any of the flesh of the ordination or any of the bread is left until morning, you are to burn what is left in the fire; it is not to be eaten, for it is holy."
+      },
+      "reason_ko": "12:10과 말이 이어진다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.35",
+      "hebrew_sha256": "6e280d74d0cbeffa8caa0c066eed83bf8928b94f943e48399458b7c596a52fa8",
+      "translations": {
+        "ko": "너는 내가 너에게 명령한 모든 것대로 아론과 그의 아들들에게 그렇게 하여라. 이레 동안 그들에게 직분을 맡기는 의식을 행하여라.",
+        "en": "So you are to do for Aaron and his sons, according to all that I have commanded you; seven days you are to take to ordain them."
+      },
+      "reason_ko": "30절의 이레와 이어진다.",
+      "strongest_objection_ko": "날마다 같은 의식을 되풀이하는지는 밝히지 않는다. \"의식을 행하여라\"는 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"그들의 손을 채워라\".",
+          "en": "Hebrew \"you are to fill their hand.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.36",
+      "hebrew_sha256": "5e8dcf3365d5ef4819e6176c988a452b2f8c3a4140a0f186c02db208ef5e0bc3",
+      "translations": {
+        "ko": "날마다 속죄를 위하여 황소 한 마리를 속죄제물로 바쳐라. 제단을 위하여 속죄할 때에 제단을 정결하게 하고, 제단에 기름을 부어 거룩하게 구별하여라.",
+        "en": "A bull as a sin offering you are to offer each day, for atonement. You are to purify the altar when you make atonement for it, and you are to anoint it to consecrate it."
+      },
+      "reason_ko": "חִטֵּא는 \"죄를 없애다, 정결하게 하다\"이다.",
+      "strongest_objection_ko": "לַיּוֹם은 \"날마다\" 또는 \"그날에\"로 읽을 수 있다. 이레와 이어지므로 \"날마다\"로 본다. 열어 본 칠십인역은 \"정결하게 하는 날에\"이다. 가운데 말은 \"제단 위에 속죄제물을 바쳐라\"로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그날에\".",
+          "en": "Or \"on that day.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.37",
+      "hebrew_sha256": "8654068001118ed44c713e7284c8d522d0796af149bfc9fab3b0d50ee42354e1",
+      "translations": {
+        "ko": "이레 동안 제단을 위하여 속죄하고 그것을 거룩하게 구별하여라. 그러면 제단은 지극히 거룩한 것이 될 것이다. 제단에 닿는 것은 무엇이든지 거룩해질 것이다.",
+        "en": "Seven days you are to make atonement for the altar and consecrate it. Then the altar will be most holy; whatever touches the altar will become holy."
+      },
+      "reason_ko": "הַנֹּגֵעַ는 물건이나 사람을 다 가리킬 수 있다.",
+      "strongest_objection_ko": "\"제단에 닿으려는 이는 거룩해야 한다\"는 명령으로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"제단에 닿는 사람은 누구나 거룩해야 한다\".",
+          "en": "Or \"whoever touches the altar must be holy.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.38",
+      "hebrew_sha256": "cf501d5899a23fc0e0aabe868dcecec6801b630810fa72c7746697650fed2557",
+      "translations": {
+        "ko": "네가 제단 위에 바칠 것은 이러하다. 일 년 된 어린 양 두 마리를 날마다 늘 바쳐라.",
+        "en": "Now this is what you are to offer on the altar: two lambs a year old, day by day, always."
+      },
+      "reason_ko": "위임식이 끝나고 날마다 드리는 제사로 넘어간다.",
+      "strongest_objection_ko": "히브리어에는 \"바쳐라\"가 한 번뿐이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.39",
+      "hebrew_sha256": "d3bda5c6ef6e6c921f905627977b0394e77541d5155b98d5bf1f67e06d7ddab5",
+      "translations": {
+        "ko": "첫째 어린 양은 아침에 바치고, 둘째 어린 양은 해 질 무렵에 바쳐라.",
+        "en": "The first lamb you are to offer in the morning, and the second lamb you are to offer at twilight."
+      },
+      "reason_ko": "\"해 질 무렵\"은 12:6과 맞춘다.",
+      "strongest_objection_ko": "בֵּין הָעַרְבָּיִם의 정확한 때는 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.40",
+      "hebrew_sha256": "a4860d091919611be7f7663fb43bb8f38ba2fe00ba21fb9b416112dda076edbe",
+      "translations": {
+        "ko": "첫째 어린 양에는 찧어 낸 기름 사분의 일 힌을 섞은 고운 가루 십분의 일 에바와, 부어 드리는 제물로 포도주 사분의 일 힌을 함께 바쳐라.",
+        "en": "With the first lamb there is to be a tenth of an ephah of fine flour mixed with a quarter of a hin of beaten oil, and as a drink offering a quarter of a hin of wine."
+      },
+      "reason_ko": "힌은 액체의 부피이다. 찧어 낸 기름은 27:20의 말이다.",
+      "strongest_objection_ko": "히브리어는 \"십분의 일\"(עִשָּׂרֹן)이라고만 한다. \"에바\"는 16:36에 견주어 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"십분의 일\". 에바의 십분의 일로 본다.",
+          "en": "Hebrew \"a tenth,\" taken as a tenth of an ephah."
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.41",
+      "hebrew_sha256": "7b1c26ba3a5603b7d26743fb62474c237846c845593432ee44ccdd8320fb23d1",
+      "translations": {
+        "ko": "둘째 어린 양은 해 질 무렵에 바치되, 아침의 곡식 제물과 부어 드리는 제물과 같은 것을 함께 바쳐, 향기로운 냄새가 되게 하여라. 그것은 여호와께 살라 바치는 제물이다.",
+        "en": "The second lamb you are to offer at twilight; you are to offer with it a grain offering and its drink offering like those of the morning, for a pleasing aroma, an offering by fire to YHWH."
+      },
+      "reason_ko": "מִנְחָה는 여기서 곡식 제물이다.",
+      "strongest_objection_ko": "접미사는 여성형이어서 문법으로는 곡식 제물(מִנְחָה)과 맞지만, 뜻으로는 어린 양에 딸린 제물로도 읽힌다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.42",
+      "hebrew_sha256": "0a099402ffd166d517afa814bc2f9ba8a5342e55b9bf6b00457e3cbffc6e10ee",
+      "translations": {
+        "ko": "이것은 너희가 대대로 여호와 앞, 회막 어귀에서 늘 바칠 번제물이다. 내가 거기서 너희와 만나, 거기서 너에게 말하겠다.",
+        "en": "It is to be a regular burnt offering throughout your generations, at the entrance of the tent of meeting before YHWH, where I will meet with you all, to speak to you there."
+      },
+      "reason_ko": "\"만나다\"(נוֹעַד)는 \"회막\"(אֹהֶל מוֹעֵד)과 이어지는 말이다.",
+      "strongest_objection_ko": "\"너희\"에서 \"너\"로 바뀐다. 영어는 앞의 \"너희\"를 \"you all\"로 나타낸다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.43",
+      "hebrew_sha256": "dd4c5d988b89fc6e13a7b018d58e29265717ff9a1bdfb13f300862186d47ddeb",
+      "translations": {
+        "ko": "내가 거기서 이스라엘 자손과 만날 것이며, 그곳은 내 영광으로 거룩해질 것이다.",
+        "en": "There I will meet with the children of Israel, and the place will be made holy by my glory."
+      },
+      "reason_ko": "נִקְדַּשׁ의 주어를 그 장소로 본다.",
+      "strongest_objection_ko": "히브리어에 주어가 드러나 있지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어에는 주어가 드러나 있지 않다. \"그곳\"은 문맥으로 더한 말이다.",
+          "en": "Hebrew does not state the subject; \"the place\" is supplied from context."
+        },
+        {
+          "ko": "열어 본 칠십인역은 \"나는 내 영광으로 거룩히 여김을 받을 것이다\".",
+          "en": "The Septuagint text consulted has \"I will be hallowed in my glory.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.44",
+      "hebrew_sha256": "2eea168a1651a3fa9656f6f7e2d1f7346567c932338792a7fa9aba2285e641b0",
+      "translations": {
+        "ko": "내가 회막과 제단을 거룩하게 구별하겠다. 아론과 그의 아들들도 거룩하게 구별하여 나의 제사장으로 섬기게 하겠다.",
+        "en": "I will consecrate the tent of meeting and the altar; Aaron too and his sons I will consecrate, to serve me as priests."
+      },
+      "reason_ko": "모세가 하던 \"거룩하게 구별하다\"를 여호와가 하신다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.45",
+      "hebrew_sha256": "96ce2fc85146607be986f7505be1ff31ed690a9602a622367adbdbd7b17acd6c",
+      "translations": {
+        "ko": "내가 이스라엘 자손 가운데 머물며 그들의 하나님이 되겠다.",
+        "en": "I will dwell among the children of Israel, and I will be God to them."
+      },
+      "reason_ko": "25:8의 \"머물다\"와 6:7의 말이 이어진다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"머물다\" 대신 \"이스라엘 자손 가운데서 부름을 받겠다\".",
+          "en": "Instead of \"dwell,\" the Septuagint text consulted has \"be called upon among the children of Israel.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.46",
+      "hebrew_sha256": "b9dbae33e80848786a6dcd1005cf1f03afa88e848a534ebfa5170db76b9400d4",
+      "translations": {
+        "ko": "그러면 그들은 내가 여호와 그들의 하나님, 곧 그들 가운데 머물려고 그들을 이집트 땅에서 이끌어 낸 이임을 알 것이다. 나는 여호와 그들의 하나님이다.",
+        "en": "And they will know that I am YHWH their God, who brought them out of the land of Egypt so that I might dwell among them. I am YHWH their God."
+      },
+      "reason_ko": "이끌어 낸 목적이 \"머묾\"으로 드러난다.",
+      "strongest_objection_ko": "לְשָׁכְנִי는 목적뿐 아니라 \"머물면서\"로도 볼 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
