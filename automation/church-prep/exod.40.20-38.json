@@ -1,0 +1,378 @@
+{
+  "unit_id": "exod.40.20-38",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:39:40Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.40.20-38.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.40.20",
+        "question_ko": "MT \"속죄판을 궤 위에 얹었다\"가 열어 본 칠십인역의 이 절에는 없다. 채도 MT는 \"궤에\"(עַל), 칠십인역은 \"궤 아래에\"(ὑπὸ τὴν κιβωτὸν) 두었다고 한다."
+      },
+      {
+        "verses": "Exod.40.28-33",
+        "question_ko": "열어 본 칠십인역에는 28절과 30-32절 번호의 본문이 없다. 29절에는 번제물과 곡식 제물을 바쳤다는 말과 \"명령하신 대로\"가 없고, 33절에는 뜰의 문의 가림막이 없고 \"그 일\"이 \"모든 일\"(πάντα τὰ ἔργα)이다. 대야에서 씻은 일은 그 판의 38:27에 나온다."
+      },
+      {
+        "verses": "Exod.40.35",
+        "question_ko": "MT \"머물다\"(שָׁכַן) 대 열어 본 칠십인역 \"그늘을 드리우다\"(ἐπεσκίαζεν)."
+      },
+      {
+        "verses": "Exod.40.38",
+        "question_ko": "MT \"이스라엘의 온 집\" 대 열어 본 칠십인역 \"온 이스라엘\". MT \"그 가운데\"(בּוֹ) 대 칠십인역 \"그 위에\"(ἐπʼ αὐτῆς)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:37:46.694320+00:00",
+        "excerpt": "Exod.40.20 ויקח ויתן את העדת אל הארן ; Exod.40.31 ורחצו ממנו משה ואהרן ובניו ; Exod.40.38 ואש תהיה לילה בו לעיני כל בית ישראל (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 38 and 40 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO38.htm ; https://ebible.org/grcbrent/EXO40.htm",
+        "accessed_utc": "2026-12-25T00:28:17Z (EXO38) ; 2026-12-25T00:30:18Z (EXO40)",
+        "excerpt": "EXO40: 20 Καὶ λαβὼν τὰ μαρτύρια ἐνέβαλεν εἰς τὴν κιβωτόν· καὶ ὑπέθηκε τοὺς διωστῆρας ὑπὸ τὴν κιβωτὸν, 21 καὶ εἰσήνεγκε τὴν κιβωτὸν εἰς τὴν σκηνὴν ; 27 καὶ ἐθυμίασεν ἐνʼ αὐτοῦ θυμίαμα τῆς συνθέσεως, καθάπερ συνέταξε Κύριος τῷ Μωυσῇ. 29 Καὶ τὸ θυσιαστήριον τῶν καρπωμάτων ἔθηκε παρὰ τὰς θύρας τῆς σκηνῆς. 33 Καὶ ἔστησε τὴν αὐλὴν κύκλῳ τῆς σκηνῆς, και τοῦ θυσιαστηρίου· καὶ συνετέλεσε Μωυσῆς πάντα τὰ ἔργα. (no verses 28, 30, 31, 32) ; 35 ὅτι ἐπεσκίαζεν ἐπʼ αὐτὴν ἡ νεφέλη ; 38 καὶ πῦρ ἦν ἐπʼ αὐτῆς νυκτὸς ἐναντίον παντὸς Ἰσραὴλ. EXO38: 27 Καὶ ἐποίησε τὸν λουτῆρα, ἵνα νίπτωνται ἐξ αὐτοῦ Μωυσῆς καὶ Ἀαρὼν καὶ οἱ υἱοὶ αὐτοῦ τὰς χεῖρας αὐτῶν καὶ τοὺς πόδας … ἐνίπτοντο ἐξ αὐτοῦ, καθάπερ συνέταξε Κύριος τῷ Μωυσῇ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 28절과 30-32절이 칠십인역에 없는 것은 28절과 30절에, 속죄판이 빠진 것은 20절에 각주로 알린다. 29절과 33절의 작은 빠짐은 기록만 한다. 어느 쪽이 먼저인지 이 자료만으로는 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "40:37·32 ko",
+        "40:20 ko와 채의 이문",
+        "40:30 각주 근거",
+        "40:34·36·37 en 기존 번역과 비슷(기억에 따른 지적)",
+        "40:38 이문 빠짐",
+        "40:36·23 ko와 노트"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "연 페이지에 \"씻었다\"도 있음을 발췌에 더함",
+        "새로 씀",
+        "더함",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "40:36·38 ko \"길을 가는 동안 내내\"",
+        "40:29 노트의 어긋남",
+        "40:33 이문",
+        "평가 문장",
+        "40:20·23·30·32·38 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "더함",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.40.20",
+      "hebrew_sha256": "424de0e2fae6480a8e50ae8ee20e348e6226561b8c7f046023a9e567cdf17e21",
+      "translations": {
+        "ko": "그는 증언을 가져다가 궤 안에 넣고, 채를 궤에 끼우고, 속죄판을 궤 위에 얹었다.",
+        "en": "He took the Testimony and put it into the ark, set the poles on the ark, and put the atonement cover on top of the ark."
+      },
+      "reason_ko": "25:14, 16, 21의 일이다.",
+      "strongest_objection_ko": "히브리어는 채를 \"궤에 두었다\"이다. \"끼우고\"는 25:14에 따른 풀이이다.",
+      "current_opinion_ko": "한국어는 \"끼우고\"로 풀고 영어는 글자에 가깝게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역의 이 절에는 속죄판을 얹었다는 말이 없다.",
+          "en": "The Septuagint text consulted does not mention the atonement cover in this verse."
+        }
+      ]
+    },
+    {
+      "id": "Exod.40.21",
+      "hebrew_sha256": "195939f9484a6a10e040316872e6b04625cc8c53d3b0768aaf7f54503e6f8a98",
+      "translations": {
+        "ko": "그는 궤를 성막 안으로 들여놓고, 가림막 휘장을 쳐서 증언의 궤를 가렸다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "He brought the ark into the tabernacle, put up the veil of the screen, and screened off the ark of the Testimony, as YHWH had commanded Moses."
+      },
+      "reason_ko": "40:3의 명령을 행한다.",
+      "strongest_objection_ko": "סָכַךְ와 מָסָךְ는 같은 어근의 말이다. \"쳐서\"는 이음을 위한 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.22",
+      "hebrew_sha256": "30a4f811430b348c019c0e4b1f38f9a0787bc30fb96fdf6b1e39b4ebf9baf468",
+      "translations": {
+        "ko": "그는 상을 회막 안, 휘장 바깥, 성막의 북쪽에 놓고,",
+        "en": "He put the table in the tent of meeting, on the north side of the tabernacle, outside the veil,"
+      },
+      "reason_ko": "26:35의 말과 맞춘다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.23",
+      "hebrew_sha256": "bfeabaed34a051359f1bb833acd003d7ff9736daee908f132468bd9f5681e3e3",
+      "translations": {
+        "ko": "여호와 앞, 그 상 위에 빵을 줄지어 차려 놓았다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "and set out on it the arrangement of bread before YHWH, as YHWH had commanded Moses."
+      },
+      "reason_ko": "25:30, 40:4의 일이다.",
+      "strongest_objection_ko": "빵을 몇 개, 어떻게 차렸는지는 여기서 밝히지 않는다. \"줄지어\"는 עֵרֶךְ \"차림\"의 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.24",
+      "hebrew_sha256": "e03fc1ac617224448c71bd746bb53349ac1c2d166db839dcec4d2549d2febb83",
+      "translations": {
+        "ko": "그는 등잔대를 회막 안, 상 맞은편, 성막의 남쪽에 놓고,",
+        "en": "He placed the lampstand in the tent of meeting, opposite the table, on the south side of the tabernacle,"
+      },
+      "reason_ko": "26:35의 말과 맞춘다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.25",
+      "hebrew_sha256": "0ccf3d6687eece4dd452bebd593282bb8247783a71590d9331422e0e104ff415",
+      "translations": {
+        "ko": "여호와 앞에 등잔들을 올려놓았다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "and raised the lamps into place before YHWH, as YHWH had commanded Moses."
+      },
+      "reason_ko": "40:4와 같은 말이다.",
+      "strongest_objection_ko": "\"올려놓다\"(הֶעֱלָה)는 \"켜다\"로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"올려놓았다\"는 또는 \"켰다\".",
+          "en": "\"Raised into place\" may also be \"lit.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.40.26",
+      "hebrew_sha256": "946e4e43b07fac05ebc35fe29840922d51eb1abd1d3a170d398491aea50079fa",
+      "translations": {
+        "ko": "그는 금 제단을 회막 안, 휘장 앞에 놓고,",
+        "en": "He placed the altar of gold in the tent of meeting, in front of the veil,"
+      },
+      "reason_ko": "30:6, 40:5의 일이다.",
+      "strongest_objection_ko": "40:5의 \"증언의 궤 앞\"이 여기서는 \"휘장 앞\"이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.27",
+      "hebrew_sha256": "4ffab0e7e919e009b4aa31e1534bdb35a9e07aa73ac9db6ed69ac8a13c2d137d",
+      "translations": {
+        "ko": "그 위에 향기로운 향을 살랐다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "and on it he burned fragrant incense, as YHWH had commanded Moses."
+      },
+      "reason_ko": "30:7의 일이다. 거기서는 아론이 할 일이다.",
+      "strongest_objection_ko": "여기서 향을 사르는 이는 모세로 이어 읽는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.28",
+      "hebrew_sha256": "a1e1775f50b72283610a7989747c015a186b26425fb44407586fe80db98fe639",
+      "translations": {
+        "ko": "그는 성막 어귀에 가림막을 쳤다.",
+        "en": "He put up the screen of the entrance to the tabernacle."
+      },
+      "reason_ko": "40:5의 일이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 이 절이 없다.",
+          "en": "The Septuagint text consulted lacks this verse."
+        }
+      ]
+    },
+    {
+      "id": "Exod.40.29",
+      "hebrew_sha256": "e64dcb836e4359c1951ea6ae0584bbf2d4fc97947bc244b17d23edd8916a15c2",
+      "translations": {
+        "ko": "번제 제단은 회막인 성막의 어귀에 놓고, 그 위에 번제물과 곡식 제물을 올렸다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "The altar of burnt offering he placed at the entrance of the tabernacle of the tent of meeting, and he offered up on it the burnt offering and the grain offering, as YHWH had commanded Moses."
+      },
+      "reason_ko": "40:6의 일이다. 제물은 29:38-41과 견줄 수 있다.",
+      "strongest_objection_ko": "히브리어는 \"그 번제물과 그 곡식 제물\"로 관사가 있다. 29장의 날마다 드리는 제물인지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.30",
+      "hebrew_sha256": "17da5a1e4fd57f475a8ce354b6021a8b32fdd4d41d9a6ff10075c9c8d6d6feb5",
+      "translations": {
+        "ko": "그는 대야를 회막과 제단 사이에 놓고, 거기에 씻을 물을 담았다.",
+        "en": "He placed the basin between the tent of meeting and the altar, and put water there for washing."
+      },
+      "reason_ko": "30:18, 40:7의 일이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 30-32절이 없다. 대야에서 씻은 일은 칠십인역 38:27에 나온다.",
+          "en": "The Septuagint text consulted lacks verses 30-32; washing at the basin is told in Septuagint 38:27."
+        }
+      ]
+    },
+    {
+      "id": "Exod.40.31",
+      "hebrew_sha256": "61e80beb958916c2dd5c1bae9f73012ac646d8a1b3f1dc52c6ebeb3f8e3ff29e",
+      "translations": {
+        "ko": "모세와 아론과 그의 아들들은 거기 담긴 물로 손과 발을 씻고는 하였다.",
+        "en": "Moses and Aaron and his sons would wash their hands and their feet from it."
+      },
+      "reason_ko": "30:19와 짝을 이루나, 여기에는 모세도 든다.",
+      "strongest_objection_ko": "동사 꼴은 되풀이되던 일로 읽힌다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수로 분석하나, 꼴이 같은 3인칭 남성 단수(대야)로 읽는다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.32",
+      "hebrew_sha256": "0e6fb2143e8c35156b9b12d524bf4c74b7c52c31f43489934b5927bad9964e82",
+      "translations": {
+        "ko": "그들은 회막에 들어갈 때와 제단에 가까이 갈 때에 씻고는 하였다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "When they went into the tent of meeting and when they came near to the altar, they would wash, as YHWH had commanded Moses."
+      },
+      "reason_ko": "30:20과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.33",
+      "hebrew_sha256": "0e6773be8beacd6201a15c270491558f89f51e69f4accebd6a1db00a4f2beebe",
+      "translations": {
+        "ko": "그는 성막과 제단 둘레에 뜰을 세우고, 뜰의 문에 가림막을 쳤다. 이렇게 모세가 그 일을 마쳤다.",
+        "en": "He set up the court all around the tabernacle and the altar, and put up the screen of the gate of the court. So Moses finished the work."
+      },
+      "reason_ko": "40:8의 일이다. \"일을 마쳤다\"는 창 2:2의 말과 닮았다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.34",
+      "hebrew_sha256": "20ab9fff387a3b11345e577af9111587afc42f345e60e5f1e4be61a629cb6568",
+      "translations": {
+        "ko": "구름이 회막을 덮고, 여호와의 영광이 성막에 가득 찼다.",
+        "en": "The cloud covered the tent of meeting, and the glory of YHWH filled the tabernacle."
+      },
+      "reason_ko": "24:15-16에서 구름이 산을 덮고 영광이 머문 일과 이어진다.",
+      "strongest_objection_ko": "\"회막\"과 \"성막\"이 나란히 쓰인다. 둘을 어떻게 구별하는지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.35",
+      "hebrew_sha256": "7b7640cbe4da2b12de106eb82c06e64fa88277ed385911c7dea10ea12d007633",
+      "translations": {
+        "ko": "모세는 회막에 들어갈 수 없었다. 구름이 그 위에 머물고, 여호와의 영광이 성막에 가득 찼기 때문이다.",
+        "en": "And Moses was not able to go into the tent of meeting, because the cloud rested on it, and the glory of YHWH filled the tabernacle."
+      },
+      "reason_ko": "\"머물다\"(שָׁכַן)는 25:8, 29:45의 말이며 \"성막\"(מִשְׁכָּן)과 같은 어근이다.",
+      "strongest_objection_ko": "33:9에서는 모세가 천막에 들어갔다. 본문은 둘을 견주어 풀지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.36",
+      "hebrew_sha256": "2812ad97620a435e55fc8a2b8ef5676236d55a1beef20f73327847c65167862a",
+      "translations": {
+        "ko": "구름이 성막 위에서 떠오르면 이스라엘 자손은 길을 떠났다. 그들의 모든 여정에서 그러하였다.",
+        "en": "When the cloud rose from above the tabernacle, the children of Israel would set out, on all their journeys."
+      },
+      "reason_ko": "되풀이되던 일로, 앞으로의 길을 내다본다.",
+      "strongest_objection_ko": "מַסָּע는 \"떠남, 여정\"이어서 \"떠나는 길마다\"로도 읽을 수 있다. \"그러하였다\"는 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.37",
+      "hebrew_sha256": "a759c9403772015ce099992955543ab1242322551b657b05b2777439ed3f9375",
+      "translations": {
+        "ko": "구름이 떠오르지 않으면, 그들은 구름이 떠오르는 날까지 길을 떠나지 않았다.",
+        "en": "But if the cloud did not rise, they would not set out until the day it rose."
+      },
+      "reason_ko": "36절과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.38",
+      "hebrew_sha256": "a00201224d144a073028721c8b3d802db8c2e793f4db27d17850c7d57f44d3d8",
+      "translations": {
+        "ko": "그들의 모든 여정에서, 이스라엘의 온 집이 보는 앞에서, 낮에는 여호와의 구름이 성막 위에 있었고 밤에는 그 가운데 불이 있었기 때문이다.",
+        "en": "For the cloud of YHWH was over the tabernacle by day, and fire was in it by night, before the eyes of all the house of Israel, on all their journeys."
+      },
+      "reason_ko": "13:21-22의 구름과 불에 이어지며 출애굽기를 맺는다.",
+      "strongest_objection_ko": "\"그 가운데\"(בּוֹ)가 구름 속인지 성막 속인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그 가운데\"는 구름 속으로도 성막 안으로도 읽을 수 있다.",
+          "en": "\"In it\" may refer to the cloud or to the tabernacle."
+        }
+      ]
+    }
+  ]
+}
