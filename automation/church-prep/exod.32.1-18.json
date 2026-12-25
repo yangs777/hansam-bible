@@ -1,0 +1,405 @@
+{
+  "unit_id": "exod.32.1-18",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:22:27Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.32.1-18.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.32.2",
+        "question_ko": "MT \"아내들과 아들들과 딸들\" 대 열어 본 칠십인역 \"아내들과 딸들\"."
+      },
+      {
+        "verses": "Exod.32.4, 32.6",
+        "question_ko": "MT는 복수 \"그들이 말하였다\", \"그들이 일찍 일어나 … 올렸다\"이나, 열어 본 칠십인역은 단수 \"그가 말하였다\", \"그가 일찍 일어나 … 올렸다\"이다. 아론의 몫이 커지는 차이이다."
+      },
+      {
+        "verses": "Exod.32.9",
+        "question_ko": "MT 9절(\"내가 이 백성을 보니 … 목이 뻣뻣한 백성이다\")이 열어 본 칠십인역에는 없다. 절 번호가 8에서 10으로 넘어간다."
+      },
+      {
+        "verses": "Exod.32.11",
+        "question_ko": "MT \"큰 힘과 강한 손으로\" 대 열어 본 칠십인역 \"큰 힘과 주님의 높은 팔로\"."
+      },
+      {
+        "verses": "Exod.32.12, 32.14",
+        "question_ko": "MT는 여호와가 재앙에 대하여 \"뜻을 돌이키다\"(נחם)라고 하나, 열어 본 칠십인역은 \"백성의 악에 대하여 너그러우소서\", \"주님이 자기 백성을 지키려고 너그러워지셨다\"로 옮긴다."
+      },
+      {
+        "verses": "Exod.32.13",
+        "question_ko": "MT \"이스라엘\" 대 열어 본 칠십인역 \"야곱\"."
+      },
+      {
+        "verses": "Exod.32.18",
+        "question_ko": "MT 셋째 구절 קוֹל עַנּוֹת에는 꾸밈말이 없으나, 열어 본 칠십인역은 \"포도주로 (노래를) 시작하는 이들의 소리\"이다. \"노래\"는 풀이이다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:20:01.818671+00:00",
+        "excerpt": "Exod.32.4 ויצר אתו בחרט ויעשהו עגל מסכה ; Exod.32.9 ויאמר יהוה אל משה ראיתי את העם הזה ; Exod.32.17 ברעה ; Exod.32.18 קול ענות אנכי שמע (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 32 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO32.htm",
+        "accessed_utc": "2026-12-25T00:17:46Z",
+        "excerpt": "2 ἐν τοῖς ὠσὶ τῶν γυναικῶν ὑμῶν καὶ θυγατέρων ; 4 ἔπλασεν αὐτὰ ἐν τῇ γραφίδι … καὶ εἶπεν, Οὗτοι οἱ θεοί σου Ἰσραὴλ ; 6 Καὶ ὀρθρίσας τῇ ἐπαύριον ἀνεβίβασεν ὁλοκαυτώματα, καὶ προσήνεγκε θυσίαν σωτηρίου ; 7 βάδιζε τὸ τάχος, κατάβηθι ἐντεύθεν ; (verse numbering passes from 8 to 10) ; 11 ἐν ἰσχύϊ μεγάλῃ, καὶ ἐν τῷ βραχίονί σου τῷ ὑψηλῷ ; 12 ἵλεως γενοῦ ἐπὶ τῇ κακίᾳ τοῦ λαοῦ σου ; 13 Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακὼβ ; 14 Καὶ ἱλάσθη Κύριος περιποιῆσαι τὸν λαὸν αὐτοῦ ; 17 τῆς φωνῆς τοῦ λαοῦ κραζόντων ; 18 φωνὴν ἐξαρχόντων οἴνου ἐγὼ ἀκούω",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 4, 6절의 복수와 단수, 9절이 있고 없음은 뜻에 닿는 차이여서 각주로 알린다. 9절이 신 9:13과 비슷하다는 점은 일반 지식이며 이번에 따로 확인하지 않았다. 어느 쪽이 먼저인지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "32:10 ko 주어",
+        "32:1·13·15·16·18 en 기존 번역과 비슷(기억에 따른 지적)",
+        "32:12 ko/en 차이",
+        "32:1 \"아론에게\" ko/en",
+        "32:6 en",
+        "32:7·11 ko 빠진 말",
+        "32:5 노트",
+        "32:4 각주와 노트",
+        "32:18 노트"
+      ],
+      "fixed": [
+        "고침",
+        "새로 씀",
+        "고침",
+        "하나로 맞추고 각주를 더함",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "32:12 ko 복수",
+        "32:17 노트",
+        "32:11 이문 풀이",
+        "32:18 칠십인역 풀이",
+        "32:1·4·6·7·10·11 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.32.1",
+      "hebrew_sha256": "666ca2e8ecd713d64f8af7c06179f83ff3770c290c9cf6f837a915bde41d9c44",
+      "translations": {
+        "ko": "백성은 모세가 산에서 내려오는 것이 늦어지는 것을 보고, 아론에게 모여들어 그에게 말하였다. \"일어나 우리를 위하여 우리 앞에서 갈 신들을 만들어 주십시오. 우리를 이집트 땅에서 이끌어 올린 그 사람, 이 모세가 어떻게 되었는지 우리는 모릅니다.\"",
+        "en": "When the people saw that Moses was slow to come down from the mountain, they gathered around Aaron and said to him, \"Come, make us gods to go ahead of us; for this Moses, the man who brought us up from the land of Egypt, we do not know what has happened to him.\""
+      },
+      "reason_ko": "동사 יֵלְכוּ가 복수이므로 \"신들\"로 옮긴다.",
+      "strongest_objection_ko": "אֱלֹהִים은 \"신\" 하나로도, \"하나님\"으로도 읽을 수 있다. 만든 송아지는 하나뿐이다. עַל은 \"맞서\"의 뜻이 있을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "4절과 32:31을 함께 볼 때.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"신\".",
+          "en": "Or \"a god.\""
+        },
+        {
+          "ko": "\"아론에게 모여들어\"는 또는 \"아론에게 맞서 모여\".",
+          "en": "\"Around Aaron\" may also be \"against Aaron.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.32.2",
+      "hebrew_sha256": "7aad94b9afe16e3e1c67323b706c54ca1ccc3f488d277b57caee0e674643d26d",
+      "translations": {
+        "ko": "아론이 그들에게 말하였다. \"여러분의 아내들과 아들들과 딸들의 귀에 걸린 금귀고리를 빼어 나에게 가져오십시오.\"",
+        "en": "Aaron said to them, \"Take off the gold rings that are in the ears of your wives, your sons, and your daughters, and bring them to me.\""
+      },
+      "reason_ko": "פָּרַק는 \"잡아 빼다\"이다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.3",
+      "hebrew_sha256": "949b3ca6ad5a091e9d5c931dc212f2a226fe31ee3ae15d808a7711dc0445a8bd",
+      "translations": {
+        "ko": "그러자 온 백성이 자기 귀에 걸린 금귀고리를 빼어 아론에게 가져왔다.",
+        "en": "So all the people took off the gold rings that were in their ears and brought them to Aaron."
+      },
+      "reason_ko": "2절의 말을 되풀이한다.",
+      "strongest_objection_ko": "2절은 아내와 자녀의 귀고리를 말하나 여기서는 \"그들의 귀\"이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.4",
+      "hebrew_sha256": "f1734f8a4c6daf73281a3124320d07f6903699406552b5a70a5ff3ff689d152e",
+      "translations": {
+        "ko": "아론이 그들의 손에서 그것을 받아 새기는 도구로 모양을 잡아, 부어 만든 송아지로 만들었다. 그러자 그들이 말하였다. \"이스라엘아, 이들이 너를 이집트 땅에서 이끌어 올린 네 신들이다.\"",
+        "en": "He took it from their hands, shaped it with an engraving tool, and made it into a cast calf. And they said, \"These are your gods, Israel, who brought you up from the land of Egypt!\""
+      },
+      "reason_ko": "מַסֵּכָה는 부어 만든 것이다. 복수 \"이들\"과 \"이끌어 올린\"(복수)을 살린다.",
+      "strongest_objection_ko": "새기는 일과 부어 만드는 일이 어떻게 이어지는지 분명하지 않다. 동사를 \"묶다\"(צור)로, חֶרֶט를 \"주머니\"로 달리 보는 이해도 있으나 일반 지식이며 이번에 출처를 확인하지 않았다. 열어 본 칠십인역은 \"도구\" 쪽이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"새기는 도구로 모양을 잡아\"는 또는 \"주머니에 싸서 묶고\".",
+          "en": "\"Shaped it with an engraving tool\" may also be \"tied it up in a bag.\""
+        },
+        {
+          "ko": "또는 \"이것이 … 네 신이다\". 히브리어는 지시어와 동사가 복수이다.",
+          "en": "Or \"This is your god\"; the Hebrew demonstrative and verb are plural."
+        },
+        {
+          "ko": "열어 본 칠십인역은 \"그가 말하였다\".",
+          "en": "The Septuagint text consulted has \"he said.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.32.5",
+      "hebrew_sha256": "bf3a69d58d638964d5e514fa8b99dc68f543cd90bc3ae7dc396ed4943fe1d96d",
+      "translations": {
+        "ko": "아론이 보고 그 앞에 제단을 쌓았다. 그리고 아론이 외쳐 말하였다. \"내일은 여호와의 절기이다.\"",
+        "en": "Aaron saw, and he built an altar before it. And Aaron called out and said, \"Tomorrow is a feast to YHWH.\""
+      },
+      "reason_ko": "아론은 송아지 앞에 제단을 쌓고, 이튿날을 여호와의 절기로 선포한다.",
+      "strongest_objection_ko": "무엇을 보았는지 히브리어에는 목적어가 없다.",
+      "current_opinion_ko": "목적어를 더하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.6",
+      "hebrew_sha256": "7c7c24ef84568ebeb3fac2adbf701e3b083c3cd8b11eb479cd6055b89df4f765",
+      "translations": {
+        "ko": "이튿날 그들은 일찍 일어나 번제물을 올리고 화목제물을 가져왔다. 백성은 앉아서 먹고 마시고, 일어나 놀았다.",
+        "en": "Early the next day they got up, offered up burnt offerings, and brought peace offerings. The people sat down to eat and drink, and got up to play."
+      },
+      "reason_ko": "24:5의 제물과 같은 말이다.",
+      "strongest_objection_ko": "צַחֵק는 \"웃다, 놀다, 희롱하다\"이다. 어떤 놀이인지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "본문이 말하지 않는 뜻을 더하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그가 일찍 일어나 … 올렸다\".",
+          "en": "The Septuagint text consulted has \"he got up early ... and offered up.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.32.7",
+      "hebrew_sha256": "3a4ee4363eab573c1a684d6c9b36bc3a1564751a68c70fbb8d13e21b4c9c4d8a",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"가서 내려가거라. 네가 이집트 땅에서 이끌어 올린 네 백성이 타락하였기 때문이다.",
+        "en": "YHWH spoke to Moses: \"Go, get down, for your people, whom you brought up from the land of Egypt, have acted ruinously."
+      },
+      "reason_ko": "여호와가 \"네 백성, 네가 이끌어 올린\"이라고 말한다. 11절에서 모세가 말을 되돌린다.",
+      "strongest_objection_ko": "שִׁחֵת는 \"망치다, 망가뜨리다\"이다. 목적어가 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.8",
+      "hebrew_sha256": "b17575d212754fcb16db721dbbff3afdfd7a025a4769a80579fe5db656315407",
+      "translations": {
+        "ko": "그들은 내가 그들에게 명령한 길에서 빨리도 벗어났다. 그들은 자기들을 위하여 부어 만든 송아지를 만들고, 그것에게 절하고 그것에게 제물을 바치며 '이스라엘아, 이들이 너를 이집트 땅에서 이끌어 올린 네 신들이다.' 하고 말하였다.\"",
+        "en": "They have been quick to turn aside from the way that I commanded them. They have made themselves a cast calf, and have bowed down to it and sacrificed to it, and said, 'These are your gods, Israel, who brought you up from the land of Egypt.'\""
+      },
+      "reason_ko": "20:4-5의 명령을 어긴 일이다. 4절의 말을 그대로 되풀이한다.",
+      "strongest_objection_ko": "\"네 신들\"은 4절과 같은 문제가 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.9",
+      "hebrew_sha256": "5f05eba85e2ec3d0dd15dcede717bba8181b863b923cd5bd341cb48a536330a0",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"내가 이 백성을 보니, 보아라, 그들은 목이 뻣뻣한 백성이다.",
+        "en": "YHWH said to Moses, \"I have seen this people, and look, it is a stiff-necked people."
+      },
+      "reason_ko": "고집스러움을 나타내는 말이다.",
+      "strongest_objection_ko": "열어 본 칠십인역에는 이 절이 없다.",
+      "current_opinion_ko": "MT를 본문에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 이 절이 없다.",
+          "en": "The Septuagint text consulted lacks this verse."
+        }
+      ]
+    },
+    {
+      "id": "Exod.32.10",
+      "hebrew_sha256": "1aada11073377303cc63cb130df4dc3a90eb03cc9cddb947371ddd54fea4a800",
+      "translations": {
+        "ko": "그러니 이제 나를 그대로 두어라. 내 진노가 그들에게 타오르고 내가 그들을 없애 버리게 하여라. 그리고 내가 너를 큰 민족으로 만들겠다.\"",
+        "en": "Now then, let me be, so that my anger may burn against them and I may consume them; and I will make you into a great nation.\""
+      },
+      "reason_ko": "창 12:2의 \"큰 민족\"과 이어진다.",
+      "strongest_objection_ko": "\"나를 두어라\"가 막으라는 여지를 남기는 말인지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.11",
+      "hebrew_sha256": "71059765406379511dca3a1f6c6c01d7a9be5c585167d2e61ef99b9789e52e2b",
+      "translations": {
+        "ko": "모세가 자기 하나님 여호와의 마음을 누그러뜨리려고 간청하며 말하였다. \"여호와여, 어찌하여 주님의 백성에게 진노를 터뜨리십니까? 주님께서 큰 힘과 강한 손으로 이집트 땅에서 이끌어 내신 백성입니다.",
+        "en": "But Moses sought to soften the face of YHWH his God, and he said, \"Why, YHWH, should your anger burn against your people, whom you brought out of the land of Egypt with great power and with a strong hand?"
+      },
+      "reason_ko": "חִלָּה פָנִים은 \"얼굴을 부드럽게 하다\"라는 관용구이다. \"주님의 백성\"은 7절의 \"네 백성\"에 답한다.",
+      "strongest_objection_ko": "영어는 \"얼굴\"을 살렸고 한국어는 풀었다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"여호와의 얼굴을 부드럽게 하였다\".",
+          "en": "Hebrew \"softened the face of YHWH,\" that is, entreated him."
+        }
+      ]
+    },
+    {
+      "id": "Exod.32.12",
+      "hebrew_sha256": "5aea959e22cb429897e27f5055926d6b5cfc91028afeb658134b21f126258bb0",
+      "translations": {
+        "ko": "어찌하여 이집트 사람들이 '그가 나쁜 뜻으로 그들을 이끌어 냈다. 산들에서 그들을 죽이고 땅 위에서 없애 버리려는 것이었다.' 하고 말하게 하시겠습니까? 타오르는 진노를 거두시고, 주님의 백성에게 내리려는 재앙에 대하여 뜻을 돌이켜 주십시오.",
+        "en": "Why should the Egyptians say, 'With evil intent he brought them out, to kill them in the mountains and to wipe them from the face of the ground'? Turn back from your burning anger, and relent concerning the harm to your people."
+      },
+      "reason_ko": "נִחַם은 뜻을 돌이키는 것이다.",
+      "strongest_objection_ko": "רָעָה가 두 번 나온다. 앞은 나쁜 뜻, 뒤는 재앙이다. 같은 말의 되풀이는 번역에 드러나지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.13",
+      "hebrew_sha256": "3d7ab28675a09790c66fa8edd8740bcf4a143fac714bded53c23a84d2284dac9",
+      "translations": {
+        "ko": "주님의 종들인 아브라함과 이삭과 이스라엘을 기억해 주십시오. 주님께서 그들에게 자신을 두고 맹세하시며 '내가 너희 자손을 하늘의 별처럼 불어나게 하고, 내가 말한 이 온 땅을 너희 자손에게 줄 것이니, 그들이 그것을 영원히 차지할 것이다.' 하고 말씀하셨습니다.\"",
+        "en": "Remember your servants Abraham, Isaac, and Israel: by your own self you swore to them, and told them, 'I will make your offspring as many as the stars of the heavens, and this whole land that I spoke of I will give to your offspring, and it will be their possession forever.'\""
+      },
+      "reason_ko": "창 22:16-17의 맹세와 이어진다. 야곱을 \"이스라엘\"로 부른다.",
+      "strongest_objection_ko": "창세기의 말을 그대로 옮긴 것은 아니다. 여러 약속을 모은 듯하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.14",
+      "hebrew_sha256": "66d7fa1a83843c44493694a2a5810fa24fde789dec96c511e1dd404f13abe160",
+      "translations": {
+        "ko": "그러자 여호와께서 자기 백성에게 내리겠다고 말씀하신 재앙에 대하여 뜻을 돌이키셨다.",
+        "en": "And YHWH relented concerning the harm that he had said he would do to his people."
+      },
+      "reason_ko": "12절의 간청에 그대로 답하는 말이다.",
+      "strongest_objection_ko": "נִחַם을 \"후회하다\"로 옮길 수도 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"후회하셨다\".",
+          "en": "Or \"was sorry about.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.32.15",
+      "hebrew_sha256": "568384fb0f15e6bae4b92c582d16005cc5439182d3dabc88de082a68592d3df7",
+      "translations": {
+        "ko": "모세가 돌아서서 산에서 내려왔다. 그의 손에는 증언의 두 판이 있었다. 그 판들은 양면에 글이 쓰여 있었으니, 이쪽에도 저쪽에도 쓰여 있었다.",
+        "en": "Moses turned and came down the mountain, the two tablets of the Testimony in his hand. The tablets were inscribed on both their sides; on this side and on that they were inscribed."
+      },
+      "reason_ko": "31:18의 판이다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.16",
+      "hebrew_sha256": "3cff0843e479244b96a01b7d489b4f608410df6e0a56238a3d80455a6c7de530",
+      "translations": {
+        "ko": "그 판들은 하나님이 만드신 것이요, 그 글은 하나님의 글씨로, 판에 새겨진 것이었다.",
+        "en": "The tablets were God's own work, and the script was God's script, cut into the tablets."
+      },
+      "reason_ko": "31:18의 \"하나님의 손가락으로 쓴\"과 이어진다.",
+      "strongest_objection_ko": "חָרוּת는 드문 말로 \"새겨진\"은 문맥에 따른 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.17",
+      "hebrew_sha256": "437c54ff1157627b8a7c856732c51201cb3aa9af3805b08876824f49f94835e1",
+      "translations": {
+        "ko": "여호수아가 백성이 외치는 소리를 듣고 모세에게 말하였다. \"진영에서 싸우는 소리가 납니다.\"",
+        "en": "Joshua heard the sound of the people as they shouted, and he said to Moses, \"There is a sound of war in the camp.\""
+      },
+      "reason_ko": "24:13에서 여호수아는 모세와 함께 산에 올랐다.",
+      "strongest_objection_ko": "רֵעַ가 기쁨의 외침인지 싸움의 외침인지 이 낱말만으로는 알 수 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 여기서 BHS의 케레/케티브 표시를 따르지 않고 레닌그라드 사본을 따른다고 밝힌다. 낱말 בְּרֵעֹה는 직역하면 \"그(백성)의 외침 가운데\"이다. 다른 주는 낱말 꼴을 BHS와 같이 지킨다고 한다. 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.32.18",
+      "hebrew_sha256": "0abb73d4a7cc0b73abe596b3a1f619e11eb14c3b33583db1727a1658c0425906",
+      "translations": {
+        "ko": "모세가 말하였다. \"승리를 외치는 소리도 아니고, 패배를 외치는 소리도 아니다. 내가 듣는 것은 노래하는 소리이다.\"",
+        "en": "He answered, \"Not the sound of a victory cry, and not the sound of a cry of defeat; it is singing that I hear.\""
+      },
+      "reason_ko": "עֲנוֹת이 세 번 나오며 앞의 둘은 칼, 셋째(עַנּוֹת)는 피엘이다. \"승리\"와 \"패배\"는 직역하면 \"힘\"과 \"약함\"이다.",
+      "strongest_objection_ko": "셋째 말의 뜻은 확실하지 않다. \"노래하는\"은 19절의 춤에 견준 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "셋째 구절의 히브리어는 뜻이 확실하지 않다. 열어 본 칠십인역은 \"포도주로 (노래를) 시작하는 이들의 소리\".",
+          "en": "The Hebrew of the third phrase is uncertain; the Septuagint text consulted has \"the sound of those who strike up (a song) over wine.\""
+        }
+      ]
+    }
+  ]
+}
