@@ -1,0 +1,415 @@
+{
+  "unit_id": "exod.30.20-38",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:19:57Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.30.20-38.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.30.23",
+        "question_ko": "MT מָר־דְּרוֹר \"저절로 흐르는 몰약\"으로 봄 대 열어 본 칠십인역 \"고른 몰약의 꽃\"(τὸ ἄνθος σμύρνης ἐκλεκτῆς)."
+      },
+      {
+        "verses": "Exod.30.20-21",
+        "question_ko": "MT \"살라 바치는 제물을 살라 올리다\" 대 열어 본 칠십인역 \"번제물을 올리다\". 21절의 칠십인역은 \"회막에 들어갈 때에 물로 씻어\"를 되풀이한다."
+      },
+      {
+        "verses": "Exod.30.24",
+        "question_ko": "MT קִדָּה(계피의 한 가지로 봄) 대 열어 본 칠십인역 \"붓꽃\"(ἴρεως)."
+      },
+      {
+        "verses": "Exod.30.27-28",
+        "question_ko": "MT는 상을 27절 첫머리에 두지만 열어 본 칠십인역은 28절에 둔다. 28절의 \"그 받침\"이 칠십인역에는 없고, 27절 등잔대의 기구에는 \"모든\"이 더 있다."
+      },
+      {
+        "verses": "Exod.30.31",
+        "question_ko": "MT \"나에게\"(לִי) 대 열어 본 칠십인역 \"너희에게\"(ὑμῖν)."
+      },
+      {
+        "verses": "Exod.30.35",
+        "question_ko": "MT מְמֻלָּח \"소금을 친\" 대 열어 본 칠십인역 \"섞은\"(μεμιγμένον)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:17:39.035949+00:00",
+        "excerpt": "Exod.30.23 בשמים ראש מר דרור חמש מאות ; Exod.30.32 ובמתכנתו לא תעשו כמהו ; Exod.30.35 ממלח טהור קדש (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 30 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO30.htm",
+        "accessed_utc": "2026-12-25T00:14:45Z",
+        "excerpt": "20 Ὅταν εἰσπορεύωνται εἰς τὴν σκηνὴν τοῦ μαρτυρίου, νίψονται ὕδατι … λειτουργεῖν καὶ ἀναφέρειν τὰ ὁλοκαυτώματα Κυρίῳ ; 21 Νίψονται τὰς χεῖρας καὶ τοὺς πόδας ὕδατι, ὅταν εἰσπορεύωνται εἰς τὴν σκηνὴν τοῦ μαρτυρίου, νίψονται ὕδατι, ἵνα μὴ ἀποθάνωσι ; 23 τὸ ἄνθος σμύρνης ἐκλεκτῆς πεντακοσίους σίκλους ; 24 καὶ ἴρεως ; 27 καὶ τὴν λυχνίαν καὶ πάντα τὰ σκεύη αὐτῆς, καὶ τὸ θυσιαστήριον τοῦ θυμιάματος ; 28 καὶ τὸ θυσιαστήριον τῶν ὁλοκαυτωμάτων καὶ πάντα αὐτοῦ τὰ σκεύη, καὶ τὴν τράπεζαν καὶ πάντα τὰ σκεύη αὐτῆς, καὶ τὸν λουτῆρα ; 31 ἔσται τοῦτο ὑμῖν ; 35 μεμιγμένον, καθαρὸν ἔργον ἅγιον",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 뜻에 닿는 차이(24절의 향료 이름, 31절의 \"나를/너희를 위한\", 35절의 \"소금을 친/섞은\")는 각주로 알린다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "30:37 ko 뜻이 잘못 읽힘",
+        "30:33 ko 너무 넓음",
+        "30:36 ko 빠진 말",
+        "30:29 ko 조건문",
+        "30:23 노트",
+        "30:21 \"아론\"",
+        "30:34 이름과 בַּד בְּבַד",
+        "30:35 ko",
+        "30:23·27 이문 빠짐, 31절 각주",
+        "30:33 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고치고 각주를 더함",
+        "고침",
+        "고침",
+        "고침",
+        "각주로 밝힘",
+        "노트와 각주를 고침",
+        "고침",
+        "더함",
+        "새로 씀"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "30:20 ko \"또는\"",
+        "30:31·32 ko",
+        "30:23 ko 창포/cane 불일치",
+        "30:34 en 각주",
+        "30:33 형태 표시",
+        "30:29·33·35·36·37 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "\"향기로운 갈대\"로 고침",
+        "고침",
+        "노트에 밝힘",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.30.20",
+      "hebrew_sha256": "dc1cb0ecd03789699ab636c0c21201898bc61bb9f90ea648735bd5f6f93ae78f",
+      "translations": {
+        "ko": "그들은 회막에 들어갈 때에 물로 씻어야 한다. 그래야 죽지 않을 것이다. 또는 섬기려고, 곧 여호와께 살라 바치는 제물을 연기로 올리려고 제단에 가까이 갈 때에는,",
+        "en": "When they go into the tent of meeting they are to wash with water, so that they do not die; or when they come near the altar to minister, to turn an offering by fire into smoke for YHWH,"
+      },
+      "reason_ko": "30:18에서 시작한 말이 이어진다. 28:43과 말이 겹친다.",
+      "strongest_objection_ko": "\"또는 제단에 …\"가 앞의 \"씻어야 한다\"에 걸리는지 21절에 걸리는지 뚜렷하지 않다.",
+      "current_opinion_ko": "21절에 이어지는 것으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.21",
+      "hebrew_sha256": "6a8dc5f3d73387d572dddb3dccfec4e6ce09282fb9e8d0107cd4f14252b6c37b",
+      "translations": {
+        "ko": "그들은 손과 발을 씻어야 한다. 그래야 죽지 않을 것이다. 이것은 그들, 곧 아론과 그의 자손이 대대로 지킬 영원한 규례가 되어야 한다.\"",
+        "en": "they are to wash their hands and their feet, so that they do not die. It is to be a statute forever for them, for him and for his offspring throughout their generations.\""
+      },
+      "reason_ko": "28:43의 \"그와 그의 자손\"과 이어진다. 말이 여기서 끝난다.",
+      "strongest_objection_ko": "히브리어는 \"그와 그의 자손\"이다.",
+      "current_opinion_ko": "한국어는 가리키는 이를 밝히려고 \"아론\"을 넣고 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"그와 그의 자손\".",
+          "en": "\"Him\" refers to Aaron."
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.22",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "새 말의 도입이다.",
+      "strongest_objection_ko": "없음. 되풀이되는 도입말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.23",
+      "hebrew_sha256": "a174a0f0d87e1f19a3a0d470d98c087f412f9957bcb364a5bb82dc0abe854b63",
+      "translations": {
+        "ko": "\"너는 가장 좋은 향료를 가져오너라. 저절로 흘러나온 몰약 오백 세겔, 향기로운 육계를 그 절반인 이백오십 세겔, 향기로운 갈대 이백오십 세겔,",
+        "en": "\"And you, take for yourself the finest spices: five hundred shekels of free-flowing myrrh, half as much, two hundred and fifty, of fragrant cinnamon, two hundred and fifty of fragrant cane,"
+      },
+      "reason_ko": "בְּשָׂמִים רֹאשׁ는 \"으뜸 향료\"이다.",
+      "strongest_objection_ko": "דְּרוֹר가 \"저절로 흐르는\"인지 확실하지 않다. \"세겔\"은 24절에서 가져온 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"저절로 흘러나온\"의 뜻과 향료 이름 여럿의 정체는 확실하지 않다. \"향기로운 갈대\"는 창포로 보기도 한다.",
+          "en": "The meaning of \"free-flowing\" and the identity of several of these spices are uncertain; \"fragrant cane\" may be sweet flag."
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.24",
+      "hebrew_sha256": "449ea86ae6c3bc0f1014e8daa73e4f16ddb88fc2b690b5388a877438bea60fdd",
+      "translations": {
+        "ko": "계피 오백 세겔을 성소의 세겔로 달아 가져오고, 올리브기름 한 힌도 가져오너라.",
+        "en": "and five hundred of cassia, by the shekel of the sanctuary, and a hin of olive oil."
+      },
+      "reason_ko": "무게는 성소의 세겔로 잰다(30:13). 이 기름이 25:6에서 말한 기름이다.",
+      "strongest_objection_ko": "קִדָּה의 정체는 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"계피\" 대신 \"붓꽃\".",
+          "en": "Instead of \"cassia,\" the Septuagint text consulted has \"iris.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.25",
+      "hebrew_sha256": "478a30b3fba38da8c804527ce516779350e9e576758a0823083696b8cbcbc32a",
+      "translations": {
+        "ko": "그것으로 거룩한 기름 부음에 쓸 기름을 만들어라. 향 제조하는 이의 솜씨로 섞어 만든 향 기름이다. 그것이 거룩한 기름 부음에 쓸 기름이 되어야 한다.",
+        "en": "You are to make of it a holy anointing oil, a perfumed blend, the work of a perfumer; a holy anointing oil it is to be."
+      },
+      "reason_ko": "רֹקֵחַ는 향을 섞어 만드는 사람이다.",
+      "strongest_objection_ko": "어떻게 만드는지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.26",
+      "hebrew_sha256": "d6e10c0d784cd783a71221a87877eb85b2fd7326153641c249f15d34965a26cd",
+      "translations": {
+        "ko": "너는 그것을 회막과 증언의 궤에 바르고,",
+        "en": "With it you are to anoint the tent of meeting and the ark of the Testimony,"
+      },
+      "reason_ko": "מָשַׁח는 사람에게는 \"기름을 붓다\", 물건에는 \"바르다\"로 옮긴다.",
+      "strongest_objection_ko": "같은 동사가 한국어에서 둘로 갈린다. 29:36의 제단에는 \"기름을 부어\"로 옮겼다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "29:36과 말을 맞출 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.27",
+      "hebrew_sha256": "79df8a0a9abd038d52a8fd08c30f0a2dd389090746a0ae3655b9c54e2b5f9ae8",
+      "translations": {
+        "ko": "상과 그 모든 기구와, 등잔대와 그 기구와, 향을 사르는 제단과,",
+        "en": "the table and all its utensils, the lampstand and its utensils, the altar of incense,"
+      },
+      "reason_ko": "25-30장의 물건을 차례로 든다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.28",
+      "hebrew_sha256": "c7ce08e28fb9edf737a93d16695d1fc409ecb92ff976cb929a4a97b2d8d00a6f",
+      "translations": {
+        "ko": "번제 제단과 그 모든 기구와, 대야와 그 받침에 발라라.",
+        "en": "the altar of burnt offering and all its utensils, and the basin and its stand."
+      },
+      "reason_ko": "27:1의 제단이 여기서 \"번제 제단\"으로 불린다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.29",
+      "hebrew_sha256": "6f788ce2aca8f17f84f9d051d0e4f9297153c2e0cdf8620c29a00ef8b15023aa",
+      "translations": {
+        "ko": "너는 그것들을 거룩하게 구별하여라. 그러면 그것들은 지극히 거룩한 것이 될 것이다. 그것들에 닿는 것은 무엇이든지 거룩해질 것이다.",
+        "en": "So you are to consecrate them, and they will be most holy; anything that touches them will become holy."
+      },
+      "reason_ko": "29:37과 맞춘다.",
+      "strongest_objection_ko": "\"닿으려는 이는 거룩해야 한다\"로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그것들에 닿는 사람은 누구나 거룩해야 한다\".",
+          "en": "Or \"whoever touches them must be holy.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.30",
+      "hebrew_sha256": "102d550bc6cfe9231a36949080dd99f95d0b0381447fd232b21194ece48adafc",
+      "translations": {
+        "ko": "너는 아론과 그의 아들들에게 기름을 붓고, 그들을 거룩하게 구별하여 나의 제사장으로 섬기게 하여라.",
+        "en": "Aaron and his sons you are to anoint, and you are to consecrate them to serve me as priests."
+      },
+      "reason_ko": "28:41의 말과 맞춘다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.31",
+      "hebrew_sha256": "bf23c7a8cf813d0bd2ffb5c6689a0263b6ed0777983a706c4aafeb3c927d10f3",
+      "translations": {
+        "ko": "너는 이스라엘 자손에게 이렇게 말하여라. '이것은 너희 대대로 나를 위한 것으로, 거룩한 기름 부음에 쓸 기름이 되어야 한다.",
+        "en": "And you are to speak to the children of Israel, saying, 'This is to be a holy anointing oil for me throughout your generations."
+      },
+      "reason_ko": "모세가 전할 여호와의 말이므로 작은따옴표를 연다. \"나\"는 여호와이다.",
+      "strongest_objection_ko": "전할 말이 어디서 끝나는지 히브리어에 표시가 없다.",
+      "current_opinion_ko": "33절 끝에서 닫는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"나를 위한\" 대신 \"너희를 위한\".",
+          "en": "Instead of \"for me,\" the Septuagint text consulted has \"for you.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.32",
+      "hebrew_sha256": "b9f34ec38ddafbe60cbe272f48b2cc55124dce0973daf2920bd4ccfa01c3d57c",
+      "translations": {
+        "ko": "그것을 사람의 몸에 부어서는 안 되며, 그 비율대로 그와 같은 것을 만들어서도 안 된다. 그것은 거룩하니, 너희에게 거룩한 것이어야 한다.",
+        "en": "It is not to be poured on a person's body, and you are not to make anything like it in its proportions. It is holy, and holy it is to be to you."
+      },
+      "reason_ko": "מַתְכֹּנֶת는 재료의 비율이다.",
+      "strongest_objection_ko": "아론과 그의 아들들에게 붓는 일(30절)은 예외로 보인다. 본문은 \"사람\"이라고만 한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.33",
+      "hebrew_sha256": "6e84a30606a401d5008659e8726f2979a4e566b3a4a9f5bfaf9b32bc28f1df01",
+      "translations": {
+        "ko": "누구든지 그와 같은 것을 섞어 만들거나 그것을 조금이라도 제사장이 아닌 사람에게 바르는 자는 자기 백성에게서 끊어질 것이다.'\"",
+        "en": "Anyone who blends the like of it, or applies some of it to an outsider, will be cut off from his people.'\""
+      },
+      "reason_ko": "זָר는 29:33처럼 제사장이 아닌 사람이다. 말이 여기서 끝난다.",
+      "strongest_objection_ko": "\"끊어지다\"가 죽음인지 내쫓김인지 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수로 분석하나, 꼴이 같은 3인칭 남성 단수(기름)로 읽는다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"제사장이 아닌 사람\"은 히브리어로 \"낯선 이\"이다.",
+          "en": "\"Outsider\" here means anyone who is not a priest."
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.34",
+      "hebrew_sha256": "54a6d17f09a4ac7eac817391245b553e63ac341e91673a51eb4e8936e6f3b522",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"너는 향료를 가져오너라. 곧 나타프와 나감향과 풍자향이다. 향료들과 순수한 유향을 가져오되, 서로 같은 양이어야 한다.",
+        "en": "YHWH said to Moses, \"Take for yourself fragrant spices, stacte and onycha and galbanum, fragrant spices with pure frankincense; part for part they are to be."
+      },
+      "reason_ko": "סַמִּים이 앞뒤에서 되풀이된다.",
+      "strongest_objection_ko": "נָטָף은 \"방울져 떨어지는 것\"으로, 어떤 나무진인지 확실하지 않아 소리대로 적는다. 영어 \"stacte\"는 그리스어에서 온 관용 이름이다. בַּד בְּבַד는 \"저마다 따로\"로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "나타프와 나감향과 풍자향의 정체는 확실하지 않다.",
+          "en": "The identity of stacte, onycha, and galbanum is uncertain."
+        },
+        {
+          "ko": "또는 \"저마다 따로 마련하여야 한다\".",
+          "en": "Or \"each is to be prepared separately.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.35",
+      "hebrew_sha256": "46fa8981899341f5c32ee7680520cd5b834a7ee62e428c90d9de354f17a7391e",
+      "translations": {
+        "ko": "그것으로 향을 만들어라. 향 제조하는 이의 솜씨로 섞어 만든 것으로, 소금을 친 순수하고 거룩한 향이다.",
+        "en": "You are to make of it an incense, a blend, the work of a perfumer, salted, pure, holy."
+      },
+      "reason_ko": "25절의 말과 이어진다.",
+      "strongest_objection_ko": "מְמֻלָּח를 \"잘 섞은\"으로 보는 이해도 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"소금을 친\" 대신 \"섞은\".",
+          "en": "Instead of \"salted,\" the Septuagint text consulted has \"mixed.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.36",
+      "hebrew_sha256": "0455fcf14be3942eef52d6928063ad7877bb85d3e753aa894a76c709a101ec41",
+      "translations": {
+        "ko": "그 가운데서 얼마를 곱게 빻고, 그 가운데서 얼마를 내가 너와 만날 회막 안의 증언 앞에 놓아라. 그것은 너희에게 지극히 거룩한 것이어야 한다.",
+        "en": "Some of it you are to grind fine, and put some of it before the Testimony in the tent of meeting, where I will meet with you; most holy it is to be to you."
+      },
+      "reason_ko": "30:6과 이어진다.",
+      "strongest_objection_ko": "\"거기서 만나다\"가 증언 앞인지 회막인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.37",
+      "hebrew_sha256": "593a02ff883a272b79ddcc700696719a215ed4f77a62035fb456620074a8e46f",
+      "translations": {
+        "ko": "네가 만들 향으로 말하면, 너희 자신을 위하여 그 비율대로 만들어서는 안 된다. 그것은 너에게 여호와께 거룩한 것이어야 한다.",
+        "en": "As for the incense that you are to make, you are not to make any in its proportions for yourselves; it is to be to you holy to YHWH."
+      },
+      "reason_ko": "\"너\"와 \"너희\"가 섞여 있다.",
+      "strongest_objection_ko": "\"너희를 위하여\"가 쓰임을 말하는지 임의로 만듦을 말하는지 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.38",
+      "hebrew_sha256": "f323a6b3a05b5b6471b61e2aac1da3b70338f1c9c36937759644914b057d5db2",
+      "translations": {
+        "ko": "누구든지 냄새를 맡으려고 그와 같은 것을 만드는 자는 자기 백성에게서 끊어질 것이다.\"",
+        "en": "Whoever makes anything like it to smell it will be cut off from his people.\""
+      },
+      "reason_ko": "33절과 짝을 이룬다. 말이 여기서 끝난다.",
+      "strongest_objection_ko": "הֵרִיחַ는 \"냄새를 즐기다\"로도 볼 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
