@@ -1,0 +1,351 @@
+{
+  "unit_id": "exod.35.1-18",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:28:33Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.35.1-18.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.35.3",
+        "question_ko": "열어 본 칠십인역에는 절 끝에 \"나는 주이다\"(ἐγὼ Κύριος)가 더 있다."
+      },
+      {
+        "verses": "Exod.35.8",
+        "question_ko": "MT 8절(등잔 기름, 향료)에 해당하는 절이 열어 본 칠십인역에는 없다. 절 번호가 7에서 9로 넘어간다."
+      },
+      {
+        "verses": "Exod.35.11",
+        "question_ko": "MT בְּרִיחָו는 자음 철자에 요드가 없어 단수처럼 보이나, 모음은 복수 꼴이며 OSHB도 복수 \"그 가로대들\"로 분석한다. 열어 본 칠십인역도 복수(τοὺς μοχλοὺς)이다."
+      },
+      {
+        "verses": "Exod.35.12-18",
+        "question_ko": "열어 본 칠십인역의 목록은 MT보다 짧고 차례가 다르다. 12절 다음(12a)에 뜰의 포장과 기둥, 보석, 향, 기름을 들고, 15, 17, 18절 번호의 본문이 없다. 상의 채, 임재의 빵, 등잔 기름, 향 제단, 성막 어귀의 가림막, 청동 석쇠, 대야, 뜰 문의 가림막, 말뚝과 줄 등이 이 목록에는 보이지 않는다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:26:27.778936+00:00",
+        "excerpt": "Exod.35.2 יהיה לכם קדש שבת שבתון ליהוה ; Exod.35.11 את בריחו ; Exod.35.12 ואת פרכת המסך (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 35 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO35.htm",
+        "accessed_utc": "2026-12-25T00:25:59Z",
+        "excerpt": "2 τῇ δὲ ἡμέρᾳ τῇ ἑβδόμῃ κατάπαυσις· ἅγια, σάββατα ; 3 τῇ ἡμέρᾳ τῶν σαββάτων· ἐγὼ Κύριος ; 5 οἴσουσι τὰς ἀπαρχὰς Κυρίῳ ; (verse numbering passes from 7 to 9) ; 9 λίθους σαρδίου ; 11 Τὴν σκηνὴν, καὶ τὰ παραρύματα, καὶ τὰ κατακαλύμματα, καὶ τὰ διατόνια, καὶ τοὺς μοχλοὺς, καὶ τοὺς στύλους ; 12 καὶ τὴν κιβωτὸν τοῦ μαρτυρίου, καὶ τοὺς ἀναφορεῖς αὐτῆς, καὶ τὸ ἱλαστήριον αὐτῆς, καὶ τὸ καταπέτασμα ; 12a καὶ τὰ ἱστία τῆς αὐλῆς, καὶ τοὺς στύλους αὐτῆς, καὶ τοὺς λίθους τοὺς τῆς σμαράγδου, καὶ τὸ θυμίαμα, καὶ τὸ ἔλαιον τοῦ χρίσματος ; (then 13, 14, 16, 19) 13 καὶ τὴν τράπεζαν καὶ πάντα τὰ σκεύη αὐτῆς, 14 καὶ τὴν λυχνίαν τοῦ φωτὸς καὶ πάντα τὰ σκεύη αὐτῆς, 16 καὶ τὸ θυσιαστήριον καὶ πάντα τὰ σκεύη αὐτοῦ, 19 καὶ τὰς στολὰς τὰς ἁγίας",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 목록의 길이와 차례가 칠십인역과 크게 다르나, 어느 쪽이 먼저인지 이 자료만으로 가릴 수 없다. 8절과 12절에 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "35:17-18 en 기존 번역과 비슷(기억에 따른 지적)",
+        "35:8 ko 두 갈래로 읽힘",
+        "35:5 ko",
+        "35:12·15·18 ko",
+        "35:11 철자 설명",
+        "35:2 ko",
+        "35:8·9·11 노트"
+      ],
+      "fixed": [
+        "17·18절을 새로 쓰고, 용어가 고정된 11·13·16절은 그대로 둠",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "35:8·13·16·18 노트가 이문과 어긋남",
+        "35:4 빠진 말",
+        "35:12-18 빠진 항목 목록",
+        "35:2·5·8·11·12·15·18 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "노트에 밝힘",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.35.1",
+      "hebrew_sha256": "24273dd02af807c02a97e20cad0eb3704e20ab0f73c82f2c8b0d5613a5e0f601",
+      "translations": {
+        "ko": "모세가 이스라엘 자손의 온 회중을 모으고 그들에게 말하였다. \"여호와께서 행하라고 명령하신 말씀은 이러합니다.",
+        "en": "Moses gathered the whole congregation of the children of Israel and said to them, \"These are the words that YHWH has commanded, that they be done."
+      },
+      "reason_ko": "여기부터 25-31장의 명령을 백성에게 전하고 행한다.",
+      "strongest_objection_ko": "32:1에서 백성이 \"모여들다\"와 같은 어근의 동사이다. 한국어에서는 다른 꼴로 옮겨 드러나지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.2",
+      "hebrew_sha256": "e53cd1f0e6493ea44cb097dbf237baa0e639f6d9966054d66cb7e5977e027f46",
+      "translations": {
+        "ko": "엿새 동안은 일을 할 것이지만, 일곱째 날은 여러분에게 거룩한 날, 여호와께 온전히 쉬는 안식일이어야 합니다. 그날에 일하는 사람은 누구든지 죽임을 당해야 합니다.",
+        "en": "Six days work is to be done, but the seventh day is to be holy to you, a Sabbath of complete rest to YHWH. Anyone who does work on it is to be put to death."
+      },
+      "reason_ko": "31:15와 거의 같다.",
+      "strongest_objection_ko": "31:15의 \"반드시 죽임을 당하다\"(מוֹת יוּמָת)와 달리 여기서는 동사가 한 번이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.3",
+      "hebrew_sha256": "e9e5c60e4ef3eed2ec2b4ecfae5b73868d40f8ddf6a274adcc3cd9f94365a683",
+      "translations": {
+        "ko": "안식일에는 여러분이 사는 어느 곳에서도 불을 피우지 마십시오.\"",
+        "en": "You are not to kindle a fire in any of your dwellings on the Sabbath day.\""
+      },
+      "reason_ko": "31장에는 없던 말이다. 말이 여기서 끝난다.",
+      "strongest_objection_ko": "불을 새로 피우는 일인지 타게 두는 일인지 이 낱말만으로는 정하기 어렵다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.4",
+      "hebrew_sha256": "a8b9c1faf33f01707b2fc1c3fe00ee382ed3baf4a268c150aee2a0666f7fba5a",
+      "translations": {
+        "ko": "모세가 이스라엘 자손의 온 회중에게 말하였다. \"여호와께서 명령하신 일은 이러합니다.",
+        "en": "Moses said to the whole congregation of the children of Israel, \"This is the thing that YHWH has commanded, saying:"
+      },
+      "reason_ko": "성막을 위한 예물 이야기로 넘어간다.",
+      "strongest_objection_ko": "끝의 לֵאמֹר 뒤를 여호와의 말로 볼 수도 있다. 한국어에는 둘째 לֵאמֹר를 드러내지 않았다.",
+      "current_opinion_ko": "모세가 자기 말로 전하는 것으로 보고 \"여러분\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.5",
+      "hebrew_sha256": "c739f5a1185d80814dac72a16156095a57105cd29b417313c4494b1759b36220",
+      "translations": {
+        "ko": "여러분 가운데서 여호와께 바칠 예물을 거두십시오. 마음에서 우러나 바치는 사람은 누구든지 여호와의 예물을 가져오십시오. 곧 금과 은과 청동과,",
+        "en": "Take from among you a contribution for YHWH. Everyone whose heart is willing is to bring it, YHWH's contribution: gold, silver, and bronze;"
+      },
+      "reason_ko": "25:2-3과 맞춘다.",
+      "strongest_objection_ko": "קְחוּ מֵאִתְּכֶם은 \"너희에게서 취하라\"이다. \"거두십시오\"로 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.6",
+      "hebrew_sha256": "1ab125627ff199cf1b0ed021e8f8c58db564a64380721df81d0219c459e31e54",
+      "translations": {
+        "ko": "청색 실과 자주색 실과 진홍색 실과 고운 아마포와 염소 털과,",
+        "en": "blue, purple, and scarlet yarn, fine linen, and goats' hair;"
+      },
+      "reason_ko": "25:4와 같다.",
+      "strongest_objection_ko": "히브리어는 \"염소들\"이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.7",
+      "hebrew_sha256": "f51cdd651b962d89978f05a1f4cb9fc45bf2f18f22db31d145689c4c5aec4b7e",
+      "translations": {
+        "ko": "붉게 물들인 숫양 가죽과 타하쉬 가죽과 싯딤나무와,",
+        "en": "rams' skins dyed red, tachash skins, and acacia wood;"
+      },
+      "reason_ko": "25:5와 같다.",
+      "strongest_objection_ko": "타하쉬가 어떤 짐승인지 확실하지 않아 소리대로 적는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 낱말 꼴이 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본을 그대로 따랐고 OSHB도 그 꼴을 지킨다고만 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.8",
+      "hebrew_sha256": "5d3d7d4d055585f9ba4da61ead08ea40fb922965d99a9260afc7b17e1a3e676b",
+      "translations": {
+        "ko": "등잔에 쓸 기름과, 기름 붓는 데 쓸 기름에 넣을 향료와 향기로운 향에 넣을 향료와,",
+        "en": "oil for the light, and spices for the anointing oil and for the fragrant incense;"
+      },
+      "reason_ko": "25:6과 거의 같다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하나, 열어 본 칠십인역에는 이 절이 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 이 절이 없다.",
+          "en": "The Septuagint text consulted lacks this verse."
+        }
+      ]
+    },
+    {
+      "id": "Exod.35.9",
+      "hebrew_sha256": "999309c2a93ecb4c90ffcfee919bd2dcea367ed00eb82c8b0a73c0d9ee94ab6a",
+      "translations": {
+        "ko": "에봇과 가슴받이에 쓸 쇼함 보석과 박아 넣을 보석입니다.",
+        "en": "and shoham stones and stones for setting, for the ephod and for the breastpiece."
+      },
+      "reason_ko": "25:7과 거의 같다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.10",
+      "hebrew_sha256": "aa923efdab41a8d230135ef01a6537e3ab29ac3bc300fafc0b170fe7b791164f",
+      "translations": {
+        "ko": "여러분 가운데 마음이 지혜로운 사람은 모두 와서, 여호와께서 명령하신 모든 것을 만드십시오.",
+        "en": "And let everyone among you who is wise of heart come and make all that YHWH has commanded:"
+      },
+      "reason_ko": "28:3, 31:6의 \"마음이 지혜로운\"과 맞춘다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.11",
+      "hebrew_sha256": "45abf7c57783e3a5975dcb19e3891f32e38db8ace0f6d50130277c9e14aec936",
+      "translations": {
+        "ko": "곧 성막과 그 천막과 덮개, 그 갈고리와 널판, 그 가로대와 기둥과 받침,",
+        "en": "the tabernacle, its tent and its covering, its clasps and its boards, its bars, its pillars, and its bases;"
+      },
+      "reason_ko": "26장의 물건을 든다.",
+      "strongest_objection_ko": "없음. 26장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 여기서 BHS의 케레/케티브 표시를 따르지 않고 레닌그라드 사본을 따른다고 밝힌다. 낱말 בְּרִיחָו는 복수 \"그 가로대들\"로 분석되어 있으며, 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.12",
+      "hebrew_sha256": "b8b24e8d65c03e8e0cbce3c45a0f53509150c062ce263f6036ed49d285a21e21",
+      "translations": {
+        "ko": "궤와 그 채, 속죄판과 가림막 휘장,",
+        "en": "the ark and its poles, the atonement cover, and the veil of the screen;"
+      },
+      "reason_ko": "25:10-17, 26:31의 물건이다.",
+      "strongest_objection_ko": "פָּרֹכֶת הַמָּסָךְ은 \"가림막의 휘장\"이다. 26:36의 \"가림막\"과 같은 낱말이 붙어 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "12-18절의 목록은 열어 본 칠십인역에서 더 짧고 차례가 다르다.",
+          "en": "The list in verses 12-18 is shorter and differently ordered in the Septuagint text consulted."
+        }
+      ]
+    },
+    {
+      "id": "Exod.35.13",
+      "hebrew_sha256": "bd72e7d98d333b8d09c78f1122b0f84258c68722346db91f1a77dda74409f8b9",
+      "translations": {
+        "ko": "상과 그 채와 그 모든 기구와 임재의 빵,",
+        "en": "the table, its poles and all its utensils, and the bread of the Presence;"
+      },
+      "reason_ko": "25:23-30과 맞춘다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하나, 열어 본 칠십인역에는 채와 빵이 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.14",
+      "hebrew_sha256": "864a1356d68782196ca740570543c0ed100bfb8325b37a12e8a71ba9a7d6c498",
+      "translations": {
+        "ko": "불을 밝힐 등잔대와 그 기구와 등잔과 등잔에 쓸 기름,",
+        "en": "the lampstand for the light, its utensils, its lamps, and the oil for the light;"
+      },
+      "reason_ko": "25:31-39, 27:20의 물건이다.",
+      "strongest_objection_ko": "מָאוֹר가 두 번 나온다. 한국어는 \"불을 밝힐\"과 \"등잔에 쓸\"로 나누어 옮겼다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.15",
+      "hebrew_sha256": "3a7b74df59087502b581119ca32d8d33e571728a12581564d508e0df2a2fa76a",
+      "translations": {
+        "ko": "향을 사르는 제단과 그 채, 기름 붓는 데 쓸 기름과 향기로운 향, 성막 어귀에 칠 어귀 가림막,",
+        "en": "the altar of incense and its poles, the anointing oil, the fragrant incense, and the entrance screen for the entrance of the tabernacle;"
+      },
+      "reason_ko": "30장과 26:36의 물건이다.",
+      "strongest_objection_ko": "\"어귀\"가 히브리어에도 두 번 나온다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.16",
+      "hebrew_sha256": "8037cc9adda7ef7b3ac54a3157b003ef4aec3f570e47c129e2942a6a923f7a25",
+      "translations": {
+        "ko": "번제 제단과 거기에 딸린 청동 석쇠와 그 채와 그 모든 기구, 대야와 그 받침,",
+        "en": "the altar of burnt offering, the bronze grating that belongs to it, its poles and all its utensils, and the basin and its stand;"
+      },
+      "reason_ko": "27:1-8, 30:18의 물건이다. 석쇠는 27:4의 말이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하나, 열어 본 칠십인역의 목록은 더 짧다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.17",
+      "hebrew_sha256": "791358b5c068e26a38989f2bd279e05ed3c377352477f93d503c39fdd478e4df",
+      "translations": {
+        "ko": "뜰의 포장과 그 기둥과 받침, 뜰의 문에 칠 가림막,",
+        "en": "the hangings of the court with its pillars and bases, and the screen of the court gate;"
+      },
+      "reason_ko": "27:9-19의 물건이다.",
+      "strongest_objection_ko": "히브리어에서 \"그 기둥\"의 접미사는 남성, \"그 받침\"의 접미사는 여성이다. 둘 다 뜰을 가리키는 것으로 본다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.35.18",
+      "hebrew_sha256": "f69246842030b60cfcfe4cd5c852e4e86315d7e2942fa1d817a4acbd822a869b",
+      "translations": {
+        "ko": "성막의 말뚝과 뜰의 말뚝과 그것들에 딸린 줄,",
+        "en": "the pegs for the tabernacle and the pegs for the court, with their cords;"
+      },
+      "reason_ko": "27:19의 말뚝이다. 줄은 여기서 처음 나온다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하나, 열어 본 칠십인역에는 이 절이 없다. 목록은 19절로 이어진다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
