@@ -1,0 +1,439 @@
+{
+  "unit_id": "exod.28.1-22",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:13:31Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.28.1-22.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.28.3",
+        "question_ko": "MT \"그를 거룩하게 구별하여 나의 제사장으로 섬기게 할\"(לְקַדְּשׁוֹ לְכַהֲנוֹ־לִי) 대 열어 본 칠십인역 \"성소를 위하여, 그가 그것을 입고 나를 섬길\"(εἰς τὸ ἅγιον, ἐν ᾗ ἱερατεύσει μοι)."
+      },
+      {
+        "verses": "Exod.28.6",
+        "question_ko": "MT는 금·청색·자주색·진홍색 실과 아마 실을 들지만, 열어 본 칠십인역은 이 절에서 꼰 아마 실만 든다. 8절에서는 칠십인역도 금과 여러 색 실을 든다."
+      },
+      {
+        "verses": "Exod.28.7",
+        "question_ko": "MT 끝말 וְחֻבָּר \"그리고 이어진다\" 대 열어 본 칠십인역 \"두 부분에 매달려\"(ἐπὶ τοῖς δυσὶ μέρεσιν ἐξηρτισμέναι). 히브리어 꼴이 간단하여 구문이 까다롭다."
+      },
+      {
+        "verses": "Exod.28.13-14",
+        "question_ko": "열어 본 칠십인역은 13절에 \"순\"(καθαροῦ)이, 14절 끝에 \"앞쪽 어깨 부분을 따라\"가 더 있다."
+      },
+      {
+        "verses": "Exod.28.17-20",
+        "question_ko": "보석 이름의 정체는 히브리어만으로 확정되지 않는다. 열어 본 칠십인역도 네 줄에 셋씩 보석 이름을 든다. ἴασπις가 둘째 줄 끝에 있어, יָשְׁפֵה를 넷째 줄 끝에 둔 MT와 자리가 다르다. 이름이 히브리어와 하나하나 어떻게 맞는지는 확인하지 못했다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:10:47.995229+00:00",
+        "excerpt": "Exod.28.3 מלאתיו רוח חכמה ; Exod.28.7 שתי כתפת חברת … וחבר ; Exod.28.20 תרשיש ושהם וישפה (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 28 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO28.htm",
+        "accessed_utc": "2026-12-25T00:11:02Z",
+        "excerpt": "3 εἰς τὸ ἅγιον, ἐν ᾗ ἱερατεύσει μοι ; 6 Καὶ ποιήσουσι τὴν ἐπωμίδα ἐκ βύσσου κεκλωσμένης, ἔργον ὑφαντὸν ποικιλτοῦ ; 7 ἐπὶ τοῖς δυσὶ μέρεσιν ἐξηρτισμέναι ; 8 ἐκ χρυσίου καθαροῦ, καὶ ὑακίνθου, καὶ πορφύρας, καὶ κοκκίνου διανενησμένου ; 9 λίθους σμαράγδου ; 13 ἀσπιδίσκας ἐκ χρυσίου καθαροῦ ; 14 κατὰ τὰς παρωμίδας αὐτῶν ἐκ τῶν ἐμπροσθίων ; 17 σάρδιον, τοπάζιον, καὶ σμαράγδος ; 18 ἄνθραξ, καὶ σάπφειρος, καὶ ἴασπις ; 19 λιγύριον, ἀχάτης, ἀμέθυστος ; 20 χρυσόλιθος, καὶ βηρύλλιον, καὶ ὀνύχιον",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 칠십인역의 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다. 보석 이름은 확정할 수 없어 각주로 밝힌다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "28:8 en에서 에봇을 매는 말이 빠짐",
+        "28:7 ko/en 불일치",
+        "28:20 ko 끝말 빠짐",
+        "28:7·8·12 en 기존 번역과 비슷(기억에 따른 지적)",
+        "칠십인역 주장이 발췌에 없음",
+        "28:17-20 이문 설명이 뜻이 통하지 않음",
+        "28:21 ko 말의 자리",
+        "28:11·13·14 \"금테\"가 25:11과 겹침",
+        "28:22 각주 없음, 28:3 각주 ko/en 차이, 28:18 근거 표시"
+      ],
+      "fixed": [
+        "고침",
+        "하나로 맞추고 각주를 더함",
+        "고침",
+        "새로 씀",
+        "연 페이지의 구절을 발췌에 더함",
+        "고침",
+        "고침",
+        "\"금 물림쇠\"로 고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "28:7 ko/en 불일치",
+        "28:17 홍옥/carnelian 불일치",
+        "28:12 ko가 기억의 대상을 정함",
+        "28:8·20 빠진 말",
+        "28:4 ko 임자",
+        "28:5 \"써야\"와 25:3-4 설명",
+        "28:6·8·15 \"금실\"",
+        "28:8 형태 표시와 다른 읽기"
+      ],
+      "fixed": [
+        "고침",
+        "\"홍옥수\"로 고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "말은 지키고 8·15절에도 설명을 더함",
+        "노트에 밝힘"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.28.1",
+      "hebrew_sha256": "c22e885bb24a2446891c939d65d84681cad4ea035e349fd827e203454cafec74",
+      "translations": {
+        "ko": "너는 이스라엘 자손 가운데서 네 형 아론과 그와 함께 그의 아들들을 너에게 가까이 오게 하여, 나의 제사장으로 섬기게 하여라. 곧 아론과, 아론의 아들들인 나답과 아비후와 엘르아살과 이다말이다.",
+        "en": "And you, bring near to yourself your brother Aaron, and his sons with him, from among the children of Israel, to serve me as priest: Aaron, and Nadab and Abihu, Eleazar and Ithamar, Aaron's sons."
+      },
+      "reason_ko": "성막 다음으로 제사장을 말한다. \"네 형\"은 7:7의 나이에 따른다.",
+      "strongest_objection_ko": "히브리어 לְכַהֲנוֹ는 단수 접미사여서 아론 한 사람을 가리킨다. 한국어는 아들들까지 아우르는 듯 읽힌다.",
+      "current_opinion_ko": "뒤에 아들들의 이름이 이어지므로 이렇게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.2",
+      "hebrew_sha256": "a9f84a08284aa0836e74fe950d263bb0855d7457b87d4b85f59c1dd451da7720",
+      "translations": {
+        "ko": "네 형 아론을 위하여 영광과 아름다움을 드러내는 거룩한 옷을 만들어라.",
+        "en": "You are to make holy garments for your brother Aaron, for glory and for beauty."
+      },
+      "reason_ko": "כָּבוֹד와 תִּפְאֶרֶת를 \"영광과 아름다움\"으로 옮긴다.",
+      "strongest_objection_ko": "누구의 영광인지 본문은 밝히지 않는다. \"드러내는\"은 뜻을 잇기 위해 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.3",
+      "hebrew_sha256": "8a3132d958e60763df1277d29b519a549be93c137a67d64d24a50726d26706ec",
+      "translations": {
+        "ko": "너는 내가 지혜의 영으로 채워 준, 마음이 지혜로운 모든 사람에게 말하여, 아론의 옷을 만들게 하여라. 그 옷은 그를 거룩하게 구별하여 나의 제사장으로 섬기게 하려는 것이다.",
+        "en": "And you are to speak to all who are wise of heart, whom I have filled with a spirit of wisdom, and they are to make Aaron's garments, to consecrate him so that he may serve me as priest."
+      },
+      "reason_ko": "רוּחַ חָכְמָה는 지혜를 주는 영 또는 지혜로운 정신이다.",
+      "strongest_objection_ko": "רוּחַ가 하나님의 영인지 사람의 재능인지 이 절만으로는 정하기 어렵다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "31:3의 \"하나님의 영\"과 함께 다시 볼 때.",
+      "hard_points_ko": "מִלֵּאתִיו의 접미사는 단수이나 앞의 \"모든 사람\"을 하나씩 가리키는 것으로 본다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"지혜로운 정신으로\".",
+          "en": "Or \"with a wise mind.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.28.4",
+      "hebrew_sha256": "a508dab41b80e66ee14e48ffc1edbae95adf064b6c5316e5f151b8d30c568d5a",
+      "translations": {
+        "ko": "그들이 만들 옷은 이러하다. 가슴받이와 에봇과 겉옷과 무늬를 넣어 짠 속옷과 두건과 띠이다. 그들은 네 형 아론과 그의 아들들을 위하여 거룩한 옷을 만들어, 그가 나의 제사장으로 섬기게 하여야 한다.",
+        "en": "These are the garments they are to make: a breastpiece, an ephod, a robe, a tunic of patterned weave, a turban, and a sash. They are to make holy garments for your brother Aaron and for his sons, so that he may serve me as priest."
+      },
+      "reason_ko": "여섯 가지 옷을 든다. תַּשְׁבֵּץ는 짜 넣은 무늬를 말하는 듯하다.",
+      "strongest_objection_ko": "תַּשְׁבֵּץ의 정확한 무늬는 알 수 없다. לְכַהֲנוֹ는 1절처럼 단수이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.5",
+      "hebrew_sha256": "f1feb676bb4ca680b2fd078ce771584df5bcf3df52cbb4cfc08e73ec7f33a5e0",
+      "translations": {
+        "ko": "그들은 금과 청색 실과 자주색 실과 진홍색 실과 고운 아마 실을 받아야 한다.",
+        "en": "And they are to take the gold, and the blue, purple, and scarlet yarn, and the fine linen."
+      },
+      "reason_ko": "재료를 먼저 든다. 25:3-4에 나온 재료 가운데 일부이다.",
+      "strongest_objection_ko": "\"그들\"은 3절의 지혜로운 사람들이나, 누구에게서 받는지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.6",
+      "hebrew_sha256": "d20d0449005c8aae8f0d90b826654efbf6747ace320ecb5d7b61f5b612c345c0",
+      "translations": {
+        "ko": "그들은 금실과 청색 실과 자주색 실과 진홍색 실과 가늘게 꼰 아마 실로, 정교하게 짜는 이의 솜씨로 에봇을 만들어야 한다.",
+        "en": "They are to make the ephod of gold, of blue, purple, and scarlet yarn, and of fine twisted linen, the work of a skilled weaver."
+      },
+      "reason_ko": "חֹשֵׁב는 26:1, 31의 말과 같다.",
+      "strongest_objection_ko": "히브리어는 \"금\"이라고만 한다. \"금실\"은 39:3에서 금판을 잘라 실을 만든 데 따른 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.7",
+      "hebrew_sha256": "8fccd6594cc5601ad4afed3c71f1f082af36c4f141c261159a3e3387c2f9c555",
+      "translations": {
+        "ko": "에봇에는 그 양쪽 끝에 이어진 어깨받이 둘이 있어, 에봇이 함께 이어지게 하여야 한다.",
+        "en": "Two shoulder pieces, joined to it at its two ends, it is to have, and so it is to be joined."
+      },
+      "reason_ko": "어깨받이가 에봇의 두 끝에 붙는다.",
+      "strongest_objection_ko": "חֹבְרֹת가 어깨받이끼리 이어짐인지 에봇에 이어짐인지, 끝의 וְחֻבָּר의 임자가 무엇인지 뚜렷하지 않다.",
+      "current_opinion_ko": "어깨받이가 에봇에 이어지는 것으로, 끝말의 임자는 에봇으로 본다.",
+      "reconsider_if_ko": "39:4의 같은 말을 옮길 때 맞춘다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"서로 이어진 어깨받이 둘\".",
+          "en": "Or \"two shoulder pieces joined to one another.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.28.8",
+      "hebrew_sha256": "ff5e3405750756c7b2734e6b4189efd4d08baee43d585e9e6c330436f0b8ea18",
+      "translations": {
+        "ko": "에봇 위에 있는, 에봇을 매는 정교한 띠도 에봇과 같은 솜씨로, 에봇과 한 덩어리로, 금실과 청색 실과 자주색 실과 진홍색 실과 가늘게 꼰 아마 실로 만들어야 한다.",
+        "en": "The decorated band for fastening it, which is upon it, is to be of the same workmanship, of one piece with it: of gold, of blue, purple, and scarlet yarn, and of fine twisted linen."
+      },
+      "reason_ko": "חֵשֶׁב는 에봇을 매는 띠이다. 4절의 띠(אַבְנֵט)와 다른 말이다.",
+      "strongest_objection_ko": "\"한 덩어리\"는 천에는 \"이어서 짠\"이라는 뜻이다. \"금실\"은 6절처럼 히브리어 \"금\"의 풀이이다.",
+      "current_opinion_ko": "25:31, 27:2의 말과 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수로 분석하나, 꼴이 같은 3인칭 남성 단수(에봇)로 읽는다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.9",
+      "hebrew_sha256": "be87efc8f2018b264c0962b496ec87330c4c1103809fae18ae53c054bd867878",
+      "translations": {
+        "ko": "쇼함 보석 두 개를 가져다가 그 위에 이스라엘 아들들의 이름을 새겨라.",
+        "en": "You are to take two shoham stones and engrave on them the names of the sons of Israel:"
+      },
+      "reason_ko": "25:7의 쇼함 표기를 지킨다. 태어난 차례를 말하므로 \"아들들\"로 옮긴다.",
+      "strongest_objection_ko": "같은 말 בְּנֵי יִשְׂרָאֵל를 1절에서는 \"자손\"으로 옮겼다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "쇼함이 어떤 보석인지 확실하지 않다. 열어 본 칠십인역은 \"스마라그도스\".",
+          "en": "The identity of shoham is uncertain; the Septuagint text consulted has \"smaragdos.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.28.10",
+      "hebrew_sha256": "548b7bb438707ec7b1205a5838af3e7fb8c7f1509f9a6a3cfba6dbbb1ba83cd7",
+      "translations": {
+        "ko": "그들이 태어난 차례대로, 여섯의 이름은 한 보석에, 나머지 여섯의 이름은 다른 보석에 새겨라.",
+        "en": "six of their names on the one stone, and the names of the remaining six on the second stone, in the order of their birth."
+      },
+      "reason_ko": "תּוֹלְדֹת는 여기서 난 차례를 가리킨다.",
+      "strongest_objection_ko": "\"그 족보대로\"로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.11",
+      "hebrew_sha256": "6764324b23f93a89bde56eb74be54ad0db2cd5ffcbaea8db89b5982134d6d669",
+      "translations": {
+        "ko": "보석 새기는 이의 솜씨로, 도장을 새기듯 그 두 보석에 이스라엘 아들들의 이름을 새기고, 그것들을 금 물림쇠에 물려라.",
+        "en": "With the work of a gem cutter, as a seal is engraved, you are to engrave the two stones with the names of the sons of Israel; you are to make them enclosed in settings of gold."
+      },
+      "reason_ko": "מִשְׁבְּצֹת는 보석을 둘러 물리는 금 세공이다.",
+      "strongest_objection_ko": "מִשְׁבְּצֹת가 물림쇠인지 금줄로 엮은 자리인지 확실하지 않다.",
+      "current_opinion_ko": "25:11의 \"금테\"(זֵר)와 다른 말이므로 \"물림쇠\"로 구별한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.12",
+      "hebrew_sha256": "c156f6b1fb8e29259402c327ff2e077492ff0623fcd83ee3e296fedb24bed6c6",
+      "translations": {
+        "ko": "그 두 보석을 에봇의 어깨받이에 달아, 이스라엘 자손을 위한 기념 보석으로 삼아라. 아론이 여호와 앞에서 그들의 이름을 두 어깨에 메어 기념이 되게 하여야 한다.",
+        "en": "Put the two stones on the ephod's shoulder pieces, memorial stones for the children of Israel; Aaron is to carry their names on his two shoulders before YHWH as a memorial."
+      },
+      "reason_ko": "זִכָּרוֹן이 두 번 나온다.",
+      "strongest_objection_ko": "누가 기억하는지, 하나님인지 이스라엘인지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "임자를 정하지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.13",
+      "hebrew_sha256": "21a6877cf1fab9b57eeba42215129a605e9d527c7b27feff9f7681473ce6eac8",
+      "translations": {
+        "ko": "너는 금 물림쇠를 만들고,",
+        "en": "You are to make settings of gold,"
+      },
+      "reason_ko": "11절의 말과 같다.",
+      "strongest_objection_ko": "11절의 물림쇠와 같은 것인지 다른 것인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.14",
+      "hebrew_sha256": "6af7831901d84ed5dd31b247fd6a0e27b3d86b7c740fefd81d4296ef60472153",
+      "translations": {
+        "ko": "순금으로 사슬 두 개를 노끈처럼 꼬아 만들어, 그 꼰 사슬을 그 물림쇠에 달아라.",
+        "en": "and two chains of pure gold; twisted like cords you are to make them, and you are to fasten the corded chains to the settings."
+      },
+      "reason_ko": "מַעֲשֵׂה עֲבֹת는 노끈처럼 꼰 솜씨이다.",
+      "strongest_objection_ko": "מִגְבָּלֹת는 드문 말로 \"꼰\"은 문맥에 따른 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"끝에 다는 사슬로\".",
+          "en": "Or \"as chains for the ends.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.28.15",
+      "hebrew_sha256": "a14a78ced7949c0aabf8c125ff3aeef8dbea29fef019962d1af22b1efd77e73d",
+      "translations": {
+        "ko": "너는 판결의 가슴받이를 정교하게 짜는 이의 솜씨로 만들되, 에봇을 만드는 솜씨와 같이 만들어라. 금실과 청색 실과 자주색 실과 진홍색 실과 가늘게 꼰 아마 실로 만들어라.",
+        "en": "You are to make a breastpiece of judgment, the work of a skilled weaver; like the work of the ephod you are to make it: of gold, of blue, purple, and scarlet yarn, and of fine twisted linen you are to make it."
+      },
+      "reason_ko": "מִשְׁפָּט는 30절에서 우림과 둠밈에 이어지는 판결이다.",
+      "strongest_objection_ko": "\"판결\"을 \"결정\"으로 옮길 수도 있다. \"금실\"은 6절처럼 히브리어 \"금\"의 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "30절을 옮길 때 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.16",
+      "hebrew_sha256": "cf0c3d8b812baea950a94510303bb3e81ae5eaf388926afb1dbb752810162457",
+      "translations": {
+        "ko": "그것은 두 겹으로 접어 네모반듯하게 하되, 길이도 한 뼘, 너비도 한 뼘이 되게 하여라.",
+        "en": "It is to be square, folded double, a span its length and a span its width."
+      },
+      "reason_ko": "זֶרֶת는 한 뼘이다.",
+      "strongest_objection_ko": "\"접어\"는 כָּפוּל의 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.17",
+      "hebrew_sha256": "5b6e30404ad728b38b4ac60adb135a22062b8d72dec9b656fa51af9b2a0ff232",
+      "translations": {
+        "ko": "그 위에 보석을 네 줄로 박아 넣어라. 첫째 줄은 홍옥수와 황옥과 취옥이요,",
+        "en": "You are to mount on it a setting of stones, four rows of stones: a row of carnelian, topaz, and emerald is the first row;"
+      },
+      "reason_ko": "보석 이름은 익숙한 말로 옮긴다.",
+      "strongest_objection_ko": "열두 보석의 정체는 대부분 확실하지 않다. 쇼함처럼 소리대로 적는 길도 있다.",
+      "current_opinion_ko": "읽히는 이름을 쓰고 각주로 밝힌다.",
+      "reconsider_if_ko": "39:10-13을 옮길 때 같은 이름을 쓴다.",
+      "footnote_candidates": [
+        {
+          "ko": "17-20절에 나오는 보석들 가운데 여럿은 정체가 확실하지 않다.",
+          "en": "The identity of many of the stones in verses 17-20 is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.28.18",
+      "hebrew_sha256": "a20f7e4770d3076d03ed6080d0ed63339fc2aa6758a8af03a762a273d2c8952d",
+      "translations": {
+        "ko": "둘째 줄은 석류석과 청금석과 수정이요,",
+        "en": "the second row, garnet, lapis lazuli, and crystal;"
+      },
+      "reason_ko": "סַפִּיר는 청금석을 가리킨다고 보는 일반 지식을 따른다. 이번에 따로 확인하지 않았다.",
+      "strongest_objection_ko": "יָהֲלֹם은 정체를 알 수 없다. \"수정\"은 잠정 이름이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.19",
+      "hebrew_sha256": "272bf6ca638415970cde77b9a54391d6124a28effcb76e0f18a9572fbfc9322f",
+      "translations": {
+        "ko": "셋째 줄은 호박과 마노와 자수정이요,",
+        "en": "the third row, amber, agate, and amethyst;"
+      },
+      "reason_ko": "세 이름 가운데 자수정은 열어 본 칠십인역(ἀμέθυστος)과 맞는다.",
+      "strongest_objection_ko": "לֶשֶׁם을 호박으로 보는 것은 잠정적이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.20",
+      "hebrew_sha256": "aceca5d3d546481db53b56a05768253e5fc1401017e8f030410599672244ab0a",
+      "translations": {
+        "ko": "넷째 줄은 녹주석과 쇼함과 벽옥이다. 이것들은 금에 둘러싸여 제자리에 박혀 있어야 한다.",
+        "en": "and the fourth row, beryl, shoham, and jasper. They are to be enclosed in gold in their mountings."
+      },
+      "reason_ko": "쇼함은 9절과 맞춘다. יָשְׁפֵה는 벽옥과 소리가 이어지는 말로 본다.",
+      "strongest_objection_ko": "תַּרְשִׁישׁ의 정체는 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.21",
+      "hebrew_sha256": "591c829d9948967a3304ac7c15e0b20fe89aa1631e7a4f6c3c2b946b02ccc507",
+      "translations": {
+        "ko": "그 보석들은 이스라엘 아들들의 이름을 따라, 그 이름대로 열둘이 되어야 한다. 도장을 새기듯 저마다 그 이름을 새겨 열두 지파를 나타내게 하여라.",
+        "en": "The stones are to be according to the names of the sons of Israel, twelve, according to their names; like the engravings of a seal, each with its name, they are to be for the twelve tribes."
+      },
+      "reason_ko": "\"이름\"이 세 번 나온다.",
+      "strongest_objection_ko": "어느 보석이 어느 지파인지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.22",
+      "hebrew_sha256": "f0d44c3e863266af806337d687b72887f016e3b19ce928cd3f651508e75aa54e",
+      "translations": {
+        "ko": "너는 가슴받이에 달 사슬을 순금으로, 노끈처럼 꼬아 만들어라.",
+        "en": "You are to make for the breastpiece twisted chains, of corded work, of pure gold."
+      },
+      "reason_ko": "14절의 말과 이어진다.",
+      "strongest_objection_ko": "14절의 사슬과 같은 것인지 본문은 밝히지 않는다. גַּבְלֻת는 14절의 מִגְבָּלֹת처럼 드문 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"끝에 다는 사슬을\".",
+          "en": "Or \"chains for the ends.\""
+        }
+      ]
+    }
+  ]
+}
