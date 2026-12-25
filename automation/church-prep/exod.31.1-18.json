@@ -1,0 +1,366 @@
+{
+  "unit_id": "exod.31.1-18",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:21:09Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.31.1-18.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.31.3",
+        "question_ko": "MT \"하나님의 영을, 지혜와 총명과 지식과 모든 일솜씨로\" 대 열어 본 칠십인역 \"지혜와 총명과 지식의 신적인 영\"(πνεῦμα θεῖον σοφίας …)."
+      },
+      {
+        "verses": "Exod.31.4",
+        "question_ko": "열어 본 칠십인역에는 \"청색 실과 자주색 실과 자은 진홍색 실\"이 더 있다."
+      },
+      {
+        "verses": "Exod.31.8-9",
+        "question_ko": "MT는 향 제단과 번제 제단을 따로 들지만, 열어 본 칠십인역은 8절 첫머리에서 \"제단들\"로 묶어 말한다."
+      },
+      {
+        "verses": "Exod.31.10",
+        "question_ko": "MT \"세라드(שְׂרָד, 뜻이 확실하지 않음)의 옷과 제사장 아론의 거룩한 옷\" 대 열어 본 칠십인역 \"아론의 섬김의 옷\"."
+      },
+      {
+        "verses": "Exod.31.14-15",
+        "question_ko": "MT \"너희에게 거룩하다\" 대 열어 본 칠십인역 \"이것은 너희에게 주님께 거룩하다\"(Κυρίῳ). 15절의 MT \"안식일에\" 대 칠십인역 \"일곱째 날에\"."
+      },
+      {
+        "verses": "Exod.31.17",
+        "question_ko": "MT \"숨을 돌리다\"(וַיִּנָּפַשׁ) 대 열어 본 칠십인역 \"그치다\"(ἐπαύσατο)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:18:46.008325+00:00",
+        "excerpt": "Exod.31.3 רוח אלהים בחכמה ובתבונה ובדעת ; Exod.31.10 בגדי השרד ; Exod.31.17 שבת וינפש (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 31 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO31.htm",
+        "accessed_utc": "2026-12-25T00:17:43Z",
+        "excerpt": "3 πνεῦμα θεῖον σοφίας καὶ συνέσεως καὶ ἐπιστήμης, ἐν παντὶ ἔργῳ διανοεῖσθαι ; 4 καὶ τὸν χαλκὸν, καὶ τὴν ὑάκινθον, καὶ τὴν πορφύραν, καὶ τὸ κόκκινον τὸ νηστὸν ; 8 καὶ τὰ θυσιαστήρια, καὶ τὴν τράπεζαν ; 9 καὶ τὸν λουτῆρα καὶ τὴν βάσιν αὐτοῦ ; 10 τὰς στολὰς τὰς λειτουργικὰς Ἀαρὼν ; 13 παρʼ ἐμοὶ καὶ ἐν ὑμῖν ; 14 ὅτι ἅγιον τοῦτό ἐστι Κυρίῳ ὑμῖν ; 15 πᾶς ὃς ποιήσει ἔργον τῇ ἡμέρᾳ τῇ ἑβδόμῃ θανατωθήσεται ; 17 κατέπαυσε, καὶ ἐπαύσατο ; 18 γεγραμμένας τῷ δακτύλῳ τοῦ Θεοῦ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 17절의 \"숨을 돌리다\"는 MT가 더 생생하고 칠십인역이 풀어 옮긴 것으로 보여 본문에 둔다. 나머지 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "31:4-5·13·16 en 기존 번역과 비슷(기억에 따른 지적)",
+        "31:10 이문 설명과 en \"and\"",
+        "31:2 ko 이름 \"우리\"",
+        "31:13 아흐와 주어",
+        "31:6 en",
+        "31:14 ko 까닭",
+        "31:11·12 en"
+      ],
+      "fixed": [
+        "새로 씀",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "31:13 ko 까닭",
+        "31:14 노트의 수",
+        "31:18 노트",
+        "31:17 23:12 설명",
+        "31:4 이문 풀이",
+        "31:2·6·10·14 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "더함",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.31.1",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "새 말의 도입이다.",
+      "strongest_objection_ko": "없음. 되풀이되는 도입말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.2",
+      "hebrew_sha256": "f872e3616c3e9a668d5ef1d4b7afb62e88e989056c1ef3c5c0e43e09db3c84d2",
+      "translations": {
+        "ko": "\"보아라, 내가 유다 지파 사람 브살렐, 곧 훌의 손자이며 우리라는 사람의 아들을 이름을 들어 불렀다.",
+        "en": "\"See, I have called by name Bezalel son of Uri, son of Hur, of the tribe of Judah."
+      },
+      "reason_ko": "이름을 들어 부르는 것은 특별히 뽑는다는 뜻이다.",
+      "strongest_objection_ko": "히브리어는 \"우리의 아들, 훌의 아들\"이다. 한국어는 이름 \"우리\"가 대명사로 읽히지 않도록 \"라는 사람\"을 더하였다. 훌이 17:10의 훌인지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.3",
+      "hebrew_sha256": "6c023d6ea63fbaecede47b7c4da37afa9e0e53cbb10d9b617bf36168b6cb0ec0",
+      "translations": {
+        "ko": "내가 그를 하나님의 영으로 채워, 지혜와 총명과 지식과 온갖 일솜씨를 갖추게 하였다.",
+        "en": "I have filled him with the spirit of God, with wisdom, with understanding, with knowledge, and with every kind of craft,"
+      },
+      "reason_ko": "28:3의 \"지혜의 영으로 채우다\"와 이어진다.",
+      "strongest_objection_ko": "רוּחַ אֱלֹהִים을 \"신적인 재능\"으로 보는 이해도 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"신적인 영\".",
+          "en": "Or \"a divine spirit.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.31.4",
+      "hebrew_sha256": "e5018133fd5f4b94501e8c4768f7f48d12fced5c9629a4c93a07137dafe66703",
+      "translations": {
+        "ko": "그리하여 그가 솜씨 있는 것을 고안하여 금과 은과 청동으로 만들고,",
+        "en": "to think out designs, working in gold, in silver, and in bronze,"
+      },
+      "reason_ko": "מַחֲשָׁבֹת은 고안한 것이다. 26:1의 \"정교하게\"와 같은 뿌리의 말이다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.5",
+      "hebrew_sha256": "3fb95312a21132ee541925254f215643bfa62488c9dc8ea3ec71295efe665b77",
+      "translations": {
+        "ko": "박아 넣을 보석을 깎고 나무를 새기며, 온갖 일을 하게 하였다.",
+        "en": "and in the craft of stone for settings and the craft of wood, doing every kind of work."
+      },
+      "reason_ko": "25:7의 \"박아 넣을 보석\"과 이어진다.",
+      "strongest_objection_ko": "חֲרֹשֶׁת는 돌과 나무에 함께 쓰는 말이다. 한국어는 \"깎다\"와 \"새기다\"로 나누어 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.6",
+      "hebrew_sha256": "4bffa2e1ffa342609a22b401b658e4667763a4ef82beb4fb6ac59ddd51daab68",
+      "translations": {
+        "ko": "보아라, 나는 또 단 지파 사람 아히사막의 아들 오홀리압을 그와 함께 일하게 하였고, 마음이 지혜로운 모든 사람의 마음에 지혜를 주었다. 그들은 내가 너에게 명령한 모든 것을 만들 것이다.",
+        "en": "And I, look, I have put with him Oholiab son of Ahisamach, of the tribe of Dan; and in the heart of all who are wise of heart I have put wisdom, and they will make all that I have commanded you:"
+      },
+      "reason_ko": "28:3의 \"마음이 지혜로운 모든 사람\"과 맞춘다.",
+      "strongest_objection_ko": "히브리어는 \"내가 그와 함께 오홀리압을 주었다\"이다. \"일하게\"는 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.7",
+      "hebrew_sha256": "46a09c8ee1279f5ceec44a223c1ff56a8672067e30deffe2f35a326e121fff40",
+      "translations": {
+        "ko": "곧 회막과 증언을 둘 궤와 그 위의 속죄판과 천막의 모든 기구와,",
+        "en": "the tent of meeting, the ark for the Testimony, the atonement cover that is on it, and all the furnishings of the tent;"
+      },
+      "reason_ko": "25-30장의 물건을 다시 든다.",
+      "strongest_objection_ko": "\"증언을 둘\"의 לְ가 \"증언의\"와 거의 같은 뜻일 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.8",
+      "hebrew_sha256": "7eda0bc6e78b75b7edf0fac45ab2098bf0abda0c0fe3dad3f436afb597619a1d",
+      "translations": {
+        "ko": "상과 그 기구와, 순금 등잔대와 그 모든 기구와, 향을 사르는 제단과,",
+        "en": "the table and its utensils, the pure lampstand and all its utensils, and the altar of incense;"
+      },
+      "reason_ko": "30:27과 비슷한 목록이다.",
+      "strongest_objection_ko": "히브리어는 \"순수한 등잔대\"이며 \"금\"은 없다. 25:31에 따라 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"순수한 등잔대\".",
+          "en": "Hebrew \"the pure lampstand,\" that is, of pure gold (25:31)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.31.9",
+      "hebrew_sha256": "399dae121d7eaaf897e72627be65e56554928415af5cf97dc320ebec67c7c621",
+      "translations": {
+        "ko": "번제 제단과 그 모든 기구와, 대야와 그 받침과,",
+        "en": "the altar of burnt offering and all its utensils, and the basin and its stand;"
+      },
+      "reason_ko": "30:28과 같은 목록이다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.10",
+      "hebrew_sha256": "92913bb847c617ec8ca615bfe8e4eca1fc40f429430a869aa7a2e4191a1c4f88",
+      "translations": {
+        "ko": "짜서 만든 옷과, 제사장 아론의 거룩한 옷과, 제사장으로 섬길 때 입을 그의 아들들의 옷과,",
+        "en": "the woven garments, and the holy garments for Aaron the priest, and the garments of his sons for serving as priests;"
+      },
+      "reason_ko": "아론과 아들들의 옷은 28장에서 말하였다. \"세라드의 옷\"이라는 말은 28장에 없다.",
+      "strongest_objection_ko": "שְׂרָד의 뜻은 확실하지 않으며 \"짜서 만든\"은 추정이다. 아론의 거룩한 옷과 다른 것인지도 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"짜서 만든\"으로 옮긴 히브리어의 뜻은 확실하지 않다. 열어 본 칠십인역은 \"섬김의 옷\".",
+          "en": "The meaning of the Hebrew word rendered \"woven\" is uncertain; the Septuagint text consulted has \"garments for service.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.31.11",
+      "hebrew_sha256": "4dfff6159c7d85312bcc77d6c1af8c3452fc2f863c0d6dbe7645a5240e8eccec",
+      "translations": {
+        "ko": "기름 붓는 데 쓰는 기름과 성소에서 쓸 향기로운 향이다. 그들은 내가 너에게 명령한 모든 것대로 만들어야 한다.\"",
+        "en": "and the anointing oil and the fragrant incense for the holy place. According to all that I have commanded you they are to make them.\""
+      },
+      "reason_ko": "30:22-38의 기름과 향이다. 말이 여기서 끝난다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.12",
+      "hebrew_sha256": "9c7597538135c389f25b603b85f3c5d40957716e1090fe989208b500af30570e",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH said to Moses, saying,"
+      },
+      "reason_ko": "여기서는 \"말하다\"의 다른 동사(אָמַר)를 쓴다.",
+      "strongest_objection_ko": "두 동사의 차이는 한국어에 드러나지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.13",
+      "hebrew_sha256": "7f61a2d753e757a29d51f3d3e42f434cba3b52874bd64d53507fc6a88a54e30c",
+      "translations": {
+        "ko": "\"너는 이스라엘 자손에게 이렇게 말하여라. '너희는 반드시 나의 안식일들을 지켜야 한다. 그것은 대대로 나와 너희 사이의 표징이기 때문이다. 이는 내가 너희를 거룩하게 하는 여호와임을 알게 하려는 것이다.",
+        "en": "\"And you, speak to the children of Israel, saying, 'Surely you are to keep my Sabbaths, for it is a sign between me and you throughout your generations, so that it may be known that I, YHWH, make you holy."
+      },
+      "reason_ko": "성막을 짓는 말 뒤에 안식일을 말한다. 일하는 중에도 안식일을 지키라는 뜻으로 보인다.",
+      "strongest_objection_ko": "אַךְ은 \"반드시\" 또는 \"그러나\"로 읽을 수 있다. 누가 안다는 것인지 히브리어에는 주어가 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.14",
+      "hebrew_sha256": "b5d6f1d0ab87c80ba0a0db7d641ac9eeb9fa8cb084148e4c2aefaa995f302d31",
+      "translations": {
+        "ko": "너희는 안식일을 지켜야 한다. 그것은 너희에게 거룩하기 때문이다. 그날을 더럽히는 자는 반드시 죽임을 당해야 한다. 그날에 일하는 사람은 누구든지 자기 백성 가운데서 끊어질 것이기 때문이다.",
+        "en": "You are to keep the Sabbath, for it is holy to you. Whoever profanes it must be put to death; for anyone who does work on it, that person will be cut off from among his people."
+      },
+      "reason_ko": "\"죽임을 당하다\"와 \"끊어지다\"가 나란히 나온다.",
+      "strongest_objection_ko": "\"더럽히는 자\"는 히브리어로 복수이나 동사는 단수이며, \"자기 백성\"도 복수꼴이다. 둘 다 단수로 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.15",
+      "hebrew_sha256": "d68ec708c259c0b89bb7512a61e414b6f0f339d103099a5d2d7c0f7912fe554a",
+      "translations": {
+        "ko": "엿새 동안은 일을 하지만, 일곱째 날은 온전히 쉬는 안식일, 여호와께 거룩한 날이다. 안식일에 일하는 사람은 누구든지 반드시 죽임을 당해야 한다.",
+        "en": "Six days work is to be done, but on the seventh day there is a Sabbath of complete rest, holy to YHWH. Anyone who does work on the Sabbath day must be put to death."
+      },
+      "reason_ko": "שַׁבַּת שַׁבָּתוֹן은 16:23의 말을 뒤바꾼 것이다.",
+      "strongest_objection_ko": "שַׁבָּתוֹן이 \"온전히\"를 뜻하는지, 쉬는 날의 이름인지 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.16",
+      "hebrew_sha256": "66630e2af6a086231accf43ee20fcb346126848a2f5fef824bc0165c60939c86",
+      "translations": {
+        "ko": "이스라엘 자손은 안식일을 지켜, 대대로 안식일을 영원한 언약으로 행하여야 한다.",
+        "en": "The children of Israel are to keep the Sabbath, to do the Sabbath through all their generations, an everlasting covenant."
+      },
+      "reason_ko": "창 17:13의 \"영원한 언약\"과 맞춘다.",
+      "strongest_objection_ko": "\"영원한 언약\"이 앞말과 어떻게 이어지는지 히브리어에는 이음말이 없다. 한국어 \"으로\"는 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.17",
+      "hebrew_sha256": "dd1f6246fdbe7451dbd3566530e4f143d2dd0e1c9afce6970672a3e2fb4b1b72",
+      "translations": {
+        "ko": "그것은 나와 이스라엘 자손 사이에 영원한 표징이다. 여호와가 엿새 동안 하늘과 땅을 만들고, 일곱째 날에 쉬며 숨을 돌렸기 때문이다.'\"",
+        "en": "Between me and the children of Israel it is a sign forever; for in six days YHWH made the heavens and the earth, and on the seventh day he rested and caught his breath.'\""
+      },
+      "reason_ko": "וַיִּנָּפַשׁ는 23:12에서 여종의 아들과 나그네가 \"숨을 돌리다\"와 같은 말이다. 말이 여기서 끝난다.",
+      "strongest_objection_ko": "하나님이 \"숨을 돌린다\"는 말이 낯설 수 있으나 히브리어가 그렇다.",
+      "current_opinion_ko": "23:12와 맞추어 그대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.31.18",
+      "hebrew_sha256": "2c7eb21b333d28d38026dbcdcaea754fac024c52a9a5e93ae4ca2cf5aeddfce2",
+      "translations": {
+        "ko": "여호와께서 시내 산에서 모세와 말씀을 마치시고, 증언의 두 판, 곧 하나님의 손가락으로 쓴 돌판을 모세에게 주셨다.",
+        "en": "When he had finished speaking with him on Mount Sinai, he gave Moses the two tablets of the Testimony, tablets of stone, written by the finger of God."
+      },
+      "reason_ko": "24:12의 \"돌판\"과 이어진다. \"하나님의 손가락\"은 8:15의 말이다.",
+      "strongest_objection_ko": "히브리어에는 \"여호와\"가 없고 \"그가\"이다. 앞 절들에 따라 이름을 넣었고, \"그와\"도 \"모세와\"로 밝혀 옮겼다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
