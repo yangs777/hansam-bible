@@ -1,0 +1,416 @@
+{
+  "unit_id": "exod.39.1-22",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:36:35Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.39.1-22.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.39.1",
+        "question_ko": "MT \"청색 실과 자주색 실과 진홍색 실로 세라드(שְׂרָד, 뜻이 확실하지 않음)의 옷을\" 대 열어 본 칠십인역 39:13 \"남은 청색 실과 …로 아론의 섬김의 옷을\"."
+      },
+      {
+        "verses": "Exod.39.2-22",
+        "question_ko": "열어 본 칠십인역에서 에봇과 가슴받이와 겉옷은 36:9-29에, 성막보다 앞에 나온다. 내용은 대체로 MT와 짝을 이룬다. MT는 2, 3(둘째 동사), 7, 8, 22절에서 단수를 쓴다. 3절 MT \"그가 잘랐다\"는 칠십인역에서 \"잘렸다\"(ἐτμήθη)이고, 22절 MT \"그가 만들었다\"는 \"그들이 만들었다\"이다."
+      },
+      {
+        "verses": "Exod.39.4",
+        "question_ko": "케티브 קצוותו 대 케레 קְצוֹתָיו. 둘 다 \"그 끝들\"이다. 끝말 חֻבָּר는 28:7의 וְחֻבָּר와 달리 \"그리고\"가 없다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:34:27.615622+00:00",
+        "excerpt": "Exod.39.3 וירקעו את פחי הזהב וקצץ פתילם ; Exod.39.4 Ketiv קצוותו / Qere קצותיו … חבר ; Exod.39.13 תרשיש שהם וישפה מוסבת משבצות זהב (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 36 and 39 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO36.htm ; https://ebible.org/grcbrent/EXO39.htm",
+        "accessed_utc": "2026-12-25T00:27:05Z (EXO36) ; 2026-12-25T00:30:17Z (EXO39)",
+        "excerpt": "EXO39: 13 Καὶ τὴν καταλειφθεῖσαν ὑάκινθον, καὶ πορφύραν, καὶ τὸ κόκκινον ἐποίησαν στολὰς λειτουργικὰς Ἀαρών. EXO36: 8 Καὶ ἐποίησε πᾶς σοφὸς ἐν τοῖς ἐργαζομένοις τὰς στολὰς τῶν ἁγίων ; 9 Καὶ ἐποίησε τὴν ἐπωμίδα ἐκ χρυσίου, καὶ ὑακίνθου, καὶ πορφύρας, καὶ κοκκίνου νενησμένου, καὶ βύσσου κεκλωσμένης ; 10 καὶ ἐτμήθη τὰ πέταλα τοῦ χρυσίου τρίχες, ὥστε συνυφάναι ; 11 ἐπωμίδας συνεχούσας ἐξ ἀμφοτέρων τῶν μερῶν, ἔργον ὑφαντὸν εἰς ἄλληλα συμπεπλεγμένα καθʼ ἑαυτό ; 13 ἀμφοτέρους τοὺς λίθους τῆς σμαράγδου ; 17 σάρδιον καὶ τοπάζιον καὶ σμάραγδος ; 18 ἄνθραξ καὶ σάπφειρος καὶ ἴασπις ; 20 χρυσόλιθος καὶ βηρύλλιον καὶ ὀνύχιον περικεκυκλωμένα χρυσίῳ ; 23 δύο ἀσπιδίσκας χρυσᾶς, καὶ δύο δακτυλίους χρυσοῦς ; 28 συμπεπλεγμένους εἰς τὸ ὕφασμα τῆς ἐπωμίδος ; 29 Καὶ ἐποίησαν τὸν ὑποδύτην ὑπὸ τὴν ἐπωμίδα. (EXO37, opened 2026-12-25T00:28:15Z, begins: 1 Καὶ ἐποίησαν τῇ σκηνῇ δέκα αὐλαίας)",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따르고 4절은 케레를 본문에 둔다. 보석 이름은 28:17-20과 같게 하고 각주로 불확실함을 밝힌다. 차례가 다른 까닭은 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "39:2-22 이문 설명의 근거와 빠진 3절",
+        "39:4-5 en \"it\"",
+        "39:14 ko 풀이",
+        "39:18 ko 앞쪽이 가리키는 것",
+        "39:6 ko 빠진 동사",
+        "39:3 en 기존 번역과 비슷(기억에 따른 지적), ko 목적의 뜻",
+        "39:15·19 ko"
+      ],
+      "fixed": [
+        "고치고 발췌를 더함",
+        "고침",
+        "고침",
+        "고침(28:25도)",
+        "고침",
+        "새로 씀",
+        "고침(28:26도)"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "39:1 ko 읽기 어려움",
+        "39:7 아들들/자손",
+        "39:5 풀이",
+        "39:21 \"그 고리들로\"",
+        "39:3·6·18 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침(35:19, 39:41도)",
+        "노트에 밝힘",
+        "노트에 밝힘",
+        "28:28에서 정한 말이므로 그대로 둠",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.39.1",
+      "hebrew_sha256": "91260d77411fb873d5b16de495d8f84bbceea5d2a7bc7aefbee33fc602be44cb",
+      "translations": {
+        "ko": "그들은 청색 실과 자주색 실과 진홍색 실로, 성소에서 섬길 때 입는, 짜서 만든 옷을 만들었다. 또 아론의 거룩한 옷을 만들었다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "Of the blue, purple, and scarlet yarn they made woven garments for ministering in the holy place; and they made the holy garments that were for Aaron, as YHWH had commanded Moses."
+      },
+      "reason_ko": "31:10, 35:19와 맞춘다. \"여호와께서 모세에게 명령하신 대로\"가 이 장에서 되풀이된다.",
+      "strongest_objection_ko": "שְׂרָד의 뜻은 확실하지 않으며 \"짜서 만든\"은 추정이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"짜서 만든\"으로 옮긴 히브리어의 뜻은 확실하지 않다.",
+          "en": "The meaning of the Hebrew word rendered \"woven\" is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.2",
+      "hebrew_sha256": "6dda830b214956b3deb9f2fc13b6901b06ccfd67acffb8dc804796dafb0b4b6f",
+      "translations": {
+        "ko": "그는 금실과 청색 실과 자주색 실과 진홍색 실과 가늘게 꼰 아마 실로 에봇을 만들었다.",
+        "en": "He made the ephod of gold, of blue, purple, and scarlet yarn, and of fine twisted linen."
+      },
+      "reason_ko": "28:6과 짝을 이룬다.",
+      "strongest_objection_ko": "1절의 \"그들\"에서 \"그\"로 바뀐다. \"그\"는 브살렐이거나 일하는 이들을 묶어 가리키는 말일 수 있다. \"금실\"은 히브리어 \"금\"의 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.3",
+      "hebrew_sha256": "a27d8b1b57368af19331e1c013a15c522b8125ce173c4dddeaafcbd6c2d3b76a",
+      "translations": {
+        "ko": "그들은 금판을 두들겨 펴고, 그가 그것을 잘라 실로 만들어, 청색 실과 자주색 실과 진홍색 실과 고운 아마 실 사이에 정교하게 짜는 이의 솜씨로 넣게 하였다.",
+        "en": "They hammered out sheets of gold, and he cut them up as threads, to be worked in among the blue, among the purple, among the scarlet yarn, and among the fine linen, the work of a skilled weaver."
+      },
+      "reason_ko": "금을 실로 만드는 방법을 말하는 곳이다.",
+      "strongest_objection_ko": "동사가 \"그들\"에서 \"그\"로 바뀐다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.4",
+      "hebrew_sha256": "2d976d0f612352e314bbaf2b15cd4051454646850db65547db5dce585f72cba5",
+      "translations": {
+        "ko": "에봇에 이어 붙일 어깨받이들을 만들었으니, 에봇은 그 양쪽 끝에서 이어졌다.",
+        "en": "They made shoulder pieces for the ephod, joined to it; at its two ends it was joined."
+      },
+      "reason_ko": "28:7과 짝을 이룬다.",
+      "strongest_objection_ko": "어깨받이끼리 이어졌다는 뜻으로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. 케티브 קצוותו, 케레 קְצוֹתָיו. 케레를 본문에 둔다. 둘 다 \"그 끝들\"이어서 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"서로 이어진 어깨받이들\".",
+          "en": "Or \"shoulder pieces joined to one another.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.5",
+      "hebrew_sha256": "6032b9989fea599669ad39afc6014175f46f690142217704597841124d5561d8",
+      "translations": {
+        "ko": "에봇 위에 있는, 에봇을 매는 정교한 띠도 에봇과 한 덩어리로, 같은 솜씨로, 금실과 청색 실과 자주색 실과 진홍색 실과 가늘게 꼰 아마 실로 만든 것이었다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "The skillfully worked band for fastening the ephod, which was upon it, was of one piece with it and of the same workmanship: of gold, of blue, purple, and scarlet yarn, and of fine twisted linen, as YHWH had commanded Moses."
+      },
+      "reason_ko": "28:8과 짝을 이룬다.",
+      "strongest_objection_ko": "\"에봇을 매는\"은 אֲפֻדָּתוֹ의 풀이이고, \"금실\"은 8절에서도 히브리어 \"금\"의 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수로 분석하나, 꼴이 같은 3인칭 남성 단수(에봇)로 읽는다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.6",
+      "hebrew_sha256": "10d06a60a884ef5cfc2b7c58c1a17ebf6ac1b642690c741fb6d2e0f278460a07",
+      "translations": {
+        "ko": "그들은 쇼함 보석들을 만들었으니, 금 물림쇠에 물리고 도장을 새기듯 이스라엘 아들들의 이름을 새긴 것이었다.",
+        "en": "They made the shoham stones, enclosed in settings of gold and engraved, as a seal is engraved, with the names of the sons of Israel."
+      },
+      "reason_ko": "28:9-11과 짝을 이룬다.",
+      "strongest_objection_ko": "28:10의, 여섯씩 난 차례대로 새기라는 말이 여기에는 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "쇼함이 어떤 보석인지 확실하지 않다.",
+          "en": "The identity of shoham is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.7",
+      "hebrew_sha256": "879439d861d73c1331aa3eeb68f080fecb2da24c8ca8dabfce63e9e9242307a2",
+      "translations": {
+        "ko": "그는 그것들을 에봇의 어깨받이에 달아, 이스라엘 자손을 위한 기념 보석으로 삼았다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "He put them on the ephod's shoulder pieces, memorial stones for the children of Israel, as YHWH had commanded Moses."
+      },
+      "reason_ko": "28:12와 짝을 이룬다.",
+      "strongest_objection_ko": "6, 14절의 \"아들들\"은 야곱의 아들들의 이름을, 여기의 \"자손\"은 백성을 가리키는 것으로 보아 달리 옮겼다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.8",
+      "hebrew_sha256": "6a9189c0046a637ec6aa80c84c9c6698a8bf01b57fe35042f58e41d4da69de0b",
+      "translations": {
+        "ko": "그는 가슴받이를 정교하게 짜는 이의 솜씨로, 에봇을 만든 솜씨와 같이 만들었다. 금실과 청색 실과 자주색 실과 진홍색 실과 가늘게 꼰 아마 실로 만들었다.",
+        "en": "He made the breastpiece, the work of a skilled weaver, like the work of the ephod: of gold, of blue, purple, and scarlet yarn, and of fine twisted linen."
+      },
+      "reason_ko": "28:15와 짝을 이룬다. 여기서는 \"판결의\"라는 말이 없다.",
+      "strongest_objection_ko": "없음. 28장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.9",
+      "hebrew_sha256": "042a1a14a2dc04df18159fa83f6a5a34bda0acb786d520face697dbaa8b63543",
+      "translations": {
+        "ko": "그것은 네모반듯하였다. 그들은 가슴받이를 두 겹으로 만들었으니, 두 겹으로 접은 길이가 한 뼘, 너비가 한 뼘이었다.",
+        "en": "It was square; they made the breastpiece folded double, a span its length and a span its width, doubled."
+      },
+      "reason_ko": "28:16과 짝을 이룬다.",
+      "strongest_objection_ko": "\"두 겹\"이 두 번 나온다. \"접은\"은 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.10",
+      "hebrew_sha256": "cca015978ea138c8f04987c56657e1c07ad04bda76e176271c8b8616b5a01646",
+      "translations": {
+        "ko": "그들은 거기에 보석을 네 줄로 박아 넣었다. 첫째 줄은 홍옥수와 황옥과 취옥이요,",
+        "en": "And they set in it four rows of stones: a row of carnelian, topaz, and emerald was the first row;"
+      },
+      "reason_ko": "28:17과 짝을 이룬다.",
+      "strongest_objection_ko": "열두 보석의 정체는 대부분 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "10-13절에 나오는 보석들 가운데 여럿은 정체가 확실하지 않다.",
+          "en": "The identity of many of the stones in verses 10-13 is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.11",
+      "hebrew_sha256": "a20f7e4770d3076d03ed6080d0ed63339fc2aa6758a8af03a762a273d2c8952d",
+      "translations": {
+        "ko": "둘째 줄은 석류석과 청옥과 수정이요,",
+        "en": "the second row, garnet, sapphire, and crystal;"
+      },
+      "reason_ko": "28:18과 같다.",
+      "strongest_objection_ko": "סַפִּיר는 24:10의 \"청옥/sapphire\"와 맞춘다. יָהֲלֹם의 정체는 알 수 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.12",
+      "hebrew_sha256": "272bf6ca638415970cde77b9a54391d6124a28effcb76e0f18a9572fbfc9322f",
+      "translations": {
+        "ko": "셋째 줄은 호박과 마노와 자수정이요,",
+        "en": "the third row, amber, agate, and amethyst;"
+      },
+      "reason_ko": "28:19와 같다.",
+      "strongest_objection_ko": "לֶשֶׁם을 호박으로 보는 것은 잠정적이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.13",
+      "hebrew_sha256": "09b2c87701eedfad8231a29fb91fc34290f25521a4b52ef886ec33d3e9a0458f",
+      "translations": {
+        "ko": "넷째 줄은 녹주석과 쇼함과 벽옥이었다. 이것들은 금 물림쇠에 둘러싸여 제자리에 박혀 있었다.",
+        "en": "and the fourth row, beryl, shoham, and jasper. They were enclosed in settings of gold in their mountings."
+      },
+      "reason_ko": "28:20과 짝을 이룬다. 28:20의 \"금\"이 여기서는 \"금 물림쇠\"이다.",
+      "strongest_objection_ko": "תַּרְשִׁישׁ의 정체는 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.14",
+      "hebrew_sha256": "7938ee9cbfaf9a0d277dab25b6650e01266b1e0fcd33b5d68b57a819f308940d",
+      "translations": {
+        "ko": "그 보석들은 이스라엘 아들들의 이름을 따라, 그 이름대로 열둘이었다. 도장을 새기듯 저마다 그 이름을 새겨 열두 지파를 위한 것이 되게 하였다.",
+        "en": "The stones were according to the names of the sons of Israel, twelve, according to their names; like the engravings of a seal, each with its name, they were for the twelve tribes."
+      },
+      "reason_ko": "28:21과 짝을 이룬다.",
+      "strongest_objection_ko": "어느 보석이 어느 지파인지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.15",
+      "hebrew_sha256": "250c1e39d701e4f3eb90ef59ed62e252b9f23078bfcc9143050557a8f49fb0a0",
+      "translations": {
+        "ko": "그들은 가슴받이에 달 꼰 사슬을 순금으로, 노끈처럼 엮어 만들었다.",
+        "en": "They made for the breastpiece twisted chains, of corded work, of pure gold."
+      },
+      "reason_ko": "28:22와 짝을 이룬다.",
+      "strongest_objection_ko": "גַּבְלֻת는 드문 말이다. \"끝에 다는\"으로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"끝에 다는 사슬을\".",
+          "en": "Or \"chains for the ends.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.16",
+      "hebrew_sha256": "8b84b47c2f10b1014b2cd6285d51700bb5b1d97ea19d2c590b44540306a3de69",
+      "translations": {
+        "ko": "또 금 물림쇠 두 개와 금고리 두 개를 만들어, 그 두 고리를 가슴받이의 양쪽 끝에 달았다.",
+        "en": "And they made two settings of gold and two gold rings, and put the two rings on the two ends of the breastpiece."
+      },
+      "reason_ko": "28:13, 23과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 28장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.17",
+      "hebrew_sha256": "0f09fc67df541b14ba30653fb87a71f70bbe45f0ef7c53fd027cf8da37991298",
+      "translations": {
+        "ko": "금으로 꼰 그 두 줄을 가슴받이 끝에 있는 그 두 고리에 달았다.",
+        "en": "And they put the two cords of gold on the two rings at the ends of the breastpiece."
+      },
+      "reason_ko": "28:24와 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 28장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.18",
+      "hebrew_sha256": "062b636e28bd42a816f9ec0719c85e8705897c112241f6903e3bc9217e7ba0c6",
+      "translations": {
+        "ko": "그 두 줄의 두 끝은 두 물림쇠에 달아, 에봇의 어깨받이에, 에봇 앞쪽으로 붙였다.",
+        "en": "And the two ends of the two cords they put on the two settings, and so attached them to the shoulder pieces of the ephod, at its front."
+      },
+      "reason_ko": "28:25와 짝을 이룬다.",
+      "strongest_objection_ko": "17절에서 고리에 단 끝이 아닌 다른 쪽 끝으로 보이나, 히브리어에 \"다른\"이라는 말은 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.19",
+      "hebrew_sha256": "754490eb6ba1362194114470f376dae111c093d703e66364d96d2f4b5ebeccd4",
+      "translations": {
+        "ko": "그들은 금고리 두 개를 만들어 가슴받이의 양쪽 끝에 달되, 에봇 쪽을 향한 안쪽 가장자리에 달았다.",
+        "en": "They made two gold rings and set them on the two ends of the breastpiece, on its edge that is toward the ephod, on the inside."
+      },
+      "reason_ko": "28:26과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 28장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.20",
+      "hebrew_sha256": "b64a3a76bdc846a4b2b0787d89ed2b76aa1aa22b7375a35ebe0826e20a9eca9c",
+      "translations": {
+        "ko": "또 금고리 두 개를 만들어 에봇의 두 어깨받이에 달되, 그 앞쪽 아래, 이어지는 곳 가까이, 에봇의 정교한 띠 위쪽에 달았다.",
+        "en": "And they made two gold rings and put them on the two shoulder pieces of the ephod, low down on its front, close to where it is joined, above the skillfully worked band of the ephod."
+      },
+      "reason_ko": "28:27과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 28장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.21",
+      "hebrew_sha256": "1677972ec1909204a1af9d1497f63a080ec288c0c9f50a39e31b410ae00b8d26",
+      "translations": {
+        "ko": "그들은 가슴받이를 그 고리들로 에봇의 고리들에 청색 끈으로 매어, 가슴받이가 에봇의 정교한 띠 위에 있게 하고, 에봇에서 떨어지지 않게 하였다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "They tied the breastpiece by its rings to the rings of the ephod with a cord of blue, so that it stayed on the skillfully worked band of the ephod and the breastpiece did not come loose from the ephod, as YHWH had commanded Moses."
+      },
+      "reason_ko": "28:28과 짝을 이룬다.",
+      "strongest_objection_ko": "28:30의 우림과 둠밈이 이 장에는 나오지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.22",
+      "hebrew_sha256": "789463ae88c247cc6b5851b982319e20026066919bc02f906fb50fe73d9fa4d1",
+      "translations": {
+        "ko": "그는 에봇의 겉옷을 천 짜는 이의 솜씨로, 모두 청색으로 만들었다.",
+        "en": "He made the robe of the ephod, the work of a weaver, entirely of blue."
+      },
+      "reason_ko": "28:31과 짝을 이룬다.",
+      "strongest_objection_ko": "28:32에서는 \"천 짜는 이의 솜씨\"가 깃을 두고 한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
