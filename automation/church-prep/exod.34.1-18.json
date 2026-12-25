@@ -1,0 +1,382 @@
+{
+  "unit_id": "exod.34.1-18",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:26:21Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.34.1-18.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.34.1",
+        "question_ko": "열어 본 칠십인역에는 \"산으로 나에게 올라오너라\"가 더 있다. 24:12의 말과 비슷하다."
+      },
+      {
+        "verses": "Exod.34.6",
+        "question_ko": "MT \"여호와, 여호와, … 하나님(אֵל)\"은 이름이 두 번 나오나, 열어 본 칠십인역 κύριος ὁ Θεὸς에는 이름이 한 번만 나온다."
+      },
+      {
+        "verses": "Exod.34.7",
+        "question_ko": "열어 본 칠십인역에는 \"의\"(δικαιοσύνην)가 더 있다. MT \"결코 벌하지 않은 채 두지 않는다\" 대 칠십인역 \"죄 있는 이를 깨끗하다 하지 않는다\"(τὸν ἔνοχον)."
+      },
+      {
+        "verses": "Exod.34.9",
+        "question_ko": "MT \"저희를 주님의 소유로 삼아 주십시오\"(וּנְחַלְתָּנוּ) 대 열어 본 칠십인역 \"저희가 주님의 것이 될 것입니다\"(ἐσόμεθά σοι)."
+      },
+      {
+        "verses": "Exod.34.11",
+        "question_ko": "열어 본 칠십인역에는 기르가스 사람(Γεργεσαῖον)이 더 있고 차례가 다르다."
+      },
+      {
+        "verses": "Exod.34.13, 34.16",
+        "question_ko": "열어 본 칠십인역에는 13절에 \"그들의 신들의 새긴 우상을 불태워라\", 16절에 \"네 딸들 가운데서 그들의 아들들에게 주고\"가 더 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:23:56.735369+00:00",
+        "excerpt": "Exod.34.5 ויתיצב עמו שם ויקרא בשם יהוה ; Exod.34.7 נצר חסד לאלפים … ונקה לא ינקה ; Exod.34.14 יהוה קנא שמו (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 34 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO34.htm",
+        "accessed_utc": "2026-12-25T00:23:32Z",
+        "excerpt": "1 καὶ ἀνάβηθι πρὸς μὲ εἰς τὸ ὄρος ; 6 Καὶ παρῆλθε Κύριος πρὸ προσώπου αὐτοῦ, καὶ ἐκάλεσε κύριος ὁ Θεὸς οἰκτείρμων καὶ ἐλεήμων ; 7 καὶ δικαιοσύνην διατηρῶν καὶ ἔλεος εἰς χιλιάδας … καὶ οὐ καθαριεῖ τὸν ἔνοχον ; 9 καὶ ἐσόμεθά σοι ; 10 ἐγὼ τίθημί σοι διαθήκην ; 11 τὸν Ἀμοῤῥαῖον, καὶ Χαναναῖον, καὶ Φερεζαῖον, καὶ Χετταῖον, καὶ Εὑαῖον, καὶ Γεργεσαῖον, καὶ Ἰεβουσαῖον ; 13 καὶ τὰ ἄλση αὐτῶν ἐκκόψετε, καὶ τὰ γλυπτὰ τῶν θεῶν αὐτῶν κατακαύσετε ἐν πυρί ; 16 καὶ τῶν θυγατέρων σου δῷς τοῖς υἱοῖς αὐτῶν ; 18 ἐν μηνὶ τῶν νέων",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 13절과 16절의 긴 칠십인역 본문은 신명기 7장의 말과 비슷하다는 일반 지식이 있으나 이번에 확인하지 않았다. 차이는 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "34:15-16 \"맺지 않도록\"의 이음",
+        "34:13 접미사",
+        "34:2 ko/en",
+        "34:15 부르는 이의 수",
+        "34:6 이문 설명",
+        "34:10 ko 까닭",
+        "34:5 en",
+        "34:12 ko",
+        "34:1·6·7·14 en 기존 번역과 비슷(기억에 따른 지적)",
+        "34:9 כִּי",
+        "34:16 칠십인역 풀이"
+      ],
+      "fixed": [
+        "고침",
+        "노트에 밝힘",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "새로 씀",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "34:16 ko/en 누구의 신인지",
+        "34:4 ko 동사",
+        "34:9 33:5 인용",
+        "34:15 노트 문장",
+        "34:1·2·10·12·13·14·15 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.34.1",
+      "hebrew_sha256": "622fbe370bd904579b74d8c136ce90111ccbc38321790d476ab10f9e6c24ffaf",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다. \"너는 처음 것과 같은 돌판 둘을 깎아 만들어라. 네가 깨뜨린 처음 판들에 있던 말을 내가 그 판들에 쓰겠다.",
+        "en": "YHWH said to Moses, \"Hew out for yourself two stone tablets like the first ones, and on those tablets I will write the words that stood on the first tablets, the ones you shattered."
+      },
+      "reason_ko": "32:19의 일을 가리킨다.",
+      "strongest_objection_ko": "28절에서는 누가 썼는지 주어가 뚜렷하지 않다. 여기서는 여호와가 쓰겠다고 한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "34:28을 옮길 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.2",
+      "hebrew_sha256": "6ffbb9b0d5ab6c934daf87356b05613e4a25a1909561294dc1110ea7e942d7d6",
+      "translations": {
+        "ko": "아침까지 준비하여라. 아침에 시내 산으로 올라와, 거기 산꼭대기에서 내 앞에 서 있어라.",
+        "en": "Be ready by morning; in the morning you are to come up Mount Sinai and stand there before me on the top of the mountain."
+      },
+      "reason_ko": "19:20의 산꼭대기와 이어진다.",
+      "strongest_objection_ko": "히브리어는 \"나를 위하여 서라\"이다. \"내 앞에\"와 \"before me\"는 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.3",
+      "hebrew_sha256": "8a0451dd9fdfc8d43ab616856d54a5b9f20beedef3346d6a76440ecc57a97982",
+      "translations": {
+        "ko": "아무도 너와 함께 올라와서는 안 되며, 산 어디에도 사람이 보여서는 안 된다. 양 떼와 소 떼도 그 산 앞에서 풀을 뜯게 하지 마라.\"",
+        "en": "No one is to come up with you, and no one is even to be seen anywhere on the mountain; nor are the flocks and the herds to graze in front of that mountain.\""
+      },
+      "reason_ko": "19:12-13의 경계와 비슷하나 더 엄하다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.4",
+      "hebrew_sha256": "cfc5f3079bc258acb940a7c7c2ed9778afde693f5b4e39e492bb2bd574655ddb",
+      "translations": {
+        "ko": "모세는 처음 것과 같은 돌판 둘을 깎아 만들었다. 그는 여호와께서 자기에게 명령하신 대로 아침 일찍 일어나 시내 산으로 올라갔다. 그는 돌판 둘을 손에 들었다.",
+        "en": "So he cut two tablets of stone like the first ones. Moses got up early in the morning and went up Mount Sinai, as YHWH had commanded him, and he took in his hand two tablets of stone."
+      },
+      "reason_ko": "1-2절의 명령을 그대로 따른다.",
+      "strongest_objection_ko": "히브리어는 \"그가 깎았다\"로 시작하고 모세의 이름은 뒤에 나온다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.5",
+      "hebrew_sha256": "5a1e99aef93b62b28dc77b3039bff714f5db3b12cd45add256adfdecfc446dfe",
+      "translations": {
+        "ko": "여호와께서 구름 가운데서 내려와 거기서 그와 함께 서시고, 여호와의 이름을 선포하셨다.",
+        "en": "YHWH came down in the cloud and stood with him there, and he proclaimed the name of YHWH."
+      },
+      "reason_ko": "33:19의 말과 맞춘다.",
+      "strongest_objection_ko": "\"서다\"와 \"이름을 부르다\"의 주어가 모세일 수도 있다. 그러면 \"모세가 여호와의 이름을 불렀다\"가 된다.",
+      "current_opinion_ko": "33:19에서 여호와가 이름을 선포하겠다고 하였으므로 여호와로 본다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"모세가 거기서 그분과 함께 서서 여호와의 이름을 불렀다\".",
+          "en": "Or \"Moses stood with him there and called on the name of YHWH.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.34.6",
+      "hebrew_sha256": "143afff31dbb5e34290ec3d1cfeca90bce2017ed628cddd9d19d8e4c3216b21c",
+      "translations": {
+        "ko": "여호와께서 그의 앞을 지나가시며 선포하셨다. \"여호와, 여호와! 긍휼히 여기고 은혜로운 하나님, 노하기를 더디 하고 인애와 진실이 풍성하며,",
+        "en": "And YHWH passed before him and proclaimed, \"YHWH, YHWH, a God who has compassion and shows favor, slow to anger, abounding in steadfast love and truth,"
+      },
+      "reason_ko": "33:19의 \"은혜\"와 \"긍휼\"이 다시 나온다. 인애(חֶסֶד)는 20:6과 맞춘다.",
+      "strongest_objection_ko": "첫 \"여호와\"를 \"선포하다\"의 주어로 보면 \"여호와께서 선포하셨다. '여호와는…'\"가 된다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"여호와께서 선포하셨다. '여호와는 긍휼히 여기고 …'\".",
+          "en": "Or \"and YHWH proclaimed, 'YHWH, a God who has compassion ...'\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.34.7",
+      "hebrew_sha256": "00d09ea3d31ebdf5aeb9757854c7a1cc5db3d33dd10286fbb7319962064e208d",
+      "translations": {
+        "ko": "수천 대에 이르기까지 인애를 지키고, 죄악과 거역과 죄를 용서하는 하나님이다. 그러나 결코 벌하지 않은 채 두지는 않으며, 아버지들의 죄악을 자손들과 자손들의 자손들에게, 삼 대와 사 대에 이르기까지 묻는다.\"",
+        "en": "who keeps steadfast love for thousands, who bears away guilt and rebellion and sin; yet he by no means leaves unpunished, but calls children and children's children to account for the guilt of the fathers, to the third and the fourth generation.\""
+      },
+      "reason_ko": "20:5-6과 말이 이어진다. 용서와 벌이 나란히 있다.",
+      "strongest_objection_ko": "\"수천\"은 히브리어로 \"천들\"이다. \"대\"는 20:6에 따라 넣었다. 용서와 벌이 어떻게 함께 있는지 본문은 풀지 않는다.",
+      "current_opinion_ko": "어느 쪽도 누그러뜨리지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"수천에게\". 수천 대 또는 수천 사람으로 읽을 수 있다.",
+          "en": "Hebrew \"for thousands,\" either thousands of generations or thousands of people."
+        }
+      ]
+    },
+    {
+      "id": "Exod.34.8",
+      "hebrew_sha256": "a39fdefe9cff26a6047b74e1c3035781b9f25cd8072df0e733fff755bdd215d1",
+      "translations": {
+        "ko": "모세가 급히 땅에 몸을 굽혀 절하고,",
+        "en": "Moses quickly bowed to the ground and worshiped,"
+      },
+      "reason_ko": "두 동사로 절함을 나타낸다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.9",
+      "hebrew_sha256": "507ff067067c00e4f2460469d2eaa3854e10b737ce219ed760970f6c749a0a37",
+      "translations": {
+        "ko": "말하였다. \"주님, 제가 주님의 눈에 은혜를 입었다면, 부디 주님께서 저희 가운데서 가 주십시오. 이 백성이 비록 목이 뻣뻣한 백성이지만, 저희의 죄악과 저희의 죄를 용서하시고, 저희를 주님의 소유로 삼아 주십시오.\"",
+        "en": "and he said, \"If now I have found favor in your eyes, my Lord, please let my Lord go in our midst. Though it is a stiff-necked people, forgive our guilt and our sin, and take us as your own possession.\""
+      },
+      "reason_ko": "33:3의 \"너희 가운데 함께 올라가지 않겠다\"에 답하는 청이다. \"주님\"은 여기서 אֲדֹנָי이다.",
+      "strongest_objection_ko": "כִּי를 \"비록\"으로도 \"왜냐하면\"으로도 읽을 수 있다. 뒤로 읽으면 목이 뻣뻣하기 때문에 함께 가 달라는 말이 된다.",
+      "current_opinion_ko": "\"비록\"으로 옮기고 다른 읽기를 각주로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"이 백성이 목이 뻣뻣한 백성이기 때문입니다\".",
+          "en": "Or \"for it is a stiff-necked people.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.34.10",
+      "hebrew_sha256": "bc5c275c4396496129cceeb3fd85084d6c7b160d9f281cfd6b92f2eed3bb2b17",
+      "translations": {
+        "ko": "여호와께서 말씀하셨다. \"보아라, 내가 언약을 맺는다. 네 온 백성 앞에서 내가 놀라운 일들을 행하겠다. 온 땅과 모든 민족 가운데서 이루어진 적이 없는 일들이다. 너를 둘러싼 온 백성이 여호와의 일을 볼 것이다. 내가 너와 함께 행하는 일이 두려운 일이기 때문이다.",
+        "en": "And he said, \"Look, I am making a covenant. Before all your people I will do wonders such as have not been created in all the earth or among any of the nations; and all the people in whose midst you are will see the work of YHWH, for it is a fearsome thing that I am doing with you."
+      },
+      "reason_ko": "כָּרַת בְּרִית는 언약을 맺는 것이다. נִפְלָאֹת는 33:16의 \"구별되다\"와 소리가 가깝다.",
+      "strongest_objection_ko": "נִבְרְאוּ는 \"창조되다\"(창 1:1의 동사)이다. 한국어는 \"이루어지다\"로 옮겼다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.11",
+      "hebrew_sha256": "f6bfe5b546106cdd9dddbbfac6f72ab3420ada0bea68336232030e8316cca519",
+      "translations": {
+        "ko": "너는 내가 오늘 너에게 명령하는 것을 지켜라. 보아라, 내가 아모리 사람과 가나안 사람과 헷 사람과 브리스 사람과 히위 사람과 여부스 사람을 네 앞에서 쫓아내겠다.",
+        "en": "Keep what I am commanding you today. Look, I am driving out before you the Amorites, the Canaanites, the Hittites, the Perizzites, the Hivites, and the Jebusites."
+      },
+      "reason_ko": "33:2의 이름들과 같으나 차례가 다르다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.12",
+      "hebrew_sha256": "8168681b3d5629f98706085d5ad3b0db749c179afb47ec76f16f28be67729acb",
+      "translations": {
+        "ko": "너는 조심하여, 네가 들어가는 땅의 주민과 언약을 맺지 마라. 그러지 않으면 네 가운데서 덫이 될 것이다.",
+        "en": "Be on your guard, that you do not make a covenant with the inhabitants of the land into which you are going, or they will become a snare in your midst."
+      },
+      "reason_ko": "23:32-33의 말과 이어진다.",
+      "strongest_objection_ko": "히브리어 \"주민\"은 단수로 무리를 가리킨다. 무엇이 덫이 되는지, 주민인지 언약인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.13",
+      "hebrew_sha256": "299915c416acb06b810e87390f01531430e503eda7538f0daef5fc1e1b89ed05",
+      "translations": {
+        "ko": "너희는 오히려 그들의 제단들을 허물고, 그들의 돌기둥들을 부수고, 그들의 아세라 기둥들을 찍어 버려야 한다.",
+        "en": "Rather, you are to tear down their altars, shatter their standing stones, and cut down their Asherah poles."
+      },
+      "reason_ko": "23:24의 \"돌기둥\"과 맞춘다. 주어가 \"너희\"로 바뀐다.",
+      "strongest_objection_ko": "אֲשֵׁרָיו가 기둥인지 나무인지 본문은 밝히지 않는다. \"기둥\"은 더한 말이다. 이 낱말의 접미사는 단수 \"그의\"로, 12절의 \"주민\"을 잇는 듯하나 앞의 두 낱말과 맞추어 \"그들의\"로 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "아세라는 여신의 이름이자 그 여신을 섬기는 데 쓰인 나무 상징물을 가리키는 말로 본다.",
+          "en": "\"Asherah\" is understood as the name of a goddess and of the wooden cult object linked with her."
+        }
+      ]
+    },
+    {
+      "id": "Exod.34.14",
+      "hebrew_sha256": "e49f230d5b42aadd6ff426ca6dc11cd6e58efeeb7de0be58a4e39fbb0accfa41",
+      "translations": {
+        "ko": "참으로 너는 다른 신에게 절하지 마라. 여호와는 그 이름이 '질투하는 이'이며, 질투하는 하나님이기 때문이다.",
+        "en": "For you shall not bow down to another god, for YHWH, Jealous is his name; a jealous God he is."
+      },
+      "reason_ko": "20:5의 \"질투하는 하나님\"과 맞춘다.",
+      "strongest_objection_ko": "קַנָּא는 \"열정적인\"으로도 볼 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.15",
+      "hebrew_sha256": "e1ddaed05e17703e363f93d39100bb177285478f8d31370249d58a867d0ba589",
+      "translations": {
+        "ko": "너는 그 땅의 주민과 언약을 맺지 않도록 하여라. 그러지 않으면 그들이 자기 신들을 따라 음행하고 자기 신들에게 제물을 바칠 때 누가 너를 불러, 네가 그의 제물을 먹게 될 것이다.",
+        "en": "Take care not to make a covenant with the inhabitants of the land; otherwise they will whore after their gods and sacrifice to their gods, and one will call you, and you will eat of his sacrifice,"
+      },
+      "reason_ko": "זָנָה는 여기서 다른 신을 섬기는 일을 빗댄 말이다.",
+      "strongest_objection_ko": "실제 음행인지 빗댄 말인지 물을 수 있으나, \"신들을 따라\"라는 말은 빗댄 뜻을 가리킨다. 히브리어는 \"맺지 않도록\"(פֶּן)이 16절까지 이어지며, 주어가 \"그들\"에서 \"그\"로 바뀐다.",
+      "current_opinion_ko": "본문에 없는 성적 내용을 더하지 않고 낱말만 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.16",
+      "hebrew_sha256": "404af44116a6b5fcfc14494216eb35931b2e9d34cbd670ffd61b4f47749eb7ee",
+      "translations": {
+        "ko": "또 네가 그의 딸들 가운데서 네 아들들의 아내를 맞이하고, 그의 딸들이 자기 신들을 따라 음행하면서 네 아들들도 그 딸들의 신들을 따라 음행하게 할 것이다.",
+        "en": "and you will take some of his daughters for your sons, and his daughters will whore after their gods and make your sons whore after those women's gods."
+      },
+      "reason_ko": "15절의 말이 이어진다.",
+      "strongest_objection_ko": "앞 절의 \"그러지 않으면\"이 이 절까지 이어지는지, 새 조건 \"맞이하면\"으로 볼지 갈릴 수 있다. 막는 까닭은 다른 신을 섬기게 되는 것이며, 본문은 혈통을 까닭으로 들지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.17",
+      "hebrew_sha256": "4ff8652811dc171159ae41d3be449e0f6d729ddd6543ba7bf90ff4de25438f2a",
+      "translations": {
+        "ko": "너는 너를 위하여 부어 만든 신들을 만들지 마라.",
+        "en": "You shall not make for yourself gods of cast metal."
+      },
+      "reason_ko": "32:4의 \"부어 만든 송아지\"와 같은 낱말이다.",
+      "strongest_objection_ko": "20:4의 \"새긴 우상\"과 다른 말을 쓴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.34.18",
+      "hebrew_sha256": "9c33787034b0efca04069bf2184bdbd773d13ecfe013c2be8647fee77965ce6b",
+      "translations": {
+        "ko": "너는 무교절을 지켜라. 내가 너에게 명령한 대로, 아빕월의 정해진 때에 이레 동안 누룩 없는 빵을 먹어라. 네가 아빕월에 이집트에서 나왔기 때문이다.",
+        "en": "You are to keep the Feast of Unleavened Bread. For seven days you are to eat unleavened bread, as I commanded you, at the set time of the month of Abib, for in the month of Abib you came out from Egypt."
+      },
+      "reason_ko": "23:15와 거의 같은 말이다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
