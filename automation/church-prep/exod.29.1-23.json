@@ -1,0 +1,456 @@
+{
+  "unit_id": "exod.29.1-23",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:17:07Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.29.1-23.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.29.5",
+        "question_ko": "MT \"에봇의 정교한 띠로 그에게 에봇을 매어 주어라\" 대 열어 본 칠십인역 \"가슴받이를 에봇에 이어 주어라\"."
+      },
+      {
+        "verses": "Exod.29.9",
+        "question_ko": "MT의 \"아론과 그의 아들들\"(띠를 매는 대상을 풀어 말함)이 열어 본 칠십인역의 그 자리에는 없다."
+      },
+      {
+        "verses": "Exod.29.12",
+        "question_ko": "MT \"모든 피\" 대 열어 본 칠십인역 \"남은 모든 피\"."
+      },
+      {
+        "verses": "Exod.29.20-21",
+        "question_ko": "열어 본 칠십인역은 숫양의 피를 제단 둘레에 뿌리라는 말을 20절이 아니라 21절 끝에 둔다."
+      },
+      {
+        "verses": "Exod.29.6",
+        "question_ko": "MT \"거룩한 관\"(נֵזֶר הַקֹּדֶשׁ) 대 열어 본 칠십인역 \"거룩한 패\"(τὸ πέταλον τὸ ἁγίασμα)."
+      },
+      {
+        "verses": "Exod.29.22",
+        "question_ko": "MT \"기름진 꼬리\"(הָאַלְיָה)에 꼭 맞는 말이 열어 본 칠십인역에는 보이지 않는다."
+      },
+      {
+        "verses": "Exod.29.23",
+        "question_ko": "MT는 \"빵 한 덩이\", \"기름 넣은 둥근 빵 하나\", \"얇은 빵 하나\"의 셋을 들지만, 열어 본 칠십인역은 \"기름으로 만든 빵 하나\"와 \"얇은 빵 하나\"의 둘만 든다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:13:47.836806+00:00",
+        "excerpt": "Exod.29.5 ואפדת לו בחשב האפד ; Exod.29.9 אבנט אהרן ובניו … ומלאת יד אהרן ויד בניו ; Exod.29.21 וקדש הוא ובגדיו (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 29 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO29.htm",
+        "accessed_utc": "2026-12-25T00:11:57Z",
+        "excerpt": "5 καὶ συνάψεις αὐτῷ τὸ λογεῖον πρὸς τὴν ἐπωμίδα ; 6 τὸ πέταλον τὸ ἁγίασμα ; 9 Καὶ ζώσεις αὐτοὺς ταῖς ζωναῖς, καὶ περιθήσεις αὐτοῖς τὰς κιδάρεις ; 12 τὸ δὲ λοιπὸν πᾶν αἷμα ; 20 (ends) καὶ ἐπὶ τὰ ἄκρα τῶν ποδῶν αὐτῶν τῶν δεξιῶν ; 21 (ends) καὶ αἱ στολαὶ τῶν υἱῶν αὐτοῦ μετʼ αὐτοῦ· τὸ δὲ αἷμα τοῦ κριοῦ προσχεεῖς πρὸς τὸ θυσιαστήριον κύκλῳ ; 22 τὸ στέαρ αὐτοῦ, καὶ τὸ στέαρ τὸ κατακαλύπτον τὴν κοιλίαν, καὶ τὸν λοβὸν τοῦ ἥπατος, καὶ τοὺς δύο νεφροὺς, καὶ τὸ στέαρ τὸ ἐπʼ αὐτῶν, καὶ τὸν βραχίονα τὸν δεξιόν ; 23 Καὶ ἄρτον ἕνα ἐξ ἐλαίου, καὶ λάγανον ἓν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 여기 적은 칠십인역의 차이는 순서와 세부에 관한 것이며 기록만 한다. 다른 히브리어 본문에서 왔는지는 이 자료만으로 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "29:23 이문 설명의 빵 이름이 엇갈림",
+        "29:20-21 이문 근거가 발췌에 없음",
+        "29:9 ko \"그들에게\"를 좁힘",
+        "29:6·9 \"관\"이 겹침",
+        "29:13·22 ko/en 차이",
+        "29:5 \"받쳐 입는\"",
+        "29:6 이문 빠짐",
+        "29:21·13 en 기존 번역과 비슷(기억에 따른 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "20절 끝을 발췌에 더함",
+        "고치고 각주를 더함",
+        "\"머리쓰개\"로 고침",
+        "고침",
+        "뺌",
+        "더함",
+        "새로 씀"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "29:9 가리키는 말",
+        "29:2·23 빵 이름",
+        "29:15 ko 정관사",
+        "29:3 ko \"바쳐라\"",
+        "29:16·21 \"뿌리다\" 두 동사",
+        "29:23 노트가 번역과 맞지 않음"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "노트에 밝힘",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.29.1",
+      "hebrew_sha256": "9db45155e8c17ce46c4c716a9c8060b6f07ddf59ad884a79e185edbf631a1f34",
+      "translations": {
+        "ko": "네가 그들을 거룩하게 구별하여 나의 제사장으로 섬기게 하려고 그들에게 할 일은 이러하다. 어린 황소 한 마리와 흠 없는 숫양 두 마리를 가져오고,",
+        "en": "This is what you are to do to them to consecrate them, to serve me as priests: take one young bull and two rams without blemish,"
+      },
+      "reason_ko": "28:41에서 말한 위임의 차례를 편다.",
+      "strongest_objection_ko": "פַּר בֶּן־בָּקָר는 \"소 떼의 아들인 황소\"로, 나이는 확실하지 않다.",
+      "current_opinion_ko": "\"어린 황소\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.2",
+      "hebrew_sha256": "e73efb1ede870e5d38240fbf39c78ae15f1e4beffac1ca0575b2c79cf43ff807",
+      "translations": {
+        "ko": "누룩 없는 빵과, 기름을 섞어 반죽한 누룩 없는 둥근 빵과, 기름을 바른 누룩 없는 얇은 빵을 가져오너라. 그것들은 고운 밀가루로 만들어라.",
+        "en": "and unleavened bread, unleavened cakes mixed with oil, and unleavened wafers spread with oil; of fine wheat flour you are to make them."
+      },
+      "reason_ko": "세 가지 빵을 든다. 23절에서 하나씩 집는다.",
+      "strongest_objection_ko": "חַלֹּת의 모양은 확실하지 않다. \"가져오너라\"는 1절의 동사를 이어 쓴 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.3",
+      "hebrew_sha256": "170654d37d80282270903318a8115cdd7cd91c3a12609ed343334bfa2ce8bc76",
+      "translations": {
+        "ko": "그것들을 한 바구니에 담아, 바구니에 담은 채로 황소와 두 숫양과 함께 앞으로 가져오너라.",
+        "en": "You are to put them in one basket and bring them forward in the basket, along with the bull and the two rams."
+      },
+      "reason_ko": "הִקְרִיב는 \"가까이 가져오다, 바치다\"이다.",
+      "strongest_objection_ko": "\"바쳐라\"로 볼 수도 있으나, 황소는 10-11절에서야 끌어와 잡는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.4",
+      "hebrew_sha256": "a0aacdae80e956aaa79a6ede60f321162795bdaa4114b72808118f00a177d2c4",
+      "translations": {
+        "ko": "아론과 그의 아들들을 회막 어귀로 가까이 오게 하여, 그들을 물로 씻겨라.",
+        "en": "Aaron and his sons you are to bring near to the entrance of the tent of meeting, and you are to wash them with water."
+      },
+      "reason_ko": "28:1의 \"가까이 오게 하다\"와 같은 동사이다.",
+      "strongest_objection_ko": "온몸인지 손발인지 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.5",
+      "hebrew_sha256": "da5e46cfe5b5d8e2d328cd85cc820c89d20d0bd0a8bd61b15ceaee4b65a7fb69",
+      "translations": {
+        "ko": "옷들을 가져다가 아론에게 속옷과 에봇의 겉옷과 에봇과 가슴받이를 입히고, 에봇의 정교한 띠로 그에게 에봇을 매어 주어라.",
+        "en": "You are to take the garments and clothe Aaron with the tunic, the robe of the ephod, the ephod, and the breastpiece, and bind the ephod on him with its skillfully worked band."
+      },
+      "reason_ko": "28장의 옷을 차례로 입힌다.",
+      "strongest_objection_ko": "אָפַד는 에봇에서 나온 드문 동사이다.",
+      "current_opinion_ko": "28:8의 띠와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.6",
+      "hebrew_sha256": "ed7891ce488b9ba5d9b54e6ce3a35db30e238c1719c1572c57b23167891a2177",
+      "translations": {
+        "ko": "그의 머리에 두건을 씌우고, 그 두건 위에 거룩한 관을 얹어라.",
+        "en": "You are to set the turban on his head and put the holy diadem on the turban."
+      },
+      "reason_ko": "נֵזֶר הַקֹּדֶשׁ는 28:36의 패를 가리키는 듯하다.",
+      "strongest_objection_ko": "관이 패 자체인지 패를 포함한 장식인지 이 절만으로는 정하기 어렵다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "39:30을 옮길 때 맞춘다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"거룩한 관\"은 28:36의 순금 패를 가리키는 듯하다.",
+          "en": "The \"holy diadem\" probably refers to the gold plate of 28:36."
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.7",
+      "hebrew_sha256": "a0f9049e488e915b6cc6b67d9149e34d7922250569c8d1c3269887fc2231af47",
+      "translations": {
+        "ko": "기름 붓는 데 쓰는 기름을 가져다가 그의 머리에 부어, 그에게 기름을 부어라.",
+        "en": "You are to take the anointing oil, pour it on his head, and anoint him."
+      },
+      "reason_ko": "25:6의 기름이다.",
+      "strongest_objection_ko": "\"붓다\"(יָצַק)와 \"기름을 붓다\"(מָשַׁח)는 히브리어에서 다른 동사이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.8",
+      "hebrew_sha256": "97d1a4bc6e10005c91d08b29e0b135dda4e081be2bed9054779e48550290c28e",
+      "translations": {
+        "ko": "그의 아들들도 가까이 오게 하여 그들에게 속옷을 입혀라.",
+        "en": "His sons you are to bring near, and you are to clothe them with tunics."
+      },
+      "reason_ko": "28:40의 속옷이다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.9",
+      "hebrew_sha256": "cd04feff4372813cbc9f5b28d80964a76035c8c190e7fc61964c9d371f9919a6",
+      "translations": {
+        "ko": "아론과 그의 아들들에게 띠를 매어 주고, 그들에게 머리쓰개를 씌워라. 그러면 제사장 직분이 영원한 규례로 그들의 것이 될 것이다. 너는 아론과 그의 아들들에게 직분을 맡겨라.",
+        "en": "You are to gird them with sashes, Aaron and his sons, and wrap caps on them; and the priesthood is to be theirs by a statute forever. So you are to ordain Aaron and ordain his sons."
+      },
+      "reason_ko": "28:41의 관용구를 되풀이한다.",
+      "strongest_objection_ko": "머리쓰개를 쓰는 \"그들\"은, 아론이 이미 두건을 썼으므로(6절) 아들들로 보인다.",
+      "current_opinion_ko": "28:41처럼 관용구를 풀고 각주로 밝힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "머리쓰개를 쓰는 \"그들\"은 아론의 아들들로 보인다(6절, 28:40).",
+          "en": "Those who wear the caps appear to be Aaron's sons (verse 6; 28:40)."
+        },
+        {
+          "ko": "히브리어 \"아론의 손과 그의 아들들의 손을 채워라\". 제사장 직분을 맡긴다는 뜻이다.",
+          "en": "Hebrew \"fill the hand of Aaron and the hand of his sons,\" that is, install them in office."
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.10",
+      "hebrew_sha256": "98add4b2387337500e2af2409c51460c6ba2c3d5f97eb4cb0757eeef9b6331d1",
+      "translations": {
+        "ko": "황소를 회막 앞으로 끌어오고, 아론과 그의 아들들이 그 황소의 머리에 손을 얹게 하여라.",
+        "en": "You are to bring the bull up in front of the tent of meeting, and Aaron and his sons are to lay their hands on the bull's head."
+      },
+      "reason_ko": "סָמַךְ는 손을 얹어 누르는 동작이다.",
+      "strongest_objection_ko": "손을 얹는 뜻은 본문이 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.11",
+      "hebrew_sha256": "34bdb2eeaea4fd79ab54fdedf3fa7e9f4181b931a9afa256a30c99032035f2fc",
+      "translations": {
+        "ko": "여호와 앞, 회막 어귀에서 그 황소를 잡아라.",
+        "en": "You are to slaughter the bull before YHWH, at the entrance of the tent of meeting."
+      },
+      "reason_ko": "잡는 이는 \"너\", 곧 모세이다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.12",
+      "hebrew_sha256": "185d7044db8d633e9ef6cdab40f1a6a04f2c31c9474a36a282d54f0b3f04b8b4",
+      "translations": {
+        "ko": "그 황소의 피를 얼마쯤 가져다가 네 손가락으로 제단 뿔들에 바르고, 피는 모두 제단 밑바닥에 쏟아라.",
+        "en": "You are to take some of the bull's blood and put it on the horns of the altar with your finger, and all the blood you are to pour out at the base of the altar."
+      },
+      "reason_ko": "27:2의 뿔이다.",
+      "strongest_objection_ko": "\"모든 피\"는 남은 피를 말하는 듯하나 히브리어에 \"남은\"은 없다.",
+      "current_opinion_ko": "더하지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.13",
+      "hebrew_sha256": "1c50c6e6e1a289dcb25428e0daad5ed0436a5bcd08a714ace594aa88b13ead66",
+      "translations": {
+        "ko": "내장을 덮은 모든 기름과 간에 덧붙은 부분과 두 콩팥과 그 위의 기름을 가져다가 제단에서 살라 연기로 올려라.",
+        "en": "You are to take all the fat that covers the entrails, the appendage on the liver, and both kidneys and the fat on them, and turn them into smoke on the altar."
+      },
+      "reason_ko": "הִקְטִיר는 살라서 연기로 올리는 것이다. 14절의 \"태우다\"(שָׂרַף)와 다르다.",
+      "strongest_objection_ko": "יֹתֶרֶת가 간의 어느 부분인지 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"덧붙은 부분\"으로 옮긴 히브리어가 간의 어느 부분인지 확실하지 않다.",
+          "en": "The exact part of the liver meant by \"appendage\" is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.14",
+      "hebrew_sha256": "5d629bceb014203f01b8d2198f675a7bae25b77a9b74ceea98f8dab506555b7e",
+      "translations": {
+        "ko": "그러나 황소의 고기와 가죽과 똥은 진영 밖에서 불에 태워라. 그것은 속죄제물이다.",
+        "en": "But the bull's flesh, its hide, and its dung you are to burn with fire outside the camp; it is a sin offering."
+      },
+      "reason_ko": "חַטָּאת는 제물의 이름이다.",
+      "strongest_objection_ko": "\"정결하게 하는 제물\"로 옮길 수도 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"정결하게 하는 제물\".",
+          "en": "Or \"purification offering.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.15",
+      "hebrew_sha256": "610b5c210abe20ba2367ec489e9303efe821c023985208835dfed4442ea9196e",
+      "translations": {
+        "ko": "두 숫양 가운데 한 마리를 끌어오고, 아론과 그의 아들들이 그 숫양의 머리에 손을 얹게 하여라.",
+        "en": "One of the rams you are to take, and Aaron and his sons are to lay their hands on the ram's head."
+      },
+      "reason_ko": "10절과 같은 동작이다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.16",
+      "hebrew_sha256": "a88b75f2bb31c621a914402e0be5d93a5753b2d4961546f48d0f0cfe72232edc",
+      "translations": {
+        "ko": "그 숫양을 잡고, 그 피를 가져다가 제단 둘레에 뿌려라.",
+        "en": "You are to slaughter the ram, take its blood, and splash it on the altar, all around."
+      },
+      "reason_ko": "זָרַק는 24:6처럼 뿌리는 것이다.",
+      "strongest_objection_ko": "21절의 \"뿌리다\"(הִזָּה)는 다른 동사이다.",
+      "current_opinion_ko": "영어는 splash와 sprinkle로 구별한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.17",
+      "hebrew_sha256": "cf04cb068f43a6dbc4e0484f989c6ba013bedc84b828d73fa5bde1cb0f695f63",
+      "translations": {
+        "ko": "그 숫양의 각을 뜨고, 그 내장과 다리를 씻어 다른 각들과 머리 위에 얹어라.",
+        "en": "The ram you are to cut into its pieces; you are to wash its entrails and its legs, and put them on its pieces and on its head."
+      },
+      "reason_ko": "נֵתַח는 잘라 낸 토막이다.",
+      "strongest_objection_ko": "עַל은 \"위에\" 또는 \"함께\"로 볼 수 있다. \"다른\"은 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"각 뜬 것들과 머리와 함께 놓아라\".",
+          "en": "Or \"with its pieces and with its head.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.18",
+      "hebrew_sha256": "fb080c44001c3bc06f6600bea50c8e1364cb2278a8001a363b21741b5a2f9e32",
+      "translations": {
+        "ko": "그 숫양 전체를 제단에서 살라 연기로 올려라. 그것은 여호와께 바치는 번제물이요, 향기로운 냄새이며, 여호와께 살라 바치는 제물이다.",
+        "en": "You are to turn the whole ram into smoke on the altar. It is a burnt offering to YHWH, a pleasing aroma; it is an offering by fire to YHWH."
+      },
+      "reason_ko": "רֵיחַ נִיחוֹחַ는 창 8:21의 채택 번역과 맞춘다.",
+      "strongest_objection_ko": "אִשֶּׁה가 불(אֵשׁ)과 이어지는 말인지 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"살라 바치는 제물\"로 옮긴 히브리어는 불과 상관없이 \"선물\"을 뜻할 수도 있다.",
+          "en": "The Hebrew word rendered \"offering by fire\" may simply mean \"gift.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.29.19",
+      "hebrew_sha256": "e009aedad803be62aab792df6b2cf2a7e23082ce74913c4287d1d45990c4cfcf",
+      "translations": {
+        "ko": "둘째 숫양을 끌어오고, 아론과 그의 아들들이 그 숫양의 머리에 손을 얹게 하여라.",
+        "en": "You are to take the second ram, and Aaron and his sons are to lay their hands on the ram's head."
+      },
+      "reason_ko": "15절과 같은 동작이다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.20",
+      "hebrew_sha256": "99ae4c5b3c8b5b371a4e7150b608627274658efaea3ecf6c20032aa7147f0702",
+      "translations": {
+        "ko": "그 숫양을 잡고, 그 피를 얼마쯤 가져다가 아론의 귓불과 그의 아들들의 오른쪽 귓불과 그들의 오른손 엄지와 오른발 엄지에 바르고, 그 피를 제단 둘레에 뿌려라.",
+        "en": "You are to slaughter the ram, take some of its blood, and put it on the lobe of Aaron's ear and on the lobe of his sons' right ears, on the thumbs of their right hands and on the big toes of their right feet; and you are to splash the blood on the altar, all around."
+      },
+      "reason_ko": "히브리어는 아론의 귀에는 \"오른쪽\"을 붙이지 않는다.",
+      "strongest_objection_ko": "תְּנוּךְ이 귓불인지 귀의 다른 부분인지 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.21",
+      "hebrew_sha256": "49929fd29bc36d3d1d176b93ee7ddcabc14bb057545f1280a970c1bf3adf1613",
+      "translations": {
+        "ko": "제단에 있는 피와 기름 붓는 데 쓰는 기름을 얼마쯤 가져다가 아론과 그의 옷에, 그리고 그와 함께 그의 아들들과 그 아들들의 옷에 뿌려라. 그러면 그와 그의 옷과, 그와 함께 그의 아들들과 그 아들들의 옷이 거룩해질 것이다.",
+        "en": "You are to take some of the blood that is on the altar and some of the anointing oil and sprinkle them on Aaron and on his garments, and with him on his sons and on their garments. Then he will be holy, he and his garments, and his sons and his sons' garments with him."
+      },
+      "reason_ko": "사람과 옷이 함께 거룩해진다. 여기의 \"뿌리다\"(הִזָּה)는 16, 20절의 \"뿌리다\"(זָרַק)와 다른 동사로, 조금씩 튀기는 동작이다.",
+      "strongest_objection_ko": "길게 되풀이되나 줄이지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.22",
+      "hebrew_sha256": "78009bb109e3ff91dab7d6f36b071a3d056d94283e5d8f576217abfc74135f00",
+      "translations": {
+        "ko": "그 숫양에서 기름과 기름진 꼬리와 내장을 덮은 기름과 간에 덧붙은 부분과 두 콩팥과 그 위의 기름과 오른쪽 넓적다리를 떼어 내라. 그것이 위임식의 숫양이기 때문이다.",
+        "en": "You are to take from the ram the fat, the fat tail, the fat that covers the entrails, the appendage of the liver, both kidneys and the fat on them, and the right thigh, for it is a ram of ordination;"
+      },
+      "reason_ko": "מִלֻּאִים은 \"손을 채움\"(9절)에서 온 말이다.",
+      "strongest_objection_ko": "그 כִּי가 앞의 모든 부위에 걸리는지, 넓적다리에만 걸리는지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.29.23",
+      "hebrew_sha256": "bdb9c516f99dc31d9f53cc2a429639cc963059ab39218513a96ddbbc83e79947",
+      "translations": {
+        "ko": "여호와 앞에 있는 누룩 없는 빵 바구니에서 빵 한 덩이와 기름 넣은 둥근 빵 하나와 얇은 빵 하나도 가져오너라.",
+        "en": "and one loaf of bread, one cake of oil bread, and one wafer from the basket of unleavened bread that is before YHWH."
+      },
+      "reason_ko": "2절의 세 가지에서 하나씩 집는다. 24절로 이어진다.",
+      "strongest_objection_ko": "히브리어에는 동사가 없이 22절의 לָקַח(거기서는 \"떼어 내라\")에 걸린다. \"가져오너라\"는 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
