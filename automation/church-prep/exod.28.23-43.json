@@ -1,0 +1,418 @@
+{
+  "unit_id": "exod.28.23-43",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:15:17Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.28.23-43.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.28.23-28",
+        "question_ko": "열어 본 칠십인역 페이지에는 23-28절 번호의 본문이 없고, 29절 다음(29a)에 가슴받이의 사슬과 두 작은 방패 모양 장식(ἀσπιδίσκας)을 다는 짧은 글이 있다. MT의 긴 지시(고리 여섯 개와 청색 끈)는 거기 보이지 않는다."
+      },
+      {
+        "verses": "Exod.28.28",
+        "question_ko": "케티브 מטבעתו 대 케레 מִטַּבְּעֹתָיו. OSHB는 둘 다 \"그 고리들에서\"로 분석한다. 뜻의 차이는 거의 없다."
+      },
+      {
+        "verses": "Exod.28.29",
+        "question_ko": "MT \"언제나\"(תָּמִיד) 끝맺음 대 열어 본 칠십인역에는 이 절에 그 말이 없다."
+      },
+      {
+        "verses": "Exod.28.33",
+        "question_ko": "열어 본 칠십인역에는 \"가늘게 꼰 아마 실\"(βύσσου κεκλωσμένης)이 더 있다."
+      },
+      {
+        "verses": "Exod.28.35",
+        "question_ko": "MT קוֹלוֹ \"그의/그것의 소리\". 열어 본 칠십인역 ἡ φωνὴ αὐτοῦ도 같은 모호함이 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:12:09.393458+00:00",
+        "excerpt": "Exod.28.28 Ketiv מטבעתו / Qere מטבעתיו ; Exod.28.35 ונשמע קולו ; Exod.28.38 את עון הקדשים (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 28 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO28.htm",
+        "accessed_utc": "2026-12-25T00:11:02Z",
+        "excerpt": "(verse numbering passes from 22 to 29) ; 29 Καὶ λήψεται Ἀαρὼν τὰ ὀνόματα τῶν υἱῶν Ἰσραὴλ ἐπὶ τοῦ λογείου τῆς κρίσεως ἐπὶ τοῦ στήθους, εἰσιόντι εἰς τὸ ἅγιον μνημόσυνου [sic] ἐναντίον τοῦ Θεοῦ ; 29a Καὶ θήσεις ἐπὶ τὸ λογεῖον τῆς κρίσεως τοὺς κρωσσούς … Καὶ τὰς δύο ἀσπιδίσκας ἐπιθήσεις ἐπʼ ἀμφοτέρους τοὺς ὤμους τῆς ἐπωμίδος κατὰ πρόσωπον ; 30 τὴν δήλωσιν καὶ τὴν ἀλήθειαν ; 33 καὶ βύσσου κεκλωσμένης ; 35 ἀκουστὴ ἡ φωνὴ αὐτοῦ ; 37 ἐπὶ ὑακίνθου κεκλωσμένης ; 38 τὰ ἁμαρτήματα τῶν ἁγίων",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따르고 28절은 케레를 본문에 둔다. 23-28절로 번호 매긴 본문이 열어 본 칠십인역에 없는 것은 큰 차이이지만, 어느 쪽이 먼저인지 이 자료만으로 가릴 수 없어 기록만 하고 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "28:41 ko 관용구와 풀이가 섞임",
+        "칠십인역 23-28절 설명이 발췌를 넘어섬",
+        "28:25 en \"other\"",
+        "28:42 \"그들에게\"",
+        "28:40 \"관\"",
+        "28:24·31·32 ko 낱말",
+        "28:38 ko/en 차이",
+        "28:28 주어를 단정함",
+        "29절 발췌와 29a 풀이",
+        "28:36 \"빛나는 패\", Holy/거룩함"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "뺌",
+        "고침",
+        "\"머리쓰개\"로 고침",
+        "고침",
+        "고침",
+        "고침",
+        "절 전체를 옮겨 적고 고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "금고리 수가 틀림(여섯 개)",
+        "28:28 ko 목적어",
+        "28:41·38 ko/en",
+        "28:33 ko 되풀이가 빠짐, \"실\" 설명",
+        "28:27-28 en 띠의 말",
+        "28:36 근거 없는 풀이"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "\"skillfully worked band\"로 고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.28.23",
+      "hebrew_sha256": "5f8e060b20dd0061045de78c3cfe2d12623fc43905f1bbc4a949cc95b38f82ae",
+      "translations": {
+        "ko": "가슴받이에 달 금고리 두 개를 만들어, 그 두 고리를 가슴받이의 양쪽 끝에 달아라.",
+        "en": "You are to make two gold rings for the breastpiece and put the two rings on the two ends of the breastpiece."
+      },
+      "reason_ko": "קְצוֹת를 26-27장처럼 \"끝\"으로 옮긴다.",
+      "strongest_objection_ko": "\"모서리\"가 더 분명할 수 있으나 히브리어는 끝이라고만 한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 23-28절로 번호 매긴 본문이 없고, 29절 뒤에 일부가 비슷한 짧은 지시가 있다.",
+          "en": "The Septuagint text consulted has no verses numbered 23-28; a short, partly similar instruction follows verse 29."
+        }
+      ]
+    },
+    {
+      "id": "Exod.28.24",
+      "hebrew_sha256": "66c1a133246107ea8b85d9b00281723509fdc175acc3f55969a7f106a2a3a69a",
+      "translations": {
+        "ko": "금으로 꼰 그 두 줄을 가슴받이 끝에 있는 그 두 고리에 달아라.",
+        "en": "And you are to put the two cords of gold on the two rings at the ends of the breastpiece."
+      },
+      "reason_ko": "עֲבֹתֹת는 14, 22절의 꼰 사슬을 가리킨다.",
+      "strongest_objection_ko": "\"달아라\"는 히브리어 \"주다, 두다\"의 풀이이다. 어떻게 매는지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.25",
+      "hebrew_sha256": "2e62e97c659c16128a9ac545c8703daf36dd7567dc85a33fd9081233ceb033ba",
+      "translations": {
+        "ko": "그 두 줄의 두 끝은 두 물림쇠에 달아, 에봇의 어깨받이 앞쪽에 붙여라.",
+        "en": "And the two ends of the two cords you are to put on the two settings, and so attach them to the shoulder pieces of the ephod, at its front."
+      },
+      "reason_ko": "물림쇠(מִשְׁבְּצוֹת)는 13-14절의 것이다.",
+      "strongest_objection_ko": "24절에서 고리에 단 끝이 아닌 다른 쪽 끝으로 보이나, 히브리어에 \"다른\"이라는 말은 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.26",
+      "hebrew_sha256": "86f05789601b5f39c09e95d223120f0a96091cf114c9aa11f9389da14959fdb9",
+      "translations": {
+        "ko": "금고리 두 개를 만들어 가슴받이의 양쪽 끝에 달되, 에봇과 맞닿는 안쪽 가장자리에 달아라.",
+        "en": "You are to make two gold rings and set them on the two ends of the breastpiece, on its edge that is toward the ephod, on the inside."
+      },
+      "reason_ko": "가슴받이 아래쪽 고리로 보인다.",
+      "strongest_objection_ko": "\"아래쪽\"은 히브리어에 없으므로 본문에 넣지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.27",
+      "hebrew_sha256": "02e67e3eedd165de5a237dd0fdbac0ce26f80f5fb73ee5f6f0634383e3524886",
+      "translations": {
+        "ko": "또 금고리 두 개를 만들어 에봇의 두 어깨받이에 달되, 그 앞쪽 아래, 이어지는 곳 가까이, 에봇의 정교한 띠 위쪽에 달아라.",
+        "en": "And you are to make two gold rings and put them on the two shoulder pieces of the ephod, low down on its front, close to where it is joined, above the skillfully worked band of the ephod."
+      },
+      "reason_ko": "자리를 네 가지 말로 자세히 밝힌다.",
+      "strongest_objection_ko": "מַחְבֶּרֶת가 어깨받이의 이음매인지 띠의 이음매인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.28",
+      "hebrew_sha256": "da06c5baefac6ed9f630f3d9f6c171c490845468623bf0264f0da1777b00819b",
+      "translations": {
+        "ko": "사람들이 가슴받이를 그 고리들로 에봇의 고리들에 청색 끈으로 매어, 가슴받이가 에봇의 정교한 띠 위에 있게 하고, 에봇에서 떨어지지 않게 하여야 한다.",
+        "en": "They are to tie the breastpiece by its rings to the rings of the ephod with a cord of blue, so that it stays on the skillfully worked band of the ephod and the breastpiece does not come loose from the ephod."
+      },
+      "reason_ko": "\"매다\"의 임자는 누구인지 밝히지 않은 \"그들\"이며, 만드는 사람들로 보인다.",
+      "strongest_objection_ko": "יִזַּח는 드문 말로, 뜻은 문맥에서 헤아린다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. 케티브 מטבעתו, 케레 מִטַּבְּעֹתָיו. 케레의 복수 \"그 고리들\"을 본문에 두며 케티브도 같은 뜻으로 읽을 수 있다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.29",
+      "hebrew_sha256": "b10f4d2fe53083f16a4bbfc21d1b7bdcdaad2466eee11cabe87e6b95b1c121f8",
+      "translations": {
+        "ko": "아론은 성소에 들어갈 때에 판결의 가슴받이에 있는 이스라엘 아들들의 이름을 자기 가슴 위에 지녀, 여호와 앞에서 언제나 기념이 되게 하여야 한다.",
+        "en": "So Aaron is to bear the names of the sons of Israel in the breastpiece of judgment on his heart when he goes into the holy place, as a memorial before YHWH always."
+      },
+      "reason_ko": "12절의 어깨에 이어 가슴 위에도 이름을 지닌다.",
+      "strongest_objection_ko": "לֵב는 \"마음, 심장\"이다. 한국어 \"가슴\"은 몸의 자리로 옮긴 것이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "30절과 함께 볼 때.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.30",
+      "hebrew_sha256": "2d92572842284c26719445833c419e336efaefdcc2a2d2071ecddff9a00b01dd",
+      "translations": {
+        "ko": "판결의 가슴받이 안에 우림과 둠밈을 넣어라. 아론이 여호와 앞에 들어갈 때에 그것들이 그의 가슴 위에 있어야 한다. 아론은 여호와 앞에서 이스라엘 자손의 판결을 언제나 자기 가슴 위에 지녀야 한다.",
+        "en": "Into the breastpiece of judgment you are to put the Urim and the Thummim, and they are to be on Aaron's heart when he goes in before YHWH; and Aaron is to bear the judgment of the children of Israel on his heart before YHWH always."
+      },
+      "reason_ko": "우림과 둠밈은 소리대로 적는다.",
+      "strongest_objection_ko": "우림과 둠밈이 무엇인지 본문은 설명하지 않는다. 열어 본 칠십인역은 \"드러냄과 진리\"로 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "우림과 둠밈의 모양과 쓰임은 본문에 설명되어 있지 않다. 열어 본 칠십인역은 \"드러냄과 진리\".",
+          "en": "The text does not explain the Urim and Thummim; the Septuagint text consulted has \"the manifestation and the truth.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.28.31",
+      "hebrew_sha256": "19452e2abd4922eef7df55f222e028536a31a17cafb40dfb5e3045c531c714ed",
+      "translations": {
+        "ko": "에봇의 겉옷은 모두 청색으로 만들어라.",
+        "en": "You are to make the robe of the ephod entirely of blue."
+      },
+      "reason_ko": "4절의 겉옷을 자세히 말한다.",
+      "strongest_objection_ko": "에봇 밑에 입는 옷으로 보이나 본문이 그렇게 말하지는 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.32",
+      "hebrew_sha256": "632fd1387815dbcbdfb941618de016052d74351db79c1530c5e31fa8537b9080",
+      "translations": {
+        "ko": "그 한가운데에 머리를 넣을 구멍을 내고, 그 구멍 둘레에는 천 짜는 이의 솜씨로 깃을 둘러라. 갑옷의 목 구멍처럼 되게 하여 찢어지지 않게 하여라.",
+        "en": "The opening for the head is to be in the middle of it; its opening is to have an edge all around, the work of a weaver. It is to have, as it were, the opening of a coat of mail, so that it will not be torn."
+      },
+      "reason_ko": "שָׂפָה는 가장자리, 곧 깃이다.",
+      "strongest_objection_ko": "תַחְרָא는 드문 말이어서 \"갑옷\"은 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"갑옷\"으로 옮긴 히브리어의 뜻은 확실하지 않다.",
+          "en": "The meaning of the Hebrew word rendered \"coat of mail\" is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.28.33",
+      "hebrew_sha256": "1f5cd2099f8620d6790e56904570cb29f4c789bd71bba8c78ac3d09e2aac58d2",
+      "translations": {
+        "ko": "그 옷자락에는 돌아가며 청색 실과 자주색 실과 진홍색 실로 석류를 만들어 그 옷자락에 달고, 그 사이사이에 돌아가며 금방울을 달아라.",
+        "en": "On its hem you are to make pomegranates of blue, purple, and scarlet yarn, all around its hem, with gold bells between them all around:"
+      },
+      "reason_ko": "שׁוּל은 옷의 아랫자락이다. \"실\"은 풀어 넣은 말이다.",
+      "strongest_objection_ko": "בְּתוֹכָם은 \"그 가운데\"로, 석류 안에 방울이 있다는 뜻으로도 읽을 수 있다.",
+      "current_opinion_ko": "34절의 번갈아 다는 차례에 따라 \"사이사이\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.34",
+      "hebrew_sha256": "705d131315fa79dbfd7a401df8f2c78755f7f862b0c2fb1baea93b5187210b48",
+      "translations": {
+        "ko": "겉옷 자락에 돌아가며 금방울 하나와 석류 하나, 금방울 하나와 석류 하나를 달아야 한다.",
+        "en": "a gold bell and a pomegranate, a gold bell and a pomegranate, on the hem of the robe all around."
+      },
+      "reason_ko": "되풀이로 번갈아 다는 차례를 나타낸다.",
+      "strongest_objection_ko": "수는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.35",
+      "hebrew_sha256": "dfe48529e63c20cc344c495f2b823bcc48060beade9273ae734bcdd0d00f6ad2",
+      "translations": {
+        "ko": "아론이 섬길 때에 그 옷을 입어야 한다. 그가 여호와 앞, 성소에 들어갈 때와 나올 때에 그 소리가 들려야 한다. 그러면 그가 죽지 않을 것이다.",
+        "en": "It is to be on Aaron when he ministers, and its sound is to be heard when he goes into the holy place before YHWH and when he comes out, so that he does not die."
+      },
+      "reason_ko": "קוֹלוֹ를 방울 달린 옷의 소리로 본다.",
+      "strongest_objection_ko": "\"그의 소리\"로도 읽을 수 있다. 소리가 어떻게 죽음을 막는지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.36",
+      "hebrew_sha256": "166fb38ebe664b35f5983115aabf04a100ce89f9708794e11c4ec2126bb513be",
+      "translations": {
+        "ko": "순금으로 패를 만들어, 그 위에 도장을 새기듯 '여호와께 거룩함'이라고 새겨라.",
+        "en": "You are to make a plate of pure gold and engrave on it, as a seal is engraved, 'Holiness to YHWH.'"
+      },
+      "reason_ko": "צִיץ는 꽃을 뜻하기도 하며, 여기서는 금으로 만든 패로 본다.",
+      "strongest_objection_ko": "קֹדֶשׁ לַיהוָה는 \"여호와께 거룩한 것\", \"여호와께 속한 거룩한 것\"으로도 옮길 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"패\"로 옮긴 히브리어는 \"꽃\"을 뜻하기도 한다.",
+          "en": "The Hebrew word rendered \"plate\" can also mean \"blossom.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.28.37",
+      "hebrew_sha256": "6be295cfce02bf931e8c902cd2b2af1726172fb82f0aef4ad1c2112ce1b3f7d2",
+      "translations": {
+        "ko": "그것을 청색 끈에 달아 두건에 있게 하되, 두건 앞쪽에 있게 하여라.",
+        "en": "You are to put it on a cord of blue, and it is to be on the turban; on the front of the turban it is to be."
+      },
+      "reason_ko": "4절의 두건이다.",
+      "strongest_objection_ko": "עַל־פְּתִיל은 \"끈 위에\"로, 어떻게 매는지는 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.38",
+      "hebrew_sha256": "7f72e3307937c2dfd74c818b03e3aabf04182df447a93ee74c5f623a80c54453",
+      "translations": {
+        "ko": "그것이 아론의 이마 위에 있어야 한다. 아론은 이스라엘 자손이 거룩하게 구별하는 거룩한 것들, 곧 그들의 모든 거룩한 예물에 얽힌 죄책을 져야 한다. 그것이 언제나 그의 이마 위에 있어, 그들이 여호와 앞에서 기쁘게 받아들여지게 하여야 한다.",
+        "en": "It is to be on Aaron's forehead, and Aaron is to bear the guilt connected with the holy things that the children of Israel consecrate, all their holy gifts. It is to be on his forehead always, so that they may be accepted before YHWH."
+      },
+      "reason_ko": "עֲוֺן הַקֳּדָשִׁים은 거룩한 예물에 관한 죄책이다.",
+      "strongest_objection_ko": "\"거룩한 것들의 죄책\"이 예물의 흠인지 바치는 이의 잘못인지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "두 뜻을 다 허락하도록 \"얽힌\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.39",
+      "hebrew_sha256": "7dd212b2a851dfc498ddf20cbd5f846c32af6959ffab50e0c885082efa071c30",
+      "translations": {
+        "ko": "속옷은 고운 아마 실로 무늬를 넣어 짜고, 두건도 고운 아마 실로 만들어라. 띠는 수놓는 이의 솜씨로 만들어라.",
+        "en": "You are to weave the tunic in a pattern, of fine linen, and make a turban of fine linen; and a sash you are to make, the work of an embroiderer."
+      },
+      "reason_ko": "4절의 속옷과 두건과 띠이다.",
+      "strongest_objection_ko": "שִׁבַּצְתָּ의 짜는 방식은 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.40",
+      "hebrew_sha256": "1cf69664cf92a9c710ded5ce72773e20fb74a07e569b04187a97b16cc56fb93e",
+      "translations": {
+        "ko": "아론의 아들들을 위해서도 속옷을 만들고, 그들이 맬 띠를 만들며, 그들이 쓸 머리쓰개를 만들어, 영광과 아름다움을 드러내게 하여라.",
+        "en": "For Aaron's sons also you are to make tunics; you are to make sashes for them, and caps you are to make for them, for glory and for beauty."
+      },
+      "reason_ko": "2절의 말로 맺는다. מִגְבָּעוֹת는 아론의 두건과 다른 말이다.",
+      "strongest_objection_ko": "מִגְבָּעוֹת의 모양은 알 수 없다.",
+      "current_opinion_ko": "두건과 구별하여 \"머리쓰개\"로 옮긴다.",
+      "reconsider_if_ko": "39:28을 옮길 때 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.41",
+      "hebrew_sha256": "181a1f55ebaf759aaca317c8256e8403db6b45bae6fea3b35af0a9f3800b5406",
+      "translations": {
+        "ko": "너는 네 형 아론과 그와 함께 그의 아들들에게 그것들을 입혀라. 그들에게 기름을 붓고 그들에게 직분을 맡기며, 그들을 거룩하게 구별하여 나의 제사장으로 섬기게 하여라.",
+        "en": "You are to put them on your brother Aaron, and on his sons with him; and you are to anoint them, ordain them, and consecrate them, and they are to serve me as priests."
+      },
+      "reason_ko": "\"손을 채우다\"는 제사장 직분을 맡긴다는 관용구이다.",
+      "strongest_objection_ko": "손에 무엇을 채우는지는 여기서 밝히지 않는다. 29:24와 이어질 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"그들의 손을 채우고\". 제사장 직분을 맡긴다는 뜻이다.",
+          "en": "Hebrew \"fill their hand,\" that is, install them in office."
+        }
+      ]
+    },
+    {
+      "id": "Exod.28.42",
+      "hebrew_sha256": "715786ff05e5980cb1216f2fc9d71c7f96b9216b9155c4004ee791aecdf6dbc9",
+      "translations": {
+        "ko": "그들에게 벗은 몸을 가릴 아마포 속바지를 만들어 주어라. 그것은 허리에서 넓적다리까지 내려와야 한다.",
+        "en": "And make for them linen undergarments to cover naked flesh; from the waist to the thighs they are to reach."
+      },
+      "reason_ko": "20:26의 말과 이어진다.",
+      "strongest_objection_ko": "בְּשַׂר עֶרְוָה는 \"벗은 살\"이다. 알몸을 가린다는 뜻에 머문다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.28.43",
+      "hebrew_sha256": "332f249041cc260c2afad9ebf9b200bb08b8df40365b07f83fb7306a2f2f30d5",
+      "translations": {
+        "ko": "아론과 그의 아들들은 회막에 들어갈 때나, 성소에서 섬기려고 제단에 가까이 갈 때에 그것들을 입어야 한다. 그래야 그들이 죄책을 지고 죽는 일이 없을 것이다. 이것은 그와 그의 뒤를 이을 자손이 지킬 영원한 규례이다.",
+        "en": "They are to be on Aaron and on his sons when they go into the tent of meeting or when they come near the altar to minister in the holy place, so that they do not bear guilt and die: a statute forever for him and for his offspring after him."
+      },
+      "reason_ko": "27:21의 \"영원한 규례\"와 맞춘다.",
+      "strongest_objection_ko": "\"그것들\"이 속바지만인지 모든 옷인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
