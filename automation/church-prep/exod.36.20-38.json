@@ -1,0 +1,354 @@
+{
+  "unit_id": "exod.36.20-38",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:31:27Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.36.20-38.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.36.20-34",
+        "question_ko": "MT의 널판과 받침과 가로대에 관한 긴 글이 열어 본 칠십인역의 이 자리(그 판의 37:2와 37:3 사이)에는 없다. 그 판의 38:18에 기둥을 은으로 입히고 가로대를 금으로 입혔다는 짧은 글이 있다. MT는 널판을 금으로 입혔다고 한다(34절)."
+      },
+      {
+        "verses": "Exod.36.35-36",
+        "question_ko": "열어 본 칠십인역 37:3-4는 MT와 내용이 가깝다. 다만 \"그가 만들었다\"가 거기서는 \"그들이 만들었다\"이고, 금으로 된 것이 MT는 걸쇠, 거기서는 기둥머리(κεφαλίδες)이며, 받침을 \"부어 만들었다\"는 말이 없다."
+      },
+      {
+        "verses": "Exod.36.37-38",
+        "question_ko": "MT는 어귀의 가림막을 \"수놓는 이의 솜씨\"라고 하나, 열어 본 칠십인역 37:5는 그룹들을 짠 것이라고 한다. 38절에 해당하는 37:6은 MT와 가까워, 기둥머리와 띠(ψαλίδας)를 금으로 입혔다고 한다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:29:41.477905+00:00",
+        "excerpt": "Exod.36.29 והיו תואמם מלמטה ויחדו יהיו תמים אל ראשו ; Exod.36.33 לברח בתוך הקרשים ; Exod.36.38 וצפה ראשיהם וחשקיהם זהב (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 37 and 38 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO37.htm ; https://ebible.org/grcbrent/EXO38.htm",
+        "accessed_utc": "2026-12-25T00:28:15Z (EXO37) ; 2026-12-25T00:28:17Z (EXO38)",
+        "excerpt": "EXO37: 2 (ends) καὶ τεσσάρων πήχεων τὸ εὖρος τῆς αὐλαίας τῆς μιᾶς. 3 καὶ ἐποίησαν τὸ καταπέτασμα ἐξ ὑακίνθου, καὶ πορφύρας, καὶ κοκκίνου νενησμένου, καὶ βύσσου κεκλωσμένης, ἔργον ὑφαντὸυ χερουβείμ· 4 καὶ ἐπέθηκαν αὐτὸ ἐπὶ τέσσαρας στύλους ἀσήπτους κατακεχρυσωμένους ἐν χρυσίῳ· καὶ αἱ κεφαλίδες αὐτῶν χρυσαῖ, καὶ αἱ βάσεις αὐτῶν τέσσαρες ἀργυραῖ. 5 καὶ ἐποίησαν τὸ καταπέτασμα τῆς θύρας τῆς σκηνῆς τοῦ μαρτυρίου … ἔργον ὑφαντὸντοῦ χερουβείμ· 6 καὶ τοὺς στύλους αὐτῶν πέντε, καὶ τοὺς κρίκους· καὶ τὰς κεφαλίδας αὐτῶν, καὶ τὰς ψαλίδας αὐτῶν κατεχρύσωσαν χρυσίῳ· καὶ αἱ βάσεις αὐτῶν πέντε χαλκαῖ. EXO38: 18 Οὗτος περιηργύρωσε τοὺς στύλους, καὶ ἐχώνευσε τῷ στύλῳ δακτυλίους χρυσοῦς, καὶ ἐχρύσωσε τοὺς μοχλοὺς χρυσίῳ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 널판 부분이 칠십인역의 이 자리에 없는 것은 큰 차이이나, 어느 쪽이 먼저인지 이번에 연 자료만으로는 가릴 수 없어 20절에 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "36:21·36 en 기존 번역과 비슷(기억에 따른 지적)",
+        "36:29 ko 끝 구절",
+        "36:20 각주",
+        "36:35-38 이문 설명",
+        "36:35 \"정교하게\"",
+        "36:38 더한 말"
+      ],
+      "fixed": [
+        "새로 씀",
+        "고침",
+        "고침",
+        "고침",
+        "26:31에서 정한 말이므로 그대로 둠",
+        "노트에 밝힘"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "36:34 ko 빠진 접미사",
+        "36:26 노트",
+        "36:29·35-38 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.36.20",
+      "hebrew_sha256": "813772dc38e7346591ab7bdb22389d0614990737905fa140dff79ed3956691e3",
+      "translations": {
+        "ko": "그는 성막에 쓸 널판을 싯딤나무로 만들되, 곧게 서는 것으로 만들었다.",
+        "en": "He made the boards for the tabernacle of acacia wood, standing upright."
+      },
+      "reason_ko": "26:15와 짝을 이룬다.",
+      "strongest_objection_ko": "만든 이가 누구인지 밝히지 않는다. 36:8과 같다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "20-34절에 해당하는 글은 열어 본 칠십인역의 이 자리에 없다. 38:18에 기둥과 가로대를 입혔다는 짧은 글이 있다.",
+          "en": "The Septuagint text consulted has nothing corresponding to verses 20-34 at this point; a brief notice about overlaying pillars and bars stands at 38:18."
+        }
+      ]
+    },
+    {
+      "id": "Exod.36.21",
+      "hebrew_sha256": "4c7b342573543602d6bcc8b9df80ba3f834b6d40577ad12e6ccdb0cecd1bf75e",
+      "translations": {
+        "ko": "널판의 길이는 열 규빗, 널판 하나의 너비는 한 규빗 반이었다.",
+        "en": "Each board was ten cubits long and a cubit and a half wide."
+      },
+      "reason_ko": "26:16과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.22",
+      "hebrew_sha256": "3f85a916966a6c32f31da54f301f5bb429f8e208abb79bef125a57a05dcd90cf",
+      "translations": {
+        "ko": "널판 하나에 서로 맞물리는 촉 두 개를 두었다. 성막의 모든 널판을 그렇게 만들었다.",
+        "en": "Each board had two tenons, fitted to one another; so he did for all the boards of the tabernacle."
+      },
+      "reason_ko": "26:17과 짝을 이룬다.",
+      "strongest_objection_ko": "מְשֻׁלָּבֹת가 서로 맞물림인지 나란히 놓임인지 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.23",
+      "hebrew_sha256": "b909ff889dc79d38003fc2e20a3e8e95774e230c21e9cbc6dbd635f230d0428e",
+      "translations": {
+        "ko": "그는 성막에 쓸 널판을 만들되, 남쪽에 스무 널판을 만들었다.",
+        "en": "He made the boards for the tabernacle: twenty boards for the south side."
+      },
+      "reason_ko": "26:18과 짝을 이룬다.",
+      "strongest_objection_ko": "남쪽을 가리키는 말이 둘(נֶגֶב, תֵּימָן) 겹친다. 번역에는 하나로 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.24",
+      "hebrew_sha256": "1c70800cbc741a0de922123da1554ab14e27b2e9332b5bffbad173e8e532d2a2",
+      "translations": {
+        "ko": "그 스무 널판 밑에 은받침 마흔 개를 만들었다. 한 널판 밑에 그 두 촉을 끼울 받침 두 개, 다음 널판 밑에도 그 두 촉을 끼울 받침 두 개를 두었다.",
+        "en": "And he made forty silver bases under the twenty boards: two bases under one board for its two tenons, and two bases under the next board for its two tenons."
+      },
+      "reason_ko": "26:19와 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어는 두 번 다 \"한 널판\"이다. 둘째를 \"다음\"으로 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.25",
+      "hebrew_sha256": "0167f7e86c347a59c7ca2ab9ebcb0b06b15bff99a7056d3e51d1c7de0f5626d3",
+      "translations": {
+        "ko": "성막의 다른 쪽, 곧 북쪽에도 널판 스무 개를 만들고,",
+        "en": "And for the second side of the tabernacle, the north side, he made twenty boards,"
+      },
+      "reason_ko": "26:20과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.26",
+      "hebrew_sha256": "21ba7a742e3c78f3b1ae1075ad14d4b3b9ff54a1d4180dd281eb183e13ebb23b",
+      "translations": {
+        "ko": "그 은받침 마흔 개를 만들어, 한 널판 밑에 받침 두 개, 다음 널판 밑에도 받침 두 개를 두었다.",
+        "en": "and their forty silver bases, two bases under one board and two bases under the next board."
+      },
+      "reason_ko": "26:21과 짝을 이룬다.",
+      "strongest_objection_ko": "\"만들어\"와 \"두었다\"는 앞 절의 동사를 이어 더한 말이다. 히브리어는 두 번 다 \"한 널판\"이며, 24절처럼 둘째를 \"다음\"으로 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.27",
+      "hebrew_sha256": "647cfb03a13a472759f40fdf8fe7eea5c7ae0705ffb8b165c58b7da418f4e5eb",
+      "translations": {
+        "ko": "성막의 뒤쪽, 곧 서쪽에는 널판 여섯 개를 만들었다.",
+        "en": "And for the rear of the tabernacle, westward, he made six boards."
+      },
+      "reason_ko": "26:22와 짝을 이룬다. יָמָּה는 \"바다 쪽\", 곧 서쪽이다.",
+      "strongest_objection_ko": "없음. 26장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.28",
+      "hebrew_sha256": "b1560ea5c8acf04f7faca4a34ba8ea6f7d3534647911a57b5d0e444c01afc350",
+      "translations": {
+        "ko": "또 성막 뒤쪽의 모퉁이들에 쓸 널판 두 개를 만들었다.",
+        "en": "And two boards he made for the corners of the tabernacle at the rear."
+      },
+      "reason_ko": "26:23과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.29",
+      "hebrew_sha256": "3cba69fb5cd2f8e103b25d78d82c0e4a952635a91eb3d5c11bd1416336c9fb88",
+      "translations": {
+        "ko": "그것들은 밑에서 쌍을 이루고, 그 꼭대기에서도 함께 온전하여 한 고리에 이르렀다. 둘 다 그렇게 하였으니, 두 모퉁이를 위한 것이었다.",
+        "en": "They were paired from beneath, and together they were complete at the top, to the one ring. So he did with both of them, for the two corners."
+      },
+      "reason_ko": "26:24와 짝을 이룬다.",
+      "strongest_objection_ko": "모퉁이 널판의 짜임새는 26:24에서처럼 뚜렷하지 않다. 끝 구절은 26:24의 \"되다\" 대신 \"그가 그렇게 하였다\"이다. תַמִּים을 \"온전하여\"로 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "모퉁이 널판의 짜임새를 말하는 히브리어는 뜻이 뚜렷하지 않다.",
+          "en": "The Hebrew describing how the corner boards were joined is unclear."
+        }
+      ]
+    },
+    {
+      "id": "Exod.36.30",
+      "hebrew_sha256": "3cc0eb83bf0067a2281cba3c03303ea603b05d812df6599917cf0dda4ed9ce2b",
+      "translations": {
+        "ko": "그래서 널판 여덟 개와 그 은받침 열여섯 개가 있게 되었다. 널판마다 그 밑에 받침이 두 개씩이었다.",
+        "en": "So there were eight boards and their silver bases, sixteen bases, two bases under each board."
+      },
+      "reason_ko": "26:25와 짝을 이루나 끝말이 짧다.",
+      "strongest_objection_ko": "히브리어는 \"받침 둘, 받침 둘, 한 널판 밑에\"로 되풀이한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.31",
+      "hebrew_sha256": "1b77aa89d590db650a43adaa1d09719b824d373f36bb98896a5b8b530afc4831",
+      "translations": {
+        "ko": "그는 싯딤나무로 가로대를 만들었다. 성막 한쪽 널판들에 다섯 개,",
+        "en": "He made bars of acacia wood: five for the boards of the one side of the tabernacle,"
+      },
+      "reason_ko": "26:26과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.32",
+      "hebrew_sha256": "d72866ec0b701f4fd49f1017c343975532c0cbea64aecee81790390593c61b78",
+      "translations": {
+        "ko": "성막 다른 쪽 널판들에 가로대 다섯 개, 성막의 뒤쪽, 곧 서쪽 널판들에 가로대 다섯 개를 만들었다.",
+        "en": "and five bars for the boards of the second side of the tabernacle, and five bars for the boards of the tabernacle at the rear, westward."
+      },
+      "reason_ko": "26:27과 짝을 이룬다.",
+      "strongest_objection_ko": "26:27에 있던 \"면\"(צֶלַע)이 셋째 구절에는 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.33",
+      "hebrew_sha256": "d0bd84f43e0e945d02a299ae0d6528fe00fdb4f2d25e4bfca2660f3eb9d541bd",
+      "translations": {
+        "ko": "중간 가로대는 널판들 가운데로 이 끝에서 저 끝까지 지나가게 만들었다.",
+        "en": "And he made the middle bar to pass through the midst of the boards from end to end."
+      },
+      "reason_ko": "26:28과 짝을 이룬다.",
+      "strongest_objection_ko": "가로대가 널판 속을 꿰뚫는지 널판의 가운데 높이를 지나는지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.34",
+      "hebrew_sha256": "c269cd180450876c984d0e7cfab63fb4e090c1eb74fcd56e4f80ff63f3b766f1",
+      "translations": {
+        "ko": "널판들은 금으로 입히고, 가로대를 꿰는 자리인 그 고리들은 금으로 만들었으며, 가로대도 금으로 입혔다.",
+        "en": "The boards he overlaid with gold, and their rings, housings for the bars, he made of gold, and he overlaid the bars with gold."
+      },
+      "reason_ko": "26:29와 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.35",
+      "hebrew_sha256": "461fd8bcda99a4ab9d1641e6e27b4cafe3d0dd8bc0f788a70df6b984ee4b8930",
+      "translations": {
+        "ko": "그는 청색 실과 자주색 실과 진홍색 실과 가늘게 꼰 아마 실로 휘장을 만들었다. 그룹들을 정교하게 짜 넣어 만들었다.",
+        "en": "He made the veil of blue, purple, and scarlet yarn and fine twisted linen; with cherubim, the work of a skilled weaver, he made it."
+      },
+      "reason_ko": "26:31과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.36",
+      "hebrew_sha256": "53151f05e249085fdf36be28f46ad5a0c585d700398598f2dc619a788684dbb5",
+      "translations": {
+        "ko": "그것을 걸려고 싯딤나무 기둥 네 개를 만들어 금으로 입혔다. 그 걸쇠는 금이었고, 기둥에 쓸 은받침 네 개를 부어 만들었다.",
+        "en": "To hold it he made four acacia pillars, which he overlaid with gold; their hooks were gold, and he cast four silver bases for them."
+      },
+      "reason_ko": "26:32와 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어는 \"그것을 위하여\"이다. \"걸려고\"는 26:32에 따른 풀이이며, 영어 \"to hold it\"도 같다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.37",
+      "hebrew_sha256": "c7f6b9bd8541ee9e4caf9a03383cb07b5e2759ebd8e4bb3b6b138681cfa8791b",
+      "translations": {
+        "ko": "그는 천막 어귀에 칠 가림막을 청색 실과 자주색 실과 진홍색 실과 가늘게 꼰 아마 실로, 수놓는 이의 솜씨로 만들었다.",
+        "en": "And he made a screen for the entrance of the tent, of blue, purple, and scarlet yarn and fine twisted linen, the work of an embroiderer,"
+      },
+      "reason_ko": "26:36과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.38",
+      "hebrew_sha256": "758d5bafcf2937ab0f9067ebb740d338e2a1d6bf94a71e061a28ee37c94d004b",
+      "translations": {
+        "ko": "또 그 기둥 다섯 개와 걸쇠를 만들고, 기둥머리와 띠를 금으로 입혔다. 그 받침 다섯 개는 청동이었다.",
+        "en": "and its five pillars with their hooks; and he overlaid their tops and their bands with gold, and their five bases were of bronze."
+      },
+      "reason_ko": "26:37과 짝을 이룬다.",
+      "strongest_objection_ko": "26:37은 기둥을 금으로 입히라고 하나, 여기서는 기둥머리와 띠를 입혔다고 한다. 본문은 그 차이를 풀지 않는다. \"만들고\"는 앞 절의 동사를 이어 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
