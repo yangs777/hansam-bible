@@ -1,0 +1,376 @@
+{
+  "unit_id": "exod.36.1-19",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:30:38Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.36.1-19.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.36.1",
+        "question_ko": "MT וְעָשָׂה \"브살렐과 오홀리압이 … 할 것이다\"는 앞의 말을 잇는 미래로 읽히나, 열어 본 칠십인역은 \"만들었다\"(ἐποίησε)로 이야기이다."
+      },
+      {
+        "verses": "Exod.36.5",
+        "question_ko": "MT \"그들이 말하였다\" 대 열어 본 칠십인역 \"그가 말하였다\"(εἶπε)."
+      },
+      {
+        "verses": "Exod.36.8-19",
+        "question_ko": "열어 본 칠십인역은 8절에서 성막이 아니라 제사장의 옷으로 넘어간다. 성막 천은 그 판의 37:1-2에 짧게 나오고, 바로 휘장(37:3)으로 이어진다. MT 10-19절의 고리, 갈고리, 염소 털 천, 가죽 덮개에 해당하는 말은 그 자리에 보이지 않는다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:28:37.999469+00:00",
+        "excerpt": "Exod.36.1 ועשה בצלאל ואהליאב ; Exod.36.7 והמלאכה היתה דים … והותר ; Exod.36.8 ויעשו כל חכם לב … עשה אתם (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 36-39 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO36.htm ; EXO37.htm ; EXO38.htm ; EXO39.htm (same folder)",
+        "accessed_utc": "2026-12-25T00:27:05Z (EXO36) ; 00:28:15Z (EXO37) ; 00:28:17Z (EXO38) ; 00:30:17Z (EXO39)",
+        "excerpt": "EXO36: 1 Καὶ ἐποίησε Βεσελεὴλ καὶ Ἐλιὰβ ; 2 καὶ πάντας τοὺς ἑκουσίως βουλομένους προσπορεύεσθαι πρὸς τὰ ἔργα ; 5 Καὶ εἶπε πρὸς Μωυσῆν ; 6 ἀνὴρ καὶ γυνὴ μηκέτι ἐργαζέσθωσαν εἰς τάς ἀπαρχὰς τοῦ ἁγίου ; 7 καὶ προσκατέλιπον ; 8 Καὶ ἐποίησε πᾶς σοφὸς ἐν τοῖς ἐργαζομένοις τὰς στολὰς τῶν ἁγίων, αἵ εἰσιν Ἀαρὼν τῷ ἱερεῖ. EXO37: 1 Καὶ ἐποίησαν τῇ σκηνῇ δέκα αὐλαίας· 2 ὀκτὼ καὶ εἴκοσι πήχεων μῆκος τῆς αὐλαίας τῆς μιᾶς· τὸ αὐτὸ ἦν πάσαις· καὶ τεσσάρων πήχεων τὸ εὖρος τῆς αὐλαίας τῆς μιᾶς. 3 καὶ ἐποίησαν τὸ καταπέτασμα. EXO38: 1 Καὶ ἐποίησε Βεσελεὴλ τὴν κιβωτόν (= MT 37:1). EXO39: 1 Πᾶν τὸ χρυσίον, ὃ κατειργάσθη εἰς τὰ ἔργα (= MT 38:24)",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 36-39장은 열어 본 칠십인역에서 MT와 차례와 길이가 크게 다르다(제사장의 옷이 36장, 성막 천과 뜰이 37장, 궤와 기구가 38장, 금속 계산이 39장에 나온다). 어느 쪽이 먼저인지 이번에 연 자료만으로는 가릴 수 없어, 8절에 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "36:8·10 ko 주어가 바뀜",
+        "36-39장에 관한 말의 근거",
+        "36:6 ko 수동",
+        "36:11 더한 말",
+        "36:1 ko \"모두\"",
+        "36:7 ko 빠진 말",
+        "36:3 en 주어",
+        "36:19 각주",
+        "방법 설명의 페이지 수"
+      ],
+      "fixed": [
+        "고치고 각주를 더함",
+        "연 페이지 네 장과 발췌를 밝힘",
+        "고침",
+        "고치고 노트에 밝힘",
+        "고침",
+        "고침",
+        "고침",
+        "더함",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "36:5 ko 빠진 말",
+        "36:3 ko \"그런데도\"",
+        "36:2 노트",
+        "36:4 \"스스로\"",
+        "36:8 \"정교하게 짜 넣어\"",
+        "36:1·6·7·8·11 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "뺌",
+        "26:1에서 정한 말이므로 그대로 둠",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.36.1",
+      "hebrew_sha256": "75f0046253d423b042013c9cd540cb5102290aa255c718dd442fe934f6cb3013",
+      "translations": {
+        "ko": "그러므로 브살렐과 오홀리압, 그리고 성소를 섬기는 모든 일을 할 줄 알도록 여호와께서 지혜와 총명을 주신, 마음이 지혜로운 모든 사람은 여호와께서 명령하신 모든 것에 따라 일해야 합니다.\"",
+        "en": "So Bezalel and Oholiab are to work, with everyone wise of heart in whom YHWH has put wisdom and understanding to know how to do all the work of the service of the sanctuary, according to all that YHWH has commanded.\""
+      },
+      "reason_ko": "35:30에서 시작한 모세의 말을 맺는다.",
+      "strongest_objection_ko": "동사를 \"일하였다\"로 보아 이야기로 읽을 수도 있다. 열어 본 칠십인역이 그렇다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"브살렐과 오홀리압과 … 모든 사람이 … 일하였다\". 열어 본 칠십인역도 \"만들었다\"이다.",
+          "en": "Or \"Bezalel and Oholiab worked ...\"; the Septuagint text consulted also has \"made.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.36.2",
+      "hebrew_sha256": "80f38012b718de0ad91bd2b86e106a279aad27c7f10a1461785593666a559fed",
+      "translations": {
+        "ko": "모세가 브살렐과 오홀리압과, 여호와께서 그 마음에 지혜를 주신 마음이 지혜로운 모든 사람, 곧 와서 그 일을 하려고 마음이 움직인 모든 사람을 불렀다.",
+        "en": "Moses called Bezalel and Oholiab and everyone wise of heart in whose heart YHWH had put wisdom, everyone whose heart lifted him up to come near to the work and do it."
+      },
+      "reason_ko": "35:21의 \"마음이 들어 올리다\"와 이어진다.",
+      "strongest_objection_ko": "\"마음이 움직인\"은 히브리어 \"그의 마음이 그를 들어 올린\"을 풀어 옮긴 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 낱말 꼴이 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본을 그대로 따랐고 OSHB도 그 꼴을 지킨다고만 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.3",
+      "hebrew_sha256": "a101a99b5f1a530c5f2918bc142eaf282fc1c7e0439521f175bb883892a8dc45",
+      "translations": {
+        "ko": "그들은 이스라엘 자손이 성소를 섬기는 일을 하려고 가져온 모든 예물을 모세 앞에서 받아 갔다. 이스라엘 자손은 아침마다 여전히 모세에게 자원하는 예물을 더 가져왔다.",
+        "en": "They took from before Moses the whole contribution that the children of Israel had brought for the work of the service of the sanctuary, to do it. And the people still kept bringing him freewill offerings, morning after morning."
+      },
+      "reason_ko": "30:7의 \"아침마다\"와 같은 말이다.",
+      "strongest_objection_ko": "히브리어는 \"그들이 그에게\"이다. 가리키는 이를 밝히려고 한국어는 이름을, 영어는 \"the people\"을 넣었다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.4",
+      "hebrew_sha256": "41d4f4d3f05cfe54482596cf4dc3669ab7315ac678c71439fd729bff145848be",
+      "translations": {
+        "ko": "그러자 성소의 모든 일을 하던 지혜로운 이들이 모두 저마다 하던 일을 두고 와서,",
+        "en": "Then all the wise ones who were doing all the work of the sanctuary came, each from the work that he was doing,"
+      },
+      "reason_ko": "일하던 사람들이 저마다 하던 일을 두고 온다.",
+      "strongest_objection_ko": "\"지혜로운 이들\"은 솜씨 있는 일꾼을 가리킨다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.5",
+      "hebrew_sha256": "37bc85b5e41263eae41aa4c62910e15299da31f08834054c58b50776a941f8b1",
+      "translations": {
+        "ko": "모세에게 말하였다. \"여호와께서 하라고 명령하신 일을 섬기는 데 필요한 것보다 백성이 더 많이 가져옵니다.\"",
+        "en": "and said to Moses, \"The people are bringing more than enough for the service of the work that YHWH has commanded to be done.\""
+      },
+      "reason_ko": "넘치는 예물을 알리는 말이다.",
+      "strongest_objection_ko": "מִדֵּי는 \"넉넉함보다 더\"이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.6",
+      "hebrew_sha256": "cc69a3ad39a84f9a8cab5ab80ad98731b90adf9d60db1e0099746ab0be43c18d",
+      "translations": {
+        "ko": "그래서 모세가 명령하자, 사람들이 진영에 이렇게 알렸다. \"남자든 여자든 성소에 바칠 예물을 위하여 더는 일하지 마십시오.\" 그리하여 백성은 더 가져오지 못하게 되었다.",
+        "en": "So Moses gave a command, and they passed the word through the camp, saying, \"Let no man or woman do any more work for the sanctuary contribution.\" And the people were held back from bringing."
+      },
+      "reason_ko": "\"일\"(מְלָאכָה)은 여기서 예물을 마련하는 일이다.",
+      "strongest_objection_ko": "וַיִּכָּלֵא는 \"막히다, 억제되다\"이다. 어떻게 막았는지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.7",
+      "hebrew_sha256": "2174111aa9af125cc9b38f3c746c3e07903b8a9601f4de35d9fe73c37870c043",
+      "translations": {
+        "ko": "가져온 것이 그들이 모든 일을 하기에 넉넉하고도 남았기 때문이다.",
+        "en": "For the material was enough for them, for all the work, to do it, and there was some left over."
+      },
+      "reason_ko": "넉넉함과 남음을 함께 말한다.",
+      "strongest_objection_ko": "히브리어는 \"일이 그들에게 넉넉하였다\"이다. \"가져온 것\"과 \"material\"은 풀이이다. \"때문이다\"도 이음을 위한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.8",
+      "hebrew_sha256": "01f2f27714584cba40574510d6df64b853d5145579bf15b2c7b6d4a185adb3e8",
+      "translations": {
+        "ko": "일하는 사람들 가운데 마음이 지혜로운 이들이 모두 천 열 폭으로 성막을 만들었다. 가늘게 꼰 아마 실과 청색 실과 자주색 실과 진홍색 실로 짜고, 그룹들을 정교하게 짜 넣어 그가 그것들을 만들었다.",
+        "en": "All those wise of heart among the workers made the tabernacle of ten curtains, of fine twisted linen with blue, purple, and scarlet yarn; with cherubim, the work of a skilled weaver, he made them."
+      },
+      "reason_ko": "26:1의 명령을 그대로 행한다.",
+      "strongest_objection_ko": "동사가 \"그들이 만들었다\"에서 \"그가 만들었다\"로 바뀐다. \"그\"는 브살렐이거나 일하는 사람을 묶어 가리키는 말일 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "여기서 동사가 단수로 바뀐다. \"그\"는 브살렐이거나 일하는 사람들을 묶어 가리키는 말일 수 있다.",
+          "en": "The verb becomes singular here; \"he\" may be Bezalel or the workers taken together."
+        },
+        {
+          "ko": "열어 본 칠십인역은 여기서 제사장의 옷으로 넘어가며, 36-39장의 차례와 길이가 히브리어와 크게 다르다.",
+          "en": "The Septuagint text consulted turns here to the priestly garments; its order and length in chapters 36-39 differ greatly from the Hebrew."
+        }
+      ]
+    },
+    {
+      "id": "Exod.36.9",
+      "hebrew_sha256": "d9bc234eb5db87b80fef5b163977891c5e5c4b2e771737c1d176e993ceb47287",
+      "translations": {
+        "ko": "천 한 폭의 길이는 스물여덟 규빗, 너비는 네 규빗으로, 모든 폭의 크기가 같았다.",
+        "en": "The length of each curtain was twenty-eight cubits, and the width of each curtain four cubits; all the curtains had one measure."
+      },
+      "reason_ko": "26:2와 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.10",
+      "hebrew_sha256": "c1d04e761005ae1c9274eef2fb9a6857448f3327c848c883edf750272c79fca7",
+      "translations": {
+        "ko": "그는 다섯 폭을 서로 잇고, 다른 다섯 폭도 서로 이었다.",
+        "en": "He joined five of the curtains to one another, and the other five curtains he joined to one another."
+      },
+      "reason_ko": "26:3과 짝을 이룬다.",
+      "strongest_objection_ko": "\"그\"가 누구인지 밝히지 않는다. 8절과 같다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.11",
+      "hebrew_sha256": "fb89a991c7aa379372f0078e8dc7e4f7596936779775fdd8127d3f4bb2e21919",
+      "translations": {
+        "ko": "이어 놓은 한 벌의 끝에 있는 한 폭의 가장자리에 청색 고리를 만들고, 이어 놓은 둘째 벌의 맨 끝 폭 가장자리에도 그렇게 만들었다.",
+        "en": "He made loops of blue on the edge of the one curtain, at the end of the one set; he did the same on the edge of the outermost curtain in the second set."
+      },
+      "reason_ko": "26:4와 짝을 이룬다.",
+      "strongest_objection_ko": "\"한 벌\"의 \"한\"은 히브리어에 없는 말로, 둘째 벌과 짝지으려고 더하였다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.12",
+      "hebrew_sha256": "e87df0888aaf574357a9eb45ec89e91805ae28b5c776ea74f420ac83ddc0b831",
+      "translations": {
+        "ko": "한 폭에 고리 쉰 개를 만들고, 둘째 벌에 있는 폭의 끝에도 고리 쉰 개를 만들어, 고리들이 서로 마주 보게 하였다.",
+        "en": "Fifty loops he made on the one curtain, and fifty loops he made on the end of the curtain that was in the second set, with the loops facing one another."
+      },
+      "reason_ko": "26:5와 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26:5의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.13",
+      "hebrew_sha256": "b9e10f07deb3512a951251b19804c5bd9623d40259afa4133fd749b614aad283",
+      "translations": {
+        "ko": "금 갈고리 쉰 개를 만들어 그 갈고리들로 폭들을 서로 이었다. 그리하여 성막이 하나가 되었다.",
+        "en": "And he made fifty gold clasps and joined the curtains to one another with the clasps; so the tabernacle was one."
+      },
+      "reason_ko": "26:6과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26:6의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.14",
+      "hebrew_sha256": "3a29ae7305b2f0e2910f9aaa4a287e139d5036dfdfc0a45582df039bc5e8c555",
+      "translations": {
+        "ko": "그는 성막 위에 덮을 천막으로 염소 털 천을 만들었다. 모두 열한 폭을 만들었다.",
+        "en": "He made curtains of goats' hair for a tent over the tabernacle; eleven curtains he made."
+      },
+      "reason_ko": "26:7과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26:7의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.15",
+      "hebrew_sha256": "48f1846b10833be58c7fc23b64a678972f1ea9dd2b7103a8f94b66f92fe1d4ea",
+      "translations": {
+        "ko": "천 한 폭의 길이는 서른 규빗, 너비는 네 규빗으로, 열한 폭의 크기가 같았다.",
+        "en": "The length of each curtain was thirty cubits, and the width of each curtain four cubits; the eleven curtains had one measure."
+      },
+      "reason_ko": "26:8과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 26:8의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.16",
+      "hebrew_sha256": "f43c8a2921db3896ad62f6f6cc3757629a9940d14e72bd993fdb1eba24077caf",
+      "translations": {
+        "ko": "그는 다섯 폭을 따로 잇고 여섯 폭을 따로 이었다.",
+        "en": "He joined five of the curtains by themselves and six of the curtains by themselves."
+      },
+      "reason_ko": "26:9의 앞부분과 짝을 이룬다.",
+      "strongest_objection_ko": "26:9에 있던, 여섯째 폭을 접어 겹치라는 말이 여기에는 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.17",
+      "hebrew_sha256": "927cb77920c7aff86f3ea8cb85d68c2fa3383b7484bae89dddeeaf42b22a588d",
+      "translations": {
+        "ko": "이어 놓은 한 벌의 맨 끝 폭 가장자리에 고리 쉰 개를 만들고, 이어 놓은 둘째 벌의 폭 가장자리에도 고리 쉰 개를 만들었다.",
+        "en": "He made fifty loops on the edge of the outermost curtain in the one set, and fifty loops he made on the edge of the curtain of the second set."
+      },
+      "reason_ko": "26:10과 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어에는 \"한 벌\"의 \"한\"이 없다. 뜻을 잇기 위해 더하였다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.18",
+      "hebrew_sha256": "c4faca1ce32f79c9d710f6312ea6114eb27403ad062cb2f34829e017f3b220e2",
+      "translations": {
+        "ko": "청동 갈고리 쉰 개를 만들어 천막을 이어 하나가 되게 하였다.",
+        "en": "And he made fifty bronze clasps to join the tent together, so that it would be one."
+      },
+      "reason_ko": "26:11과 짝을 이루나 더 짧다.",
+      "strongest_objection_ko": "26:12-13의 늘어지는 천에 대한 말이 여기에는 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.36.19",
+      "hebrew_sha256": "c89cc17f145f4287883103b5f3c5a8731f454d18a2e7834bf1a4acc767b131b0",
+      "translations": {
+        "ko": "그는 천막을 덮을 덮개를 붉게 물들인 숫양 가죽으로 만들고, 그 위에 덮을 덮개를 타하쉬 가죽으로 만들었다.",
+        "en": "And he made a covering for the tent of rams' skins dyed red, and a covering of tachash skins above it."
+      },
+      "reason_ko": "26:14와 짝을 이룬다.",
+      "strongest_objection_ko": "타하쉬가 어떤 짐승인지 확실하지 않아 소리대로 적는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "타하쉬가 어떤 짐승인지 확실하지 않다.",
+          "en": "The animal called tachash is uncertain."
+        }
+      ]
+    }
+  ]
+}
