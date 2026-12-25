@@ -1,6 +1,6 @@
 """Publication checks for provenance survival, Hebrew integrity and usable static routes."""
 import hashlib, json, pathlib, re, urllib.parse, xml.etree.ElementTree as ET
-import edition_archive, edition_history, edition_store
+import edition_archive, edition_history, edition_store, review_layers
 from html.parser import HTMLParser
 from html import escape as html_escape
 R=pathlib.Path(__file__).resolve().parents[1]; D=R/'dist'
@@ -36,9 +36,7 @@ for r in records:
     assert selection['translations']==r['translations'] and selection['version']==C['version']
     assert r['title']=='원문성경 · Original Bible'
     models={p['model'] for p in trace['model_proposals']}
-    gemini={m for m in models if m.startswith('gemini-')}
-    assert 'gpt-6.1-sol' in models and gemini
-    assert {'gpt-6.1-sol'}|gemini <= set(trace['model_final_opinions'])
+    gemini=review_layers.require_cross_review(trace)
     for model in gemini:
         assert r['model_provenance'][model]['requested_model_id']==model
     if r['id'].startswith('HYB.GEN.001.'):

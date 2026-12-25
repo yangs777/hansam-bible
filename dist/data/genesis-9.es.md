@@ -1,6 +1,6 @@
 # Génesis 9:1–29
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -1049,7 +1049,7 @@ Las otras lecturas, sus motivos, cuestiones de traducción y lagunas de consulta
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–29 (es), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/es/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–29 (es), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/es/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

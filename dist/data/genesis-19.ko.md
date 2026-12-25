@@ -1,6 +1,6 @@
 # 창세기 19장
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -1386,7 +1386,7 @@ Counterargument (Korean): 그리스어 증언('암만'과 '내 혈족의 아들'
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 19:1–38 (ko), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/ko/genesis-19/
+Hansam Yang. Original Bible: Genesis 19:1–38 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-19/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

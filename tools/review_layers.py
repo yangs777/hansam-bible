@@ -4,6 +4,20 @@ import edition_history, edition_store
 R=pathlib.Path(__file__).resolve().parents[1]
 ES_PAUSED='Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.'
 def read(p): return json.loads(p.read_text(encoding='utf-8'))
+
+def require_cross_review(trace):
+    """Preserve recorded identities while requiring both model families and final opinions."""
+    proposals=trace['model_proposals']; models={p['model'] for p in proposals}
+    descriptive={'GPT, current Codex editorial session','GPT, Garam PC Codex'}
+    gpt=models & ({'gpt-6.1-sol'}|descriptive)
+    gemini={m for m in models if m.startswith('gemini-')}
+    assert gpt and gemini, 'Both independent GPT and Gemini proposals are required'
+    assert gpt|gemini <= set(trace['model_final_opinions']), 'Actual final opinions are required for both models'
+    for p in proposals:
+        if p['model'] in descriptive:
+            execution=p.get('execution',{})
+            assert execution.get('provider') and execution.get('identity_basis'), 'A descriptive GPT identity needs execution provenance'
+    return gemini
 def esc(x): return html.escape(str(x),quote=True)
 def proposal_translation(proposal,lang):
     translations=proposal['translations']

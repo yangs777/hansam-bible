@@ -1,6 +1,6 @@
 # Traducción al español en pausa: consulte la versión en inglés.
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -618,13 +618,51 @@ Counterargument (Korean): 히브리어 וַיֵּלֵדוּ는 직전 목적어�
 
 Este versículo apareció por primera vez en la edición v0.4.72. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
+## 18 · HYB.GEN.020.018
+
+Hebrew display (MT/WLC): כִּֽי־עָצֹ֤ר עָצַר֙ יְהוָ֔ה בְּעַ֥ד כָּל־רֶ֖חֶם לְבֵ֣ית אֲבִימֶ֑לֶךְ עַל־דְּבַ֥ר שָׂרָ֖ה אֵ֥שֶׁת אַבְרָהָֽם׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 15: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 16: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.20.18
+
+### Traducción seleccionada: mejor opción actual
+
+두 독립 초기안과 기존 교회PC 검토를 대조했다. 모두 닫음의 강조와 사라 관련 인과를 보존한다. 굳게/firmly의 물리적 오해는 각주로 제한하고 앞절 치유 이전 상태는 닫아 두셨다/had closed로 표현한다. 사마리아 אלהים 읽기는 실제 전사에서 확인했으며 여호와 선택의 잠정성과 역방향 전승 가능성을 각주에 남긴다. 의학적 기전·언약적 원인을 번역에 보충하지 않는다. 실제 Gemini 최종의견을 다시 읽어 번역·두 각주 유지 판정과 반론을 확인했다. 그리스어 밖에서는 별도 히브리어 부사 이문이 아니라 전치사의 번역상 풀이일 수도 있으므로 원형 차이를 확정하지 않는다. 기존 Claude 한국어는 완료형 배경을 전혀 표현하지 못했다고 단정할 수 없지만, 이번 닫아 두셨다 표현이 선행 상태를 더 명확히 한다.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): en/es는 대과거, ko는 "때문이다"로 설명절임을 밝혔다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정 저본 WLC4.20/OSHB의 Gen.20.18은 문법과 어형이 분명한 방어 가능한 저본이므로 기존 selected_proposal의 번역과 두 개의 충분한 각주를 그대로 유지해 잠정 채택하는 것이 타당하다. 네 기존 검토를 대조하면, church_existing(Claude)은 '이는'과 대과거 시제를 한국어 본문에서 놓치고 영어에 YHWH를 썼으며 각주 후보가 비어 있고 재검토 조건을 '없음'으로 닫아 둔 한계가 있다. gemini_initial은 외부 전거 미열람 상태에서 '단단히 막아 놓으셨기/completely closed'처럼 정도와 물리적 차단을 과하게 표현하고 '언약적 사유'라는 문맥 보충을 거론한 점이 약했다. 반면 gpt_initial을 수용한 selected_proposal은 앞절(Gen.20.17)의 하나님 치유와 출산 회복을 설명하는 כִּי 인과절('이는 ... 때문이다')과 선행 배경('닫아 두셨기 / had firmly closed')을 살리면서, 한국어 신명 규칙('여호와')을 지키고 '태를 닫다'를 출산 저지 관용 표현으로 유지해 임신불능·출산불능 등 의학적 기전이나 '사라가 한 말'로의 축소, 언약적 해석을 본문에 보충하지 않았다. 전거 면에서도 WLC 전자전사·OSHB 형태주석, CACCHT SP7.5.0 사마리아 자음 학술전사(제작자 표기상 MS Dublin Chester Beatty 751 전사), Swete 1901 그리스어 학술판(32쪽·보존 PDF 64면)을 고대 원사본 원영상 직접 판독과 구별해 기록했고, 사마리아 אלהים 대 WLC יהוה, Swete Κύριος(보조 근거일 뿐 히브리어 원형 확정 불가), Swete의 부사 ἔξωθεν('밖에서', 고정 히브리어에 별도 부사 부재로 미보충), עצר עצר 강조(정도 대 확언), 히브리어 완료형의 문맥상 대과거 처리, 현대 BHS/BHQ·괴팅겐 전체 비평장치 및 원사본 영상 미열람 공백까지 기존 각주에 빠짐없이 담겨 있으므로 추가 수정이나 삭제 없이 유지한다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 두 독립 초기안과 기존 교회PC 검토를 대조했다. 모두 닫음의 강조와 사라 관련 인과를 보존한다. 굳게/firmly의 물리적 오해는 각주로 제한하고 앞절 치유 이전 상태는 닫아 두셨다/had closed로 표현한다. 사마리아 אלהים 읽기는 실제 전사에서 확인했으며 여호와 선택의 잠정성과 역방향 전승 가능성을 각주에 남긴다. 의학적 기전·언약적 원인을 번역에 보충하지 않는다. 실제 Gemini 최종의견을 다시 읽어 번역·두 각주 유지 판정과 반론을 확인했다. 그리스어 밖에서는 별도 히브리어 부사 이문이 아니라 전치사의 번역상 풀이일 수도 있으므로 원형 차이를 확정하지 않는다. 기존 Claude 한국어는 완료형 배경을 전혀 표현하지 못했다고 단정할 수 없지만, 이번 닫아 두셨다 표현이 선행 상태를 더 명확히 한다.
+
+Counterargument (Korean): 첫째, CACCHT SP7.5.0 사마리아 전사가 읽는 אלהים이 앞절(20:17) 및 창세기 20장 전반의 신명과 맞춘 후대 조화가 아니라 오히려 더 이른 히브리어 저본을 보존했고 WLC의 יהוה가 후대 변형일 가능성을 현재 열람 자료만으로 배제할 수 없다. 둘째, Swete 1901의 Κύριος는 번역 그리스어이고 현대 전체 비평장치(BHS/BHQ·괴팅겐)와 독립 원사본 영상을 직접 열람·대조하지 않았으므로 여호와 채택은 잠정적이다. 셋째, עָצֹר עָצַר는 '굳게/firmly' 같은 물리적·정도 강조보다 '실로·확실히/surely'라는 사실 확언일 수 있고, Swete의 ἔξωθεν('밖에서')은 별도 히브리어 부사 이문이 아니라 전치사 בְּעַד을 그리스어로 풀어 옮긴 것일 수 있다. 넷째, 히브리어 완료형 עָצַר와 כִּי 자체가 형태상 대과거를 표지하지 않으므로 단순 과거 인과 진술의 여지가 남으며, לְבֵית אֲבִימֶלֶךְ의 לְ도 소유('집안의') 외에 대상('집안에 대하여')으로 읽을 수 있다.
+
+Este versículo apareció por primera vez en la edición v0.4.73. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## Notes
 
 Traducción al español en pausa: consulte la versión en inglés.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 20:1–17 (es), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/es/genesis-20/
+Hansam Yang. Original Bible: Genesis 20:1–18 (es), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/es/genesis-20/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

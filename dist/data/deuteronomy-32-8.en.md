@@ -1,6 +1,6 @@
 # Deuteronomy 32:8
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -76,7 +76,7 @@ Benei adam literally means sons of humankind; humankind conveys the collective s
 
 ## Citation
 
-Hansam Yang. Original Bible: Deuteronomy 32:8 (en), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/en/deuteronomy-32-8/
+Hansam Yang. Original Bible: Deuteronomy 32:8 (en), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/en/deuteronomy-32-8/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

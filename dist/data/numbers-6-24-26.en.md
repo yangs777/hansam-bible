@@ -1,6 +1,6 @@
 # Numbers 6:24–26
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -106,7 +106,7 @@ Comparison with inscriptions such as Ketef Hinnom awaits a separate evidence rev
 
 ## Citation
 
-Hansam Yang. Original Bible: Numbers 6:24–26 (en), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/en/numbers-6-24-26/
+Hansam Yang. Original Bible: Numbers 6:24–26 (en), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/en/numbers-6-24-26/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

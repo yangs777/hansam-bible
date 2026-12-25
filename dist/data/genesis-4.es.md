@@ -1,6 +1,6 @@
 # Génesis 4:1–26
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -908,7 +908,7 @@ El v.25 contiene el juego sonoro Set/shet con shat, poner o disponer. Dijo se a�
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 4:1–26 (es), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/es/genesis-4/
+Hansam Yang. Original Bible: Genesis 4:1–26 (es), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/es/genesis-4/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

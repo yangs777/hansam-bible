@@ -1,6 +1,6 @@
 # Genesis 3:1–24
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -812,7 +812,7 @@ Sent out in v. 23 and drove out in v. 24 remain distinct without proving a missi
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 3:1–24 (en), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/en/genesis-3/
+Hansam Yang. Original Bible: Genesis 3:1–24 (en), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/en/genesis-3/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
