@@ -1,0 +1,415 @@
+{
+  "unit_id": "exod.39.23-43",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:37:42Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.39.23-43.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.39.24",
+        "question_ko": "MT는 실 이름 뒤에 \"꼰\"(מָשְׁזָר)만 있고 아마 실을 말하지 않으나, 열어 본 칠십인역 36:31은 \"꼰 아마 실\"(βύσσου κεκλωσμένης)이라고 한다."
+      },
+      {
+        "verses": "Exod.39.30",
+        "question_ko": "MT \"거룩한 관의 패\"(צִיץ נֵזֶר־הַקֹּדֶשׁ) 대 열어 본 칠십인역 36:37 \"금패, 거룩한 것의 구별된 표\"(ἀφόρισμα τοῦ ἁγίου)."
+      },
+      {
+        "verses": "Exod.39.33",
+        "question_ko": "케티브 בריחו 대 케레 בְּרִיחָיו. OSHB는 둘 다 복수 \"그 가로대들\"로 분석한다."
+      },
+      {
+        "verses": "Exod.39.33-41",
+        "question_ko": "물건을 모세에게 가져오는 목록이 열어 본 칠십인역 39:14-21에서는 옷으로 시작하고 차례가 다르다. 궤와 속죄판, 향 제단, 대야가 연 페이지에는 보이지 않는다(페이지를 다시 열어 낱말로 찾아 확인함). 칠십인역의 다른 판에는 궤가 있을 수 있으나 확인하지 않았다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:35:29.893308+00:00",
+        "excerpt": "Exod.39.30 את ציץ נזר הקדש ; Exod.39.33 Ketiv בריחו / Qere בריחיו ; Exod.39.40 את מיתריו ויתדתיה (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 36 and 39 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO36.htm ; https://ebible.org/grcbrent/EXO39.htm",
+        "accessed_utc": "2026-12-25T00:27:05Z (EXO36) ; 2026-12-25T00:30:17Z (EXO39)",
+        "excerpt": "EXO36: 31 ὡς ἐξανθούσης ῥόας ῥοΐσκους, ἐξ ὑακίνθου, καὶ πορφύρας, καὶ κοκκίνου νενησμένου, καὶ βύσσου κεκλωσμένης ; 33 κώδων χρυσοῦς καὶ ῥοΐσκος ; 37 Καὶ ἐποίησαν τὸ πέταλον τὸ χρυσοῦν, ἀφόρισμα τοῦ ἁγίου, χρυσίου καθαροῦ· καὶ ἔγραψεν ἐπʼ αὐτοῦ γράμματα ἐκτετυπωμένα, σφραγίδος, Ἁγίασμα Κυρίῳ. EXO39 (re-opened 2026-12-25T00:37:25Z; the page has no form of κιβωτός, ἱλαστήριον or λουτήρ): 11 Καὶ ἐποίησαν οἱ υἱοὶ Ἰσραὴλ, καθὰ συνέταξε Κύριος τῷ Μωυσῇ, οὕτως ἐποίησαν ; 14 Καὶ ἤνεγκαν τὰς στολὰς πρὸς Μωυσῆν, καὶ τὴν σκηνὴν, καὶ τὰ σκεύη αὐτῆς, τὰς βάσεις καὶ τοὺς μοχλοὺς αὐτῆς, καὶ τοὺς στύλους· 15 καὶ τὸ θυσιαστήριον, καὶ πάντα τὰ σκεύη αὐτοῦ. 16 Καὶ τὸ ἔλαιον τῆς χρίσεως, καὶ τὸ θυμίαμα τῆς συνθέσεως, καὶ τὴν λυχνίαν τὴν καθαρὰν, 17 καὶ τοὺς λύχνους αὐτῆς, λύχνους τῆς καύσεως, καὶ τὸ ἔλαιον τοῦ φωτός· 18 Καὶ τὴν τράπεζαν τῆς προθέσεως, καὶ πάντα τὰ σκεύη αὐτῆς· καὶ τοὺς ἄρτους τοὺς προκειμένους· 19 Καὶ τὰς στολὰς τοῦ ἁγίου, αἵ εἰσιν Ἀαρών, καὶ τὰς στολὰς τῶν υἱῶν αὐτοῦ, εἰς τὴν ἱερατείαν· 20 Καὶ τὰ ἱστία τῆς αὐλῆς, καὶ τοὺς στύλους· καὶ τὸ καταπέτασμα τῆς θύρας τῆς σκηνῆς, καὶ τῆς πύλης τῆς αὐλῆς· 21 Καὶ πάντα τὰ σκεύη τῆς σκηνῆς, καὶ πάντα τὰ ἐργαλεῖα αὐτῆς· καὶ τὰς διφθέρας δέρματα κριῶν ἠρυθροδανωμένα, καὶ τὰ καλύμματα ὑακίνθινα, καὶ τῶν λοιπῶν τὰ ἐπικαλύμματα· καὶ τοὺς πασσάλους, καὶ πάντα τὰ ἐργαλεῖα τὰ εἰς τὰ ἔργα τῆς σκηνῆς τοῦ μαρτυρίου ; 23 καὶ εὐλόγησεν αὐτοὺς Μωυσῆς",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따르고 33절은 케레를 본문에 둔다. 24절의 \"꼰\"과 33절 이하의 목록 차이는 각주로 알린다. 어느 쪽이 먼저인지 이 자료만으로는 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "39:33-41 칠십인역에 궤가 없다는 말의 근거",
+        "39:37 ko 빠진 말과 \"순금\"",
+        "39:40 ko",
+        "39:42-43 en 기존 번역과 비슷(기억에 따른 지적)",
+        "39:25 노트"
+      ],
+      "fixed": [
+        "페이지를 다시 열어 없음을 확인하고 전문을 적음",
+        "고치고 각주를 더함",
+        "고침",
+        "새로 씀",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "39:40 줄과 말뚝의 주어",
+        "39:28 각주 없음",
+        "39:43 ko \"그래서\"",
+        "39:25·33·37·40 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "노트를 고침",
+        "더함",
+        "뺌",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.39.23",
+      "hebrew_sha256": "9419679a8399b4701b5894adb34c52dad368f48041d7cb34aa005c5a7678c22e",
+      "translations": {
+        "ko": "겉옷 한가운데의 구멍은 갑옷의 목 구멍 같았고, 그 구멍 둘레에 깃을 둘러 찢어지지 않게 하였다.",
+        "en": "The opening of the robe was in the middle of it, like the opening of a coat of mail, with an edge around its opening, so that it would not be torn."
+      },
+      "reason_ko": "28:32와 짝을 이룬다.",
+      "strongest_objection_ko": "תַחְרָא는 드문 말이어서 \"갑옷\"은 확실하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"갑옷\"으로 옮긴 히브리어의 뜻은 확실하지 않다.",
+          "en": "The meaning of the Hebrew word rendered \"coat of mail\" is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.24",
+      "hebrew_sha256": "8e1a658e0b5deb5ae6c2b3abeafe7ca06852b69120bcb9f3998c166240f0bb56",
+      "translations": {
+        "ko": "그들은 겉옷 자락에 청색 실과 자주색 실과 진홍색 실을 꼬아 석류를 만들어 달았다.",
+        "en": "They made on the hem of the robe pomegranates of blue, purple, and scarlet yarn, twisted."
+      },
+      "reason_ko": "28:33과 짝을 이룬다. \"꼰\"이 더 있다.",
+      "strongest_objection_ko": "다른 곳에서 \"꼰\"은 \"아마 실\"과 함께 쓰이나 여기에는 아마 실이라는 말이 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 \"꼰 아마 실\"이 있다(36:31).",
+          "en": "The Septuagint text consulted has \"twisted linen\" here (36:31)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.25",
+      "hebrew_sha256": "300ffbce26f73f48cb57946cc221230c13eb76c137387ac91afcec97eb25c31e",
+      "translations": {
+        "ko": "또 순금으로 방울을 만들어, 그 방울들을 겉옷 자락에 돌아가며 석류들 사이사이에, 곧 석류들 사이에 달았다.",
+        "en": "And they made bells of pure gold, and put the bells between the pomegranates on the hem of the robe all around, between the pomegranates:"
+      },
+      "reason_ko": "28:33-34와 짝을 이룬다. 28:33-34의 방울에는 \"금\"만 있고 여기에는 \"순금\"이라고 한다.",
+      "strongest_objection_ko": "\"석류들 사이에\"가 두 번 나온다. 줄이지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.26",
+      "hebrew_sha256": "b88ca9b2dfce2463ba42543d3376251d460c4334225a9ced3d5b3d4a59bbc12e",
+      "translations": {
+        "ko": "섬길 때 입는 겉옷 자락에 돌아가며 방울 하나와 석류 하나, 방울 하나와 석류 하나를 달았다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "a bell and a pomegranate, a bell and a pomegranate, on the hem of the robe all around, for ministering, as YHWH had commanded Moses."
+      },
+      "reason_ko": "28:34-35와 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어는 \"섬기려고\"이다. \"입는\"은 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.27",
+      "hebrew_sha256": "38e69af63c4828fee6f3329694f4b640b4de0d3a3944d942885cd2c57ec03d56",
+      "translations": {
+        "ko": "그들은 아론과 그의 아들들을 위하여 천 짜는 이의 솜씨로 고운 아마 실 속옷을 만들고,",
+        "en": "They made the tunics of fine linen, the work of a weaver, for Aaron and for his sons,"
+      },
+      "reason_ko": "28:39-40과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.28",
+      "hebrew_sha256": "6a6d96c49a65b29fefc656c766c4406bdba7e4bb96c26d44c204d1ac8e50b6b5",
+      "translations": {
+        "ko": "고운 아마 실로 두건과 아름다운 머리쓰개를 만들고, 가늘게 꼰 아마 실로 아마포 속바지를 만들고,",
+        "en": "and the turban of fine linen, and the ornate caps of fine linen, and the linen undergarments of fine twisted linen,"
+      },
+      "reason_ko": "28:39-42와 짝을 이룬다.",
+      "strongest_objection_ko": "פַּאֲרֵי הַמִּגְבָּעֹת는 \"머리쓰개의 장식\"이다. פְּאֵר의 정확한 뜻은 확실하지 않다. שֵׁשׁ와 בַּד가 모두 아마를 가리킨다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"아름다운 머리쓰개\"는 히브리어로 \"머리쓰개의 장식\"이며, 정확한 뜻은 확실하지 않다.",
+          "en": "\"Ornate caps\" is Hebrew \"the ornaments of the caps\"; the exact sense is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.29",
+      "hebrew_sha256": "b655c81ca6fc410c7ff83acd4d9f7e987e56bd20ac90269f811406202e1a6a65",
+      "translations": {
+        "ko": "가늘게 꼰 아마 실과 청색 실과 자주색 실과 진홍색 실로, 수놓는 이의 솜씨로 띠를 만들었다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "and the sash of fine twisted linen and of blue, purple, and scarlet yarn, the work of an embroiderer, as YHWH had commanded Moses."
+      },
+      "reason_ko": "28:39와 짝을 이룬다. 재료를 더 밝힌다.",
+      "strongest_objection_ko": "띠가 단수여서 아론의 것인지 모두의 것인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.30",
+      "hebrew_sha256": "61c41550bc1afe4b48ebebd5f3c2ca8cfe39150c98231c8bc3304d9110405916",
+      "translations": {
+        "ko": "그들은 순금으로 거룩한 관인 패를 만들고, 그 위에 도장을 새기듯 '여호와께 거룩함'이라고 글을 썼다.",
+        "en": "They made the plate, the holy diadem, of pure gold, and wrote on it, in writing like the engravings of a seal, 'Holiness to YHWH.'"
+      },
+      "reason_ko": "28:36의 \"패\"와 29:6의 \"거룩한 관\"이 여기서 함께 나온다.",
+      "strongest_objection_ko": "\"거룩한 관인 패\"는 히브리어 \"거룩한 관의 패\"이다. 둘이 같은 것인지 패가 관의 일부인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"거룩한 관의 패\".",
+          "en": "Hebrew \"the plate of the holy diadem.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.31",
+      "hebrew_sha256": "43bb3211f7a5f889ab423226541a4a88e964a4ccb430c8f04f30fca81db3afe7",
+      "translations": {
+        "ko": "그리고 거기에 청색 끈을 달아 두건 위쪽에 매게 하였다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "And they put on it a cord of blue, to fasten it on the turban above, as YHWH had commanded Moses."
+      },
+      "reason_ko": "28:37과 짝을 이룬다.",
+      "strongest_objection_ko": "28:37은 패를 끈에 단다고 하고, 여기서는 끈을 패에 단다고 한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.32",
+      "hebrew_sha256": "d3a2fc5fa84ae61ae851e58d73544c8a4cfc850bffedf2ee7f040a40fa36630e",
+      "translations": {
+        "ko": "이렇게 회막인 성막의 모든 일이 끝났다. 이스라엘 자손은 여호와께서 모세에게 명령하신 모든 것대로 하였다. 그대로 하였다.",
+        "en": "So all the work of the tabernacle of the tent of meeting was completed; and the children of Israel did according to all that YHWH had commanded Moses; so they did."
+      },
+      "reason_ko": "\"끝나다\"(כָּלָה)는 창 2:1-2의 말과 이어진다.",
+      "strongest_objection_ko": "\"성막\"과 \"회막\"이 나란히 붙어 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.33",
+      "hebrew_sha256": "616448605c3168223e7d74cb56e0fb850985c25c1946e5ad8a1fb5c92628a724",
+      "translations": {
+        "ko": "그들이 성막을 모세에게 가져왔다. 곧 천막과 그 모든 기구, 그 갈고리와 널판, 그 가로대와 기둥과 받침,",
+        "en": "And they brought the tabernacle to Moses: the tent and all its furnishings, its clasps, its boards, its bars, and its pillars and its bases;"
+      },
+      "reason_ko": "35:11의 목록과 맞춘다.",
+      "strongest_objection_ko": "아직 세우지 않은 물건들을 \"성막\"이라고 부른다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. 케티브 בריחו, 케레 בְּרִיחָיו. OSHB는 둘 다 복수 \"그 가로대들\"로 분석한다. 케레를 본문에 두며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "33-41절의 목록은 열어 본 칠십인역(39:14-21)에서 차례가 다르고 더 짧다.",
+          "en": "The list in verses 33-41 is differently ordered and shorter in the Septuagint text consulted (39:14-21)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.34",
+      "hebrew_sha256": "3633d130243745f17a04572e3631af6eec5a98f384f8fb05067ca88273761b27",
+      "translations": {
+        "ko": "붉게 물들인 숫양 가죽 덮개와 타하쉬 가죽 덮개와 가림막 휘장,",
+        "en": "the covering of rams' skins dyed red, the covering of tachash skins, and the veil of the screen;"
+      },
+      "reason_ko": "26:14, 35:12와 맞춘다.",
+      "strongest_objection_ko": "타하쉬가 어떤 짐승인지 확실하지 않아 소리대로 적는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "타하쉬가 어떤 짐승인지 확실하지 않다.",
+          "en": "The animal called tachash is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.35",
+      "hebrew_sha256": "20d7d389db55f96408cf859503e54e83811f02eafb9132632840dbdb4f7f555d",
+      "translations": {
+        "ko": "증언의 궤와 그 채와 속죄판,",
+        "en": "the ark of the Testimony and its poles, and the atonement cover;"
+      },
+      "reason_ko": "35:12와 맞춘다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.36",
+      "hebrew_sha256": "f4919ae8bee72687d9961746f80ce74a826a57f26d62c0801a4e10557c8f8b04",
+      "translations": {
+        "ko": "상과 그 모든 기구와 임재의 빵,",
+        "en": "the table, all its utensils, and the bread of the Presence;"
+      },
+      "reason_ko": "35:13과 맞춘다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.37",
+      "hebrew_sha256": "77ea38057761a202583599ecc771bafac13b2224cfaf148476678e0058224a4c",
+      "translations": {
+        "ko": "순금 등잔대와 그 등잔들, 곧 차려 놓을 등잔들과 그 모든 기구와 등잔에 쓸 기름,",
+        "en": "the pure lampstand, its lamps (the lamps to be set in order), and all its utensils, and the oil for the light;"
+      },
+      "reason_ko": "31:8, 35:14와 맞춘다.",
+      "strongest_objection_ko": "히브리어는 \"순수한 등잔대\"이며 \"금\"은 31:8처럼 더한 말이다. מַעֲרָכָה는 \"차려 놓음\"이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"순수한 등잔대\".",
+          "en": "Hebrew \"the pure lampstand,\" that is, of pure gold (25:31)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.38",
+      "hebrew_sha256": "23466fd36d5e527ff2193d752a344e5b8e7e930d5cb2803e7f16f8cbcd7d4332",
+      "translations": {
+        "ko": "금 제단과 기름 붓는 데 쓰는 기름과 향기로운 향과 천막 어귀에 칠 가림막,",
+        "en": "the altar of gold, the anointing oil, the fragrant incense, and the screen for the entrance of the tent;"
+      },
+      "reason_ko": "35:15와 맞춘다. 향을 사르는 제단을 여기서는 \"금 제단\"이라고 부른다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.39",
+      "hebrew_sha256": "be9a5288f0b0ff4f28f4fab1a3970ca4a9e117994391e32da0e1dfaea2cfce51",
+      "translations": {
+        "ko": "청동 제단과 거기에 딸린 청동 석쇠와 그 채와 그 모든 기구, 대야와 그 받침,",
+        "en": "the altar of bronze, the bronze grating that belongs to it, its poles and all its utensils, and the basin and its stand;"
+      },
+      "reason_ko": "35:16과 맞춘다. 번제 제단을 여기서는 \"청동 제단\"이라고 부른다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.40",
+      "hebrew_sha256": "c7234f2a294d1017869fcb7fae518c94a63a2647dac99019a89e798957464bf4",
+      "translations": {
+        "ko": "뜰의 포장과 그 기둥과 받침, 뜰의 문에 칠 가림막, 그 줄과 말뚝, 회막을 위하여 성막을 섬기는 데 쓸 모든 기구,",
+        "en": "the hangings of the court with its pillars and bases, the screen for the gate of the court, its cords and its pegs, and all the utensils for the service of the tabernacle, for the tent of meeting;"
+      },
+      "reason_ko": "35:17-18과 맞춘다.",
+      "strongest_objection_ko": "\"그 줄\"의 접미사는 남성, \"그 말뚝\"의 접미사는 여성이다. 줄은 남성 명사인 가림막에, 말뚝은 기둥과 받침처럼 뜰에 딸린 것으로 볼 수 있다. 번역은 어느 쪽인지 정하지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.41",
+      "hebrew_sha256": "92df7cc340a0775258d69b921a3602f4e3c09517c21c80e633684f2d77aae9d0",
+      "translations": {
+        "ko": "성소에서 섬길 때 입는, 짜서 만든 옷, 제사장 아론의 거룩한 옷과, 제사장으로 섬길 때 입을 그의 아들들의 옷이었다.",
+        "en": "the woven garments for ministering in the holy place, the holy garments for Aaron the priest, and the garments of his sons for serving as priests."
+      },
+      "reason_ko": "35:19와 같다.",
+      "strongest_objection_ko": "שְׂרָד의 뜻은 확실하지 않으며 \"짜서 만든\"은 추정이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"짜서 만든\"으로 옮긴 히브리어의 뜻은 확실하지 않다.",
+          "en": "The meaning of the Hebrew word rendered \"woven\" is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Exod.39.42",
+      "hebrew_sha256": "e144c53587c3cc048a2f7de947636b3bffcb4d4ce37a5b0d47582b24c780dcda",
+      "translations": {
+        "ko": "여호와께서 모세에게 명령하신 모든 것대로, 이스라엘 자손은 그 모든 일을 그대로 하였다.",
+        "en": "The children of Israel had done all the labor just as YHWH had commanded Moses in everything."
+      },
+      "reason_ko": "32절의 말을 다시 한다.",
+      "strongest_objection_ko": "\"일\"은 여기서 עֲבֹדָה, 43절에서는 מְלָאכָה이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.39.43",
+      "hebrew_sha256": "13df1fb146e0906a67b8df03a05888dce3ba3356602d548779fb9b47b8b659e5",
+      "translations": {
+        "ko": "모세가 그 모든 일을 보니, 보아라, 그들이 그것을 해 놓았다. 여호와께서 명령하신 대로, 그대로 해 놓았다. 모세가 그들을 축복하였다.",
+        "en": "Moses looked at all the work, and there it was: they had done it. Just as YHWH had commanded, so they had done; and Moses blessed them."
+      },
+      "reason_ko": "보고 축복하는 말이 창 1:31, 2:3과 닮았다.",
+      "strongest_objection_ko": "어떤 말로 축복하였는지는 적혀 있지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
