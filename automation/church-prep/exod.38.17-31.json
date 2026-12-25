@@ -1,0 +1,324 @@
+{
+  "unit_id": "exod.38.17-31",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:35:25Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.38.17-31.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.38.20",
+        "question_ko": "MT는 성막과 뜰의 말뚝이 청동이라고 하나, 열어 본 칠십인역 37:18은 뜰의 말뚝만 말하고 은을 입혔다고 덧붙인다."
+      },
+      {
+        "verses": "Exod.38.23",
+        "question_ko": "MT는 청색·자주색·진홍색 실과 아마 실을 들지만, 열어 본 칠십인역 37:21은 진홍색 실과 아마 실만 든다."
+      },
+      {
+        "verses": "Exod.38.24",
+        "question_ko": "금의 양이 MT는 29달란트 730세겔, 열어 본 칠십인역 39:1은 29달란트 720세겔이다."
+      },
+      {
+        "verses": "Exod.38.28",
+        "question_ko": "MT \"기둥머리를 입혔다\"(צִפָּה, 은으로 읽힘) 대 열어 본 칠십인역 39:6 \"금으로 입혔다\"(κατεχρύσωσε)."
+      },
+      {
+        "verses": "Exod.38.29",
+        "question_ko": "청동의 양이 MT는 70달란트 2,400세겔, 열어 본 칠십인역 39:7은 70달란트 1,500세겔이다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:33:27.858376+00:00",
+        "excerpt": "Exod.38.21 אלה פקודי המשכן … עבדת הלוים ביד איתמר ; Exod.38.24 תשע ועשרים ככר ושבע מאות ושלשים שקל ; Exod.38.29 שבעים ככר ואלפים וארבע מאות שקל (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 37 and 39 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO37.htm ; https://ebible.org/grcbrent/EXO39.htm",
+        "accessed_utc": "2026-12-25T00:28:15Z (EXO37) ; 2026-12-25T00:30:17Z (EXO39)",
+        "excerpt": "EXO37: 15 Καὶ αἱ βάσεις τῶν στύλων αὐτῶν χαλκαῖ, καὶ αἱ ἀγκύλαι αὐτῶν ἀργυραῖ ; 18 Καὶ πάντες οἱ πάσσαλοι τῆς αὐλῆς κύκλῳ χαλκοῖ, καὶ αὐτοὶ περιηργυρωμένοι ἀργυρίῳ. 19 Καὶ αὕτη ἡ σύνταξις τῆς σκηνῆς τοῦ μαρτυρίου, καθὰ συνετάγη Μωυσῇ, τὴν λειτουργίαν εἶναι τῶν Λευιτῶν διὰ Ἰθάμαρ ; 21 ὑφάναι τῷ κοκκίνῳ καὶ τῇ βύσσῳ. EXO39: 1 ἐννέα καὶ εἴκοσι τάλαντα, καὶ ἑπτακόσιοι εἴκοσι σίκλοι ; 2 ἑκατὸν τάλαντα, καὶ χίλιοι ἑπτακόσιοι ἑβδομηκονταπέντε σίκλοι ; 3 εἰς τὰς ἑξήκοντα μυριάδας, καὶ τρισχίλιοι πεντακόσιοι καὶ πεντήκοντα ; 6 καὶ κατεχρύσωσε τὰς κεφαλίδας αὐτῶν ; 7 ἑβδομήκοντα τάλαντα, καὶ χίλιοι πεντακόσιοι σίκλοι",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 은의 양과 사람 수(603,550명)는 MT와 열어 본 칠십인역이 같다. 한 달란트를 3,000세겔로 보면 603,550의 절반은 100달란트 1,775세겔이어서 25-26절의 수가 서로 맞는다. 금과 청동의 수는 다르므로 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "38:26 ko \"넘어간\"",
+        "38:20·24·27 en 기존 번역과 비슷(기억에 따른 지적)",
+        "38:21 각주",
+        "38:24 ko",
+        "38:18·28 노트"
+      ],
+      "fixed": [
+        "30:13-14와 맞추어 두고 노트에 밝힘",
+        "새로 씀",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "38:21 ko 섬김",
+        "38:25 노트가 35:24를 잘못 말함",
+        "38:28 노트",
+        "38:20 ko",
+        "38:18-19 en",
+        "38:24·25 ko"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.38.17",
+      "hebrew_sha256": "44bdba24d0b0f89fa4034de370b5d3d8a4ab44312d36b919037ca047f13c3120",
+      "translations": {
+        "ko": "기둥의 받침은 청동이었고, 기둥의 걸쇠와 띠는 은이었다. 기둥머리는 은으로 입혔고, 뜰의 모든 기둥에는 은띠를 둘렀다.",
+        "en": "The bases for the pillars were of bronze; the hooks of the pillars and their bands were of silver, and the overlay of their tops was silver; all the pillars of the court were banded with silver."
+      },
+      "reason_ko": "27:17과 짝을 이룬다. 기둥머리를 더 말한다.",
+      "strongest_objection_ko": "없음. 27장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.18",
+      "hebrew_sha256": "e20cbf127ab510298bb34c83943d90565b80c8de52ef9056c05e761dcc29f585",
+      "translations": {
+        "ko": "뜰의 문에 칠 가림막은 수놓는 이의 솜씨로, 청색 실과 자주색 실과 진홍색 실과 가늘게 꼰 아마 실로 만든 것이었다. 길이는 스무 규빗이었고, 높이, 곧 천의 너비는 다섯 규빗으로, 뜰의 포장과 같았다.",
+        "en": "The screen for the gate of the court was the work of an embroiderer, of blue, purple, and scarlet yarn and fine twisted linen. It was twenty cubits long, and its height, in width, five cubits, corresponding to the hangings of the court."
+      },
+      "reason_ko": "27:16과 짝을 이룬다. 높이는 27:18의 뜰 높이와 같다.",
+      "strongest_objection_ko": "קוֹמָה בְרֹחַב \"높이, 너비로\"는 까다로운 말이다. 천을 세웠을 때의 높이가 천의 너비라는 뜻으로 본다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"높이, 너비로 다섯 규빗\". 천의 너비가 높이가 된다는 뜻으로 본다.",
+          "en": "Hebrew \"height in width five cubits,\" taken to mean that the width of the cloth formed its height."
+        }
+      ]
+    },
+    {
+      "id": "Exod.38.19",
+      "hebrew_sha256": "d5617287900719b8e893387aa37d8f45e0ecef6304ef6aea6bb36e4e0eb5070a",
+      "translations": {
+        "ko": "그 기둥은 네 개, 그 청동 받침도 네 개였다. 그 걸쇠는 은이었고, 기둥머리와 띠도 은으로 입혔다.",
+        "en": "Its pillars were four, and their bases four, of bronze; their hooks were of silver, and the overlay of their tops and their bands was silver."
+      },
+      "reason_ko": "27:16-17과 짝을 이룬다.",
+      "strongest_objection_ko": "띠도 \"입힌\" 것인지 띠는 은으로 만든 것인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.20",
+      "hebrew_sha256": "278a520fa571c9f507879f748c9ab6341102ab81c379c0118e266d7c384cda8f",
+      "translations": {
+        "ko": "성막의 말뚝과 뜰을 두른 말뚝은 모두 청동이었다.",
+        "en": "All the pegs of the tabernacle, and of the court on every side, were bronze."
+      },
+      "reason_ko": "27:19와 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 27장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.21",
+      "hebrew_sha256": "c5037e4d6d7a909ff3f38a3beea910c43d883c2c54654cb28291ec396e113e2e",
+      "translations": {
+        "ko": "성막, 곧 증언의 성막을 위하여 쓴 물자의 셈은 이러하다. 이것은 모세의 명령에 따라 셈한 것으로, 제사장 아론의 아들 이다말의 손 아래에서 레위 사람들이 섬긴 일이다.",
+        "en": "These are the accounts of the tabernacle, the tabernacle of the Testimony, as they were reckoned at the word of Moses: the service of the Levites, under the hand of Ithamar son of Aaron the priest."
+      },
+      "reason_ko": "פְּקוּדִים은 30:12-14의 \"점검\"과 같은 어근으로, 여기서는 물자의 셈이다.",
+      "strongest_objection_ko": "\"물자\"는 풀이이다. \"레위 사람들의 섬김\"이 셈하는 일인지 성막을 섬기는 일인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 \"레위 사람들의 섬김, 이다말의 손으로\". 셈하는 일로 보이나, 성막을 섬기는 일로 볼 수도 있다.",
+          "en": "Hebrew \"the service of the Levites, by the hand of Ithamar\"; probably the work of making this reckoning, though it may mean their service at the tabernacle."
+        }
+      ]
+    },
+    {
+      "id": "Exod.38.22",
+      "hebrew_sha256": "c0baeec07a502ffd0e3ff63e549ea4a619eb7bcef34634478e2a11f5aabab953",
+      "translations": {
+        "ko": "유다 지파 사람 브살렐, 곧 훌의 손자이며 우리라는 사람의 아들은 여호와께서 모세에게 명령하신 모든 것을 만들었다.",
+        "en": "Bezalel son of Uri, son of Hur, of the tribe of Judah, made all that YHWH had commanded Moses;"
+      },
+      "reason_ko": "31:2, 35:30과 맞춘다.",
+      "strongest_objection_ko": "히브리어는 \"우리의 아들, 훌의 아들\"이다. \"라는 사람\"은 이름이 대명사로 읽히지 않도록 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.23",
+      "hebrew_sha256": "71e19d7d5e8888b2310d9f12444fd78efa4fe5f5778f57b64cdadee202bcac83",
+      "translations": {
+        "ko": "단 지파 사람 아히사막의 아들 오홀리압이 그와 함께하였다. 그는 장인이요 정교하게 짜는 이요, 청색 실과 자주색 실과 진홍색 실과 고운 아마 실로 수놓는 이였다.",
+        "en": "and with him was Oholiab son of Ahisamach, of the tribe of Dan, a craftsman and skilled weaver, and an embroiderer in blue, purple, and scarlet yarn and in fine linen."
+      },
+      "reason_ko": "35:35의 말과 맞춘다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.24",
+      "hebrew_sha256": "ec15aff8afe9d6714255865b68aa6f273f57f1366a966a4c76c4651bd4962af1",
+      "translations": {
+        "ko": "그 일에, 곧 성소의 모든 일에 쓴 금 전체, 흔들어 바친 그 금의 양은 성소의 세겔로 이십구 달란트와 칠백삼십 세겔이었다.",
+        "en": "All the gold worked into the task, in all the work of the sanctuary, the gold of the wave offering, was twenty-nine talents and seven hundred and thirty shekels, by the shekel of the sanctuary."
+      },
+      "reason_ko": "35:22의 \"흔들어 바치는 제물\"과 이어진다.",
+      "strongest_objection_ko": "없음. 히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"이십구 달란트와 칠백이십 세겔\"(39:1).",
+          "en": "The Septuagint text consulted has \"twenty-nine talents and seven hundred and twenty shekels\" (39:1)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.38.25",
+      "hebrew_sha256": "40afef266d4ad961a000735215b1964742fe09be490ff0500a60c9a4f90f8433",
+      "translations": {
+        "ko": "회중 가운데 점검받은 이들에게서 나온 은의 양은 성소의 세겔로 백 달란트와 천칠백칠십오 세겔이었다.",
+        "en": "The silver from those of the congregation who were mustered was a hundred talents and one thousand seven hundred and seventy-five shekels, by the shekel of the sanctuary,"
+      },
+      "reason_ko": "30:12-16의 반 세겔에서 나온 은이다.",
+      "strongest_objection_ko": "35:24에서 예물로 바친 은이 이 셈에 들어갔는지, 어디에 썼는지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.26",
+      "hebrew_sha256": "3ef2ebf51bbb24613dfd69ee83074777774936d64155fbb7e71ed9ea01d7e038",
+      "translations": {
+        "ko": "이것은 한 사람에 한 베가, 곧 성소의 세겔로 반 세겔씩, 점검을 받은 스무 살 이상 모든 사람, 육십만 삼천오백오십 명에게서 나온 것이다.",
+        "en": "a beka a head, that is, half a shekel by the shekel of the sanctuary, for everyone who crossed over to join those mustered, from twenty years old and up, for six hundred and three thousand, five hundred and fifty."
+      },
+      "reason_ko": "30:13-14와 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어에는 \"나온 것이다\"가 없다. \"점검을 받은\"은 30:13-14처럼 \"점검받은 이들 쪽으로 넘어간\"을 풀어 옮긴 말이다. 수를 세는 일을 언제 하였는지 이 책은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.27",
+      "hebrew_sha256": "721b23ac033e3cc9619f361717bd3114b56bf23025d9e2bdcf3a1af3f5df8177",
+      "translations": {
+        "ko": "은 백 달란트는 성소의 받침과 휘장의 받침을 부어 만드는 데 썼다. 백 달란트로 받침 백 개를 만들었으니, 받침 하나에 한 달란트였다.",
+        "en": "A hundred talents of the silver went to the casting of the sanctuary bases and the bases of the veil: one hundred bases from the hundred talents, one talent to each base."
+      },
+      "reason_ko": "26:19-25의 아흔여섯 개와 26:32의 네 개를 더하면 백 개이다.",
+      "strongest_objection_ko": "없음. 수가 앞의 글과 맞는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.28",
+      "hebrew_sha256": "fbb87060550fb831b8a0885f7d2798653420fd5d8b0873edd03845c1bd43b30c",
+      "translations": {
+        "ko": "그리고 천칠백칠십오 세겔로는 기둥에 쓸 걸쇠를 만들고, 기둥머리를 입히고, 기둥에 띠를 둘렀다.",
+        "en": "And of the one thousand seven hundred and seventy-five he made hooks for the pillars, overlaid their tops, and banded them."
+      },
+      "reason_ko": "38:10-12, 17, 19의 일이다.",
+      "strongest_objection_ko": "히브리어에는 \"세겔\"이 없다. 주어는 22절의 브살렐로 본다. \"기둥에 띠를\"은 히브리어로 \"그것들에 띠를\"이며, 17절에 따라 기둥으로 본다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.29",
+      "hebrew_sha256": "83e08654795e574c709bd6a5c600265306e20757d5fabe0d61e85f809ec6e863",
+      "translations": {
+        "ko": "흔들어 바친 청동은 칠십 달란트와 이천사백 세겔이었다.",
+        "en": "The bronze of the wave offering was seventy talents and two thousand four hundred shekels."
+      },
+      "reason_ko": "24절의 금과 같은 말투이다.",
+      "strongest_objection_ko": "없음. 히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"칠십 달란트와 천오백 세겔\"(39:7).",
+          "en": "The Septuagint text consulted has \"seventy talents and one thousand five hundred shekels\" (39:7)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.38.30",
+      "hebrew_sha256": "0c8334a2e0da0a8233a700fbb091a4f9bddffdb68fc16fd2383acfd4783457d9",
+      "translations": {
+        "ko": "그는 그것으로 회막 어귀의 받침과, 청동 제단과 거기에 딸린 청동 석쇠와 제단의 모든 기구와,",
+        "en": "With it he made the bases for the entrance of the tent of meeting, the bronze altar and the bronze grating that belongs to it, all the utensils of the altar,"
+      },
+      "reason_ko": "26:37과 38:1-4의 물건이다.",
+      "strongest_objection_ko": "대야(38:8)를 여기서 말하지 않는 까닭은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.31",
+      "hebrew_sha256": "605ae7bb1f59777bae23c29586fd909c45e112b9026e710e92262776e013e3eb",
+      "translations": {
+        "ko": "뜰을 두른 받침과 뜰의 문의 받침과, 성막의 모든 말뚝과 뜰을 두른 모든 말뚝을 만들었다.",
+        "en": "the bases of the court all around, the bases of the gate of the court, all the pegs of the tabernacle, and all the pegs of the court all around."
+      },
+      "reason_ko": "38:10-20의 물건이다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
