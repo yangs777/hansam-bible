@@ -1,0 +1,292 @@
+{
+  "unit_id": "exod.37.16-29",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:33:23Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.37.16-29.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.37.17-24",
+        "question_ko": "열어 본 칠십인역 38:13-17의 등잔대 글은 MT보다 짧고 짜임이 다르다. 순금 한 달란트(MT 24절)를 말하지 않는다."
+      },
+      {
+        "verses": "Exod.37.25-28",
+        "question_ko": "향을 사르는 제단을 만든 일(MT 25-28절)이 열어 본 칠십인역 38장의 이 자리(17절과 18절 사이)에 없다. 38장 전체를 읽었으나 다른 절에도 보이지 않는다. 그 판의 30:1-5에는 이 제단을 만들라는 명령이 있다."
+      },
+      {
+        "verses": "Exod.37.29",
+        "question_ko": "열어 본 칠십인역에서는 기름과 향이 38:25에 따로 나온다. 내용은 MT와 가깝다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:31:31.833812+00:00",
+        "excerpt": "Exod.37.17 ירכה וקנה גביעיה כפתריה ופרחיה ממנה היו ; Exod.37.24 ככר זהב טהור עשה אתה ; Exod.37.29 שמן המשחה קדש ואת קטרת הסמים טהור (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 30 and 38 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO30.htm ; https://ebible.org/grcbrent/EXO38.htm",
+        "accessed_utc": "2026-12-25T00:14:45Z (EXO30) ; 2026-12-25T00:28:17Z (EXO38)",
+        "excerpt": "EXO30: 1 Καὶ ποιήσεις θυσιαστήριον θυμιάματος ἐκ ξύλων ἀσήπτων. EXO38 (whole chapter read; 1-11 ark, cover, table; 18-24 pillars, rings, capitals, pegs, bronze altar and its utensils; 26-27 basin): 12 Καὶ ἐποίησε τὰ σκεύη τῆς τραπέζης, τά τε τρυβλία, καὶ τὰς θυίσκας, καὶ τοὺς κυάθους, καὶ τὰ σπονδεῖα, ἐν οἷς σπείσει ἐν αὐτοῖς, χρυσᾶ. 13 Καὶ ἐποίησε τὴν λυχνίαν ἣ φωτίζει, χρυσῆν, 14 στερεὰν τὸν καυλόν, καὶ τοὺς καλαμίσκους ἐξ ἀμφοτέρων τῶν μερῶν αὐτῆς· 15 ἐκ τῶν καλαμίσκων αὐτῆς οἱ βλαστοὶ ἐκ τῶν καλαμίσκων αὐτῆς οἱ βλαστοὶ ἐξέχοντες· τρεῖς ἐκ τούτου, καὶ τρεῖς ἐκ τούτου, ἐξισούμενοι ἀλλήλοις. 16 Καὶ τὰ λαμπάδια αὐτῶν, ἅ ἐστιν ἐπὶ τῶν ἄκρων, καρυωτὰ ἐξ αὐτῶν· καὶ τὰ ἐνθέμια ἐξ αὐτῶν, ἵνα ὦσιν οἱ λύχνοι ἐπʼ αὐτῶν· καὶ τὸ ἐνθέμιον τὸ ἕβδομον, τὸ ἐπʼ ἄκρου τοῦ λαμπαδίου, ἐπὶ τῆς κορυφῆς ἄνωθεν, στερεὸν ὅλον χρυσοῦν· 17 Καὶ ἑπτὰ λύχνους ἐπʼ αὐτῆς χρυσοῦς, καὶ τὰς λαβίδας αὐτῆς χρυσᾶς, καὶ τὰς ἐπαρυστρίδας αὐτῶν χρυσᾶς. 18 Οὗτος περιηργύρωσε τοὺς στύλους ; 25 Οὗτος ἐποίησε τὸ ἔλαιον τῆς χρίσεως τὸ ἅγιον, καὶ τὴν σύνθεσιν τοῦ θυμιάματος καθαρὸν ἔργον μυρεψοῦ",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 향 제단을 만든 글이 열어 본 칠십인역 38장에 없는 것은 큰 차이여서 25절에 각주로 알린다. 어느 쪽이 먼저인지 이 자료만으로는 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "30장·38장에 관한 말의 근거",
+        "37:29 성의 불일치",
+        "37:16 ko/en 차이",
+        "37:22·29 en 기존 번역과 비슷(기억에 따른 지적)",
+        "37:27 ko 되풀이"
+      ],
+      "fixed": [
+        "연 페이지와 읽은 범위, 38:15-16 전문을 적음",
+        "노트에 더함",
+        "하나로 맞추고 노트에 밝힘",
+        "새로 씀",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "37:21·22 \"그것\"이 모호함",
+        "37:21 더한 말",
+        "37:19 관사",
+        "37:26 ko 빠진 말",
+        "37:16·27·29, 이문 근거 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "\"등잔대\"로 고침",
+        "노트에 밝힘",
+        "노트에 더함",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.37.16",
+      "hebrew_sha256": "4f9068866485e8f3eb6a703f7a0364916aa0850eefc421b1bbae9e88ffca5a0a",
+      "translations": {
+        "ko": "그는 상에 놓을 기구, 곧 접시와 향 그릇과, 부어 드리는 데 쓸 대접과 주전자를 순금으로 만들었다.",
+        "en": "And he made the utensils that were to be on the table, its plates and its incense dishes, and its bowls and jars with which drink offerings are poured, of pure gold."
+      },
+      "reason_ko": "25:29와 짝을 이룬다. 대접과 주전자의 차례가 25:29와 바뀌어 있다.",
+      "strongest_objection_ko": "그릇 이름의 정확한 모양은 확실하지 않다. \"부어 드리는 데 쓸\"은 주전자에만 걸릴 수도 있으나 25:29처럼 둘에 다 건다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.17",
+      "hebrew_sha256": "7b7ff5b7b0237453b3df984ffb13e406bc37caf8baf3901551360b8405a9153d",
+      "translations": {
+        "ko": "그는 순금으로 등잔대를 만들었다. 그 등잔대를 두들겨서 만들었으며, 그 밑받침과 줄기와 잔과 꽃받침과 꽃이 모두 그것과 한 덩어리였다.",
+        "en": "He made the lampstand of pure gold. Of hammered work he made the lampstand; its base and its shaft, its cups, its calyxes, and its blossoms were of one piece with it."
+      },
+      "reason_ko": "25:31과 짝을 이룬다.",
+      "strongest_objection_ko": "מִקְשָׁה는 두들겨 만든 것으로 본다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.18",
+      "hebrew_sha256": "0a2086ba78abb3fd3b02fddf92858fdf541a45eb0cec68bad4db9e95fb78bd52",
+      "translations": {
+        "ko": "가지 여섯이 그 양옆에서 뻗어 나왔다. 등잔대의 가지 셋은 이쪽에서, 등잔대의 가지 셋은 저쪽에서 나왔다.",
+        "en": "Six branches were going out from its sides: three branches of the lampstand from its one side, and three branches of the lampstand from its other side."
+      },
+      "reason_ko": "25:32와 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.19",
+      "hebrew_sha256": "711b75a2be5e6d1d26177a38e0fca0931f788c486abec6d150abd64be747a321",
+      "translations": {
+        "ko": "한 가지에 감복숭아꽃 모양의 잔 셋이 꽃받침과 꽃과 함께 있고, 다음 가지에도 감복숭아꽃 모양의 잔 셋이 꽃받침과 꽃과 함께 있었다. 등잔대에서 뻗어 나온 여섯 가지가 모두 그러하였다.",
+        "en": "Three cups shaped like almond blossoms were on the one branch, with calyx and blossom, and three cups shaped like almond blossoms on the next branch, with calyx and blossom; so for the six branches going out from the lampstand."
+      },
+      "reason_ko": "25:33과 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어는 두 번 다 \"한 가지\"이다. 둘째를 \"다음\"으로 옮긴다. 첫째에는 관사가 있고 둘째에는 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.20",
+      "hebrew_sha256": "1d3bbf1fac70f5e7f0c0af952997551c33b6498d327225eef064697594f8cb44",
+      "translations": {
+        "ko": "등잔대 줄기에는 감복숭아꽃 모양의 잔 넷이 그 꽃받침과 꽃과 함께 있었다.",
+        "en": "And on the lampstand itself were four cups shaped like almond blossoms, with its calyxes and its blossoms."
+      },
+      "reason_ko": "25:34와 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어는 \"등잔대에\"이다. \"줄기\"는 가지와 구별하려고 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.21",
+      "hebrew_sha256": "2c8974d89456d55c8d689cd215d3052ed8319b30198c0f58863be8ef4a2db057",
+      "translations": {
+        "ko": "가지 둘 아래에 등잔대와 한 덩어리로 된 꽃받침 하나, 다음 가지 둘 아래에 그것과 한 덩어리로 된 꽃받침 하나, 마지막 가지 둘 아래에 그것과 한 덩어리로 된 꽃받침 하나가 있었다. 등잔대에서 뻗어 나온 여섯 가지가 그러하였다.",
+        "en": "One calyx was under two of the branches, of one piece with the lampstand, and one calyx under the next two branches, of one piece with it, and one calyx under the last two branches, of one piece with it, for the six branches going out from it."
+      },
+      "reason_ko": "25:35와 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어는 세 번 다 \"가지 둘 아래에\"이다. \"다음\"과 \"마지막\"과 \"그러하였다\"는 더한 말이다. \"등잔대\"는 히브리어로 \"그것\"이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.22",
+      "hebrew_sha256": "39465cddbea8af90712530360d583932a6cf24bc9e16c6f973503e4517dbe16d",
+      "translations": {
+        "ko": "그 꽃받침들과 가지들은 등잔대와 한 덩어리였으며, 전체가 순금을 두들겨 만든 하나였다.",
+        "en": "Their calyxes and branches were of one piece with it, all of it a single piece hammered from pure gold."
+      },
+      "reason_ko": "25:36과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 25장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.23",
+      "hebrew_sha256": "78bab9586416348061d18262daf252b48c93c69eb4fe07b5b2383fef3479d6e4",
+      "translations": {
+        "ko": "그는 등잔 일곱 개와 그 불집게와 불똥 그릇을 순금으로 만들었다.",
+        "en": "And he made its seven lamps, and its tongs and its trays, of pure gold."
+      },
+      "reason_ko": "25:37-38과 짝을 이룬다.",
+      "strongest_objection_ko": "25:37의, 등잔을 올려 앞쪽을 비추게 하라는 말이 여기에는 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.24",
+      "hebrew_sha256": "0c509a9671b7cf05d60395234195162f36ea8938c60cd92b792ec855e1ea52c0",
+      "translations": {
+        "ko": "그는 순금 한 달란트로 등잔대와 그 모든 기구를 만들었다.",
+        "en": "Of a talent of pure gold he made it, with all its utensils."
+      },
+      "reason_ko": "25:39와 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어는 \"그것\"이다. 한국어는 \"등잔대\"로 밝혔다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.25",
+      "hebrew_sha256": "7100764d31af203cbf4348c4cac63f11320c6e4a89bcb67cfd2a3fb842ef9770",
+      "translations": {
+        "ko": "그는 싯딤나무로 향을 사르는 제단을 만들었다. 길이는 한 규빗, 너비는 한 규빗으로 네모반듯하였고, 높이는 두 규빗이었다. 그 뿔들은 제단과 한 덩어리였다.",
+        "en": "He made the altar of incense of acacia wood, a cubit its length and a cubit its width, square, and two cubits its height; its horns were of one piece with it."
+      },
+      "reason_ko": "30:1-2와 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 30장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수로 분석하나, 꼴이 같은 3인칭 남성 단수(제단)로 읽는다.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역 38장에는 향 제단을 만든 글(25-28절)이 없다.",
+          "en": "Chapter 38 of the Septuagint text consulted has no account of making the incense altar (verses 25-28)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.37.26",
+      "hebrew_sha256": "aaf97382c5e2de33a85df1aba4627c220e86617a047828cf549ed9bfdc8aeef1",
+      "translations": {
+        "ko": "그는 제단을, 곧 그 윗면과 둘레의 옆면과 뿔들을 순금으로 입히고, 그 둘레에 금테를 둘렀다.",
+        "en": "He overlaid it with pure gold, its top, its sides all around, and its horns; and he made a gold molding for it all around."
+      },
+      "reason_ko": "30:3과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 30장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.27",
+      "hebrew_sha256": "6e687102e9082a2e1d8deeb24ef36c4fe8973f950b61856fb627f434ef1b40d7",
+      "translations": {
+        "ko": "그 테 아래, 제단의 두 옆면 곧 양쪽에 제단에 달 금고리 두 개를 만들어, 채를 꿰는 자리로 삼고 그 채로 제단을 멜 수 있게 하였다.",
+        "en": "And he made two gold rings for it beneath its molding, on its two flanks, on its two sides, as housings for poles, to carry it by them."
+      },
+      "reason_ko": "30:4와 짝을 이룬다.",
+      "strongest_objection_ko": "고리가 모두 둘인지 한쪽에 둘씩인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "고리가 모두 둘인지, 양쪽에 둘씩인지 히브리어로는 뚜렷하지 않다.",
+          "en": "The Hebrew does not make clear whether there were two rings in all or two on each side."
+        }
+      ]
+    },
+    {
+      "id": "Exod.37.28",
+      "hebrew_sha256": "c6afe4663452c435cebf34c56975089c72919e5a3d254a91e12c2cfa701f613c",
+      "translations": {
+        "ko": "그 채들은 싯딤나무로 만들어 금으로 입혔다.",
+        "en": "He made the poles of acacia wood and overlaid them with gold."
+      },
+      "reason_ko": "30:5와 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 30장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.37.29",
+      "hebrew_sha256": "4e73cf7336f5b2625a70759bf6dcbd5d467c6570c2f7fa42984f89d72cd1a668",
+      "translations": {
+        "ko": "그는 또 기름 붓는 데 쓰는 거룩한 기름과 순수하고 향기로운 향을 향 제조하는 이의 솜씨로 만들었다.",
+        "en": "And he made the holy anointing oil and the fragrant incense, pure, a perfumer's work."
+      },
+      "reason_ko": "30:25, 35의 일을 짧게 말한다.",
+      "strongest_objection_ko": "קֹדֶשׁ는 \"거룩한 것\"이라는 명사로 기름에, טָהוֹר는 향에 걸리는 것으로 본다. טָהוֹר는 남성 꼴이고 קְטֹרֶת는 여성 명사여서 성이 맞지 않으나, 뜻으로 보아 향에 건다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
