@@ -1,0 +1,318 @@
+{
+  "unit_id": "exod.38.1-16",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:34:23Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.38.1-16.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.38.1-2",
+        "question_ko": "MT는 번제 제단을 싯딤나무로 만들어 청동으로 입혔다고 하고 치수를 밝힌다. 열어 본 칠십인역 38:22는 고라의 무리와 함께 반역한 사람들의 청동 불 그릇으로 청동 제단을 만들었다고 하며, 나무와 치수는 그 절에 없다."
+      },
+      {
+        "verses": "Exod.38.8",
+        "question_ko": "MT \"섬기러 모인 여자들\"(הַצֹּבְאֹת אֲשֶׁר צָבְאוּ) 대 열어 본 칠십인역 38:26 \"금식한 여자들\"(τῶν νηστευσασῶν, αἳ ἐνήστευσαν). 칠십인역에는 \"그가 천막을 세운 날에\"(αὐτήν은 여성형으로 σκηνή를 가리키는 것으로 봄)도 더 있다."
+      },
+      {
+        "verses": "Exod.38.9-16",
+        "question_ko": "뜰에 관한 글은 열어 본 칠십인역에서 37:7-14에 나온다. 기둥과 받침의 수와 치수는 가까우나, \"그들이 만들었다\"이고 7-8절에는 받침이 청동이라는 말도, 걸쇠와 띠가 은이라는 말도 없다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:32:28.663292+00:00",
+        "excerpt": "Exod.38.1 את מזבח העלה עצי שטים ; Exod.38.8 במראת הצבאת אשר צבאו פתח אהל מועד ; Exod.38.10 ווי העמדים וחשקיהם כסף (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 37 and 38 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO37.htm ; https://ebible.org/grcbrent/EXO38.htm",
+        "accessed_utc": "2026-12-25T00:28:15Z (EXO37) ; 2026-12-25T00:28:17Z (EXO38)",
+        "excerpt": "EXO38: 22 Οὗτος ἐποίησε τὸ θυσιαστήριον τὸ χαλκοῦν ἐκ τῶν πυρείων τῶν χαλκῶν, ἃ ἦσαν τοῖς ἀνδράσιν τοῖς καταστασιάσασι μετὰ τῆς Κορὲ συναγωγῆς ; 24 Οὗτος ἐποίησε θυσιαστηρίῳ παράθεμα, ἔργον δικτυωτὸν κάτωθεν τοῦ πυρείου ὑπὸ αὐτὸ ἕως τοῦ ἡμίσους αὐτοῦ· καὶ ἐπέθηκεν αὐτῷ τέσσαρας δακτυλίους ; 26 Οὗτος ἐποίησε τὸν λουτῆρα τὸν χαλκοῦν, καὶ τὴν βάσιν αὐτοῦ χαλκῆν ἐκ τῶν κατόπτρων τῶν νηστευσασῶν, αἳ ἐνήστευσαν παρὰ τὰς θύρας τῆς σκηνῆς τοῦ μαρτυρίου, ἐν ᾗ ἡμέρᾳ ἔπηξεν αὐτήν. EXO37: 7 Καὶ ἐποίησαν τὴν αὐλῆν τὰ πρὸς Λίβα, ἱστία τῆς αὐλῆς ἐκ βύσσου κεκλωσμένης ἑκατὸν ἐφʼ ἑκατόν· 8 καὶ οἱ στύλοι αὐτῶν εἴκοσι, καὶ αἱ βάσεις αὐτῶν εἴκοσι. 9 καὶ τὸ κλίτος τὸ πρὸς Βοῤῥᾶν, ἑκατὸν ἐφʼ ἑκατόν … 10 Καὶ τὸ κλίτος τὸ πρὸς θάλασσαν αὐλαῖαι πεντήκοντα πήχεων· στύλοι αὐτῶν δέκα, καὶ αἱ βάσεις αὐτῶν δέκα· 11 Καὶ τὸ κλίτος τὸ πρὸς ἀνατολὰς πεντήκοντα πήχεων ἱστία, πεντεαίδεκα πήχεων τὸ κατὰ νώτου· 12 καὶ οἱ στύλοι αὐτῶν τρεῖς, καὶ αἱ βάσεις αὐτῶν τρεῖς· 13 … αὐλαῖαι πεντεκαίδεκα πήχεων· στύλοι αὐτῶν τρεῖς, καὶ αἱ βάσεις αὐτῶν τρεῖς· 14 πᾶσαι αἱ αὐλαῖαι τῆς σκηνῆς ἐκ βύσσου κεκλωσμένης",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 1절의 제단 재료와 8절의 \"모인/금식한\"은 뜻이 크게 달라 각주로 알린다. 고라의 일은 뒤에 민수기에 나오는 이야기라는 점은 일반 지식이며 이번에 확인하지 않았다. 어느 쪽이 먼저인지 이 자료만으로는 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "38:9-16 이문 설명의 잘못된 말과 근거",
+        "38:1 각주 ko \"반역\"",
+        "38:15 ko \"곧\"",
+        "38:16 27:18 인용",
+        "38:7·3 ko 더한 말",
+        "38:8 겹친 말",
+        "38:9·12·13 노트"
+      ],
+      "fixed": [
+        "고치고 37:10-13을 발췌에 더함",
+        "고침",
+        "고침",
+        "고침",
+        "뺌",
+        "고치고 노트에 밝힘",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "38:8 칠십인역 \"그것\"",
+        "38:1 en",
+        "38:1·3·7·8·9·13·15·16 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.38.1",
+      "hebrew_sha256": "2278501c00012250fdd75a33e88d5955ac29c7bfd630531c5097b3e1fe20c1f4",
+      "translations": {
+        "ko": "그는 싯딤나무로 번제 제단을 만들었다. 길이는 다섯 규빗, 너비는 다섯 규빗으로 네모반듯하였고, 높이는 세 규빗이었다.",
+        "en": "He made the altar of burnt offering of acacia wood, five cubits long and five cubits wide, square, and three cubits high."
+      },
+      "reason_ko": "27:1과 짝을 이룬다. 여기서는 \"번제 제단\"이라고 부른다.",
+      "strongest_objection_ko": "만든 이는 37:1의 브살렐로 이어 읽는다. 히브리어에는 이름이 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 고라의 무리와 함께 반역한 사람들의 청동 불 그릇으로 이 제단을 만들었다고 한다(38:22).",
+          "en": "The Septuagint text consulted says that this altar was made from the bronze firepans of the men who rebelled with the company of Korah (38:22)."
+        }
+      ]
+    },
+    {
+      "id": "Exod.38.2",
+      "hebrew_sha256": "9ca92817cfe4f876fe964bb78fb72a22c078946964b501c4d913ed167a953ba2",
+      "translations": {
+        "ko": "그 네 모퉁이에 뿔들을 만들었는데, 그 뿔들은 제단과 한 덩어리였다. 그는 제단을 청동으로 입혔다.",
+        "en": "He made its horns on its four corners; its horns were of one piece with it, and he overlaid it with bronze."
+      },
+      "reason_ko": "27:2와 짝을 이룬다.",
+      "strongest_objection_ko": "뿔의 뜻이나 모양은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수로 분석하나, 꼴이 같은 3인칭 남성 단수(제단)로 읽는다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.3",
+      "hebrew_sha256": "1e3de1c0c83b8fa217fe0bece979e8744c8fbb79172a94b54de58b12761433ac",
+      "translations": {
+        "ko": "그는 제단의 모든 기구, 곧 통과 부삽과 대접과 고기 갈고리와 불 그릇을 만들었다. 그 모든 기구를 청동으로 만들었다.",
+        "en": "And he made all the utensils of the altar, the pots, the shovels, the bowls, the forks, and the firepans; all its utensils he made of bronze."
+      },
+      "reason_ko": "27:3과 짝을 이룬다.",
+      "strongest_objection_ko": "\"통\"은 27:3에서 재를 치우는 그릇이다. 여기서는 쓰임을 말하지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.4",
+      "hebrew_sha256": "c4fad3afa1db80e2e7fe00070838145df9fd55a4cc16f00c2ee51ad804abfa65",
+      "translations": {
+        "ko": "그는 제단에 쓸 청동 그물 모양의 석쇠를 만들어, 제단 턱 아래 밑쪽에 두고 제단의 절반 높이까지 오게 하였다.",
+        "en": "He made for the altar a grating, a network of bronze, beneath its ledge, below, reaching up to its middle."
+      },
+      "reason_ko": "27:4-5와 짝을 이룬다.",
+      "strongest_objection_ko": "\"두고\"는 이음을 위한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.5",
+      "hebrew_sha256": "4f723192d3e5d345d3a7f311fbfb30d6226312a5e5b845b95aec208cfb3d3feb",
+      "translations": {
+        "ko": "그 청동 석쇠의 네 끝에 고리 네 개를 부어 만들어, 채를 꿰는 자리로 삼았다.",
+        "en": "He cast four rings at the four ends of the bronze grating, as housings for the poles."
+      },
+      "reason_ko": "27:4와 짝을 이룬다.",
+      "strongest_objection_ko": "27:4는 고리를 \"만들라\"고 하고 여기서는 \"부어 만들었다\"고 한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.6",
+      "hebrew_sha256": "1bbb473c8583a9f3891336af4ef4310e42dca2660624617e57a808f9a0173ad5",
+      "translations": {
+        "ko": "그는 싯딤나무로 채들을 만들어 청동으로 입히고,",
+        "en": "He made the poles of acacia wood and overlaid them with bronze,"
+      },
+      "reason_ko": "27:6과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 27장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.7",
+      "hebrew_sha256": "44094355b24f796342262e92f66f12f0a00b05ffa83e3c4feb8c6dc6df6aa365",
+      "translations": {
+        "ko": "그 채들을 제단 옆면의 고리에 꿰어 그것으로 제단을 멜 수 있게 하였다. 그는 널빤지로 제단의 속이 비게 만들었다.",
+        "en": "and he put the poles into the rings on the sides of the altar, to carry it by them. Hollow, of planks, he made it."
+      },
+      "reason_ko": "27:7-8과 짝을 이룬다.",
+      "strongest_objection_ko": "속이 빈 제단에서 어떻게 불을 피웠는지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.8",
+      "hebrew_sha256": "1626df05cf4ea18163b6dab32b7aec380f1b4f0918f02e16202750d3d463ede3",
+      "translations": {
+        "ko": "그는 청동으로 대야와 그 받침을 만들었다. 회막 어귀에서 섬기던, 섬기러 모인 여자들의 거울로 만든 것이었다.",
+        "en": "He made the basin of bronze and its stand of bronze, from the mirrors of the women gathered for service who served at the entrance of the tent of meeting."
+      },
+      "reason_ko": "30:18과 짝을 이룬다. צָבָא는 무리를 지어 섬기는 일에 쓰는 말이며, 같은 어근이 두 번 나온다.",
+      "strongest_objection_ko": "이 여자들이 무엇을 하였는지 본문은 밝히지 않는다. בְּמַרְאֹת를 \"거울로\" 대신 \"보는 데서\"로 읽는 이해도 있다는 일반 지식이 있으나 이번에 확인하지 않았다.",
+      "current_opinion_ko": "본문에 없는 추측을 더하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"섬기러 모인\" 대신 \"금식한\"이라고 한다.",
+          "en": "Instead of \"who served,\" the Septuagint text consulted has \"who fasted.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.38.9",
+      "hebrew_sha256": "09e767f3c3b3cff1686b70db0c17d7febaf8549c4b0c2e74bcbde6624ca1d870",
+      "translations": {
+        "ko": "그는 뜰을 만들었다. 남쪽에는 가늘게 꼰 아마 실로 짠 뜰의 포장이 백 규빗이었고,",
+        "en": "He made the court. For the south side the hangings of the court were of fine twisted linen, a hundred cubits,"
+      },
+      "reason_ko": "27:9와 짝을 이룬다.",
+      "strongest_objection_ko": "남쪽을 가리키는 말이 둘(נֶגֶב, תֵּימָן) 겹치나 하나로 옮긴다. \"실로 짠\"은 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.10",
+      "hebrew_sha256": "c8a76084219ecc564c3d786f8361e6823d0146bb6b7f53dc8039f6cd45d7e0ce",
+      "translations": {
+        "ko": "그 기둥은 스무 개, 그 청동 받침도 스무 개였으며, 기둥의 걸쇠와 띠는 은이었다.",
+        "en": "with their twenty pillars and their twenty bases of bronze; the hooks of the pillars and their bands were of silver."
+      },
+      "reason_ko": "27:10과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 27장의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.11",
+      "hebrew_sha256": "5fd911090570a090ae2cbff863796b658d2c2d8c4b5e43c0817fdc1accccf79b",
+      "translations": {
+        "ko": "북쪽도 백 규빗이었다. 그 기둥은 스무 개, 그 청동 받침도 스무 개였으며, 기둥의 걸쇠와 띠는 은이었다.",
+        "en": "And for the north side, a hundred cubits, with their twenty pillars and their twenty bases of bronze; the hooks of the pillars and their bands were of silver."
+      },
+      "reason_ko": "27:11과 짝을 이룬다.",
+      "strongest_objection_ko": "\"포장\"이라는 말이 여기에는 없다. 앞 절에서 이어진다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.12",
+      "hebrew_sha256": "19e2b511894e024d7ac67d5700b2092fca965497aaab863c016142242d57a249",
+      "translations": {
+        "ko": "서쪽에는 쉰 규빗의 포장을 쳤고, 그 기둥은 열 개, 받침도 열 개였으며, 기둥의 걸쇠와 띠는 은이었다.",
+        "en": "And for the west side, hangings of fifty cubits, with their ten pillars and their ten bases; the hooks of the pillars and their bands were of silver."
+      },
+      "reason_ko": "27:12와 짝을 이룬다. 걸쇠와 띠를 더 말한다.",
+      "strongest_objection_ko": "히브리어 \"바다 쪽\"은 서쪽이다. \"쳤고\"는 14, 15절에서도 이음을 위해 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.13",
+      "hebrew_sha256": "53eab28e19301985505b24d390113cab73cf1004e5c8e1faffb5cf35583a4456",
+      "translations": {
+        "ko": "앞쪽, 곧 동쪽도 쉰 규빗이었다.",
+        "en": "And for the front, the east side, fifty cubits."
+      },
+      "reason_ko": "27:13과 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어는 동쪽을 가리키는 말이 둘(קֵדְמָה, מִזְרָחָה) 겹친다. קֵדְמָה는 \"앞쪽\"이라는 뜻도 있어 27:13처럼 그렇게 옮겼다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.14",
+      "hebrew_sha256": "80733db6c8caf3d27bf99f1982c53a47b364399e17cef3bc61b2e600c07a3bbf",
+      "translations": {
+        "ko": "한쪽 옆에는 열다섯 규빗의 포장을 쳤고, 그 기둥은 세 개, 받침도 세 개였다.",
+        "en": "Hangings of fifteen cubits were for the one flank, with their three pillars and their three bases,"
+      },
+      "reason_ko": "27:14와 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어에는 \"한쪽\"의 \"한\"이 없다. 15절의 \"다른 쪽\"과 맞추어 더하였다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.15",
+      "hebrew_sha256": "f84367a7c5a58b8bb23a32f5c4472cde6612b46198211e7ae86a002b9616310a",
+      "translations": {
+        "ko": "다른 쪽 옆에도 열다섯 규빗의 포장을 쳐서 뜰의 문 이쪽과 저쪽이 같았고, 그 기둥은 세 개, 받침도 세 개였다.",
+        "en": "and for the second flank, on this side and on that side of the gate of the court, hangings of fifteen cubits, with their three pillars and their three bases."
+      },
+      "reason_ko": "27:15와 짝을 이룬다.",
+      "strongest_objection_ko": "\"이쪽과 저쪽\"은 14절의 옆까지 아울러 말하는 것으로 본다. \"같았고\"는 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.38.16",
+      "hebrew_sha256": "1987b365718f33851e84162409e709fae58aa11512276ca35df0288d7da4bc18",
+      "translations": {
+        "ko": "뜰을 두른 모든 포장은 가늘게 꼰 아마 실로 짠 것이었다.",
+        "en": "All the hangings of the court, all around, were of fine twisted linen."
+      },
+      "reason_ko": "27:18의 \"가늘게 꼰 아마 실\"과 이어진다.",
+      "strongest_objection_ko": "\"짠 것\"은 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
