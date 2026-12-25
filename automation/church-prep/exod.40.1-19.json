@@ -1,0 +1,383 @@
+{
+  "unit_id": "exod.40.1-19",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:38:42Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.40.1-19.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.40.7, 40.11",
+        "question_ko": "대야에 관한 MT 7절과 11절이 열어 본 칠십인역에는 없다. 절 번호가 6에서 8로, 10에서 12로 넘어간다."
+      },
+      {
+        "verses": "Exod.40.8",
+        "question_ko": "MT \"뜰을 둘레에 세우고 뜰의 문에 가림막을 쳐라\" 대 열어 본 칠십인역 \"성막을 두르고 거기 딸린 모든 것을 둘레로 거룩하게 하여라\"."
+      },
+      {
+        "verses": "Exod.40.17",
+        "question_ko": "열어 본 칠십인역에는 \"그들이 이집트에서 나올 때\"가 더 있다."
+      },
+      {
+        "verses": "Exod.40.18-19",
+        "question_ko": "MT \"널판을 놓고\"에 해당하는 말이 열어 본 칠십인역 18절에는 없고, MT \"받침\" 자리에 \"기둥머리들\"(τὰς κεφαλίδας)이 있다. 19절 MT \"천막\" 대 칠십인역 \"천들\"(τὰς αὐλαίας)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:36:40.348769+00:00",
+        "excerpt": "Exod.40.3 וסכת על הארן את הפרכת ; Exod.40.15 והיתה להית להם משחתם לכהנת עולם ; Exod.40.19 ויפרש את האהל על המשכן (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 40 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO40.htm",
+        "accessed_utc": "2026-12-25T00:30:18Z",
+        "excerpt": "3 καὶ σκεπάσεις τὴν κιβωτὸν τῷ καταπετάσματι ; 6 Καὶ τὸ θυσιαστήριον τῶν καρπωμάτων θήσεις παρὰ τὰς θύρας τῆς σκηνῆς τοῦ μαρτυρίου· 8 καὶ περιθήσεις τὴν σκηνήν, καὶ πάντα τὰ αὐτῆς ἁγιάσεις κύκλῳ. (no verse 7) ; 10 καὶ ἔσται τὸ θυσιαστήριον ἅγιον τῶν ἁγίων. 12 Καὶ προσάξεις Ἀαρὼν (no verse 11) ; 17 τῷ δευτέρῳ ἔτει, ἐκπορευομένων αὐτῶν ἐξ Αἰγύπτου, νουμηνίᾳ ἐστάθη ἡ σκηνή. 18 Καὶ ἔστησε Μωυσῆς τὴν σκηνὴν, καὶ ἐπέθηκε τὰς κεφαλιδας, καὶ διενέβαλε τοὺς μοχλοὺς, καὶ ἔστησε τοὺς στύλους. 19 Καὶ ἐξέτεινε τὰς αὐλαίας ἐπὶ τὴν σκηνὴν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 대야에 관한 두 절이 열어 본 칠십인역에 없는 것은 7절과 11절에, 다른 차이는 8절과 17절에 각주로 알린다. 어느 쪽이 먼저인지 이 자료만으로는 가릴 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "40:15 ko 목적문",
+        "40:8 각주 없음",
+        "40:18 이문 빠짐",
+        "40:18·19 ko",
+        "40:2 en",
+        "40:3·10 노트",
+        "40:17 각주",
+        "평가 문장"
+      ],
+      "fixed": [
+        "고침",
+        "더함",
+        "더함",
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "40:17 12:2 인용",
+        "40:15 29:7 설명",
+        "40:13 노트",
+        "40:4 ko와 en 각주",
+        "40:16 되풀이",
+        "40:8·15·18·19 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "39:32에서 정한 말이므로 그대로 둠",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.40.1",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "새 말의 도입이다.",
+      "strongest_objection_ko": "없음. 되풀이되는 도입말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.2",
+      "hebrew_sha256": "f4ce1111a6cc5c9f8b56d141f2385355e3ad1658e32ef00084771b2bf5fdd898",
+      "translations": {
+        "ko": "\"너는 첫째 달 초하루에 회막인 성막을 세워라.",
+        "en": "\"In the first month, on the first day of the month, you are to set up the tabernacle of the tent of meeting."
+      },
+      "reason_ko": "12:2에서 \"첫째 달\"로 정한 달이다.",
+      "strongest_objection_ko": "히브리어는 \"첫째 달의 날에, 그달 하루에\"로 겹쳐 말한다. 한국어와 영어는 겹친 말을 줄였다. 둘째 해라는 말은 17절에 나온다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.3",
+      "hebrew_sha256": "f43fd15d3b876c130412cd08c43e136fd0a07e69ae516f788f43fe3741282b28",
+      "translations": {
+        "ko": "거기에 증언의 궤를 놓고, 휘장으로 그 궤를 가려라.",
+        "en": "You are to place there the ark of the Testimony, and screen the ark with the veil."
+      },
+      "reason_ko": "26:33의 일이다.",
+      "strongest_objection_ko": "סַכֹּתָ עַל은 \"위를 덮다\"로도 읽을 수 있다. 휘장은 앞을 가리는 것이므로 \"가리다\"로 본다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.4",
+      "hebrew_sha256": "22577f6ff20f4b6f6f76a82eb016d6a2451099661b36a90223ec9c8ad6b250e6",
+      "translations": {
+        "ko": "상을 들여놓고 거기 차릴 것을 차려 놓아라. 등잔대를 들여놓고 그 등잔들을 올려놓아라.",
+        "en": "You are to bring in the table and set out its arrangement; and you are to bring in the lampstand and raise its lamps into place."
+      },
+      "reason_ko": "25:30, 37의 일이다.",
+      "strongest_objection_ko": "\"올려놓다\"(הֶעֱלָה)는 \"켜다\"로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"올려놓아라\"는 또는 \"켜라\".",
+          "en": "Or \"light its lamps.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.40.5",
+      "hebrew_sha256": "3a911d57cea2622781382d64d40a81414a943d1b81c428f7c15a20e95664bfbb",
+      "translations": {
+        "ko": "향을 사를 금 제단을 증언의 궤 앞에 놓고, 성막 어귀에 가림막을 쳐라.",
+        "en": "You are to set the altar of gold for incense before the ark of the Testimony, and put up the screen of the entrance to the tabernacle."
+      },
+      "reason_ko": "30:6, 26:36의 일이다.",
+      "strongest_objection_ko": "\"궤 앞\"은 휘장 바깥이다. 26절에서 \"휘장 앞\"이라고 한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.6",
+      "hebrew_sha256": "56e8fb1d291d0159430b2fba31d23358345d999a9e4a287bdb00da77d4cbaf2f",
+      "translations": {
+        "ko": "번제 제단을 회막인 성막의 어귀 앞에 놓아라.",
+        "en": "You are to set the altar of burnt offering before the entrance of the tabernacle of the tent of meeting."
+      },
+      "reason_ko": "27:1의 제단이다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.7",
+      "hebrew_sha256": "87e06315f6bafa6dbe4c7d0417fe07c2fc1580252123c29b6a0eb8c908ff523e",
+      "translations": {
+        "ko": "대야를 회막과 제단 사이에 놓고 거기에 물을 담아라.",
+        "en": "You are to set the basin between the tent of meeting and the altar, and put water there."
+      },
+      "reason_ko": "30:18의 말과 같다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 이 절이 없다.",
+          "en": "The Septuagint text consulted lacks this verse."
+        }
+      ]
+    },
+    {
+      "id": "Exod.40.8",
+      "hebrew_sha256": "70c6e842626c841aac420b124c42d90d6abbda04dcbfd1ee8ea5c841273ac310",
+      "translations": {
+        "ko": "둘레에 뜰을 세우고 뜰의 문에 가림막을 쳐라.",
+        "en": "You are to set up the court all around, and put up the screen of the gate of the court."
+      },
+      "reason_ko": "27:9-16의 일이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"성막을 두르고 거기 딸린 모든 것을 둘레로 거룩하게 하여라\".",
+          "en": "The Septuagint text consulted has \"you shall go around the tent and consecrate all that belongs to it round about.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.40.9",
+      "hebrew_sha256": "f1984d94d621c05053de8aefb7208b240c0cfb343563e91ea7e2bd35fb115c58",
+      "translations": {
+        "ko": "기름 붓는 데 쓰는 기름을 가져다가 성막과 그 안에 있는 모든 것에 발라, 성막과 그 모든 기구를 거룩하게 구별하여라. 그러면 그것이 거룩하게 될 것이다.",
+        "en": "You are to take the anointing oil and anoint the tabernacle and everything that is in it; you are to consecrate it and all its furnishings, and it will be holy."
+      },
+      "reason_ko": "30:26-29의 일이다. 물건에는 \"바르다\"로 옮긴다.",
+      "strongest_objection_ko": "같은 동사가 13절의 사람에게는 \"기름을 붓다\"이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.10",
+      "hebrew_sha256": "bee21e4d1ed2a67aead48077b53102cf2dc0b0d62d99c2e23628eefc486fbe77",
+      "translations": {
+        "ko": "번제 제단과 그 모든 기구에 기름을 발라 그 제단을 거룩하게 구별하여라. 그러면 그 제단은 지극히 거룩한 것이 될 것이다.",
+        "en": "You are to anoint the altar of burnt offering and all its utensils, and consecrate the altar; and the altar will be most holy."
+      },
+      "reason_ko": "29:36-37과 이어진다.",
+      "strongest_objection_ko": "9절의 성막은 \"거룩하다\", 제단은 \"지극히 거룩하다\"고 하나 까닭은 밝히지 않는다. 30:29는 성막과 기구까지 모두 지극히 거룩하다고 한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.11",
+      "hebrew_sha256": "d418cc758e702bc25ee60ec1ca068177853a58ce7c7cac5878b8a96e3c2bbc1f",
+      "translations": {
+        "ko": "대야와 그 받침에 기름을 발라 그것을 거룩하게 구별하여라.",
+        "en": "You are to anoint the basin and its stand, and consecrate it."
+      },
+      "reason_ko": "30:28-29의 일이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 이 절이 없다.",
+          "en": "The Septuagint text consulted lacks this verse."
+        }
+      ]
+    },
+    {
+      "id": "Exod.40.12",
+      "hebrew_sha256": "359263e0576580c8e076acea8321e80832aeceb42067bb40ba1194b81d455035",
+      "translations": {
+        "ko": "아론과 그의 아들들을 회막 어귀로 가까이 오게 하여, 그들을 물로 씻겨라.",
+        "en": "You are to bring Aaron and his sons near to the entrance of the tent of meeting, and wash them with water."
+      },
+      "reason_ko": "29:4와 같다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.13",
+      "hebrew_sha256": "fa369bbb07a82c9bebb0a99d4087eb99fdd5c80dfa7721397689d797c412dec6",
+      "translations": {
+        "ko": "아론에게 거룩한 옷을 입히고, 그에게 기름을 붓고, 그를 거룩하게 구별하여 나의 제사장으로 섬기게 하여라.",
+        "en": "You are to clothe Aaron with the holy garments, anoint him, and consecrate him, and he is to serve me as priest."
+      },
+      "reason_ko": "28:41, 29:5-7과 이어진다.",
+      "strongest_objection_ko": "히브리어는 \"그가 나에게 제사장으로 섬길 것이다\"이다. 28:41처럼 옮기며 15절도 같다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.14",
+      "hebrew_sha256": "5229861a50650565d6b491e92364c940cf4acdb908f9072c5b0508b74e91b0bf",
+      "translations": {
+        "ko": "그의 아들들도 가까이 오게 하여 그들에게 속옷을 입혀라.",
+        "en": "His sons you are to bring near, and you are to clothe them with tunics."
+      },
+      "reason_ko": "29:8과 같다.",
+      "strongest_objection_ko": "없음. 앞 장들의 말과 맞춘다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.15",
+      "hebrew_sha256": "726aece833402505c1cf074fa69f4c883488bf6ff44ba99735c9341c220fff23",
+      "translations": {
+        "ko": "네가 그들의 아버지에게 기름을 부은 것같이 그들에게도 기름을 부어, 나의 제사장으로 섬기게 하여라. 그들의 기름 부음은 대대로 그들에게 영원한 제사장 직분이 될 것이다.\"",
+        "en": "You are to anoint them as you anointed their father, and they are to serve me as priests. Their anointing is to be for them a priesthood forever, throughout their generations.\""
+      },
+      "reason_ko": "29:9의 \"영원한 규례\"와 이어진다. 말이 여기서 끝난다.",
+      "strongest_objection_ko": "히브리어는 \"그들의 기름 부음이 그들에게 대대로 영원한 제사장 직분을 위한 것이 될 것이다\"이다. 29:7은 아론에게 기름을 붓는 일만 적는다. 28:41, 30:30은 아들들도 말한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.16",
+      "hebrew_sha256": "69377f06531b26469df8d7595fd047480b79f79e8e77bcae25589f1bf1356935",
+      "translations": {
+        "ko": "모세는 여호와께서 자기에게 명령하신 모든 것대로 하였다. 그대로 하였다.",
+        "en": "Moses did according to all that YHWH had commanded him; so he did."
+      },
+      "reason_ko": "39:32의 말과 짝을 이룬다.",
+      "strongest_objection_ko": "없음. 본문이 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.17",
+      "hebrew_sha256": "575510ea063c1dc3c0998925c75da3ebde579645349a254666ae12518a681202",
+      "translations": {
+        "ko": "둘째 해 첫째 달, 그달 초하루에 성막이 세워졌다.",
+        "en": "In the first month of the second year, on the first of the month, the tabernacle was set up."
+      },
+      "reason_ko": "2절의 날이다. 첫째 달은 12:2에서 정한 달이다. \"둘째 해\"는 이집트에서 나온 때부터 센 것으로 보며, 열어 본 칠십인역의 말이 이를 돕는다.",
+      "strongest_objection_ko": "\"둘째 해\"가 무엇부터 센 것인지 히브리어에는 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 \"그들이 이집트에서 나올 때\"라는 말이 더 있다.",
+          "en": "The Septuagint text consulted adds \"as they were going out of Egypt.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.40.18",
+      "hebrew_sha256": "4f79d399c95eafa71cfa8961eee016042cca87e91cfaa0f787f6de69098dea0a",
+      "translations": {
+        "ko": "모세는 성막을 세웠다. 그는 그 받침을 놓고, 널판을 자리에 놓고, 가로대를 끼우고, 기둥을 세웠다.",
+        "en": "Moses set up the tabernacle: he put down its bases, placed its boards, put in its bars, and set up its pillars."
+      },
+      "reason_ko": "26:15-32의 일이다.",
+      "strongest_objection_ko": "히브리어는 \"놓다, 두다, 놓다, 세우다\"이다. \"끼우고\"는 풀이이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.40.19",
+      "hebrew_sha256": "e32a0110a8a7023c01838438a962582f747ffbad4d9e96426d829bafb2325cd9",
+      "translations": {
+        "ko": "그는 성막 위에 천막을 펴고, 그 위쪽에 천막의 덮개를 얹었다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "He spread the tent over the tabernacle and put the covering of the tent on top of it, as YHWH had commanded Moses."
+      },
+      "reason_ko": "26:7-14의 일이다. \"여호와께서 모세에게 명령하신 대로\"가 이 장에서도 되풀이된다.",
+      "strongest_objection_ko": "덮개가 26:14에서는 둘이나 여기서는 하나로 말한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
