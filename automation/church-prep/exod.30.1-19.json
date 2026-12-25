@@ -1,0 +1,388 @@
+{
+  "unit_id": "exod.30.1-19",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-25T00:18:41Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/exod.30.1-19.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+      "file_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개 페이지 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Exod.xml sha256 04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Exod.30.6",
+        "question_ko": "MT에는 \"증언 위에 있는 속죄판 앞\"(לִפְנֵי הַכַּפֹּרֶת אֲשֶׁר עַל־הָעֵדֻת)이 더 있으나, 열어 본 칠십인역의 이 절에는 없다. MT \"너와 만나다\" 대 칠십인역 \"너에게 알려지다\"(γνωσθήσομαί σοι)."
+      },
+      {
+        "verses": "Exod.30.8, 30.10",
+        "question_ko": "MT \"너희의 대대로\" 대 열어 본 칠십인역 \"그들의 대대로\"(εἰς γενεὰς αὐτῶν)."
+      },
+      {
+        "verses": "Exod.30.10",
+        "question_ko": "MT \"속죄를 위한 속죄제물의 피로 … 한 해에 한 번\" 대 열어 본 칠십인역 \"정결하게 함의 피로 그것을 정결하게 하리라\". 두 번째 \"한 해에 한 번\"이 거기에는 없다."
+      },
+      {
+        "verses": "Exod.30.12",
+        "question_ko": "MT \"재앙\"(נֶגֶף) 대 열어 본 칠십인역 \"쓰러짐\"(πτῶσις)."
+      },
+      {
+        "verses": "Exod.30.13",
+        "question_ko": "MT \"세겔\", \"게라\" 대 열어 본 칠십인역 \"디드라크몬\", \"오볼로스\". 무게 이름을 그리스 것으로 바꾼 것으로 보인다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Exod.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Exod.xml",
+        "accessed_utc": "2026-12-25T00:16:08.935525+00:00",
+        "excerpt": "Exod.30.4 והיה לבתים לבדים ; Exod.30.6 לפני הפרכת … לפני הכפרת אשר על העדת אשר אועד לך שמה ; Exod.30.12 כי תשא את ראש בני ישראל לפקדיהם (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Exod 30 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/EXO30.htm",
+        "accessed_utc": "2026-12-25T00:14:45Z",
+        "excerpt": "3 στρεπτὴν στεφάνην χρυσῆν ; 6 Καὶ θήσεις αὐτὸ ἀπέναντι τοῦ καταπετάσματος, τοῦ ὄντος ἐπὶ τῆς κιβωτοῦ τῶν μαρτυρίων, ἐν οἷς γνωσθήσομαί σοι ἐκεῖθεν ; 8 εἰς γενεὰς αὐτῶν ; 10 ἀπὸ τοῦ αἵματος τοῦ καθαρισμοῦ καθαριεῖ αὐτὸ εἰς γενεὰς αὐτῶν ; 12 πτῶσις ; 13 τὸ ἥμισυ τοῦ διδράχμου ὅ ἐστιν κατὰ τὸ δίδραχμον τὸ ἅγιον, εἴκοσι ὀβολοὶ τὸ δίδραχμον",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "이 단락은 모두 MT를 따른다. 6절의 \"속죄판 앞\" 구절은 앞의 \"휘장 앞\"과 비슷하여 되풀이로 생겼을 수도, 칠십인역 쪽에서 빠졌을 수도 있다. 이 자료만으로 가릴 수 없어 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "30:10 닫는 따옴표 빠짐",
+        "30:4 ko 빠진 말",
+        "30:8 ko/en 차이",
+        "30:9 ko \"다른\"",
+        "30:19 \"나오는\"과 형태 표시",
+        "30:10 עַל 두 가지 번역",
+        "30:12 구조",
+        "30:15 노트와 각주"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "하나로 정하고 각주를 더함",
+        "고침",
+        "고침",
+        "각주로 밝힘",
+        "고침",
+        "맞춤"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "30:10 이문 빠짐",
+        "30:6 ko 가리키는 곳",
+        "30:16 ko 목적의 뜻",
+        "30:13-14 en 어색함",
+        "30:4·8·9·10·15·19 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "더함",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Exod.30.1",
+      "hebrew_sha256": "7cd6a6c7704e38d2c994a3b1b30d89e9349e357b558d7a25b1f89a7148dc276a",
+      "translations": {
+        "ko": "향을 살라 올릴 제단을 만들어라. 그것을 싯딤나무로 만들어라.",
+        "en": "You are to make an altar for burning incense; of acacia wood you are to make it."
+      },
+      "reason_ko": "27:1의 제단과 다른, 향을 사르는 제단이다.",
+      "strongest_objection_ko": "왜 25-27장이 아니라 여기서 말하는지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.2",
+      "hebrew_sha256": "d9bd9c6b3cbcf51adcd329b5479098bf5ccc9468d248afe33968c6b7c7c1c088",
+      "translations": {
+        "ko": "길이는 한 규빗, 너비는 한 규빗으로 네모반듯해야 하며, 높이는 두 규빗이다. 그 뿔들은 제단과 한 덩어리여야 한다.",
+        "en": "It is to be square, a cubit its length and a cubit its width, and two cubits its height; its horns are to be of one piece with it."
+      },
+      "reason_ko": "27:1-2의 말과 맞춘다.",
+      "strongest_objection_ko": "뿔의 뜻은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수로 분석하나, 꼴이 같은 3인칭 남성 단수(제단)로 읽는다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.3",
+      "hebrew_sha256": "f5e3c9708d1f214832a95305aa60b61b98110feb6e0245d1e01ac827c4740cfb",
+      "translations": {
+        "ko": "그 윗면과 둘레의 옆면과 뿔들을 순금으로 입히고, 그 둘레에 금테를 둘러라.",
+        "en": "You are to overlay it with pure gold, its top, its sides all around, and its horns; and you are to make a gold molding for it all around."
+      },
+      "reason_ko": "금테(זֵר)는 25:11의 말이다.",
+      "strongest_objection_ko": "גַּג는 \"지붕\"이다. 제단의 윗면을 말한다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.4",
+      "hebrew_sha256": "08220f763017616aca79c2dc3044101731b627f31cfba45c778a0a3cbbaee9d5",
+      "translations": {
+        "ko": "그 테 아래에 제단에 달 금고리 두 개를 만들어라. 제단의 두 옆면, 곧 양쪽에 만들어라. 그것은 채를 꿰는 자리가 되어, 그 채로 제단을 메게 하여야 한다.",
+        "en": "You are to make two gold rings for it beneath its molding; on its two flanks you are to make them, on its two sides. They are to be housings for poles, to carry it by them."
+      },
+      "reason_ko": "25:27의 \"채를 꿰는 자리\"와 맞춘다.",
+      "strongest_objection_ko": "고리가 모두 둘인지 한쪽에 둘씩인지 뚜렷하지 않다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "고리가 모두 둘인지, 양쪽에 둘씩인지 히브리어로는 뚜렷하지 않다.",
+          "en": "The Hebrew does not make clear whether there are two rings in all or two on each side."
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.5",
+      "hebrew_sha256": "a301f476d106ded0b6c069f1275891c1fa8bd6ef4a2c0500003ed51e33d7fb5b",
+      "translations": {
+        "ko": "그 채들은 싯딤나무로 만들어 금으로 입혀라.",
+        "en": "You are to make the poles of acacia wood and overlay them with gold."
+      },
+      "reason_ko": "25:13과 같다.",
+      "strongest_objection_ko": "없음. 본문이 간단하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.6",
+      "hebrew_sha256": "99e36d4ea0f6e69f97c93e4afe90484f3bbb070572dbc02ffb5e247e35b776e9",
+      "translations": {
+        "ko": "그것을 증언의 궤 곁에 있는 휘장 앞, 곧 내가 너와 만날 곳인, 증언 위에 있는 속죄판 앞에 놓아라.",
+        "en": "You are to put it in front of the veil that is by the ark of the Testimony, in front of the atonement cover that is over the Testimony, where I will meet with you."
+      },
+      "reason_ko": "25:22와 이어진다.",
+      "strongest_objection_ko": "제단이 휘장 바깥에 있는지 안쪽에 있는지, \"휘장 앞\"과 \"속죄판 앞\"이 함께 쓰여 모호하게 들린다.",
+      "current_opinion_ko": "\"휘장 앞\", 곧 바깥으로 본다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 \"증언 위에 있는 속죄판 앞\"이 없다.",
+          "en": "The Septuagint text consulted lacks \"in front of the atonement cover that is over the Testimony.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.7",
+      "hebrew_sha256": "f429f7abf4f2487192c3e9a6cd29b1c6efd8f191cd1b021fe0eb569d0c7686ea",
+      "translations": {
+        "ko": "아론은 그 위에 향기로운 향을 살라야 한다. 아침마다 등잔들을 손질할 때에 그 향을 살라야 한다.",
+        "en": "On it Aaron is to burn fragrant incense; morning by morning, when he tends the lamps, he is to burn it."
+      },
+      "reason_ko": "קְטֹרֶת סַמִּים은 25:6의 \"향기로운 향\"이다.",
+      "strongest_objection_ko": "\"손질하다\"(הֵיטִיב)는 \"좋게 하다\"로, 무엇을 하는지는 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.8",
+      "hebrew_sha256": "6b84cde3f3d7f37c323496ab83e800e44ebc711381774fccea970c45a17aa8d7",
+      "translations": {
+        "ko": "아론이 해 질 무렵에 등잔들을 켤 때에도 그 향을 살라야 한다. 이것은 너희가 대대로 여호와 앞에서 늘 사를 향이다.",
+        "en": "And when Aaron lights the lamps at twilight, he is to burn it, a regular incense before YHWH throughout your generations."
+      },
+      "reason_ko": "29:39의 \"해 질 무렵\"과 맞춘다.",
+      "strongest_objection_ko": "הֶעֱלָה는 \"올리다\"로, 불을 켜는 것인지 등잔을 올려놓는 것인지 뚜렷하지 않다.",
+      "current_opinion_ko": "때가 해 질 무렵이므로 \"켜다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"켜다\"는 히브리어로 \"올리다\"이며, \"올려놓다\"로도 읽을 수 있다.",
+          "en": "\"Lights\" is literally \"raises\"; it may also mean \"sets up.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.9",
+      "hebrew_sha256": "6bafebba5bd60ff9956a42b813bfca7072c87f7995d8c17a198babf3a1587937",
+      "translations": {
+        "ko": "너희는 그 위에 정해지지 않은 낯선 향이나 번제물이나 곡식 제물을 올려서는 안 되며, 그 위에 부어 드리는 제물을 부어서도 안 된다.",
+        "en": "You are not to offer up on it any unauthorized incense, or a burnt offering or a grain offering; and no drink offering are you to pour on it."
+      },
+      "reason_ko": "זָרָה는 정해진 것이 아닌 \"낯선\" 향이다.",
+      "strongest_objection_ko": "34-38절에 정한 향이 아닌 향인지, 정한 때가 아닌 향인지 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.10",
+      "hebrew_sha256": "2cdda7eae83fc3e26764871e727faf1b4010500ee5f3b6a3e7626359f47ec09e",
+      "translations": {
+        "ko": "아론은 한 해에 한 번 그 뿔들에 속죄 의식을 행하여야 한다. 속죄를 위한 속죄제물의 피로, 너희 대대로 한 해에 한 번 제단을 위하여 속죄하여야 한다. 그것은 여호와께 지극히 거룩한 것이다.\"",
+        "en": "Aaron is to make atonement on its horns once in the year; with the blood of the sin offering of atonement, once in the year, he is to make atonement for it throughout your generations. It is most holy to YHWH.\""
+      },
+      "reason_ko": "\"한 해에 한 번\"이 두 번 나온다.",
+      "strongest_objection_ko": "어느 날인지 여기서는 밝히지 않는다. \"제단을 위하여\"(עָלָיו)는 \"그 위에서\"로도 읽을 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"제단을 위하여\"는 또는 \"그 위에서\".",
+          "en": "\"For it\" may also be \"on it.\""
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.11",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "25:2에서 시작한 긴 말이 30:10에서 끝나고 새 말이 시작된다.",
+      "strongest_objection_ko": "없음. 되풀이되는 도입말이다.",
+      "current_opinion_ko": "30:10 끝에서 큰따옴표를 닫고 30:12에서 새로 연다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.12",
+      "hebrew_sha256": "e90d7851e3fbf413d4d99e9d8a24fb64006ba8ebcfa5f5fa734fcf6d39e75af8",
+      "translations": {
+        "ko": "\"네가 이스라엘 자손의 수를 점검받는 이들대로 셀 때에, 그들을 점검하면서 저마다 자기 목숨의 몸값을 여호와께 바쳐야 한다. 그래야 그들을 점검할 때에 그들에게 재앙이 내리지 않을 것이다.",
+        "en": "\"When you take the count of the children of Israel by those of them who are mustered, each is to give YHWH a ransom for his life when they are mustered, so that no plague comes on them when they are mustered."
+      },
+      "reason_ko": "כֹּפֶר는 21:30의 \"몸값\"과 같은 말이다.",
+      "strongest_objection_ko": "왜 수를 세는 일이 재앙을 부를 수 있는지 본문은 설명하지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "complex_markup 절이다. OSHB의 주는 낱말 꼴이 의심스러울 수 있는 곳에서 BHS가 레닌그라드 사본을 그대로 따랐고 OSHB도 그 꼴을 지킨다고만 밝힌다. 케레/케티브 표시는 없으며 번역에 드러낼 차이는 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.13",
+      "hebrew_sha256": "49c473063f2aa0e547394ce1e6bf9d46e21fba6339951fea7174b140e97ac3d0",
+      "translations": {
+        "ko": "점검을 받는 모든 사람이 낼 것은 이러하다. 성소의 세겔로 반 세겔이다. 한 세겔은 스무 게라이다. 이 반 세겔은 여호와께 바치는 예물이다.",
+        "en": "This is what everyone who crosses over to join those mustered is to give: half a shekel by the shekel of the sanctuary, the shekel being twenty gerahs; half a shekel as a contribution to YHWH."
+      },
+      "reason_ko": "תְּרוּמָה는 25:2처럼 \"예물/contribution\"으로 옮긴다.",
+      "strongest_objection_ko": "הָעֹבֵר עַל־הַפְּקֻדִים은 세어진 사람들 쪽으로 \"지나가는\" 것이다. 한국어는 풀어 옮긴다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.14",
+      "hebrew_sha256": "66e164b599bcfce390ce3946fba46104ead1d6f6e51b992caff2b67b541f03a5",
+      "translations": {
+        "ko": "점검을 받는, 스무 살 이상인 모든 사람은 여호와께 예물을 바쳐야 한다.",
+        "en": "Everyone who crosses over to join those mustered, from twenty years old and up, is to give YHWH's contribution."
+      },
+      "reason_ko": "13절의 말을 되풀이한다.",
+      "strongest_objection_ko": "여자도 드는지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.15",
+      "hebrew_sha256": "4190ad0ca5a51af35cc928e2b8b935f1b2a1d844e2ad80b2321f2a3562e181e1",
+      "translations": {
+        "ko": "너희 목숨을 위하여 속죄하려고 여호와께 예물을 바칠 때에, 부유한 사람이라고 반 세겔보다 더 내서도 안 되고, 가난한 사람이라고 덜 내서도 안 된다.",
+        "en": "The rich is not to give more, and the poor is not to give less, than the half shekel, when you give YHWH's contribution to make atonement for your lives."
+      },
+      "reason_ko": "כִּפֶּר와 12절의 כֹּפֶר는 같은 어근의 말로 본다.",
+      "strongest_objection_ko": "\"속죄\"보다 \"몸값을 치르다\"에 가까울 수 있다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"속죄하다\"로 옮긴 히브리어는 12절의 \"몸값\"과 이어지는 말이다.",
+          "en": "The Hebrew for \"make atonement\" is related to the word for \"ransom\" in verse 12."
+        }
+      ]
+    },
+    {
+      "id": "Exod.30.16",
+      "hebrew_sha256": "f104c01fcdd575fd0a318205b2cf6d60a40c11de015105db724b189123cb71a9",
+      "translations": {
+        "ko": "너는 이스라엘 자손에게서 속죄의 돈을 받아 회막의 일에 써라. 그것은 여호와 앞에서 이스라엘 자손을 위한 기념이 되어, 너희 목숨을 위하여 속죄하게 하려는 것이다.\"",
+        "en": "You are to take the atonement money from the children of Israel and assign it to the service of the tent of meeting. It is to be a memorial for the children of Israel before YHWH, to make atonement for your lives.\""
+      },
+      "reason_ko": "28:12의 \"기념\"과 맞춘다. 말이 여기서 끝난다.",
+      "strongest_objection_ko": "회막의 \"일\"(עֲבֹדָה)이 짓는 일인지 섬기는 일인지 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.17",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "새 말의 도입이다.",
+      "strongest_objection_ko": "없음. 되풀이되는 도입말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.18",
+      "hebrew_sha256": "443893a25fae896f52a70f90d27192ad72cdb8327d8c99fe5933d02c01ed8cd2",
+      "translations": {
+        "ko": "\"너는 씻는 데 쓸 청동 대야와 그 청동 받침을 만들어라. 그것을 회막과 제단 사이에 놓고 거기에 물을 담아라.",
+        "en": "\"You are to make a basin of bronze, with its stand of bronze, for washing. You are to put it between the tent of meeting and the altar, and put water in it."
+      },
+      "reason_ko": "נְחֹשֶׁת는 27장에서 \"청동\"으로 옮긴 말이다.",
+      "strongest_objection_ko": "제단은 뜰의 제단으로 본다. 본문은 따로 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Exod.30.19",
+      "hebrew_sha256": "19c7c2d08ef3ba61844353777d8b277a4810f0cd9d111de9ea932106f641a179",
+      "translations": {
+        "ko": "아론과 그의 아들들은 거기 담긴 물로 손과 발을 씻어야 한다.",
+        "en": "Aaron and his sons are to wash their hands and their feet from it."
+      },
+      "reason_ko": "말은 21절까지 이어진다.",
+      "strongest_objection_ko": "\"담긴 물\"은 앞 절에서 이어받아 더한 말이다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB는 מִמֶּנּוּ를 1인칭 복수로 분석하나, 꼴이 같은 3인칭 남성 단수(대야)로 읽는다.",
+      "footnote_candidates": []
+    }
+  ]
+}
