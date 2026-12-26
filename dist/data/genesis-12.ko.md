@@ -1,6 +1,6 @@
 # 창세기 12장
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -722,7 +722,7 @@ Counterargument (Korean): 직접 열람한 Swete 1901 p.20 주본문('καὶ Λ
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 12:1–20 (ko), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/ko/genesis-12/
+Hansam Yang. Original Bible: Genesis 12:1–20 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-12/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

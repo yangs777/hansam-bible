@@ -1,6 +1,6 @@
 # 창세기 17장
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -990,7 +990,7 @@ Counterargument (Korean): 고대 예속을 자유 고용 관계로 순화하지 
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 17:1–27 (ko), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/ko/genesis-17/
+Hansam Yang. Original Bible: Genesis 17:1–27 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-17/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

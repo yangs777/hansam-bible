@@ -1,6 +1,6 @@
 # Génesis 6:1–22
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -839,7 +839,7 @@ Los vv.20–22 conservan categorías, clases, preservación, alimento para ambos
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 6:1–22 (es), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/es/genesis-6/
+Hansam Yang. Original Bible: Genesis 6:1–22 (es), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/es/genesis-6/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

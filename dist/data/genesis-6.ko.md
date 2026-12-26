@@ -1,6 +1,6 @@
 # 창세기 6장 1–22절
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -839,7 +839,7 @@ Counterargument (Korean): 한국어의 그렇게/그대로와 영어 this는 생
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 6:1–22 (ko), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/ko/genesis-6/
+Hansam Yang. Original Bible: Genesis 6:1–22 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-6/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

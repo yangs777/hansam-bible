@@ -1,6 +1,6 @@
 # 창세기 5장 1–32절
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -1139,7 +1139,7 @@ BDB8435는 toledot를 사람과 후손에 관한 계보 기록으로 다룬다. 
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 5:1–32 (ko), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/ko/genesis-5/
+Hansam Yang. Original Bible: Genesis 5:1–32 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-5/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

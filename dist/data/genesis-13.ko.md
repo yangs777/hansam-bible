@@ -1,6 +1,6 @@
 # 창세기 13장
 
-Hansam Yang · Original Bible · v0.4.72
+Hansam Yang · Original Bible · v0.4.73
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -658,7 +658,7 @@ Counterargument (Korean): 첫째, 수종 판단에 대한 강한 반론이다. �
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 13:1–18 (ko), research pilot v0.4.72. https://yangs777.github.io/hansam-bible/ko/genesis-13/
+Hansam Yang. Original Bible: Genesis 13:1–18 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-13/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
