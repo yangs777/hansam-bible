@@ -1,6 +1,6 @@
 # Traducción al español en pausa: consulte la versión en inglés.
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -1206,7 +1206,7 @@ Traducción al español en pausa: consulte la versión en inglés.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 18:1–33 (es), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/es/genesis-18/
+Hansam Yang. Original Bible: Genesis 18:1–33 (es), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/es/genesis-18/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

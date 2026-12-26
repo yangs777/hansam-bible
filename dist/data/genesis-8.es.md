@@ -1,6 +1,6 @@
 # Génesis 8:1–22
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -722,7 +722,7 @@ Las otras lecturas, motivos, explicaciones y lagunas de consulta figuran en las 
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 8:1–22 (es), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/es/genesis-8/
+Hansam Yang. Original Bible: Genesis 8:1–22 (es), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/es/genesis-8/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

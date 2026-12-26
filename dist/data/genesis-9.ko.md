@@ -1,6 +1,6 @@
 # 창세기 9장 1–29절
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -1049,7 +1049,7 @@ Counterargument (Korean): 한국어 산 날은 모두는 원문의 모든 날을
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 9:1–29 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-9/
+Hansam Yang. Original Bible: Genesis 9:1–29 (ko), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/ko/genesis-9/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

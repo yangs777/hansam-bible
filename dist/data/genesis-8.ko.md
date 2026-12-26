@@ -1,6 +1,6 @@
 # 창세기 8장 1–22절
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -722,7 +722,7 @@ Counterargument (Korean): 씨는 씨앗 자체를 뜻할 수 있으나 추수와
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 8:1–22 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-8/
+Hansam Yang. Original Bible: Genesis 8:1–22 (ko), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/ko/genesis-8/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

@@ -1,6 +1,6 @@
 # 창세기 2장 1–25절
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -884,7 +884,7 @@ Gemini의 1차 응답에는 재인용한 히브리어에 아랍 문자(2:11)와 
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 2:1–25 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-2/
+Hansam Yang. Original Bible: Genesis 2:1–25 (ko), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/ko/genesis-2/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

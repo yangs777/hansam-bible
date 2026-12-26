@@ -1,6 +1,6 @@
 # 창세기 4장 1–26절
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -944,7 +944,7 @@ Counterargument (Korean): BDB2490의 비인칭 호팔 시작 용례와 맞춘다
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 4:1–26 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-4/
+Hansam Yang. Original Bible: Genesis 4:1–26 (ko), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/ko/genesis-4/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

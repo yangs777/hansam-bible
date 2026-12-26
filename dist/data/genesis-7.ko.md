@@ -1,6 +1,6 @@
 # 창세기 7장 1–24절
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -852,7 +852,7 @@ Counterargument (Korean): 물이 세력을 떨쳤다는 말은 의인화처럼 �
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 7:1–24 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-7/
+Hansam Yang. Original Bible: Genesis 7:1–24 (ko), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/ko/genesis-7/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

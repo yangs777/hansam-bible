@@ -1,6 +1,6 @@
 # 창세기 10장 1–32절
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -968,7 +968,7 @@ Counterargument (Korean): נפרדו는 갈라지다이며 퍼져 나갔다는 �
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 10:1–32 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-10/
+Hansam Yang. Original Bible: Genesis 10:1–32 (ko), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/ko/genesis-10/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

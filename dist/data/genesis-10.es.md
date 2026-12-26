@@ -1,6 +1,6 @@
 # Génesis 10:1–32
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -968,7 +968,7 @@ La selección es provisional. No establece la redacción más antigua ni una rev
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 10:1–32 (es), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/es/genesis-10/
+Hansam Yang. Original Bible: Genesis 10:1–32 (es), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/es/genesis-10/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

@@ -1,6 +1,6 @@
 # 창세기 1장
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -938,7 +938,7 @@ MT-WLC의 현재 표시문을 바탕으로 한 새 번역이다. 이 장 전체�
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 1:1–31 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-1/
+Hansam Yang. Original Bible: Genesis 1:1–31 (ko), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/ko/genesis-1/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

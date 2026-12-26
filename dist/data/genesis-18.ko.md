@@ -1,6 +1,6 @@
 # 창세기 18장
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -1206,7 +1206,7 @@ Counterargument (Korean): 한국어 번역이 원문 어순(‘떠나셨다 → 
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 18:1–33 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-18/
+Hansam Yang. Original Bible: Genesis 18:1–33 (ko), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/ko/genesis-18/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

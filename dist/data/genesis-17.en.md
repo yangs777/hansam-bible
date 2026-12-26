@@ -1,6 +1,6 @@
 # Genesis 17
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -990,7 +990,7 @@ Provisional selection; neither earliest wording nor completed specialist review 
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 17:1–27 (en), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/en/genesis-17/
+Hansam Yang. Original Bible: Genesis 17:1–27 (en), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/en/genesis-17/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

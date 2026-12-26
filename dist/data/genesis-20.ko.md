@@ -1,6 +1,6 @@
 # 창세기 20장
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -654,7 +654,7 @@ Final opinion (Korean original): 두 독립 초기안과 기존 교회PC 검토�
 
 Counterargument (Korean): 첫째, CACCHT SP7.5.0 사마리아 전사가 읽는 אלהים이 앞절(20:17) 및 창세기 20장 전반의 신명과 맞춘 후대 조화가 아니라 오히려 더 이른 히브리어 저본을 보존했고 WLC의 יהוה가 후대 변형일 가능성을 현재 열람 자료만으로 배제할 수 없다. 둘째, Swete 1901의 Κύριος는 번역 그리스어이고 현대 전체 비평장치(BHS/BHQ·괴팅겐)와 독립 원사본 영상을 직접 열람·대조하지 않았으므로 여호와 채택은 잠정적이다. 셋째, עָצֹר עָצַר는 '굳게/firmly' 같은 물리적·정도 강조보다 '실로·확실히/surely'라는 사실 확언일 수 있고, Swete의 ἔξωθεν('밖에서')은 별도 히브리어 부사 이문이 아니라 전치사 בְּעַד을 그리스어로 풀어 옮긴 것일 수 있다. 넷째, 히브리어 완료형 עָצַר와 כִּי 자체가 형태상 대과거를 표지하지 않으므로 단순 과거 인과 진술의 여지가 남으며, לְבֵית אֲבִימֶלֶךְ의 לְ도 소유('집안의') 외에 대상('집안에 대하여')으로 읽을 수 있다.
 
-이 절은 v0.4.73에 처음 실렸습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
+이 절은 v0.4.73에 처음 실렸고, 번역문은 그 뒤로 바뀌지 않았습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 
@@ -662,7 +662,7 @@ Counterargument (Korean): 첫째, CACCHT SP7.5.0 사마리아 전사가 읽는 �
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 20:1–18 (ko), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/ko/genesis-20/
+Hansam Yang. Original Bible: Genesis 20:1–18 (ko), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/ko/genesis-20/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

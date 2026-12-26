@@ -1,6 +1,6 @@
 # Genesis 5:1–32
 
-Hansam Yang · Original Bible · v0.4.73
+Hansam Yang · Original Bible · v0.4.74
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -1139,7 +1139,7 @@ Verse31 provisionally follows WLC777 against753 in the inspected Swete1901 p.9. 
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 5:1–32 (en), research pilot v0.4.73. https://yangs777.github.io/hansam-bible/en/genesis-5/
+Hansam Yang. Original Bible: Genesis 5:1–32 (en), research pilot v0.4.74. https://yangs777.github.io/hansam-bible/en/genesis-5/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
