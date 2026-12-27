@@ -1,6 +1,6 @@
 # 창세기 21장
 
-Hansam Yang · Original Bible · v0.4.75
+Hansam Yang · Original Bible · v0.4.76
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -946,7 +946,7 @@ Final opinion (Korean original): Gemini의 오늘 외에는 듣지 못했다와 
 
 Counterargument (Korean): יָדַעְתִּי의 완료형을 과거의 무지('알지 못했습니다')로 읽을 여지가 있고, לֹא שָׁמַעְתִּי בִּלְתִּי הַיּוֹם을 '오늘에야 처음'으로 옮기면 직역('오늘 외에는 듣지 못했다')보다 해석이 앞선다는 반론이 성립한다. 또한 הַדָּבָר הַזֶּה는 '이 말'로도 읽힐 수 있으며, Swete1901 34쪽 하단장치에 보이는 26절 소수 이문의 개별 사본 귀속과 현대 전체 비평장치가 아직 직접 대조되지 않았다.
 
-이 절은 v0.4.75에 처음 실렸습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
+이 절은 v0.4.75에 처음 실렸고, 번역문은 그 뒤로 바뀌지 않았습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 27 · HYB.GEN.021.027
 
@@ -982,7 +982,7 @@ Final opinion (Korean original): 세 초기안 모두 언약을 맺다이며 가
 
 Counterargument (Korean): כָּרַת בְּרִית의 문자적 이미지('언약을 자르다')가 희생 제의 배경을 시사한다는 주장이나, צֹאן וּבָקָר의 집합적 의미를 '작은 가축 떼와 소 떼'로 명시해야 한다는 반론이 가능하다. 또한 현대 비평장치와 독립 원사본 전면 대조를 직접 열람하지 못한 상태이므로 본문 확정은 잠정적이다.
 
-이 절은 v0.4.75에 처음 실렸습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
+이 절은 v0.4.75에 처음 실렸고, 번역문은 그 뒤로 바뀌지 않았습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 28 · HYB.GEN.021.028
 
@@ -1018,7 +1018,7 @@ Final opinion (Korean original): GPT·Claude는 새끼/어린 암양, Gemini 한
 
 Counterargument (Korean): כִּבְשֹׂת에 대해 본문이 정확한 월령을 주지 않으므로 '어린/새끼'를 덧붙이지 않고 '암양'으로만 옮기는 편이(Gemini 초기안 한국어) 더 절제되었다는 반론과, כִּבְשֹׂת הַצֹּאן을 '가운데서'라는 부분 전치사를 보태지 않고 '그 양 떼의'로 직역해야 한다는 반론이 성립한다.
 
-이 절은 v0.4.75에 처음 실렸습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
+이 절은 v0.4.75에 처음 실렸고, 번역문은 그 뒤로 바뀌지 않았습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 29 · HYB.GEN.021.029
 
@@ -1054,7 +1054,7 @@ Final opinion (Korean original): Claude의 무엇입니까보다 의미를 묻�
 
 Counterargument (Korean): 히브리어 원문(מָה הֵנָּה)에 '뜻'이나 '의미'에 해당하는 어휘가 없으므로, 기존 Claude안처럼 '무엇입니까 / What are ...?'로 직역해 독자에게 해석 여지를 남기는 편이 원문 보존에 더 충실하다는 반론이 가장 유력하다. 또한 Swete 34쪽 하단장치에 기록된 29절 소수 변이의 사본 귀속과 현대 비평장치가 미검증 상태다.
 
-이 절은 v0.4.75에 처음 실렸습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
+이 절은 v0.4.75에 처음 실렸고, 번역문은 그 뒤로 바뀌지 않았습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 30 · HYB.GEN.021.030
 
@@ -1090,7 +1090,7 @@ Final opinion (Korean original): GPT·Gemini·Claude의 단수증거 읽기를 �
 
 Counterargument (Korean): 직접 열람한 CACCHT SP7.5.0과 Swete1901 34쪽이 모두 '아브라함'을 명시하고 Swete가 ὦσιν(복수 동사)을 읽는 점은 더 이른 히브리어 전승이나 일관된 구문일 가능성을 남긴다. 반대로 WLC 내에서도 3인칭 여성 단수 תִּֽהְיֶה의 선행어가 일곱 마리 암양 전체의 수령 행위인지 술어 עֵדָה에 맞춘 것인지, 두 כִּי의 기능(화법 도입/이유절) 및 지시사 '이/these' 보충 여부는 해석이 갈린다.
 
-이 절은 v0.4.75에 처음 실렸습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
+이 절은 v0.4.75에 처음 실렸고, 번역문은 그 뒤로 바뀌지 않았습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 31 · HYB.GEN.021.031
 
@@ -1126,7 +1126,7 @@ Final opinion (Korean original): 초기안들의 지명음역·맹세 원인을 
 
 Counterargument (Korean): 고정 WLC의 קָרָא에는 명시적 주어가 없어 '그가/그는'으로 옮기면 비인칭적 명명('그곳이 브엘세바라 불렸다')이나 화자 특정의 모호성이 줄어들며, '브엘세바/Beer-sheba' 음역만으로는 본문 자체에서 '일곱(שֶׁבַע)'과 '맹세(נִשְׁבְּעוּ)'의 언어유희나 Swete1901의 번역형('맹세의 우물')이 드러나지 않는다. 또한 현대 BHS/BHQ·괴팅겐 비평장치와 독립 원사본 전체가 미열람 상태다.
 
-이 절은 v0.4.75에 처음 실렸습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
+이 절은 v0.4.75에 처음 실렸고, 번역문은 그 뒤로 바뀌지 않았습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 32 · HYB.GEN.021.032
 
@@ -1162,7 +1162,7 @@ Final opinion (Korean original): 모두 두 인물·귀환·블레셋지명을 �
 
 Counterargument (Korean): Swete1901 34쪽이 아비멜렉과 비골 사이에 '오코자트(Ὀχοζὰθ ὁ νυμφαγωγὸς αὐτοῦ)'를 더 읽고 있어, 이 긴 읽기가 후대 첨가가 아니라 더 이른 히브리어 전승을 반영했을 가능성을 배제할 수 없다. 또한 단수 동사 וַיָּקָם 뒤 복수 동사 וַיָּשֻׁבוּ로 이어지는 히브리어 수 일치 전환이나 '블레셋 땅'이라는 간결 지명 표현이 한국어·영어 본문에 반영되지 않았고, 현대 비평장치와 원사본 전면 대조도 미완료다.
 
-이 절은 v0.4.75에 처음 실렸습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
+이 절은 v0.4.75에 처음 실렸고, 번역문은 그 뒤로 바뀌지 않았습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 33 · HYB.GEN.021.033
 
@@ -1198,7 +1198,7 @@ Final opinion (Korean original): 초기 GPT·Gemini·Claude 모두 나무/영원
 
 Counterargument (Korean): 고정 WLC의 וַיִּטַּע와 וַיִּקְרָא에는 고유명 주어가 없으므로 '아브라함은/Abraham'을 본문에 드러낸 것은 SP와 Swete1901을 참조한 문맥 보충이다. 또한 Swete1901 34쪽이 'ἄρουραν'(경작지/밭)을 읽어 히브리어 전사의 אשל(나무·숲 vs 밭)과 실질적 차이를 보이며, tamarisk라는 영어 수종 특정과 '여호와' 앞 수식어 배치('영원하신 하나님 여호와' vs '여호와 곧 영원하신 하나님') 및 'אל עולם'의 음역('엘 올람')·'오랜 옛적의 하나님' 해석 여지가 남아 있다.
 
-이 절은 v0.4.75에 처음 실렸습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
+이 절은 v0.4.75에 처음 실렸고, 번역문은 그 뒤로 바뀌지 않았습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 34 · HYB.GEN.021.034
 
@@ -1234,7 +1234,7 @@ Final opinion (Korean original): Gemini의 거류하다와 GPT·Claude의 나그
 
 Counterargument (Korean): 한국어 본문의 '오랫동안'은 יָמִים רַבִּים의 관용적 의역으로 직역('여러 날 동안')이 전하는 복수 일수 표현을 약화시킬 수 있으며, '나그네로 살았다' 역시 '거류하였다/sojourned'에 비해 법적 체류자 어감이 다소 일반화될 수 있다. 또한 현대 비평장치와 독립 사본 영상의 전면 대조가 완료되지 않았다.
 
-이 절은 v0.4.75에 처음 실렸습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
+이 절은 v0.4.75에 처음 실렸고, 번역문은 그 뒤로 바뀌지 않았습니다. [전체 판본](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 
@@ -1242,7 +1242,7 @@ Counterargument (Korean): 한국어 본문의 '오랫동안'은 יָמִים ר�
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 21:1–34 (ko), research pilot v0.4.75. https://yangs777.github.io/hansam-bible/ko/genesis-21/
+Hansam Yang. Original Bible: Genesis 21:1–34 (ko), research pilot v0.4.76. https://yangs777.github.io/hansam-bible/ko/genesis-21/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
