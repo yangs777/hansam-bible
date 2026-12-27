@@ -1,6 +1,6 @@
 # Traducción al español en pausa: consulte la versión en inglés.
 
-Hansam Yang · Original Bible · v0.4.76
+Hansam Yang · Original Bible · v0.4.77
 
 Borrador de traducción asistido por IA · pendiente de revisión especializada y nativa
 
@@ -374,13 +374,373 @@ Counterargument (Korean): 한국어 잡다는 동물 도살과 달리 사람에�
 
 Este versículo apareció por primera vez en la edición v0.4.76. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
 
+## 11 · HYB.GEN.022.011
+
+Hebrew display (MT/WLC): וַיִּקְרָ֨א אֵלָ֜יו מַלְאַ֤ךְ יְהוָה֙ מִן־הַשָּׁמַ֔יִם וַיֹּ֖אמֶר אַבְרָהָ֣ם ׀ אַבְרָהָ֑ם וַיֹּ֖אמֶר הִנֵּֽנִי׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 12: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.11
+
+### Traducción seleccionada: mejor opción actual
+
+이중호명·하늘에서 부름·응답을 유지. 사자는 기존장 용어와 연결하며 영어 messenger는 angel과 가능한 번역차이이지 다른존재의 확정이 아니다. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 불러 말하였다 동사 명시 수용. 시간표현 그때가 반드시오역은 아니지만 간결하게 생략.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 극적 전환을 드러내는 최소 보충이다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정 WLC 본문은 방어 가능하므로 보류하지 않고 잠정 채택한다. 비교 검토 결과: (1) gpt_initial과 selected_proposal은 단순 서사 바우(וַיִּקְרָא)에 원문에 없는 시간 표지 '그때'/'Then'을 넣고 앞의 발화 동사 וַיֹּאמֶר('말하였다'/'and said')을 생략했다. (2) gemini_initial은 '불러 말하였다'/'called ... and said'로 두 동사를 보존했고 시간 어휘를 덧대지 않았으며, '여호와의 사자'/'angel of the LORD'를 제시했다. (3) church_existing은 'But'/'그때'로 바우를 역접·시점으로 과도하게 옮겼고(자체 strongest_objection_ko에서도 지적), 영어 신명에 YHWH를 썼다. (4) gpt_final은 사자/천사 및 messenger/angel이 존재 확정이 아닌 번역 차이임을 옳게 짚었으나 selected_proposal의 '그때'/'Then' 첨가와 첫 וַיֹּאמֶר 누락을 놓쳤고 strongest_objection_ko에 초기안 반론을 단순 병합했다. (5) selected_proposal의 각주는 이중 호명과 미열람 장치 공백을 정확히 밝히므로 유지하되, 번역문은 두 동사를 살리고 '그때'/'Then'을 제거하는 수정이 필요하다. 참고로 textual_basis가 기록한 Swete1901 35쪽 하단 장치의 αὐτῷ('그에게') 생략 변이는 현재 각주에 미포함이다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 이중호명·하늘에서 부름·응답을 유지. 사자는 기존장 용어와 연결하며 영어 messenger는 angel과 가능한 번역차이이지 다른존재의 확정이 아니다. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 불러 말하였다 동사 명시 수용. 시간표현 그때가 반드시오역은 아니지만 간결하게 생략.
+
+Counterargument (Korean): מַלְאַךְ יְהוָה는 한국어 독자에게 익숙한 '여호와의 천사' / 'the angel of the LORD'로 옮길 수 있고, הִנֵּנִי도 '내가 여기 있나이다' 또는 '예, 여기 있습니다'로 옮길 여지가 있다. 또한 서사 바우 연속(וַיִּקְרָא ... וַיֹּאמֶר)을 영어에서 'And'로 명시할지 무접속 서사로 둘지, Swete1901 35쪽 하단 장치의 αὐτῷ 생략을 각주에 추가할지가 쟁점으로 남는다.
+
+Este versículo apareció por primera vez en la edición v0.4.77. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 12 · HYB.GEN.022.012
+
+Hebrew display (MT/WLC): וַיֹּ֗אמֶר אַל־תִּשְׁלַ֤ח יָֽדְךָ֙ אֶל־הַנַּ֔עַר וְאַל־תַּ֥עַשׂ ל֖וֹ מְא֑וּמָּה כִּ֣י ׀ עַתָּ֣ה יָדַ֗עְתִּי כִּֽי־יְרֵ֤א אֱלֹהִים֙ אַ֔תָּה וְלֹ֥א חָשַׂ֛כְתָּ אֶת־בִּנְךָ֥ אֶת־יְחִידְךָ֖ מִמֶּֽנִּי׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 13: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.12
+
+### Traducción seleccionada: mejor opción actual
+
+두 금지와 이제알았다는 발화·외아들·내게서를 유지. Gemini가 평문주석을 מְאוּמָּה 표기와 연결한 주장은 주석이 특정단어를 지목하지 않으므로 기각. 원응답은 보존하고 장치 직접검증으로 쓰지 않는다. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 이유접속·내게서 표현 보완과까지 생략 수용.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 원문 어순을 따르고 둘째 절을 근거로 읽었다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정 WLC 본문을 잠정 유지한다. 비교 검토 결과: (1) gemini_initial은 WLC의 source_notes를 'מְאוּמָּה 표기 포함'과 연결했으나, 실제 원문 주석은 특정 단어를 전혀 지목하지 않으며 BHS 직접 검증 증거도 아니므로 해당 주장은 기각한다. (2) gpt_initial과 selected_proposal은 앞의 이유 접속사 כִּי('이는/~기 때문이다'/'for')를 영문·한글 모두에서 누락했고, 한글에는 원문에 없는 '까지'를 첨가했으며, מִמֶּנִּי('내게서')를 자체 의견서('내게서')와 달리 '내게'로 적고 한글에만 '사자가'를 보충했다(영문은 'He'). (3) church_existing은 영문에서 'for now I know'와 한글에서 '나에게서'를 지켰으나 한글 '이는'을 누락했음을 자체 반론으로 옳게 지적했다. (4) gpt_final은 gemini_initial의 12절 주석 연결 오류를 정확히 기각하고 selected_proposal 각주의 정확성을 확인했으나, selected_proposal 번역문의 כִּי 누락·'까지' 첨가·'내게' 오기를 거르지 못했다. (5) selected_proposal의 기존 각주는 사마리아 전사 יחידך, Swete1901 35쪽 '사랑하는 아들', 12절 주석의 비특정성 및 공백을 정확히 서술해 충분하므로 유지하고, 번역문만 정확히 수정한다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 두 금지와 이제알았다는 발화·외아들·내게서를 유지. Gemini가 평문주석을 מְאוּמָּה 표기와 연결한 주장은 주석이 특정단어를 지목하지 않으므로 기각. 원응답은 보존하고 장치 직접검증으로 쓰지 않는다. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 이유접속·내게서 표현 보완과까지 생략 수용.
+
+Counterargument (Korean): יָחִיד('외아들')는 서사상 이스마엘의 존재 때문에 '하나뿐인/유일한 아들'이나 70인역('사랑하는 아들') 읽기가 거론되며, וְלֹא חָשַׂכְתָּ는 이유('since'/'-었으니')가 아니라 '그리고 아끼지 않았다'는 병렬·대등절로도 읽힌다. 또한 וַיֹּאמֶר의 화자 전환을 한글에서 '그가' 대신 '사자가'로 명시할지, Swete1901 35쪽 하단 장치의 12절 어순 변이 주석을 각주에 추가할지도 반론 여지다.
+
+Este versículo apareció por primera vez en la edición v0.4.77. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 13 · HYB.GEN.022.013
+
+Hebrew display (MT/WLC): וַיִּשָּׂ֨א אַבְרָהָ֜ם אֶת־עֵינָ֗יו וַיַּרְא֙ וְהִנֵּה־אַ֔יִל אַחַ֕ר נֶאֱחַ֥ז בַּסְּבַ֖ךְ בְּקַרְנָ֑יו וַיֵּ֤לֶךְ אַבְרָהָם֙ וַיִּקַּ֣ח אֶת־הָאַ֔יִל וַיַּעֲלֵ֥הוּ לְעֹלָ֖ה תַּ֥חַת בְּנֽוֹ׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 14: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.13
+
+### Traducción seleccionada: mejor opción actual
+
+세모델 뒤에읽기와 실제확인 사마리아 אחד·Swete한마리를 대조. WLC어려운읽기를 잠정유지하고 대안·숫양 뿔·덤불과 이름추가 차이는 각주. 특정희생신학은 번역에 추가하지 않음. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 보라를별도명시하는직역권고는선택가능하지만보니/보았다의자연스러운제시를유지. 시간부사대안·한마리분류사각주보완수용.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): WLC(אַחַר)를 따르고 칠십인역 읽기를 각주로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 어려운 고정 본문 אַחַר('뒤에')를 보류하지 않고 잠정 유지한다. 비교 검토 결과: (1) gpt_initial과 selected_proposal은 '뒤에'/'behind him'을 유지하고 한글 '한 마리'가 אֶחָד 채택이 아닌 자연스러운 개체 표현임을 전제하나, selected_proposal 번역문에서 וְהִנֵּה('보라')가 '보니'/'saw' 속에 함축되었다. (2) gemini_initial은 '보라'/'behold'를 살리고 אַחַר의 시간적 읽기('그 뒤에')를 짚었으며 초기 단계에서 미열람 증인을 증거로 삼지 않은 점이 타당했다. (3) church_existing은 '보라'/'behold'를 유지하고 사마리아·고대 사본 미확인을 솔직히 밝혔다. (4) gpt_final은 직접 열람한 CACCHT אחד와 Swete1901 κριὸς εἷς를 대조한 점은 옳으나, strongest_objection_ko에 gemini_initial의 구문구('타 사본·고대 역본·비평장치는 현재 미열람')를 그대로 붙여 넣어 textual_basis의 실제 열람 기록과 모순을 빚었다. (5) selected_proposal의 기존 각주는 충분한 근거를 담고 있으므로 삭제하지 않고 유지하되, 영어 'One'의 지시 모호성('The reading "one" (אחד)')과 시간 부사 읽기('그 뒤에') 및 한글 '한 마리'가 אֶחָד 채택이 아님을 보완한다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 세모델 뒤에읽기와 실제확인 사마리아 אחד·Swete한마리를 대조. WLC어려운읽기를 잠정유지하고 대안·숫양 뿔·덤불과 이름추가 차이는 각주. 특정희생신학은 번역에 추가하지 않음. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 보라를별도명시하는직역권고는선택가능하지만보니/보았다의자연스러운제시를유지. 시간부사대안·한마리분류사각주보완수용.
+
+Counterargument (Korean): 전치사 אַחַר가 대명사 접미어 없이 공간 부사('뒤에')로 쓰이는 구문이 드물어 시간 부사('그 뒤에/후에')로 읽어야 한다는 반론과, 직접 열람한 CACCHT 사마리아 전사(אחד) 및 Swete1901 35쪽(κριὸς εἷς)이 ר/ד 자음 차이에 따른 고대 읽기('한 마리')를 보존했을 가능성이 가장 강력한 반론이다. 또한 וְהִנֵּה('보라'/'behold')와 בַּסְּבַךְ의 정관사, בְּנוֹ의 소유격('자기 아들')이 번역에서 약화되었다는 지적도 가능하다.
+
+Este versículo apareció por primera vez en la edición v0.4.77. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 14 · HYB.GEN.022.014
+
+Hebrew display (MT/WLC): וַיִּקְרָ֧א אַבְרָהָ֛ם שֵֽׁם־הַמָּק֥וֹם הַה֖וּא יְהוָ֣ה ׀ יִרְאֶ֑ה אֲשֶׁר֙ יֵאָמֵ֣ר הַיּ֔וֹם בְּהַ֥ר יְהוָ֖ה יֵרָאֶֽה׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 15: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.14
+
+### Traducción seleccionada: mejor opción actual
+
+Gemini·Claude의 보다/보이다 대안과 GPT마련하다를 대조.8절 문맥연결로 마련하다/마련되다를 잠정선택하고 나타나다 대안 및 그리스어시제·주어차이를 공개. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 마련의잠정선택유지. 독립초기안의미열람주장은당시상태이며현재근거는직접열람기록으로정정.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 세 언어를 "보다/보이다"로 맞추고 다른 뜻은 각주로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정 WLC 본문과 selected_proposal을 잠정 채택한다. 비교 검토 결과: (1) gpt_initial과 selected_proposal은 22장 8절의 문맥적 연속성을 살려 יִרְאֶה/יֵרָאֶה를 '마련하신다'/'마련될 것이다'('provide'/'will be provided')로 옮겼고, ראה 어근의 기본 시각 의미('보다/보이다/나타나다')와 Swete1901 35쪽의 시제·주어 차이(Κύριος ἴδεν; Κύριος ὤφθη)를 각주에 투명하게 공개했다. (2) gemini_initial과 church_existing은 '보다/보이다'로 어근 반복과 능동·니팔 대조를 직역했으나 8절과의 의미 연결은 간접적이다. (3) gpt_final은 8절 연결과 대안·그리스어 차이를 잘 요약했으나, strongest_objection_ko에 gemini_initial의 구문구('타 역본·장치는 현재 미열람')를 그대로 남겨 textual_basis의 실제 Swete1901·CACCHT 열람 기록과 충돌한다. (4) selected_proposal의 본문과 각주는 언어, 증인 주장, 공백 공개 면에서 오류가 없으므로 수정 없이 유지한다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): Gemini·Claude의 보다/보이다 대안과 GPT마련하다를 대조.8절 문맥연결로 마련하다/마련되다를 잠정선택하고 나타나다 대안 및 그리스어시제·주어차이를 공개. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 마련의잠정선택유지. 독립초기안의미열람주장은당시상태이며현재근거는직접열람기록으로정정.
+
+Counterargument (Korean): 둘 다 ראה 어근을 공유하는 지명 말놀이를 '마련하다/마련되다'로 옮기면 본문 표면의 '보다/나타나다' 시각 이미지와 전통 관용 음역 '여호와 이레'가 가려진다. 또한 마소라 모음 이전 자음 본문 יראה를 비인칭·능동('사람이 여호와의 산에서 본다/뵙는다')으로 읽거나, Swete1901 35쪽처럼 후반부 주어를 명시된 여호와('여호와께서 나타나셨다')로 읽는 대안이 강력하다.
+
+Este versículo apareció por primera vez en la edición v0.4.77. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 15 · HYB.GEN.022.015
+
+Hebrew display (MT/WLC): וַיִּקְרָ֛א מַלְאַ֥ךְ יְהוָ֖ה אֶל־אַבְרָהָ֑ם שֵׁנִ֖ית מִן־הַשָּׁמָֽיִם׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 16: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.15
+
+### Traducción seleccionada: mejor opción actual
+
+Gemini·Claude의 독립종결 제안을 수용해 문장을 완결. 두번째사자가 아닌 두번째호출임을 유지. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 독립종결유지.절경계를잇는문체도가능하며오류로단정하지않음.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 직역.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정 WLC 본문과 selected_proposal을 잠정 채택한다. 비교 검토 결과: (1) gpt_initial은 16절과의 연속을 의식해 '불러'와 마침표 없는 미완결 영문으로 끝내는 오류가 있었다. (2) gemini_initial은 한글·영문 모두 독립 문장으로 완결했다. (3) church_existing은 한글은 완결했으나 영문 끝 마침표가 누락되었고 strongest_objection_ko를 '없음.'으로 처리해 절 경계 연속성 쟁점을 생략했다. (4) gpt_final은 독립 종결 수용과 '두 번째 부름'(두 번째 사자가 아님) 유지를 옳게 판정했으나 strongest_objection_ko에 초기안 반론들을 그대로 접합했다. (5) selected_proposal은 한글·영문 모두 완결되고 누락이 없으며, 각주도 고정 히브리어와 직접 열람한 Swete1901 35쪽 일치 및 공백을 정확히 밝히므로 그대로 채택한다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): Gemini·Claude의 독립종결 제안을 수용해 문장을 완결. 두번째사자가 아닌 두번째호출임을 유지. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 독립종결유지.절경계를잇는문체도가능하며오류로단정하지않음.
+
+Counterargument (Korean): 서사 바우(וַיִּקְרָא)의 연결 기능('And'/'그리고')을 번역에서 생략한 점과, 15절과 16절의 발화 도입('불러 말하였다')이 절 경계를 가로지르므로 마침표로 끊지 않고 연결어미·쉼표로 잇는 편이 낭독 흐름에 자연스럽다는 반론이 가능하다.
+
+Este versículo apareció por primera vez en la edición v0.4.77. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 16 · HYB.GEN.022.016
+
+Hebrew display (MT/WLC): וַיֹּ֕אמֶר בִּ֥י נִשְׁבַּ֖עְתִּי נְאֻם־יְהוָ֑ה כִּ֗י יַ֚עַן אֲשֶׁ֤ר עָשִׂ֨יתָ֙ אֶת־הַדָּבָ֣ר הַזֶּ֔ה וְלֹ֥א חָשַׂ֖כְתָּ אֶת־בִּנְךָ֥ אֶת־יְחִידֶֽךָ׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 17: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.16
+
+### Traducción seleccionada: mejor opción actual
+
+수행맹세의 현재표현과 이유절을17절에 연결.초기안의 맹세후치로 한국어연결이 어색하여 원문의맹세먼저로 복구.사마리아ממני·그리스어나때문에추가는 각주. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 까지생략·this thing·12절본문명시수용. 영어신명YHWH복구권고는기각: 기존공개22장영어는the LORD이며기존Claude초안이현행영어규칙을정하지않음. 실제원응답보존.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 수행 완료는 현재로 옮겨도 뜻이 같다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정 WLC 저본을 보류하지 않고 잠정 채택한 방향은 타당하다. 초기안·기존안·최종안 대조 결과, gpt_initial은 맹세 문장을 이유절 뒤로 후치해 원문 통사 호흡을 흐렸고, gpt_final과 selected_proposal이 이를 원문 어순('여호와의 말이다. 내가 나 자신을 두고 맹세한다')으로 복구한 점은 타당하다. 다만 selected_proposal은 두 가지 수정이 필요하다. 첫째, church_existing(기존 Claude안)의 영어 신명 표기('YHWH')와 AGENTS.md의 기존 영어 표기 유지 원칙에도 불구하고 selected_proposal과 두 초기안이 'the LORD'로 바꾼 점은 규칙 위반이므로 'YHWH'로 복구해야 한다. 둘째, 한국어의 '네 외아들까지'는 히브리어(אֶת־בִּנְךָ אֶת־יְחִידֶךָ)에 없는 '까지'를 덧붙였고, 영어의 'this'는 הַדָּבָר הַזֶּה의 'thing'을 생략했으므로(gemini_initial·church_existing의 '네 외아들을'/'this thing'이 정확) 수정한다. 한편 각주의 '12절과 맞춘 확장 가능성'은 22:12 성경 본문(ממני)을 가리키며, upstream_note_review의 12절 주석은 특정 단어를 지목하지 않는 BHS/레닌그라드 사본 충실성 일반 진술임에 유의해 각주 문구를 '12절 본문'으로 명확히 한다. 사마리아 전사(ממני)와 Swete1901 35쪽(나 때문에)의 직접 열람 근거는 유지하되, Swete1901의 '사랑하는 아들'(τοῦ ἀγαπητοῦ)은 22:11–20 PDF 직접 열람 범위에 포함되나 textual_basis.short_excerpts에는 별도 발췌가 없음을 염두에 둔다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 수행맹세의 현재표현과 이유절을17절에 연결.초기안의 맹세후치로 한국어연결이 어색하여 원문의맹세먼저로 복구.사마리아ממני·그리스어나때문에추가는 각주. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 까지생략·this thing·12절본문명시수용. 영어신명YHWH복구권고는기각: 기존공개22장영어는the LORD이며기존Claude초안이현행영어규칙을정하지않음. 실제원응답보존.
+
+Counterargument (Korean): 직접 열람한 CACCHT SP7.5.0(ממני 추가)와 Swete1901 35쪽(δι' ἐμέ '나 때문에' 추가, '사랑하는 아들')이 12절 본문에 맞춘 조화가 아니라 더 이른 문구를 보존했을 가능성, 수행 완료형 נִשְׁבַּעְתִּי를 과거 시제('I have sworn' / '내가 맹세하였다', church_existing·gemini_initial 방식)로 옮기자는 견해, נְאֻם־יְהוָה를 맹세 문장 중간이나 뒤에 삽입구로 두자는 어순 반론, 그리고 כִּי יַעַן אֲשֶׁר를 16절 안에서 종결하자는 구두점 반론이 존재한다. 또한 Swete1901의 '사랑하는 아들'은 22:11–20 본문 직접 열람에서 확인 가능한 내용이나 textual_basis의 short_excerpts에 명시 발췌되지는 않았다.
+
+Este versículo apareció por primera vez en la edición v0.4.77. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 17 · HYB.GEN.022.017
+
+Hebrew display (MT/WLC): כִּֽי־בָרֵ֣ךְ אֲבָרֶכְךָ֗ וְהַרְבָּ֨ה אַרְבֶּ֤ה אֶֽת־זַרְעֲךָ֙ כְּכוֹכְבֵ֣י הַשָּׁמַ֔יִם וְכַח֕וֹל אֲשֶׁ֖ר עַל־שְׂפַ֣ת הַיָּ֑ם וְיִרַ֣שׁ זַרְעֲךָ֔ אֵ֖ת שַׁ֥עַר אֹיְבָֽיו׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 18: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.17
+
+### Traducción seleccionada: mejor opción actual
+
+강조·집합후손·성문읽기를 유지.영어복수후손과their의 호응은 집합명사자연화이며 단수문법만으로 한개인을확정하지 않음.그리스어도시들은각주. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 문법단수정보각주추가수용.집합후손의영어their는정당한자연화라his강제권고는기각하고복수후손을유지.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 집합명사 זֶרַע를 받는 단수 접미사이다. 개인/집단 해석 차이는 각주로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정 WLC 본문과 Swete1901 35쪽(τὰς πόλεις, 적들의 도시들)·CACCHT SP7.5.0(שער איביו, 원수들의 성문 단수)의 직접 열람 근거를 반영해 본문에 '성문'을 잠정 유지한 것은 적절하다. 그러나 영어 번역과 각주에 수정이 필요하다. gpt_initial·gpt_final·selected_proposal은 영어에서 'your descendants ... their enemies'를 택하고 첫 문장과 둘째 문장 사이의 접속사 'And'(וְיִרַשׁ)를 생략하였다. 반면 church_existing(기존 Claude안)과 gemini_initial은 히브리어 단수 집합명사 זֶרַע, 3인칭 단수 동사 וְיִרַשׁ, 3인칭 단수 접미사 אֹיְבָיו('his enemies')에 맞춰 'your offspring ... And your offspring shall/will possess the gate of his enemies'를 택했다. 'offspring'은 영어에서 단·복수 집합 의미를 모두 수용하면서도 אֹיְבָיו의 단수 문법을 지우지 않으므로 'descendants / their'로 복수화하는 것보다 원문 충실도가 높다. 또한 selected_proposal의 각주는 단수 동사와 단수 접미사 אֹיְבָיו('그의 원수들') 존재 자체를 누락하였으므로 기존 각주 내용을 삭제하지 않고 해당 문법 정보와 'descendants / their enemies' 집합 복수 해석 대안을 보완한다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 강조·집합후손·성문읽기를 유지.영어복수후손과their의 호응은 집합명사자연화이며 단수문법만으로 한개인을확정하지 않음.그리스어도시들은각주. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 문법단수정보각주추가수용.집합후손의영어their는정당한자연화라his강제권고는기각하고복수후손을유지.
+
+Counterargument (Korean): 집합명사 זֶרַע를 문맥상 다수의 후손('descendants ... their enemies', gpt_initial·gpt_final·selected_proposal)으로 자연스럽게 복수 호응시키자는 반론과, 반대로 한국어까지 '네 씨'로 직역해(church_existing) 단수·메시아적 함의를 더 강하게 열어 두자는 반론이 맞선다. 또한 Swete1901 35쪽의 복수 '도시들'(τὰς πόλεις)이나 '성읍' 환유 의역, 두 부정사 절대형 강조 구문('복을 주고 또 주며 / 번성하게 하고 또 번성하게 하여')의 대칭 리듬 반영 여부가 반론으로 제기될 수 있다.
+
+Este versículo apareció por primera vez en la edición v0.4.77. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 18 · HYB.GEN.022.018
+
+Hebrew display (MT/WLC): וְהִתְבָּרֲכ֣וּ בְזַרְעֲךָ֔ כֹּ֖ל גּוֹיֵ֣י הָאָ֑רֶץ עֵ֕קֶב אֲשֶׁ֥ר שָׁמַ֖עְתָּ בְּקֹלִֽי׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 19: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.18
+
+### Traducción seleccionada: mejor opción actual
+
+Claude·Gemini재귀와 GPT수동수혜를 실제대조.히트파엘만으로 모든수동해석이불가능하지 않으며 Swete수동·복약속문맥으로복받다를잠정유지.재귀의 강한반론과불확실성을절각주에공개. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 목소리와접속사보완수용. 그러나Swete35쪽에땅의가있다는Gemini주장은직접본스캔의πάντα τὰ ἔθνη, ἀνθ᾽ ὧν과불일치하여기각. 해당판본의땅의부재각주는근거가있어유지. 다른그리스어판본의분포는미검증. 네말에라는지적도후보는내말에였으므로모델의오기. 초기안의반론과현재증거를구별.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 히트파엘 형태를 따라 재귀로 두고 수동 읽기는 각주로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 히트파엘 הִתְבָּרֲכוּ 해석을 두고 church_existing(기존 Claude안)·gemini_initial은 형태론을 따라 재귀('스스로 복을 빌 것이다' / 'bless themselves')를 택한 반면, gpt_initial·gpt_final·selected_proposal은 Swete1901의 수동태(ἐνευλογηθήσονται)와 축복 약속 문맥을 근거로 수동('복을 받을 것이다' / 'will be blessed')을 잠정 채택하고 재귀 해석을 각주에 두었다. 방어 가능한 양립 읽기 중 하나를 본문에 두고 다른 읽기를 각주로 공개하는 원칙에 따라 수동 번역을 잠정 유지하되, selected_proposal에서 두 가지 명백한 오류·누락을 수정해야 한다. 첫째, 각주에서 '그리스어는 모든 민족들이라 하고 WLC의 땅의는 명시하지 않는다'('Greek has all nations without WLC’s explicit of the earth')라고 주장한 부분은 textual_basis(Swete1901 발췌는 18 ἐνευλογηθήσονται만 확인)에 전혀 근거가 없는 미확인·오류 증인 주장이며, 실제로도 칠십인역 창세기 22:18 본문(πάντα τὰ ἔθνη τῆς γῆς)에는 '땅의'(τῆς γῆς)가 존재하므로 반드시 삭제해야 한다. 둘째, 한국어 본문의 '네 말에'는 원문 בְּקֹלִי의 '목소리' 의미를 빠뜨려 영어('my voice') 및 각주('내 목소리를 듣다')와 어긋나므로 church_existing·gemini_initial처럼 '내 목소리에'로 수정한다. 영어도 17절과 맞춘 'your offspring' 및 접속사 'And'를 복구한다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): Claude·Gemini재귀와 GPT수동수혜를 실제대조.히트파엘만으로 모든수동해석이불가능하지 않으며 Swete수동·복약속문맥으로복받다를잠정유지.재귀의 강한반론과불확실성을절각주에공개. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 목소리와접속사보완수용. 그러나Swete35쪽에땅의가있다는Gemini주장은직접본스캔의πάντα τὰ ἔθνη, ἀνθ᾽ ὧν과불일치하여기각. 해당판본의땅의부재각주는근거가있어유지. 다른그리스어판본의분포는미검증. 네말에라는지적도후보는내말에였으므로모델의오기. 초기안의반론과현재증거를구별.
+
+Counterargument (Korean): 창세기 12:3·18:18·28:14의 니팔형(נִבְרְכוּ)과 달리 22:18·26:4는 의도적으로 히트파엘(הִתְבָּרֲכוּ)을 사용하므로, '복을 받을 것이다'(수동)가 아니라 '네 자손을 본보기로 들어 스스로 복을 빌 것이다'(재귀, church_existing·gemini_initial 채택)로 본문을 옮겨야 한다는 형태·통사적 반론이 매우 유력하다. 또한 전치사 בְ(בְזַרְעֲךָ)를 수단('통하여')이 아니라 기준·표본('네 자손 안에서/이름으로')으로 옮겨야 한다는 반론도 가능하다.
+
+Este versículo apareció por primera vez en la edición v0.4.77. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 19 · HYB.GEN.022.019
+
+Hebrew display (MT/WLC): וַיָּ֤שָׁב אַבְרָהָם֙ אֶל־נְעָרָ֔יו וַיָּקֻ֛מוּ וַיֵּלְכ֥וּ יַחְדָּ֖ו אֶל־בְּאֵ֣ר שָׁ֑בַע וַיֵּ֥שֶׁב אַבְרָהָ֖ם בִּבְאֵ֥ר שָֽׁבַע׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 20: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.19
+
+### Traducción seleccionada: mejor opción actual
+
+아브라함단수복귀·일어남복수·거주를유지.종들은3·5절과문맥상통일하며법적신분특정아님.이삭미명시를죽음·별도행로로메우지 않음. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 문맥상종들유지. 법적신분을특정하지않는어휘폭은이미3절각주에보존.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 원문대로 둔다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 고정 WLC의 3인칭 단수 '돌아왔다'(וַיָּשָׁב אַבְרָהָם)와 3인칭 복수 '일어나 함께 갔다'(וַיָּקֻמוּ וַיֵּלְכ֥וּ יַחְדָּו)를 추론으로 메우지 않고 그대로 보존한 점에서 두 초기안·church_existing(기존 Claude안)·gpt_final·selected_proposal의 본문 판단이 일치하며 타당하다. 어휘 면에서는 church_existing('젊은 종들'/'young men')과 gemini_initial('젊은이들'/'young men')이 נְעָרָיו의 연령·범주를 보존한 반면 gpt_initial·gpt_final·selected_proposal은 '종들'/'servants'를 택했다. 문맥상 수행원을 뜻하는 방어 가능한 선택이나 법적 신분을 과도하게 좁힐 여지는 있다. 각주의 Swete1901 35쪽 '맹세의 우물' 의역 언급은 22:11–20 보존 PDF 직접 열람 범위에 해당하나 textual_basis.short_excerpts에 해당 구절이 별도 발췌되지는 않았음에 유의한다. 본문 의미 누락이나 허위 증인 주장이 없으므로 기존 본문과 충분한 각주를 유지한다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 아브라함단수복귀·일어남복수·거주를유지.종들은3·5절과문맥상통일하며법적신분특정아님.이삭미명시를죽음·별도행로로메우지 않음. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 문맥상종들유지. 법적신분을특정하지않는어휘폭은이미3절각주에보존.
+
+Counterargument (Korean): נְעָרָיו를 '종들'/'servants'로 옮기면 3·5·12절의 נַעַר와 어휘적 연결이 약화되고 노예·하인이라는 법적 신분을 과도하게 특정할 수 있으므로 '젊은 종들'/'young men'(church_existing) 또는 '시종들'이 낫다는 반론이 있다. 또한 영어 번역에서 서두 접속사 וַ('So'/'And')를 생략한 점과, 이삭 미명시에 관해 5절('우리가 돌아오리라')과의 문맥 관계를 더 명시해야 한다는 의견도 가능하다. Swete1901의 '맹세의 우물' 읽기는 textual_basis 요약 발췌 목록(short_excerpts)에는 별도 기재되지 않았다.
+
+Este versículo apareció por primera vez en la edición v0.4.77. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 20 · HYB.GEN.022.020
+
+Hebrew display (MT/WLC): וַיְהִ֗י אַחֲרֵי֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וַיֻּגַּ֥ד לְאַבְרָהָ֖ם לֵאמֹ֑ר הִ֠נֵּה יָלְדָ֨ה מִלְכָּ֥ה גַם־הִ֛וא בָּנִ֖ים לְנָח֥וֹר אָחִֽיךָ׃
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Nota 21: Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.20
+
+### Traducción seleccionada: mejor opción actual
+
+밀가도와형제중립호칭·아들들을유지.초기두언어에서생략한보라를보십시오/Look으로복원.다음절이름을당겨넣지않음. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 보십시오복원·형제중립·아들들유지.23절리브가가본절아들들의직접목록에포함된다는모델반론은손녀관계와혼동하므로기각.
+
+#### Claude, church PC worker
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): "아들들"로 두었다. אָח는 "형제"로 두어 손위·손아래를 정하지 않았다.
+
+#### gemini-4-hydrogen-high
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): gpt_initial이 감탄·제시사 הִנֵּה를 한국어·영어에서 모두 누락했던 오류를 gpt_final과 selected_proposal이 '보십시오'/'Look'으로 복구한 점은 타당하다. 또한 church_existing(기존 Claude안)과 gemini_initial처럼 아브라함과 나홀의 출생 서열을 추측하지 않고 '당신의 형제 나홀'로 중립 유지한 점, 21–24절의 이름과 숫자를 앞당겨 보충하지 않은 점, WLC·직접 열람한 CACCHT SP7.5.0·Swete1901 36쪽의 일치와 접근 공백을 각주에 투명하게 밝힌 점이 모두 충실하다. 본문과 각주에 언어 오류·증인 허위 주장·의미 누락이 없으므로 그대로 잠정 채택한다.
+
+#### GPT, current Codex editorial session
+
+Traducción al español en pausa: por ahora se traducen primero el coreano y el inglés. Consulte la versión en inglés.
+
+Final opinion (Korean original): 밀가도와형제중립호칭·아들들을유지.초기두언어에서생략한보라를보십시오/Look으로복원.다음절이름을당겨넣지않음. 실제열람 근거와 접근공백을 유지한 잠정선택. 실제Gemini최종대조: 보십시오복원·형제중립·아들들유지.23절리브가가본절아들들의직접목록에포함된다는모델반론은손녀관계와혼동하므로기각.
+
+Counterargument (Korean): בָּנִים을 '아들들'/'sons' 대신 포괄적 '자녀들'/'children'(23절 리브가 포함)으로 옮기자는 반론(church_existing 언급), הִנֵּה와 הַדְּבָרִים הָאֵלֶּה를 '보라/Behold'와 'these things'(church_existing·gemini_initial)로 옮기자는 문체 반론, 그리고 한국어 인용문 경어법('당신의 형제' 하십시오체 대 평서·해라체) 통일 요구가 제기될 수 있다.
+
+Este versículo apareció por primera vez en la edición v0.4.77. [Todas las ediciones](https://yangs777.github.io/hansam-bible/data/releases/)
+
 ## Notes
 
 Traducción al español en pausa: consulte la versión en inglés.
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 22:1–10 (es), research pilot v0.4.76. https://yangs777.github.io/hansam-bible/es/genesis-22/
+Hansam Yang. Original Bible: Genesis 22:1–20 (es), research pilot v0.4.77. https://yangs777.github.io/hansam-bible/es/genesis-22/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
