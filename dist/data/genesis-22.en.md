@@ -1,12 +1,12 @@
 # Genesis 22
 
-Hansam Yang · Original Bible · v0.4.77
+Hansam Yang · Original Bible · v0.4.78
 
 AI-assisted translation draft · specialist and native-language review pending
 
 This is a research draft. It does not claim discovery of an autograph or a complete reconstruction of the earliest text.
 
-Genesis 22:1–20: Abraham’s test, the ram offered in Isaac’s place, the promise by oath, and news of Nahor’s family.
+Genesis 22:1–24: Abraham’s test, the ram offered in Isaac’s place, the promise by oath, and news of Nahor’s family.
 
 Basis: 고정 WLC4.20/OSHB를 잠정저본으로 선택. GPT·Gemini 한국어·영어 독립초기안·실제최종 교차·난구검토와 기존 Claude, church PC worker 대조. Swete1901 I34–35쪽 본문·한정장치와 CACCHT SP7.5.0 학술자음전사 직접열람. 레닌그라드12r 핵심자음 한정확인은 같은저본 사본전통 대조. 다른읽기·선택사유·접근공백은 절각주. 현대 전체장치·독립 원사본 전면대조·인간전문가검수 미완료.
 
@@ -408,7 +408,7 @@ Final opinion (Korean original): 이중호명·하늘에서 부름·응답을 �
 
 Counterargument (Korean): מַלְאַךְ יְהוָה는 한국어 독자에게 익숙한 '여호와의 천사' / 'the angel of the LORD'로 옮길 수 있고, הִנֵּנִי도 '내가 여기 있나이다' 또는 '예, 여기 있습니다'로 옮길 여지가 있다. 또한 서사 바우 연속(וַיִּקְרָא ... וַיֹּאמֶר)을 영어에서 'And'로 명시할지 무접속 서사로 둘지, Swete1901 35쪽 하단 장치의 αὐτῷ 생략을 각주에 추가할지가 쟁점으로 남는다.
 
-This verse first appeared in v0.4.77. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.77, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 12 · HYB.GEN.022.012
 
@@ -444,7 +444,7 @@ Final opinion (Korean original): 두 금지와 이제알았다는 발화·외아
 
 Counterargument (Korean): יָחִיד('외아들')는 서사상 이스마엘의 존재 때문에 '하나뿐인/유일한 아들'이나 70인역('사랑하는 아들') 읽기가 거론되며, וְלֹא חָשַׂכְתָּ는 이유('since'/'-었으니')가 아니라 '그리고 아끼지 않았다'는 병렬·대등절로도 읽힌다. 또한 וַיֹּאמֶר의 화자 전환을 한글에서 '그가' 대신 '사자가'로 명시할지, Swete1901 35쪽 하단 장치의 12절 어순 변이 주석을 각주에 추가할지도 반론 여지다.
 
-This verse first appeared in v0.4.77. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.77, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 13 · HYB.GEN.022.013
 
@@ -480,7 +480,7 @@ Final opinion (Korean original): 세모델 뒤에읽기와 실제확인 사마�
 
 Counterargument (Korean): 전치사 אַחַר가 대명사 접미어 없이 공간 부사('뒤에')로 쓰이는 구문이 드물어 시간 부사('그 뒤에/후에')로 읽어야 한다는 반론과, 직접 열람한 CACCHT 사마리아 전사(אחד) 및 Swete1901 35쪽(κριὸς εἷς)이 ר/ד 자음 차이에 따른 고대 읽기('한 마리')를 보존했을 가능성이 가장 강력한 반론이다. 또한 וְהִנֵּה('보라'/'behold')와 בַּסְּבַךְ의 정관사, בְּנוֹ의 소유격('자기 아들')이 번역에서 약화되었다는 지적도 가능하다.
 
-This verse first appeared in v0.4.77. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.77, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 14 · HYB.GEN.022.014
 
@@ -516,7 +516,7 @@ Final opinion (Korean original): Gemini·Claude의 보다/보이다 대안과 GP
 
 Counterargument (Korean): 둘 다 ראה 어근을 공유하는 지명 말놀이를 '마련하다/마련되다'로 옮기면 본문 표면의 '보다/나타나다' 시각 이미지와 전통 관용 음역 '여호와 이레'가 가려진다. 또한 마소라 모음 이전 자음 본문 יראה를 비인칭·능동('사람이 여호와의 산에서 본다/뵙는다')으로 읽거나, Swete1901 35쪽처럼 후반부 주어를 명시된 여호와('여호와께서 나타나셨다')로 읽는 대안이 강력하다.
 
-This verse first appeared in v0.4.77. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.77, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 15 · HYB.GEN.022.015
 
@@ -552,7 +552,7 @@ Final opinion (Korean original): Gemini·Claude의 독립종결 제안을 수용
 
 Counterargument (Korean): 서사 바우(וַיִּקְרָא)의 연결 기능('And'/'그리고')을 번역에서 생략한 점과, 15절과 16절의 발화 도입('불러 말하였다')이 절 경계를 가로지르므로 마침표로 끊지 않고 연결어미·쉼표로 잇는 편이 낭독 흐름에 자연스럽다는 반론이 가능하다.
 
-This verse first appeared in v0.4.77. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.77, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 16 · HYB.GEN.022.016
 
@@ -588,7 +588,7 @@ Final opinion (Korean original): 수행맹세의 현재표현과 이유절을17�
 
 Counterargument (Korean): 직접 열람한 CACCHT SP7.5.0(ממני 추가)와 Swete1901 35쪽(δι' ἐμέ '나 때문에' 추가, '사랑하는 아들')이 12절 본문에 맞춘 조화가 아니라 더 이른 문구를 보존했을 가능성, 수행 완료형 נִשְׁבַּעְתִּי를 과거 시제('I have sworn' / '내가 맹세하였다', church_existing·gemini_initial 방식)로 옮기자는 견해, נְאֻם־יְהוָה를 맹세 문장 중간이나 뒤에 삽입구로 두자는 어순 반론, 그리고 כִּי יַעַן אֲשֶׁר를 16절 안에서 종결하자는 구두점 반론이 존재한다. 또한 Swete1901의 '사랑하는 아들'은 22:11–20 본문 직접 열람에서 확인 가능한 내용이나 textual_basis의 short_excerpts에 명시 발췌되지는 않았다.
 
-This verse first appeared in v0.4.77. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.77, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 17 · HYB.GEN.022.017
 
@@ -624,7 +624,7 @@ Final opinion (Korean original): 강조·집합후손·성문읽기를 유지.�
 
 Counterargument (Korean): 집합명사 זֶרַע를 문맥상 다수의 후손('descendants ... their enemies', gpt_initial·gpt_final·selected_proposal)으로 자연스럽게 복수 호응시키자는 반론과, 반대로 한국어까지 '네 씨'로 직역해(church_existing) 단수·메시아적 함의를 더 강하게 열어 두자는 반론이 맞선다. 또한 Swete1901 35쪽의 복수 '도시들'(τὰς πόλεις)이나 '성읍' 환유 의역, 두 부정사 절대형 강조 구문('복을 주고 또 주며 / 번성하게 하고 또 번성하게 하여')의 대칭 리듬 반영 여부가 반론으로 제기될 수 있다.
 
-This verse first appeared in v0.4.77. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.77, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 18 · HYB.GEN.022.018
 
@@ -660,7 +660,7 @@ Final opinion (Korean original): Claude·Gemini재귀와 GPT수동수혜를 실�
 
 Counterargument (Korean): 창세기 12:3·18:18·28:14의 니팔형(נִבְרְכוּ)과 달리 22:18·26:4는 의도적으로 히트파엘(הִתְבָּרֲכוּ)을 사용하므로, '복을 받을 것이다'(수동)가 아니라 '네 자손을 본보기로 들어 스스로 복을 빌 것이다'(재귀, church_existing·gemini_initial 채택)로 본문을 옮겨야 한다는 형태·통사적 반론이 매우 유력하다. 또한 전치사 בְ(בְזַרְעֲךָ)를 수단('통하여')이 아니라 기준·표본('네 자손 안에서/이름으로')으로 옮겨야 한다는 반론도 가능하다.
 
-This verse first appeared in v0.4.77. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.77, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 19 · HYB.GEN.022.019
 
@@ -696,7 +696,7 @@ Final opinion (Korean original): 아브라함단수복귀·일어남복수·거�
 
 Counterargument (Korean): נְעָרָיו를 '종들'/'servants'로 옮기면 3·5·12절의 נַעַר와 어휘적 연결이 약화되고 노예·하인이라는 법적 신분을 과도하게 특정할 수 있으므로 '젊은 종들'/'young men'(church_existing) 또는 '시종들'이 낫다는 반론이 있다. 또한 영어 번역에서 서두 접속사 וַ('So'/'And')를 생략한 점과, 이삭 미명시에 관해 5절('우리가 돌아오리라')과의 문맥 관계를 더 명시해야 한다는 의견도 가능하다. Swete1901의 '맹세의 우물' 읽기는 textual_basis 요약 발췌 목록(short_excerpts)에는 별도 기재되지 않았다.
 
-This verse first appeared in v0.4.77. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.77, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 20 · HYB.GEN.022.020
 
@@ -732,7 +732,151 @@ Final opinion (Korean original): 밀가도와형제중립호칭·아들들을유
 
 Counterargument (Korean): בָּנִים을 '아들들'/'sons' 대신 포괄적 '자녀들'/'children'(23절 리브가 포함)으로 옮기자는 반론(church_existing 언급), הִנֵּה와 הַדְּבָרִים הָאֵלֶּה를 '보라/Behold'와 'these things'(church_existing·gemini_initial)로 옮기자는 문체 반론, 그리고 한국어 인용문 경어법('당신의 형제' 하십시오체 대 평서·해라체) 통일 요구가 제기될 수 있다.
 
-This verse first appeared in v0.4.77. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.77, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 21 · HYB.GEN.022.021
+
+Hebrew display (MT/WLC): אֶת־ע֥וּץ בְּכֹר֖וֹ וְאֶת־בּ֣וּז אָחִ֑יו וְאֶת־קְמוּאֵ֖ל אֲבִ֥י אֲרָֽם׃
+
+They were Uz his firstborn, Buz his brother, Kemuel the father of Aram,
+
+Footnote 22: WLC and the inspected CACCHT Samaritan transcription have father of Aram; Swete1901 p.36 has father of Syrians (πατέρα Σύρων). This may interpret a name as a people’s ancestor and does not establish different Hebrew consonants, so Aram is retained. Buz is read as Uz’s brother; no relative age is assigned to Nahor and Abraham. Modern BHS/BHQ and Göttingen full apparatuses and comprehensive independent manuscript collation remain uninspected; the selection is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.21
+
+### Current best selected translation
+
+20절 기존 채택문이 인용을 닫고 완결되므로, 새 인용부호를 만들거나 이전절을 바꾸지 않고 그 아들들은/They were를 문맥상 보충하여 목록을 연결한다. 우스의 맏아들 지위에 비추어 부스를 아우로 옮긴다. 그므엘은 기존 한국어 관용형을 택하며 Gemini 그무엘과의 차이는 음역 선택이다. 그리스어 시리아인들의 아버지는 다른 히브리어 자음으로 단정하지 않고 각주에 보존한다. 실제 열람 근거와 접근 공백을 유지한 잠정 선택이다. 실제 Gemini 최종은 문장 연결과 아우 읽기를 잠정 수용했다. 소유접미사는 문맥상 나홀을 가리키며 한국어 맏아들에서 별도 반복하지 않았다.
+
+#### Claude, church PC worker
+
+Uz his firstborn, Buz his brother, Kemuel the father of Aram,
+
+Final opinion (Korean original): 직역.
+
+#### gemini-4-hydrogen-high
+
+Uz his firstborn, Buz his brother, Kemuel the father of Aram,
+
+Final opinion (Korean original): 원문(WLC4.20/OSHB) 'אֶת־עוּץ בְּכֹרוֹ וְאֶת־בּוּז אָחִיו וְאֶת־קְמוּאֵל אֲבִי אֲרָם'은 정동사 없이 20절 '낳았다'의 목적어 목록으로 이어진다. 20절 기채택본이 이미 인용부호와 문장을 닫았으므로, 20절을 건드리지 않고 22절까지 한 문장으로 연결한 채택후보('그 아들들은 ... 그므엘,' / 'They were ... Aram,')가 가장 타당하다. Gemini 초기안은 보충 주어 없이 목적격 나열로 시작해 20절의 닫힌 문장 뒤에서 단절되고, 기존 Claude('그 형제 부스')는 원어 אָחִיו에 가깝지만 맏아들 우스 직후의 문맥을 고려하면 채택후보의 '그의 아우 부스'(영문은 중립적 'Buz his brother')가 수용 가능하다. GPT 초기안의 '그들은'은 지시대상이 모호했으나 채택후보가 '그 아들들은'으로 개선했다. 다만 한국어 '그 아들들은 맏아들 우스와'에서 בְּכֹרוֹ의 3인칭 소유접미사('그의')가 '그 아들들은'에 흡수되어 생략된 점과, 고유명사 '그므엘'(관용) vs Gemini의 '그무엘'(직역음) 선택은 유의할 부분이다. 각주의 증인 주장은 textual_basis에 기록된 CACCHT 전사(아람의 아버지) 및 Swete1901 36쪽 발췌('21 πατέρα Σύρων')와 일치하나, 본 검토자는 해당 판본·장치를 직접 열람하지 않았으며, 각주 말미의 '나홀과 아브라함의 연령 순서' 언급은 실제 본문 위치상 23절에 속하는 부연이다. 기존 각주가 대안 읽기·선택 사유·접근 공백을 충분히 담고 있으므로 삭제 없이 잠정 채택한다.
+
+#### GPT, current Codex editorial session
+
+They were Uz his firstborn, Buz his brother, Kemuel the father of Aram,
+
+Final opinion (Korean original): 20절 기존 채택문이 인용을 닫고 완결되므로, 새 인용부호를 만들거나 이전절을 바꾸지 않고 그 아들들은/They were를 문맥상 보충하여 목록을 연결한다. 우스의 맏아들 지위에 비추어 부스를 아우로 옮긴다. 그므엘은 기존 한국어 관용형을 택하며 Gemini 그무엘과의 차이는 음역 선택이다. 그리스어 시리아인들의 아버지는 다른 히브리어 자음으로 단정하지 않고 각주에 보존한다. 실제 열람 근거와 접근 공백을 유지한 잠정 선택이다. 실제 Gemini 최종은 문장 연결과 아우 읽기를 잠정 수용했다. 소유접미사는 문맥상 나홀을 가리키며 한국어 맏아들에서 별도 반복하지 않았다.
+
+Counterargument (Korean): 아람은 인명·집단 시조로 이해될 수 있다. 그므엘 이름의 음역은 기존 한국어 관용을 따르되 히브리어 자음과 구별한다. 반론으로는 첫째, אָחִיו(251)에 ‘동생/아우’라는 어휘적 표지가 없으므로 23절의 ‘아브라함의 형제 나홀(אֲחִי אַבְרָהָם)’과 통일해 ‘그의 형제 부스’라고 두는 편이 원어에 더 엄격할 수 있다. 둘째, 절 단위로 단독 가독성을 중시하면 21절 앞에 ‘[그 아들들은]’을 보충하거나 각 절을 완결된 문장으로 끊는 대안이 있다. 셋째, 히브리어는 첫 항목(אֶת־עוּץ) 뒤마다 접속사 וְ(וְאֶת־בּוּז, וְאֶת־קְמוּאֵל)를 반복하는 다접속사 구문이므로 영어에서 ‘and Buz his brother, and Kemuel...’처럼 접속사를 살려 리듬을 유지하는 대안도 있다. 넷째, אֲבִי אֲרָם을 ‘아람 족속의 조상’으로 풀이할 여지가 있으며, 음역에서도 현대 히브리어 발음(우츠·케무엘)과 차이가 있다. 실제 Gemini 최종 반론: 첫째, 히브리어 אָחִיו는 연령을 구분하지 않는 '그의 형제'이므로 기존 Claude처럼 '형제'를 유지해야 23절의 '형제 나홀'과 어휘적 일관성이 산다. 둘째, 한국어에서 '그 아들들은'을 보충하면서 '그의 맏아들'의 '그의'를 생략한 것은 형태소(-וֹ)의 세밀한 반영이 약화되었다는 비판을 받을 수 있다. 셋째, Swete1901의 '시리아인들의 아버지(πατέρα Σύρων)'가 단순 역자의 민족적 해석인지, 혹은 고대 그리스어 역자가 본 더 오래된 전승적 이독을 반영하는지는 미열람 상태의 현대 비평장치(BHS/BHQ·괴팅겐)와 원사본 대조 없이는 배제할 수 없다.
+
+This verse first appeared in v0.4.78. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 22 · HYB.GEN.022.022
+
+Hebrew display (MT/WLC): וְאֶת־כֶּ֣שֶׂד וְאֶת־חֲז֔וֹ וְאֶת־פִּלְדָּ֖שׁ וְאֶת־יִדְלָ֑ף וְאֵ֖ת בְּתוּאֵֽל׃
+
+Chesed, Hazo, Pildash, Jidlaph, and Bethuel.
+
+Footnote 23: The five names continue the three in v.21, making the eight of v.23. Swete1901 p.36 transliterates Hazo as Aza (Ἀζά), among other differences; its limited apparatus shows spelling or omission differences for Chesed, Pildash, and Jidlaph. Not every small siglum and manuscript attribution has been established, so these are not treated as proven Hebrew consonantal variants; the pinned Hebrew names are retained. Modern BHS/BHQ and Göttingen full apparatuses and comprehensive independent manuscript collation remain uninspected; the selection is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.22
+
+### Current best selected translation
+
+세 독립 기록의 다섯 이름은 일치한다. 한국어는 21절 그 아들들은을 받아 브두엘이다로 목록을 마친다. 그리스어 이름과 한정장치 차이는 각주에 두고 고정 히브리어 인명을 유지한다. 실제 열람 근거와 접근 공백을 유지한 잠정 선택이다. 실제 Gemini 최종의 반론에 답한다. 앞 의견의 세 독립 기록은 GPT·Gemini·기존 Claude의 다섯 이름 목록을 뜻하며 세 증인의 철자 완전 일치를 뜻하지 않는다. Swete의 다른 철자·생략과 접근 공백은 각주에 유지한다. 모델 기록은 증인 증거가 아니다.
+
+#### Claude, church PC worker
+
+Chesed, Hazo, Pildash, Jidlaph, and Bethuel."
+
+Final opinion (Korean original): 직역.
+
+#### gemini-4-hydrogen-high
+
+Chesed, Hazo, Pildash, Jidlaph, and Bethuel.
+
+Final opinion (Korean original): 원문 'וְאֶת־כֶּשֶׂד וְאֶת־חֲזוֹ וְאֶת־פִּלְדָּשׁ וְאֶת־יִדְלָף וְאֵת בְּתוּאֵל'의 다섯 인명(게셋·하소·빌다스·이들랍·브두엘 / Chesed, Hazo, Pildash, Jidlaph, Bethuel)이 누락 없이 보존되었다. 기존 Claude안은 20절에서 인용이 닫히지 않았음을 전제해 문장 끝에 닫는 따옴표(")를 두었으므로 현 문맥에 맞지 않는다. Gemini 초기안은 모든 이름 사이를 '-와'로 연결한 반면, GPT 초기안과 채택후보는 21절과 호응하는 쉼표·접속 리듬('게셋과 하소, 빌다스와 이들랍, 브두엘이다.')을 택해 가독성이 좋다. GPT 최종 의견은 '세 독립 기록의 다섯 이름은 일치한다'고 서술했으나, 실제 textual_basis와 채택후보 각주에 따르면 Swete1901 36쪽은 하소를 'Ἀζά'로 옮기고 하단 장치에 게셋·빌다스·이들랍의 철자·생략 차이가 있으므로 '세 기록이 모두 일치한다'는 진술은 부정확하다(WLC와 CACCHT 자음전사의 일치를 가리킨 것으로 보아야 한다). 또한 본 검토자는 Swete1901 원면을 직접 열람하지 않았으며, textual_basis의 short_excerpts에는 22절 'Ἀζά'와 장치 세부 철자가 직접 발췌되어 있지 않고 inspection_ko의 열람 보고에 근거한다는 점을 분명히 해 둔다. 기존 각주가 이 한계와 접근 공백을 성실히 적시하고 있으므로 수정 없이 잠정 채택한다.
+
+#### GPT, current Codex editorial session
+
+Chesed, Hazo, Pildash, Jidlaph, and Bethuel.
+
+Final opinion (Korean original): 세 독립 기록의 다섯 이름은 일치한다. 한국어는 21절 그 아들들은을 받아 브두엘이다로 목록을 마친다. 그리스어 이름과 한정장치 차이는 각주에 두고 고정 히브리어 인명을 유지한다. 실제 열람 근거와 접근 공백을 유지한 잠정 선택이다. 실제 Gemini 최종의 반론에 답한다. 앞 의견의 세 독립 기록은 GPT·Gemini·기존 Claude의 다섯 이름 목록을 뜻하며 세 증인의 철자 완전 일치를 뜻하지 않는다. Swete의 다른 철자·생략과 접근 공백은 각주에 유지한다. 모델 기록은 증인 증거가 아니다.
+
+Counterargument (Korean): 게셋을 갈대아인 집단으로 바꾸지 않고 인명으로 둔다. 이름 음역은 본문 변이의 증거가 아니다. 반론으로는 첫째, 한국어 ‘-이다.’ 종결은 원문에 없는 계사 표현을 붙인 셈이므로 20절을 ‘…낳은 아들은’으로 번역했을 때와 달리 20절이 동사(‘낳았다’)로 끝나면 21–22절이 목적어에서 술어로 어색하게 바뀔 수 있다. 차라리 ‘…브두엘을 낳았다.’처럼 20절의 동사(יָלְדָה)를 문맥상 반복하거나 ‘…브두엘이니,’로 23절과 잇는 편이 자연스러울 수 있다. 둘째, 원문의 네 번째까지의 וְאֶת / 마지막 וְאֵת(강세형 אֵת) 반복을 영어에서 쉼표로 생략해 히브리어 다접속사 문체가 약화되었다. 셋째, 전통 음역(게셋·하소·빌다스·이들랍·브두엘)은 원음(케세드·하조·필다시·이들라프·브투엘)과 자음 유성·무성 및 파열/마찰음 대응에서 괴리가 있다. 실제 Gemini 최종 반론: 첫째, 한국어 '-이다.' 종결은 21절의 보충 주어('그 아들들은')에 의존한 계사 문장인데, 원문은 20절 '낳았다(יָלְדָה)'의 목적격 표지(אֶת) 연쇄이므로 동사 반복('…브두엘을 낳았다.')이 구문상 더 직결된다는 반론이 가능하다. 둘째, 다섯 이름의 전통 음역(게셋·하소·빌다스·이들랍·브두엘)은 원음(케세드·하조·필다시·이들라프·브투엘)과 거리가 있으며, 영어에서도 히브리어 다접속사(וְאֶת 반복)가 쉼표로 축약되었다. 셋째, Swete1901 하단 장치의 작은 siglum 귀속과 인명 생략·철자 변이는 BHS/BHQ·괴팅겐 전체 장치 미열람 상태에서 가볍게 치부할 수 없다.
+
+This verse first appeared in v0.4.78. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 23 · HYB.GEN.022.023
+
+Hebrew display (MT/WLC): וּבְתוּאֵ֖ל יָלַ֣ד אֶת־רִבְקָ֑ה שְׁמֹנָ֥ה אֵ֨לֶּה֙ יָלְדָ֣ה מִלְכָּ֔ה לְנָח֖וֹר אֲחִ֥י אַבְרָהָֽם׃
+
+Bethuel fathered Rebekah. These eight Milcah bore to Nahor, Abraham’s brother.
+
+Footnote 24: WLC has Qal ילד with a male subject; the inspected Samaritan transcription has Hiphil הוליד. Both can express Bethuel’s fathering Rebekah, so the pinned form is retained. Swete1901 p.36 explicitly calls the eight sons. Rebekah is an inserted descendant, not one of those eight. Modern BHS/BHQ and Göttingen full apparatuses and comprehensive independent manuscript collation remain uninspected; the selection is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.23
+
+### Current best selected translation
+
+남성 주어의 ילד와 사마리아 הוליד는 브두엘의 부계 서술로 이해한다. 리브가를 여덟에 포함하지 않는 구조는 문장 구분·각주로 분명히 하며 괄호는 필수가 아니다. 한국어의 아들들은 20절의 문맥상 명사를 회복한 것이고 그리스어에도 명시된다. 나홀의 연령을 확정하지 않는 형제를 유지한다. 실제 열람 근거와 접근 공백을 유지한 잠정 선택이다. 실제 Gemini 최종 수정 제안을 수용하여 한국어를 이 여덟 사람을 밀가가 아브라함의 형제 나홀에게 낳아 주었다로 고쳤다. 사람·아들들 이중 보충을 줄이고 능동 목적어 구조·수혜 관계를 보존한다. 기존 각주는 유지한다.
+
+#### Claude, church PC worker
+
+Bethuel fathered Rebekah. These eight Milcah bore to Nahor, Abraham's brother.
+
+Final opinion (Korean original): ko "낳았다"는 아버지에게도 쓰는 한국어 표현이다.
+
+#### gemini-4-hydrogen-high
+
+(Bethuel fathered Rebekah.) These eight Milcah bore to Nahor, Abraham's brother.
+
+Final opinion (Korean original): 원문 'וּבְתוּאֵל יָלַד אֶת־רִבְקָה שְׁמֹנָה אֵלֶּה יָלְדָה מִלְכָּה לְנָחוֹר אֲחִי אַבְרָהָם'에서 '브두엘은 리브가를 낳았다'는 부계 서술(יָלַד / fathered)과 21–22절의 여덟을 총괄하는 후반부 구조가 핵심이다. 기존 Claude의 '낳아 준 이들이다'와 GPT 초기안·채택후보의 '이 여덟 사람은 밀가가 아브라함의 형제 나홀에게 낳아 준 아들들이다'는 원문 'שְׁמֹנָה אֵלֶּה יָלְדָה מִלְכָּה'(목적어-동사-주어의 능동 타동사 구문)를 한국어에서 불필요하게 서술적 계사문('~은 ~아들들이다')으로 바꾸었을 뿐 아니라, 원문 WLC에 없는 '사람'과 '아들들'(בָּנִים)을 이중으로 보충했다. 더구나 영어 채택후보는 'These eight Milcah bore...'로 원문대로 'sons'를 넣지 않았고 각주에서도 'Swete1901 36쪽은 여덟을 아들들이라고 명시한다'고 대조하고 있어, 한국어 본문에 '아들들이다'를 넣은 것은 영문·각주와 부조화를 이룬다. GPT 최종이 '아들들은 20절의 문맥상 명사를 회복한 것'이라며 이를 승인한 것은 '사람'까지 겹쳐 넣은 중복 보충을 놓친 판단이다. Gemini 초기안의 능동 목적격 어순('이 여덟 사람을 ... 낳았다')이 원문 구문에 훨씬 충실하므로, 최소 단위명사 '사람'만 두고 'לְנָחוֹר'의 수혜 의미를 살려 '이 여덟 사람을 밀가가 아브라함의 형제 나홀에게 낳아 주었다.'로 수정할 것을 제안한다(괄호는 마소라 atnach 구문에 없으므로 넣지 않고 문장 분리로 족하다). 한편 각주의 CACCHT 'הוליד'와 Swete1901 'ὀκτὼ οὗτοι υἱοί' 인용은 textual_basis의 short_excerpts와 정확히 부합하며, 본 검토자는 이를 직접 열람하지 않았다. 기존 각주는 충분하므로 그대로 유지한다.
+
+#### GPT, current Codex editorial session
+
+Bethuel fathered Rebekah. These eight Milcah bore to Nahor, Abraham’s brother.
+
+Final opinion (Korean original): 남성 주어의 ילד와 사마리아 הוליד는 브두엘의 부계 서술로 이해한다. 리브가를 여덟에 포함하지 않는 구조는 문장 구분·각주로 분명히 하며 괄호는 필수가 아니다. 한국어의 아들들은 20절의 문맥상 명사를 회복한 것이고 그리스어에도 명시된다. 나홀의 연령을 확정하지 않는 형제를 유지한다. 실제 열람 근거와 접근 공백을 유지한 잠정 선택이다. 실제 Gemini 최종 수정 제안을 수용하여 한국어를 이 여덟 사람을 밀가가 아브라함의 형제 나홀에게 낳아 주었다로 고쳤다. 사람·아들들 이중 보충을 줄이고 능동 목적어 구조·수혜 관계를 보존한다. 기존 각주는 유지한다.
+
+Counterargument (Korean): 형제 나홀의 연령 순서와 리브가의 이후 역할은 추가하지 않는다. 한국어 낳았다는 표현은 부계 서술이며 출산 행위를 남성에게 돌리는 생리학적 주장이 아니다. 반론으로는 첫째, 괄호 `( )`는 마소라 본문(atnach 구분)에 없는 현대적 구두점이므로, 괄호 대신 ‘한편 브두엘은 리브가를 낳았다.’처럼 접속부사나 줄표(—)로 삽입절임을 드러내는 편이 성경 문체에 더 어울릴 수 있다. 둘째, ‘이 여덟 사람’에서 ‘사람’ 역시 원문 שְׁמֹנָה אֵלֶּה에는 없는 보충어이며, 반대로 문맥상 20절의 ‘아들들’을 가리킨다는 점을 분명히 하려면 ‘이 여덟 아들’이 더 명료하다는 견해도 가능하다. 셋째, אֲחִי אַבְרָהָם을 아브라함이 족보에서 먼저 언급되는 관습을 따라 ‘아브라함의 아우 나홀’로 옮기자는 반론과, 21절의 ‘아우’와 호응을 맞추자는 의견이 있을 수 있다. 넷째, לְנָחוֹר를 ‘나홀에게 낳아 주었다’로 옮기면 ‘לְ’의 수혜 뉘앙스가 더 살아난다. 실제 Gemini 최종 반론: 첫째, '이 여덟 사람을'에서도 '사람' 역시 WLC 원문 'שְׁמֹנָה אֵלֶּה'에는 없는 보충어이므로, 문맥(20절)과 성별(남성형 수사 שְׁמֹנָה) 및 그리스어(υἱοί)를 반영해 '이 여덟 아들을'로 옮기거나 무첨가 '이 여덟을'로 두는 편이 낫다는 반론이 있다. 둘째, 전반부 첫머리의 접속사 'וּ'(וּבְתוּאֵל, '그리고 브두엘은')와 삽입절 표지(괄호나 '한편')가 생략되어 앞 절과의 연결 결이 약화될 수 있다. 셋째, אֲחִי אַבְרָהָם을 아브라함의 선행 서술 관습에 따라 '아우 나홀'로 읽어야 한다는 견해가 존재한다.
+
+This verse first appeared in v0.4.78. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+
+## 24 · HYB.GEN.022.024
+
+Hebrew display (MT/WLC): וּפִֽילַגְשׁ֖וֹ וּשְׁמָ֣הּ רְאוּמָ֑ה וַתֵּ֤לֶד גַּם־הִוא֙ אֶת־טֶ֣בַח וְאֶת־גַּ֔חַם וְאֶת־תַּ֖חַשׁ וְאֶֽת־מַעֲכָֽה׃
+
+Nahor’s concubine, whose name was Reumah, also bore Tebah, Gaham, Tahash, and Maacah.
+
+Footnote 25: WLC’s Reumah ראומה differs in spelling from Samaritan רומה. Swete1901 p.36 reads Reema (Ῥεημά) and Taam (Τάαμ); its limited apparatus also lists Reuma (Ῥευμα) and Gaam (Γααμ). These transliteration, spelling, or transmission alternatives are noted, but do not warrant reconstructing a different Hebrew base, so the pinned names remain. His concubine refers contextually to Nahor. Concubine marks secondary marital status without identifying her as a slave; Maacah’s sex or later ethnic and place identities are not specified. Modern BHS/BHQ and Göttingen full apparatuses and comprehensive independent manuscript collation remain uninspected; the selection is provisional.
+
+Source: https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Gen.xml · Gen.22.24
+
+### Current best selected translation
+
+나홀의 첩이라는 한국어 문맥 명료화와 영어 his를 유지하며 각주에 소유주를 설명한다. 첩을 여종으로 바꾸지 않고 도/also와 네 이름을 보존한다. Gemini의 줄표·그녀 반복은 선택 가능한 문체이며 의미 필수 요소는 현재 후보에도 있다. 마아가의 성별과 후대 지명은 보충하지 않는다. 인명 철자·음역 차이는 실제 확인 범위에서 각주에 공개한다. 실제 열람 근거와 접근 공백을 유지한 잠정 선택이다. 실제 Gemini 최종 반론의 영어 대명사 모호성을 수용하여 영어도 Nahor’s concubine으로 명료화했다. 원문에는 그의이며 한국어·영어의 나홀은 문맥상 해석임을 각주에 공개한다. 그리스어 인명 장치 주장은 편집자가 보존 PDF에서 직접 읽은 제한 근거이고 Gemini의 독립 열람을 주장하지 않는다.
+
+#### Claude, church PC worker
+
+Moreover, his concubine, whose name was Reumah, also bore Tebah, Gaham, Tahash, and Maacah.
+
+Final opinion (Korean original): 뜻을 분명히 하려고 이름을 넣었다.
+
+#### gemini-4-hydrogen-high
+
+And his concubine—her name was Reumah—she also bore Tebah, Gaham, Tahash, and Maacah.
+
+Final opinion (Korean original): 원문 'וּפִילַגְשׁוֹ וּשְׁמָהּ רְאוּמָה וַתֵּלֶד גַּם־הִוא אֶת־טֶבַח וְאֶת־גַּחַם וְאֶת־תַּחַשׁ וְאֶת־מַעֲכָה'의 핵심 요소인 첩(פִּילֶגֶשׁ, 여종과 구별), 이름 르우마, 첨가 표지 גַּם־הִוא('도'/'also'), 네 자녀 이름(데바·가함·다하스·마아가)이 빠짐없이 보존되었고 마아가의 성별이나 후대 지명 동일시를 임의로 덧붙이지 않았다. 기존 Claude('그도')는 현대 한국어에서 성별 오해를 부를 수 있고, Gemini 초기안('그리고 그의 첩—이름은 르우마였다—그녀도...')은 직역 구문에 충실하나 직전 23절이 '아브라함'으로 끝나 한국어 독자가 아브라함의 첩으로 오독할 위험이 있다. GPT 초기안·채택후보('나홀의 첩 르우마도...')는 한국어에서 소유대명사 '-וֹ'를 나홀로 명료화하여 오독을 막고 '-도'로 여성 주어 대조를 살렸다. 다만 한국어가 문두 접속사 'וּ'와 명명 절 'וּשְׁמָהּ'('그의 첩으로 이름은 르우마였는데')을 동격 압축한 점, 그리고 영어 채택후보가 'His concubine'을 그대로 두어 'Abraham's brother' 바로 뒤에서 표면적 지시 모호성이 남아 각주 설명에 의존하는 점은 아쉽다(GPT 최종도 이 구성을 유지). 각주의 CACCHT 'רומה' 및 Swete1901 'Ῥεημά; Τάαμ' 인용은 textual_basis의 short_excerpts와 일치하나, 장치의 'Ῥευμα'·'Γααμ'은 textual_basis의 열람 요약(inspection_ko)과 채택후보가 전하는 내용이며 본 검토자가 원문·장치를 직접 확인한 것은 아니다. 기존 각주가 충분하므로 삭제 없이 잠정 채택한다.
+
+#### GPT, current Codex editorial session
+
+His concubine, whose name was Reumah, also bore Tebah, Gaham, Tahash, and Maacah.
+
+Final opinion (Korean original): 나홀의 첩이라는 한국어 문맥 명료화와 영어 his를 유지하며 각주에 소유주를 설명한다. 첩을 여종으로 바꾸지 않고 도/also와 네 이름을 보존한다. Gemini의 줄표·그녀 반복은 선택 가능한 문체이며 의미 필수 요소는 현재 후보에도 있다. 마아가의 성별과 후대 지명은 보충하지 않는다. 인명 철자·음역 차이는 실제 확인 범위에서 각주에 공개한다. 실제 열람 근거와 접근 공백을 유지한 잠정 선택이다. 실제 Gemini 최종 반론의 영어 대명사 모호성을 수용하여 영어도 Nahor’s concubine으로 명료화했다. 원문에는 그의이며 한국어·영어의 나홀은 문맥상 해석임을 각주에 공개한다. 그리스어 인명 장치 주장은 편집자가 보존 PDF에서 직접 읽은 제한 근거이고 Gemini의 독립 열람을 주장하지 않는다.
+
+Counterargument (Korean): 첨언의 문자적 형태는 그의 첩, 이름은 르우마였다. 한국어는 소유주를 문맥으로 풀어 썼다. 마아가의 성별·후대 지명과의 동일성은 본문만으로 확정하지 않는다. 반론으로는 첫째, 23절 끝이 ‘아브라함’이므로 한국어·영어에서 ‘그의 첩’만 두면 독자가 아브라함의 첩으로 오해할 여지가 커, 문맥 명확화를 위해 ‘나홀의 첩’으로 풀거나 각주 안내를 붙일 필요가 있다는 주장이 가능하다. 둘째, ‘첩’이라는 낱말이 현대 한국어에서 경멸적 어감을 줄 수 있어 ‘소실’이나 ‘후실’을 검토할 수 있고, 줄표 구문 대신 ‘그의 첩의 이름은 르우마였는데, 그녀도…’로 다듬는 것이 한국어 문장 흐름에는 더 매끄러울 수 있다. 셋째, 데바·가함·다하스·마아가는 21–22절의 8명과 합해 12명 체계를 이루므로 관습적으로 ‘아들’로 읽는 해석도 있으나, 본문 자체에 ‘아들’이 없는 이상 이를 보충하면 특히 마아가의 성별 가능성을 부당하게 배제하게 된다. 넷째, 원음 중심 음역(테바흐·타하쉬·마아카 등)과 전통 음역 사이의 선택 문제가 남는다. 실제 Gemini 최종 반론: 첫째, 영어 'His concubine'은 직전 구절 끝의 'Abraham'과 인접해 독자가 아브라함의 첩으로 오독할 소지가 크므로 한국어와 동일하게 'Nahor’s concubine'으로 명료화해야 한다는 반론이 유력하다. 둘째, 한국어 '나홀의 첩 르우마도'는 원문의 제시어+명사문 삽입('그의 첩, 그리고 그녀의 이름은 르우마') 및 문두 접속사 'וּ'를 축약해 원문 구문의 호흡을 잃었다. 셋째, 사마리아 자음전사 'רומה'와 Swete1901의 'Ῥεημά·Τάαμ' 등 인명 철자 차이가 단순 음역 변이인지 오래된 지명·족속명 전승의 흔적인지는 전체 비평장치와 원사본 확인 전까지 단정할 수 없다.
+
+This verse first appeared in v0.4.78. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 
@@ -740,7 +884,7 @@ The pinned Hebrew base is provisionally selected; alternatives, reasons and acce
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 22:1–20 (en), research pilot v0.4.77. https://yangs777.github.io/hansam-bible/en/genesis-22/
+Hansam Yang. Original Bible: Genesis 22:1–24 (en), research pilot v0.4.78. https://yangs777.github.io/hansam-bible/en/genesis-22/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
