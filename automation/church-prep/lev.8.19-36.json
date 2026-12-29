@@ -1,0 +1,360 @@
+{
+  "unit_id": "lev.8.19-36",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:04:22Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.8.19-36.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.8.19-30",
+        "question_ko": "열어 본 칠십인역(브렌턴판)은 MT 19절을 18절 끝에 넣어 19-29절의 번호가 하나씩 빠르며, MT 30절은 29-30절로 나뉜다. 발췌의 번호는 그 판의 번호이다."
+      },
+      {
+        "verses": "Lev.8.26",
+        "question_ko": "MT \"누룩 없는 빵 바구니\" 대 열어 본 칠십인역(25절) \"위임식의 바구니\"(τοῦ κανοῦ τῆς τελειώσεως)."
+      },
+      {
+        "verses": "Lev.8.28",
+        "question_ko": "MT \"번제물 위에 … 그것들은 위임식 제물이다\" 대 열어 본 칠십인역(27절) \"위임식의 번제물 위에\"(ἐπὶ τὸ ὁλοκαύτωμα τῆς τελειώσεως)."
+      },
+      {
+        "verses": "Lev.8.31",
+        "question_ko": "MT \"회막 어귀에서 삶아라\" 대 열어 본 칠십인역 \"회막 뜰, 거룩한 곳에서 삶아라\"(ἐν τῇ αὐλῇ … ἐν τόπῳ ἁγίῳ). MT \"내가 명령한 대로\"(צִוֵּיתִי) 대 칠십인역 \"내게 명령된 대로\"(συντέτακταί μοι)."
+      },
+      {
+        "verses": "Lev.8.35",
+        "question_ko": "MT \"나는 그렇게 명령받았다\" 대 열어 본 칠십인역 \"주 하나님께서 내게 그렇게 명령하셨다\"(ἐνετείλατό μοι Κύριος ὁ Θεός)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:00:45.653383+00:00",
+        "excerpt": "Lev.8.28 ויקח משה אתם מעל כפיהם ויקטר המזבחה על העלה מלאים הם לריח ניחח אשה הוא ליהוה ; Lev.8.31 ויאמר משה אל אהרן ואל בניו בשלו את הבשר פתח אהל מועד ושם תאכלו אתו ואת הלחם אשר בסל … ; Lev.8.33 ומפתח אהל מועד לא תצאו שבעת ימים עד יום מלאת ימי מלאיכם כי שבעת ימים ימלא את ידכם (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 8 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV08.htm",
+        "accessed_utc": "2026-12-29T19:59:43Z",
+        "excerpt": "25 Καὶ ἀπὸ τοῦ κανοῦ τῆς τελειώσεως, τοῦ ὄντος ἔναντι Κυρίου ; 27 ἐπὶ τὸ ὁλοκαύτωμα τῆς τελειώσεως, ὅ ἐστι ὀσμὴ εὐωδίας ; 31 ἑψήσατε τὰ κρέα ἐν τῇ αὐλῇ τῆς σκηνῆς τοῦ μαρτυρίου ἐν τόπῳ ἁγίῳ … ὃν τρόπον συντέτακταί μοι ; 33 ἑπτὰ γὰρ ἡμέρας τελειώσει τὰς χεῖρας ὑμῶν ; 35 οὕτω γὰρ ἐνετείλατό μοι Κύριος ὁ Θεός",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 31절의 \"내가 명령한 대로\"는 모세의 말로는 까다로우며, 35절의 \"명령받았다\"에 비추어 \"내가 명령받은 대로\"로 모음을 달리 읽을 수 있다. 자음은 같다. 확신이 높지 않아 본문은 MT의 모음을 따르고 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "8:30 접속사를 더하고 밝히지 않음",
+        "8:31 en \"ordination offering\"의 어긋남",
+        "8:33 ko 주어 오해, 8:34 목적절",
+        "8:21·28 시제와 수"
+      ],
+      "fixed": [
+        "en을 고치고 ko는 노트에 밝힘",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "8:19·23 ko 주어가 모세로 읽힘",
+        "8:34 다른 읽기의 설명",
+        "8:30·31 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "\"잡히자\"로 고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.8.19",
+      "hebrew_sha256": "62c1dfecea8013ce1a941fdf0e4b22eaec18658b269df30f452c50bb83063b93",
+      "translations": {
+        "ko": "그 숫양이 잡히자, 모세가 그 피를 제단 사면에 뿌렸다.",
+        "en": "It was slaughtered, and Moses splashed the blood on the altar, all around."
+      },
+      "reason_ko": "출애굽기 29:16의 일이며 1:5의 규정과 같다.",
+      "strongest_objection_ko": "15절과 같이 \"잡다\"의 주어가 적혀 있지 않다.",
+      "current_opinion_ko": "15절과 똑같이 누가 잡았는지 못 박지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.20",
+      "hebrew_sha256": "8c6cf26ee02f96192c1342c253ba5dae0d826334e960159f69d9ce30f8428be5",
+      "translations": {
+        "ko": "그 숫양은 각을 떴다. 모세는 그 머리와 각 뜬 것들과 굳기름을 살라 연기로 올렸다.",
+        "en": "The ram was cut into its pieces, and Moses turned the head, the pieces, and the suet into smoke."
+      },
+      "reason_ko": "1:6, 8의 규정대로이다. פֶּדֶר \"굳기름\"은 1:8, 12의 드문 말이다.",
+      "strongest_objection_ko": "각을 뜬 이가 누구인지 적혀 있지 않다.",
+      "current_opinion_ko": "1장과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "1:8을 고치면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"굳기름\"으로 옮긴 히브리어는 드문 말이며 정확한 뜻은 확실하지 않다(1:8).",
+          "en": "The Hebrew rendered \"suet\" is rare and its exact meaning is uncertain (1:8)."
+        }
+      ]
+    },
+    {
+      "id": "Lev.8.21",
+      "hebrew_sha256": "7fb3b76e7ce994cb6864e3bc46a1ff3f4e8f3e06ab26c44987700035ba941169",
+      "translations": {
+        "ko": "내장과 다리는 물로 씻었다. 모세는 그 숫양 전체를 제단에서 살라 연기로 올렸다. 그것은 향기로운 냄새가 되는 번제물이요, 여호와께 살라 바치는 제물이다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "The entrails and the legs were washed with water, and Moses turned the whole ram into smoke on the altar. It is a burnt offering for a pleasing aroma, an offering by fire to YHWH, as YHWH had commanded Moses."
+      },
+      "reason_ko": "1:9와 출애굽기 29:17-18의 일이다.",
+      "strongest_objection_ko": "\"씻다\"의 주어는 단수 \"그\"이나 누구인지 적혀 있지 않다.",
+      "current_opinion_ko": "주어를 두지 않고 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.22",
+      "hebrew_sha256": "ae621356aaca0af39370fec615451498ae9592eae7fe81371f1cc1167e16d596",
+      "translations": {
+        "ko": "그는 둘째 숫양, 곧 위임식의 숫양을 끌어왔다. 아론과 그의 아들들이 그 숫양의 머리에 손을 얹었다.",
+        "en": "He brought forward the second ram, the ram of ordination, and Aaron and his sons laid their hands on the ram's head."
+      },
+      "reason_ko": "출애굽기 29:19, 22의 일이다. מִלֻּאִים은 \"손을 채우다\"와 이어지는 \"위임식\"이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "18절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.23",
+      "hebrew_sha256": "99413c7bc1b9990d7bfc978e7b0d0d5a4a40e0503b146c46a04764354f3dc6a8",
+      "translations": {
+        "ko": "그 숫양이 잡히자, 모세가 그 피를 얼마쯤 가져다가 아론의 오른쪽 귓불과 오른손 엄지와 오른발 엄지에 발랐다.",
+        "en": "It was slaughtered, and Moses took some of its blood and put it on the lobe of Aaron's right ear, on the thumb of his right hand, and on the big toe of his right foot."
+      },
+      "reason_ko": "출애굽기 29:20의 일이다. 14:14의 정결하게 하는 의식에도 같은 세 곳이 나온다.",
+      "strongest_objection_ko": "תְּנוּךְ는 귓불인지 귓바퀴의 다른 부분인지 확실하지 않다.",
+      "current_opinion_ko": "출애굽기와 같이 \"귓불/lobe\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.24",
+      "hebrew_sha256": "a8cc98a58d945d8f2932d49c0815c30aaee243a128b8c171dec6faeed6fd9e8c",
+      "translations": {
+        "ko": "모세는 아론의 아들들도 가까이 오게 하여, 그 피를 얼마쯤 그들의 오른쪽 귓불과 오른손 엄지와 오른발 엄지에 발랐다. 그리고 모세는 그 피를 제단 사면에 뿌렸다.",
+        "en": "He brought Aaron's sons near, and Moses put some of the blood on the lobes of their right ears, on the thumbs of their right hands, and on the big toes of their right feet. Then Moses splashed the blood on the altar, all around."
+      },
+      "reason_ko": "출애굽기 29:20의 나머지이다.",
+      "strongest_objection_ko": "모세의 이름이 두 번 나온다.",
+      "current_opinion_ko": "히브리어의 단수 \"귀, 손, 발\"은 저마다의 것이므로 영어는 복수로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.25",
+      "hebrew_sha256": "1f4e1f129bad3cd157511ff99d9a7811ee48cb5635d5a89643d785a5d71cb832",
+      "translations": {
+        "ko": "그는 기름과 기름진 꼬리와 내장에 붙은 모든 기름과 간에 덧붙은 부분과 두 콩팥과 그 기름과 오른쪽 넓적다리를 떼어 냈다.",
+        "en": "He took the fat, the fat tail, all the fat that was on the entrails, the appendage of the liver, both kidneys with their fat, and the right thigh."
+      },
+      "reason_ko": "출애굽기 29:22의 목록과 같다. 오른쪽 넓적다리는 7:32에서 제사장의 몫이지만 여기서는 살라 올린다(28절).",
+      "strongest_objection_ko": "לָקַח는 \"가져가다\"이다. \"떼어 내다\"는 짐승의 부위에 맞춘 풀이이다.",
+      "current_opinion_ko": "한국어는 풀이로, 영어는 \"took\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.26",
+      "hebrew_sha256": "b55e8c25d5376e02baf3a0ec4121d74c3e701d2814ecb8e1c3bc75386bcdba8a",
+      "translations": {
+        "ko": "그는 여호와 앞에 있는 누룩 없는 빵 바구니에서 누룩 없는 둥근 빵 하나와 기름 넣은 둥근 빵 하나와 얇은 빵 하나를 꺼내어, 그 기름들과 오른쪽 넓적다리 위에 얹었다.",
+        "en": "And from the basket of unleavened bread that was before YHWH he took one unleavened cake, one cake of oil bread, and one wafer, and placed them on the fat portions and on the right thigh."
+      },
+      "reason_ko": "출애굽기 29:23의 일이다. 거기서는 첫째가 \"빵 한 덩이\"이다.",
+      "strongest_objection_ko": "חֲלָבִים은 복수로 기름 부위들을 가리킨다.",
+      "current_opinion_ko": "복수를 살려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.27",
+      "hebrew_sha256": "18c7be735689efbcca6b656befe092c7ddf20c72f897bcf0a1c7478a6abf8ce8",
+      "translations": {
+        "ko": "그는 그 모든 것을 아론의 두 손바닥과 그의 아들들의 두 손바닥에 올려놓고, 여호와 앞에서 그것들을 흔들어 바치는 제물로 흔들었다.",
+        "en": "He set all of it on the palms of Aaron and on the palms of his sons, and waved them as a wave offering before YHWH."
+      },
+      "reason_ko": "출애굽기 29:24의 일이다. 말을 그 절에 맞춘다.",
+      "strongest_objection_ko": "\"흔들다\"의 주어는 단수로 모세로 읽힌다.",
+      "current_opinion_ko": "앞 장의 말을 지킨다.",
+      "reconsider_if_ko": "채택본이 이 제물의 이름을 정하면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"흔들어 바치는 제물로 흔들었다\"는 또는 \"높이 들어 보이는 제물로 드렸다\".",
+          "en": "\"Waved them as a wave offering\" may also be \"raised them as an elevation offering.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.8.28",
+      "hebrew_sha256": "cbe821297aecb131de596c7ede6bc5e6e7afc70e7acc598603040c5995682ea9",
+      "translations": {
+        "ko": "모세는 그것들을 그들의 손바닥에서 받아, 제단에서 번제물 위에 얹어 살라 연기로 올렸다. 그것들은 향기로운 냄새가 되는 위임식 제물이요, 여호와께 살라 바치는 제물이다.",
+        "en": "Moses took them from their palms and turned them into smoke on the altar, on top of the burnt offering. They are an ordination offering for a pleasing aroma; it is an offering by fire to YHWH."
+      },
+      "reason_ko": "출애굽기 29:25의 일이다. \"위임식 제물\"(מִלֻּאִים)은 7:37의 말과 같다.",
+      "strongest_objection_ko": "앞은 복수 \"그것들\", 뒤는 단수 \"그것\"이다. עַל은 \"~에 더하여\"로도 읽힌다.",
+      "current_opinion_ko": "한국어는 한 주어로 잇고 영어는 수의 바뀜을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.29",
+      "hebrew_sha256": "8cf2024987b8362cf3160081f07c8856b2e2e341168a55331e7805a4c6789001",
+      "translations": {
+        "ko": "모세는 그 가슴을 가져다가 여호와 앞에서 흔들어 바치는 제물로 흔들었다. 위임식의 숫양 가운데서 그것은 모세의 몫이 되었다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "Moses took the breast and waved it as a wave offering before YHWH. From the ram of ordination it was Moses' portion, as YHWH had commanded Moses."
+      },
+      "reason_ko": "출애굽기 29:26의 일이다. 여기서는 모세가 제사장의 일을 하므로 가슴이 모세의 몫이다.",
+      "strongest_objection_ko": "\"위임식의 숫양 가운데서\"는 앞 구절에도 걸릴 수 있으나 큰 쉼이 \"여호와 앞에서\" 뒤에 있다.",
+      "current_opinion_ko": "부호의 나눔을 따른다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.30",
+      "hebrew_sha256": "e65a06088d408617d34e1d01b8d3b21a43574b744f23ae6547b74bbc85809957",
+      "translations": {
+        "ko": "모세는 기름 붓는 데 쓰는 기름과 제단에 있는 피를 얼마쯤 가져다가 아론과 그의 옷에, 그리고 그와 함께 그의 아들들과 그 아들들의 옷에 뿌렸다. 이렇게 그는 아론과 그의 옷과, 그와 함께 그의 아들들과 그 아들들의 옷을 거룩하게 구별하였다.",
+        "en": "Moses took some of the anointing oil and some of the blood that was on the altar and sprinkled them on Aaron, on his garments, and with him on his sons and on his sons' garments. So he consecrated Aaron, his garments, and with him his sons and his sons' garments."
+      },
+      "reason_ko": "출애굽기 29:21의 일이다. 거기서는 피와 기름의 차례가 반대이다.",
+      "strongest_objection_ko": "목록이 두 번 되풀이된다. 히브리어에는 \"아론\"과 \"그의 옷\" 사이에 \"그리고\"가 없으나 한국어는 \"과\"로 이었다.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.31",
+      "hebrew_sha256": "3b8eac7fa2381cacabd24f33e9d9701f7678ad61e669d53ab1b22cb1f08fd6a7",
+      "translations": {
+        "ko": "모세가 아론과 그의 아들들에게 말하였다. \"회막 어귀에서 그 고기를 삶아 거기서 그것을 위임식의 바구니에 있는 빵과 함께 먹어라. '아론과 그의 아들들이 그것을 먹어야 한다' 하고 내가 명령한 대로이다.",
+        "en": "Moses said to Aaron and to his sons, \"Boil the flesh at the entrance of the tent of meeting, and there you are to eat it, together with the bread that is in the basket of ordination, as I commanded, saying, 'Aaron and his sons are to eat it.'"
+      },
+      "reason_ko": "출애굽기 29:31-32의 일이다.",
+      "strongest_objection_ko": "\"내가 명령한 대로\"는 모세의 말로는 까다롭다. 같은 자음을 צֻוֵּיתִי \"내가 명령받은 대로\"로 읽을 수 있고, 35절에 그 꼴이 나온다. 열어 본 칠십인역도 \"내게 명령된 대로\"이다.",
+      "current_opinion_ko": "MT의 모음을 본문에 두고 다른 읽기를 각주에 둔다. 확신은 높지 않다.",
+      "reconsider_if_ko": "채택 과정에서 \"명령받은\"이 더 그럴듯하다고 판단되면 본문과 각주를 바꾼다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"내가 명령한 대로\"는 모음을 달리 읽으면 \"내가 명령받은 대로\"이다(35절). 열어 본 칠십인역도 \"내게 명령된 대로\"이다.",
+          "en": "\"As I commanded\" may, with different vowels, be read \"as I was commanded\" (verse 35); the Septuagint text consulted agrees."
+        }
+      ]
+    },
+    {
+      "id": "Lev.8.32",
+      "hebrew_sha256": "074d08788cdf4633892d915122eea7115ea289d8efb199d88ad0e03f1a852ff9",
+      "translations": {
+        "ko": "고기와 빵 가운데 남은 것은 불에 태워라.",
+        "en": "What is left of the flesh and of the bread you are to burn with fire."
+      },
+      "reason_ko": "출애굽기 29:34의 일이다.",
+      "strongest_objection_ko": "\"아침까지\"라는 말이 여기에는 없다.",
+      "current_opinion_ko": "없는 말을 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.33",
+      "hebrew_sha256": "e799ccc1a5a31431365b699306f20edc6204236c6934071beaff9bb27aa86264",
+      "translations": {
+        "ko": "너희는 이레 동안, 너희 위임식의 날이 다 차는 날까지 회막 어귀를 떠나 나가지 마라. 너희에게 직분을 맡기는 데 이레가 걸리기 때문이다.",
+        "en": "You are not to go out from the entrance of the tent of meeting for seven days, until the day when the days of your ordination are completed, for it will take seven days to ordain you."
+      },
+      "reason_ko": "\"차다\"(מָלֵא), \"위임식\", \"손을 채우다\"가 모두 같은 어근이다.",
+      "strongest_objection_ko": "\"손을 채우다\"의 주어는 단수 \"그\"로 누구인지 적혀 있지 않다.",
+      "current_opinion_ko": "앞 장들과 같이 \"직분을 맡기다/ordain\"으로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"너희에게 직분을 맡기는 데 이레가 걸린다\"는 히브리어로 \"이레 동안 그가 너희의 손을 채울 것이다\"이다.",
+          "en": "\"To ordain you\" is literally \"he will fill your hand.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.8.34",
+      "hebrew_sha256": "ed169b2fe4a01bbd9eb9c23f5eea74ae3aff439cdcb4404fce348acf0922a6a8",
+      "translations": {
+        "ko": "여호와께서는 너희를 위하여 속죄하려고, 오늘 행한 것과 같이 행하라고 명령하셨다.",
+        "en": "As has been done this day, YHWH has commanded to be done, to make atonement for you."
+      },
+      "reason_ko": "이레 동안 같은 일을 되풀이하라는 말로 읽힌다(출애굽기 29:35-36).",
+      "strongest_objection_ko": "\"오늘 행한 것은 여호와께서 행하라고 명령하신 일이다\"로도 읽을 수 있다. \"행하였다\"는 단수로 주어가 적혀 있지 않다.",
+      "current_opinion_ko": "앞으로의 날들에 대한 말로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"오늘 행한 것은 여호와께서 너희를 위하여 속죄하려고 행하라고 명령하신 일이다\".",
+          "en": "Or \"What has been done this day YHWH commanded to be done, to make atonement for you.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.8.35",
+      "hebrew_sha256": "189fba735f95fd0faf9b75552ea90e312a2cfb10fdb361431ded1c686dece4ad",
+      "translations": {
+        "ko": "너희는 이레 동안 밤낮으로 회막 어귀에 머물면서 여호와께서 맡기신 일을 지켜라. 그래야 너희가 죽지 않을 것이다. 내가 그렇게 명령받았기 때문이다.\"",
+        "en": "At the entrance of the tent of meeting you are to stay day and night for seven days, and keep the charge of YHWH, so that you do not die, for so I have been commanded.\""
+      },
+      "reason_ko": "מִשְׁמֶרֶת는 \"지킬 일, 맡은 임무\"이다.",
+      "strongest_objection_ko": "무엇을 지키라는 것인지 자세히 밝히지 않는다. 글자대로는 \"여호와의 지킬 일을 지켜라\"이다.",
+      "current_opinion_ko": "\"맡기신 일을 지키다/keep the charge\"로 옮긴다.",
+      "reconsider_if_ko": "민수기의 같은 말과 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.36",
+      "hebrew_sha256": "08bcd9062afd35eb7421c55a9abb574c4f5f509614930b49cb58e0c7b03fb509",
+      "translations": {
+        "ko": "아론과 그의 아들들은 여호와께서 모세를 통하여 명령하신 모든 일을 행하였다.",
+        "en": "Aaron and his sons did all the things that YHWH had commanded through Moses."
+      },
+      "reason_ko": "이 장의 \"명령하신 대로\"를 모두 묶어 맺는다. 10:1의 \"명령하지 않으신 불\"과 맞선다.",
+      "strongest_objection_ko": "\"통하여\"는 히브리어로 \"모세의 손으로\"이다. דְּבָרִים은 \"일들\"이자 \"말씀들\"이다.",
+      "current_opinion_ko": "\"일/things\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
