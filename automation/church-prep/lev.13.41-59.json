@@ -1,0 +1,372 @@
+{
+  "unit_id": "lev.13.41-59",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:12:59Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.13.41-59.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.13.42-43",
+        "question_ko": "MT \"희고 불그스름한\" 대 열어 본 칠십인역 \"희거나 불그스름한\"(λευκὴ ἢ πυῤῥίζουσα)."
+      },
+      {
+        "verses": "Lev.13.44",
+        "question_ko": "열어 본 칠십인역에는 \"그는 부정하다\"가 따로 없다."
+      },
+      {
+        "verses": "Lev.13.45",
+        "question_ko": "MT \"'부정하다, 부정하다' 하고 외쳐야 한다\" 대 열어 본 칠십인역 \"부정하다고 불릴 것이다\"(ἀκάθαρτος κεκλήσεται). MT \"머리를 풀고\"(פָרוּעַ) 대 칠십인역 \"머리를 덮지 않고\"(ἀκάλυπτος)."
+      },
+      {
+        "verses": "Lev.13.51",
+        "question_ko": "MT의 뜻이 확실하지 않은 מַמְאֶרֶת 자리에 열어 본 칠십인역은 \"사라지지 않는\"(ἔμμονός)이라고 한다."
+      },
+      {
+        "verses": "Lev.13.55",
+        "question_ko": "MT의 드문 말 \"파먹은 데\"(פְּחֶתֶת)와 \"뒤쪽이든 앞쪽이든\" 대신 열어 본 칠십인역은 \"옷이나 날실이나 씨실에 박혀 있다\"(ἐστήρικται)고 한다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:09:50.590718+00:00",
+        "excerpt": "Lev.13.45 והצרוע אשר בו הנגע בגדיו יהיו פרמים וראשו יהיה פרוע ועל שפם יעטה וטמא ׀ טמא יקרא ; Lev.13.51 וראה את הנגע ביום השביעי כי פשה הנגע בבגד או בשתי או בערב או בעור לכל אשר יעשה העור … ; Lev.13.55 וראה הכהן אחרי ׀ הכבס את הנגע והנה לא הפך הנגע את עינו והנגע לא פשה טמא הוא באש תשרפנו … (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 13 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV13.htm",
+        "accessed_utc": "2026-12-29T20:07:38Z",
+        "excerpt": "42 ἁφὴ λευκὴ ἢ πυῤῥίζουσα ; 44 Ἄνθρωπος λεπρός ἐστι· μιάνσει μιανεῖ αὐτὸν ὁ ἱερεὺς ; 45 καὶ ἡ κεφαλὴ αὐτοῦ ἀκάλυπτος, καὶ περὶ τὸ στόμα αὐτοῦ περιβαλέσθω, καὶ ἀκάθαρτος κεκλήσεται ; 51 λέπρα ἔμμονός ἐστιν ἡ ἁφὴ ; 55 ἐστήρικται ἐν τῷ ἱματίῳ, ἢ ἐν τῷ στήμονι, ἢ ἐν τῇ κρόκη ; 43 ἡ ὄψις τῆς ἁφῆς λευκὴ ἢ πυῤῥίζουσα",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 45절의 외치는 말은 뜻에 관계되어 각주로 알린다. 51절과 55절의 드문 말은 뜻이 확실하지 않아 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "13:52 ko 수식 범위",
+        "13:55 드문 말 각주 빠짐",
+        "13:59 닫는 따옴표"
+      ],
+      "fixed": [
+        "고침",
+        "더함",
+        "13:2를 확인하고 고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "13:51·52 \"파먹는\"이 55절과 헷갈림, \"눌어붙은\"",
+        "13:42·57 \"번지다\"와 \"퍼지다\"",
+        "13:43·55 칠십인역 발췌",
+        "13:52·55·59 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "\"해로운\", \"사라지지 않는\"으로 고침",
+        "13:12에서 두 동사를 구별한 방침이라 그대로 둠",
+        "더함",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.13.41",
+      "hebrew_sha256": "517f89801de855e84b9f8c5dd193f6e67ac8facd304e8218ede37c3252b69244",
+      "translations": {
+        "ko": "앞이마 쪽의 머리털이 빠지면, 그는 이마가 벗어진 사람이다. 그는 정결하다.",
+        "en": "And if he loses the hair of his head from the front, he has a bald forehead; he is clean."
+      },
+      "reason_ko": "40절의 정수리 대머리(קֵרֵחַ)와 앞이마가 벗어진 것(גִּבֵּחַ)을 구별한다.",
+      "strongest_objection_ko": "글자대로는 \"그의 얼굴 가장자리에서부터\"이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.42",
+      "hebrew_sha256": "99d4f84341a2e4e14ac5c1f952e1fee7b78056b585113af424db2223de0878ce",
+      "translations": {
+        "ko": "그러나 벗어진 머리나 벗어진 이마에 희고 불그스름한 환부가 있으면, 그것은 벗어진 머리나 벗어진 이마에 번지는 악성 피부병이다.",
+        "en": "But if there is a reddish-white mark on the bald head or on the bald forehead, it is malignant skin disease breaking out on his bald head or on his bald forehead."
+      },
+      "reason_ko": "19절과 24절의 빛깔과 같다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "앞 절들과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.43",
+      "hebrew_sha256": "5931e1f465f1da7ac5ef1499527bdf3fe6ee62f19c2314af97a68144baf29177",
+      "translations": {
+        "ko": "제사장은 그를 살펴보아야 한다. 그의 벗어진 머리나 벗어진 이마에 있는 환부의 부어오른 것이 희고 불그스름하여, 살갗에 생긴 악성 피부병처럼 보이면,",
+        "en": "The priest is to examine him, and if the swelling of the mark on his bald head or on his bald forehead is reddish-white, like the appearance of malignant skin disease on the skin of the body,"
+      },
+      "reason_ko": "2-17절의 병과 견주어 판정한다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "문장을 44절로 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.44",
+      "hebrew_sha256": "d8cff66cf2ee3c97861f072cb11d228d4814879041c506dd547e635e0203fef9",
+      "translations": {
+        "ko": "그는 악성 피부병에 걸린 사람이다. 그는 부정하다. 제사장은 반드시 그를 부정하다고 선언하여야 한다. 그의 환부는 그의 머리에 있다.",
+        "en": "he is a man with malignant skin disease; he is unclean. The priest must surely pronounce him unclean; his mark is on his head."
+      },
+      "reason_ko": "부정사 절대형이 선언을 강하게 한다.",
+      "strongest_objection_ko": "끝 구절은 히브리어에서 \"그의 머리에 그의 환부가 있다\"일 뿐 \"때문이다\"는 없다.",
+      "current_opinion_ko": "없는 말을 더하지 않고 \"그의 환부는 그의 머리에 있다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.45",
+      "hebrew_sha256": "32c5adfc1ba704120ded6dd646d7c63f47e7c307b33ac8d26f864661216575ca",
+      "translations": {
+        "ko": "환부가 있는 악성 피부병 환자는 옷을 찢고 머리를 풀고 윗입술을 가리고 '부정하다! 부정하다!' 하고 외쳐야 한다.",
+        "en": "As for the person with malignant skin disease who has the mark, his garments are to be torn, the hair of his head is to hang loose, and he is to cover his upper lip and call out, 'Unclean! Unclean!'"
+      },
+      "reason_ko": "옷을 찢고 머리를 푸는 것은 10:6에서 슬픔의 표로 나온 말이다. 윗입술을 가리는 것도 에스겔 24:17, 22에서 슬픔과 이어진다.",
+      "strongest_objection_ko": "שָׂפָם은 \"윗입술\" 또는 \"콧수염\"이다.",
+      "current_opinion_ko": "10:6과 같은 말로 옮긴다. 본문은 이 사람이 죄를 지었다고 말하지 않는다.",
+      "reconsider_if_ko": "10:6, 21:10과 함께 맞춘다.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"부정하다고 불릴 것이다\"이다.",
+          "en": "The Septuagint text consulted reads \"and he shall be called unclean.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.46",
+      "hebrew_sha256": "1508a15f1713888948b77a7e7d3da8a62aba4975f415b36cb2f937c27047def2",
+      "translations": {
+        "ko": "환부가 그에게 있는 모든 날 동안 그는 부정하다. 그는 부정하므로 혼자 살아야 한다. 그가 사는 곳은 진영 바깥이어야 한다.",
+        "en": "All the days that the mark is on him he will be unclean. He is unclean; he is to live alone, and his dwelling is to be outside the camp."
+      },
+      "reason_ko": "민수기 5:2-3과 12:14-15에 같은 일이 나온다.",
+      "strongest_objection_ko": "히브리어에는 \"~하므로\"가 없다.",
+      "current_opinion_ko": "한국어는 이음을 위해 풀어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.47",
+      "hebrew_sha256": "24cd555c930dcf3298077c3b0de3c8897bc5f60768acd2f5f832943f92f82ab1",
+      "translations": {
+        "ko": "옷에 악성 곰팡이의 얼룩이 생기면, 곧 털옷이든 베옷이든,",
+        "en": "As for a garment, when there is a mark of malignant mold on it, whether on a garment of wool or on a garment of linen,"
+      },
+      "reason_ko": "사람에게 쓰던 צָרַעַת를 옷에도 쓴다. 뜻이 통하도록 \"악성 곰팡이\"로 옮기고 같은 낱말임을 각주로 알린다. 여기의 נֶגַע는 \"얼룩/mark\"이다.",
+      "strongest_objection_ko": "다른 말로 옮기면 히브리어에서 한 낱말로 묶인 것이 가려진다. 실제로 곰팡이인지도 확실하지 않다.",
+      "current_opinion_ko": "읽는 이의 이해를 앞세워 나누어 옮기고 각주를 단다.",
+      "reconsider_if_ko": "채택본이 사람과 옷과 집에 한 가지 말을 쓰기로 하면 13-14장에서 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"악성 곰팡이\"는 앞에서 \"악성 피부병\"으로 옮긴 것과 같은 히브리어 \"차라아트\"이다.",
+          "en": "\"Malignant mold\" translates the same Hebrew word, tsaraat, rendered \"malignant skin disease\" above."
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.48",
+      "hebrew_sha256": "65f398b94deb01b51f8441ad661e4affe76f47da1594c9c2dff95b3866ce9a5c",
+      "translations": {
+        "ko": "베나 털로 된 날실이든 씨실이든, 가죽이든 가죽으로 만든 어떤 것이든,",
+        "en": "or on warp or on woof, of linen or of wool, or on a hide or on anything made of hide,"
+      },
+      "reason_ko": "물건의 갈래를 하나하나 든다.",
+      "strongest_objection_ko": "שְׁתִי와 עֵרֶב를 \"날실과 씨실\"이 아니라 \"짠 것과 뜬 것\"으로 풀기도 한다. 날실에만 얼룩이 생길 수 있는지 분명하지 않기 때문이다.",
+      "current_opinion_ko": "널리 쓰이는 \"날실/씨실\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.49",
+      "hebrew_sha256": "81841a6c5dc3d450939a0030aa4896a49aac9a29fcfac8be589def07405412ac",
+      "translations": {
+        "ko": "그 옷이나 가죽이나 날실이나 씨실이나 어떤 가죽 물건에 있는 얼룩이 푸르스름하거나 불그스름하면, 그것은 악성 곰팡이의 얼룩이다. 그것을 제사장에게 보여야 한다.",
+        "en": "if the mark is greenish or reddish on the garment, or on the hide, or on the warp, or on the woof, or on any article of hide, it is a mark of malignant mold, and it is to be shown to the priest."
+      },
+      "reason_ko": "יְרַקְרַק는 \"푸르스름한\" 또는 \"누르스름한\"이다.",
+      "strongest_objection_ko": "빛깔의 범위가 오늘날의 말과 꼭 맞지 않는다.",
+      "current_opinion_ko": "\"푸르스름/greenish\"로 옮긴다.",
+      "reconsider_if_ko": "14:37과 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.50",
+      "hebrew_sha256": "09612046942f953e63e703952cbe6e63b12b6a4dc56ab7d8da0d5006802703d2",
+      "translations": {
+        "ko": "제사장은 그 얼룩을 살펴보고, 얼룩이 있는 그 물건을 이레 동안 따로 두어야 한다.",
+        "en": "The priest is to examine the mark, and is to shut up the thing with the mark for seven days."
+      },
+      "reason_ko": "4절에서 사람을 격리한 것과 같은 동사(הִסְגִּיר)이다.",
+      "strongest_objection_ko": "히브리어는 \"그 얼룩을 가둘 것이다\"이다.",
+      "current_opinion_ko": "사람에게는 \"격리하다\", 물건에는 \"따로 두다\"로 나누어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.51",
+      "hebrew_sha256": "fae7c7685c82eef6d10588a89413d67c810e76c03414120ab338b22b93627691",
+      "translations": {
+        "ko": "이레째 되는 날에 그는 그 얼룩을 살펴보아야 한다. 그 옷이나 날실이나 씨실이나 가죽에, 그 가죽이 어떤 일에 쓰이는 것이든, 얼룩이 퍼졌으면, 그 얼룩은 해로운 악성 곰팡이이다. 그것은 부정하다.",
+        "en": "On the seventh day he is to examine the mark. If the mark has spread on the garment, or on the warp, or on the woof, or on the hide, whatever the use for which the hide is made, the mark is a destructive malignant mold; it is unclean."
+      },
+      "reason_ko": "퍼짐이 판정의 잣대인 것은 사람의 경우와 같다.",
+      "strongest_objection_ko": "מַמְאֶרֶת는 드문 말로 \"파먹는, 해로운, 끈질긴\"으로 풀린다. 에스겔 28:24의 \"찌르는 가시\"에도 쓰인다.",
+      "current_opinion_ko": "\"해로운/destructive\"로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "14:44와 맞춘다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"해로운\"으로 옮긴 히브리어는 드문 말이며 정확한 뜻은 확실하지 않다. 열어 본 칠십인역은 \"사라지지 않는\"으로 옮긴다.",
+          "en": "The Hebrew rendered \"destructive\" is rare and its exact meaning is uncertain; the Septuagint text consulted has \"persistent.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.52",
+      "hebrew_sha256": "2edf6b0e6bd2d7288ed8e8489117804d7c680700da9179c878467c6cb0f5da3f",
+      "translations": {
+        "ko": "그는 그 옷이든, 털이나 베로 된 날실이든 씨실이든, 어떤 가죽 물건이든, 얼룩이 있는 것을 태워야 한다. 그것은 해로운 악성 곰팡이이므로 불에 태워야 한다.",
+        "en": "He is to burn the garment, or the warp, or the woof, whether of wool or of linen, or any article of hide on which the mark is, for it is a destructive malignant mold; it is to be burned with fire."
+      },
+      "reason_ko": "여기의 \"태우다\"는 שָׂרַף로 제단에서 살라 올리는 것이 아니다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.53",
+      "hebrew_sha256": "d84bf0afc6fa1ea2b6797fe9856640500a28d58ac6a289106af45fc7fa612227",
+      "translations": {
+        "ko": "그러나 제사장이 살펴보아, 그 옷이나 날실이나 씨실이나 어떤 가죽 물건에 얼룩이 퍼지지 않았으면,",
+        "en": "But if the priest examines it, and the mark has not spread on the garment, or on the warp, or on the woof, or on any article of hide,"
+      },
+      "reason_ko": "5절과 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "문장을 54절로 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.54",
+      "hebrew_sha256": "3eacd084ca0671c69f5b0efbc55bf546a303989a9722b3aa56c721e41f8db0b0",
+      "translations": {
+        "ko": "제사장은 명령하여 얼룩이 있는 것을 빨게 하고, 그것을 다시 이레 동안 따로 두어야 한다.",
+        "en": "the priest is to give orders, and they are to wash the thing on which the mark is, and he is to shut it up for seven days a second time."
+      },
+      "reason_ko": "사람의 경우와 달리 둘째 이레 앞에 빠는 일이 있다.",
+      "strongest_objection_ko": "\"빨다\"는 복수로 누가 빠는지 적혀 있지 않다.",
+      "current_opinion_ko": "한국어는 \"빨게 하다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.55",
+      "hebrew_sha256": "326955a298e03ff40225d5cb6d610923ad85187153f5f0bc2b51497ec0c36996",
+      "translations": {
+        "ko": "제사장은 얼룩이 있는 것을 빤 뒤에 그것을 살펴보아야 한다. 얼룩의 빛깔이 변하지 않았으면, 얼룩이 퍼지지 않았더라도 그것은 부정하다. 너는 그것을 불에 태워야 한다. 그것은 뒤쪽이든 앞쪽이든 파먹은 데이다.",
+        "en": "The priest is to examine it after the thing with the mark has been washed. If the mark has not changed its appearance, even though the mark has not spread, it is unclean. You are to burn it with fire; it is an eaten-away spot, whether on its back or on its front."
+      },
+      "reason_ko": "עַיִן \"눈\"은 여기서 \"빛깔, 겉모습\"이다. \"뒤쪽\"과 \"앞쪽\"은 42절의 \"벗어진 머리\"와 \"벗어진 이마\"와 같은 낱말로, 천의 두 면을 가리키는 것으로 읽는다.",
+      "strongest_objection_ko": "פְּחֶתֶת는 성경에서 여기에만 나온다. \"뒤쪽/앞쪽\"이 천의 안팎인지, 털이 닳은 두 면인지 확실하지 않다.",
+      "current_opinion_ko": "두 면으로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"뒤쪽이든 앞쪽이든\"은 히브리어로 \"그 벗어진 머리에든 그 벗어진 이마에든\"이며, 천의 두 면을 가리키는 것으로 보인다.",
+          "en": "\"On its back or on its front\" is literally \"on its bald head or on its bald forehead,\" apparently the two sides of the material."
+        },
+        {
+          "ko": "\"파먹은 데\"로 옮긴 히브리어는 성경에서 여기에만 나오며 정확한 뜻은 확실하지 않다.",
+          "en": "The Hebrew rendered \"eaten-away spot\" occurs only here, and its exact meaning is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.56",
+      "hebrew_sha256": "8b708c422509b624ab13ec90c6bd56ef4b3b9a64c6a6c35e6c6455760f4b9983",
+      "translations": {
+        "ko": "그러나 제사장이 살펴보아, 그것을 빤 뒤에 얼룩이 흐려졌으면, 그는 그 옷이나 가죽이나 날실이나 씨실에서 그 부분을 찢어 내야 한다.",
+        "en": "But if the priest examines it, and the mark has faded after it has been washed, he is to tear that part out of the garment, or out of the hide, or out of the warp, or out of the woof."
+      },
+      "reason_ko": "얼룩진 데만 없애고 나머지는 살린다.",
+      "strongest_objection_ko": "히브리어는 \"그것을 찢어 낼 것이다\"이다. \"그 부분\"은 풀이이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.57",
+      "hebrew_sha256": "9277c671de8b1d6b1f989ee5204d8a9a93230852c2671debaac56c4b7bcca755",
+      "translations": {
+        "ko": "그 옷이나 날실이나 씨실이나 어떤 가죽 물건에 그것이 다시 나타나면, 그것은 번지는 것이다. 너는 얼룩이 있는 것을 불에 태워야 한다.",
+        "en": "If it appears again on the garment, or on the warp, or on the woof, or on any article of hide, it is breaking out; you are to burn with fire the thing on which the mark is."
+      },
+      "reason_ko": "\"번지는\"은 42절과 같은 말(פֹּרַחַת)이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "42절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.58",
+      "hebrew_sha256": "5bcfdc3bb3662baa8a6a771fe64ec684a8862a375c50c5bcfc69413766e20196",
+      "translations": {
+        "ko": "그러나 네가 빨아서 얼룩이 없어진 옷이나 날실이나 씨실이나 어떤 가죽 물건은, 다시 한번 빨아야 한다. 그러면 정결하게 된다.",
+        "en": "But the garment, or the warp, or the woof, or any article of hide that you wash and from which the mark departs, is to be washed a second time, and it will be clean."
+      },
+      "reason_ko": "두 번 빠는 것이 정결함을 마무리한다.",
+      "strongest_objection_ko": "히브리어는 \"다시 빨 것이요, 정결하게 될 것이다\"로 지시이다.",
+      "current_opinion_ko": "지시를 살려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.59",
+      "hebrew_sha256": "9c0c49a84669f8774abe52530e3c828b5db2c547f329b0d2cc7430bd76a08db8",
+      "translations": {
+        "ko": "이것이 털옷이나 베옷이나 날실이나 씨실이나 어떤 가죽 물건에 생긴 악성 곰팡이의 얼룩에 관하여 그것을 정결하다고 또는 부정하다고 선언하는 법이다.\"",
+        "en": "This is the law of the mark of malignant mold on a garment of wool or linen, or on warp or woof, or on any article of hide, for pronouncing it clean or unclean.\""
+      },
+      "reason_ko": "47절부터의 단락을 맺는다. 사람에 관한 맺음말은 14:54-57에 함께 나온다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "11:46과 같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
