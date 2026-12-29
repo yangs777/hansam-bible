@@ -1,0 +1,462 @@
+{
+  "unit_id": "lev.9.1-24",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:05:34Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.9.1-24.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.9.3",
+        "question_ko": "MT \"이스라엘 자손에게\" 대 열어 본 칠십인역 \"이스라엘의 장로들에게\"(τῇ γερουσίᾳ)."
+      },
+      {
+        "verses": "Lev.9.4",
+        "question_ko": "MT의 모음은 \"나타나셨다\"(완료형 נִרְאָה)이나 열어 본 칠십인역은 \"나타나실 것이다\"(ὀφθήσεται)이다. 같은 자음을 분사 \"나타나신다\"로도 읽을 수 있다."
+      },
+      {
+        "verses": "Lev.9.7",
+        "question_ko": "MT \"너와 백성을 위하여\" 대 열어 본 칠십인역 \"너와 네 집을 위하여\"(τοῦ οἴκου σου)."
+      },
+      {
+        "verses": "Lev.9.15",
+        "question_ko": "MT \"그것을 속죄제물로 바쳤다\"(וַיְחַטְּאֵהוּ) 대 열어 본 칠십인역 \"그것을 정결하게 하였다\"(ἐκαθάρισεν)."
+      },
+      {
+        "verses": "Lev.9.19",
+        "question_ko": "열어 본 칠십인역에는 \"내장을 덮은 기름\", \"두 콩팥과 그 위의 기름\"이 더 자세히 적혀 있다."
+      },
+      {
+        "verses": "Lev.9.21",
+        "question_ko": "MT \"모세가 명령한 대로\" 대 열어 본 칠십인역 \"주께서 모세에게 명령하신 대로\"."
+      },
+      {
+        "verses": "Lev.9.22",
+        "question_ko": "케티브 \"그의 손\"(ידו, 단수) 대 케레 \"그의 두 손\"(יָדָיו). 열어 본 칠십인역도 복수(τὰς χεῖρας)이다."
+      },
+      {
+        "verses": "Lev.9.24",
+        "question_ko": "MT \"환호하다\"(וַיָּרֹנּוּ) 대 열어 본 칠십인역 \"놀라다\"(ἐξέστη)."
+      },
+      {
+        "verses": "Lev.9.20",
+        "question_ko": "MT \"그들이 얹었다\"(복수) 대 열어 본 칠십인역 \"그가 얹었다\"(ἐπέθηκε, 단수)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:01:50.430014+00:00",
+        "excerpt": "Lev.9.4 ושור ואיל לשלמים לזבח לפני יהוה ומנחה בלולה בשמן כי היום יהוה נראה אליכם ; Lev.9.7 ויאמר משה אל אהרן קרב אל המזבח ועשה את חטאתך ואת עלתך וכפר בעדך ובעד העם ועשה את קרבן העם … ; Lev.9.21 ואת החזות ואת שוק הימין הניף אהרן תנופה לפני יהוה כאשר צוה משה ; Lev.9.24 ותצא אש מלפני יהוה ותאכל על המזבח את העלה ואת החלבים וירא כל העם וירנו ויפלו על פניהם (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 9 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV09.htm",
+        "accessed_utc": "2026-12-29T20:01:55Z",
+        "excerpt": "3 Καὶ τῇ γερουσίᾳ Ἰσραὴλ λάλησον ; 4 ὅτι σήμερον Κύριος ὀφθήσεται ἐν ὑμῖν ; 7 καὶ ἐξίλασαι περὶ σεαυτοῦ, καὶ τοῦ οἴκου σου ; 15 καὶ ἔσφαξεν αὐτὸν, καὶ ἐκαθάρισεν αὐτὸν, καθὰ καὶ τὸν πρῶτον ; 19 καὶ τὸ στέαρ τὸ κατακαλύπτον ἐπὶ τῆς κοιλίας, καὶ τοὺς δύο νεφροὺς, καὶ τὸ στέαρ τὸ ἐπʼ αὐτῶν ; 21 ὃν τρόπον συνέταξε Κύριος τῷ Μωυσῇ ; 22 Καὶ ἐξάρας Ἀαρὼν τὰς χεῖρας ἐπὶ τὸν λαὸν ; 24 καὶ εἶδε πᾶς ὁ λαὸς, καὶ ἐξέστη, καὶ ἔπεσαν ἐπὶ πρόσωπον ; 20 Καὶ ἐπέθηκε τὰ στέατα ἐπὶ τὰ στηθύνια",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "22절은 케레 \"두 손\"을 본문에 두고 케티브를 각주로 알린다. 나머지 절은 MT를 따른다. 3, 7, 21, 24절의 차이는 뜻에 관계되어 각주로 알린다. 4절은 MT의 완료형을 앞일을 가리키는 말로 읽고 각주로 알린다. 7절은 뒤에 \"그들을 위하여 속죄하라\"가 따로 나와 칠십인역 쪽이 더 매끄럽지만, 매끄럽게 고친 것일 수 있어 MT를 둔다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "9:19 목록이 소에도 걸림",
+        "9:6 ko/en의 결과와 목적",
+        "9:2 \"소 떼\" 빠짐, 9:24 \"땅에\"는 없는 말",
+        "9:4 완료형 각주, 평가 문장, 9:12·23 노트",
+        "9:18 ko \"제물\"의 줄임"
+      ],
+      "fixed": [
+        "큰 쉼을 따라 고침",
+        "en을 고침",
+        "고침",
+        "고침",
+        "이 장까지 זֶבַח שְׁלָמִים을 한 말 \"화목제물\"로 옮기는 방침이라 그대로 둠"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "9:13 ko \"하나씩\" 빠짐, 9:10 조사",
+        "9:20 칠십인역 단수",
+        "9:4·6·12·19·23 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "연 본문에서 확인하고 더함",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.9.1",
+      "hebrew_sha256": "c3ca256b8dc068c40ebdcb336cd3c6a6e74c147284ea5df4764e9e297e3027a7",
+      "translations": {
+        "ko": "여덟째 날에 모세가 아론과 그의 아들들과 이스라엘의 장로들을 불렀다.",
+        "en": "On the eighth day Moses called Aaron and his sons and the elders of Israel,"
+      },
+      "reason_ko": "8:33-35의 이레가 끝난 다음 날이다.",
+      "strongest_objection_ko": "달의 여덟째 날로 읽을 수도 있으나 문맥은 위임식 이레 뒤를 가리킨다.",
+      "current_opinion_ko": "적힌 대로 \"여덟째 날\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.2",
+      "hebrew_sha256": "7b23a387d8eeecb04c16e1716233f8f82d66c279d4940cf5f642554a59a13dc2",
+      "translations": {
+        "ko": "그가 아론에게 말하였다. \"속죄제물로 소 떼 가운데서 송아지 한 마리와 번제물로 숫양 한 마리를, 흠 없는 것으로 가져다가 여호와 앞에 드려라.",
+        "en": "and he said to Aaron, \"Take for yourself a bull calf for a sin offering and a ram for a burnt offering, both without defect, and present them before YHWH."
+      },
+      "reason_ko": "עֵגֶל \"송아지\"는 4:3의 \"수송아지\"(פַּר)와 다른 말이다. 출애굽기 32:4의 금송아지와 같은 낱말이나 본문은 둘을 잇지 않는다.",
+      "strongest_objection_ko": "모세가 형 아론에게 하는 말을 높임말로 할지는 히브리어가 정하지 않는다. \"너를 위하여\"(לְךָ)는 한국어에서 따로 옮기지 않았다.",
+      "current_opinion_ko": "앞 장(8:31)에서 모세가 아론에게 예사말로 하였으므로 그 말투에 맞춘다.",
+      "reconsider_if_ko": "채택본이 모세가 아론에게 하는 말투를 정하면 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.3",
+      "hebrew_sha256": "231a126827a04f4a6dd82b6c852fb4f11c0deff12081a340633cd7e093cc6ce8",
+      "translations": {
+        "ko": "그리고 이스라엘 자손에게 이렇게 말하여라. '속죄제물로 숫염소 한 마리와, 번제물로 일 년 된 송아지와 어린 양을 흠 없는 것으로 한 마리씩 가져오고,",
+        "en": "And to the children of Israel you are to speak, saying, 'Take a male goat for a sin offering, a calf and a lamb, each a year old and without defect, for a burnt offering,"
+      },
+      "reason_ko": "제물의 종류가 백성에게는 더 많다.",
+      "strongest_objection_ko": "\"일 년 된\"은 히브리어로 \"한 해의 아들들\"이며 \"그해에 난\"으로도 읽힌다.",
+      "current_opinion_ko": "앞 장들과 같이 \"일 년 된\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"이스라엘의 장로들에게\"이다.",
+          "en": "The Septuagint text consulted reads \"to the elders of Israel.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.9.4",
+      "hebrew_sha256": "03f6c06a922b77791c9d6a3ae419d54f20ed0b300339f7674d374fe5606742b0",
+      "translations": {
+        "ko": "화목제물로 여호와 앞에 바칠 소 한 마리와 숫양 한 마리와 기름을 섞은 곡식 제물도 가져오너라. 오늘 여호와께서 너희에게 나타나실 것이기 때문이다.'\"",
+        "en": "and an ox and a ram for peace offerings, to sacrifice before YHWH, and a grain offering mixed with oil; for today YHWH will appear to you.'\""
+      },
+      "reason_ko": "여러 제물을 드리는 까닭이 여호와의 나타나심에 있다.",
+      "strongest_objection_ko": "MT의 모음은 완료형 \"나타나셨다\"이다. 곧 일어날 일을 확실하게 말하는 완료형으로 읽는다.",
+      "current_opinion_ko": "뜻으로 보아 \"나타나실 것이다\"로 옮긴다. 열어 본 칠십인역도 그러하다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"나타나실 것이다\"는 히브리어의 모음대로는 완료형 \"나타나셨다\"이다.",
+          "en": "\"Will appear\" is a perfect form in the traditional Hebrew vowels, \"has appeared.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.9.5",
+      "hebrew_sha256": "3c62d3ded895fffabb12213ba5d024a792f3b4836d30086089dc793dd5771dff",
+      "translations": {
+        "ko": "그들은 모세가 명령한 것을 회막 앞으로 가져왔고, 온 회중이 가까이 나아와 여호와 앞에 섰다.",
+        "en": "They brought what Moses had commanded to the front of the tent of meeting, and the whole congregation came near and stood before YHWH."
+      },
+      "reason_ko": "8:3-4에서처럼 온 회중이 모인다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.6",
+      "hebrew_sha256": "1e2828bfac28070e4f655ed11029eebf4473ed872f027dc3b96058d9d823b973",
+      "translations": {
+        "ko": "모세가 말하였다. \"이것은 여호와께서 여러분에게 행하라고 명령하신 일입니다. 그러면 여호와의 영광이 여러분에게 나타날 것입니다.\"",
+        "en": "Moses said, \"This is the thing that YHWH has commanded you to do, and the glory of YHWH will appear to you.\""
+      },
+      "reason_ko": "4절의 \"여호와께서 나타나신다\"가 여기서는 \"여호와의 영광이 나타난다\"이다.",
+      "strongest_objection_ko": "끝 구절은 \"그러면 나타날 것이다\"로도 \"나타나도록\"으로도 읽힌다. 높임말은 히브리어에 없는 구별이다.",
+      "current_opinion_ko": "8:5와 맞추어 높임말로 옮긴다.",
+      "reconsider_if_ko": "8:5의 말투를 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.7",
+      "hebrew_sha256": "9454d96e2f5171c243beb60d05f8c370f3c5bb401d1b715b582cd81ce9ea98c9",
+      "translations": {
+        "ko": "모세가 아론에게 말하였다. \"제단으로 가까이 나아가 네 속죄제물과 네 번제물을 드려서, 너와 백성을 위하여 속죄하여라. 그리고 백성의 예물을 드려서 그들을 위하여 속죄하여라. 여호와께서 명령하신 대로이다.\"",
+        "en": "Moses said to Aaron, \"Come near to the altar and offer your sin offering and your burnt offering, and make atonement for yourself and for the people; and offer the offering of the people and make atonement for them, as YHWH has commanded.\""
+      },
+      "reason_ko": "아론이 처음으로 제사장의 일을 한다. 여기까지는 모세가 하였다(8장).",
+      "strongest_objection_ko": "아론 자신의 제물로 \"백성을 위하여\"도 속죄한다는 말이 뒤 구절과 겹친다.",
+      "current_opinion_ko": "MT를 그대로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "\"네 집\"을 지닌 히브리어 증거를 직접 확인하면 다시 본다.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"너와 네 집을 위하여\"이다.",
+          "en": "The Septuagint text consulted reads \"for yourself and for your house.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.9.8",
+      "hebrew_sha256": "3a2a47ae2bca7d9d717be58664570287d328d12d268561da5e26ae4f0ad0d600",
+      "translations": {
+        "ko": "아론은 제단으로 가까이 나아가 자기를 위한 속죄제물의 송아지를 잡았다.",
+        "en": "Aaron came near to the altar and slaughtered the calf of the sin offering that was for himself."
+      },
+      "reason_ko": "2절의 송아지이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.9",
+      "hebrew_sha256": "221bc921c70cd1edffc52b662f440d52359fd1d23fa90cefe2b3ae56b475d084",
+      "translations": {
+        "ko": "아론의 아들들이 그 피를 그에게 가져오자, 그는 손가락을 그 피에 담갔다가 제단 뿔들에 바르고, 그 피를 제단 밑바닥에 쏟았다.",
+        "en": "Aaron's sons presented the blood to him, and he dipped his finger in the blood and put it on the horns of the altar, and the blood he poured out at the base of the altar."
+      },
+      "reason_ko": "4:5-7의 대제사장 속죄제물과 달리 피를 회막 안으로 들여가지 않는다.",
+      "strongest_objection_ko": "어느 제단인지 이름을 적지 않으나 문맥상 뜰의 번제 제단으로 읽힌다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.10",
+      "hebrew_sha256": "a344bec230416cadea849102bd467a256cc042fea13f0333315f3162cc5625ab",
+      "translations": {
+        "ko": "속죄제물에서 나온 기름과 콩팥과 간에 덧붙은 부분은 제단에서 살라 연기로 올렸다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "The fat, the kidneys, and the appendage from the liver of the sin offering he turned into smoke on the altar, as YHWH had commanded Moses."
+      },
+      "reason_ko": "4:8-10의 규정을 줄여 적었다.",
+      "strongest_objection_ko": "여기에는 \"간에서 떼어 낸\"(מִן־הַכָּבֵד)으로 앞 장들과 전치사가 다르다.",
+      "current_opinion_ko": "뜻이 같으므로 비슷하게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.11",
+      "hebrew_sha256": "d06bcf71de1a0e54a4913f0db71e7a7e1c4a375e99368c39626cfa8afc88bb65",
+      "translations": {
+        "ko": "그 고기와 가죽은 진영 바깥에서 불에 태웠다.",
+        "en": "The flesh and the hide he burned with fire outside the camp."
+      },
+      "reason_ko": "4:11-12, 8:17과 같다.",
+      "strongest_objection_ko": "6:23은 피를 회막 안으로 들여간 속죄제물만 태우라고 하는데, 여기서는 들여가지 않고도 태웠다. 본문은 까닭을 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.12",
+      "hebrew_sha256": "3a172db936e60463d56c4914368a79e03544b1d0d2916068c1b193d69dbc161d",
+      "translations": {
+        "ko": "그는 번제물을 잡았다. 아론의 아들들이 그 피를 그에게 건네주자, 그는 그것을 제단 사면에 뿌렸다.",
+        "en": "He slaughtered the burnt offering, and Aaron's sons handed him the blood, and he splashed it on the altar, all around."
+      },
+      "reason_ko": "\"건네주다\"(הִמְצִיא)는 9절의 \"가져오다\"와 다른 동사로 이 장에서 세 번 나온다(12, 13, 18절).",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "9절과 구별하여 \"건네주다/handed\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.13",
+      "hebrew_sha256": "fb0a668f775920bd5d8717c0ddf310fb7d522317c3fcb5a4cc28cac607a510d8",
+      "translations": {
+        "ko": "그들은 번제물을 한 조각씩 그 머리와 함께 그에게 건네주었고, 그는 그것을 제단 위에서 살라 연기로 올렸다.",
+        "en": "The burnt offering they handed him piece by piece, with the head, and he turned it into smoke on the altar."
+      },
+      "reason_ko": "1:8의 규정대로이다.",
+      "strongest_objection_ko": "לִנְתָחֶיהָ는 \"그 각들대로\"로 하나씩 건넨 것으로 읽힌다.",
+      "current_opinion_ko": "영어는 \"piece by piece\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.14",
+      "hebrew_sha256": "ad1fad4504894ea3e5b13f72b15f41b5230e45a5518c79a4549bab3c4416e68c",
+      "translations": {
+        "ko": "그는 내장과 다리를 씻어, 제단에서 번제물 위에 얹어 살라 연기로 올렸다.",
+        "en": "He washed the entrails and the legs, and turned them into smoke on top of the burnt offering on the altar."
+      },
+      "reason_ko": "1:9의 규정대로이다.",
+      "strongest_objection_ko": "\"물로\"라는 말이 없다. עַל은 \"~에 더하여\"로도 읽힌다.",
+      "current_opinion_ko": "없는 말을 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.15",
+      "hebrew_sha256": "27a0acd012c0c167369525f3cfa9960d6a611d49eaf464ebb963577a89621eed",
+      "translations": {
+        "ko": "그는 백성의 예물을 드렸다. 그는 백성을 위한 속죄제물의 숫염소를 가져다가 잡아, 첫 번째 것과 같이 속죄제물로 바쳤다.",
+        "en": "Then he presented the offering of the people. He took the goat of the sin offering that was for the people, slaughtered it, and offered it for sin, like the first one."
+      },
+      "reason_ko": "\"첫 번째 것\"은 8-11절의 송아지이다.",
+      "strongest_objection_ko": "חִטֵּא는 \"정결하게 하다\"이기도 하여 숫염소를 정결하게 하였다고 읽힐 수 있다.",
+      "current_opinion_ko": "6:19의 같은 말과 맞추어 옮긴다.",
+      "reconsider_if_ko": "6:19를 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.16",
+      "hebrew_sha256": "273a22cccb0fac836985d5e534ddc9f5f40d12997f93dae8ef9114a3e41aa502",
+      "translations": {
+        "ko": "그는 번제물을 드리되, 규정대로 하였다.",
+        "en": "He presented the burnt offering and performed it according to the rule."
+      },
+      "reason_ko": "1장의 규정을 가리킨다. 5:10과 같은 말이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "5:10의 \"규정/rule\"과 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.17",
+      "hebrew_sha256": "f84985cf206635a80ea98ef707e95cac72f9960af019809b2ee3a4adf6ceff46",
+      "translations": {
+        "ko": "그는 곡식 제물을 드리되, 거기서 한 손 가득 떠서 제단 위에서 살라 연기로 올렸다. 이것은 아침 번제물과 따로 드린 것이다.",
+        "en": "He presented the grain offering, filled his palm from it, and turned it into smoke on the altar, in addition to the morning burnt offering."
+      },
+      "reason_ko": "2:2의 \"한 줌\"(קֹמֶץ)과 달리 \"손바닥을 채우다\"라고 적는다. 아침 번제물은 출애굽기 29:38-42의 것이다.",
+      "strongest_objection_ko": "마지막 구절이 이 곡식 제물에만 걸리는지 모든 제물에 걸리는지 분명하지 않다.",
+      "current_opinion_ko": "적힌 자리대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.18",
+      "hebrew_sha256": "6d5e7480fa329da8e8723f4dbcb9eb93070267f807f19102b014cd4fdba9fb9a",
+      "translations": {
+        "ko": "그는 백성을 위한 화목제물인 소와 숫양을 잡았다. 아론의 아들들이 그 피를 그에게 건네주자, 그는 그것을 제단 사면에 뿌렸다.",
+        "en": "He slaughtered the ox and the ram, the sacrifice of peace offerings that was for the people. Aaron's sons handed him the blood, and he splashed it on the altar, all around."
+      },
+      "reason_ko": "4절의 소와 숫양이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "12절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.19",
+      "hebrew_sha256": "c96e8e1ff407cfe06fe5a2e4ec1ce256d88a211967752ff4dc60aefdb38883af",
+      "translations": {
+        "ko": "그 소의 기름들과, 그 숫양의 기름진 꼬리와 내장을 덮은 것과 콩팥과 간에 덧붙은 부분은,",
+        "en": "The fat portions from the ox, and from the ram the fat tail, what covers the entrails, the kidneys, and the appendage of the liver,"
+      },
+      "reason_ko": "3장의 목록을 줄여 적었다. 기름진 꼬리는 숫양의 것이다.",
+      "strongest_objection_ko": "큰 쉼이 \"소\" 뒤에 있어 목록은 숫양에 걸리나, 소와 숫양 모두의 목록으로도 읽을 수 있다. 히브리어는 \"덮는 것\"이라고만 한다. \"내장을\"은 3:3에 따른 풀이이다.",
+      "current_opinion_ko": "풀이를 넣고 문장을 20절로 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.20",
+      "hebrew_sha256": "b34fe4bfb1c30127ee08c67132f05a77065031996a472c34382c368d3818d50f",
+      "translations": {
+        "ko": "그들이 그 기름들을 가슴들 위에 얹었고, 그는 그 기름들을 제단에서 살라 연기로 올렸다.",
+        "en": "they placed the fat portions on the breasts, and he turned the fat portions into smoke on the altar."
+      },
+      "reason_ko": "7:30-31의 규정대로 기름은 사르고 가슴은 남긴다.",
+      "strongest_objection_ko": "앞의 \"그들\"은 아론의 아들들, 뒤의 \"그\"는 아론으로 읽힌다.",
+      "current_opinion_ko": "수의 바뀜을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.21",
+      "hebrew_sha256": "3641cecdd24554397f8fac46699de97f6ebc0197c92d658ff5eb737b0771c912",
+      "translations": {
+        "ko": "그러나 그 가슴들과 오른쪽 넓적다리는 아론이 여호와 앞에서 흔들어 바치는 제물로 흔들었다. 모세가 명령한 대로였다.",
+        "en": "But the breasts and the right thigh Aaron waved as a wave offering before YHWH, as Moses had commanded."
+      },
+      "reason_ko": "7:30-34의 몫이다.",
+      "strongest_objection_ko": "7:32에서 넓적다리는 \"들어 바치는 제물\"인데 여기서는 가슴과 함께 흔든다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"주께서 모세에게 명령하신 대로\"이다.",
+          "en": "The Septuagint text consulted reads \"as the Lord had commanded Moses.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.9.22",
+      "hebrew_sha256": "764980303a724f0f33a2104240a1061b566ebbea03ae111625bbd32de823a758",
+      "translations": {
+        "ko": "아론은 백성을 향하여 두 손을 들고 그들에게 복을 빌었다. 그는 속죄제물과 번제물과 화목제물을 드리고 나서 내려왔다.",
+        "en": "Aaron lifted up his hands toward the people and blessed them, and he came down after offering the sin offering, the burnt offering, and the peace offerings."
+      },
+      "reason_ko": "민수기 6:23-27의 제사장의 축복과 견줄 수 있으나 여기서 무슨 말을 하였는지는 적혀 있지 않다.",
+      "strongest_objection_ko": "\"내려왔다\"는 제단에서 내려온 것으로 읽힌다. 출애굽기 20:26은 층계로 제단에 오르지 말라고 하나 본문은 설명하지 않는다.",
+      "current_opinion_ko": "케레의 두 손을 본문에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "케티브는 ידו \"그의 손\"(단수), 케레는 יָדָיו \"그의 두 손\"이다. 축복하는 동작에 맞는 케레를 본문에 두고 케티브를 각주로 알린다. 열어 본 칠십인역도 복수이다.",
+      "footnote_candidates": [
+        {
+          "ko": "적힌 글자(케티브)는 \"손\"(단수)이고, 읽는 전통(케레)은 \"두 손\"이다.",
+          "en": "The written text (Ketiv) has \"his hand\"; the reading tradition (Qere) has \"his hands.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.9.23",
+      "hebrew_sha256": "73bd9ba7fd7b3276094a6792479b5124f8019377dde051e3a9abb099f60c1d18",
+      "translations": {
+        "ko": "모세와 아론은 회막에 들어갔다가 나와서 백성에게 복을 빌었다. 그러자 여호와의 영광이 온 백성에게 나타났다.",
+        "en": "Moses and Aaron went into the tent of meeting, and when they came out they blessed the people; and the glory of YHWH appeared to all the people."
+      },
+      "reason_ko": "6절의 약속이 이루어진다. 레위기에서 아론이 회막에 들어간 일은 여기서 처음 적힌다.",
+      "strongest_objection_ko": "왜 들어갔는지 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.9.24",
+      "hebrew_sha256": "feb8eefd368e938739c15970338a5c6756668d404c779045387e6c8435d841c2",
+      "translations": {
+        "ko": "여호와 앞에서 불이 나와 제단 위의 번제물과 기름들을 살라 버렸다. 온 백성이 보고 환호하며 얼굴을 대고 엎드렸다.",
+        "en": "Fire came out from before YHWH and consumed the burnt offering and the fat portions on the altar. All the people saw it, and they shouted for joy and fell on their faces."
+      },
+      "reason_ko": "10:2에서 똑같은 말로 불이 나와 나답과 아비후를 삼킨다.",
+      "strongest_objection_ko": "앞 절들에서 이미 살라 올리고 있었으므로, 이 불이 남은 것을 한꺼번에 태운 것인지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"환호하며\"는 열어 본 칠십인역에서 \"놀라서\"이다.",
+          "en": "For \"shouted for joy,\" the Septuagint text consulted has \"were amazed.\""
+        }
+      ]
+    }
+  ]
+}
