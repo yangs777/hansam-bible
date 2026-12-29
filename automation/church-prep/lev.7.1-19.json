@@ -1,0 +1,377 @@
+{
+  "unit_id": "lev.7.1-19",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:00:00Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.7.1-19.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.7.1-2",
+        "question_ko": "MT \"속건제물\" 대 열어 본 칠십인역 \"속건제물의 숫양\"(τοῦ κριοῦ). 칠십인역 2절에는 \"주 앞에서\"가 더 있고, MT \"제단 사면에\" 대신 \"제단 밑바닥에 돌아가며\"(ἐπὶ τὴν βάσιν)이다."
+      },
+      {
+        "verses": "Lev.7.3",
+        "question_ko": "MT \"기름진 꼬리\" 대 열어 본 칠십인역 \"허리\"(τὴν ὀσφὺν). 3:9에서도 그렇게 옮겨 번역 습관일 수 있다. 칠십인역에는 \"내장에 붙은 모든 기름\"이 더 있다(MT 3:3, 9에는 있음)."
+      },
+      {
+        "verses": "Lev.7.12",
+        "question_ko": "MT \"누룩 없는 둥근 빵\" 대 열어 본 칠십인역 \"고운 가루로 만든 빵\"(ἄρτους ἐκ σεμιδάλεως). 끝의 \"둥근 빵\"(חַלֹּת)에 맞는 말이 칠십인역에는 없다."
+      },
+      {
+        "verses": "Lev.7.15",
+        "question_ko": "열어 본 칠십인역에는 \"그의 것이 된다\"(αὐτῷ ἔσται)가 더 있어, 고기가 제사장의 몫이라는 뜻으로 읽힐 수 있다."
+      },
+      {
+        "verses": "Lev.7.17",
+        "question_ko": "MT \"셋째 날에 … 불에 태운다\" 대 열어 본 칠십인역 \"셋째 날까지(ἕως ἡμέρας τρίτης) 남은 것\"."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T19:57:26.721085+00:00",
+        "excerpt": "Lev.7.3 ואת כל חלבו יקריב ממנו את האליה ואת החלב המכסה את הקרב ; Lev.7.12 אם על תודה יקריבנו והקריב ׀ על זבח התודה חלות מצות בלולת בשמן ורקיקי מצות משחים בשמן וסלת … ; Lev.7.18 ואם האכל יאכל מבשר זבח שלמיו ביום השלישי לא ירצה המקריב אתו לא יחשב לו פגול יהיה והנפש … (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 7 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV07.htm",
+        "accessed_utc": "2026-12-29T19:57:31Z",
+        "excerpt": "1 Καὶ οὗτος ὁ νόμος τοῦ κριοῦ τοῦ περὶ τῆς πλημμελείας ; 2 ἔναντι Κυρίου· καὶ τὸ αἷμα προσχεεῖ ἐπὶ τὴν βάσιν τοῦ θυσιαστηρίου κύκλῳ ; 3 καὶ τὴν ὀσφὺν, καὶ πᾶν τὸ στέαρ τὸ κατακαλύπτον τὰ ἐνδόσθια, καὶ πᾶν τὸ στέαρ τὸ ἐπὶ τῶν ἐνδοσθίων ; 12 ἄρτους ἐκ σεμιδάλεως ἀναπεποιημένους ἐν ἐλαίῳ, καὶ λάγανα ἄζυμα διακεχρισμένα ἐν ἐλαίῳ, καὶ σεμίδαλιν πεφυραμένην ἐν ἐλαίῳ ; 15 αὐτῷ ἔσται· καὶ ἐν ᾗ ἡμέρᾳ δωρεῖται, βρωθήσεται ; 17 Καὶ τὸ καταλειφθὲν ἀπὸ τῶν κρεῶν τῆς θυσίας ἕως ἡμέρας τρίτης ; 18 οὐ λογισθήσεται αὐτῷ, μίασμά ἐστιν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 3절의 더 긴 말은 3장과 4장의 목록과 같아 보충일 수 있으나 확정하지 않는다. 뜻에 관계되는 차이는 여기 기록하고 각주에는 두지 않는다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "7:17 ko/en이 한쪽 읽기인데 노트는 두 읽기라고 함",
+        "7:19 \"무엇이든\"의 자리, 7:18 \"사람의 것\"",
+        "7:13 ko 목적어와 en \"also\", 노트의 추론",
+        "7:13·15 \"그의\" 빠짐, 7:10 단정, 7:14 각주",
+        "7:12 이문 설명"
+      ],
+      "fixed": [
+        "억양 부호를 따라 고침",
+        "고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "7:18 \"피굴\"의 뜻을 좁게 풀이함",
+        "7:3 이문이 아니라 번역 습관일 수 있음",
+        "7:7 ko 지시어 겹침, 7:17 참조 구절",
+        "7:13·17·18·19 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "밝힘",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.7.1",
+      "hebrew_sha256": "45378ebb853069680f5bdae996f4ae6029d2e762df6b3d6d52ea8e220f493b1c",
+      "translations": {
+        "ko": "속건제물의 법은 이러하다. 그것은 가장 거룩한 것이다.",
+        "en": "This is the law of the guilt offering; it is most holy."
+      },
+      "reason_ko": "6장의 \"법은 이러하다\"(6:2, 7, 18)가 이어지며, 속건제물의 차례는 5장이 아니라 여기에 적혀 있다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "6:18과 같은 틀로 옮긴다.",
+      "reconsider_if_ko": "제물 이름을 바꾸면 5장과 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"속건제물\"은 또는 \"배상 제물\".",
+          "en": "\"Guilt offering\" may also be rendered \"reparation offering.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.7.2",
+      "hebrew_sha256": "7806306deb7a09e5507ce0c3a3c0be21657b0cf3816bb1642baf65b6d8908895",
+      "translations": {
+        "ko": "번제물을 잡는 곳에서 속건제물을 잡아야 한다. 그는 그 피를 제단 사면에 뿌려야 한다.",
+        "en": "In the place where they slaughter the burnt offering they are to slaughter the guilt offering, and its blood he is to splash on the altar, all around."
+      },
+      "reason_ko": "\"잡다\"는 주어 없는 복수, \"뿌리다\"는 단수로 제사장의 일이다.",
+      "strongest_objection_ko": "단수 \"그\"가 누구인지는 5절에 가서야 제사장으로 드러난다.",
+      "current_opinion_ko": "한국어 \"잡아야 한다\"는 주어를 두지 않고, 영어는 \"they\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.3",
+      "hebrew_sha256": "5745ec7ff938f2f9f0117c7064c4c580beb7d34c7aa891e737e9248855528abe",
+      "translations": {
+        "ko": "그는 그 모든 기름을 떼어 드려야 한다. 곧 기름진 꼬리와 내장을 덮은 기름과",
+        "en": "All its fat he is to present from it: the fat tail, the fat that covers the entrails,"
+      },
+      "reason_ko": "기름진 꼬리가 있는 것은 속건제물이 숫양이기 때문이다(5:15).",
+      "strongest_objection_ko": "3:3, 9의 \"내장에 붙은 모든 기름\"이 여기에는 없다.",
+      "current_opinion_ko": "없는 말을 채우지 않는다. \"떼어\"는 מִמֶּנּוּ \"거기서\"의 풀이이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.4",
+      "hebrew_sha256": "610c48ffe7c433dc71e598cdc2b04617ef09627298777aedc18b758df23347ae",
+      "translations": {
+        "ko": "두 콩팥과 그 위에 있는 허리께의 기름과, 간에 덧붙은 부분이다. 덧붙은 부분은 콩팥과 함께 떼어 내야 한다.",
+        "en": "both kidneys and the fat that is on them, at the loins, and the appendage on the liver, which he is to remove along with the kidneys."
+      },
+      "reason_ko": "3:4, 10, 15와 4:9의 말과 같다.",
+      "strongest_objection_ko": "간의 어느 부분인지 확실하지 않다.",
+      "current_opinion_ko": "3:4와 똑같이 옮긴다.",
+      "reconsider_if_ko": "3:4를 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.5",
+      "hebrew_sha256": "531b0825f41221a237b8d6b6340e92e92acec7b056b2f1f07470eb767d490353",
+      "translations": {
+        "ko": "제사장은 그것들을 제단에서 살라 연기로 올려야 한다. 그것은 여호와께 살라 바치는 제물이다. 그것은 속건제물이다.",
+        "en": "The priest is to turn them into smoke on the altar, an offering by fire to YHWH; it is a guilt offering."
+      },
+      "reason_ko": "3:11, 16과 짝을 이룬다. \"향기로운 냄새\"는 여기에 없다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "없는 말을 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.6",
+      "hebrew_sha256": "f3295335ad8d53cdc9b85ee67cdc27816b6d2df949b7d349a2367f6c41146f25",
+      "translations": {
+        "ko": "제사장 가운데 남자는 누구나 그것을 먹을 수 있다. 그것은 거룩한 곳에서 먹어야 한다. 그것은 가장 거룩한 것이다.",
+        "en": "Any male among the priests may eat it. It is to be eaten in a holy place; it is most holy."
+      },
+      "reason_ko": "6:19, 22의 속죄제물과 같다.",
+      "strongest_objection_ko": "\"먹어야 한다\"로도 읽힌다.",
+      "current_opinion_ko": "6:22와 같이 허락으로 읽는다.",
+      "reconsider_if_ko": "6:22를 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.7",
+      "hebrew_sha256": "7e6d3ff629f29785129104e27a098490f5cad42b51c92b49e3745e78a0a9ebb6",
+      "translations": {
+        "ko": "속죄제물이나 속건제물이나 그 법은 하나이다. 그 제물은 그것으로 속죄하는 제사장의 것이 된다.",
+        "en": "As with the sin offering, so with the guilt offering: there is one law for them. It is to belong to the priest who makes atonement with it."
+      },
+      "reason_ko": "כַּחַטָּאת כָּאָשָׁם은 \"속죄제물과 같이 속건제물도\"라는 짝말이다.",
+      "strongest_objection_ko": "\"법이 하나\"인 것이 고기의 몫에 관한 것인지 모든 절차에 관한 것인지 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.8",
+      "hebrew_sha256": "daf9c7c35d76fc9282d9e2a81394cb6bae37971f9bc69d117cebc7981a0fd710",
+      "translations": {
+        "ko": "어떤 사람의 번제물을 드리는 제사장은, 자기가 드린 그 번제물의 가죽을 자기 것으로 가진다.",
+        "en": "As for the priest who presents someone's burnt offering, the hide of the burnt offering that he has presented is to belong to that priest."
+      },
+      "reason_ko": "번제물은 모두 살라 올리지만 가죽은 제사장의 몫이다. 1:6의 가죽 벗기기와 이어진다.",
+      "strongest_objection_ko": "히브리어는 \"제사장에게, 그의 것이 된다\"로 거듭 말한다.",
+      "current_opinion_ko": "거듭한 말을 한 번으로 줄여 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.9",
+      "hebrew_sha256": "d5b7b40ed2f68132039c2d71387b75af8bd412e9936fa7ddded68d45f8264ca6",
+      "translations": {
+        "ko": "화덕에 구운 모든 곡식 제물과, 냄비나 번철에 만든 모든 것은 그것을 드리는 제사장의 것이 된다.",
+        "en": "Every grain offering that is baked in the oven, and everything made in a pan or on a griddle, is to belong to the priest who presents it."
+      },
+      "reason_ko": "2:4-7의 세 가지 조리법을 다시 든다.",
+      "strongest_objection_ko": "2:3, 10에서는 남은 것이 \"아론과 그의 아들들\"의 몫이라고 하여, 여기의 \"드리는 제사장\"과 말이 다르다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.10",
+      "hebrew_sha256": "fcc7292f23272b87b5ba9e27dc1df54045258f3ed4ba0e1c4a92c1425548cdc1",
+      "translations": {
+        "ko": "그러나 기름을 섞은 것이든 마른 것이든 다른 모든 곡식 제물은 아론의 모든 아들이 똑같이 나누어 가진다.",
+        "en": "But every other grain offering, whether mixed with oil or dry, is to belong to all the sons of Aaron, to each one alike."
+      },
+      "reason_ko": "익히지 않은 가루 제물을 가리키는 것으로 보인다. 마른 것은 5:11의 기름 없는 가루가 한 예이다.",
+      "strongest_objection_ko": "\"다른\"은 히브리어에 없는 말로 9절과 나누려고 더했다. \"똑같이 나누어\"는 \"저마다 그 형제와 같이\"의 풀이이다.",
+      "current_opinion_ko": "9절과 맞서는 뜻을 드러내어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"똑같이 나누어\"는 히브리어로 \"저마다 그 형제와 같이\"이다.",
+          "en": "\"To each one alike\" is literally \"each like his brother.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.7.11",
+      "hebrew_sha256": "c7cdd9d9e7ac844bb83182a3bfbac5ea93c84213871deb9a7678f32ced7fc1b9",
+      "translations": {
+        "ko": "사람이 여호와께 드리는 화목제물의 법은 이러하다.",
+        "en": "This is the law of the sacrifice of peace offerings that one presents to YHWH."
+      },
+      "reason_ko": "3장이 기름을 다루었다면 여기서는 빵과 고기를 다룬다.",
+      "strongest_objection_ko": "\"드리다\"의 주어가 적혀 있지 않다.",
+      "current_opinion_ko": "\"사람이/one\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.12",
+      "hebrew_sha256": "94bcf1833fbe4c2c9caf7b950feaef802653a774729d1d00c16f461ae555f9a5",
+      "translations": {
+        "ko": "그가 감사하여 그것을 드리려고 하면, 감사의 제물에 곁들여 기름을 섞은 누룩 없는 둥근 빵과, 기름을 바른 누룩 없는 얇은 빵과, 고운 가루를 잘 반죽하여 기름을 섞은 둥근 빵을 드려야 한다.",
+        "en": "If he presents it in thanksgiving, he is to present with the sacrifice of thanksgiving unleavened cakes mixed with oil, unleavened wafers spread with oil, and cakes of fine flour, well mixed, blended with oil."
+      },
+      "reason_ko": "빵 이름은 2:4와 같고 מֻרְבֶּכֶת는 6:14의 말이다.",
+      "strongest_objection_ko": "תּוֹדָה는 \"감사\"이자 \"고백, 찬양\"이다. עַל은 \"~에 더하여\"와 \"~위에\"로 읽힌다.",
+      "current_opinion_ko": "\"감사\", \"곁들여/with\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.13",
+      "hebrew_sha256": "787c6dd0e974d7c41fb143fc1df8b29fb35af0e45f50521973758685e966d391",
+      "translations": {
+        "ko": "그는 누룩을 넣은 둥근 빵도 곁들여, 그의 감사의 화목제물과 함께 자기 예물을 드려야 한다.",
+        "en": "With cakes of leavened bread as well he is to present his offering, with his thanksgiving sacrifice of peace offerings."
+      },
+      "reason_ko": "14절에서 하나씩은 제사장의 몫이 된다. 누룩 넣은 빵을 제단에 올린다는 말은 없어 2:11과 어긋나지 않는 것으로 보인다.",
+      "strongest_objection_ko": "앞의 עַל이 \"위에\"인지 \"함께\"인지, 누룩 없는 빵에 더하는 것인지 분명하지 않다.",
+      "current_opinion_ko": "12절에 더하는 것으로 읽어 \"도\"를 넣는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.14",
+      "hebrew_sha256": "fd55b0af1305d21c3326d3fe01b980df304e3d3c9091ad411a75f0fad681c6dc",
+      "translations": {
+        "ko": "그는 그 가운데서, 곧 온갖 예물에서 하나씩을 여호와께 들어 바치는 제물로 드려야 한다. 그것은 화목제물의 피를 뿌리는 제사장의 것이 된다.",
+        "en": "From it he is to present one of each kind of offering as a contribution to YHWH; it is to belong to the priest who splashes the blood of the peace offerings."
+      },
+      "reason_ko": "תְּרוּמָה는 출애굽기 29:28과 같이 \"들어 바치는 제물/contribution\"으로 옮긴다.",
+      "strongest_objection_ko": "תְּרוּמָה는 실제로 들어 올리는 동작이 아니라 \"떼어 놓은 몫\"을 뜻할 수 있다.",
+      "current_opinion_ko": "앞 장의 말을 지키고 각주로 알린다.",
+      "reconsider_if_ko": "채택본이 이 제물의 이름을 정하면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"들어 바치는 제물\"은 \"떼어 놓은 몫\"을 뜻할 수도 있다.",
+          "en": "\"Contribution\" may mean something set apart from a larger whole rather than something lifted up."
+        }
+      ]
+    },
+    {
+      "id": "Lev.7.15",
+      "hebrew_sha256": "04566a62df239a506912345bfe9ddc85a66c194cb1d2c22c4e5694260688277b",
+      "translations": {
+        "ko": "그의 감사의 화목제물의 고기는 그것을 드린 날에 먹어야 한다. 그 가운데 조금도 아침까지 남겨 두지 말아야 한다.",
+        "en": "The flesh of his thanksgiving sacrifice of peace offerings is to be eaten on the day it is offered; he is not to leave any of it until morning."
+      },
+      "reason_ko": "유월절 양(출애굽기 12:10)과 같이 아침까지 남기지 않는다. 22:29-30에 같은 규정이 있다.",
+      "strongest_objection_ko": "히브리어는 \"그의 예물의 날에\"이다.",
+      "current_opinion_ko": "뜻으로 풀어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.16",
+      "hebrew_sha256": "2cd499055995ee47aa6686d491d1be24a915d85d1e0e856c4dcabed0744d1213",
+      "translations": {
+        "ko": "그러나 그가 드리는 예물의 제물이 서원한 것이거나 스스로 원하여 드리는 것이면, 그 제물을 드린 날에 먹어야 하고, 그 남은 것은 이튿날에도 먹을 수 있다.",
+        "en": "But if the sacrifice he offers is for a vow or is a freewill offering, it is to be eaten on the day he presents his sacrifice, and on the next day what is left of it may also be eaten."
+      },
+      "reason_ko": "화목제물이 감사, 서원, 자원의 세 가지로 나뉜다.",
+      "strongest_objection_ko": "וּמִמָּחֳרָת 뒤의 וְ가 겹쳐 \"이튿날에도, 그리고 남은 것도 먹는다\"로 이음이 거칠다.",
+      "current_opinion_ko": "뜻이 통하게 이어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.17",
+      "hebrew_sha256": "e403fdb4c1b9e655eec116319e8ef9b92af3454a113713d31e048433ad5e8e40",
+      "translations": {
+        "ko": "제물의 고기 가운데 남은 것은 셋째 날에 불에 태워야 한다.",
+        "en": "What is left of the flesh of the sacrifice is to be burned with fire on the third day."
+      },
+      "reason_ko": "19:6에 같은 규정이 있다.",
+      "strongest_objection_ko": "\"셋째 날에\"는 \"남은 것\"에도 \"태우다\"에도 걸릴 수 있다.",
+      "current_opinion_ko": "억양 부호의 큰 쉼이 \"제물\" 뒤에 있으므로 \"태우다\"에 건다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.7.18",
+      "hebrew_sha256": "1a7a2fe14e71700f24c7bab567a2250e533864a4596c0fd64aa085d029b8c40e",
+      "translations": {
+        "ko": "그 화목제물의 고기를 셋째 날에 조금이라도 먹으면, 그것은 받아들여지지 않을 것이다. 그것은 드린 사람에게 인정되지 않고, 더러운 것이 될 것이다. 그것을 먹는 사람은 자기 죄벌을 져야 한다.",
+        "en": "If any of the flesh of his sacrifice of peace offerings is eaten on the third day, it will not be accepted. It will not be credited to the one who presented it; it will be tainted, and the person who eats of it is to bear his iniquity."
+      },
+      "reason_ko": "רָצָה는 1:4의 \"받아들여지다\"와 같은 말이다. פִּגּוּל은 못 쓰게 된 제물 고기를 가리키는 말로, 여기와 19:7에서는 제때를 넘긴 고기이다.",
+      "strongest_objection_ko": "\"받아들여지지 않을 것이다\"를 드린 사람에게 걸 수도 있다. פִּגּוּל의 정확한 뜻은 확실하지 않다.",
+      "current_opinion_ko": "\"더러운 것/tainted\"으로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "19:7과 함께 다시 본다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"더러운 것\"으로 옮긴 히브리어 \"피굴\"은 못 쓰게 된 제물 고기를 가리키며, 여기서는 제때를 넘긴 고기이다.",
+          "en": "The Hebrew piggul, rendered \"tainted,\" refers to sacrificial flesh made unfit, here by being kept too long."
+        }
+      ]
+    },
+    {
+      "id": "Lev.7.19",
+      "hebrew_sha256": "fc52d4cae51b3905d84b051c45714b3bf499028abf35ede47bd74f847de72511",
+      "translations": {
+        "ko": "무엇이든 부정한 것에 닿은 고기는 먹지 말아야 한다. 그것은 불에 태워야 한다. 다른 고기는 정결한 사람이면 누구나 먹을 수 있다.",
+        "en": "Flesh that touches any unclean thing is not to be eaten; it is to be burned with fire. As for other flesh, anyone who is clean may eat it."
+      },
+      "reason_ko": "고기의 부정과 사람의 부정(20-21절)을 이어 다룬다.",
+      "strongest_objection_ko": "히브리어는 \"그리고 그 고기는, 정결한 이는 누구나 고기를 먹는다\"로 거칠다. \"다른\"은 더한 말이다.",
+      "current_opinion_ko": "앞 구절과 맞서는 뜻으로 \"다른\"을 넣는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"다른 고기는\"은 히브리어로 \"그 고기는\"이다.",
+          "en": "\"As for other flesh\" is literally \"and the flesh.\""
+        }
+      ]
+    }
+  ]
+}
