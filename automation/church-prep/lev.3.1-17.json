@@ -1,0 +1,358 @@
+{
+  "unit_id": "lev.3.1-17",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T19:53:48Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.3.1-17.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.3.1",
+        "question_ko": "MT \"그의 예물이 화목제물이면\" 대 열어 본 칠십인역 \"주께 드리는 그의 예물이 …\". 칠십인역에 \"주께\"(τῷ Κυρίῳ)가 더 있다."
+      },
+      {
+        "verses": "Lev.3.2, 3.8, 3.13",
+        "question_ko": "MT \"손\"(단수) 대 열어 본 칠십인역 τὰς χεῖρας(복수). MT 2절 \"회막 어귀\" 대 칠십인역 \"주 앞, 회막 어귀\". MT 8, 13절 \"회막 앞\" 대 칠십인역 \"회막 어귀\"이며, 13절에는 \"주 앞\"도 더 있다."
+      },
+      {
+        "verses": "Lev.3.5",
+        "question_ko": "MT \"번제물 위, 불 위에 있는 장작 위\" 대 열어 본 칠십인역은 끝에 \"제단 위\"(ἐπὶ τοῦ θυσιαστηρίου)가 더 있다."
+      },
+      {
+        "verses": "Lev.3.9",
+        "question_ko": "MT \"기름진 꼬리\"(הָאַלְיָה) 대 열어 본 칠십인역 \"허리\"(τὴν ὀσφὺν)."
+      },
+      {
+        "verses": "Lev.3.11",
+        "question_ko": "MT \"음식\"(לֶחֶם)이 열어 본 칠십인역에는 없고 \"향기로운 냄새\"(ὀσμὴ εὐωδίας)가 있다."
+      },
+      {
+        "verses": "Lev.3.16",
+        "question_ko": "MT \"음식\"(לֶחֶם)이 열어 본 칠십인역에는 없다. 칠십인역에는 \"향기로운 냄새\" 뒤에 \"주께\"(τῷ Κυρίῳ)가 더 있어 문장이 뚜렷이 나뉜다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T19:50:26.003144+00:00",
+        "excerpt": "Lev.3.5 והקטירו אתו בני אהרן המזבחה על העלה אשר על העצים אשר על האש אשה ריח ניחח ליהוה ; Lev.3.11 והקטירו הכהן המזבחה לחם אשה ליהוה ; Lev.3.16 והקטירם הכהן המזבחה לחם אשה לריח ניחח כל חלב ליהוה (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 3 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV03.htm",
+        "accessed_utc": "2026-12-29T19:50:31Z",
+        "excerpt": "1 Ἐὰν δὲ θυσία σωτηρίου τὸ δῶρον αὐτοῦ τῷ Κυρίῳ ; 2 Καὶ ἐπιθήσει τὰς χεῖρας ἐπὶ τὴν κεφαλὴν τοῦ δώρου, καὶ σφάξει αὐτὸ ἐναντίον Κυρίου παρὰ τὰς θύρας τῆς σκηνῆς τοῦ μαρτυρίου ; 5 ἐπὶ τὰ ξύλα, τὰ ἐπὶ τοῦ πυρὸς ἐπὶ τοῦ θυσιαστηρίου ; 9 τὸ στέαρ καὶ τὴν ὀσφὺν ἄμωμον σὺν ταῖς ψόαις περιελεῖ αὐτό ; 11 ἀνοίσει ὁ ἱερεὺς ἐπὶ τὸ θυσιαστήριον· ὀσμὴ εὐωδίας κάρπωμα Κυρίῳ. ; 16 κάρπωμα ὀσμὴ εὐωδίας τῷ Κυρίῳ· πᾶν τὸ στέαρ τῷ Κυρίῳ. ; 4 καὶ τὸν λοβὸν τὸν ἐπὶ τοῦ ἥπατος σὺν τοῖς νεφροῖς περιελεῖ ; 8 Καὶ ἐπιθήσει τὰς χεῖρας ἐπὶ τὴν κεφαλὴν τοῦ δώρου αὐτοῦ, καὶ σφάξει αὐτὸ παρὰ τὰς θύρας ; 13 καὶ σφάξουσιν αὐτὸ ἔναντι Κυρίου παρὰ τὰς θύρας τῆς σκηνῆς τοῦ μαρτυρίου",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 11절과 16절의 \"음식\"은 칠십인역이 피했을 수 있는 말이므로 본문에 살리고 각주로 알린다. 나머지 차이는 원인을 단정하지 않고 기록만 한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "3:4·10·15 ko가 \"떼어 낼 간\"으로 읽힘",
+        "3:3·5 노트의 부정확한 말",
+        "3:11·16 이문을 묶음, 평가의 일반화",
+        "칠십인역 발췌 부족"
+      ],
+      "fixed": [
+        "문장을 나누어 고침",
+        "고침",
+        "나누고 고침",
+        "4, 8, 13절을 더함"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "3:1 \"앞 장들\" 근거",
+        "3:16·13 이문 빠짐, \"두 손\"",
+        "3:14 ko \"곧\" 빠짐",
+        "3:4·10·15, 3:11, 평가 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "출애굽기 구절로 밝힘",
+        "더하고 고침",
+        "더함",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.3.1",
+      "hebrew_sha256": "9eb00775fd55c9a5bd5bfa3129514eaec252b5b7740ec6264fc3dfe7980ccdf4",
+      "translations": {
+        "ko": "그의 예물이 화목제물이고 그가 소를 드리려고 하면, 수컷이든 암컷이든 흠 없는 것을 여호와 앞에 드려야 한다.",
+        "en": "If his offering is a sacrifice of peace offerings, and he is bringing it from the herd, whether male or female, he is to bring one without defect before YHWH."
+      },
+      "reason_ko": "1:3의 번제물과 달리 암컷도 드릴 수 있다. זֶבַח שְׁלָמִים은 앞 장들과 같이 \"화목제물/peace offerings\"로 옮긴다(출애굽기 24:5, 29:28).",
+      "strongest_objection_ko": "שְׁלָמִים의 뜻은 \"화목\", \"안녕\", \"온전함\", \"갚음\" 가운데 무엇인지 확실하지 않다.",
+      "current_opinion_ko": "출애굽기에서 쓴 말을 지키고 각주로 알린다.",
+      "reconsider_if_ko": "채택본이 제물 이름을 바꾸면 레위기 전체에서 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"화목제물\"로 옮긴 히브리어의 정확한 뜻은 확실하지 않다. \"안녕의 제물\" 또는 \"친교의 제물\"로도 풀린다.",
+          "en": "The exact sense of the Hebrew rendered \"peace offerings\" is uncertain; \"well-being\" and \"fellowship\" have also been proposed."
+        }
+      ]
+    },
+    {
+      "id": "Lev.3.2",
+      "hebrew_sha256": "5b35fc152255e589869bb77b14b0774f05a5dda9a1581f00e29a1cbd2b47ebda",
+      "translations": {
+        "ko": "그는 자기 예물의 머리에 손을 얹고, 회막 어귀에서 그것을 잡아야 한다. 아론의 아들들인 제사장들은 그 피를 제단 사면에 뿌려야 한다.",
+        "en": "He is to lay his hand on the head of his offering and slaughter it at the entrance of the tent of meeting, and Aaron's sons, the priests, are to splash the blood on the altar, all around."
+      },
+      "reason_ko": "1:4-5의 차례와 같다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "1장과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "1장의 말을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.3",
+      "hebrew_sha256": "eddf9828e9a8cd9cc96ea54c25dd87e0e42dd9669cb5502174bfd2cf5e0cafcf",
+      "translations": {
+        "ko": "그는 화목제물 가운데서 여호와께 살라 바치는 제물을 드려야 한다. 곧 내장을 덮은 기름과 내장에 붙은 모든 기름과",
+        "en": "From the sacrifice of peace offerings he is to present an offering by fire to YHWH: the fat that covers the entrails and all the fat that is on the entrails,"
+      },
+      "reason_ko": "화목제물은 기름과 두 콩팥과 간에 덧붙은 부분만 제단에 오른다. 기름은 חֵלֶב로 1:8의 드문 말 פֶּדֶר와 다르다.",
+      "strongest_objection_ko": "둘째 기름은 글자대로 \"내장 위에 있는\"이어서 첫째와 어떻게 다른지 뚜렷하지 않다.",
+      "current_opinion_ko": "\"덮은\"과 \"붙은\"으로 구별한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.4",
+      "hebrew_sha256": "4722537b7ea99193e6006c04ecf710a1716ff2af35bde35da948b1dda66dce3f",
+      "translations": {
+        "ko": "두 콩팥과 그 위에 있는 허리께의 기름과, 간에 덧붙은 부분이다. 덧붙은 부분은 콩팥과 함께 떼어 내야 한다.",
+        "en": "both kidneys and the fat that is on them, at the loins, and the appendage on the liver, which he is to remove along with the kidneys."
+      },
+      "reason_ko": "출애굽기 29:13, 22의 말과 맞춘다. כְּסָלִים은 허리 쪽 옆구리를 가리킨다.",
+      "strongest_objection_ko": "עַל־הַכְּלָיוֹת는 \"콩팥과 함께\"로도 \"콩팥 위에서, 콩팥 있는 데까지\"로도 읽힌다.",
+      "current_opinion_ko": "\"함께\"로 옮긴다. 열어 본 칠십인역도 \"콩팥과 함께\"이다.",
+      "reconsider_if_ko": "간의 어느 부분인지 밝힐 근거가 나오면 출애굽기와 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"덧붙은 부분\"으로 옮긴 히브리어가 간의 어느 부분인지 확실하지 않다.",
+          "en": "It is uncertain which part of the liver is meant by the Hebrew rendered \"appendage.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.3.5",
+      "hebrew_sha256": "a82b724589e7f67c0b46c443107807ef57a544b3f9acfea296280a147aec2acf",
+      "translations": {
+        "ko": "아론의 아들들은 그것을 제단에서, 불 위의 장작 위에 있는 번제물 위에 얹어 살라 연기로 올려야 한다. 그것은 살라 바치는 제물이요, 여호와께 향기로운 냄새이다.",
+        "en": "Aaron's sons are to turn it into smoke on the altar, on top of the burnt offering that is on the wood that is on the fire: an offering by fire, a pleasing aroma to YHWH."
+      },
+      "reason_ko": "화목제물에서 떼어 낸 부분이 먼저 놓인 번제물 위에 오른다.",
+      "strongest_objection_ko": "עַל־הָעֹלָה는 \"번제물에 더하여\"로도 읽을 수 있다.",
+      "current_opinion_ko": "자리를 나타내는 말로 읽는다. \"얹어\"는 풀이이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.6",
+      "hebrew_sha256": "56280bc6dd71166a0bdb63496ebcaf75d281ded9a26d40dc95d46c899ea44ccf",
+      "translations": {
+        "ko": "그의 예물이 여호와께 드리는 화목제물로 작은 가축 가운데서 드리는 것이면, 수컷이든 암컷이든 흠 없는 것을 드려야 한다.",
+        "en": "If his offering, for a sacrifice of peace offerings to YHWH, is from the flock, male or female, he is to bring one without defect."
+      },
+      "reason_ko": "צֹאן은 1:10과 같이 \"작은 가축\"으로 옮긴다. 7절의 양과 12절의 염소가 여기에 든다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "1:10과 말을 맞춘다.",
+      "reconsider_if_ko": "1:10을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.7",
+      "hebrew_sha256": "72882eae5fea9bed92e93d502008a9f73cd8b684e9f73e8ea484094abff8313d",
+      "translations": {
+        "ko": "그가 양을 자기 예물로 드리려고 하면, 그것을 여호와 앞에 드려야 한다.",
+        "en": "If it is a sheep that he is bringing as his offering, he is to bring it before YHWH."
+      },
+      "reason_ko": "כֶּשֶׂב는 더 드문 꼴로 כֶּבֶשׂ \"어린 양, 양\"과 같은 말이다.",
+      "strongest_objection_ko": "어린 양만 가리킬 수도 있으나, 9절의 기름진 꼬리로 보아 양 일반으로 읽힌다.",
+      "current_opinion_ko": "\"양/sheep\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.8",
+      "hebrew_sha256": "c88656fc2710052edc344df2149eecf333de001885f96063f59a8efb48b6d7c3",
+      "translations": {
+        "ko": "그는 자기 예물의 머리에 손을 얹고, 회막 앞에서 그것을 잡아야 한다. 아론의 아들들은 그 피를 제단 사면에 뿌려야 한다.",
+        "en": "He is to lay his hand on the head of his offering and slaughter it in front of the tent of meeting, and Aaron's sons are to splash its blood on the altar, all around."
+      },
+      "reason_ko": "2절과 거의 같으나 \"어귀에서\"가 \"앞에서\"로 바뀌고 \"제사장들\"이 없다.",
+      "strongest_objection_ko": "두 자리가 같은 곳인지는 밝히지 않는다.",
+      "current_opinion_ko": "다른 말을 그대로 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.9",
+      "hebrew_sha256": "e49a73b35a33f29af9d0d571d9bdf7d037985f80e841e67a345d70c070e7720b",
+      "translations": {
+        "ko": "그는 화목제물 가운데서 여호와께 살라 바치는 제물로 그 기름을 드려야 한다. 곧 등뼈 가까이에서 떼어 낼 기름진 꼬리 전부와, 내장을 덮은 기름과 내장에 붙은 모든 기름과",
+        "en": "From the sacrifice of peace offerings he is to present, as an offering by fire to YHWH, its fat: the whole fat tail, which he is to remove close to the backbone, the fat that covers the entrails, and all the fat that is on the entrails,"
+      },
+      "reason_ko": "אַלְיָה는 꼬리가 굵은 양의 기름진 꼬리이다(출애굽기 29:22). 그래서 소와 염소에는 이 말이 없다.",
+      "strongest_objection_ko": "עָצֶה는 성경에서 여기에만 나오는 말로 \"등뼈\" 또는 \"꼬리뼈\"로 풀린다.",
+      "current_opinion_ko": "\"등뼈/backbone\"으로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "עָצֶה의 뜻을 밝힐 근거가 나오면 다시 본다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"등뼈\"로 옮긴 히브리어는 성경에서 여기에만 나오며, 꼬리뼈를 가리킬 수도 있다.",
+          "en": "The Hebrew rendered \"backbone\" occurs only here in the Bible; it may mean the tailbone."
+        }
+      ]
+    },
+    {
+      "id": "Lev.3.10",
+      "hebrew_sha256": "cd782ee748b174f3e2ab279bd03a7691a836de1837590dfdb79dc3b129594fa7",
+      "translations": {
+        "ko": "두 콩팥과 그 위에 있는 허리께의 기름과, 간에 덧붙은 부분이다. 덧붙은 부분은 콩팥과 함께 떼어 내야 한다.",
+        "en": "both kidneys and the fat that is on them, at the loins, and the appendage on the liver, which he is to remove along with the kidneys."
+      },
+      "reason_ko": "4절과 거의 글자까지 같다.",
+      "strongest_objection_ko": "4절과 같다.",
+      "current_opinion_ko": "4절과 똑같이 옮겨 되풀이를 드러낸다.",
+      "reconsider_if_ko": "4절을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.11",
+      "hebrew_sha256": "9989344609800d20869232348bc15ff9242511c40943c76f7f93405037f07b1d",
+      "translations": {
+        "ko": "제사장은 그것을 제단에서 살라 연기로 올려야 한다. 그것은 음식, 곧 여호와께 살라 바치는 제물이다.",
+        "en": "The priest is to turn it into smoke on the altar: food, an offering by fire to YHWH."
+      },
+      "reason_ko": "לֶחֶם은 \"빵\"이자 \"음식\"이다. 21:6 등에도 제물을 하나님의 음식이라고 부르는 말이 나온다.",
+      "strongest_objection_ko": "하나님이 드신다는 뜻으로 오해될 수 있으나, 본문은 설명하지 않는다.",
+      "current_opinion_ko": "적힌 말을 피하지 않고 \"음식\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 \"음식\"이 없고 \"향기로운 냄새\"가 있다.",
+          "en": "The Septuagint text consulted has \"a pleasing aroma\" and lacks \"food.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.3.12",
+      "hebrew_sha256": "2712f7388167e1f1f45471a2ab7f66c68ba612545e4212c36cc1ca0e44432d9e",
+      "translations": {
+        "ko": "그의 예물이 염소이면, 그는 그것을 여호와 앞에 드려야 한다.",
+        "en": "If his offering is a goat, he is to bring it before YHWH."
+      },
+      "reason_ko": "6절의 \"작은 가축\" 가운데 둘째 경우이다. עֵז는 염소 일반을 가리킬 수 있다.",
+      "strongest_objection_ko": "עֵז는 암염소만 뜻하는 자리도 있다.",
+      "current_opinion_ko": "6절이 암수를 모두 말하므로 \"염소/goat\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.13",
+      "hebrew_sha256": "5a247574c065a318cfc66ec5c9bd5d7e04dad05c58d6ca4ac7494e4554daf2f0",
+      "translations": {
+        "ko": "그는 그 머리에 손을 얹고, 회막 앞에서 그것을 잡아야 한다. 아론의 아들들은 그 피를 제단 사면에 뿌려야 한다.",
+        "en": "He is to lay his hand on its head and slaughter it in front of the tent of meeting, and Aaron's sons are to splash its blood on the altar, all around."
+      },
+      "reason_ko": "8절과 거의 같고 \"자기 예물의 머리\"가 \"그 머리\"로 줄었다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "줄어든 말을 그대로 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.14",
+      "hebrew_sha256": "34060b5b7644a11ff5319654f8154e7dd426b3df192d806687f8b672dbe6a3c0",
+      "translations": {
+        "ko": "그는 그 가운데서 자기 예물을, 곧 여호와께 살라 바치는 제물을 드려야 한다. 곧 내장을 덮은 기름과 내장에 붙은 모든 기름과",
+        "en": "From it he is to present as his offering, an offering by fire to YHWH, the fat that covers the entrails and all the fat that is on the entrails,"
+      },
+      "reason_ko": "여기서는 제단에 올리는 기름을 \"예물\"(קָרְבָּן)이라고 부른다.",
+      "strongest_objection_ko": "3절, 9절의 \"화목제물 가운데서\"가 \"그 가운데서\"로 줄었다.",
+      "current_opinion_ko": "줄어든 말을 그대로 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.15",
+      "hebrew_sha256": "cd782ee748b174f3e2ab279bd03a7691a836de1837590dfdb79dc3b129594fa7",
+      "translations": {
+        "ko": "두 콩팥과 그 위에 있는 허리께의 기름과, 간에 덧붙은 부분이다. 덧붙은 부분은 콩팥과 함께 떼어 내야 한다.",
+        "en": "both kidneys and the fat that is on them, at the loins, and the appendage on the liver, which he is to remove along with the kidneys."
+      },
+      "reason_ko": "4절, 10절과 거의 글자까지 같다.",
+      "strongest_objection_ko": "4절과 같다.",
+      "current_opinion_ko": "4절과 똑같이 옮긴다.",
+      "reconsider_if_ko": "4절을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.3.16",
+      "hebrew_sha256": "af8b0e7850e4b814aff8caef4568dd348ef115eec567af18b9bc756e537dbb57",
+      "translations": {
+        "ko": "제사장은 그것들을 제단에서 살라 연기로 올려야 한다. 그것은 음식, 곧 향기로운 냄새가 되도록 살라 바치는 제물이다. 모든 기름은 여호와의 것이다.",
+        "en": "The priest is to turn them into smoke on the altar: food, an offering by fire for a pleasing aroma. All fat belongs to YHWH."
+      },
+      "reason_ko": "마지막 말이 17절의 금지로 이어진다.",
+      "strongest_objection_ko": "억양 부호는 \"향기로운 냄새\" 뒤에서 나누지만, \"모든 기름을 여호와께 향기로운 냄새로\"처럼 이어 읽을 수도 있다.",
+      "current_opinion_ko": "부호의 나눔을 따라 따로 한 문장으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 \"음식\"이 없다.",
+          "en": "The Septuagint text consulted lacks \"food.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.3.17",
+      "hebrew_sha256": "941dea1048ea42eb88e10346a04ab0cca6fcd1abfa8edd9e047286c8d94bcfb4",
+      "translations": {
+        "ko": "이것은 너희가 사는 모든 곳에서 너희가 대대로 지킬 영원한 규례이다. 너희는 어떤 기름도 어떤 피도 먹지 말아야 한다.",
+        "en": "It is a perpetual statute throughout your generations, in all your dwelling places: you are not to eat any fat or any blood."
+      },
+      "reason_ko": "1:2에서 시작한 말이 2인칭 복수의 금지로 맺어진다. 피를 먹지 말라는 말은 7:26과 17:10-14에서 다시 나온다.",
+      "strongest_objection_ko": "\"기름\"은 짐승의 모든 기름이 아니라 제단에 오르는 부위의 기름(חֵלֶב)으로 읽을 수 있다. 7:23-25와 견주어야 한다.",
+      "current_opinion_ko": "여기서는 적힌 대로 \"어떤 기름도\"로 둔다.",
+      "reconsider_if_ko": "7:23-25와 함께 다시 본다.",
+      "footnote_candidates": [
+        {
+          "ko": "이 \"기름\"은 살코기에 섞인 기름이 아니라 제단에 살라 올리는 기름을 가리키는 말일 수 있다.",
+          "en": "This \"fat\" may refer to the fat that is turned into smoke on the altar, not to fat within the meat."
+        }
+      ]
+    }
+  ]
+}
