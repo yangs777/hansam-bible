@@ -1,0 +1,442 @@
+{
+  "unit_id": "lev.11.1-24",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:07:29Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.11.1-24.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.11.3-4",
+        "question_ko": "열어 본 칠십인역은 3절 첫머리에 \"짐승\"(κτῆνος)을, 굽에 \"두 굽의\"(δύο χηλῶν)를(신명기 14:6과 견줌), 4절에 \"갈라진 발굽을 가진 것\"(ὀνυχιζόντων ὀνυχιστῆρας)을 더 적는다."
+      },
+      {
+        "verses": "Lev.11.5-6",
+        "question_ko": "짐승 이름의 대응이 다르다. 열어 본 칠십인역은 5절에 \"토끼\"(δασύποδα), 6절에 \"호저 또는 바위너구리\"(χοιρογρύλλιον)를 두며, 6절에서는 새김질을 \"하지 않는다\"(οὐκ ἀνάγει)고 한다. MT 6절은 토끼가 새김질을 한다고 한다. 두 짐승의 차례가 바뀐 것일 수 있다."
+      },
+      {
+        "verses": "Lev.11.13-19",
+        "question_ko": "새 이름의 차례와 뜻이 일부 다르다. 열어 본 칠십인역은 까마귀를 16절에, 타조 등을 15절에 둔다. 이 이름들은 대부분 어느 새인지 확실하지 않다."
+      },
+      {
+        "verses": "Lev.11.21",
+        "question_ko": "케티브 לֹא \"~없는\" 대 케레 לוֹ \"~있는\". 열어 본 칠십인역도 \"가지고 있는\"(ἃ ἔχει σκέλη)이다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:04:26.750758+00:00",
+        "excerpt": "Lev.11.5 ואת השפן כי מעלה גרה הוא ופרסה לא יפריס טמא הוא לכם ; Lev.11.13 ואת אלה תשקצו מן העוף לא יאכלו שקץ הם את הנשר ואת הפרס ואת העזניה ; Lev.11.21 אך את זה תאכלו מכל שרץ העוף ההלך על ארבע אשר לא כרעים ממעל לרגליו לנתר בהן על הארץ (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 11 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV11.htm",
+        "accessed_utc": "2026-12-29T20:04:32Z",
+        "excerpt": "5 Καὶ τὸν δασύποδα, ὅτι ἀνάγει μηρυκισμὸν τοῦτο ; 6 Καὶ τὸν χοιρογρύλλιον, ὅτι οὐκ ἀνάγει μηρυκισμὸν τοῦτο ; 13 τὸν ἀετὸν, καὶ τὸν γρύπα, καὶ τὸν ἁλιαίετον ; 15 Καὶ στρουθὸν, καὶ γλαῦκα, καὶ λάρον, καὶ τὰ ὅμοια αὐτῷ ; 16 Καὶ πάντα κόρακα, καὶ τὰ ὅμοια αὐτῷ ; 21 ἃ ἔχει σκέλη ἀνώτερον τῶν ποδῶν αὐτοῦ, πηδᾷν ἐν αὐτοῖς ἐπὶ τῆς γῆς ; 3 Πᾶν κτῆνος διχηλοῦν ὁπλὴν καὶ ὀνυχιστῆρας ὀνυχίζον δύο χηλῶν ; 4 καὶ ὀνυχιζόντων ὀνυχιστῆρας ; 17 καὶ νυκτικόρακα, καὶ καταράκτην, καὶ ἴβιν ; 19 καὶ ἔποπα, καὶ νυκτερίδα",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "21절은 케레 \"있는\"을 본문에 둔다. 케티브대로 \"없는\"이면 \"뛰는 데 쓴다\"는 뒷말과 맞지 않는다. 나머지 절은 MT를 따른다. 짐승과 새의 이름은 확실하지 않은 것이 많아 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "11:18 ko \"흰올빼미\"가 다른 새",
+        "11:22 이름과 노트의 어긋남",
+        "11:15 \"모든\" 빠짐, 11:5·6 en \"And\", 11:10 en 수",
+        "11:8 노트 표현, 11:24 en 수, 칠십인역 발췌"
+      ],
+      "fixed": [
+        "\"가면올빼미\"로 고침",
+        "고침",
+        "고침",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "11:3 ko \"두 쪽\"은 없는 말",
+        "11:3-6 칠십인역 이문 빠짐",
+        "11:4 낙타 발 설명",
+        "11:8·15·18·22 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "뺌",
+        "연 본문에서 확인하고 더함",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.11.1",
+      "hebrew_sha256": "eee43e6b926bf1d5c95e06bf4ccaa688e8d3e9e7217e14661888bf2872117e46",
+      "translations": {
+        "ko": "여호와께서 모세와 아론에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses and to Aaron, saying to them,"
+      },
+      "reason_ko": "10:10의 \"부정한 것과 정결한 것을 구별하라\"는 말에 이어 11-15장의 정결 규정이 시작된다.",
+      "strongest_objection_ko": "끝의 \"그들에게\"는 앞의 두 사람을 다시 가리켜 말이 겹친다.",
+      "current_opinion_ko": "한국어는 한 번으로 줄이고 영어는 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.2",
+      "hebrew_sha256": "d51c1a2398a340353e50fd9d02b6afe7e18daa8f19a0bc4184bcd19f655da262",
+      "translations": {
+        "ko": "\"이스라엘 자손에게 이렇게 말하여라. '땅 위에 있는 모든 짐승 가운데서 너희가 먹을 수 있는 생물은 이러하다.",
+        "en": "\"Speak to the children of Israel, saying: These are the living things that you may eat out of all the animals that are on the land."
+      },
+      "reason_ko": "명령이 복수로, 모세와 아론 둘에게 하는 말이다. חַיָּה는 넓게 \"생물\", בְּהֵמָה는 여기서 네발짐승이다.",
+      "strongest_objection_ko": "두 말은 다른 곳에서 \"들짐승\"과 \"가축\"으로 맞서기도 한다.",
+      "current_opinion_ko": "\"생물/living things\"와 \"짐승/animals\"로 나눈다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.3",
+      "hebrew_sha256": "649bf3fe0bd90ba59de637f67f13ae77ea164e7815cf3e47e8ce57b40f9e7285",
+      "translations": {
+        "ko": "짐승 가운데서 발굽이 갈라져 굽이 쪼개지고 새김질을 하는 것은 무엇이든 너희가 먹을 수 있다.",
+        "en": "Any among the animals that has a divided hoof, with the hooves split through, and that chews the cud, you may eat."
+      },
+      "reason_ko": "두 조건을 모두 갖추어야 한다. 4-7절은 하나만 갖춘 짐승들이다.",
+      "strongest_objection_ko": "\"발굽이 갈라지다\"와 \"굽이 쪼개지다\"가 어떻게 다른지 뚜렷하지 않다.",
+      "current_opinion_ko": "겹친 말을 둘 다 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.4",
+      "hebrew_sha256": "e5c237da20b7e036134c9a617f97798e1eb53e94696ee90a3d81c1be6ae4bdf1",
+      "translations": {
+        "ko": "그러나 새김질을 하는 것이나 발굽이 갈라진 것 가운데서 이런 것은 먹지 말아야 한다. 낙타는 새김질을 하지만 발굽이 갈라지지 않았으므로 너희에게 부정하다.",
+        "en": "But of those that chew the cud or have a divided hoof you are not to eat these: the camel, because it chews the cud but does not have a divided hoof; it is unclean for you."
+      },
+      "reason_ko": "두 조건 가운데 하나만 갖춘 짐승을 하나씩 든다.",
+      "strongest_objection_ko": "낙타는 발가락이 둘이지만 발바닥이 이어져 있다. 본문은 겉모습으로 말하는 것으로 보인다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.5",
+      "hebrew_sha256": "04dac2193aadef4c10c17f9867d90a4fcc7ae218ae4e8edde15b48b7f3eca4b1",
+      "translations": {
+        "ko": "바위너구리도 새김질을 하지만 발굽이 갈라지지 않았으므로 너희에게 부정하다.",
+        "en": "And the rock hyrax, because it chews the cud but does not divide the hoof; it is unclean for you."
+      },
+      "reason_ko": "שָׁפָן은 시편 104:18과 잠언 30:26에서 바위에 사는 작은 짐승이다.",
+      "strongest_objection_ko": "바위너구리는 엄밀하게는 되새김질하는 짐승이 아니다. 씹는 모습을 가리킨 말로 보인다.",
+      "current_opinion_ko": "\"바위너구리/rock hyrax\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"새김질을 하다\"는 여기서 겉으로 보이는 씹는 모습을 가리키는 말로 보인다.",
+          "en": "\"Chews the cud\" here seems to describe the visible chewing motion."
+        }
+      ]
+    },
+    {
+      "id": "Lev.11.6",
+      "hebrew_sha256": "08a00b68d7a904f9360e9a0eab5ac622cc3463086e512cc5bf22a30bed49c07e",
+      "translations": {
+        "ko": "토끼도 새김질을 하지만 발굽이 갈라지지 않았으므로 너희에게 부정하다.",
+        "en": "And the hare, because it chews the cud but does not divide the hoof; it is unclean for you."
+      },
+      "reason_ko": "אַרְנֶבֶת는 이 목록과 신명기 14:7에만 나온다. 여성 명사여서 동사도 여성 꼴이다.",
+      "strongest_objection_ko": "토끼도 되새김질하는 짐승은 아니다. 열어 본 칠십인역의 이 절은 \"새김질을 하지 않는다\"고 하나 짐승 이름도 달라 그대로 견줄 수 없다.",
+      "current_opinion_ko": "MT를 그대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.7",
+      "hebrew_sha256": "b09d869072f37b1c437f2cca047b9c94ff204ecce5e94b93750af1bb6c25279f",
+      "translations": {
+        "ko": "돼지는 발굽이 갈라져 굽이 쪼개졌지만 새김질을 하지 않으므로 너희에게 부정하다.",
+        "en": "And the pig, because it has a divided hoof, with the hoof split through, but does not chew the cud; it is unclean for you."
+      },
+      "reason_ko": "앞의 셋과 반대로 발굽만 갖춘 짐승이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "3절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.8",
+      "hebrew_sha256": "dc3f4c7dedadd79a31919e776af9754d2e058964f32167c842b37217d46c4296",
+      "translations": {
+        "ko": "너희는 그것들의 고기를 먹지 말고 그 주검에 닿지도 마라. 그것들은 너희에게 부정하다.",
+        "en": "You are not to eat any of their flesh, and you are not to touch their carcasses; they are unclean for you."
+      },
+      "reason_ko": "닿는 일은 주검에 관해서만 금한다. 24-28절에서 다시 자세히 다룬다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.9",
+      "hebrew_sha256": "b26823a81a11e284982499708b09a8531a91ea4b784f4cff082d3f933ddfed48",
+      "translations": {
+        "ko": "물에 있는 모든 것 가운데서 너희가 먹을 수 있는 것은 이러하다. 물에서, 곧 바다에서나 시내에서나 지느러미와 비늘이 있는 것은 무엇이든 너희가 먹을 수 있다.",
+        "en": "These you may eat out of all that are in the waters: anything in the waters that has fins and scales, whether in the seas or in the streams, you may eat."
+      },
+      "reason_ko": "물의 것에도 두 조건을 둔다. 물고기의 이름은 하나도 들지 않는다.",
+      "strongest_objection_ko": "נַחַל은 늘 흐르는 강보다 \"골짜기 물, 시내\"에 가깝다.",
+      "current_opinion_ko": "\"시내/streams\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.10",
+      "hebrew_sha256": "3ff24d683eb4d44369dc1d3396f4e3e194930091eaa287eb21943eb0c02bfd14",
+      "translations": {
+        "ko": "그러나 바다에서나 시내에서나, 물에 떼 지어 사는 모든 것과 물에 있는 모든 생물 가운데서 지느러미와 비늘이 없는 것은 무엇이든 너희에게 혐오스러운 것이다.",
+        "en": "But all in the seas or in the streams that do not have fins and scales, out of all that swarms in the waters and out of every living creature that is in the waters, they are detestable to you."
+      },
+      "reason_ko": "뭍짐승의 \"부정하다\"(טָמֵא)와 달리 물의 것과 새와 곤충에는 \"혐오스러운 것\"(שֶׁקֶץ)이라고 한다.",
+      "strongest_objection_ko": "두 말이 규정에서 어떻게 다른지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "두 말을 구별하여 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.11",
+      "hebrew_sha256": "ca159edf872d7853bbdef5ab04894039ae3225143d8b182b69eee9920d482b98",
+      "translations": {
+        "ko": "그것들은 너희에게 혐오스러운 것이어야 한다. 너희는 그것들의 고기를 먹지 말고 그 주검을 혐오스럽게 여겨야 한다.",
+        "en": "Detestable they are to be to you. You are not to eat any of their flesh, and their carcasses you are to detest."
+      },
+      "reason_ko": "같은 어근의 이름씨와 동사(שֶׁקֶץ, שִׁקֵּץ)가 겹친다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "영어는 \"detestable\"과 \"detest\"로 어근을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.12",
+      "hebrew_sha256": "3b10eb525bb83bf59d0bc57bb0e4990545bb255dc410624cfa5155211ec9d6ec",
+      "translations": {
+        "ko": "물에서 지느러미와 비늘이 없는 것은 무엇이든 너희에게 혐오스러운 것이다.",
+        "en": "Anything in the waters that does not have fins and scales is detestable to you."
+      },
+      "reason_ko": "10절을 줄여 되풀이하며 물의 것을 맺는다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "10절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.13",
+      "hebrew_sha256": "40496a0c28bb6f63782ca2fa9824c2edf874a7b1d7403b81b718b43006b68635",
+      "translations": {
+        "ko": "새 가운데서 너희가 혐오스럽게 여길 것은 이러하다. 그것들은 먹지 말아야 하며, 혐오스러운 것이다. 곧 독수리와 수염수리와 물수리와",
+        "en": "And these you are to detest among the birds; they are not to be eaten; they are detestable: the eagle, the bearded vulture, the osprey,"
+      },
+      "reason_ko": "새에는 가려내는 조건을 들지 않고 이름만 든다. 대부분 고기를 먹거나 주검을 먹는 새로 보인다.",
+      "strongest_objection_ko": "נֶשֶׁר는 독수리로도 큰 수리(대머리수리 갈래)로도 풀린다. פֶּרֶס는 \"부수는 것\"이라는 말뜻에서 수염수리로 짐작한다.",
+      "current_opinion_ko": "널리 쓰이는 짐작을 본문에 두고 불확실함을 각주로 알린다.",
+      "reconsider_if_ko": "이름의 정함에 관한 채택 방침이 정해지면 신명기 14장과 함께 맞춘다.",
+      "footnote_candidates": [
+        {
+          "ko": "13-19절에 나오는 새들 가운데 여럿은 어느 새인지 확실하지 않다.",
+          "en": "The identification of many of the birds in verses 13-19 is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Lev.11.14",
+      "hebrew_sha256": "2880effb1a8f5a50533ecb0b97a753eeaa7f1ac3d1d0a914e0e5ce043b368e0a",
+      "translations": {
+        "ko": "솔개와 각종 말똥가리와",
+        "en": "the kite, the buzzard of any kind,"
+      },
+      "reason_ko": "אַיָּה는 욥기 28:7에서 눈이 밝은 새로 나온다. \"각종\"은 글자대로 \"그 종류대로\"이다.",
+      "strongest_objection_ko": "두 이름 모두 솔개, 매, 말똥가리 사이에서 풀이가 갈린다. 신명기 14:13에는 이름이 하나 더 많다.",
+      "current_opinion_ko": "서로 다른 두 이름으로만 구별한다.",
+      "reconsider_if_ko": "13절과 같다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.15",
+      "hebrew_sha256": "d17a5ddb71462355447e7e9169ff70f9f57a728eeb9ef56efc112c8626b05e00",
+      "translations": {
+        "ko": "모든 까마귀와 그 온갖 종류와",
+        "en": "every raven of any kind,"
+      },
+      "reason_ko": "עֹרֵב는 까마귀 갈래로 비교적 확실한 이름이다. 창세기 8:7에도 나온다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "\"까마귀/raven\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.16",
+      "hebrew_sha256": "14c709cfed3f0b37bcaba314281b9589dddc21a5be5dd05d5eb1fde1483ab1ef",
+      "translations": {
+        "ko": "타조와 쏙독새와 갈매기와 각종 매와",
+        "en": "the ostrich, the nighthawk, the gull, the hawk of any kind,"
+      },
+      "reason_ko": "בַּת הַיַּעֲנָה는 욥기 30:29, 이사야 13:21에서 거친 들에 사는 새이다.",
+      "strongest_objection_ko": "첫째는 올빼미 갈래로도 풀린다. תַּחְמָס는 \"사나운\"이라는 말뜻만 짐작되고, שַׁחַף는 \"마른, 야윈\"과 이어 갈매기로 짐작한다.",
+      "current_opinion_ko": "짐작임을 13절 각주로 알린다.",
+      "reconsider_if_ko": "13절과 같다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"타조\"로 옮긴 히브리어는 올빼미의 한 갈래일 수도 있다.",
+          "en": "The Hebrew rendered \"ostrich\" may be a kind of owl."
+        }
+      ]
+    },
+    {
+      "id": "Lev.11.17",
+      "hebrew_sha256": "559740f36472d6e3b317934e3f0a82d79026105bf090467c4fa37ea59307be11",
+      "translations": {
+        "ko": "올빼미와 가마우지와 부엉이와",
+        "en": "the little owl, the cormorant, the great owl,"
+      },
+      "reason_ko": "כּוֹס는 시편 102:7(히브리어 절 번호)에서 폐허에 사는 새이다. שָׁלָךְ은 \"내리꽂히다\"와 이어 물고기를 잡는 새로 짐작한다.",
+      "strongest_objection_ko": "יַנְשׁוּף는 열어 본 칠십인역에서 따오기(ἴβιν)로 나온다.",
+      "current_opinion_ko": "올빼미 갈래의 두 이름을 \"올빼미\"와 \"부엉이\"로 나눈다.",
+      "reconsider_if_ko": "13절과 같다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.18",
+      "hebrew_sha256": "67029457156e6b8ec31964622bf28c046ba527dedb028202180f47627282f0d7",
+      "translations": {
+        "ko": "가면올빼미와 사막올빼미와 이집트독수리와",
+        "en": "the barn owl, the desert owl, the Egyptian vulture,"
+      },
+      "reason_ko": "תִּנְשֶׁמֶת라는 이름은 30절에서 땅에 기는 것 가운데 하나로 다시 나온다. קָאָת는 시편 102:7과 이사야 34:11에서 거친 들의 새이다.",
+      "strongest_objection_ko": "תִּנְשֶׁמֶת는 백조나 물닭으로, קָאָת는 사다새(펠리컨)로도 풀린다.",
+      "current_opinion_ko": "קָאָת는 거친 들에 산다는 말에 비추어 올빼미 갈래로 옮긴다. תִּנְשֶׁמֶת는 널리 쓰이는 짐작을 따른다.",
+      "reconsider_if_ko": "13절과 같다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"사막올빼미\"로 옮긴 히브리어는 사다새(펠리컨)로도 풀린다.",
+          "en": "The Hebrew rendered \"desert owl\" has also been taken as the pelican."
+        }
+      ]
+    },
+    {
+      "id": "Lev.11.19",
+      "hebrew_sha256": "cd453ee5499174b27f59f0aa8213a244c838d0e695117ab9b32ddd4983cf5bc5",
+      "translations": {
+        "ko": "황새와 각종 왜가리와 후투티와 박쥐이다.",
+        "en": "the stork, the heron of any kind, the hoopoe, and the bat."
+      },
+      "reason_ko": "박쥐는 나는 것이므로 새와 함께 든다.",
+      "strongest_objection_ko": "후투티는 열어 본 칠십인역의 ἔποπα에 따른 풀이이다. \"왜가리\" 앞에는 \"그리고\"가 없다.",
+      "current_opinion_ko": "널리 쓰이는 풀이를 따른다.",
+      "reconsider_if_ko": "13절과 같다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.20",
+      "hebrew_sha256": "69b78f8622935929362940b3b6b429f17f7c3d596ee1101114031af00f488fa9",
+      "translations": {
+        "ko": "날개가 있고 네 발로 걸어 다니는 떼 지어 사는 것은 모두 너희에게 혐오스러운 것이다.",
+        "en": "All winged swarming things that go on all fours are detestable to you."
+      },
+      "reason_ko": "여기서 \"네 발\"은 새처럼 두 발로 걷지 않고 기어 다니는 것을 가리키는 말로 읽힌다.",
+      "strongest_objection_ko": "곤충은 실제로 여섯 발이다. 본문은 뛰는 다리를 따로 세거나(21절) 기는 모습을 말하는 것으로 보인다.",
+      "current_opinion_ko": "적힌 대로 \"네 발\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.21",
+      "hebrew_sha256": "0e71094b1d9dec3e04c9bf072c471689510fefdc5360cd7b6d32c9ade15e3a35",
+      "translations": {
+        "ko": "그러나 네 발로 걸어 다니는, 날개 있고 떼 지어 사는 모든 것 가운데서 너희가 먹을 수 있는 것은 이러하다. 곧 발 위쪽에 다리가 있어 그것으로 땅 위에서 뛰는 것이다.",
+        "en": "But these you may eat out of all the winged swarming things that go on all fours: those that have jointed legs above their feet, with which to leap on the ground."
+      },
+      "reason_ko": "메뚜기의 뛰는 뒷다리를 가리킨다. כְּרָעַיִם은 1:9에서 짐승의 다리이다.",
+      "strongest_objection_ko": "케티브대로 읽으면 \"다리가 없는\"이 된다.",
+      "current_opinion_ko": "케레 \"있는\"을 본문에 둔다. 영어의 \"jointed\"는 풀이이다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "케티브는 לֹא \"없는\", 케레는 לוֹ \"그에게 있는\"이다. 소리가 같은 두 말이며, \"그것으로 뛴다\"는 뒷말에는 케레가 맞는다. 케레를 본문에 두고 케티브를 각주로 알린다.",
+      "footnote_candidates": [
+        {
+          "ko": "적힌 글자(케티브)는 \"다리가 없는\"이고, 읽는 전통(케레)은 \"다리가 있는\"이다.",
+          "en": "The written text (Ketiv) reads \"that do not have legs\"; the reading tradition (Qere) reads \"that have legs.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.11.22",
+      "hebrew_sha256": "9b32b823476c82d349c075fd7bd92f5b1e713a85624c0c87c8f83ffe5942bf12",
+      "translations": {
+        "ko": "그것들 가운데서 너희가 먹을 수 있는 것은 이러하다. 곧 각종 메뚜기와 각종 대머리메뚜기와 각종 귀뚜라미와 각종 풀무치이다.",
+        "en": "Of them you may eat these: the locust of any kind, the bald locust of any kind, the cricket of any kind, and the grasshopper of any kind."
+      },
+      "reason_ko": "네 이름이 모두 메뚜기나 그와 비슷한 곤충이다. אַרְבֶּה는 출애굽기 10장의 메뚜기이다.",
+      "strongest_objection_ko": "뒤의 세 이름이 어느 것인지 확실하지 않다. סָלְעָם과 חַרְגֹּל은 여기에만 나온다.",
+      "current_opinion_ko": "한국어와 영어에서 서로 다른 네 이름으로 구별하고 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "뒤의 세 이름은 메뚜기나 그와 비슷한 곤충이나 정확히 어느 것인지 알 수 없다.",
+          "en": "The last three names are locusts or similar insects, but exactly which is unknown."
+        }
+      ]
+    },
+    {
+      "id": "Lev.11.23",
+      "hebrew_sha256": "4ffec28bb3f8f157e662442b838777a68ddfc4264083bf70eb6311cdd65f7e77",
+      "translations": {
+        "ko": "그러나 날개가 있고 떼 지어 사는 것 가운데 네 발을 가진 다른 모든 것은 너희에게 혐오스러운 것이다.",
+        "en": "But all other winged swarming things that have four feet are detestable to you."
+      },
+      "reason_ko": "20절을 되풀이하며 곤충을 맺는다.",
+      "strongest_objection_ko": "\"다른\"은 히브리어에 없는 말로 21-22절의 예외와 맞추려고 더하였다.",
+      "current_opinion_ko": "뜻이 통하도록 \"다른\"을 넣는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.24",
+      "hebrew_sha256": "d25327a471805a1f2d82c11b10ca307e79b71e25255efb4a4b5c7a48aa8a38bb",
+      "translations": {
+        "ko": "이런 것들로 너희는 부정하게 된다. 그 주검에 닿는 사람은 누구든지 저녁까지 부정하다.",
+        "en": "And by these you will become unclean: whoever touches their carcasses will be unclean until evening."
+      },
+      "reason_ko": "먹는 일에서 닿는 일로 넘어간다. \"저녁까지\"는 날이 바뀌는 때이다.",
+      "strongest_objection_ko": "\"이런 것들\"이 앞의 것인지 뒤의 26-28절에 나올 것인지 두 가지로 읽힌다.",
+      "current_opinion_ko": "두 읽기를 모두 살려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
