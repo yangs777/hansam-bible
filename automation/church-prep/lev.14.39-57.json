@@ -1,0 +1,369 @@
+{
+  "unit_id": "lev.14.39-57",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:15:25Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.14.39-57.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.14.41, 14.45",
+        "question_ko": "MT 41절의 첫 동사 \"긁어내다\"(יַקְצִעַ)는 단수(뒤의 두 동사는 복수), 45절의 \"헐다, 내가다\"도 단수이나 열어 본 칠십인역은 모두 복수(ἀποξύσουσιν, καθελοῦσι, ἐξοίσουσιν)이다."
+      },
+      {
+        "verses": "Lev.14.42",
+        "question_ko": "열어 본 칠십인역에는 돌에 \"깎은\"(ἀπεξυσμένους)이 더 있다. MT 끝의 두 동사(יִקַּח, טָח)는 단수이나 칠십인역은 복수이다."
+      },
+      {
+        "verses": "Lev.14.47",
+        "question_ko": "열어 본 칠십인역은 두 경우에 모두 \"저녁까지 부정하다\"(ἀκάθαρτος ἔσται ἕως ἑσπέρας)를 더 적는다. MT에는 옷을 빨라는 말만 있다."
+      },
+      {
+        "verses": "Lev.14.49",
+        "question_ko": "열어 본 칠십인역은 새를 \"살아 있는 정결한\"(ζῶντα καθαρὰ)이라고 한다. MT에는 4절에만 그 말이 있다."
+      },
+      {
+        "verses": "Lev.14.51",
+        "question_ko": "MT \"잡은 새의 피와 샘물에\" 대 열어 본 칠십인역 \"샘물 위에서 잡은 새의 피에\"(ἐφʼ ὕδατι ζῶντι)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:13:04.367967+00:00",
+        "excerpt": "Lev.14.41 ואת הבית יקצע מבית סביב ושפכו את העפר אשר הקצו אל מחוץ לעיר אל מקום טמא ; Lev.14.47 והשכב בבית יכבס את בגדיו והאכל בבית יכבס את בגדיו ; Lev.14.51 ולקח את עץ הארז ואת האזב ואת ׀ שני התולעת ואת הצפר החיה וטבל אתם בדם הצפר השחוטה ובמים … ; Lev.14.57 להורת ביום הטמא וביום הטהר זאת תורת הצרעת (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 14 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV14.htm",
+        "accessed_utc": "2026-12-29T20:11:03Z",
+        "excerpt": "41 Καὶ τὴν οἰκίαν ἀποξύσουσιν ἔσωθεν κύκλῳ ; 42 Καὶ λήψονται λίθους ἀπεξυσμένους ἑτέρους ; 45 Καὶ καθελοῦσι τὴν οἰκίαν … καὶ πάντα τὸν χοῦν ἐξοίσουσιν ἔξω τῆς πόλεως ; 47 πλυνεῖ τὰ ἱμάτια αὐτοῦ, καὶ ἀκάθαρτος ἔσται ἕως ἑσπέρας ; 49 δύο ὀρνίθια ζῶντα καθαρὰ ; 51 εἰς τὸ αἷμα τοῦ ὀρνιθίου τοῦ ἐσφαγμενου ἐφʼ ὕδατι ζῶντι ; 42 καὶ χοῦν ἕτερον λήψονται, καὶ ἐξαλείψουσι τὴν οἰκίαν ; 47 καὶ ὁ ἔσθων ἐν τῇ οἰκίᾳ, πλυνεῖ τὰ ἱμάτια αὐτοῦ, καὶ ἀκάθαρτος ἔσται ἕως ἑσπέρας",
+        "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 47절의 더 긴 말은 46절과 11:25 같은 규정에 맞춘 보충일 수 있으나 확정하지 않고 각주로 알린다. 나머지 차이는 기록만 한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:44 en \"it\"이 곰팡이로 읽힘",
+        "14:53 ko 지시를 조건으로 옮김",
+        "14:41·42 이문 설명, 14:43 노트",
+        "14:42·47 칠십인역 발췌 부족"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "더함"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:53 노트의 \"같다\"",
+        "14:43 en \"he\"의 모호함",
+        "14:41·42·44·47·53 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "수동으로 고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.14.39",
+      "hebrew_sha256": "db6eb6a6a93488bd06f250678039f4b76fc5c062fa8e83c62d3c7a840759980e",
+      "translations": {
+        "ko": "이레째 되는 날에 제사장은 다시 가서 살펴보아야 한다. 얼룩이 집의 벽들에 퍼졌으면,",
+        "en": "On the seventh day the priest is to return and examine it. If the mark has spread on the walls of the house,"
+      },
+      "reason_ko": "13:5, 51과 같이 이레 뒤에 퍼졌는지를 본다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "문장을 40절로 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.40",
+      "hebrew_sha256": "ea818837b2929f28024175ce9e320c181dde911b9321de2749124bf47e1af535",
+      "translations": {
+        "ko": "제사장은 명령하여, 얼룩이 있는 돌들을 빼내어 성읍 바깥의 부정한 곳에 던지게 하여야 한다.",
+        "en": "the priest is to give orders, and they are to pull out the stones on which the mark is and throw them outside the city into an unclean place."
+      },
+      "reason_ko": "광야의 \"진영 바깥\"이 여기서는 \"성읍 바깥\"이다. \"부정한 곳\"은 4:12의 \"정결한 곳\"과 맞선다.",
+      "strongest_objection_ko": "\"빼내다, 던지다\"는 복수로 누구인지 적혀 있지 않다.",
+      "current_opinion_ko": "한국어는 \"~하게 하다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.41",
+      "hebrew_sha256": "c7bac7c23b5db14aeebb29bf017f5747854ee0ca7144bd37834f90f6514f552b",
+      "translations": {
+        "ko": "또 그 집의 안쪽을 사방으로 긁어내게 하고, 긁어낸 흙을 성읍 바깥의 부정한 곳에 쏟아 버리게 하여야 한다.",
+        "en": "The house he is to have scraped on the inside, all around, and they are to dump the plaster that they have scraped off outside the city in an unclean place."
+      },
+      "reason_ko": "עָפָר는 \"흙, 먼지\"로 여기서는 벽에 바른 흙이다.",
+      "strongest_objection_ko": "히브리어는 \"그가 긁어낼 것이다\"(단수) 다음에 \"그들이 쏟을 것이다\"(복수)로 수가 바뀐다.",
+      "current_opinion_ko": "제사장이 시키는 일로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.42",
+      "hebrew_sha256": "4c7c39c456dfc6b68389ea0c9ce7553e12c5111308c7919883f907805779284b",
+      "translations": {
+        "ko": "그들은 다른 돌들을 가져다가 그 돌들이 있던 자리에 넣어야 한다. 그리고 그는 다른 흙을 가져다가 그 집에 발라야 한다.",
+        "en": "They are to take other stones and put them in the place of those stones, and he is to take other plaster and plaster the house."
+      },
+      "reason_ko": "돌과 흙을 모두 새것으로 바꾼다.",
+      "strongest_objection_ko": "앞은 복수, 뒤는 단수이다. 뒤의 \"그\"는 집주인으로도 일꾼으로도 읽힌다.",
+      "current_opinion_ko": "수의 바뀜을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.43",
+      "hebrew_sha256": "eda5ffe6f04047fea1bad0bbaf6bdbc278eab12afbb92f695854955a518a55aa",
+      "translations": {
+        "ko": "돌들을 빼내고 집을 긁어내고 흙을 바른 뒤에 얼룩이 다시 집에 번지면,",
+        "en": "If the mark comes back and breaks out in the house after the stones have been pulled out, after the house has been scraped, and after it has been plastered,"
+      },
+      "reason_ko": "\"번지다\"(פָּרַח)는 13:12, 57과 같은 말이다.",
+      "strongest_objection_ko": "\"빼내다\"는 단수 \"그가 빼냈다\"이나 누구인지 적혀 있지 않다.",
+      "current_opinion_ko": "문장을 44절로 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.44",
+      "hebrew_sha256": "847aa09c4e6d68f8969f264112c3743f655986c01105211b271da70f3aaca413",
+      "translations": {
+        "ko": "제사장은 가서 살펴보아야 한다. 얼룩이 집에 퍼졌으면, 그것은 집에 생긴 해로운 악성 곰팡이이다. 그 집은 부정하다.",
+        "en": "the priest is to come and examine it. If the mark has spread in the house, it is a destructive malignant mold in the house; the house is unclean."
+      },
+      "reason_ko": "מַמְאֶרֶת는 13:51-52의 말과 같다.",
+      "strongest_objection_ko": "끝의 \"그것은 부정하다\"는 남성 대명사로 집을 가리키는 것으로 읽는다.",
+      "current_opinion_ko": "\"그 집은/the house\"로 밝힌다.",
+      "reconsider_if_ko": "13:51을 고치면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"해로운\"으로 옮긴 히브리어는 드문 말이며 정확한 뜻은 확실하지 않다(13:51).",
+          "en": "The Hebrew rendered \"destructive\" is rare and its exact meaning is uncertain (13:51)."
+        }
+      ]
+    },
+    {
+      "id": "Lev.14.45",
+      "hebrew_sha256": "684fdcc9b1e4de1627155ca0d9e32d9687af3c2e549e5460358cdbafb5fd503a",
+      "translations": {
+        "ko": "그는 그 집을, 곧 그 돌과 나무와 집의 모든 흙을 헐어서, 성읍 바깥의 부정한 곳으로 내가야 한다.",
+        "en": "He is to tear down the house, its stones and its timbers and all the plaster of the house, and bring them outside the city to an unclean place."
+      },
+      "reason_ko": "옷을 불에 태운 것(13:52)과 달리 집은 헐어 버린다.",
+      "strongest_objection_ko": "주어는 단수이나 사람을 시켜 하는 일로 읽힌다.",
+      "current_opinion_ko": "단수를 그대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.46",
+      "hebrew_sha256": "99a8e4a0c432cfe5b5621e4b14b1d8850c73e35d3b7d717a48a1c5576e27abe6",
+      "translations": {
+        "ko": "그 집을 닫아 둔 모든 날 동안 그 집에 들어가는 사람은 저녁까지 부정하다.",
+        "en": "Whoever goes into the house during all the days that it is shut up will be unclean until evening."
+      },
+      "reason_ko": "38절의 이레를 가리킨다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "11장의 \"저녁까지 부정하다\"와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.47",
+      "hebrew_sha256": "5e5b8dac866f8e21ab6a873ceb11a8b4990706b3e2e9a0c261aee5e6b4816f29",
+      "translations": {
+        "ko": "그 집에서 자는 사람은 자기 옷을 빨아야 하고, 그 집에서 먹는 사람도 자기 옷을 빨아야 한다.",
+        "en": "Whoever sleeps in the house is to wash his clothes, and whoever eats in the house is to wash his clothes."
+      },
+      "reason_ko": "잠깐 들어가는 것보다 자고 먹는 것을 더 무겁게 다룬다.",
+      "strongest_objection_ko": "\"저녁까지 부정하다\"는 말이 여기에는 없다.",
+      "current_opinion_ko": "없는 말을 채우지 않고 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 두 경우에 모두 \"저녁까지 부정하다\"가 더 있다.",
+          "en": "The Septuagint text consulted adds \"and will be unclean until evening\" in both cases."
+        }
+      ]
+    },
+    {
+      "id": "Lev.14.48",
+      "hebrew_sha256": "27035ab44e6da293cda05195d1f04680c1bef14e044945e13e922d4393cd6326",
+      "translations": {
+        "ko": "그러나 제사장이 가서 살펴보아, 집에 흙을 바른 뒤에 얼룩이 집에 퍼지지 않았으면, 제사장은 그 집을 정결하다고 선언하여야 한다. 얼룩이 나았기 때문이다.",
+        "en": "But if the priest comes and examines it, and the mark has not spread in the house after the house was plastered, the priest is to pronounce the house clean, because the mark is healed."
+      },
+      "reason_ko": "집에도 사람에게 쓰는 \"낫다\"(נִרְפָּא)를 쓴다(3절).",
+      "strongest_objection_ko": "히브리어는 \"참으로 가면\"으로 부정사 절대형이 겹친다.",
+      "current_opinion_ko": "겹친 말은 따로 옮기지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"레닌그라드 사본의 모음 하나 이상을 BHS와 다르게 읽는다\"는 편집 주가 달려 있다. 어느 낱말인지는 밝히지 않는다. 모음 표기에 관한 것이며 케레/케티브가 아니고, 이 절의 번역에 영향을 주는 차이인지는 확인하지 못하였다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.49",
+      "hebrew_sha256": "74dd12ab4e250c9a5874d1f978e773cfca62fc531de430cf88c806f1036ce838",
+      "translations": {
+        "ko": "그는 그 집을 정결하게 하려고 새 두 마리와 백향목과 진홍색 실과 우슬초를 가져와야 한다.",
+        "en": "To purify the house he is to take two birds, cedar wood, scarlet yarn, and hyssop."
+      },
+      "reason_ko": "4절과 같은 네 가지이다. חִטֵּא는 8:15에서 제단에 쓰인 말과 같다.",
+      "strongest_objection_ko": "이 동사는 \"죄\"와 같은 어근이나 집에 죄가 있다는 뜻은 아니다.",
+      "current_opinion_ko": "8:15와 같이 \"정결하게 하다/purify\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.50",
+      "hebrew_sha256": "59269788ae9804c143b7ec73e1ef352a309a7119003a38733f468fc399a73aac",
+      "translations": {
+        "ko": "그는 새 한 마리를 샘물이 담긴 질그릇 위에서 잡아야 한다.",
+        "en": "He is to slaughter one of the birds over fresh water in an earthenware vessel."
+      },
+      "reason_ko": "5절과 짝을 이룬다. 여기서는 제사장이 바로 하는 일로 적혀 있다.",
+      "strongest_objection_ko": "5절과 같다.",
+      "current_opinion_ko": "5절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "5절을 고치면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"샘물\"은 히브리어로 \"살아 있는 물\"이다.",
+          "en": "\"Fresh water\" is literally \"living water.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.14.51",
+      "hebrew_sha256": "1a50fa7f1b9863e9df0c52a7eb3ad96c90773ff939b81ebaa9ce52bf27d44736",
+      "translations": {
+        "ko": "그는 백향목과 우슬초와 진홍색 실과 살아 있는 새를 가져다가, 그것들을 잡은 새의 피와 샘물에 담갔다가, 그 집에 일곱 번 뿌려야 한다.",
+        "en": "He is to take the cedar wood, the hyssop, the scarlet yarn, and the live bird, and dip them in the blood of the slaughtered bird and in the fresh water, and sprinkle the house seven times."
+      },
+      "reason_ko": "6-7절과 짝을 이룬다. 물건의 차례가 조금 다르다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 차례대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.52",
+      "hebrew_sha256": "c351b634e98cac24523f40adb695fb07338a638959faaed1b056b09cde9262a7",
+      "translations": {
+        "ko": "그는 새의 피와 샘물과 살아 있는 새와 백향목과 우슬초와 진홍색 실로 그 집을 정결하게 하여야 한다.",
+        "en": "So he is to purify the house with the blood of the bird, with the fresh water, with the live bird, with the cedar wood, with the hyssop, and with the scarlet yarn."
+      },
+      "reason_ko": "49-51절을 한 문장으로 묶는다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 차례대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.53",
+      "hebrew_sha256": "dd383e784596aeddbc95621152763679c4a95b46be4783c22c7358e151f9c4b9",
+      "translations": {
+        "ko": "그리고 그는 살아 있는 새를 성읍 바깥의 들판으로 놓아 보내야 한다. 그는 그 집을 위하여 속죄하여야 한다. 그러면 그 집은 정결하게 될 것이다.",
+        "en": "He is to let the live bird go outside the city into the open field. So he is to make atonement for the house, and it will be clean."
+      },
+      "reason_ko": "7절과 비슷하나 전치사가 다르고 \"성읍 바깥으로\"가 더 있다. \"속죄하다\"의 대상이 집인 것은 8:15의 제단과 견줄 수 있다.",
+      "strongest_objection_ko": "집을 위하여 \"속죄하다\"가 낯설게 들릴 수 있으나 여기서는 정결하게 하는 일이다.",
+      "current_opinion_ko": "앞 장들과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "채택본이 כִּפֶּר를 사람과 물건에 나누어 옮기기로 하면 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.54",
+      "hebrew_sha256": "44ec74f178fd54ca19db6fb9b8a6a449f9449774ea0926a758059ec6c22a40fc",
+      "translations": {
+        "ko": "이것은 모든 악성 피부병의 환부와 버짐과",
+        "en": "This is the law for every mark of malignant skin disease, and for a scall,"
+      },
+      "reason_ko": "13-14장 전체를 묶는 맺음말이 시작된다.",
+      "strongest_objection_ko": "히브리어 נֶגַע הַצָּרַעַת는 사람과 옷과 집을 모두 아우를 수 있다.",
+      "current_opinion_ko": "55절에서 옷과 집이 따로 나오므로 여기서는 사람의 병으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.55",
+      "hebrew_sha256": "303b256f9a0a39222150d570cab4f95b31766ca6e2246fc76885da5be5ad3ab9",
+      "translations": {
+        "ko": "옷과 집의 악성 곰팡이와",
+        "en": "and for malignant mold of a garment and of a house,"
+      },
+      "reason_ko": "13:47-59와 14:33-53을 가리킨다. 같은 낱말 צָרַעַת이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "13:47과 같이 \"악성 곰팡이\"로 옮긴다.",
+      "reconsider_if_ko": "13:47을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.56",
+      "hebrew_sha256": "9ccfe7bf797d84e88d9c056037dfc26bbfee0470962bf2bbbe05beded6636aea",
+      "translations": {
+        "ko": "부어오른 것과 부스럼과 번들거리는 얼룩에 관한 법이다.",
+        "en": "and for a swelling, for an eruption, and for a bright spot,"
+      },
+      "reason_ko": "13:2의 세 이름을 되풀이한다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "13:2와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "13:2를 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.57",
+      "hebrew_sha256": "bac21463a00dae40183ebc6021f9a1307fc4017365041713bd88bb53d0fea2c0",
+      "translations": {
+        "ko": "이는 언제 부정하고 언제 정결한지를 가르치려는 것이다. 이것이 악성 피부병과 악성 곰팡이에 관한 법이다.\"",
+        "en": "to teach when something is unclean and when it is clean. This is the law of malignant skin disease and malignant mold.\""
+      },
+      "reason_ko": "\"가르치다\"는 10:11에서 제사장에게 맡긴 일이다. 글자대로는 \"부정한 날에와 정결한 날에\"이다.",
+      "strongest_objection_ko": "끝말의 צָרַעַת는 사람과 옷과 집을 모두 아우르므로 \"악성 피부병\"만으로는 좁다.",
+      "current_opinion_ko": "본문에서는 \"악성 피부병과 악성 곰팡이\"로 풀고 각주로 한 낱말임을 알린다.",
+      "reconsider_if_ko": "채택본이 이 말을 한 가지로 옮기기로 하면 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"악성 피부병과 악성 곰팡이\"는 히브리어로 한 낱말 \"차라아트\"이다.",
+          "en": "\"Malignant skin disease and malignant mold\" is one word in Hebrew, tsaraat."
+        }
+      ]
+    }
+  ]
+}
