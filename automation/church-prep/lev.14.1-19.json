@@ -1,0 +1,378 @@
+{
+  "unit_id": "lev.14.1-19",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:13:22Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.14.1-19.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.14.4",
+        "question_ko": "MT \"정결하게 될 사람을 위하여\"(לַמִּטַּהֵר) 대 열어 본 칠십인역 \"정결하게 된 사람을 위하여\"(τῷ κεκαθαρισμένῳ). 7, 8, 18절에도 같은 차이가 있다. 11, 14, 17, 19절은 MT와 같이 \"정결하게 되는\"이다."
+      },
+      {
+        "verses": "Lev.14.4-5",
+        "question_ko": "MT \"가져오다, 잡다\"는 단수, 열어 본 칠십인역은 복수(λήψονται, σφάξουσι)이다."
+      },
+      {
+        "verses": "Lev.14.7",
+        "question_ko": "MT \"그를 정결하다고 선언하다\" 대 열어 본 칠십인역 \"그는 정결하게 될 것이다\"(καθαρὸς ἔσται)."
+      },
+      {
+        "verses": "Lev.14.10",
+        "question_ko": "열어 본 칠십인역에는 두 어린 숫양에도 \"일 년 된\"(ἑνιαυσίους)이 있다."
+      },
+      {
+        "verses": "Lev.14.17",
+        "question_ko": "MT \"속건제물의 피 위에\" 대 열어 본 칠십인역 \"속건제물의 피가 있던 자리 위에\"(ἐπὶ τὸν τόπον τοῦ αἵματος). MT 28절과 같은 말이어서 거기에 맞춘 것일 수 있다."
+      },
+      {
+        "verses": "Lev.14.19",
+        "question_ko": "MT \"그의 부정함 때문에\" 대 열어 본 칠십인역 \"그의 죄 때문에\"(ἀπὸ τῆς ἁμαρτίας αὐτοῦ)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:10:58.574802+00:00",
+        "excerpt": "Lev.14.4 וצוה הכהן ולקח למטהר שתי צפרים חיות טהרות ועץ ארז ושני תולעת ואזב ; Lev.14.7 והזה על המטהר מן הצרעת שבע פעמים וטהרו ושלח את הצפר החיה על פני השדה ; Lev.14.19 ועשה הכהן את החטאת וכפר על המטהר מטמאתו ואחר ישחט את העלה (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 14 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV14.htm",
+        "accessed_utc": "2026-12-29T20:11:03Z",
+        "excerpt": "4 καὶ λήψονται τῷ κεκαθαρισμένῳ δύο ὀρνίθια ζῶντα καθαρὰ ; 7 ἐπὶ τὸν καθαρισθέντα ἀπὸ τῆς λέπρας ἑπτάκις, καὶ καθαρὸς ἔσται ; 10 δύο ἀμνοὺς ἀμώμους ἑνιαυσίους ; 17 ἐπὶ τὸν τόπον τοῦ αἵματος τοῦ τῆς πλημμελείας ; 19 περὶ τοῦ καθαριζομένου ἀπὸ τῆς ἁμαρτίας αὐτοῦ ; 5 καὶ σφάξουσι τὸ ὀρνίθιον τὸ ἓν ; 8 Καὶ πλυνεῖ ὁ καθαρισθεὶς τὰ ἱμάτια αὐτοῦ ; 11 τὸν ἄνθρωπον τὸν καθαριζόμενον ; 14 τοῦ ὠτὸς τοῦ καθαριζομένου τοῦ δεξιοῦ ; 18 ἐπὶ τὴν κεφαλὴν τοῦ καθαρισθέντος",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 19절의 \"부정함\"과 \"죄\"는 뜻에 관계되어 각주로 알린다. MT는 이 병을 죄라고 부르지 않으므로 그 차이를 살린다. 나머지는 기록만 한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:17 28절과 맞추라는 말이 MT의 차이를 지움",
+        "14:9·15 노트의 부정확한 말",
+        "14:12 ko \"그 기름\", 14:2 ko/en 때의 어긋남",
+        "칠십인역 발췌 부족"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "더함"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:10 에바의 근거 구절",
+        "14:7·8 노트와 ko \"몸\"",
+        "14:10 그리스어 숨표",
+        "14:15·17, 칠십인역 발췌 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "5:11로 고침",
+        "고침",
+        "연 페이지에 그렇게 적혀 있음을 확인하고 그대로 둠",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.14.1",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "13장의 판정에 이어 병이 나은 사람을 정결하게 하는 의식을 다룬다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "앞 장들과 똑같이 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.2",
+      "hebrew_sha256": "3f048e24d52f7195f364f9f52ac609c207f52fbe75aaffbee2369915685d9217",
+      "translations": {
+        "ko": "\"악성 피부병에 걸렸던 사람이 정결하게 되는 날에 지킬 법은 이러하다. 그를 제사장에게 데려와야 한다.",
+        "en": "\"This is to be the law of the person who had malignant skin disease on the day of his cleansing. He is to be brought to the priest,"
+      },
+      "reason_ko": "מְצֹרָע는 13:44의 \"악성 피부병에 걸린 사람\"(צָרוּעַ)과 같은 어근이다.",
+      "strongest_objection_ko": "\"제사장에게 데려온다\"고 하나 3절에서는 제사장이 진영 바깥으로 나간다. 본문은 풀어 말하지 않는다.",
+      "current_opinion_ko": "이미 나았다는 뜻에서 \"걸렸던/who had\"로 옮긴다. 히브리어에는 때가 드러나지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.3",
+      "hebrew_sha256": "cad8760fa9d47ab22b1930291ba9fb4700c3aa68c459d6555045a1125a2215d5",
+      "translations": {
+        "ko": "제사장은 진영 바깥으로 나가서 살펴보아야 한다. 그 병든 사람에게서 악성 피부병의 환부가 나았으면,",
+        "en": "and the priest is to go outside the camp and examine him. If the mark of malignant skin disease is healed in the diseased person,"
+      },
+      "reason_ko": "의식이 병을 고치는 것이 아니라, 이미 나은 것을 제사장이 확인한다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.4",
+      "hebrew_sha256": "3f03db6cd08b278f4664b9317e74c4dbd107541f6c34bb78098a78f4544cd07d",
+      "translations": {
+        "ko": "제사장은 명령하여, 정결하게 될 사람을 위하여 살아 있는 정결한 새 두 마리와 백향목과 진홍색 실과 우슬초를 가져오게 하여야 한다.",
+        "en": "the priest is to order that two live clean birds, cedar wood, scarlet yarn, and hyssop be brought for the one who is to be cleansed."
+      },
+      "reason_ko": "백향목과 진홍색 실과 우슬초는 민수기 19:6의 붉은 암소 의식에도 함께 나온다.",
+      "strongest_objection_ko": "אֵזוֹב은 흔히 \"우슬초, hyssop\"으로 옮기나 실제로는 다른 풀(마조람 갈래)로 본다. \"가져오다\"는 단수로 누구인지 적혀 있지 않다.",
+      "current_opinion_ko": "출애굽기 12:22와 같은 이름을 쓴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.5",
+      "hebrew_sha256": "4a215c54f60125dbd0e364165440e4ccdfbc0db492c15e0bb8fde0c8f2951360",
+      "translations": {
+        "ko": "제사장은 명령하여, 새 한 마리를 샘물이 담긴 질그릇 위에서 잡게 하여야 한다.",
+        "en": "The priest is to order that one of the birds be slaughtered over fresh water in an earthenware vessel."
+      },
+      "reason_ko": "\"샘물\"은 히브리어로 \"살아 있는 물\", 곧 흐르는 물이다.",
+      "strongest_objection_ko": "히브리어는 \"질그릇에, 살아 있는 물 위에\"로, 물이 그릇에 담겨 있다고 바로 적지는 않는다.",
+      "current_opinion_ko": "6절에서 피와 물이 함께 있으므로 그릇에 담긴 물로 읽는다.",
+      "reconsider_if_ko": "15:13, 민수기 19:17과 맞춘다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"샘물\"은 히브리어로 \"살아 있는 물\"이다.",
+          "en": "\"Fresh water\" is literally \"living water.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.14.6",
+      "hebrew_sha256": "406b0eacf161dff9a9a69d3db86f7d18f4435c4917ad2f883922ad92dd1fbe8a",
+      "translations": {
+        "ko": "살아 있는 새는, 그것을 백향목과 진홍색 실과 우슬초와 함께 가져다가, 그것들과 살아 있는 새를 샘물 위에서 잡은 새의 피에 담가야 한다.",
+        "en": "As for the live bird, he is to take it, with the cedar wood, the scarlet yarn, and the hyssop, and dip them and the live bird in the blood of the bird that was slaughtered over the fresh water."
+      },
+      "reason_ko": "\"살아 있는\"(חַי)이 새와 물에 함께 쓰여 말이 겹친다.",
+      "strongest_objection_ko": "주어는 단수로 제사장으로 읽힌다.",
+      "current_opinion_ko": "어순을 살려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.7",
+      "hebrew_sha256": "54c0f1c83d7146b87b6cd3c19f0bc1400eecf47e6a60d942299c8a3124b1a2f4",
+      "translations": {
+        "ko": "그는 악성 피부병에서 정결하게 될 사람에게 일곱 번 뿌리고, 그를 정결하다고 선언하고, 살아 있는 새를 들판으로 놓아 보내야 한다.",
+        "en": "He is to sprinkle it seven times on the one who is to be cleansed from the malignant skin disease, and pronounce him clean, and let the live bird go over the open field."
+      },
+      "reason_ko": "\"뿌리다\"는 손가락이나 도구로 뿌리는 הִזָּה이다. 살아 있는 새를 놓아 보내는 것은 16:21-22의 염소와 견줄 수 있다.",
+      "strongest_objection_ko": "\"정결하다고 선언하다\"는 \"정결하게 하다\"로도 읽히며, 11절에서는 같은 동사를 그렇게 옮겼다. 새를 놓아 보내는 뜻을 본문은 풀이하지 않는다. \"들판으로\"는 히브리어로 \"들의 얼굴 위로\"이다.",
+      "current_opinion_ko": "뜻을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.8",
+      "hebrew_sha256": "ccbed036aa324ac5c8765b5b91c227cea7537ab1f0f2b132ca4dcae9918dca7a",
+      "translations": {
+        "ko": "정결하게 될 사람은 자기 옷을 빨고 모든 털을 깎고 물로 몸을 씻어야 한다. 그러면 정결하게 된다. 그 뒤에 그는 진영에 들어올 수 있으나, 이레 동안 자기 천막 바깥에서 지내야 한다.",
+        "en": "The one who is to be cleansed is to wash his clothes, shave off all his hair, and wash himself in water, and he will be clean. After that he may come into the camp, but he is to stay outside his tent for seven days."
+      },
+      "reason_ko": "정결함이 여러 단계로 이루어진다. \"정결하게 된다\"가 8, 9, 20절에 되풀이된다.",
+      "strongest_objection_ko": "9절과 달리 \"몸\"이라는 말은 히브리어에 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.9",
+      "hebrew_sha256": "8bd1b9b4e10ca860f91bd9a8b3ba050abbb68516f834ca192e985b68677a0d72",
+      "translations": {
+        "ko": "이레째 되는 날에 그는 모든 털을, 곧 머리털과 턱수염과 눈썹을 깎아야 한다. 모든 털을 깎아야 한다. 그리고 자기 옷을 빨고 물로 몸을 씻어야 한다. 그러면 정결하게 된다.",
+        "en": "On the seventh day he is to shave off all his hair: his head, his beard, and his eyebrows; all his hair he is to shave off. He is to wash his clothes and wash his body in water, and he will be clean."
+      },
+      "reason_ko": "8절의 깎기와 씻기를 이레째 되는 날에 한 번 더 한다.",
+      "strongest_objection_ko": "\"모든 털\"이 두 번 나온다.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.10",
+      "hebrew_sha256": "8d5b39eb412ae65773085777fca7f77dbada9d6fe02de0d741c2e97a353784f3",
+      "translations": {
+        "ko": "여덟째 날에 그는 흠 없는 어린 숫양 두 마리와, 일 년 된 흠 없는 어린 암양 한 마리와, 곡식 제물로 기름을 섞은 고운 가루 십분의 삼 에바와, 기름 한 록을 가져와야 한다.",
+        "en": "On the eighth day he is to take two male lambs without defect, and one ewe lamb a year old without defect, and three-tenths of an ephah of fine flour mixed with oil for a grain offering, and one log of oil."
+      },
+      "reason_ko": "제물이 모두 갖추어진다. 형편이 어려운 사람의 경우는 21절에 나온다.",
+      "strongest_objection_ko": "히브리어는 \"십분의 셋\"이라고만 하고 에바는 적지 않는다. לֹג은 이 장에만 나오는 적은 양의 단위이다.",
+      "current_opinion_ko": "5:11의 \"에바의 십분의 일\"에 비추어 에바로 읽고 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어는 \"십분의 셋\"이며, 에바의 십분의 셋으로 본다. \"록\"은 작은 액체 단위로 정확한 양은 확실하지 않다.",
+          "en": "The Hebrew says \"three tenths,\" taken as tenths of an ephah. A log is a small liquid measure of uncertain size."
+        }
+      ]
+    },
+    {
+      "id": "Lev.14.11",
+      "hebrew_sha256": "6d43164c9064606b08a0e72439550e08beb9a4dd62a4a1434a704eec97dd6dc6",
+      "translations": {
+        "ko": "정결하게 하는 제사장은 정결하게 될 그 사람과 그것들을 여호와 앞, 회막 어귀에 세워야 한다.",
+        "en": "The priest who does the cleansing is to set the man who is to be cleansed, together with these things, before YHWH at the entrance of the tent of meeting."
+      },
+      "reason_ko": "진영 바깥에서 진영 안으로, 이제 회막 어귀로 자리가 옮아간다.",
+      "strongest_objection_ko": "\"세우다\"가 물건에도 걸려 한국어에서 조금 어색하다.",
+      "current_opinion_ko": "한 동사로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.12",
+      "hebrew_sha256": "acd78b30496ccea9022fa7b2b0d40ab75b7de744bdd0a22cdd499c4dbcbae09d",
+      "translations": {
+        "ko": "제사장은 어린 숫양 한 마리를 가져다가 그 기름 한 록과 함께 속건제물로 드리되, 그것들을 여호와 앞에서 흔들어 바치는 제물로 흔들어야 한다.",
+        "en": "The priest is to take one of the male lambs and present it as a guilt offering, with the log of oil, and wave them as a wave offering before YHWH."
+      },
+      "reason_ko": "5:15의 속건제물은 숫양이나 여기서는 어린 숫양이다.",
+      "strongest_objection_ko": "왜 속건제물인지 본문은 밝히지 않는다.",
+      "current_opinion_ko": "까닭을 덧붙이지 않는다.",
+      "reconsider_if_ko": "제물 이름을 바꾸면 5장과 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"속건제물\"은 또는 \"배상 제물\".",
+          "en": "\"Guilt offering\" may also be rendered \"reparation offering.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.14.13",
+      "hebrew_sha256": "0e7c8b76b83ad71f3c165a1297b3be6e20356a37f0cd8fa54990f63997e08315",
+      "translations": {
+        "ko": "그는 속죄제물과 번제물을 잡는 곳, 곧 거룩한 곳에서 그 어린 양을 잡아야 한다. 속건제물은 속죄제물과 같이 제사장의 것이기 때문이다. 그것은 가장 거룩한 것이다.",
+        "en": "He is to slaughter the lamb in the place where the sin offering and the burnt offering are slaughtered, in the holy place; for the guilt offering, like the sin offering, belongs to the priest; it is most holy."
+      },
+      "reason_ko": "7:2, 7의 규정과 맞는다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.14",
+      "hebrew_sha256": "38d991567e73037921d67badd02767cd30ba88dc37bbd4c840715e91e11d8a08",
+      "translations": {
+        "ko": "제사장은 그 속건제물의 피를 얼마쯤 가져다가, 정결하게 될 사람의 오른쪽 귓불과 오른손 엄지와 오른발 엄지에 발라야 한다.",
+        "en": "The priest is to take some of the blood of the guilt offering, and the priest is to put it on the lobe of the right ear of the one who is to be cleansed, on the thumb of his right hand, and on the big toe of his right foot."
+      },
+      "reason_ko": "8:23의 제사장 위임식과 같은 세 곳이다.",
+      "strongest_objection_ko": "뜻을 본문은 풀이하지 않는다.",
+      "current_opinion_ko": "8:23과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.15",
+      "hebrew_sha256": "d6e00c627e09ee2d3a927a1e79aec3ebf847966a0495a389eb4ec4795b11c594",
+      "translations": {
+        "ko": "제사장은 그 한 록의 기름을 얼마쯤 가져다가 자기 왼 손바닥에 부어야 한다.",
+        "en": "The priest is to take some of the log of oil and pour it into the palm of the priest's own left hand,"
+      },
+      "reason_ko": "16절에서 뿌릴 기름을 먼저 손바닥에 붓는다.",
+      "strongest_objection_ko": "히브리어는 \"제사장의 왼 손바닥에\"로, 붓는 제사장 자신의 손인지 다른 제사장의 손인지 말이 분명하지 않다.",
+      "current_opinion_ko": "16절의 \"그의 왼 손바닥\"에 비추어 자기 손으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.16",
+      "hebrew_sha256": "7c8cb3d76fc7d7d124593b24d635b2f0b2dd90f8963f4e5d54ce0da9d8f8829e",
+      "translations": {
+        "ko": "제사장은 오른손 손가락을 왼 손바닥에 있는 기름에 담갔다가, 손가락으로 그 기름을 얼마쯤 여호와 앞에 일곱 번 뿌려야 한다.",
+        "en": "and the priest is to dip his right finger in the oil that is in his left palm, and sprinkle some of the oil with his finger seven times before YHWH."
+      },
+      "reason_ko": "4:6에서 피를 일곱 번 뿌린 것과 같은 말이다.",
+      "strongest_objection_ko": "מִן \"~에서\"가 \"담그다\"에 걸려 \"기름에서 찍다\"에 가깝다.",
+      "current_opinion_ko": "4:17과 견주어 \"담갔다가\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.17",
+      "hebrew_sha256": "2dcfb09dc6f69ada0b706b1ce6d4fda4eb774e812b719e96642bde375c2b0c2c",
+      "translations": {
+        "ko": "제사장은 손바닥에 남은 기름을 얼마쯤 정결하게 될 사람의 오른쪽 귓불과 오른손 엄지와 오른발 엄지에, 곧 속건제물의 피 위에 발라야 한다.",
+        "en": "Of the rest of the oil that is in his palm the priest is to put some on the lobe of the right ear of the one who is to be cleansed, on the thumb of his right hand, and on the big toe of his right foot, on top of the blood of the guilt offering."
+      },
+      "reason_ko": "14절의 세 곳에 피 위로 기름을 덧바른다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "28절은 MT에도 \"자리\"가 있으므로 두 절의 차이를 살린다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.18",
+      "hebrew_sha256": "c0725e1b61cfebc8f6411b3cc9a4baafdca9e9295e92152a002e3482ffc6ffc6",
+      "translations": {
+        "ko": "제사장의 손바닥에 남은 기름은 정결하게 될 사람의 머리에 발라야 한다. 그리고 제사장은 여호와 앞에서 그를 위하여 속죄하여야 한다.",
+        "en": "What is left of the oil that is in the priest's palm he is to put on the head of the one who is to be cleansed; and the priest is to make atonement for him before YHWH."
+      },
+      "reason_ko": "8:12에서 아론의 머리에 기름을 부은 일과 견줄 수 있으나 동사는 \"주다, 두다\"(נָתַן)이다.",
+      "strongest_objection_ko": "기름을 바르는 일이 속죄인지 제물 전체가 속죄인지 분명하지 않다.",
+      "current_opinion_ko": "적힌 대로 \"그리고\"로 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.19",
+      "hebrew_sha256": "99ccbee5e138a8f50e222c179d2bf9909cdecb1ad1adf322f92be2a985a68cdd",
+      "translations": {
+        "ko": "제사장은 속죄제물을 드려, 정결하게 될 사람의 부정함 때문에 그를 위하여 속죄하여야 한다. 그 뒤에 그는 번제물을 잡아야 한다.",
+        "en": "The priest is to offer the sin offering and make atonement for the one who is to be cleansed on account of his uncleanness. After that he is to slaughter the burnt offering."
+      },
+      "reason_ko": "속죄의 까닭이 \"죄\"가 아니라 \"부정함\"이라고 적혀 있다.",
+      "strongest_objection_ko": "מִן은 \"~때문에\" 또는 \"~에서 벗어나도록\"이다(4:26).",
+      "current_opinion_ko": "4:26과 같은 말로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "4:26을 고치면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그의 부정함\" 대신 \"그의 죄\"이다.",
+          "en": "For \"his uncleanness,\" the Septuagint text consulted has \"his sin.\""
+        },
+        {
+          "ko": "\"그의 부정함 때문에\"는 또는 \"그의 부정함에서 깨끗하게 되도록\".",
+          "en": "\"On account of his uncleanness\" is literally \"from his uncleanness,\" which may mean \"so that he is cleansed from it.\""
+        }
+      ]
+    }
+  ]
+}
