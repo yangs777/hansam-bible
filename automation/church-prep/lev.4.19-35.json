@@ -1,0 +1,368 @@
+{
+  "unit_id": "lev.4.19-35",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T19:56:05Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.4.19-35.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.4.21",
+        "question_ko": "MT는 단수(\"그가 내가고 … 태운다\") 대 열어 본 칠십인역은 복수(ἐξοίσουσι … κατακαύσουσι)이며 \"수소 전체\"(ὅλον)라고 한다."
+      },
+      {
+        "verses": "Lev.4.23, 4.28",
+        "question_ko": "MT \"또는\"(אוֹ) 대 열어 본 칠십인역 \"그리고\"(καὶ)."
+      },
+      {
+        "verses": "Lev.4.25",
+        "question_ko": "MT \"그 피\" 대 열어 본 칠십인역 \"그 모든 피\"(τὸ πᾶν αἷμα). MT도 7, 18, 30, 34절에는 \"모두\"가 있다."
+      },
+      {
+        "verses": "Lev.4.28",
+        "question_ko": "MT \"자기 예물을\" 대 열어 본 칠십인역에는 이 말이 없고, \"그 안에서\"(ἐν αὐτῇ)가 더 있다."
+      },
+      {
+        "verses": "Lev.4.29",
+        "question_ko": "MT \"번제물의 자리에서\" 대 열어 본 칠십인역 \"번제물을 잡는 자리에서\"(οὗ σφάζουσι). MT도 24, 33절에는 그렇게 적혀 있다."
+      },
+      {
+        "verses": "Lev.4.35",
+        "question_ko": "MT \"여호와께 살라 바치는 제물들 위에\" 대 열어 본 칠십인역 \"주의 번제물 위에\"(ἐπὶ τὸ ὁλοκαύτωμα Κυρίου)."
+      },
+      {
+        "verses": "Lev.4.24, 4.29, 4.33",
+        "question_ko": "MT \"잡다\"는 단수, 열어 본 칠십인역은 복수(σφάξουσιν)이다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T19:52:50.778262+00:00",
+        "excerpt": "Lev.4.23 או הודע אליו חטאתו אשר חטא בה והביא את קרבנו שעיר עזים זכר תמים ; Lev.4.29 וסמך את ידו על ראש החטאת ושחט את החטאת במקום העלה ; Lev.4.35 ואת כל חלבה יסיר כאשר יוסר חלב הכשב מזבח השלמים והקטיר הכהן אתם המזבחה על אשי יהוה וכפר (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 4 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV04.htm",
+        "accessed_utc": "2026-12-29T19:51:47Z",
+        "excerpt": "21 Καὶ ἐξοίσουσι τὸν μόσχον ὅλον ἔξω τῆς παρεμβολῆς, καὶ κατακαύσουσι τὸν μόσχον ; 23 καὶ γνωσθῇ αὐτῷ ἡ ἁμαρτία ; 25 καὶ τὸ πᾶν αἷμα αὐτοῦ ἐκχεεῖ ; 28 καὶ γνωσθῇ αὐτῷ ἡ ἁμαρτία, ἣν ἥμαρτεν ἐν αὐτῇ, καὶ οἴσει χίμαιραν ἐξ αἰγῶν ; 29 ἐν τῷ τόπῳ, οὗ σφάζουσι τὰ ὁλοκαυτώματα ; 35 ἐπὶ τὸ θυσιαστήριον ἐπὶ τὸ ὁλοκαύτωμα Κυρίου ; 24 καὶ σφάξουσιν αὐτὸν ἐν τόπῳ οὗ σφάζουσι τὰ ὁλοκαυτώματα",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 차이는 거의 같은 말이 되풀이되는 이 장의 다른 절과 맞추어진 꼴이 많으나, 어느 쪽이 먼저인지는 확정하지 않는다. 뜻을 크게 바꾸는 것은 없어, 이문 각주는 23, 28, 35절에만 둔다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "4:35 ko 수식 관계",
+        "4:26 각주 ko/en 어긋남",
+        "4:27 \"죄책을 깨닫다\" 각주 빠짐",
+        "4:24·29 칠십인역 복수",
+        "4:19·28 노트에 밝히지 않은 점"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "더함",
+        "연 본문에서 확인하고 더함",
+        "더함"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "4:28 성(문법) 설명",
+        "4:28 칠십인역 발췌, 4:35 히브리어 발췌 잘림",
+        "4:22 \"여기서만\"의 범위",
+        "4:26·27 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "\"이 장에서는\"을 더함",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.4.19",
+      "hebrew_sha256": "549a41c3a6b8241591a90e5cf88897b96a46f59645f8b75f7686fe65d255ac6e",
+      "translations": {
+        "ko": "그는 그 모든 기름을 그 수소에서 떼어 내어 제단에서 살라 연기로 올려야 한다.",
+        "en": "All its fat he is to lift out of it and turn into smoke on the altar."
+      },
+      "reason_ko": "8-10절을 줄인 말이다. \"그 수소에서\"는 히브리어로 \"그것에서\"이다.",
+      "strongest_objection_ko": "הֵרִים \"들어 올리다\"와 31, 35절의 הֵסִיר \"떼다\"를 한국어는 모두 \"떼어 내다\"로 옮긴다. 콩팥과 간에 덧붙은 부분을 따로 말하지 않는다.",
+      "current_opinion_ko": "줄어든 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.20",
+      "hebrew_sha256": "310fbe6d09b3d566a916bab37a87b749a40bb4338459aed1bc00f81ca6cffca9",
+      "translations": {
+        "ko": "그는 속죄제물의 수소에게 한 것과 같이 이 수소에게도 그대로 하여야 한다. 제사장이 그들을 위하여 속죄하면 그들은 용서받을 것이다.",
+        "en": "He is to do with this bull just as he did with the bull of the sin offering; so he is to do with it. The priest is to make atonement for them, and they will be forgiven."
+      },
+      "reason_ko": "앞의 수소는 3-12절에서 기름 부음 받은 제사장을 위하여 드린 것이다. \"용서받다\"(נִסְלַח)가 이 장에서 처음 나온다.",
+      "strongest_objection_ko": "이 수소도 속죄제물이므로(14절) \"속죄제물의 수소\"가 앞의 것만 가리키는지 헷갈릴 수 있다.",
+      "current_opinion_ko": "21절의 \"첫 번째 수소\"에 비추어 3-12절의 수소로 읽는다. 히브리어의 되풀이는 영어에 살리고 한국어는 \"그대로\"로 합친다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.21",
+      "hebrew_sha256": "2708375ccff8a8d951bb36f4e08093d4c8347cffc6ff8c5e5db8e678be90e848",
+      "translations": {
+        "ko": "그는 그 수소를 진영 바깥으로 내가서, 첫 번째 수소를 태운 것과 같이 태워야 한다. 그것은 총회의 속죄제물이다.",
+        "en": "He is to bring the bull outside the camp and burn it as he burned the first bull; it is the sin offering of the assembly."
+      },
+      "reason_ko": "12절을 줄인 말이며 \"총회\"는 13-14절의 קָהָל이다.",
+      "strongest_objection_ko": "\"그것\"은 히브리어로 남성 대명사 הוּא이며 수소를 가리킨다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.22",
+      "hebrew_sha256": "4dedeadb6921f3d05762ee22380b59bf7a826816ac7bd628956ae5c8dc9ee5a9",
+      "translations": {
+        "ko": "지도자가 죄를 지어, 그의 하나님 여호와께서 하지 말라고 명령하신 모든 일 가운데 하나를 실수로 행하여 죄책을 지게 되었으면,",
+        "en": "When a leader sins and unintentionally does any one of all the things that the commandments of YHWH his God say are not to be done, and so incurs guilt,"
+      },
+      "reason_ko": "נָשִׂיא는 지파나 백성의 우두머리이다. 이 장에서는 여기서만 \"그의 하나님\"이 붙는다.",
+      "strongest_objection_ko": "첫머리의 אֲשֶׁר는 앞 경우들의 \"만일\"(אִם)과 달라 \"~하는 때에\"로 읽는다. אָשֵׁם은 \"죄책을 깨닫다\"로도 풀린다.",
+      "current_opinion_ko": "13절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "13절을 고치면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"죄책을 지게 되었으면\"은 또는 \"죄책을 깨닫게 되었으면\".",
+          "en": "\"Incurs guilt\" may also be \"comes to feel his guilt.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.4.23",
+      "hebrew_sha256": "5d039410bcd39a966a1692e9518fb50dcfb57388b44e08d54a309e8861a482cc",
+      "translations": {
+        "ko": "또는 그가 지은 죄를 누가 그에게 알려 주었으면, 그는 자기 예물로 흠 없는 숫염소 한 마리를 끌어와야 한다.",
+        "en": "or the sin that he has committed is made known to him, he is to bring as his offering a male goat without defect."
+      },
+      "reason_ko": "אוֹ는 \"또는\"이다. 스스로 죄책을 지게 된 경우와 남이 알려 준 경우를 나란히 놓은 것으로 읽는다.",
+      "strongest_objection_ko": "אוֹ를 \"그런 다음, 그래서\"로 풀거나, 열어 본 칠십인역처럼 \"그리고\"로 이을 수도 있다. \"누가\"는 히브리어에 없는 말이다.",
+      "current_opinion_ko": "\"또는\"을 글자대로 옮긴다.",
+      "reconsider_if_ko": "אוֹ가 여기서 이음말로 쓰였다는 근거가 강해지면 다시 본다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"또는\"은 열어 본 칠십인역에서 \"그리고\"이다.",
+          "en": "For \"or,\" the Septuagint text consulted has \"and.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.4.24",
+      "hebrew_sha256": "2f8e0e0506f089ada88da2d5007a780a5bfa0884c25bee3fe9bd795c63ca5db9",
+      "translations": {
+        "ko": "그는 그 숫염소의 머리에 손을 얹고, 여호와 앞에서 번제물을 잡는 곳에서 그것을 잡아야 한다. 그것은 속죄제물이다.",
+        "en": "He is to lay his hand on the goat's head and slaughter it in the place where the burnt offering is slaughtered before YHWH; it is a sin offering."
+      },
+      "reason_ko": "번제물을 잡는 곳은 제단의 북쪽 옆이다(1:11).",
+      "strongest_objection_ko": "\"여호와 앞에서\"가 앞의 \"잡는 곳\"에 걸리는지 이 숫염소를 잡는 일에 걸리는지 두 가지로 읽힌다.",
+      "current_opinion_ko": "어순대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.25",
+      "hebrew_sha256": "c00b3aae96dcb7adb095cf1fd9104777b206c3566f02c90da01fc37bc906eeac",
+      "translations": {
+        "ko": "제사장은 손가락으로 그 속죄제물의 피를 얼마쯤 찍어 번제 제단의 뿔들에 바르고, 그 피는 번제 제단 밑바닥에 쏟아야 한다.",
+        "en": "The priest is to take some of the blood of the sin offering with his finger and put it on the horns of the altar of burnt offering, and its blood he is to pour out at the base of the altar of burnt offering."
+      },
+      "reason_ko": "앞의 두 경우와 달리 피가 회막 안으로 들어가지 않고 번제 제단에 발린다.",
+      "strongest_objection_ko": "\"모두\"라는 말이 이 절에는 없다. 뜻은 남은 피로 읽힌다.",
+      "current_opinion_ko": "없는 말을 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.26",
+      "hebrew_sha256": "31f3e547fee9dc450688395fded70a7e42bd549107c457efe29b4a5570be61c2",
+      "translations": {
+        "ko": "그 모든 기름은 화목제물의 기름과 같이 제단에서 살라 연기로 올려야 한다. 제사장이 그의 죄 때문에 그를 위하여 속죄하면 그는 용서받을 것이다.",
+        "en": "All its fat he is to turn into smoke on the altar, like the fat of the sacrifice of peace offerings. The priest is to make atonement for him on account of his sin, and he will be forgiven."
+      },
+      "reason_ko": "20절의 맺음말이 단수로 되풀이된다.",
+      "strongest_objection_ko": "מֵחַטָּאתוֹ의 מִן은 \"그의 죄로부터\"(정결하게 함) 또는 \"그의 죄 때문에\"이다.",
+      "current_opinion_ko": "\"때문에/on account of\"로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "5:6, 10과 함께 다시 본다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그의 죄 때문에\"는 또는 \"그의 죄에서 깨끗하게 되도록\".",
+          "en": "\"On account of his sin\" is literally \"from his sin,\" which may mean \"so that he is cleansed from his sin.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.4.27",
+      "hebrew_sha256": "ef5689ad992b5f72dcd4f066d116ccf5479d596c268b519916705d087e638486",
+      "translations": {
+        "ko": "그 땅의 백성 가운데 한 사람이 여호와께서 하지 말라고 명령하신 일 가운데 하나를 행하여 실수로 죄를 짓고 죄책을 지게 되었으면,",
+        "en": "If any one person from the people of the land sins unintentionally by doing one of the things that YHWH's commandments say are not to be done, and so incurs guilt,"
+      },
+      "reason_ko": "\"그 땅의 백성\"은 여기서 제사장, 온 회중, 지도자와 견준 보통 사람을 가리킨다.",
+      "strongest_objection_ko": "이 말은 다른 책에서 땅을 가진 백성이나 그 땅의 원주민을 가리키기도 한다.",
+      "current_opinion_ko": "적힌 대로 옮기고 뜻은 각주에 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그 땅의 백성\"은 여기서 제사장이나 지도자가 아닌 보통 사람을 뜻한다.",
+          "en": "\"The people of the land\" here means ordinary people, as distinct from priests and leaders."
+        },
+        {
+          "ko": "\"죄책을 지게 되었으면\"은 또는 \"죄책을 깨닫게 되었으면\".",
+          "en": "\"Incurs guilt\" may also be \"comes to feel his guilt.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.4.28",
+      "hebrew_sha256": "cb1c60206c17454ccb6aa9b4657e876a234dad2db14713856d4131484a9b29c0",
+      "translations": {
+        "ko": "또는 그가 지은 죄를 누가 그에게 알려 주었으면, 그는 자기가 지은 죄 때문에 자기 예물로 흠 없는 암염소 한 마리를 끌어와야 한다.",
+        "en": "or the sin that he has committed is made known to him, he is to bring as his offering a female goat without defect, for the sin that he has committed."
+      },
+      "reason_ko": "23절의 지도자는 숫염소, 여기의 보통 사람은 암염소를 드린다.",
+      "strongest_objection_ko": "27절은 여성 명사 נֶפֶשׁ \"사람\"에 맞춘 여성형 동사로 시작하나 끝의 וְאָשֵׁם부터 남성형이며, 여기서도 남성으로 이어진다. \"누가\"는 히브리어에 없는 말이다.",
+      "current_opinion_ko": "23절과 같은 틀로 옮긴다.",
+      "reconsider_if_ko": "23절의 \"또는\"을 고치면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"또는\"은 열어 본 칠십인역에서 \"그리고\"이다.",
+          "en": "For \"or,\" the Septuagint text consulted has \"and.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.4.29",
+      "hebrew_sha256": "7f6cdd8532515af91e74858bdbb82d3ff972e000a00008ce21fa8eebd2f77834",
+      "translations": {
+        "ko": "그는 그 속죄제물의 머리에 손을 얹고, 번제물의 자리에서 그 속죄제물을 잡아야 한다.",
+        "en": "He is to lay his hand on the head of the sin offering and slaughter the sin offering at the place of the burnt offering."
+      },
+      "reason_ko": "24절의 \"번제물을 잡는 곳\"이 \"번제물의 자리\"로 줄었다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "줄어든 말을 그대로 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.30",
+      "hebrew_sha256": "655f443c8f6545dd3f079bcbc5a0bb2e81637ec9e65d3715ebab006903514ad2",
+      "translations": {
+        "ko": "제사장은 손가락으로 그 피를 얼마쯤 찍어 번제 제단의 뿔들에 바르고, 그 피는 모두 제단 밑바닥에 쏟아야 한다.",
+        "en": "The priest is to take some of its blood with his finger and put it on the horns of the altar of burnt offering, and all its blood he is to pour out at the base of the altar."
+      },
+      "reason_ko": "25절과 짝을 이룬다. 여기에는 \"모두\"가 있다.",
+      "strongest_objection_ko": "\"모두\"는 쓰고 남은 피 전부를 가리킨다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.31",
+      "hebrew_sha256": "b47de961471778e7587d2b17880dec79cbd15b6250cb393d57e56216f587a096",
+      "translations": {
+        "ko": "그는 화목제물에서 기름을 떼어 낸 것과 같이 그 모든 기름을 떼어 내야 한다. 제사장은 그것을 제단에서 살라 연기로 올려 여호와께 향기로운 냄새가 되게 하여야 한다. 제사장이 그를 위하여 속죄하면 그는 용서받을 것이다.",
+        "en": "All its fat he is to remove, just as the fat was removed from the sacrifice of peace offerings, and the priest is to turn it into smoke on the altar for a pleasing aroma to YHWH. The priest is to make atonement for him, and he will be forgiven."
+      },
+      "reason_ko": "\"향기로운 냄새\"가 이 장의 속죄제물에서는 여기에만 나온다.",
+      "strongest_objection_ko": "첫 동사의 주어가 제사장인지 예물을 드린 사람인지 적혀 있지 않다.",
+      "current_opinion_ko": "\"그\"로 두어 못 박지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.32",
+      "hebrew_sha256": "c9b7094be4c313ba8efd1e334281373171b02302bba0c4d7fa8229bf340f770e",
+      "translations": {
+        "ko": "그가 속죄제물로 드릴 자기 예물로 어린 양을 끌어오려면, 흠 없는 암컷을 끌어와야 한다.",
+        "en": "If he brings a lamb as his offering for a sin offering, he is to bring a female without defect."
+      },
+      "reason_ko": "27절의 보통 사람이 암염소 대신 어린 양을 드리는 경우이다.",
+      "strongest_objection_ko": "כֶּבֶשׂ는 3:7의 כֶּשֶׂב와 같은 말의 다른 꼴이며 다 자란 양도 가리킬 수 있다.",
+      "current_opinion_ko": "\"어린 양/lamb\"으로 옮긴다.",
+      "reconsider_if_ko": "채택본이 두 꼴을 한 말로 정하면 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.33",
+      "hebrew_sha256": "29e5313fae246c15675be8e555d49a1c8fde2a21daa37d5adac03a592835464e",
+      "translations": {
+        "ko": "그는 그 속죄제물의 머리에 손을 얹고, 번제물을 잡는 곳에서 그것을 속죄제물로 잡아야 한다.",
+        "en": "He is to lay his hand on the head of the sin offering and slaughter it as a sin offering in the place where the burnt offering is slaughtered."
+      },
+      "reason_ko": "24절, 29절과 짝을 이루며 \"속죄제물로\"가 더 있다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "더 있는 말을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.34",
+      "hebrew_sha256": "1eb12c31679b8520d693e1dd822a9001d86d42f03c6a0f160d324a5da2d2b31c",
+      "translations": {
+        "ko": "제사장은 손가락으로 그 속죄제물의 피를 얼마쯤 찍어 번제 제단의 뿔들에 바르고, 그 피는 모두 제단 밑바닥에 쏟아야 한다.",
+        "en": "The priest is to take some of the blood of the sin offering with his finger and put it on the horns of the altar of burnt offering, and all its blood he is to pour out at the base of the altar."
+      },
+      "reason_ko": "25절과 30절의 말이 섞여 있다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "두 절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "25절을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.4.35",
+      "hebrew_sha256": "bad7f9240b6dfc73604a4b19c77378afb26b39be829856c7ea5b2b71cc17abe4",
+      "translations": {
+        "ko": "그는 화목제물에서 어린 양의 기름을 떼어 내는 것과 같이 그 모든 기름을 떼어 내야 한다. 제사장은 그것들을 제단에서 여호와께 살라 바치는 제물들 위에 얹어 살라 연기로 올려야 한다. 제사장이 그가 지은 죄 때문에 그를 위하여 속죄하면 그는 용서받을 것이다.",
+        "en": "All its fat he is to remove, just as the fat of the lamb is removed from the sacrifice of peace offerings, and the priest is to turn them into smoke on the altar, on top of YHWH's offerings by fire. The priest is to make atonement for him for the sin that he has committed, and he will be forgiven."
+      },
+      "reason_ko": "3:7-11의 양을 가리킨다. \"그것들\"은 떼어 낸 기름 부위들이다.",
+      "strongest_objection_ko": "עַל אִשֵּׁי יְהוָה는 \"여호와께 살라 바치는 제물들에 더하여\" 또는 \"제물들과 함께\"로도 읽을 수 있다.",
+      "current_opinion_ko": "3:5의 \"번제물 위에\"와 견주어 자리로 읽는다.",
+      "reconsider_if_ko": "5:12의 같은 말과 함께 다시 본다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"제물들 위에 얹어\"는 또는 \"제물들에 더하여\". 열어 본 칠십인역은 \"주의 번제물 위에\"이다.",
+          "en": "\"On top of\" may also be \"in addition to\"; the Septuagint text consulted reads \"on the burnt offering of the Lord.\""
+        }
+      ]
+    }
+  ]
+}
