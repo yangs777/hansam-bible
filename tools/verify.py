@@ -123,6 +123,7 @@ for file,p in pages.items():
         if u.fragment and target in pages:assert u.fragment in pages[target].ids,f'Missing anchor {link}'
 for line in (D/'data/checksums.sha256').read_text().splitlines():
     digest,name=line.split('  ',1); assert hashlib.sha256((D/name).read_bytes()).hexdigest()==digest
+records_by_id={r['id']:r for r in records}
 for lang in ('ko','en','es'):
     for p in E:
         f=D/lang/p['slug']/'index.html';assert f.resolve() in pages
@@ -135,7 +136,14 @@ for lang in ('ko','en','es'):
                 shown=[x.strip() for x in re.split(r'(?<=[.!?。])\s+',note[lang]) if x.strip()]
                 assert all(html_escape(x) in s for x in shown),f'footnote text missing: {v["id"]} {lang}'
         assert s.count('class="verse-footnote"')==sum(len(v.get('footnotes',[])) for v in p['verses'])
-        assert 'ORIGINAL BIBLE' in s and 'gemini-' in s and 'gpt-6.1-sol' in s
+        assert 'ORIGINAL BIBLE' in s
+        # The data gate above verifies both independent families, actual final opinions and provenance.
+        # The reader must display the identities actually recorded for every verse, including worker/session labels.
+        for v in p['verses']:
+            trace=records_by_id[v['id']]['decision_trace']
+            review_layers.require_cross_review(trace)
+            assert all(html_escape(proposal['model']) in s for proposal in trace['model_proposals']), \
+                f'Recorded model identity missing from reader: {v["id"]} {lang}'
         assert any(x in s for x in ('review pending','검수 전','pendiente de revisión'))
         for k in ('ko','en','es'):assert f'hreflang="{k}"' in s
 chapter_sources=json.loads((R/'data/chapter-sources.json').read_text(encoding='utf-8'))

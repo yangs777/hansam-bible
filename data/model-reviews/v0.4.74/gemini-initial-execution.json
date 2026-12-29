@@ -1,0 +1,34 @@
+{
+  "requested_model": "gemini-4-hydrogen-high",
+  "first_requested_model": "gemini-3.8-flash-medium",
+  "fallback_used": true,
+  "attempts": 2,
+  "provider": "Antigravity official agy CLI",
+  "identity_basis": "CLI model selector of the successful attempt; the serving snapshot is not exposed.",
+  "attempt_log": [
+    {
+      "model": "gemini-3.8-flash-medium",
+      "fallback": false,
+      "started_at": "2026-12-26T00:03:04.243994+00:00",
+      "finished_at": "2026-12-26T00:03:09.712532+00:00",
+      "exit_code": 1,
+      "outcome": "model_missing",
+      "no_tools_suffix": false,
+      "status": "ERROR",
+      "conversation_id": "",
+      "error": "invalid model selection (--model \"gemini-3.8-flash-medium\" --effort \"\"): model gemini-3.8-flash-medium is not recognized as a known model or custom model in settings\nAvailable models:\n  Gemini Neon (High)\n  Gemini Neon (XHigh)\n  Gemini Neon (Medium)\n  Gemini Neon (Low)\n  Gemini Carbon (Medium)\n  Gemini Carbon (High)\n  Gemini Carbon (Low)\n  Gemini Helium (High)\n  Gemini Helium (XHigh)\n  Gemini Helium (Medium)\n  Gemini Helium (Low)\n  Gemini Hydrogen (High)\n  Gemini Hydrogen (XHigh)\n  Gemini Hydrogen (Medium)\n  Gemini Hydrogen (Low)\n  Orchestrator (Neon)\n  Orchestrator (Carbon)\n  Claude Opus 5.5 (Low)\n  Claude Opus 5.5 (Medium)\n  Claude Opus 5.5 (High)\n  Claude Sonnet 5.5 (Low)\n  Claude Sonnet 5.5 (Medium)\n  Claude Sonnet 5.5 (High)"
+    },
+    {
+      "model": "gemini-4-hydrogen-high",
+      "fallback": true,
+      "started_at": "2026-12-26T00:03:09.712532+00:00",
+      "finished_at": "2026-12-26T00:05:32.881347+00:00",
+      "exit_code": 0,
+      "outcome": "success",
+      "no_tools_suffix": false,
+      "status": "SUCCESS",
+      "conversation_id": "b841abbb-268b-466a-b954-ea3db57b4ec0",
+      "error": null
+    }
+  ]
+}
