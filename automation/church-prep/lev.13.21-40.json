@@ -1,0 +1,381 @@
+{
+  "unit_id": "lev.13.21-40",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:11:56Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.13.21-40.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.13.22, 13.27",
+        "question_ko": "열어 본 칠십인역은 22절에 \"악성 피부병의 환부이다. 그것은 종기에서 번졌다\"를, 27절에 \"종기에서 번졌다\"(ἐν τῷ ἕλκει ἐξήνθησεν)를 더 적는다."
+      },
+      {
+        "verses": "Lev.13.31",
+        "question_ko": "MT \"검은 털\"(שֵׂעָר שָׁחֹר)이 없음 대 열어 본 칠십인역 \"누르스름한 털\"(θρὶξ ξανθίζουσα)이 없음. 앞뒤 절(30, 32절)은 누런 털을 말한다."
+      },
+      {
+        "verses": "Lev.13.33",
+        "question_ko": "열어 본 칠십인역에는 \"살갗을\"(τὸ δέρμα) 깎는다고 적혀 있다."
+      },
+      {
+        "verses": "Lev.13.34",
+        "question_ko": "열어 본 칠십인역에는 \"그가 깎은 뒤에\"(μετὰ τὸ ξυρηθῆναι αὐτόν)가 더 있다."
+      },
+      {
+        "verses": "Lev.13.39",
+        "question_ko": "MT \"흐릿하고 하얀\"(כֵּהוֹת לְבָנֹת) 대 열어 본 칠십인역 \"번들거리고 희끗한\"(αὐγάζοντα λευκαθίζοντα)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:08:47.248262+00:00",
+        "excerpt": "Lev.13.24 או בשר כי יהיה בערו מכות אש והיתה מחית המכוה בהרת לבנה אדמדמת או לבנה ; Lev.13.31 וכי יראה הכהן את נגע הנתק והנה אין מראהו עמק מן העור ושער שחר אין בו והסגיר הכהן את נגע … ; Lev.13.39 וראה הכהן והנה בעור בשרם בהרת כהות לבנת בהק הוא פרח בעור טהור הוא (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 13 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV13.htm",
+        "accessed_utc": "2026-12-29T20:07:38Z",
+        "excerpt": "22 ἁφὴ λέπρας ἐστίν· ἐν τῷ ἕλκει ἐξήνθησεν ; 27 ἁφὴ λέπρας ἐστίν· ἐν τῷ ἕλκει ἐξήνθησεν ; 31 καὶ θρὶξ ξανθίζουσα οὐκ ἔστιν ἐν αὐτῇ ; 33 Καὶ ξυρηθήσεται τὸ δέρμα, τὸ δὲ θραῦσμα οὐ ξυρηθήσεται ; 34 μετὰ τὸ ξυρηθῆναι αὐτόν ; 39 αὐγάσματα αὐγάζοντα λευκαθίζοντα, ἀλφός ἐστιν ; 24 τὸ ὑγιασθὲν τοῦ κατακαύματος",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 31절은 칠십인역의 \"누르스름한\"이 앞뒤 절에 더 매끄럽지만, 37절에서 검은 털이 나는 것이 나은 표로 나오므로 MT도 뜻이 통한다. 매끄럽게 고친 것일 수 있어 MT를 두고 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "13:34 ko 지시를 조건으로 옮김",
+        "13:22·27·35 강조의 ko/en 어긋남",
+        "13:39 \"해롭지 않은\"의 근거, \"흰\"",
+        "13:31·33 보충한 말, 13:38·39 \"몸\" 빠짐",
+        "13:24 칠십인역 발췌"
+      ],
+      "fixed": [
+        "고침(6절도 함께)",
+        "\"더 퍼지다/further\"로 맞추고 노트에 밝힘",
+        "고침",
+        "고침",
+        "더함"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "13:37 \"그가 보기에\"의 모호함",
+        "13:24·34·38·39 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.13.21",
+      "hebrew_sha256": "318cc1e6e8e1f778cca76422f6e9e24fca9eba1cf52f77f78e7cc074a5c7829d",
+      "translations": {
+        "ko": "그러나 제사장이 그것을 살펴보아, 거기에 하얀 털이 없고 그것이 살갗보다 낮지 않으며 흐려졌으면, 제사장은 그를 이레 동안 격리하여야 한다.",
+        "en": "But if the priest examines it, and there is no white hair in it, and it is not lower than the skin and has faded, the priest is to isolate him for seven days."
+      },
+      "reason_ko": "18-20절의 종기 자리를 이어 말한다. 4절처럼 판정이 서지 않는 경우이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "앞 절들과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.22",
+      "hebrew_sha256": "a27e76d0eed7c3a1489b2b58d07c6e91f3aa9e2762e853e00c18c1ade6cc202e",
+      "translations": {
+        "ko": "그것이 살갗에 더 퍼지면, 제사장은 그를 부정하다고 선언하여야 한다. 그것은 환부이다.",
+        "en": "If it spreads further on the skin, the priest is to pronounce him unclean; it is a mark of disease."
+      },
+      "reason_ko": "여기서는 \"악성 피부병\"이라는 말 없이 \"환부\"(נֶגַע)라고만 한다.",
+      "strongest_objection_ko": "\"더 퍼지다\"는 같은 어근이 겹친 강조의 풀이이다. \"환부\"만으로 악성 피부병을 가리키는 것으로 읽힌다. 영어의 \"of disease\"는 풀이이다.",
+      "current_opinion_ko": "한국어는 적힌 대로 두고 영어는 뜻이 통하게 한 말을 더한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.23",
+      "hebrew_sha256": "d4642315d6c5e0ad54c0529bf0e905928785d00114d20acca3caec13497a0cad",
+      "translations": {
+        "ko": "그러나 그 번들거리는 얼룩이 제자리에 머물러 있고 퍼지지 않았으면, 그것은 종기의 흉터이다. 제사장은 그를 정결하다고 선언하여야 한다.",
+        "en": "But if the bright spot stays in its place and has not spread, it is the scar of the boil, and the priest is to pronounce him clean."
+      },
+      "reason_ko": "צָרֶבֶת는 \"덴 자국, 흉터\"로 28절에 다시 나온다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "\"흉터/scar\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.24",
+      "hebrew_sha256": "698a75e0fa4087d58f3417b61a2ae38957deea9b185dfba7d11bc75006e6e8f9",
+      "translations": {
+        "ko": "또는 어떤 사람의 살갗에 불에 덴 자리가 있고, 그 덴 자리의 생살이 희고 불그스름하거나 하얀 번들거리는 얼룩이 되면,",
+        "en": "Or when there is a burn by fire on the skin of someone's body, and the raw flesh of the burn becomes a bright spot, reddish-white or white,"
+      },
+      "reason_ko": "넷째 경우로 종기 대신 덴 자리이다. מִחְיָה는 10절의 말과 같다.",
+      "strongest_objection_ko": "מִחְיָה는 \"아물어 가는 살\"로도 풀린다. 열어 본 칠십인역은 \"나은 데\"(τὸ ὑγιασθὲν)이다.",
+      "current_opinion_ko": "10절과 이어 \"생살/raw flesh\"로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "10절을 고치면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"생살\"은 또는 \"아물어 가는 살\".",
+          "en": "\"Raw flesh\" may also be \"healing flesh.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.25",
+      "hebrew_sha256": "e731db75dfa8c735c335625e62443bd55725c8241e86825d55171f7817887e69",
+      "translations": {
+        "ko": "제사장은 그것을 살펴보아야 한다. 번들거리는 얼룩에 있는 털이 하얗게 변하고 그것이 살갗보다 깊어 보이면, 그것은 덴 자리에서 번진 악성 피부병이다. 제사장은 그를 부정하다고 선언하여야 한다. 그것은 악성 피부병의 환부이다.",
+        "en": "the priest is to examine it. If hair in the bright spot has turned white and the spot appears deeper than the skin, it is malignant skin disease; it has broken out in the burn. The priest is to pronounce him unclean; it is a mark of malignant skin disease."
+      },
+      "reason_ko": "3절과 20절의 잣대와 같다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "앞 절들과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.26",
+      "hebrew_sha256": "41f7c05dd145d526630419db7d431403951700d0c77c2d38a75ba9c998893e77",
+      "translations": {
+        "ko": "그러나 제사장이 그것을 살펴보아, 번들거리는 얼룩에 하얀 털이 없고 그것이 살갗보다 낮지 않으며 흐려졌으면, 제사장은 그를 이레 동안 격리하여야 한다.",
+        "en": "But if the priest examines it, and there is no white hair in the bright spot, and it is not lower than the skin and has faded, the priest is to isolate him for seven days."
+      },
+      "reason_ko": "21절과 거의 같다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "21절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.27",
+      "hebrew_sha256": "4b93eb713732b192f0b4a6617b245febb7be16abf27f604faf3c8a5f582777d4",
+      "translations": {
+        "ko": "이레째 되는 날에 제사장은 그를 살펴보아야 한다. 그것이 살갗에 더 퍼지면, 제사장은 그를 부정하다고 선언하여야 한다. 그것은 악성 피부병의 환부이다.",
+        "en": "On the seventh day the priest is to examine him. If it spreads further on the skin, the priest is to pronounce him unclean; it is a mark of malignant skin disease."
+      },
+      "reason_ko": "22절과 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "앞 절들과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.28",
+      "hebrew_sha256": "8ad22c63518329769ffd0e043ca1ecbffbcca83c8202df0809214820ac0651ed",
+      "translations": {
+        "ko": "그러나 그 번들거리는 얼룩이 제자리에 머물러 살갗에 퍼지지 않고 흐려졌으면, 그것은 덴 자리가 부어오른 것이다. 제사장은 그를 정결하다고 선언하여야 한다. 그것은 덴 자리의 흉터이기 때문이다.",
+        "en": "But if the bright spot stays in its place, has not spread on the skin, and has faded, it is the swelling of the burn. The priest is to pronounce him clean, for it is the scar of the burn."
+      },
+      "reason_ko": "23절과 짝을 이룬다. שְׂאֵת는 2절의 \"부어오른 것\"이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.29",
+      "hebrew_sha256": "4e32cb2102d57c621aa28e4859794ed358b452fe29c122925f4951409e4a0a63",
+      "translations": {
+        "ko": "남자나 여자의 머리나 턱에 환부가 있으면,",
+        "en": "When a man or a woman has a mark on the head or on the chin,"
+      },
+      "reason_ko": "다섯째 경우이다. 남자와 여자를 함께 말한다.",
+      "strongest_objection_ko": "זָקָן은 \"턱수염\"이자 수염이 나는 \"턱\"이다. 여자도 말하므로 \"턱\"이 맞는다.",
+      "current_opinion_ko": "\"턱/chin\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.30",
+      "hebrew_sha256": "6308c0b34799c9272629d57d7c78b9068b289cfda84497130f976c285864d5b5",
+      "translations": {
+        "ko": "제사장은 그 환부를 살펴보아야 한다. 그것이 살갗보다 깊어 보이고 거기에 누렇고 가는 털이 있으면, 제사장은 그를 부정하다고 선언하여야 한다. 그것은 버짐, 곧 머리나 턱의 악성 피부병이다.",
+        "en": "the priest is to examine the mark. If it appears deeper than the skin and there is thin yellow hair in it, the priest is to pronounce him unclean. It is a scall, malignant skin disease of the head or of the chin."
+      },
+      "reason_ko": "נֶתֶק는 \"잡아 뜯다\"와 이어지는 말로 털이 빠지는 피부병으로 보인다. 여기서는 하얀 털이 아니라 누런 털이 표가 된다.",
+      "strongest_objection_ko": "어떤 병인지 알 수 없다.",
+      "current_opinion_ko": "\"버짐/scall\"로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"버짐\"으로 옮긴 히브리어는 털이 빠지는 머리나 턱의 피부병을 가리키는 말로 보이나, 어떤 병인지 확실하지 않다.",
+          "en": "The Hebrew rendered \"scall\" apparently means a scalp or chin condition with loss of hair; its exact identity is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.31",
+      "hebrew_sha256": "3dae078eafdade318ffdc81896f88646ae3e08ea8e8d9c8d146da7dfbd23be00",
+      "translations": {
+        "ko": "그러나 제사장이 그 버짐의 환부를 살펴보아, 살갗보다 깊어 보이지 않으나 거기에 검은 털이 없으면, 제사장은 버짐의 환부가 있는 그 사람을 이레 동안 격리하여야 한다.",
+        "en": "But if the priest examines the mark of the scall, and it does not appear deeper than the skin but there is no black hair in it, the priest is to isolate the person with the mark of the scall for seven days."
+      },
+      "reason_ko": "검은 털이 있으면 나은 표가 되므로(37절), 없으면 기다린다.",
+      "strongest_objection_ko": "격리하는 대상은 히브리어로 \"버짐의 환부\"이며 \"그 사람\"은 풀이이다(33절도 같다). 앞뒤 절에 맞추면 \"누런 털이 없으면\"이 더 매끄럽다.",
+      "current_opinion_ko": "MT를 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "\"누런\"을 지닌 히브리어 증거를 직접 확인하면 다시 본다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"검은 털\"은 열어 본 칠십인역에서 \"누르스름한 털\"이다.",
+          "en": "For \"black hair,\" the Septuagint text consulted has \"yellowish hair.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.32",
+      "hebrew_sha256": "20039d75c3b44e8a49f8d52a137ccb772651d0a9b718cf905072f3168118a592",
+      "translations": {
+        "ko": "이레째 되는 날에 제사장은 그 환부를 살펴보아야 한다. 버짐이 퍼지지 않았고 거기에 누런 털이 없으며 버짐이 살갗보다 깊어 보이지 않으면,",
+        "en": "On the seventh day the priest is to examine the mark. If the scall has not spread, and there is no yellow hair in it, and the scall does not appear deeper than the skin,"
+      },
+      "reason_ko": "세 가지 잣대를 함께 본다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "문장을 33절로 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.33",
+      "hebrew_sha256": "6e25c3d32651179206c566d928d5ab80d5150a9042e92641ab473cf26263c9f1",
+      "translations": {
+        "ko": "그 사람은 털을 깎아야 한다. 그러나 버짐이 난 데는 깎지 말아야 한다. 제사장은 버짐이 있는 그 사람을 다시 이레 동안 격리하여야 한다.",
+        "en": "he is to shave himself, but the scall he is not to shave. The priest is to isolate the person with the scall for seven days a second time."
+      },
+      "reason_ko": "털을 깎아 버짐이 퍼지는지 잘 보이게 하는 것으로 읽힌다.",
+      "strongest_objection_ko": "어디를 깎는지 적혀 있지 않다. 까닭도 본문에는 없다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.34",
+      "hebrew_sha256": "96d56c6bd76acde31a5d471115f011c48e31e4028b749cd3e35b59edc117dd52",
+      "translations": {
+        "ko": "이레째 되는 날에 제사장은 그 버짐을 살펴보아야 한다. 버짐이 살갗에 퍼지지 않았고 살갗보다 깊어 보이지 않으면, 제사장은 그를 정결하다고 선언하여야 한다. 그는 자기 옷을 빨아야 한다. 그러면 정결하게 된다.",
+        "en": "On the seventh day the priest is to examine the scall. If the scall has not spread on the skin and does not appear deeper than the skin, the priest is to pronounce him clean. He is to wash his clothes, and he will be clean."
+      },
+      "reason_ko": "6절과 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "6절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.35",
+      "hebrew_sha256": "450e5fd9a85c541c76eeaa931c0e2a75f9558369747dcb517782cfc031c4e45f",
+      "translations": {
+        "ko": "그러나 그가 정결하다고 선언된 뒤에 버짐이 살갗에 더 퍼지면,",
+        "en": "But if the scall spreads further on the skin after he has been pronounced clean,"
+      },
+      "reason_ko": "7절과 짝을 이룬다.",
+      "strongest_objection_ko": "טָהֳרָתוֹ는 \"그의 정결함, 정결하게 됨\"이다.",
+      "current_opinion_ko": "34절의 선언을 가리키는 것으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.36",
+      "hebrew_sha256": "4008b2009948eb33826cfee7b4fad0ab883c8f8cea0d6d2adf9bc6512cc20dd7",
+      "translations": {
+        "ko": "제사장은 그를 살펴보아야 한다. 버짐이 살갗에 퍼졌으면, 제사장은 누런 털을 찾아볼 것도 없다. 그는 부정하다.",
+        "en": "the priest is to examine him. If the scall has spread on the skin, the priest need not look for yellow hair; he is unclean."
+      },
+      "reason_ko": "퍼진 것만으로 판정이 선다.",
+      "strongest_objection_ko": "בִּקֵּר는 \"살피다, 찾다\"이다.",
+      "current_opinion_ko": "\"찾아볼 것도 없다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.37",
+      "hebrew_sha256": "f60b3482ea0e424ec6414568dfcf616d92eff027fb8f709971624eba42cd4792",
+      "translations": {
+        "ko": "그러나 제사장이 보기에 버짐이 그대로 있고 거기에 검은 털이 났으면, 버짐은 나은 것이다. 그는 정결하다. 제사장은 그를 정결하다고 선언하여야 한다.",
+        "en": "But if in the priest's eyes the scall has stayed as it was, and black hair has grown in it, the scall is healed; he is clean, and the priest is to pronounce him clean."
+      },
+      "reason_ko": "5절의 \"그가 보기에 그대로 있다\"와 같은 말이다.",
+      "strongest_objection_ko": "\"제사장이 보기에\"는 히브리어로 \"그의 눈에\"이며, 문맥상 제사장으로 읽는다.",
+      "current_opinion_ko": "5절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.38",
+      "hebrew_sha256": "820782527b2590314bcccf41fccbcff9d1f3ac8aa88a2e8c662477d3adc273e0",
+      "translations": {
+        "ko": "남자나 여자의 몸 살갗에 번들거리는 얼룩들, 곧 하얀 번들거리는 얼룩들이 생기면,",
+        "en": "When a man or a woman has bright spots on the skin of the body, white bright spots,"
+      },
+      "reason_ko": "여섯째 경우이다. \"번들거리는 얼룩\"이 두 번 되풀이된다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "되풀이를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.39",
+      "hebrew_sha256": "0734eba369c1baad6b1447baa7c885bfedd437d30fbe2d9a0100ba7963af20ca",
+      "translations": {
+        "ko": "제사장은 살펴보아야 한다. 그들의 몸 살갗에 있는 번들거리는 얼룩들이 흐릿하고 하야면, 그것은 살갗에 번진 흰 발진이다. 그 사람은 정결하다.",
+        "en": "the priest is to examine them. If the bright spots on the skin of their bodies are dull white, it is a white rash that has broken out on the skin; the person is clean."
+      },
+      "reason_ko": "בֹּהַק는 성경에서 여기에만 나오며, 부정하지 않은 하얀 얼룩을 가리킨다.",
+      "strongest_objection_ko": "어떤 증상인지 알 수 없다.",
+      "current_opinion_ko": "\"흰 발진/white rash\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"흰 발진\"으로 옮긴 히브리어 \"보하크\"는 성경에서 여기에만 나온다. 사람을 부정하게 하지 않는 피부 얼룩으로 보이며, \"흰\"은 문맥에 따른 풀이이다.",
+          "en": "The Hebrew bohaq, rendered \"white rash,\" occurs only here; it is apparently a skin condition that does not make one unclean, and \"white\" is drawn from the context."
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.40",
+      "hebrew_sha256": "02f4aa566e6bc106b503eb407f934f9e3b0c64649b863792c28b4871f659d686",
+      "translations": {
+        "ko": "남자의 머리털이 빠지면, 그는 대머리이다. 그는 정결하다.",
+        "en": "When a man loses the hair of his head, he is bald; he is clean."
+      },
+      "reason_ko": "대머리 자체는 부정과 관계가 없음을 밝힌다. 41절에서 앞머리가 벗어진 경우로 이어진다.",
+      "strongest_objection_ko": "אִישׁ는 \"사람\"으로도 읽을 수 있다.",
+      "current_opinion_ko": "앞 절들의 \"남자나 여자\"와 달리 남자만 말하므로 \"남자/man\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
