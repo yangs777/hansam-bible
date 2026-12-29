@@ -1,0 +1,425 @@
+{
+  "unit_id": "lev.11.25-47",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:08:42Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.11.25-47.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.11.26",
+        "question_ko": "MT \"그것들에 닿는 사람은 부정하다\" 대 열어 본 칠십인역 \"그 주검에 닿는 사람은 저녁까지 부정하다\". 또 열어 본 칠십인역에는 굽을 \"쪼개지 않는다\"는 부정이 없다(ὀνυχιστῆρας ὀνυχίζει)."
+      },
+      {
+        "verses": "Lev.11.40",
+        "question_ko": "열어 본 칠십인역에는 옮기는 사람에 관하여 \"물로 몸을 씻는다\"(λούσεται ὕδατι)가 더 있다."
+      },
+      {
+        "verses": "Lev.11.43",
+        "question_ko": "열어 본 칠십인역에는 \"땅 위에\"가 더 있다."
+      },
+      {
+        "verses": "Lev.11.44-45",
+        "question_ko": "MT \"나는 거룩하기 때문이다\" 대 열어 본 칠십인역 44절 \"나 주 너희 하나님은 거룩하기 때문이다\", 45절 \"나 주는 거룩하기 때문이다\"."
+      },
+      {
+        "verses": "Lev.11.47",
+        "question_ko": "MT \"먹을 수 있는 생물\" 대 열어 본 칠십인역 \"새끼를 낳는 것들 가운데 먹는 것\"(τῶν ζωογονούντων)."
+      },
+      {
+        "verses": "Lev.11.36",
+        "question_ko": "MT \"샘과 웅덩이, 물이 모인 곳\" 대 열어 본 칠십인역 \"물의 샘들과 웅덩이와 물 모인 곳\"(καὶ λάκκου καὶ συναγωγῆς ὕδατος)으로 셋을 늘어놓는다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:05:39.502127+00:00",
+        "excerpt": "Lev.11.26 לכל הבהמה אשר הוא מפרסת פרסה ושסע ׀ איננה שסעת וגרה איננה מעלה טמאים הם לכם כל הנגע בהם … ; Lev.11.36 אך מעין ובור מקוה מים יהיה טהור ונגע בנבלתם יטמא ; Lev.11.44 כי אני יהוה אלהיכם והתקדשתם והייתם קדשים כי קדוש אני ולא תטמאו את נפשתיכם בכל השרץ הרמש … (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 11 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV11.htm",
+        "accessed_utc": "2026-12-29T20:04:32Z",
+        "excerpt": "26 καὶ ὀνυχιστῆρας ὀνυχίζει, καὶ μηρυκισμὸν οὐ μηρυκᾶται … πᾶς ὁ ἁπτόμενος τῶν θνησιμαίων αὐτῶν, ἀκάθαρτος ἔσται ἕως ἑσπέρας ; 40 πλυνεῖ τὰ ἱμάτια, καὶ λούσεται ὕδατι ; 43 ἐν πᾶσι τοῖς ἑρπετοῖς τοῖς ἕρπουσιν ἐπὶ τῆς γῆς ; 44 ὅτι ἅγιός εἰμι ἐγὼ Κύριος ὁ Θεὸς ὑμῶν ; 45 ὅτι ἅγιός εἰμι ἐγὼ Κύριος ; 47 καὶ ἀναμέσον τῶν ζωογονούντων τὰ ἐσθιόμενα ; 30 καὶ χαλαβώτης, καὶ σαῦρα, καὶ ἀσπάλαξ ; 36 Πλὴν πηγῶν ὑδάτων καὶ λάκκου καὶ συναγωγῆς ὕδατος, ἔσται καθαρόν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 26절의 \"그것들에 닿는\"은 24, 27절에 비추어 주검에 닿는 것을 가리키는 것으로 보이므로 각주로 알린다. 나머지는 더 자세히 적거나 되풀이한 차이여서 기록만 한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "11:33·37·40·46 ko에 빠진 말",
+        "11:43 ko/en 어긋남, 11:44 용어",
+        "11:32 en 수, 11:47 노트, 30절 발췌",
+        "11:47 따옴표"
+      ],
+      "fixed": [
+        "채움",
+        "고침",
+        "고침",
+        "영어는 11:2의 말씀을 쌍점으로 이끌어 한 겹만 닫으므로 그대로 둠"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "11:36 다른 구문과 칠십인역",
+        "11:37 ko 어순, 11:33 절 번호",
+        "11:32·33·40·44·47 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "연 본문에서 확인하고 더함",
+        "고침",
+        "고침(47절 따옴표는 그대로 둠)"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.11.25",
+      "hebrew_sha256": "c52fa1840ce1f47bdd8c1665490ff6bb8044d36cd3b6d4e2881b9adb6e5ece6e",
+      "translations": {
+        "ko": "그 주검을 조금이라도 나르는 사람은 누구든지 자기 옷을 빨아야 하며, 저녁까지 부정하다.",
+        "en": "And whoever carries any part of their carcasses is to wash his clothes and will be unclean until evening."
+      },
+      "reason_ko": "닿는 것(24절)보다 나르는 것이 더 무겁게 다루어져 옷을 빨아야 한다.",
+      "strongest_objection_ko": "\"조금이라도\"는 מִן \"~가운데서\"의 풀이이다.",
+      "current_opinion_ko": "풀이를 넣어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.26",
+      "hebrew_sha256": "e48f16bab2a8e47c2129629eb11a3e093e20b01dce7fbc7b248149e9c0e9a894",
+      "translations": {
+        "ko": "발굽이 갈라졌으나 굽이 쪼개지지 않았거나 새김질을 하지 않는 모든 짐승, 그것들은 너희에게 부정하다. 그것들에 닿는 사람은 누구든지 부정하게 된다.",
+        "en": "As for every animal that has a divided hoof but does not have it split through, or does not chew the cud, they are unclean for you; whoever touches them will become unclean."
+      },
+      "reason_ko": "3-7절의 두 조건을 다시 말한다.",
+      "strongest_objection_ko": "히브리어는 \"그리고\"로 이어져 \"쪼개지지 않고 새김질도 하지 않는\"으로도 읽힌다.",
+      "current_opinion_ko": "하나라도 갖추지 못하면 부정하다는 3-7절에 비추어 \"거나/or\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그것들에 닿는\"은 24절과 27절에 비추어 그 주검에 닿는 것을 뜻하는 것으로 보인다. 열어 본 칠십인역은 \"그 주검에 닿는\"이라고 적는다.",
+          "en": "\"Touches them\" apparently means their carcasses, as in verses 24 and 27; the Septuagint text consulted says so."
+        }
+      ]
+    },
+    {
+      "id": "Lev.11.27",
+      "hebrew_sha256": "a2a564c372d10897ff3a2f4c862d111f3f772096783e9834dfea2a8faff4d6a1",
+      "translations": {
+        "ko": "네 발로 걸어 다니는 모든 짐승 가운데서 발바닥으로 걷는 것은 모두 너희에게 부정하다. 그 주검에 닿는 사람은 누구든지 저녁까지 부정하다.",
+        "en": "And everything that walks on its paws, among all the creatures that go on all fours, is unclean for you. Whoever touches their carcasses will be unclean until evening."
+      },
+      "reason_ko": "발굽이 없는 짐승, 곧 개나 고양이나 곰 같은 짐승을 가리키는 것으로 읽힌다.",
+      "strongest_objection_ko": "כַּף는 \"손바닥, 발바닥\"이다. 어느 짐승인지는 들지 않는다.",
+      "current_opinion_ko": "이름을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.28",
+      "hebrew_sha256": "e5766b775645906340ddeae81390493275d9767a7d875bd7a6a97b1bbf48edd3",
+      "translations": {
+        "ko": "그 주검을 나르는 사람은 자기 옷을 빨아야 하며, 저녁까지 부정하다. 그것들은 너희에게 부정하다.",
+        "en": "And the one who carries their carcasses is to wash his clothes and will be unclean until evening; they are unclean for you."
+      },
+      "reason_ko": "25절과 같은 말로 뭍짐승을 맺는다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "25절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.29",
+      "hebrew_sha256": "0505b36b995e86102e2399160ea51d094d7a7f8c2a32740dbf7c2a41531adde2",
+      "translations": {
+        "ko": "땅 위에 떼 지어 기는 것들 가운데서 너희에게 부정한 것은 이러하다. 곧 족제비와 쥐와 각종 큰도마뱀과",
+        "en": "Now these are unclean for you among the swarming things that swarm on the ground: the weasel, the mouse, the great lizard of any kind,"
+      },
+      "reason_ko": "שֶׁרֶץ는 5:2와 같이 떼 지어 기는 작은 것들이다.",
+      "strongest_objection_ko": "חֹלֶד는 두더지로도 풀린다. צָב는 큰 도마뱀으로 짐작한다.",
+      "current_opinion_ko": "널리 쓰이는 짐작을 따르고 각주로 알린다.",
+      "reconsider_if_ko": "이름의 정함에 관한 채택 방침이 정해지면 맞춘다.",
+      "footnote_candidates": [
+        {
+          "ko": "29-30절의 이름들은 쥐를 빼면 대부분 어느 것인지 확실하지 않다.",
+          "en": "Apart from the mouse, most of the names in verses 29-30 are uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Lev.11.30",
+      "hebrew_sha256": "fdef290ab08691b28a1acce320d1addcb264465c5e8b6de3c81cab0fe4ddb146",
+      "translations": {
+        "ko": "도마뱀붙이와 왕도마뱀과 도마뱀과 모래도마뱀과 카멜레온이다.",
+        "en": "the gecko, the monitor lizard, the wall lizard, the sand lizard, and the chameleon."
+      },
+      "reason_ko": "다섯 이름이 모두 도마뱀 갈래로 보인다. 끝의 תִּנְשֶׁמֶת는 18절의 새 이름과 같은 낱말이다.",
+      "strongest_objection_ko": "תִּנְשֶׁמֶת는 열어 본 칠십인역의 차례로는 두더지(ἀσπάλαξ)에 맞는다. 다른 이름들도 풀이가 갈린다.",
+      "current_opinion_ko": "서로 다른 다섯 이름으로 구별한다.",
+      "reconsider_if_ko": "29절과 같다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.31",
+      "hebrew_sha256": "843e4a7e84e998b2f17cadf52eec89acdda2719fed016acbdb7304ccd3754caf",
+      "translations": {
+        "ko": "떼 지어 기는 모든 것 가운데서 이것들이 너희에게 부정하다. 그것들이 죽었을 때에 거기에 닿는 사람은 누구든지 저녁까지 부정하다.",
+        "en": "These are the ones that are unclean for you among all that swarm. Whoever touches them when they are dead will be unclean until evening."
+      },
+      "reason_ko": "여기서도 부정하게 하는 것은 죽은 것이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.32",
+      "hebrew_sha256": "fc437bed12d601760218bf468eb3c59c93710eddf6298216e0c7d165be3f73b1",
+      "translations": {
+        "ko": "그것들 가운데 어떤 것이 죽어서 무엇 위에 떨어지면, 그것은 부정하게 된다. 나무 그릇이든 옷이든 가죽이든 굵은 베든, 일에 쓰는 물건은 모두 그러하다. 그것은 물에 담가야 하며, 저녁까지 부정하다가 정결하게 된다.",
+        "en": "And anything on which any of them falls dead will become unclean, whether any vessel of wood, or a garment, or a hide, or sackcloth, any article with which work is done. It is to be put into water, and it will be unclean until evening; then it will be clean."
+      },
+      "reason_ko": "물건은 물에 담가 정결하게 할 수 있으나 질그릇은 깨뜨린다(33절).",
+      "strongest_objection_ko": "כְּלִי는 \"그릇\"이자 \"물건, 연장\"이다. שַׂק는 굵은 베 또는 그것으로 만든 자루이다.",
+      "current_opinion_ko": "앞에서는 \"그릇\", 뒤에서는 \"물건\"으로 나누어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.33",
+      "hebrew_sha256": "6a2cf89536c4088d8ae0a1a7aa05d0818d2590c46b6468d2d8063cacd52504ae",
+      "translations": {
+        "ko": "그것들 가운데 어떤 것이 어떤 질그릇 안에든 떨어지면, 그 안에 있는 것은 모두 부정하게 된다. 너희는 그 그릇을 깨뜨려야 한다.",
+        "en": "And if any of them falls into any earthenware vessel, everything in it will become unclean, and the vessel you are to break."
+      },
+      "reason_ko": "6:21(많은 번역본의 6:28)의 질그릇 규정과 이어진다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "\"모든 질그릇\"의 \"모든\"은 \"어떤 … 이든\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.34",
+      "hebrew_sha256": "f5e9def2b9cb348f0d09d7027f58ff776cbdc47c2556fc5d3b7ef9a074fed877",
+      "translations": {
+        "ko": "먹을 수 있는 음식에 물이 닿으면, 그것은 모두 부정하게 된다. 마실 수 있는 것은 어떤 그릇에 있든 모두 부정하게 된다.",
+        "en": "Any food that may be eaten on which water comes will become unclean, and any drink that may be drunk, in any vessel, will become unclean."
+      },
+      "reason_ko": "33절에 이어 부정하게 된 그릇의 물과 음식에 관한 말로 읽는다.",
+      "strongest_objection_ko": "히브리어는 \"물이 닿는\"으로 관사가 없어, 물에 젖은 음식 일반을 가리킬 수도 있다(38절의 젖은 씨와 견줌).",
+      "current_opinion_ko": "적힌 대로 \"물\"로 두고 각주로 두 읽기를 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"물\"은 33절의 부정하게 된 그릇에서 나온 물을 가리킬 수도 있고, 음식을 적신 물 일반을 가리킬 수도 있다.",
+          "en": "The \"water\" may be water from the unclean vessel of verse 33, or any water that has wetted the food."
+        }
+      ]
+    },
+    {
+      "id": "Lev.11.35",
+      "hebrew_sha256": "0643046b67306d4a35c2f99b2e58f87f9f4d94e3257b80d03372e571833cb37b",
+      "translations": {
+        "ko": "그 주검이 조금이라도 떨어진 것은 무엇이든 부정하게 된다. 화덕이든 풍로든 부수어야 한다. 그것들은 부정하며, 너희에게 부정한 것이 된다.",
+        "en": "And anything on which any part of their carcasses falls will become unclean. Whether oven or stove, it is to be broken up; they are unclean, and unclean they will be to you."
+      },
+      "reason_ko": "화덕과 풍로는 진흙으로 만들어 질그릇과 같이 다루는 것으로 보인다.",
+      "strongest_objection_ko": "כִּירַיִם은 성경에서 여기에만 나오는 말로 두 짝 꼴이어서 냄비 둘을 얹는 자리로 짐작한다.",
+      "current_opinion_ko": "\"풍로/stove\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.36",
+      "hebrew_sha256": "a14af20749c293a872324a7cac186730b8337549fa8550f8c6ffb73e2184678c",
+      "translations": {
+        "ko": "그러나 샘이나 물을 모아 둔 웅덩이는 정결하다. 다만 그 주검에 닿는 것은 부정하게 된다.",
+        "en": "But a spring or a cistern where water is collected will be clean; yet whatever touches their carcasses will become unclean."
+      },
+      "reason_ko": "땅에 있는 물은 그릇의 물과 달리 다루어진다.",
+      "strongest_objection_ko": "\"물이 모인 곳\"은 웅덩이에만 걸 수도 있고 샘과 웅덩이 둘에 걸 수도 있다. 끝 구절은 \"닿는 사람은\"으로도 \"닿는 것은\"으로도 읽힌다.",
+      "current_opinion_ko": "넓게 \"것\"으로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"닿는 것\"은 또는 \"닿는 사람\".",
+          "en": "\"Whatever touches\" may also be \"whoever touches.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.11.37",
+      "hebrew_sha256": "016ce0663a6979004ff00fb0ed3575a71f6aeae5851dfe0ba5170b2c4722d578",
+      "translations": {
+        "ko": "심으려는 어떤 씨앗 위에 그 주검이 조금이라도 떨어져도, 그 씨앗은 정결하다.",
+        "en": "And if any part of their carcasses falls on any seed for sowing that is to be sown, it is clean."
+      },
+      "reason_ko": "마른 씨앗은 부정하게 되지 않는다.",
+      "strongest_objection_ko": "히브리어는 \"심을 씨, 곧 심어질 것\"으로 말이 겹친다.",
+      "current_opinion_ko": "한국어는 한 번으로 줄인다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.38",
+      "hebrew_sha256": "8c1566fa83b8eef9c62cf3505cc8e7fc15b03539d04d56d908f1d417502d875d",
+      "translations": {
+        "ko": "그러나 씨앗에 물을 부은 뒤에 그 주검이 조금이라도 그 위에 떨어지면, 그것은 너희에게 부정하다.",
+        "en": "But if water is put on seed and any part of their carcasses falls on it, it is unclean for you."
+      },
+      "reason_ko": "물에 젖으면 부정을 받아들인다는 점에서 34절과 이어진다.",
+      "strongest_objection_ko": "물을 붓는 까닭(불리려는 것인지)은 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.39",
+      "hebrew_sha256": "21543d08b1d9d4ed018c7c395b1704acaaabf815951def8402bdd7c6ccb5c5ed",
+      "translations": {
+        "ko": "너희가 먹을 수 있는 짐승 가운데 어떤 것이 죽으면, 그 주검에 닿는 사람은 저녁까지 부정하다.",
+        "en": "And if one of the animals that you may eat dies, whoever touches its carcass will be unclean until evening."
+      },
+      "reason_ko": "정결한 짐승도 잡지 않고 저절로 죽으면 부정하게 한다.",
+      "strongest_objection_ko": "\"저절로\"라는 말은 없으나 문맥으로 읽힌다.",
+      "current_opinion_ko": "없는 말을 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.40",
+      "hebrew_sha256": "4dbecb2aa8f3772362b703b4907d9c7d316191989dd93dc8b190698f22809bde",
+      "translations": {
+        "ko": "그 주검을 조금이라도 먹는 사람은 자기 옷을 빨아야 하며, 저녁까지 부정하다. 그 주검을 나르는 사람도 자기 옷을 빨아야 하며, 저녁까지 부정하다.",
+        "en": "Whoever eats any of its carcass is to wash his clothes and will be unclean until evening, and whoever carries its carcass is to wash his clothes and will be unclean until evening."
+      },
+      "reason_ko": "17:15에도 같은 갈래의 규정이 있다.",
+      "strongest_objection_ko": "신명기 14:21은 이스라엘 사람에게 이것을 먹지 말라고 한다. 본문은 여기서 금하는 말을 따로 하지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.41",
+      "hebrew_sha256": "53e8fe0c05023e3e95c872f86f0da9644d8a1f72209e019b3a115c36193fe412",
+      "translations": {
+        "ko": "땅 위에 떼 지어 기는 것은 모두 혐오스러운 것이다. 그것은 먹지 말아야 한다.",
+        "en": "And every swarming thing that swarms on the ground is detestable; it is not to be eaten."
+      },
+      "reason_ko": "29절에서는 닿는 일, 여기서는 먹는 일을 다룬다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "10절과 29절의 말을 함께 쓴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.42",
+      "hebrew_sha256": "de27c5d911ffe5ead02a9656c1f67c2368e484b6142180968ba5d430c1064988",
+      "translations": {
+        "ko": "땅 위에 떼 지어 기는 모든 것 가운데서, 배로 기어 다니는 것이든 네 발로 다니는 것이든 발이 많은 것이든, 너희는 그것들을 먹지 말아야 한다. 그것들은 혐오스러운 것이기 때문이다.",
+        "en": "Anything that goes on its belly, and anything that goes on all fours, and anything that has many feet, of all the swarming things that swarm on the ground, you are not to eat them, for they are detestable."
+      },
+      "reason_ko": "\"배\"(גָּחוֹן)는 창세기 3:14의 뱀에 쓰인 말과 같다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "어순만 바꾸어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 큰 글자(Large letter)에 관한 편집 주가 달려 있다. גָּחוֹן의 글자 하나를 크게 쓰는 필사 전통에 관한 것이며, 케레/케티브가 아니고 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.43",
+      "hebrew_sha256": "be49355995ff03697c74ce46e34b0a6e5a6b824b3a0c60177a667c19ab8996e1",
+      "translations": {
+        "ko": "너희는 떼 지어 기는 어떤 것으로도 너희 자신을 혐오스럽게 만들지 마라. 그것들로 너희 자신을 더럽혀 부정하게 되지 마라.",
+        "en": "Do not make yourselves detestable by any swarming thing that swarms. You are not to defile yourselves with them and so become unclean by them."
+      },
+      "reason_ko": "이 장의 규정이 먹는 사람 자신의 거룩함으로 옮아간다. \"너희 자신\"은 히브리어로 \"너희 목숨들\"(נַפְשֹׁתֵיכֶם)이다.",
+      "strongest_objection_ko": "끝의 נִטְמֵתֶם은 보통의 꼴에서 알레프(א)가 빠진 꼴로 읽는다.",
+      "current_opinion_ko": "\"부정하게 되다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.44",
+      "hebrew_sha256": "a71633e7597cd210d945c44d2fd01aa60cade31394d82025bccd6009c642d75b",
+      "translations": {
+        "ko": "나는 너희 하나님 여호와이기 때문이다. 너희는 너희 자신을 거룩하게 구별하여 거룩한 사람이 되어라. 내가 거룩하기 때문이다. 땅 위에서 움직이는, 떼 지어 기는 어떤 것으로도 너희 자신을 더럽히지 마라.",
+        "en": "For I am YHWH your God. Consecrate yourselves and be holy, for I am holy. You are not to defile yourselves with any swarming thing that moves on the ground."
+      },
+      "reason_ko": "19:2, 20:7, 26과 이어지는 레위기의 중심 말씀이다.",
+      "strongest_objection_ko": "\"거룩한 사람이 되어라\"의 \"사람\"은 풀이이다. 히브리어는 \"거룩한 이들이 되어라\"이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "19:2와 말을 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.45",
+      "hebrew_sha256": "7328885967147205e90c4a8228f801edc35908ab7ae4fff66061b28207800f39",
+      "translations": {
+        "ko": "나는 너희의 하나님이 되려고 너희를 이집트 땅에서 데리고 올라온 여호와이기 때문이다. 너희는 거룩한 사람이 되어라. 내가 거룩하기 때문이다.",
+        "en": "For I am YHWH, who brought you up from the land of Egypt to be your God. So be holy, for I am holy."
+      },
+      "reason_ko": "이집트에서 올라온 일이 거룩함의 까닭이 된다. \"데리고 올라오다\"는 새김질을 \"올리다\"(מַעֲלֶה)와 같은 동사 꼴이나 본문은 둘을 잇지 않는다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "44절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "44절을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.46",
+      "hebrew_sha256": "6085ec6d5102a8c292b99d441d7fd65d70599bfddbacb59edacc1ef3a187c2b0",
+      "translations": {
+        "ko": "이것은 짐승과 새와 물에서 움직이는 모든 생물과 땅 위에 떼 지어 기는 모든 생물에 관한 법이다.",
+        "en": "This is the law concerning the animals and the birds and every living creature that moves in the waters, and every creature that swarms on the ground,"
+      },
+      "reason_ko": "7:37처럼 \"이것이 … 법이다\"로 단락을 맺는다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 차례대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.11.47",
+      "hebrew_sha256": "b3a914cb1cefe6479e2b4e2aa0ae5932e0ce8aad521c187149794c869014cc02",
+      "translations": {
+        "ko": "이는 부정한 것과 정결한 것을 구별하고, 먹을 수 있는 생물과 먹어서는 안 되는 생물을 구별하려는 것이다.'\"",
+        "en": "to distinguish between the unclean and the clean, and between the living things that may be eaten and the living things that may not be eaten.\""
+      },
+      "reason_ko": "10:10의 \"구별하다\"와 같은 동사이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "10:10과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "10:10을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    }
+  ]
+}
