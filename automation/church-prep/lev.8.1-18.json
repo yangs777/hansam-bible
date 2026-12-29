@@ -1,0 +1,352 @@
+{
+  "unit_id": "lev.8.1-18",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:03:01Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.8.1-18.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.8.2",
+        "question_ko": "MT \"그 옷들\" 대 열어 본 칠십인역 \"그의 옷들\"(τὰς στολὰς αὐτοῦ). 칠십인역에는 \"그와 함께\"가 없다."
+      },
+      {
+        "verses": "Lev.8.7-8",
+        "question_ko": "열어 본 칠십인역에서는 에봇의 띠를 매는 일이 8절 번호에 들어 있다. MT \"우림과 둠밈\" 대 칠십인역 \"드러냄과 참\"(τὴν δήλωσιν καὶ τὴν ἀλήθειαν)."
+      },
+      {
+        "verses": "Lev.8.10-11",
+        "question_ko": "MT \"기름을 가져다가\" 대 열어 본 칠십인역 \"기름을 얼마쯤 가져다가\". MT는 성막에 먼저 기름을 바르고(10절) 제단에 뿌리고 바른다(11절). 열어 본 칠십인역은 제단에 먼저 뿌리고 바른 뒤, 11절 끝에서 성막과 그 기구에 바른다."
+      },
+      {
+        "verses": "Lev.8.12",
+        "question_ko": "MT \"아론의 머리에 부어 기름을 부어 거룩하게 구별하려 하였다\" 대 열어 본 칠십인역 \"기름을 붓고 그를 거룩하게 하였다\"(ἡγίασεν αὐτόν). 뜻은 거의 같다."
+      },
+      {
+        "verses": "Lev.8.15",
+        "question_ko": "MT \"그 피\" 대 열어 본 칠십인역 \"그 피 얼마쯤\"(ἀπὸ τοῦ αἵματος)."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T19:59:38.644411+00:00",
+        "excerpt": "Lev.8.10 ויקח משה את שמן המשחה וימשח את המשכן ואת כל אשר בו ויקדש אתם ; Lev.8.11 ויז ממנו על המזבח שבע פעמים וימשח את המזבח ואת כל כליו ואת הכיר ואת כנו לקדשם ; Lev.8.15 וישחט ויקח משה את הדם ויתן על קרנות המזבח סביב באצבעו ויחטא את המזבח ואת הדם יצק אל יסוד … (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 8 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV08.htm",
+        "accessed_utc": "2026-12-29T19:59:43Z",
+        "excerpt": "2 λάβε Ἀαρὼν καὶ τοὺς υἱοὺς αὐτοῦ, καὶ τὰς στολὰς αὐτοῦ, καὶ τὸ ἔλαιον τῆς χρίσεως ; 8 Καὶ συνέζωσεν αὐτὸν κατὰ τὴν ποίησιν τῆς ἐπωμίδος … καὶ ἐπέθηκεν ἐπὶ τὸ λογεῖον τὴν δήλωσιν καὶ τὴν ἀλήθειαν ; 10 Καὶ ἔλαβε Μωυσῆς ἀπὸ τοῦ ἐλαίου τῆς χρίσεως ; 11 καὶ ἔῤῥανεν ἀπʼ αὐτοῦ ἐπὶ τὸ θυσιαστήριον ἑπτάκις … καὶ ἔχρισε τὴν σκηνὴν, καὶ πάντα τὰ σκεύη αὐτῆς, καὶ ἡγίασεν αὐτήν ; 12 καὶ ἔχρισεν αὐτὸν, καὶ ἡγίασεν αὐτόν ; 15 καὶ ἔλαβε Μωυσῆς ἀπὸ τοῦ αἵματος",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 10-11절은 기름을 바르는 차례가 다르나 하는 일은 같다. 어느 차례가 먼저인지 확정하지 않고 각주로 알린다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "8:7·8 ko \"그 위에\"가 옷 위로 읽힘",
+        "8:12·15 ko가 목적의 꼴을 끝난 일로 옮김",
+        "8:2·16 참조 구절",
+        "8:7-8 칠십인역 발췌 부족"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "더함"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "8:15 ko 주어가 모세로 읽힘",
+        "8:11 목적의 꼴",
+        "8:2·10 이문 빠짐",
+        "8:2·8·12·15 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "\"잡히자\"로 고침",
+        "고침",
+        "연 본문에서 확인하고 더함",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.8.1",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "법을 말하던 1-7장에 이어 위임식 이야기(8-10장)가 시작된다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "앞 장들과 똑같이 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.2",
+      "hebrew_sha256": "e3c94925a4bd7011ab43b5719c8c6560882482cead2c00437a5c5af1051bafe0",
+      "translations": {
+        "ko": "\"아론과, 그와 함께 그의 아들들을 데려오고, 그 옷들과 기름 붓는 데 쓰는 기름과 속죄제물의 수소와 숫양 두 마리와 누룩 없는 빵 바구니를 가져오너라.",
+        "en": "\"Take Aaron, and his sons with him, the garments, the anointing oil, the bull of the sin offering, the two rams, and the basket of unleavened bread,"
+      },
+      "reason_ko": "출애굽기 29:1-7의 명령을 이제 행하게 한다. 물건마다 관사가 붙어 이미 말한 것임을 보인다.",
+      "strongest_objection_ko": "히브리어는 \"가져오다, 데려오다\"를 한 동사(לָקַח)로 말한다.",
+      "current_opinion_ko": "한국어는 사람과 물건에 따라 두 말로 나눈다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.3",
+      "hebrew_sha256": "2f61a8921822730d679e8b06cdbf8dd767f0c419800bcbe0fdab58370258b0ad",
+      "translations": {
+        "ko": "그리고 온 회중을 회막 어귀로 불러 모아라.\"",
+        "en": "and assemble the whole congregation at the entrance of the tent of meeting.\""
+      },
+      "reason_ko": "עֵדָה는 4:13과 같이 \"회중\"이다. 출애굽기 29장에는 회중을 모으라는 말이 없다.",
+      "strongest_objection_ko": "\"모으다\"(הַקְהֵל)는 \"총회\"(קָהָל)와 같은 어근이다.",
+      "current_opinion_ko": "\"불러 모으다/assemble\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.4",
+      "hebrew_sha256": "68afadd044c0d2a9ba40767255b8f9fdee4901fc7c89c8d7c22623d3a52ea78c",
+      "translations": {
+        "ko": "모세는 여호와께서 그에게 명령하신 대로 하였다. 회중이 회막 어귀에 모였다.",
+        "en": "Moses did as YHWH had commanded him, and the congregation assembled at the entrance of the tent of meeting."
+      },
+      "reason_ko": "이 장에서 되풀이되는 \"명령하신 대로\"의 첫 번째이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.5",
+      "hebrew_sha256": "d280bee06a21a3195b48eac0fdeba52078e28ee5312955eeb69399055c021de5",
+      "translations": {
+        "ko": "모세가 회중에게 말하였다. \"이것은 여호와께서 행하라고 명령하신 일입니다.\"",
+        "en": "Moses said to the congregation, \"This is the thing that YHWH has commanded to be done.\""
+      },
+      "reason_ko": "모세가 온 회중에게 하는 말이므로 한국어는 높임말로 옮긴다.",
+      "strongest_objection_ko": "דָּבָר는 \"일\"이자 \"말씀\"이다. 높임말은 히브리어에 없는 구별이다.",
+      "current_opinion_ko": "\"일/thing\"로 옮긴다.",
+      "reconsider_if_ko": "채택본이 모세가 백성에게 하는 말의 말투를 정하면 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.6",
+      "hebrew_sha256": "8bcdcce9b10e6ce99404cae535c349b96d396406f6d5f5a2ce4a6cb96969b8e6",
+      "translations": {
+        "ko": "모세는 아론과 그의 아들들을 가까이 오게 하여 물로 그들을 씻겼다.",
+        "en": "Then Moses brought Aaron and his sons near and washed them with water."
+      },
+      "reason_ko": "출애굽기 29:4, 40:12의 일이다.",
+      "strongest_objection_ko": "온몸인지 손발인지 밝히지 않는다. 한국어 \"그들을 씻겼다\"도 못 박지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.7",
+      "hebrew_sha256": "4ed4b4c5607a3a430ae9d6fbfbc519bb9f1800a632d8c3fa152ed0fdfa52726a",
+      "translations": {
+        "ko": "그는 아론에게 속옷을 입히고 띠를 매어 주고, 겉옷을 입히고 그에게 에봇을 걸쳐 주고, 에봇의 정교한 띠를 둘러 그것으로 에봇을 그에게 매어 주었다.",
+        "en": "He put the tunic on him, girded him with the sash, clothed him with the robe, put the ephod on him, girded him with the skillfully worked band of the ephod, and with it fastened the ephod to him."
+      },
+      "reason_ko": "옷 이름은 출애굽기 28장과 29:5에 맞춘다. 차례는 속옷, 띠, 겉옷, 에봇이다.",
+      "strongest_objection_ko": "히브리어는 \"그에게\"라고만 하고 아론의 이름을 적지 않는다. וַיֶּאְפֹּד는 \"에봇\"과 같은 어근의 드문 동사이다.",
+      "current_opinion_ko": "한국어는 6절의 \"그의 아들들\"과 헷갈리지 않게 \"아론에게\"로 밝힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.8",
+      "hebrew_sha256": "e827617f31c4f9d170ba2bdea4812a644299fead4585d9b34f84c0e805ac2242",
+      "translations": {
+        "ko": "그는 아론에게 가슴받이를 달아 주고, 가슴받이 안에 우림과 둠밈을 넣었다.",
+        "en": "He placed the breastpiece on him, and into the breastpiece he put the Urim and the Thummim."
+      },
+      "reason_ko": "출애굽기 28:30의 일이다.",
+      "strongest_objection_ko": "우림과 둠밈이 무엇인지는 본문이 밝히지 않는다.",
+      "current_opinion_ko": "이름을 소리대로 적는다. \"달아 주다\"는 풀이이다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"우림과 둠밈\"을 \"드러냄과 참\"으로 옮긴다.",
+          "en": "The Septuagint text consulted renders Urim and Thummim as \"the manifestation and the truth.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.8.9",
+      "hebrew_sha256": "5791d9c9650130210e6136ac6d9cc5e91671f79ef31daf8a0ff4ad4b0d2da311",
+      "translations": {
+        "ko": "그는 아론의 머리에 두건을 씌우고, 두건 위 앞쪽에 금패, 곧 거룩한 관을 달았다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "He placed the turban on his head, and on the turban, at its front, he placed the plate of gold, the holy diadem, as YHWH had commanded Moses."
+      },
+      "reason_ko": "출애굽기 28:36-38, 29:6, 39:30의 일이다. 패와 거룩한 관이 같은 것으로 나온다.",
+      "strongest_objection_ko": "\"앞쪽\"은 히브리어로 \"그의 얼굴 맞은편\"이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.10",
+      "hebrew_sha256": "47c7eba831a43b7141d24b3e903200c0e5ed406788d433db657f135a790f4c48",
+      "translations": {
+        "ko": "모세는 기름 붓는 데 쓰는 기름을 가져다가 성막과 그 안에 있는 모든 것에 발라 그것들을 거룩하게 구별하였다.",
+        "en": "Moses took the anointing oil and anointed the tabernacle and everything in it, and consecrated them."
+      },
+      "reason_ko": "출애굽기 40:9의 일이다.",
+      "strongest_objection_ko": "מָשַׁח는 사람에게는 \"붓다\", 물건에는 \"바르다\"로 나누어 옮긴다.",
+      "current_opinion_ko": "출애굽기 40장과 말을 맞춘다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에서는 성막에 기름을 바르는 일이 11절 끝에 나온다.",
+          "en": "In the Septuagint text consulted, the anointing of the tabernacle comes at the end of verse 11."
+        }
+      ]
+    },
+    {
+      "id": "Lev.8.11",
+      "hebrew_sha256": "ae5ea3a204592a7d931d62153a45505f467f4fcaf6c83febd5c06d8f08a51c94",
+      "translations": {
+        "ko": "그는 그 기름을 얼마쯤 제단 위에 일곱 번 뿌리고, 제단과 그 모든 기구와 대야와 그 받침에 발랐다. 그것들을 거룩하게 구별하려는 것이었다.",
+        "en": "He sprinkled some of it on the altar seven times, and anointed the altar and all its utensils, and the basin and its stand, to consecrate them."
+      },
+      "reason_ko": "출애굽기 40:10-11의 일이다. \"일곱 번 뿌리다\"는 거기에 없는 말이다.",
+      "strongest_objection_ko": "끝은 \"거룩하게 구별하려고\"라는 목적의 꼴이다.",
+      "current_opinion_ko": "목적의 꼴을 살려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.12",
+      "hebrew_sha256": "1a1d95401103b7d090eb9f3a5a68e66a1254c6c195e82de99f01e1622672a6c9",
+      "translations": {
+        "ko": "그는 기름 붓는 데 쓰는 기름을 얼마쯤 아론의 머리에 부어, 거룩하게 구별하려고 그에게 기름을 부었다.",
+        "en": "He poured some of the anointing oil on Aaron's head and anointed him, to consecrate him."
+      },
+      "reason_ko": "출애굽기 29:7의 일이다. 머리에 기름을 부은 것은 아론에게만 적혀 있다.",
+      "strongest_objection_ko": "히브리어는 \"붓다\"(יָצַק)와 \"기름 붓다\"(מָשַׁח)가 다른 말이다.",
+      "current_opinion_ko": "한국어에서 말이 겹치나 둘 다 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.13",
+      "hebrew_sha256": "c213d6f5aecaa7a30ae7c411ac00ffbfb473e6c8d6a5ee4efe03cbe3d69dbfd1",
+      "translations": {
+        "ko": "모세는 아론의 아들들을 가까이 오게 하여, 그들에게 속옷을 입히고 띠를 매어 주고 머리쓰개를 씌웠다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "Moses brought Aaron's sons near, clothed them with tunics, girded them with sashes, and wrapped caps on them, as YHWH had commanded Moses."
+      },
+      "reason_ko": "출애굽기 29:8-9의 일이다.",
+      "strongest_objection_ko": "\"띠\"는 히브리어로 단수이나 저마다 하나씩으로 읽는다.",
+      "current_opinion_ko": "영어는 복수로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.14",
+      "hebrew_sha256": "ab34a5abd7b190fdf7e078650c5c532638b94a359d70a9174b81ced678cb768a",
+      "translations": {
+        "ko": "그는 속죄제물의 수소를 끌어왔다. 아론과 그의 아들들이 그 속죄제물의 수소의 머리에 손을 얹었다.",
+        "en": "He brought up the bull of the sin offering, and Aaron and his sons laid their hands on the head of the bull of the sin offering."
+      },
+      "reason_ko": "출애굽기 29:10의 일이며 4:3-4의 규정과도 이어진다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.15",
+      "hebrew_sha256": "f4ed2332833dcd64e929fc1522f3c2469f584780dc8ec81983b1f2855391bcd5",
+      "translations": {
+        "ko": "그 수소가 잡히자, 모세가 그 피를 가져다가 손가락으로 제단 사면의 뿔들에 발라 제단을 정결하게 하였다. 그는 그 피를 제단 밑바닥에 쏟고, 제단을 거룩하게 구별하여 그것을 위하여 속죄하려 하였다.",
+        "en": "It was slaughtered, and Moses took the blood and with his finger put it on the horns of the altar all around, and purified the altar. The blood he poured out at the base of the altar, and he consecrated it, to make atonement for it."
+      },
+      "reason_ko": "חִטֵּא는 \"속죄제물\"과 같은 어근의 말로 여기서는 제단을 정결하게 하는 일이다(출애굽기 29:36).",
+      "strongest_objection_ko": "\"잡다\"의 주어는 적혀 있지 않다. 아론일 수도 모세일 수도 있다(출애굽기 29:11에서는 모세에게 잡으라고 한다). 끝의 עָלָיו는 \"그것을 위하여\" 또는 \"그 위에서\"로 읽힌다.",
+      "current_opinion_ko": "한국어와 영어 모두 누가 잡았는지 못 박지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그것을 위하여 속죄하려 하였다\"는 또는 \"그 위에서 속죄할 수 있게 하였다\".",
+          "en": "\"To make atonement for it\" may also be \"so that atonement could be made on it.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.8.16",
+      "hebrew_sha256": "2104d7ab8519caf08b859f3fdfdcc01ec1e86e592d22693789bc228e0de75faf",
+      "translations": {
+        "ko": "그는 내장에 붙은 모든 기름과 간에 덧붙은 부분과 두 콩팥과 그 기름을 가져다가 제단에서 살라 연기로 올렸다.",
+        "en": "He took all the fat that was on the entrails, the appendage of the liver, and both kidneys with their fat, and Moses turned them into smoke on the altar."
+      },
+      "reason_ko": "출애굽기 29:13의 일이며, 4:8-10의 목록보다 짧다.",
+      "strongest_objection_ko": "모세의 이름이 문장 가운데에 다시 나온다.",
+      "current_opinion_ko": "한국어는 15절의 모세가 이어지므로 이름을 되풀이하지 않고, 영어는 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.17",
+      "hebrew_sha256": "ad1dcb68aa32dbb8bc41ae0a8cf4c3a6442967f2a87a0af06889877c752debfa",
+      "translations": {
+        "ko": "그러나 그 수소, 곧 그 가죽과 고기와 똥은 진영 바깥에서 불에 태웠다. 여호와께서 모세에게 명령하신 대로였다.",
+        "en": "But the bull, its hide, its flesh, and its dung he burned with fire outside the camp, as YHWH had commanded Moses."
+      },
+      "reason_ko": "출애굽기 29:14의 일이다. \"태우다\"(שָׂרַף)는 \"살라 연기로 올리다\"와 다르다.",
+      "strongest_objection_ko": "4:11에 있는 머리와 다리와 내장은 여기서 말하지 않는다.",
+      "current_opinion_ko": "적힌 것만 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.8.18",
+      "hebrew_sha256": "10a2a985198c2b72a26a81e1f0216b9e65767045528d6d696d6ee93039818b8a",
+      "translations": {
+        "ko": "그는 번제물의 숫양을 끌어왔다. 아론과 그의 아들들이 그 숫양의 머리에 손을 얹었다.",
+        "en": "He brought forward the ram of the burnt offering, and Aaron and his sons laid their hands on the ram's head."
+      },
+      "reason_ko": "출애굽기 29:15의 일이다.",
+      "strongest_objection_ko": "14절의 \"끌어오다\"(הִגִּישׁ)와 여기의 הִקְרִיב는 다른 동사이다.",
+      "current_opinion_ko": "한국어는 같은 말로 옮기고 영어는 \"brought up\"과 \"brought forward\"로 나눈다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
