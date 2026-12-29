@@ -1,0 +1,466 @@
+{
+  "unit_id": "lev.6.1-23",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T19:59:34Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.6.1-23.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.6.2",
+        "question_ko": "MT 끝에는 \"제단의 불이 그 위에서 타고 있어야 한다\"만 있으나, 열어 본 칠십인역에는 \"꺼지지 않아야 한다\"(οὐ σβεσθήσεται)가 더 있다. MT에는 5절과 6절에 이 말이 있다."
+      },
+      {
+        "verses": "Lev.6.8",
+        "question_ko": "열어 본 칠십인역에는 \"살라 바치는 제물\"(κάρπωμα)이 더 있다."
+      },
+      {
+        "verses": "Lev.6.10",
+        "question_ko": "MT \"내게 살라 바치는 제물들 가운데서\"(אִשָּׁי) 대 열어 본 칠십인역 \"주께 살라 바치는 제물들 가운데서\"(τῶν καρπωμάτων Κυρίου)."
+      },
+      {
+        "verses": "Lev.6.13",
+        "question_ko": "MT \"그가 기름 부음 받는 날에\" 대 열어 본 칠십인역 \"네가 그에게 기름 붓는 날에\"(χρίσῃς αὐτόν)."
+      },
+      {
+        "verses": "Lev.6.14",
+        "question_ko": "MT의 뜻이 불확실한 תֻּפִינֵי 자리에 열어 본 칠십인역은 \"말아서 만든 것\"(ἑλικτά)이라고 한다."
+      },
+      {
+        "verses": "Lev.6.15",
+        "question_ko": "MT \"여호와께 영원한 규례이다. 온전히 살라 올려야 한다\" 대 열어 본 칠십인역 \"영원한 법이다. 모두 이루어져야 한다\"(ἅπαν ἐπιτελεσθήσεται). 칠십인역에는 \"여호와께\"가 없다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T19:56:10.164187+00:00",
+        "excerpt": "Lev.6.2 צו את אהרן ואת בניו לאמר זאת תורת העלה הוא העלה על מוקדה על המזבח כל הלילה עד הבקר ואש … ; Lev.6.10 לא תאפה חמץ חלקם נתתי אתה מאשי קדש קדשים הוא כחטאת וכאשם ; Lev.6.14 על מחבת בשמן תעשה מרבכת תביאנה תפיני מנחת פתים תקריב ריח ניחח ליהוה ; Lev.6.20 כל אשר יגע בבשרה יקדש ואשר יזה מדמה על הבגד אשר יזה עליה תכבס במקום קדש (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 6 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV06.htm",
+        "accessed_utc": "2026-12-29T19:56:15Z",
+        "excerpt": "2 καὶ τὸ πῦρ τοῦ θυσιαστηρίου καυθήσεται ἐπʼ αὐτοῦ, οὐ σβεσθήσεται. ; 8 καὶ ἀνοίσει ἐπὶ τὸ θυσιαστήριον κάρπωμα ὀσμὴν εὐωδίας ; 10 μερίδα αὐτὴν ἔδωκα αὐτοῖς ἀπὸ τῶν καρπωμάτων Κυρίου ; 11 πᾶς ὃς ἐὰν ἅψηται αὐτῶν, ἁγιασθήσεται ; 13 ἐν τῇ ἡμέρᾳ, ᾗ ἂν χρίσῃς αὐτόν ; 14 πεφυραμένην οἴσει αὐτήν ἑλικτά, θυσίαν ἐκ κλασμάτων ; 15 νόμος αἰώνιος· ἅπαν ἐπιτελεσθήσεται",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 14절은 MT의 뜻이 확실하지 않아 각주로 알린다. 2절의 \"꺼지지 않아야 한다\"는 5-6절의 말이 옮겨 온 것일 수 있으나 확정하지 않는다. 나머지는 기록만 한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "6:14 ko가 두 낱말을 하나로 합침",
+        "6:8 ko 한 줌의 범위와 \"거기서\" 빠짐",
+        "6:2 en \"its\"와 בּוֹ의 성",
+        "6:20 \"얼마쯤\" 빠짐과 성 불일치",
+        "6:23 ko가 19절의 \"거룩한 곳\"과 헷갈림"
+      ],
+      "fixed": [
+        "나누어 고침",
+        "고침",
+        "고침",
+        "고침",
+        "\"성소에서\"로 고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "6:21 \"앞 장들\" 근거",
+        "절 번호 주의 조사, 6:10 ko 이음",
+        "칠십인역 절 번호",
+        "6:2·14·20 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "출애굽기로 고침",
+        "고침",
+        "연 페이지가 히브리어와 같은 번호를 쓰므로 그대로 둠",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.6.1",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "히브리어 절 번호 6:1은 많은 번역본의 6:8에 해당한다. 여기서부터 제사장들에게 주는 제물의 규정이 시작된다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "히브리어 절 번호를 지킨다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.8\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어 6:1-23은 많은 번역본에서 6:8-30이다.",
+          "en": "Hebrew 6:1-23 is 6:8-30 in many translations."
+        }
+      ]
+    },
+    {
+      "id": "Lev.6.2",
+      "hebrew_sha256": "7d719e70eabbdbb9186c203a76f0806cc42cc4ac2ebf3a3eee5daeedb1d2f03a",
+      "translations": {
+        "ko": "\"아론과 그의 아들들에게 이렇게 명령하여라. '번제물의 법은 이러하다. 번제물은 밤새도록 아침까지 제단의 화덕 위에 있어야 하고, 제단의 불이 그 위에서 타고 있어야 한다.",
+        "en": "\"Command Aaron and his sons, saying: This is the law of the burnt offering. The burnt offering is to be on the hearth on the altar all night until morning, and the fire of the altar is to be kept burning on it."
+      },
+      "reason_ko": "1-5장은 이스라엘 자손에게, 여기서부터는 제사장들에게 하는 말이다. תּוֹרָה는 여기서 제물마다 지킬 \"법, 가르침\"이다.",
+      "strongest_objection_ko": "מוֹקְדָה는 드문 말이다. \"화덕, 불자리\"로도 \"타는 것\"으로도 읽힌다. 끝의 בּוֹ는 남성이어서 여성 꼴인 מוֹקְדָה가 아니라 제단을 가리키는 것으로 읽는다.",
+      "current_opinion_ko": "\"화덕/hearth\"으로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "מוֹקְדָה의 뜻을 밝힐 근거가 나오면 다시 본다.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.9\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"제단의 화덕 위에\"로 옮긴 히브리어는 \"제단 위의 불타는 자리에\" 또는 \"제단 위에서 타면서\"로도 읽힌다.",
+          "en": "The Hebrew rendered \"on the hearth\" may also mean \"where it is burned\" or \"burning.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.6.3",
+      "hebrew_sha256": "ac2528d396e6110db3cae75bf7e08c014e3ab4269510180525f4361e15c07d24",
+      "translations": {
+        "ko": "제사장은 자기의 아마포 옷을 입고, 아마포 속바지를 맨몸에 입어야 한다. 그리고 불이 제단에서 번제물을 살라 버리고 남은 재를 거두어 제단 옆에 두어야 한다.",
+        "en": "The priest is to put on his linen garment and wear linen undergarments on his body. He is to lift off the ashes to which the fire has consumed the burnt offering on the altar, and put them beside the altar."
+      },
+      "reason_ko": "속바지는 출애굽기 28:42-43의 규정이다. דֶּשֶׁן은 1:16, 4:12의 \"재\"이다.",
+      "strongest_objection_ko": "히브리어는 \"불이 번제물을 먹는 그 재\"로 이음이 거칠다. \"남은\"은 풀이이다. בָּשָׂר \"살\"은 여기서 몸을 가리킨다.",
+      "current_opinion_ko": "뜻이 통하게 풀되 새로운 내용을 더하지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.10\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.4",
+      "hebrew_sha256": "b23fdf409a1904aedb587727e11d5ccc0468d35e688652182684f52d7063f63c",
+      "translations": {
+        "ko": "그런 다음 그는 옷을 벗고 다른 옷을 입고서, 그 재를 진영 바깥의 정결한 곳으로 내가야 한다.",
+        "en": "Then he is to take off his garments, put on other garments, and bring the ashes outside the camp to a clean place."
+      },
+      "reason_ko": "\"정결한 곳\"은 4:12와 같은 말이다.",
+      "strongest_objection_ko": "\"다른 옷\"이 어떤 옷인지 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.11\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.5",
+      "hebrew_sha256": "17351da057ad53f6ead82375ccc4f7ff00aa6470c80ca0a254c64eff63a4c062",
+      "translations": {
+        "ko": "제단의 불은 그 위에서 계속 타고 있어야 하며, 꺼지지 않아야 한다. 제사장은 아침마다 그 위에 장작을 태우고, 그 위에 번제물을 벌여 놓고, 그 위에서 화목제물의 기름을 살라 연기로 올려야 한다.",
+        "en": "The fire on the altar is to be kept burning on it; it is not to go out. The priest is to burn wood on it morning by morning, lay out the burnt offering on it, and turn the fat of the peace offerings into smoke on it."
+      },
+      "reason_ko": "1:7-8과 3:5의 일을 날마다의 차례로 묶는다.",
+      "strongest_objection_ko": "\"그 위에\"가 되풀이된다. 뒤의 셋은 여성 접미사(עָלֶיהָ)로 불을 가리킨다.",
+      "current_opinion_ko": "되풀이를 그대로 살린다. \"계속\"은 풀이이다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.12\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.6",
+      "hebrew_sha256": "320bd67a3b53a175a88a46d46e1394e59563b8cea60a1860dd030ccc1d955292",
+      "translations": {
+        "ko": "불은 늘 제단 위에서 타고 있어야 한다. 꺼지지 않아야 한다.",
+        "en": "A perpetual fire is to be kept burning on the altar; it is not to go out."
+      },
+      "reason_ko": "תָּמִיד \"늘\"은 출애굽기 29:42의 \"늘 바칠 번제물\"에도 쓰인 말이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.13\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다. OSHB에는 BHS가 레닌그라드 사본의 꼴을 그대로 지켰다는 편집 주도 달려 있다. 표기에 관한 것이며 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.7",
+      "hebrew_sha256": "2d2ae486d873bf9844da91530862ee6e54358528d41fc94c4c8498b232ae6f95",
+      "translations": {
+        "ko": "곡식 제물의 법은 이러하다. 아론의 아들들은 그것을 여호와 앞, 제단 앞쪽에서 드려야 한다.",
+        "en": "This is the law of the grain offering: Aaron's sons are to present it before YHWH, in front of the altar."
+      },
+      "reason_ko": "2장의 규정을 제사장 쪽에서 다시 말한다. הַקְרֵב는 부정사 절대형으로 명령처럼 쓰였다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "2절과 같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.14\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.8",
+      "hebrew_sha256": "bb7fbdb36d204f9cb3ed91c2f89ab82f055eb3305c9cf31456558bde03a1a23e",
+      "translations": {
+        "ko": "그는 거기서 곡식 제물의 고운 가루 한 줌과 그 기름 얼마를 떼어 내고 곡식 제물 위에 있는 유향 전부를 거두어, 그 기념물을 여호와께 향기로운 냄새가 되도록 제단에서 살라 연기로 올려야 한다.",
+        "en": "He is to lift out of it a handful of the fine flour of the grain offering and some of its oil, with all the frankincense that is on the grain offering, and turn it into smoke on the altar, a pleasing aroma, its memorial portion to YHWH."
+      },
+      "reason_ko": "2:2와 짝을 이룬다. 7절의 \"아들들\"에서 단수 \"그\"로 바뀐다.",
+      "strongest_objection_ko": "מִמֶּנּוּ가 남성 꼴이어서 여성 명사인 곡식 제물과 맞지 않는다. 뜻에는 큰 영향이 없다. \"거두어\"는 이음을 위해 더한 말이다.",
+      "current_opinion_ko": "\"거기서\"의 뜻으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.15\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.9",
+      "hebrew_sha256": "155246a3735d9d4365ac84a0f553ad933d50d722f0dc14c97cafd2053898a5f1",
+      "translations": {
+        "ko": "거기서 남은 것은 아론과 그의 아들들이 먹어야 한다. 그것은 누룩 없는 빵으로 거룩한 곳에서 먹어야 한다. 회막 뜰에서 그것을 먹어야 한다.",
+        "en": "What is left of it Aaron and his sons are to eat. As unleavened bread it is to be eaten in a holy place; in the court of the tent of meeting they are to eat it."
+      },
+      "reason_ko": "2:3, 10의 \"아론과 그의 아들들의 몫\"을 먹는 자리와 방법으로 풀어 말한다.",
+      "strongest_objection_ko": "מַצּוֹת는 \"누룩 없는 빵들로\"라는 뜻으로 읽는다.",
+      "current_opinion_ko": "\"먹다\"가 세 번 나오는 것을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.16\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.10",
+      "hebrew_sha256": "bf4c04493c10afbe3ee78a34a316c5027ebfacf4dbaa7450c055d04429155029",
+      "translations": {
+        "ko": "그것은 누룩을 넣어 구워서는 안 된다. 나는 그것을 내게 살라 바치는 제물들 가운데서 그들의 몫으로 주었다. 그것은 속죄제물과 같이, 속건제물과 같이 가장 거룩한 것이다.",
+        "en": "It is not to be baked with leaven. I have given it as their share of my offerings by fire. It is most holy, like the sin offering and like the guilt offering."
+      },
+      "reason_ko": "여기서 여호와께서 \"나\"로 말씀하신다. חֵלֶק은 \"몫\"이다.",
+      "strongest_objection_ko": "\"내게 살라 바치는 제물들\"은 히브리어로 \"나의 살라 바치는 제물들\"이다.",
+      "current_opinion_ko": "한국어는 \"내게\", 영어는 \"my\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.17\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.11",
+      "hebrew_sha256": "7c037975292f1ef13cf6af51f22be822f172c90771b6077684fa748ba16f560c",
+      "translations": {
+        "ko": "아론의 자손 가운데 남자는 누구나 그것을 먹을 수 있다. 그것은 여호와께 살라 바치는 제물들 가운데서 너희가 대대로 받을 영원한 몫이다. 거기에 닿는 것은 무엇이나 거룩하게 된다.'\"",
+        "en": "Any male among Aaron's descendants may eat it, as a perpetual due throughout your generations from YHWH's offerings by fire. Whatever touches them will become holy.\""
+      },
+      "reason_ko": "חֹק은 \"규례\"이자 \"정해진 몫\"이다. 여기서는 제물 가운데서 받는 것이므로 \"몫\"으로 옮긴다. 출애굽기 29:28과 같다.",
+      "strongest_objection_ko": "כֹּל אֲשֶׁר는 \"누구든지\"로도 읽히고, \"거룩하게 된다\"는 \"거룩하여야 한다\"로도 읽힌다. 열어 본 칠십인역은 \"닿는 사람은 누구나\"이다.",
+      "current_opinion_ko": "물건을 가리키는 말로 읽고 각주로 알린다.",
+      "reconsider_if_ko": "출애굽기 29:37, 30:29와 함께 한 가지로 맞춘다.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.18\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"거기에 닿는 사람은 누구나 거룩하게 된다\" 또는 \"거룩하여야 한다\".",
+          "en": "Or \"whoever touches them will become holy,\" or \"must be holy.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.6.12",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "제사장 자신의 곡식 제물에 관한 새 말씀이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "1절과 똑같이 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.19\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.13",
+      "hebrew_sha256": "37dcce91488f6cd745ebfdbab6ebeca2307638ab4a98abd4c27ac60ddc124063",
+      "translations": {
+        "ko": "\"아론과 그의 아들들이 그가 기름 부음 받는 날에 여호와께 드릴 예물은 이러하다. 고운 가루 십분의 일 에바를 늘 드리는 곡식 제물로 드리되, 절반은 아침에, 절반은 저녁에 드려야 한다.",
+        "en": "\"This is the offering of Aaron and his sons that they are to present to YHWH on the day when he is anointed: a tenth of an ephah of fine flour as a regular grain offering, half of it in the morning and half of it in the evening."
+      },
+      "reason_ko": "5:11과 같은 양이다. \"늘 드리는\"(תָּמִיד)은 6절의 말과 같다.",
+      "strongest_objection_ko": "\"기름 부음 받는 날에\"와 \"늘\"이 부딪쳐 보인다. בְּיוֹם을 \"그날부터\"로 풀기도 한다.",
+      "current_opinion_ko": "적힌 대로 \"날에\"로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.20\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"날에\"는 또는 \"날부터\".",
+          "en": "\"On the day when\" may also be \"from the day when.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.6.14",
+      "hebrew_sha256": "4dae74084c4bb7f3a9fc260fda3193af6e1674f4c4b7a4b38991d86ba67a68f4",
+      "translations": {
+        "ko": "그것은 번철에서 기름을 써서 만들어야 한다. 너는 그것을 잘 반죽하여 가져와, 구운 것들로, 곧 조각낸 곡식 제물로 드려 여호와께 향기로운 냄새가 되게 하여야 한다.",
+        "en": "It is to be made with oil on a griddle. You are to bring it well mixed, and present it as baked pieces of a grain offering in morsels, a pleasing aroma to YHWH."
+      },
+      "reason_ko": "번철은 2:5의 말이고 조각은 2:6의 פִּתִּים과 같다.",
+      "strongest_objection_ko": "תֻּפִינֵי는 성경에서 여기에만 나오며 뜻을 알 수 없다. \"구운 것\", \"접은 것\", \"잘게 부순 것\" 따위로 풀린다. מֻרְבֶּכֶת도 드문 말로 \"기름에 적신, 잘 섞은\"으로 풀린다(7:12).",
+      "current_opinion_ko": "\"굽다\"(אָפָה)와 이어 읽어 \"구운 것들\"로 옮기고 확신이 낮음을 각주로 알린다.",
+      "reconsider_if_ko": "תֻּפִינֵי의 뜻을 밝힐 근거가 나오면 고친다.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.21\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"구운 것들\"로 옮긴 히브리어는 성경에서 여기에만 나오며 뜻이 확실하지 않다. 열어 본 칠십인역은 \"말아서 만든 것\"으로 옮긴다.",
+          "en": "The Hebrew rendered \"baked pieces\" occurs only here and its meaning is uncertain; the Septuagint text consulted has \"rolled.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.6.15",
+      "hebrew_sha256": "f5b8e842a87472919811d350964f2fab6b39b1954b0046b90248abb70db6ee75",
+      "translations": {
+        "ko": "그의 아들들 가운데서 그를 이어 기름 부음 받은 제사장도 그것을 만들어야 한다. 그것은 여호와께 드리는 영원한 규례이다. 그것은 온전히 살라 연기로 올려야 한다.",
+        "en": "The priest anointed from among his sons to succeed him is to prepare it, a perpetual statute to YHWH. It is to be turned wholly into smoke."
+      },
+      "reason_ko": "כָּלִיל은 \"온전히, 통째로\"이다. 다른 곡식 제물과 달리 먹을 몫을 남기지 않는다.",
+      "strongest_objection_ko": "חָק은 11절에서 \"몫\"으로 옮긴 말이다. 여기서는 \"여호와께 돌아갈 영원한 몫\"으로도 읽을 수 있다.",
+      "current_opinion_ko": "여기서는 지킬 규정을 가리키므로 \"규례/statute\"로 옮긴다.",
+      "reconsider_if_ko": "두 절의 말을 하나로 맞추기로 하면 고친다.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.22\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"규례\"는 또는 \"몫\".",
+          "en": "\"Statute\" may also be \"due.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.6.16",
+      "hebrew_sha256": "a3bd5eff5bc529d796842560fdf125ee137cd053689731c173672de5c001ed7b",
+      "translations": {
+        "ko": "제사장의 곡식 제물은 모두 온전히 살라 바쳐야 한다. 그것은 먹지 말아야 한다.\"",
+        "en": "Every grain offering of a priest is to be a whole offering; it is not to be eaten.\""
+      },
+      "reason_ko": "15절의 규정을 모든 제사장에게 넓힌다.",
+      "strongest_objection_ko": "כָּלִיל은 \"온전한 제물\"이라는 이름씨로 읽힌다. \"살라 바쳐야\"는 15절에 따른 풀이이다.",
+      "current_opinion_ko": "영어는 \"whole offering\"으로 이름씨를 살린다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.23\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.17",
+      "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+      "translations": {
+        "ko": "여호와께서 모세에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses, saying,"
+      },
+      "reason_ko": "속죄제물에 관한 새 말씀이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "1절과 똑같이 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.24\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.18",
+      "hebrew_sha256": "6e0e9d4e0412d11d35751606fc597fda9649c57f721bed3f49b52c7c499f1b58",
+      "translations": {
+        "ko": "\"아론과 그의 아들들에게 이렇게 말하여라. '속죄제물의 법은 이러하다. 번제물을 잡는 곳에서 속죄제물을 여호와 앞에서 잡아야 한다. 그것은 가장 거룩한 것이다.",
+        "en": "\"Speak to Aaron and his sons, saying: This is the law of the sin offering. In the place where the burnt offering is slaughtered, the sin offering is to be slaughtered before YHWH; it is most holy."
+      },
+      "reason_ko": "4:24, 33의 규정과 같다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "두 동사가 모두 수동이나 한국어는 목적어를 앞세워 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.25\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.19",
+      "hebrew_sha256": "ffffc3ced5696f2f8ff603aba10ed3f16833feafa877de66da03cae076cc2eda",
+      "translations": {
+        "ko": "그것을 속죄제물로 드리는 제사장이 그것을 먹어야 한다. 그것은 거룩한 곳, 회막 뜰에서 먹어야 한다.",
+        "en": "The priest who offers it for sin is to eat it. It is to be eaten in a holy place, in the court of the tent of meeting."
+      },
+      "reason_ko": "הַמְחַטֵּא는 חַטָּאת와 같은 어근의 말로 \"속죄제물로 드리다, 정결하게 하다\"이다.",
+      "strongest_objection_ko": "22절에서는 제사장 가운데 모든 남자가 먹을 수 있다고 하여 두 말이 어떻게 맞는지 밝히지 않는다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.26\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.20",
+      "hebrew_sha256": "645da4b03db8c5e0653ae934b0ba4101cd3400533aa35624799e58a29c3b8450",
+      "translations": {
+        "ko": "그 고기에 닿는 것은 무엇이나 거룩하게 된다. 그 피가 얼마쯤 옷에 튀면, 너는 그 피가 튄 것을 거룩한 곳에서 빨아야 한다.",
+        "en": "Whatever touches its flesh will become holy. If some of its blood spatters on a garment, you are to wash what it spattered on in a holy place."
+      },
+      "reason_ko": "앞 구절은 11절과 같은 말이다.",
+      "strongest_objection_ko": "תְּכַבֵּס는 2인칭 \"너\"로 읽는다. 3인칭 여성으로 보면 주어가 뚜렷하지 않다. 11절과 같이 \"누구든지\"로도 읽힌다. עָלֶיהָ는 여성 꼴이어서 남성 명사인 \"옷\"과 맞지 않으나 옷을 가리키는 것으로 읽는다.",
+      "current_opinion_ko": "11절과 똑같이 \"무엇이나\"로 옮긴다.",
+      "reconsider_if_ko": "11절을 고치면 함께 고친다.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.27\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": [
+        {
+          "ko": "또는 \"그 고기에 닿는 사람은 누구나\".",
+          "en": "Or \"whoever touches its flesh.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.6.21",
+      "hebrew_sha256": "5d6ccaa160878d4fadf17986a3f539f4582a76e0706d30ac542a0f07bff0bc81",
+      "translations": {
+        "ko": "그것을 삶은 질그릇은 깨뜨려야 한다. 그러나 놋그릇에 삶았으면, 그 그릇은 문질러 닦고 물로 헹구어야 한다.",
+        "en": "An earthenware vessel in which it is boiled is to be broken; but if it is boiled in a bronze vessel, that is to be scoured and rinsed with water."
+      },
+      "reason_ko": "질그릇에 스민 것은 씻어 낼 수 없다고 본 것으로 읽힌다. 11:33과 15:12에도 질그릇을 깨뜨리는 규정이 있다.",
+      "strongest_objection_ko": "נְחֹשֶׁת는 구리나 청동이다.",
+      "current_opinion_ko": "출애굽기와 같이 \"놋/bronze\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.28\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.22",
+      "hebrew_sha256": "eda11af107c9538eb64c36115786dd6d599f08cfeb34fbe19fef280ee03568be",
+      "translations": {
+        "ko": "제사장 가운데 남자는 누구나 그것을 먹을 수 있다. 그것은 가장 거룩한 것이다.",
+        "en": "Any male among the priests may eat it; it is most holy."
+      },
+      "reason_ko": "11절과 짝을 이룬다.",
+      "strongest_objection_ko": "\"먹어야 한다\"로도 읽힌다.",
+      "current_opinion_ko": "11절과 같이 허락으로 읽는다.",
+      "reconsider_if_ko": "11절을 고치면 함께 고친다.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.29\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.6.23",
+      "hebrew_sha256": "36b184c2397e27f010ca87bf141a8fa1395826c41e20bb93c91f10cb8a513722",
+      "translations": {
+        "ko": "그러나 성소에서 속죄하려고 그 피를 얼마쯤 회막으로 들여간 속죄제물은 어느 것도 먹지 말아야 한다. 그것은 불에 태워야 한다.'\"",
+        "en": "But no sin offering from which some of the blood is brought into the tent of meeting, to make atonement in the holy place, is to be eaten; it is to be burned with fire.\""
+      },
+      "reason_ko": "4:5-12와 4:16-21의 두 경우를 가리킨다. 10:18에서 이 규정이 다시 문제가 된다.",
+      "strongest_objection_ko": "בַּקֹּדֶשׁ는 회막 안의 성소를 가리키며, 19절의 \"거룩한 곳\"(뜰)과 다르다.",
+      "current_opinion_ko": "\"태우다\"(שָׂרַף)를 \"살라 연기로 올리다\"와 구별한다.",
+      "reconsider_if_ko": "없음.",
+      "hard_points_ko": "OSHB에 \"KJV:Lev.6.30\"라고 적은 절 번호 주(note)가 달려 있다. 케레/케티브가 아니며 본문의 뜻에는 영향이 없다.",
+      "footnote_candidates": []
+    }
+  ]
+}
