@@ -1,0 +1,418 @@
+{
+  "unit_id": "lev.10.1-20",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:06:43Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.10.1-20.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.10.1",
+        "question_ko": "열어 본 칠십인역에는 \"두\"(οἱ δύο υἱοὶ)가 더 있고, 명령하지 않은 이를 \"주\"(Κύριος)라고 밝힌다."
+      },
+      {
+        "verses": "Lev.10.3",
+        "question_ko": "MT \"온 백성 앞에서\" 대 열어 본 칠십인역 \"온 회중 가운데서\"(ἐν πάσῃ τῇ συναγωγῇ). MT \"잠잠하였다\"(וַיִּדֹּם) 대 칠십인역 \"마음이 찔렸다\"(κατενύχθη)."
+      },
+      {
+        "verses": "Lev.10.6",
+        "question_ko": "열어 본 칠십인역에는 \"남은\"(τοὺς καταλελειμμένους) 아들들이라는 말이 더 있다. MT에는 12절과 16절에 있다."
+      },
+      {
+        "verses": "Lev.10.9",
+        "question_ko": "열어 본 칠십인역에는 \"또는 제단에 가까이 갈 때에\"가 더 있다."
+      },
+      {
+        "verses": "Lev.10.14-15",
+        "question_ko": "MT 14절 \"정결한 곳\" 대 열어 본 칠십인역 \"거룩한 곳\"(ἐν τόπῳ ἁγίῳ). MT 14절 \"네 딸들\" 대 칠십인역 \"네 집\"(ὁ οἶκός σου). 15절에는 칠십인역에 \"네 딸들\"이 더 있다."
+      },
+      {
+        "verses": "Lev.10.18",
+        "question_ko": "MT \"내가 명령한 대로\"(צִוֵּיתִי) 대 열어 본 칠십인역 \"주께서 내게 명령하신 대로\"(ὃν τρόπον μοι συνέταξε Κύριος). 8:31과 같은 갈래의 차이이다."
+      },
+      {
+        "verses": "Lev.10.17",
+        "question_ko": "열어 본 칠십인역에는 \"먹으라고\"(φαγεῖν)가 더 있다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:03:06.165596+00:00",
+        "excerpt": "Lev.10.1 ויקחו בני אהרן נדב ואביהוא איש מחתתו ויתנו בהן אש וישימו עליה קטרת ויקרבו לפני יהוה אש … ; Lev.10.3 ויאמר משה אל אהרן הוא אשר דבר יהוה ׀ לאמר בקרבי אקדש ועל פני כל העם אכבד וידם אהרן ; Lev.10.14 ואת חזה התנופה ואת ׀ שוק התרומה תאכלו במקום טהור אתה ובניך ובנתיך אתך כי חקך וחק בניך … ; Lev.10.18 הן לא הובא את דמה אל הקדש פנימה אכול תאכלו אתה בקדש כאשר צויתי (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 10 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV10.htm",
+        "accessed_utc": "2026-12-29T20:03:11Z",
+        "excerpt": "1 Καὶ λαβόντες οἱ δύο υἱοὶ Ἀαρὼν … ὃ οὐ προσέταξε Κύριος αὐτοῖς ; 3 καὶ ἐν πάσῃ τῇ συναγωγῇ … καὶ κατενύχθη Ἀαρών ; 6 τοὺς υἱοὺς αὐτοῦ τοὺς καταλελειμμένους ; 9 ἢ προσπορευομένων ὑμῶν πρὸς τὸ θυσιαστήριον ; 14 φάγεσθε ἐν τόπῳ ἁγίῳ, σὺ καὶ οἱ υἱοί σου καὶ ὁ οἶκός σου μετὰ σοῦ ; 15 καὶ ταῖς θυγατράσι σου μετὰ σοῦ ; 18 φάγεσθε αὐτὸ ἐν τόπῳ ἁγίῳ, ὃν τρόπον μοι συνέταξε Κύριος ; 17 τοῦτο ἔδωκεν ὑμῖν φαγεῖν ; 6 τὴν κεφαλὴν ὑμῶν οὐκ ἀποκιδαρώσετε",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 9절의 더 긴 말은 출애굽기 30:20의 말과 비슷해 보충일 수 있다. 14절의 \"정결한 곳\"은 13절의 \"거룩한 곳\"과 구별되는 말이므로 MT를 살리고 각주로 알린다. 18절은 8:31과 같은 방식으로 다룬다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "10:18 en \"inner sanctuary\"가 지성소로 읽힘",
+        "10:3 ko \"가까이 오는\"과 en의 어긋남",
+        "10:6 \"울다\"의 ko/en 어긋남",
+        "10:17 ko 까닭 빠짐",
+        "10:4·10 노트, 칠십인역 발췌"
+      ],
+      "fixed": [
+        "고침",
+        "\"가까운\"으로 고침",
+        "고치고 각주를 더함",
+        "더함",
+        "고침"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "10:17 칠십인역 \"먹으라고\"",
+        "10:3·4·6·10·17 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "연 본문에서 확인하고 더함",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.10.1",
+      "hebrew_sha256": "f76f3a1b547adf4645335f8fc98750a146a43c5865a8e9494f6db6dcdf45a793",
+      "translations": {
+        "ko": "아론의 아들들인 나답과 아비후가 저마다 자기 향로를 가져다가 거기에 불을 담고 그 위에 향을 얹어, 여호와께서 그들에게 명령하지 않으신 다른 불을 여호와 앞에 드렸다.",
+        "en": "Now Aaron's sons Nadab and Abihu each took his firepan, put fire in them, and laid incense on it, and they presented before YHWH strange fire, which he had not commanded them."
+      },
+      "reason_ko": "8장에서 되풀이된 \"명령하신 대로\"와 맞서는 말이다. זָר는 \"낯선, 정해지지 않은\"으로, 출애굽기 30:9의 \"다른 향\"과 같은 말이다.",
+      "strongest_objection_ko": "무엇이 \"다른\" 불이었는지(불의 출처, 때, 향) 본문은 밝히지 않는다. 명령하지 않은 이는 히브리어로 \"그\"이다.",
+      "current_opinion_ko": "까닭을 덧붙이지 않고 적힌 말만 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"다른 불\"은 히브리어로 \"낯선 불\"이다. 무엇이 잘못이었는지 본문은 자세히 밝히지 않는다.",
+          "en": "\"Strange fire\" means fire that is foreign or unauthorized; the text does not explain further what was wrong with it."
+        }
+      ]
+    },
+    {
+      "id": "Lev.10.2",
+      "hebrew_sha256": "9979605a95bb6f69c24b72817e4f0c91c754317da3ee6aee7bb748ca75e95fd8",
+      "translations": {
+        "ko": "그러자 여호와 앞에서 불이 나와 그들을 살라 버렸고, 그들은 여호와 앞에서 죽었다.",
+        "en": "And fire came out from before YHWH and consumed them, and they died before YHWH."
+      },
+      "reason_ko": "9:24와 똑같은 말로 시작하여, 제물을 사른 불이 이번에는 사람을 사른다.",
+      "strongest_objection_ko": "5절에서 그들의 속옷이 남아 있어 \"살라 버리다\"가 몸을 다 태웠다는 뜻은 아닌 것으로 보인다.",
+      "current_opinion_ko": "9:24와 같은 말로 옮겨 이음을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.10.3",
+      "hebrew_sha256": "60ed2ebbfc40c15208d352438f7c13c97a7613ccd7cb0a277c7c93d968924ca7",
+      "translations": {
+        "ko": "모세가 아론에게 말하였다. \"여호와께서 이렇게 말씀하신 것이 바로 이 일이다. '나에게 가까운 이들 가운데서 내가 거룩함을 드러내고, 온 백성 앞에서 내가 영광을 받겠다.'\" 아론은 잠잠하였다.",
+        "en": "Moses said to Aaron, \"This is what YHWH spoke of, saying, 'Among those who are near me I will show myself holy, and before all the people I will be glorified.'\" And Aaron was silent."
+      },
+      "reason_ko": "짝을 이룬 두 구절의 시로 읽힌다. קְרֹבַי는 \"내게 가까운 이들\", 곧 제사장들이다.",
+      "strongest_objection_ko": "이 말씀이 앞의 어느 말씀을 가리키는지 분명하지 않다(출애굽기 19:22, 29:43과 견줌). אֶקָּדֵשׁ는 \"거룩하게 여겨지다\"로도 읽힌다.",
+      "current_opinion_ko": "\"거룩함을 드러내다/show myself holy\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"나에게 가까운 이들 가운데서\"는 또는 \"나에게 가까운 이들을 통하여\".",
+          "en": "\"Among those who are near me\" may also be \"through those who are near me.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.10.4",
+      "hebrew_sha256": "cbb1a511da631530b6e006c9065a59797f24a2b8390770dcc12fad1a6be0adcd",
+      "translations": {
+        "ko": "모세가 아론의 삼촌 웃시엘의 아들들인 미사엘과 엘사반을 불러 그들에게 말하였다. \"가까이 와서 너희 형제들을 성소 앞에서 진영 바깥으로 메고 가거라.\"",
+        "en": "Moses called Mishael and Elzaphan, the sons of Uzziel, Aaron's uncle, and said to them, \"Come near, carry your brothers from in front of the sanctuary to a place outside the camp.\""
+      },
+      "reason_ko": "출애굽기 6:18, 22의 족보와 맞는다. \"형제\"는 여기서 사촌 갈래의 친족이다.",
+      "strongest_objection_ko": "왜 이 두 사람인지 본문은 밝히지 않는다. 제사장이 가까운 친족 말고는 주검에 가까이하지 않는다는 21:1-4와, 대제사장에게 더 엄한 21:11과 견줄 수 있다.",
+      "current_opinion_ko": "\"형제/brothers\"를 글자대로 둔다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"형제들\"은 여기서 친족을 가리킨다.",
+          "en": "\"Brothers\" here means kinsmen."
+        }
+      ]
+    },
+    {
+      "id": "Lev.10.5",
+      "hebrew_sha256": "484b85b9a22fe52c0c08aedcf43c677b75a8ad93aa62821a6b510d160cf80167",
+      "translations": {
+        "ko": "그들은 모세가 말한 대로 가까이 와서, 그들을 속옷 입은 채로 진영 바깥으로 메고 나갔다.",
+        "en": "So they came near and carried them, in their tunics, outside the camp, as Moses had said."
+      },
+      "reason_ko": "속옷은 8:13에서 입힌 제사장의 옷이다.",
+      "strongest_objection_ko": "\"그들의 속옷\"이 죽은 이들의 것인지 멘 이들의 것인지 두 가지로 읽힌다.",
+      "current_opinion_ko": "제사장의 옷을 입은 이는 죽은 두 사람이므로 그렇게 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.10.6",
+      "hebrew_sha256": "d83c405a85c8be477f8d08285e66a576bdb38f08301017965e791b0bd9227fe0",
+      "translations": {
+        "ko": "모세가 아론과 그의 아들들인 엘르아살과 이다말에게 말하였다. \"너희는 머리를 풀지 말고 옷을 찢지 마라. 그래야 너희가 죽지 않고, 여호와께서 온 회중에게 진노하지 않으실 것이다. 너희 형제들인 이스라엘의 온 집은 여호와께서 사르신 그 불사름을 두고 울어도 된다.",
+        "en": "Moses said to Aaron and to Eleazar and Ithamar, his sons, \"Do not let your hair hang loose, and do not tear your garments, so that you do not die and he does not become angry with the whole congregation. But your brothers, the whole house of Israel, may weep for the burning that YHWH has kindled."
+      },
+      "reason_ko": "머리를 풀고 옷을 찢는 것은 슬픔을 나타내는 일이다. 21:10에서 대제사장에게 같은 말로 금한다.",
+      "strongest_objection_ko": "תִּפְרָעוּ는 \"머리쓰개를 벗다\"로도 풀린다(열어 본 칠십인역 οὐκ ἀποκιδαρώσετε). \"진노하다\"의 주어는 적혀 있지 않다. יִבְכּוּ는 \"울 것이다\"로도 \"울게 하여라\"로도 읽힌다.",
+      "current_opinion_ko": "\"머리를 풀다\"로 옮기고 각주로 알린다. \"여호와께서\"는 뜻을 밝히려고 더하였다.",
+      "reconsider_if_ko": "13:45, 21:10과 함께 맞춘다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"머리를 풀지 말고\"는 또는 \"머리쓰개를 벗지 말고\".",
+          "en": "\"Do not let your hair hang loose\" may also be \"do not uncover your heads.\""
+        },
+        {
+          "ko": "\"울어도 된다\"는 또는 \"울 것이다\", \"울게 하여라\".",
+          "en": "\"May weep\" may also be \"will weep\" or \"let them weep.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.10.7",
+      "hebrew_sha256": "f35c7f90dccfa2bb48d8f47e49ce92cb2effd05c937cfacc9d327fe0ee38670c",
+      "translations": {
+        "ko": "너희는 회막 어귀를 떠나 나가지 마라. 나가면 너희가 죽을 것이다. 여호와의 기름 붓는 기름이 너희 위에 있기 때문이다.\" 그들은 모세의 말대로 하였다.",
+        "en": "And from the entrance of the tent of meeting you are not to go out, or you will die, for the anointing oil of YHWH is on you.\" And they did according to the word of Moses."
+      },
+      "reason_ko": "8:33, 35의 명령과 이어진다. 21:12에도 같은 까닭이 나온다.",
+      "strongest_objection_ko": "히브리어는 \"너희가 죽지 않도록\"이다. \"나가면\"은 풀이이다.",
+      "current_opinion_ko": "뜻이 뚜렷하도록 조건으로 풀어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.10.8",
+      "hebrew_sha256": "294650218e400e62e5af69d183bfb924539a9a84c095d90acced5f66187278c9",
+      "translations": {
+        "ko": "여호와께서 아론에게 말씀하셨다.",
+        "en": "YHWH spoke to Aaron, saying,"
+      },
+      "reason_ko": "레위기에서 여호와께서 모세를 거치지 않고 아론에게만 말씀하시는 것은 여기뿐이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.10.9",
+      "hebrew_sha256": "ed40766f9139f5fca3022f77213f556926eae6f43ef4231b8483d3b240987194",
+      "translations": {
+        "ko": "\"너는, 그리고 너와 함께 네 아들들은, 회막에 들어갈 때에 포도주나 독한 술을 마시지 마라. 그래야 너희가 죽지 않을 것이다. 이것은 너희가 대대로 지킬 영원한 규례이다.",
+        "en": "\"Do not drink wine or strong drink, you or your sons with you, when you go into the tent of meeting, so that you do not die. It is a perpetual statute throughout your generations,"
+      },
+      "reason_ko": "שֵׁכָר는 포도주가 아닌 취하게 하는 마실 것이다.",
+      "strongest_objection_ko": "나답과 아비후가 술에 취하였다는 풀이가 있으나 본문은 그렇게 말하지 않는다.",
+      "current_opinion_ko": "두 일을 잇는 말을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역에는 \"또는 제단에 가까이 갈 때에\"가 더 있다.",
+          "en": "The Septuagint text consulted adds \"or when you come near to the altar.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.10.10",
+      "hebrew_sha256": "f8377b563180797ad83c0c45b10fd18ebe595d04f740c172c10b486732cb3d90",
+      "translations": {
+        "ko": "이는 너희가 거룩한 것과 속된 것을, 부정한 것과 정결한 것을 구별하고,",
+        "en": "so that you may distinguish between the holy and the common and between the unclean and the clean,"
+      },
+      "reason_ko": "11-15장의 정결 규정을 미리 이끄는 말이다. 뒤의 짝이 11:47에서 다시 나온다.",
+      "strongest_objection_ko": "חֹל \"속된 것\"은 더럽다는 뜻이 아니라 거룩하게 구별되지 않은 것이다. 문장이 \"그리고 구별하려고\"로 시작하여 앞과의 이음이 거칠다.",
+      "current_opinion_ko": "\"속된 것/common\"으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"속된 것\"은 더러운 것이 아니라 거룩하게 구별되지 않은 것을 뜻한다.",
+          "en": "\"Common\" means not set apart as holy; it does not mean unclean."
+        }
+      ]
+    },
+    {
+      "id": "Lev.10.11",
+      "hebrew_sha256": "4202e7ea8f0fa641e01eafd9714b2c63e337831269c095468f8a25a8ca852757",
+      "translations": {
+        "ko": "여호와께서 모세를 통하여 이스라엘 자손에게 말씀하신 모든 규례를 그들에게 가르치려는 것이다.\"",
+        "en": "and so that you may teach the children of Israel all the statutes that YHWH has spoken to them through Moses.\""
+      },
+      "reason_ko": "제사장의 일에 가르치는 일이 든다. הוֹרָה는 תּוֹרָה \"법, 가르침\"과 같은 어근이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.10.12",
+      "hebrew_sha256": "5bb2207e1f1c4d5879e93dbee9835aef01d252f110b3d658c8a507fd3b559bce",
+      "translations": {
+        "ko": "모세가 아론과, 살아남은 그의 아들들인 엘르아살과 이다말에게 말하였다. \"여호와께 살라 바치는 제물들 가운데서 남은 곡식 제물을 가져다가, 누룩 없는 빵으로 만들어 제단 곁에서 먹어라. 그것은 가장 거룩한 것이기 때문이다.",
+        "en": "Moses spoke to Aaron and to Eleazar and Ithamar, his remaining sons: \"Take the grain offering that is left from YHWH's offerings by fire, and eat it as unleavened bread beside the altar, for it is most holy."
+      },
+      "reason_ko": "6:9-10의 규정을 가리킨다. 9:4, 17의 곡식 제물로 읽힌다.",
+      "strongest_objection_ko": "\"살아남은\"은 글자대로 \"남은\"이다. \"만들어\"는 풀이이다.",
+      "current_opinion_ko": "한국어는 뜻으로, 영어는 \"remaining\"으로 글자에 가깝게 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.10.13",
+      "hebrew_sha256": "6e50833d494ae17fe8e8908f7f61018635beffce6dce30dfebe9944324d12554",
+      "translations": {
+        "ko": "너희는 그것을 거룩한 곳에서 먹어라. 그것은 여호와께 살라 바치는 제물들 가운데서 네가 받을 몫이요 네 아들들이 받을 몫이기 때문이다. 내가 그렇게 명령받았기 때문이다.",
+        "en": "You are to eat it in a holy place, because it is your due and your sons' due from YHWH's offerings by fire; for so I have been commanded."
+      },
+      "reason_ko": "חֹק은 6:11, 7:34와 같이 \"몫\"이다. 끝말은 8:35와 같다.",
+      "strongest_objection_ko": "כִּי \"때문이다\"가 두 번 나온다.",
+      "current_opinion_ko": "두 까닭을 모두 살려 옮긴다.",
+      "reconsider_if_ko": "6:11을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.10.14",
+      "hebrew_sha256": "2a5a6eb2b9543dc1e39ec959e699e6f38fc5c24a3621ec3e240b0a529ca3f91a",
+      "translations": {
+        "ko": "그러나 흔들어 바치는 제물의 가슴과 들어 바치는 제물의 넓적다리는 너와, 너와 함께 네 아들들과 딸들이 정결한 곳에서 먹어라. 그것은 이스라엘 자손의 화목제물 가운데서 네 몫과 네 아들들의 몫으로 주어진 것이기 때문이다.",
+        "en": "But the breast of the wave offering and the thigh of the contribution you are to eat in a clean place, you and your sons and your daughters with you, for they have been given as your due and your sons' due from the sacrifices of peace offerings of the children of Israel."
+      },
+      "reason_ko": "곡식 제물은 \"거룩한 곳\"에서 남자들만, 이 몫은 \"정결한 곳\"에서 딸들도 함께 먹는다.",
+      "strongest_objection_ko": "\"정결한 곳\"이 어디까지인지 밝히지 않는다.",
+      "current_opinion_ko": "13절과 다른 말을 그대로 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"정결한 곳\"은 열어 본 칠십인역에서 \"거룩한 곳\"이다.",
+          "en": "For \"a clean place,\" the Septuagint text consulted has \"a holy place.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.10.15",
+      "hebrew_sha256": "197f68d9d37c46ac5ab4a59f0c66b48d723a8a43101752e5af5f25be93db6640",
+      "translations": {
+        "ko": "사람들은 살라 바치는 기름들과 함께 들어 바치는 제물의 넓적다리와 흔들어 바치는 제물의 가슴을 가져와, 여호와 앞에서 흔들어 바치는 제물로 흔들어야 한다. 그것은 여호와께서 명령하신 대로, 네가 그리고 너와 함께 네 아들들이 받을 영원한 몫이 된다.\"",
+        "en": "The thigh of the contribution and the breast of the wave offering they are to bring together with the fat offerings by fire, to wave as a wave offering before YHWH. It is to be a perpetual due for you and for your sons with you, as YHWH has commanded.\""
+      },
+      "reason_ko": "7:30-34의 규정을 되풀이한다.",
+      "strongest_objection_ko": "\"가져오다\"의 주어는 \"그들\"로, 예물을 드리는 이스라엘 사람들로 읽힌다.",
+      "current_opinion_ko": "한국어는 \"사람들은\"으로 밝힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.10.16",
+      "hebrew_sha256": "a1394d43fa72b6b2709fe6e4534b0df58c13361c5e4bdeb269cac3b109c5fc7f",
+      "translations": {
+        "ko": "모세가 속죄제물의 숫염소를 찾고 또 찾았는데, 보니 그것은 이미 타 버린 뒤였다. 그는 살아남은 아론의 아들들인 엘르아살과 이다말에게 화를 내며 말하였다.",
+        "en": "Now Moses searched carefully for the goat of the sin offering, and there it was, already burned. He was angry with Eleazar and Ithamar, Aaron's remaining sons, and said,"
+      },
+      "reason_ko": "9:15의 백성을 위한 숫염소로 읽힌다. \"찾고 또 찾았다\"는 같은 어근이 겹친 말이다.",
+      "strongest_objection_ko": "דָּרַשׁ는 \"캐묻다\"로도 읽힌다. \"이미\"와 \"뒤\"는 풀이이다.",
+      "current_opinion_ko": "\"찾다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.10.17",
+      "hebrew_sha256": "3ecd52d524e9e153a22c252a91fd83ad51519dae9a524117f4db44d4f42eb59d",
+      "translations": {
+        "ko": "\"너희는 어찌하여 그 속죄제물을 거룩한 곳에서 먹지 않았느냐? 그것은 가장 거룩한 것이기 때문이다. 그분께서 그것을 너희에게 주신 것은, 너희가 회중의 죄악을 짊어져 여호와 앞에서 그들을 위하여 속죄하게 하시려는 것이다.",
+        "en": "\"Why did you not eat the sin offering in the holy place? For it is most holy, and he has given it to you to bear the iniquity of the congregation, to make atonement for them before YHWH."
+      },
+      "reason_ko": "6:19, 22의 규정을 가리킨다. נָשָׂא עָוֺן은 5:1에서 \"죄벌을 지다\"이나 여기서는 남의 죄악을 짊어지는 것이다.",
+      "strongest_objection_ko": "\"짊어지다\"가 \"없애다\"를 뜻할 수도 있다. 먹는 일이 속죄에 이바지하는지, 속죄의 일을 한 값으로 받는지도 풀이가 갈린다.",
+      "current_opinion_ko": "\"짊어지다/bear\"로 옮기고 각주로 알린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"회중의 죄악을 짊어져\"는 또는 \"회중의 죄악을 없애\".",
+          "en": "\"To bear the iniquity\" may also be \"to take away the iniquity.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.10.18",
+      "hebrew_sha256": "4a3d83830b613e6e067087dd9a0f31abe6efae29d8a8811e5cc4bfe8df562523",
+      "translations": {
+        "ko": "보아라, 그 피를 성소 안으로 들여가지 않았으니, 내가 명령한 대로 너희는 마땅히 그것을 거룩한 곳에서 먹었어야 했다.\"",
+        "en": "See, its blood was not brought inside the sanctuary. You should certainly have eaten it in the holy area, as I commanded.\""
+      },
+      "reason_ko": "6:23의 규정, 곧 피를 회막 안으로 들여간 속죄제물만 태운다는 말에 바탕을 둔다.",
+      "strongest_objection_ko": "두 번 나오는 הַקֹּדֶשׁ가 앞에서는 회막 안의 성소, 뒤에서는 먹는 자리(뜰)로 읽힌다. \"내가 명령한 대로\"는 8:31처럼 \"내가 명령받은 대로\"로도 읽을 수 있다.",
+      "current_opinion_ko": "앞은 \"성소 안\", 뒤는 \"거룩한 곳\"으로 나누어 옮긴다. 영어는 \"inside the sanctuary\"와 \"holy area\"로 나눈다.",
+      "reconsider_if_ko": "8:31의 읽기를 고치면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"내가 명령한 대로\"는 모음을 달리 읽으면 \"내가 명령받은 대로\"이다. 열어 본 칠십인역은 \"주께서 내게 명령하신 대로\"이다.",
+          "en": "\"As I commanded\" may, with different vowels, be \"as I was commanded\"; the Septuagint text consulted reads \"as the Lord commanded me.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.10.19",
+      "hebrew_sha256": "f05934cb42dacee83708f4c28466b6522efed54bc73003d6370435e984eba3b5",
+      "translations": {
+        "ko": "아론이 모세에게 말하였다. \"보아라, 오늘 그들이 자기들의 속죄제물과 번제물을 여호와 앞에 드렸는데, 나에게 이런 일들이 닥쳤다. 내가 오늘 속죄제물을 먹었더라면, 그것이 여호와 보시기에 좋았겠느냐?\"",
+        "en": "Aaron said to Moses, \"See, today they presented their sin offering and their burnt offering before YHWH, and such things as these have befallen me. If I had eaten the sin offering today, would it have been good in the eyes of YHWH?\""
+      },
+      "reason_ko": "\"이런 일들\"은 두 아들의 죽음을 가리킨다. 3절에서 잠잠하던 아론이 처음 입을 연다.",
+      "strongest_objection_ko": "\"그들\"이 백성인지 아론의 아들들인지 밝히지 않는다. 아론의 까닭이 슬픔인지, 부정함인지, 거룩한 일에 대한 두려움인지도 말하지 않는다.",
+      "current_opinion_ko": "까닭을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.10.20",
+      "hebrew_sha256": "89de36e5239531f3b0982b2b7c3a227af8714911506d2b32c72b1d429894c65f",
+      "translations": {
+        "ko": "모세가 듣고, 그것을 좋게 여겼다.",
+        "en": "Moses heard it, and it was good in his eyes."
+      },
+      "reason_ko": "19절의 \"보시기에 좋다\"가 되풀이되어 단락을 맺는다.",
+      "strongest_objection_ko": "히브리어는 \"그의 눈에 좋았다\"이다.",
+      "current_opinion_ko": "한국어는 뜻으로, 영어는 글자대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
