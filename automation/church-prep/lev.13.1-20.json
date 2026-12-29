@@ -1,0 +1,378 @@
+{
+  "unit_id": "lev.13.1-20",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:10:51Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.13.1-20.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.13.2",
+        "question_ko": "MT의 세 이름 \"부어오른 것, 부스럼, 번들거리는 얼룩\" 대 열어 본 칠십인역 \"자국의 뚜렷한 흉터\"(οὐλὴ σημασίας τηλαυγὴς)로, 칠십인역은 셋을 하나로 묶는다."
+      },
+      {
+        "verses": "Lev.13.4",
+        "question_ko": "열어 본 칠십인역에는 \"그러나 그것은 흐릿하다\"(αὐτὴ δέ ἐστιν ἀμαυρὰ)이 더 있다."
+      },
+      {
+        "verses": "Lev.13.7",
+        "question_ko": "MT \"제사장에게 보인 뒤에\" 대 열어 본 칠십인역 \"제사장이 그를 본 뒤에\"(μετὰ τὸ ἰδεῖν αὐτὸν τὸν ἱερέα)."
+      },
+      {
+        "verses": "Lev.13.10",
+        "question_ko": "MT \"부어오른 데에 생살이 돋아 있으면\"(מִחְיַת) 대 열어 본 칠십인역 \"산 살의 성한 데서부터\"(ἀπὸ τοῦ ὑγιοῦς τῆς σαρκὸς τῆς ζώσης)."
+      },
+      {
+        "verses": "Lev.13.11",
+        "question_ko": "MT \"격리하지 않는다\"(לֹא יַסְגִּרֶנּוּ) 대 열어 본 칠십인역 \"격리할 것이다\"(ἀφοριεῖ αὐτὸν). 뜻이 맞선다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:07:34.133516+00:00",
+        "excerpt": "Lev.13.2 אדם כי יהיה בעור בשרו שאת או ספחת או בהרת והיה בעור בשרו לנגע צרעת והובא אל אהרן הכהן או … ; Lev.13.3 וראה הכהן את הנגע בעור הבשר ושער בנגע הפך ׀ לבן ומראה הנגע עמק מעור בשרו נגע צרעת הוא … ; Lev.13.11 צרעת נושנת הוא בעור בשרו וטמאו הכהן לא יסגרנו כי טמא הוא (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 13 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV13.htm",
+        "accessed_utc": "2026-12-29T20:07:38Z",
+        "excerpt": "2 οὐλὴ σημασίας τηλαυγὴς … ἁφὴ λέπρας ; 4 αὐτὴ δέ ἐστιν ἀμαυρὰ, καὶ ἀφοριεῖ ὁ ἱερεὺς τὴν ἁφὴν ἑπτὰ ἡμέρας ; 7 μετὰ τὸ ἰδεῖν αὐτὸν τὸν ἱερέα ; 10 καὶ ἀπὸ τοῦ ὑγιοῦς τῆς σαρκὸς τῆς ζώσης ἐν τῇ οὐλῇ ; 11 καὶ μιανεῖ αὐτὸν ὁ ἱερεὺς, καὶ ἀφοριεῖ αὐτὸν, ὅτι ἀκάθαρτός ἐστιν",
+        "via": "direct download in this session"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 11절은 격리가 판정을 기다리는 기간이라는 문맥(4-5절)에 MT의 \"격리하지 않는다\"가 더 맞으므로(까닭의 말은 칠십인역에도 있다) MT를 두고 칠십인역을 각주로 알린다. 피부의 증상을 가리키는 이름은 대부분 정확한 뜻을 알 수 없다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "13:6 ko 지시를 조건으로 옮김, 노트의 단정",
+        "13:20 ko 전치사",
+        "13:2 출애굽기 4:6의 낱말 꼴",
+        "13:11 \"이미\"는 없는 말, 13:7 ko/en",
+        "13:19 동사의 성"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "고침",
+        "노트에 더함"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "13:2·4 칠십인역 풀이",
+        "13:12 ko 어긋남",
+        "13:2·6·7·11 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.13.1",
+      "hebrew_sha256": "940742080c8783db0a7a475a03fcfd88f28d3bd374e6e5e64dac3565c3dbf5d9",
+      "translations": {
+        "ko": "여호와께서 모세와 아론에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses and to Aaron, saying,"
+      },
+      "reason_ko": "제사장이 살펴 판정하는 일이므로 아론에게도 말씀하신다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "앞 장들과 같은 틀로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.2",
+      "hebrew_sha256": "a3e6e13d3faf222cb3ac5b91b44d83f4e5a0e0f905d1a4232ad89aceea9f2f54",
+      "translations": {
+        "ko": "\"사람의 살갗에 부어오른 것이나 부스럼이나 번들거리는 얼룩이 생겨서 그의 살갗에 악성 피부병의 환부가 되면, 그를 제사장 아론이나 제사장인 그의 아들들 가운데 한 사람에게 데려와야 한다.",
+        "en": "\"When anyone has on the skin of his body a swelling or an eruption or a bright spot, and it becomes on the skin of his body a mark of malignant skin disease, he is to be brought to Aaron the priest or to one of his sons, the priests."
+      },
+      "reason_ko": "출애굽기 4:6의 같은 어근 분사(מְצֹרַעַת)도 \"악성 피부병에 걸리다\"로 옮겼다. 옷과 집에도 쓰이는 말이어서(13:47, 14:34) 오늘날의 한센병과 같지 않다. נֶגַע는 \"닿음, 침\"에서 온 말로 여기서는 \"환부\"이다.",
+      "strongest_objection_ko": "세 증상의 이름과 צָרַעַת가 의학적으로 무엇인지 알 수 없다. \"악성\"은 풀이이다.",
+      "current_opinion_ko": "병 이름을 못 박지 않고 각주로 알린다.",
+      "reconsider_if_ko": "채택본이 צָרַעַת의 번역을 정하면 13-14장 전체에서 맞춘다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"악성 피부병\"으로 옮긴 히브리어 \"차라아트\"는 여러 피부 증상을 가리키며, 옷과 집에 생기는 것에도 쓰인다. 오늘날의 한센병과 같은 말이 아니다.",
+          "en": "The Hebrew tsaraat, rendered \"malignant skin disease,\" covers various conditions of the skin and is also used of garments and houses; it is not the same as Hansen's disease (modern leprosy)."
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.3",
+      "hebrew_sha256": "110110d588acf2bc9259f02824a1270f78b3ad0962ad799b41f9c3500d807936",
+      "translations": {
+        "ko": "제사장은 그 살갗에 있는 환부를 살펴보아야 한다. 환부의 털이 하얗게 변하고 환부가 살갗보다 깊어 보이면, 그것은 악성 피부병의 환부이다. 제사장은 그것을 살펴보고 그를 부정하다고 선언하여야 한다.",
+        "en": "The priest is to examine the mark on the skin of the body. If hair in the mark has turned white and the mark appears deeper than the skin of his body, it is a mark of malignant skin disease. When the priest has examined it, he is to pronounce him unclean."
+      },
+      "reason_ko": "털의 색과 깊이, 두 가지를 본다. טִמֵּא는 \"부정하게 하다\"의 꼴로 여기서는 부정하다고 선언하는 것이다.",
+      "strongest_objection_ko": "\"그것을/그를 살펴보고\"의 목적어가 환부인지 사람인지 두 가지로 읽힌다.",
+      "current_opinion_ko": "선언의 뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.4",
+      "hebrew_sha256": "e21a986d893d75fcc1f8cd05aad3291c52b05a2a24a14a680f0730a1780be43a",
+      "translations": {
+        "ko": "그러나 그것이 그의 살갗에 있는 하얀 번들거리는 얼룩인데, 살갗보다 깊어 보이지 않고 그 털이 하얗게 변하지 않았으면, 제사장은 환부가 있는 그 사람을 이레 동안 격리하여야 한다.",
+        "en": "But if it is a white bright spot on the skin of his body, and does not appear deeper than the skin, and its hair has not turned white, the priest is to isolate the person with the mark for seven days."
+      },
+      "reason_ko": "판정이 서지 않을 때에 기다리는 기간이다.",
+      "strongest_objection_ko": "히브리어는 \"그 환부를 가둘 것이다\"로 환부가 그 사람을 가리키는 것으로 읽는다. 환부를 싸매는 것이라는 풀이도 있다.",
+      "current_opinion_ko": "5절의 \"그를 가둘 것이다\"에 비추어 사람으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"환부가 있는 그 사람\"은 히브리어로 \"그 환부\"이다.",
+          "en": "\"The person with the mark\" is literally \"the mark.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.5",
+      "hebrew_sha256": "b17c28101492149c940f6b8098c08ab29cea149efbfbee191a8235d51fd1ba82",
+      "translations": {
+        "ko": "이레째 되는 날에 제사장은 그를 살펴보아야 한다. 그가 보기에 환부가 그대로 있고 환부가 살갗에 퍼지지 않았으면, 제사장은 그를 다시 이레 동안 격리하여야 한다.",
+        "en": "On the seventh day the priest is to examine him, and if in his eyes the mark has stayed as it was, and the mark has not spread on the skin, the priest is to isolate him for seven days a second time."
+      },
+      "reason_ko": "살갗에 \"퍼지다\"(פָּשָׂה)가 이 장에서 판정의 가장 큰 잣대가 된다.",
+      "strongest_objection_ko": "בְּעֵינָיו는 \"그의 눈에\"이다. 환부의 빛깔을 말한다고도 풀린다.",
+      "current_opinion_ko": "제사장의 눈으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.6",
+      "hebrew_sha256": "34ac8f5ba741667efd6cb9bf483fa7dd26f891e4bcd1266f1b8a2eb1742ba97d",
+      "translations": {
+        "ko": "이레째 되는 날에 제사장은 그를 다시 살펴보아야 한다. 환부가 흐려지고 살갗에 퍼지지 않았으면, 제사장은 그를 정결하다고 선언하여야 한다. 그것은 뾰루지이다. 그는 자기 옷을 빨아야 한다. 그러면 정결하게 된다.",
+        "en": "On the seventh day the priest is to examine him a second time. If the mark has faded and the mark has not spread on the skin, the priest is to pronounce him clean; it is a rash. He is to wash his clothes, and he will be clean."
+      },
+      "reason_ko": "모두 두 이레를 기다린 뒤이다. מִסְפַּחַת는 2절의 סַפַּחַת와 비슷하다. 여기서는 정결하다고 판정된 것을 가리키나, 7-8절에서는 퍼지면 부정하다.",
+      "strongest_objection_ko": "כֵּהָה는 \"흐려지다, 희미해지다\"이다.",
+      "current_opinion_ko": "2절의 \"부스럼\"과 구별하여 \"뾰루지/rash\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.7",
+      "hebrew_sha256": "eabba69c24f4e0659f6230e7321e43f0164f4390509699de0b84c1287df3aa3e",
+      "translations": {
+        "ko": "그러나 그가 정결하다는 선언을 받으려고 제사장에게 보인 뒤에 그 뾰루지가 살갗에 더 퍼지면, 그는 제사장에게 다시 보여야 한다.",
+        "en": "But if the rash spreads further on the skin after he has shown himself to the priest to be pronounced clean, he is to show himself to the priest a second time."
+      },
+      "reason_ko": "같은 어근이 겹친 말로 퍼짐을 강하게 말한다.",
+      "strongest_objection_ko": "לְטָהֳרָתוֹ는 \"정결하게 되려고\"로, 앞의 선언을 가리키는지 앞으로의 선언을 가리키는지 분명하지 않다.",
+      "current_opinion_ko": "6절의 판정을 받으러 보인 것으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.8",
+      "hebrew_sha256": "4d69a3796cab4d9075de03c76f0cb4745dbba5dc7ea7be5ff983523ba7a5612b",
+      "translations": {
+        "ko": "제사장이 살펴보아 그 뾰루지가 살갗에 퍼졌으면, 제사장은 그를 부정하다고 선언하여야 한다. 그것은 악성 피부병이다.",
+        "en": "The priest is to examine it, and if the rash has spread on the skin, the priest is to pronounce him unclean; it is malignant skin disease."
+      },
+      "reason_ko": "5절의 잣대, 곧 퍼짐으로 판정한다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "3절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.9",
+      "hebrew_sha256": "1768468316931cb95eff1dff7b26a071f0b510ee435490dfd29bb31407ee845f",
+      "translations": {
+        "ko": "사람에게 악성 피부병의 환부가 있으면, 그를 제사장에게 데려와야 한다.",
+        "en": "When a mark of malignant skin disease is on anyone, he is to be brought to the priest,"
+      },
+      "reason_ko": "둘째 경우가 시작된다. 이번에는 이미 오래된 병이다(11절).",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "2절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.10",
+      "hebrew_sha256": "876e914adb67bf978143109125c3ed6f9552b8f5c917e185829d533ea9163012",
+      "translations": {
+        "ko": "제사장이 살펴보아, 살갗에 하얗게 부어오른 것이 있고 그것이 털을 하얗게 변하게 하였으며 그 부어오른 데에 생살이 돋아 있으면,",
+        "en": "and the priest is to examine him. If there is a white swelling on the skin, and it has turned the hair white, and there is a patch of raw flesh in the swelling,"
+      },
+      "reason_ko": "בָּשָׂר חַי는 \"산 살\", 곧 붉은 생살이다.",
+      "strongest_objection_ko": "מִחְיָה는 \"살아남\"이라는 말로 \"살아난 곳, 자국\" 따위로 풀린다.",
+      "current_opinion_ko": "한국어는 \"돋아 있다\", 영어는 \"patch\"로 풀어 옮긴다.",
+      "reconsider_if_ko": "24절의 같은 말과 맞춘다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.11",
+      "hebrew_sha256": "fc4912b37caac9728752b2508d831d3d116cab268922fadaee452e132625c0eb",
+      "translations": {
+        "ko": "그것은 그의 살갗에 있는 오래된 악성 피부병이다. 제사장은 그를 부정하다고 선언하여야 한다. 그를 격리하지는 않는다. 그는 부정하기 때문이다.",
+        "en": "it is chronic malignant skin disease on the skin of his body, and the priest is to pronounce him unclean. He is not to isolate him, because he is unclean."
+      },
+      "reason_ko": "격리는 판정을 기다리는 기간이므로 판정이 선 사람에게는 필요 없다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "열어 본 칠십인역은 \"그를 격리할 것이다\"로 되어 있다.",
+          "en": "The Septuagint text consulted reads \"and he shall isolate him.\""
+        }
+      ]
+    },
+    {
+      "id": "Lev.13.12",
+      "hebrew_sha256": "95e34d7acfb8c3385dccb8bcd666e51a152e07c8d336c9bb02d0ac97a8a0cc05",
+      "translations": {
+        "ko": "그러나 악성 피부병이 살갗에 온통 번져서, 제사장의 눈이 닿는 곳마다 그 병이 환부가 있는 사람의 온 살갗을 머리에서 발까지 덮었으면,",
+        "en": "But if the malignant skin disease breaks out all over the skin, so that the disease covers all the skin of the person with the mark, from his head to his feet, wherever the priest looks,"
+      },
+      "reason_ko": "\"번지다\"(פָּרַח)는 본디 \"싹트다, 피어나다\"이며 5절의 \"퍼지다\"와 다른 말이다.",
+      "strongest_objection_ko": "\"환부의 온 살갗\"의 환부도 4절과 같이 사람으로 읽는다.",
+      "current_opinion_ko": "두 동사를 \"번지다\"와 \"퍼지다\"로 구별한다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.13",
+      "hebrew_sha256": "ca8e12b26e8391134299bca8b07455ef4292d7bd5d1f9646e6a2e704b42365ec",
+      "translations": {
+        "ko": "제사장이 살펴보아 그 병이 그의 온몸을 덮었으면, 그는 환부가 있는 그 사람을 정결하다고 선언하여야 한다. 온통 하얗게 변하였으니 그는 정결하다.",
+        "en": "the priest is to examine him, and if the malignant skin disease has covered his whole body, he is to pronounce the person with the mark clean. All of it has turned white; he is clean."
+      },
+      "reason_ko": "온몸이 하얗게 되면 도리어 정결하다고 한다. 생살이 나타나면 다시 부정하다(14절).",
+      "strongest_objection_ko": "왜 그런지 본문은 까닭을 밝히지 않는다.",
+      "current_opinion_ko": "까닭을 덧붙이지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.14",
+      "hebrew_sha256": "5a99e976bcc88a2827dd6a621860283ce57582cb1bdfcc4c8e2831486fe3d45a",
+      "translations": {
+        "ko": "그러나 그에게 생살이 나타나는 날에는 그는 부정하게 된다.",
+        "en": "But on the day raw flesh appears on him, he will be unclean."
+      },
+      "reason_ko": "10절의 생살과 같은 말이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.15",
+      "hebrew_sha256": "3a801ebf12d30771667b43420791134263964922f62d6e1de8c4c62c984618af",
+      "translations": {
+        "ko": "제사장은 그 생살을 살펴보고 그를 부정하다고 선언하여야 한다. 그 생살은 부정하다. 그것은 악성 피부병이다.",
+        "en": "When the priest examines the raw flesh, he is to pronounce him unclean. The raw flesh is unclean; it is malignant skin disease."
+      },
+      "reason_ko": "생살이 부정의 표가 된다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "적힌 대로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.16",
+      "hebrew_sha256": "2406f4192b517f35290b430cde4c812496166655ecf57efd8d96338ddbf1bc30",
+      "translations": {
+        "ko": "그러나 그 생살이 다시 하얗게 변하면, 그는 제사장에게 가야 한다.",
+        "en": "Or if the raw flesh turns again and changes to white, he is to come to the priest,"
+      },
+      "reason_ko": "여기서는 데려오는 것이 아니라 스스로 간다.",
+      "strongest_objection_ko": "첫머리는 \"또는\"(אוֹ)이다.",
+      "current_opinion_ko": "한국어는 뜻의 흐름에 따라 \"그러나\"로, 영어는 \"Or\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.17",
+      "hebrew_sha256": "f12d4c3d9255b720ed67eec08e5db9f545c1192b21d40d0a0f51fa21815d1349",
+      "translations": {
+        "ko": "제사장이 그를 살펴보아 환부가 하얗게 변하였으면, 제사장은 환부가 있는 그 사람을 정결하다고 선언하여야 한다. 그는 정결하다.",
+        "en": "and the priest is to examine him, and if the mark has changed to white, the priest is to pronounce the person with the mark clean; he is clean."
+      },
+      "reason_ko": "13절의 판정으로 돌아간다.",
+      "strongest_objection_ko": "\"환부\"가 앞에서는 병난 자리, 뒤에서는 사람을 가리킨다.",
+      "current_opinion_ko": "뜻에 따라 나누어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.18",
+      "hebrew_sha256": "4959d143b23cbf8e05998715215df7abbc05eb30c8cb03f833a61143ea00db61",
+      "translations": {
+        "ko": "어떤 사람의 살갗에 종기가 났다가 나았는데,",
+        "en": "When there has been a boil on the skin of someone's body and it has healed,"
+      },
+      "reason_ko": "셋째 경우이다. שְׁחִין은 출애굽기 9:9의 \"종기\"이다.",
+      "strongest_objection_ko": "히브리어는 \"살, 그 살갗에 종기가 있고\"로 이음이 거칠다.",
+      "current_opinion_ko": "뜻이 통하게 옮기고 문장을 19절로 잇는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.19",
+      "hebrew_sha256": "d4053b98d6fd39aba72639d88db85a490f4643901a52f80a529067d66decefc3",
+      "translations": {
+        "ko": "그 종기 자리에 하얗게 부어오른 것이나 희고 불그스름한 번들거리는 얼룩이 생기면, 그것을 제사장에게 보여야 한다.",
+        "en": "and in the place of the boil there comes a white swelling or a reddish-white bright spot, it is to be shown to the priest."
+      },
+      "reason_ko": "אֲדַמְדָּם은 \"불그스름한\"으로 이 두 장(13-14장)에만 나온다.",
+      "strongest_objection_ko": "\"하얗고 붉은\"이 섞인 빛깔인지 두 빛깔인지 분명하지 않다. 끝의 동사는 남성형이어서 \"그가 제사장에게 보여야 한다\"로도 읽힌다.",
+      "current_opinion_ko": "섞인 빛깔로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.13.20",
+      "hebrew_sha256": "12bf7cf43be450ef89210b666fad209a5d78a6282af0dd0c47026304603e8f61",
+      "translations": {
+        "ko": "제사장이 살펴보아, 그것이 살갗보다 낮아 보이고 그 털이 하얗게 변하였으면, 제사장은 그를 부정하다고 선언하여야 한다. 그것은 종기 자리에 번진 악성 피부병의 환부이다.",
+        "en": "The priest is to examine it, and if it appears lower than the skin and its hair has turned white, the priest is to pronounce him unclean. It is a mark of malignant skin disease; it has broken out in the boil."
+      },
+      "reason_ko": "3절의 \"깊다\"(עָמֹק)가 여기서는 \"낮다\"(שָׁפָל)로 바뀌었다.",
+      "strongest_objection_ko": "두 말이 같은 증상을 가리키는지 밝히지 않는다.",
+      "current_opinion_ko": "두 말을 구별하여 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
