@@ -1,0 +1,366 @@
+{
+  "unit_id": "lev.14.20-38",
+  "state": "unadopted_model_prep",
+  "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+  "model_identity": {
+    "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+    "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+  },
+  "executed_at_utc": "2026-12-29T20:14:23Z",
+  "packet_ref": {
+    "packet": "automation/church-prep/lev.14.20-38.packet.json",
+    "source": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+      "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+      "rights": {
+        "text": "Westminster Leningrad Codex — public domain",
+        "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+      }
+    }
+  },
+  "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+  "textual_basis": {
+    "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+    "variant_questions": [
+      {
+        "verses": "Lev.14.20",
+        "question_ko": "열어 본 칠십인역에는 \"주 앞에서\"(ἔναντι κυρίου)가 더 있다."
+      },
+      {
+        "verses": "Lev.14.29",
+        "question_ko": "MT \"그를 위하여 속죄하려고\"(목적) 대 열어 본 칠십인역 \"제사장이 그를 위하여 속죄할 것이다\"."
+      },
+      {
+        "verses": "Lev.14.30-31",
+        "question_ko": "MT 31절 첫머리의 \"그의 힘이 미치는 것을\"은 30절 끝말과 겹친다. 열어 본 칠십인역에는 한 번만 있다."
+      },
+      {
+        "verses": "Lev.14.34",
+        "question_ko": "MT \"가나안 땅\" 대 열어 본 칠십인역 \"가나안 사람들의 땅\"(τὴν γῆν τῶν Χαναναίων). MT \"집에\"(단수) 대 칠십인역 \"집들에\"(ἐν ταῖς οἰκίαις)."
+      },
+      {
+        "verses": "Lev.14.37",
+        "question_ko": "MT의 뜻이 확실하지 않은 שְׁקַעֲרוּרֹת 자리에 열어 본 칠십인역은 \"우묵한 곳들\"(κοιλάδας)이라고 한다."
+      }
+    ],
+    "witnesses_opened": [
+      {
+        "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+        "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+        "accessed_utc": "2026-12-29T20:12:00.688072+00:00",
+        "excerpt": "Lev.14.21 ואם דל הוא ואין ידו משגת ולקח כבש אחד אשם לתנופה לכפר עליו ועשרון סלת אחד בלול בשמן למנחה … ; Lev.14.31 את אשר תשיג ידו את האחד חטאת ואת האחד עלה על המנחה וכפר הכהן על המטהר לפני יהוה ; Lev.14.34 כי תבאו אל ארץ כנען אשר אני נתן לכם לאחזה ונתתי נגע צרעת בבית ארץ אחזתכם ; Lev.14.37 וראה את הנגע והנה הנגע בקירת הבית שקערורת ירקרקת או אדמדמת ומראיהן שפל מן הקיר (accents and vowels omitted)",
+        "via": "packet written by tools/church_next.py (pinned commit)"
+      },
+      {
+        "name": "Septuagint Greek text, Lev 14 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+        "url": "https://ebible.org/grcbrent/LEV14.htm",
+        "accessed_utc": "2026-12-29T20:11:03Z",
+        "excerpt": "20 καὶ τὴν θυσίαν ἐπὶ τὸ θυσιαστήριον ἔναντι κυρίου ; 29 καὶ ἐξιλάσεται περὶ αὐτοῦ ὁ ἱερεὺς ἔναντι Κυρίου ; 30 καθότι εὗρεν αὐτοῦ ἡ χεὶρ ; 31 τὴν μίαν περὶ ἁμαρτίας, καὶ τὴν μίαν εἰς ὁλοκαύτωμα σὺν τῇ θυσίᾳ ; 34 ὡς ἂν εἰσέλθητε εἰς τὴν γῆν τῶν Χαναναίων … καὶ δώσω ἁφὴν λέπρας ἐν ταῖς οἰκίαις ; 37 κοιλάδας χλωριζούσας, ἢ πυῤῥιζούσας",
+        "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+      }
+    ],
+    "assessment_ko": "모든 절에서 MT를 따른다. 31절 첫머리의 겹친 말은 같은 말을 두 번 쓴 필사 실수일 가능성이 있으나, MT에 있는 말이므로 본문에 살리고 각주로 알린다. 나머지 차이는 기록만 한다.",
+    "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+  },
+  "self_review": [
+    {
+      "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:31 \"가운데\"는 목적어와 어긋남, 노트의 근거",
+        "14:30 en \"he\"의 모호함",
+        "14:36 노트의 단정",
+        "칠십인역 연 시각이 맡은 시각보다 앞섬"
+      ],
+      "fixed": [
+        "고침",
+        "고침",
+        "고침",
+        "장마다 한 번 내려받아 다시 쓴 것임을 밝힘"
+      ]
+    },
+    {
+      "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+      "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+      "findings_ko": [
+        "14:36 ko 주어",
+        "14:31 (A와 같은 지적)"
+      ],
+      "fixed": [
+        "고침",
+        "고침"
+      ]
+    }
+  ],
+  "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+  "verses": [
+    {
+      "id": "Lev.14.20",
+      "hebrew_sha256": "2e61d585a863f471ae1ae4abf852a01e05bebe13f13a57d3c80b5f88cc90e53c",
+      "translations": {
+        "ko": "제사장은 번제물과 곡식 제물을 제단에 올려야 한다. 제사장이 그를 위하여 속죄하면 그는 정결하게 될 것이다.",
+        "en": "The priest is to offer up the burnt offering and the grain offering on the altar. The priest is to make atonement for him, and he will be clean."
+      },
+      "reason_ko": "여드레째 의식의 마무리이다. \"정결하게 되다\"가 8, 9절에 이어 마지막으로 나온다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "출애굽기 40:29의 \"올리다\"와 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.21",
+      "hebrew_sha256": "095694a47d71af938e6883a0dcddd2ec42fabcf17488734e759c2f2e3acc74d5",
+      "translations": {
+        "ko": "그러나 그가 가난하여 그의 힘이 거기에 미치지 못하면, 그는 자기를 위하여 속죄하도록 흔들어 바칠 속건제물로 어린 숫양 한 마리와, 곡식 제물로 기름을 섞은 고운 가루 십분의 일 에바와, 기름 한 록을 가져와야 한다.",
+        "en": "But if he is poor and cannot afford these, he is to take one male lamb as a guilt offering to be waved, to make atonement for him, and one-tenth of an ephah of fine flour mixed with oil for a grain offering, and a log of oil,"
+      },
+      "reason_ko": "양 세 마리가 한 마리로, 가루 십분의 삼이 십분의 일로 준다. 속건제물의 어린 숫양과 기름은 그대로이다.",
+      "strongest_objection_ko": "\"그의 힘이 미치지 못하다\"는 \"그의 손이 미치지 못하다\"이다(5:11). 에바는 적혀 있지 않다.",
+      "current_opinion_ko": "5:11과 10절에 맞추어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "히브리어는 \"십분의 하나\"이며, 에바의 십분의 하나로 본다.",
+          "en": "The Hebrew says \"one tenth,\" taken as a tenth of an ephah."
+        }
+      ]
+    },
+    {
+      "id": "Lev.14.22",
+      "hebrew_sha256": "e7df6b89046068ad92ce4871d5f7275d55cf1c119d203d00aaa6d171b2ce6420",
+      "translations": {
+        "ko": "그리고 그의 힘이 미치는 대로 산비둘기 두 마리나 집비둘기 새끼 두 마리를 가져와야 한다. 한 마리는 속죄제물이, 한 마리는 번제물이 된다.",
+        "en": "and two turtledoves or two young pigeons, such as he can afford; one is to be a sin offering and the other a burnt offering."
+      },
+      "reason_ko": "5:7, 12:8과 같은 틀이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "앞 장들과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.23",
+      "hebrew_sha256": "6543fe938299c3dc0d6e451008c9bf64a5625d893afa09743880608393aa7345",
+      "translations": {
+        "ko": "여덟째 날에 그는 자기를 정결하게 하려고 그것들을 회막 어귀, 여호와 앞으로, 제사장에게 가져와야 한다.",
+        "en": "On the eighth day he is to bring them for his cleansing to the priest, to the entrance of the tent of meeting, before YHWH."
+      },
+      "reason_ko": "10-11절과 짝을 이룬다.",
+      "strongest_objection_ko": "\"여덟째 날\"과 \"정결하게 하려고\"의 이음은 \"그의 정결함의 여덟째 날에\"로도 읽을 수 있다.",
+      "current_opinion_ko": "목적으로 읽는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.24",
+      "hebrew_sha256": "7a8461baf0f0b959ecc02cc99c5ac3a2d83bffe195721a913769e2b3ceb2e1f6",
+      "translations": {
+        "ko": "제사장은 속건제물의 어린 양과 기름 한 록을 가져다가, 그것들을 여호와 앞에서 흔들어 바치는 제물로 흔들어야 한다.",
+        "en": "The priest is to take the lamb of the guilt offering and the log of oil, and the priest is to wave them as a wave offering before YHWH."
+      },
+      "reason_ko": "12절과 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "12절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "12절을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.25",
+      "hebrew_sha256": "0f752365af49925c52469c71ab7974d4dcb2fc4a1e3c2de28f8676a018af5b61",
+      "translations": {
+        "ko": "그는 속건제물의 어린 양을 잡아야 한다. 제사장은 그 속건제물의 피를 얼마쯤 가져다가, 정결하게 될 사람의 오른쪽 귓불과 오른손 엄지와 오른발 엄지에 발라야 한다.",
+        "en": "He is to slaughter the lamb of the guilt offering, and the priest is to take some of the blood of the guilt offering and put it on the lobe of the right ear of the one who is to be cleansed, on the thumb of his right hand, and on the big toe of his right foot."
+      },
+      "reason_ko": "13-14절과 짝을 이룬다.",
+      "strongest_objection_ko": "잡는 이는 단수 \"그\"로 누구인지 분명하지 않다.",
+      "current_opinion_ko": "14절과 같은 말로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.26",
+      "hebrew_sha256": "f3c15c133daf3766cd3db24faf572d8c91642ca1db19d6082cfed2aa85e04e05",
+      "translations": {
+        "ko": "제사장은 그 기름을 얼마쯤 자기 왼 손바닥에 부어야 한다.",
+        "en": "Some of the oil the priest is to pour into the palm of the priest's own left hand,"
+      },
+      "reason_ko": "15절과 짝을 이룬다.",
+      "strongest_objection_ko": "히브리어는 15절과 같이 \"제사장의 왼 손바닥에\"이다.",
+      "current_opinion_ko": "15절과 같이 자기 손으로 읽는다.",
+      "reconsider_if_ko": "15절을 고치면 함께 고친다.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.27",
+      "hebrew_sha256": "710e081da1702b080f350477c8a9538ac228d3e0bc360cdf5aa1b6934f6463c8",
+      "translations": {
+        "ko": "제사장은 오른손 손가락으로 왼 손바닥에 있는 기름을 얼마쯤 여호와 앞에 일곱 번 뿌려야 한다.",
+        "en": "and with his right finger the priest is to sprinkle some of the oil that is in his left palm seven times before YHWH."
+      },
+      "reason_ko": "16절과 짝을 이루나 \"담그다\"가 없다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "없는 말을 채우지 않는다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.28",
+      "hebrew_sha256": "3a842fc992f70f6256735c7cbcd9a9f3ebe92cfbe7cd7f4366e10bbf61a1f7ee",
+      "translations": {
+        "ko": "제사장은 손바닥에 있는 기름을 얼마쯤 정결하게 될 사람의 오른쪽 귓불과 오른손 엄지와 오른발 엄지에, 곧 속건제물의 피가 있는 자리 위에 발라야 한다.",
+        "en": "The priest is to put some of the oil that is in his palm on the lobe of the right ear of the one who is to be cleansed, on the thumb of his right hand, and on the big toe of his right foot, on the place of the blood of the guilt offering."
+      },
+      "reason_ko": "17절의 \"피 위에\"가 여기서는 \"피의 자리 위에\"이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "다른 말을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.29",
+      "hebrew_sha256": "39a48d2a2a9a35981a2b87847edbd3ca0ff84d4b07e2305ea37f2088a0fc0394",
+      "translations": {
+        "ko": "제사장의 손바닥에 남은 기름은, 여호와 앞에서 그를 위하여 속죄하려고, 정결하게 될 사람의 머리에 발라야 한다.",
+        "en": "What is left of the oil that is in the priest's palm he is to put on the head of the one who is to be cleansed, to make atonement for him before YHWH."
+      },
+      "reason_ko": "18절의 말이 여기서는 목적의 꼴(לְכַפֵּר)로 이어진다.",
+      "strongest_objection_ko": "기름을 바르는 일과 속죄가 18절보다 더 가깝게 이어진다.",
+      "current_opinion_ko": "목적의 꼴을 살려 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.30",
+      "hebrew_sha256": "9e9e3e0de645b8bf214092bd517cc7c1199bffa08cdaac33d5670c16557bd8da",
+      "translations": {
+        "ko": "제사장은 산비둘기나 집비둘기 새끼 가운데서, 곧 정결하게 될 사람의 힘이 미치는 것 가운데서 한 마리를 드려야 한다.",
+        "en": "The priest is to offer one of the turtledoves or of the young pigeons, from what the person can afford,"
+      },
+      "reason_ko": "22절의 새들을 가리킨다. 드리는 이는 제사장, \"그의 힘\"은 정결하게 될 사람의 힘이다.",
+      "strongest_objection_ko": "한 문장에 두 \"그\"가 있어 헷갈릴 수 있다.",
+      "current_opinion_ko": "두 \"그\"를 모두 밝힌다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.31",
+      "hebrew_sha256": "4762955a74e173361902b650f44afa60b873997147bfa3538fe5bc984dff1759",
+      "translations": {
+        "ko": "곧 그의 힘이 미치는 것을, 한 마리는 속죄제물로, 한 마리는 번제물로 곡식 제물과 함께 드려야 한다. 이렇게 제사장은 여호와 앞에서 정결하게 될 사람을 위하여 속죄하여야 한다.",
+        "en": "what he can afford, the one as a sin offering and the other as a burnt offering, together with the grain offering. So the priest is to make atonement before YHWH for the one who is to be cleansed."
+      },
+      "reason_ko": "30절의 \"한 마리\"가 여기서 두 마리로 풀린다.",
+      "strongest_objection_ko": "첫머리의 \"그의 힘이 미치는 것을\"은 30절 끝말과 겹쳐 문장이 거칠다. 같은 말을 두 번 쓴 필사 실수일 가능성이 있다. עַל은 \"곡식 제물에 더하여\"로도 읽힌다.",
+      "current_opinion_ko": "MT에 있는 말을 살린다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"그의 힘이 미치는 것\"이 30절과 31절에 겹쳐 나온다. 열어 본 칠십인역에는 한 번만 있다.",
+          "en": "\"What he can afford\" is repeated in verses 30 and 31; the Septuagint text consulted has it only once."
+        }
+      ]
+    },
+    {
+      "id": "Lev.14.32",
+      "hebrew_sha256": "af6c5f6757ace52462f06b66714caf0e4f3e68e27e77f28a67239e13fe7aac87",
+      "translations": {
+        "ko": "이것이 악성 피부병의 환부가 있는데 자기를 정결하게 하는 데에 드는 것에 힘이 미치지 못하는 사람에 관한 법이다.\"",
+        "en": "This is the law for the one who has a mark of malignant skin disease and who cannot afford what is needed for his cleansing.\""
+      },
+      "reason_ko": "21절부터의 경우를 맺는다.",
+      "strongest_objection_ko": "히브리어는 \"그의 정결함에서 그의 손이 미치지 못하는 사람\"이다. \"드는 것\"은 풀이이다.",
+      "current_opinion_ko": "뜻으로 풀어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.33",
+      "hebrew_sha256": "940742080c8783db0a7a475a03fcfd88f28d3bd374e6e5e64dac3565c3dbf5d9",
+      "translations": {
+        "ko": "여호와께서 모세와 아론에게 말씀하셨다.",
+        "en": "YHWH spoke to Moses and to Aaron, saying,"
+      },
+      "reason_ko": "사람과 옷에 이어 집에 생기는 것을 다룬다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "13:1과 똑같이 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.34",
+      "hebrew_sha256": "9e31ae10409b17aa9143b8649ddd2dc652fbd17c03cf05207c37a4868efe26e5",
+      "translations": {
+        "ko": "\"내가 너희에게 소유로 주는 가나안 땅에 너희가 들어갔을 때에, 내가 너희 소유의 땅에 있는 어떤 집에 악성 곰팡이의 얼룩이 생기게 하면,",
+        "en": "\"When you come into the land of Canaan, which I am giving you as a possession, and I put a mark of malignant mold on a house in the land you possess,"
+      },
+      "reason_ko": "광야의 천막이 아니라 앞으로 살 집을 내다본다. 13:47과 같이 \"악성 곰팡이\"로 옮긴다.",
+      "strongest_objection_ko": "여호와께서 \"내가 준다\"(נָתַתִּי)고 하신다. 벌이라고는 적혀 있지 않다.",
+      "current_opinion_ko": "여호와의 일로 적힌 것을 누그러뜨리지 않고 옮긴다.",
+      "reconsider_if_ko": "채택본이 사람과 옷과 집에 한 가지 말을 쓰기로 하면 함께 고친다.",
+      "footnote_candidates": [
+        {
+          "ko": "\"악성 곰팡이\"는 앞에서 \"악성 피부병\"으로 옮긴 것과 같은 히브리어 \"차라아트\"이다.",
+          "en": "\"Malignant mold\" translates the same Hebrew word, tsaraat, rendered \"malignant skin disease\" above."
+        }
+      ]
+    },
+    {
+      "id": "Lev.14.35",
+      "hebrew_sha256": "793886949092bf10e2b6736e62f33386296ca2db001c5c6d782c5795d199b851",
+      "translations": {
+        "ko": "그 집의 주인은 가서 제사장에게 '제가 보니 집에 얼룩 같은 것이 있습니다' 하고 알려야 한다.",
+        "en": "the owner of the house is to come and tell the priest, saying, 'Something like a mark has appeared to me in the house.'"
+      },
+      "reason_ko": "주인은 \"얼룩 같은 것\"이라고만 말하고, 판정은 제사장이 한다.",
+      "strongest_objection_ko": "히브리어는 \"얼룩 같은 것이 집에서 나에게 보였다\"이다.",
+      "current_opinion_ko": "한국어는 \"제가 보니\"로 풀어 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.36",
+      "hebrew_sha256": "3b86972d1c29073d2ad1d533b8091ca8820a59d2e37a3fbf3856d840dded0c21",
+      "translations": {
+        "ko": "제사장은 자기가 얼룩을 살펴보러 들어가기 전에 집을 비우라고 명령하여, 집 안에 있는 것은 아무것도 부정하게 되지 않게 하여야 한다. 그 뒤에 제사장은 집을 살펴보러 들어가야 한다.",
+        "en": "The priest is to order the house to be emptied before the priest goes in to examine the mark, so that nothing in the house becomes unclean. After that the priest is to go in to examine the house."
+      },
+      "reason_ko": "판정이 있어야 부정하게 되는 것으로 보인다. 판정에 앞서 물건을 옮겨 건지게 한다.",
+      "strongest_objection_ko": "히브리어는 \"모든 것이 부정하게 되지 않도록\"으로, \"아무것도 … 않도록\"의 뜻이다.",
+      "current_opinion_ko": "뜻으로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    },
+    {
+      "id": "Lev.14.37",
+      "hebrew_sha256": "d8a9e223e1f48c0f0bce0310efc33dd6f8f8ca2263643dac0889031d9355facc",
+      "translations": {
+        "ko": "그가 얼룩을 살펴보아, 집의 벽들에 있는 얼룩이 푸르스름하거나 불그스름한 우묵한 자국들이고 벽면보다 낮아 보이면,",
+        "en": "He is to examine the mark, and if the mark on the walls of the house consists of greenish or reddish hollows, and they appear lower than the surface of the wall,"
+      },
+      "reason_ko": "빛깔은 13:49, 깊이는 13:20의 잣대와 같다.",
+      "strongest_objection_ko": "שְׁקַעֲרוּרֹת는 성경에서 여기에만 나온다. \"우묵한 곳\"으로 짐작한다. 끝의 שָׁפָל은 \"낮다\"이다.",
+      "current_opinion_ko": "13:20과 같이 \"낮아 보이다\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": [
+        {
+          "ko": "\"우묵한 자국들\"로 옮긴 히브리어는 성경에서 여기에만 나오며 정확한 뜻은 확실하지 않다.",
+          "en": "The Hebrew rendered \"hollows\" occurs only here, and its exact meaning is uncertain."
+        }
+      ]
+    },
+    {
+      "id": "Lev.14.38",
+      "hebrew_sha256": "75d044d16208f40bfba3899040df5d48adb3dd98de043cf20c5b0c3a6aee6f49",
+      "translations": {
+        "ko": "제사장은 그 집에서 나와 집 어귀로 가서, 그 집을 이레 동안 닫아 두어야 한다.",
+        "en": "the priest is to go out of the house to the entrance of the house, and shut up the house for seven days."
+      },
+      "reason_ko": "13:4의 \"격리하다\", 13:50의 \"따로 두다\"와 같은 동사(הִסְגִּיר)이다.",
+      "strongest_objection_ko": "히브리어 본문은 분명하다.",
+      "current_opinion_ko": "집에는 \"닫아 두다/shut up\"로 옮긴다.",
+      "reconsider_if_ko": "없음.",
+      "footnote_candidates": []
+    }
+  ]
+}
