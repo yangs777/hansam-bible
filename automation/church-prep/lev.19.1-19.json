@@ -1,0 +1,405 @@
+{
+ "unit_id": "lev.19.1-19",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:23:35Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.19.1-19.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.19.2",
+    "question_ko": "MT는 \"온 회중\"이나 열어 본 칠십인역에는 \"온\"이 없다."
+   },
+   {
+    "verses": "Lev.19.3",
+    "question_ko": "MT는 \"자기 어머니와 자기 아버지\"의 차례이나 열어 본 칠십인역은 \"자기 아버지와 자기 어머니\"이다."
+   },
+   {
+    "verses": "Lev.19.16",
+    "question_ko": "MT의 \"헐뜯고 다니다\"(הלך רכיל)에서 열어 본 칠십인역은 \"속임수로 다니다\"(πορεύσῃ δόλῳ)로 옮겼다. 번역의 차이일 수 있으며 다른 히브리어 본문의 증거로 단정하지 않는다."
+   },
+   {
+    "verses": "Lev.19.17",
+    "question_ko": "열어 본 칠십인역은 끝을 \"그 때문에 죄를 지지 않을 것이다\"(διʼ αὐτὸν)로 옮겨 MT의 \"그 때문에/그 위에\"(עָלָיו) 가운데 앞의 뜻을 택하였다."
+   },
+   {
+    "verses": "Lev.19.19",
+    "question_ko": "MT의 \"네 밭\"에서 열어 본 칠십인역은 \"네 포도원\"으로 읽는다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:20:58.530153+00:00",
+    "excerpt": "Lev.19.2 דבר אל כל עדת בני ישראל ואמרת אלהם קדשים תהיו כי קדוש אני יהוה אלהיכם ; Lev.19.3 איש אמו ואביו תיראו ואת שבתתי תשמרו אני יהוה אלהיכם ; Lev.19.16 לא תלך רכיל בעמיך לא תעמד על דם רעך אני יהוה ; Lev.19.17 לא תשנא את אחיך בלבבך הוכח תוכיח את עמיתך ולא תשא עליו חטא ; Lev.19.19 את חקתי תשמרו בהמתך לא תרביע כלאים שדך לא תזרע כלאים ובגד כלאים שעטנז לא יעלה עליך (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 19 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV19.htm",
+    "accessed_utc": "2026-12-30T12:17:46Z",
+    "excerpt": "2 λάλησον τῇ συναγωγῇ τῶν υἱῶν Ἰσραὴλ ; 3 Ἕκαστος πατέρα αὐτοῦ καὶ μητέρα αὐτοῦ φοβείσθω ; 16 Οὐ πορεύσῃ δόλῳ ἐν τῷ ἔθνει σου ; 17 Οὐ μισήσεις τὸν ἀδελφόν σου τῇ διανοίᾳ σου … καὶ οὐ λήψῃ διʼ αὐτὸν ἁμαρτίαν ; 19 καὶ τὸν ἀμπελῶνά σου οὐ κατασπερεῖς διάφορον",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 3절의 차례는 출애굽기 20:12에 맞춘 것일 수 있고, 19절의 \"포도원\"은 비슷한 다른 규정에 맞춘 것일 수 있으나 확정하지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "19:17 ko는 결과, en은 명령",
+    "19:8 \"죄벌/iniquity\"의 설명이 없음"
+   ],
+   "fixed": [
+    "en을 결과로 고침",
+    "각주를 더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "19:3 각주 ko/en 내용이 다름",
+    "19:4 각주 문장",
+    "19:17 ko \"그 때문에\"가 모호함",
+    "19:17 다른 읽기가 각주에 없음",
+    "19:17 \"반드시/plainly\"",
+    "19:16-17 칠십인역 번역 차이를 이문처럼 적음",
+    "19:19 신명기 22:11 풀이의 \"짜다\"",
+    "19:19 \"두 종류\"의 되풀이가 보이지 않음"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "en을 surely로 고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.19.1",
+   "hebrew_sha256": "8a677671f3cd70495f14670b40d5e5b8e48549372d40358bf4bf01cb5b6e0915",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": "복합 표시(complex_markup)는 OSHB의 편집 주석(n=\"1\") 때문이다. 레닌그라드 사본에서 꼴의 타당성에 의문이 있을 수 있는 곳에 BHS와 같은 꼴을 두었다고 알릴 뿐이며, 케티브/케레가 아니다. 패킷의 히브리어에는 절 끝 표시(소프 파수크)가 보이지 않는다. 번역의 뜻에는 영향이 없다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.19.2",
+   "hebrew_sha256": "c78109d335ab3e64192118feb34c5da7367dc3ca3d502510e89da2b18bd5a267",
+   "translations": {
+    "ko": "\"이스라엘 자손의 온 회중에게 말하여 그들에게 일러라. '너희는 거룩한 사람이 되어라. 나 여호와 너희 하나님이 거룩하기 때문이다.",
+    "en": "\"Speak to the whole congregation of the children of Israel and say to them: You are to be holy, for I, YHWH your God, am holy."
+   },
+   "reason_ko": "11:44-45의 말과 이어지며 이 장 전체의 머리말이다. \"회중\"(עֵדָה)은 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "\"거룩한 사람이 되어라\"의 \"사람\"은 히브리어에 없다.",
+   "current_opinion_ko": "11:44의 용어를 그대로 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.19.3",
+   "hebrew_sha256": "a80a3a968c57dc8c6155a295dd45cc41aab6998fc8cca4e81e8f29059bbaff52",
+   "translations": {
+    "ko": "너희는 저마다 자기 어머니와 아버지를 두려워하고, 내 안식일들을 지켜라. 나는 너희 하나님 여호와이다.",
+    "en": "Each of you is to revere his mother and his father, and you are to keep my Sabbaths. I am YHWH your God."
+   },
+   "reason_ko": "\"야레\"(יָרֵא)는 14, 30, 32절에도 나오는 \"두려워하다\"이다. 어머니가 먼저 나온다.",
+   "strongest_objection_ko": "부모를 \"두려워하다\"는 무서워하다로 들릴 수 있다. \"공경하다\"는 출애굽기 20:12의 다른 동사이다.",
+   "current_opinion_ko": "같은 동사임을 보이려고 \"두려워하다\"로 두고 각주로 풀이한다. 영어는 \"revere\"이다.",
+   "reconsider_if_ko": "채택 본문에서 부모에게는 \"경외하다\"를 쓰기로 할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"두려워하고\"는 히브리어 그대로이며, 어려워하고 공경한다는 뜻이다.",
+     "en": "\"Revere\" is literally \"fear,\" that is, hold in awe and honor."
+    }
+   ]
+  },
+  {
+   "id": "Lev.19.4",
+   "hebrew_sha256": "4484f985f9014daacf56c4b35bbf6bbad9e0ef80610a0f5618b2005b5f025635",
+   "translations": {
+    "ko": "너희는 헛된 신들에게로 돌아서지 말고, 너희를 위하여 부어 만든 신들을 만들지 마라. 나는 너희 하나님 여호와이다.",
+    "en": "Do not turn to worthless gods, and do not make for yourselves gods of cast metal. I am YHWH your God."
+   },
+   "reason_ko": "\"엘릴림\"(אֱלִילִים)은 우상을 낮추어 이르는 말로 \"헛된 것\"의 뜻이 담긴 것으로 이해된다. \"부어 만든 신들\"은 출애굽기 34:17과 맞춘다.",
+   "strongest_objection_ko": "\"우상들\"로 옮기는 것이 더 익숙하다.",
+   "current_opinion_ko": "낱말의 낮추는 뜻을 드러내고 각주에 \"우상\"을 둔다.",
+   "reconsider_if_ko": "채택 본문에서 이 말을 \"우상\"으로 통일할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"헛된 신들\"은 \"우상들\"로도 옮길 수 있다.",
+     "en": "\"Worthless gods\" may also be \"idols.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.19.5",
+   "hebrew_sha256": "60ee421ef87e944e9401aa296a2bf85d004894cfff0e0b81fb2d59f950720142",
+   "translations": {
+    "ko": "너희가 여호와께 화목제물을 바칠 때에는, 너희가 받아들여지도록 바쳐라.",
+    "en": "When you sacrifice a sacrifice of peace offerings to YHWH, sacrifice it so that you may be accepted."
+   },
+   "reason_ko": "\"리르초네켐\"(לִרְצֹנְכֶם)은 1:3의 \"받아들여지도록\"과 같은 낱말이다.",
+   "strongest_objection_ko": "\"너희가 원하는 대로, 스스로 원하여\"로도 읽을 수 있다.",
+   "current_opinion_ko": "1:3과 맞추고 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"너희가 스스로 원하여 바쳐라.\"",
+     "en": "Or \"sacrifice it of your own free will.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.19.6",
+   "hebrew_sha256": "87beefac20a6d22d3c3141e33b74b9694ad46d58cfa9cfec7773762beaa57396",
+   "translations": {
+    "ko": "그것은 너희가 바친 날과 그 이튿날에 먹어야 하고, 셋째 날까지 남은 것은 불에 태워야 한다.",
+    "en": "It is to be eaten on the day you sacrifice it and on the next day, and what is left until the third day is to be burned with fire."
+   },
+   "reason_ko": "7:16-17의 규정과 같다. \"태우다\"(שָׂרַף)도 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "용어를 7장과 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.19.7",
+   "hebrew_sha256": "b5e1293496ac8e2f0ab6accd437c7898941ec20d4958084f2438013b8b825faf",
+   "translations": {
+    "ko": "만일 셋째 날에 그것을 조금이라도 먹으면, 그것은 더러운 것이며, 받아들여지지 않을 것이다.",
+    "en": "If any of it is eaten on the third day, it is tainted; it will not be accepted."
+   },
+   "reason_ko": "\"피굴\"(פִּגּוּל)은 7:18과 같이 \"더러운 것/tainted\"으로 옮긴다.",
+   "strongest_objection_ko": "\"조금이라도\"는 동사를 겹쳐 쓴 강조를 푼 것이다.",
+   "current_opinion_ko": "7:18의 처리와 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"더러운 것\"으로 옮긴 히브리어 \"피굴\"은 못 쓰게 된 제물 고기를 가리키며, 여기서는 제때를 넘긴 고기이다.",
+     "en": "The Hebrew piggul, rendered \"tainted,\" refers to sacrificial flesh made unfit, here by being kept too long."
+    }
+   ]
+  },
+  {
+   "id": "Lev.19.8",
+   "hebrew_sha256": "04445386c0e2b837ad9ca2e0c0c457422bf96a8e4ca6376daab13bd8cac0642c",
+   "translations": {
+    "ko": "그것을 먹는 사람은 자기 죄벌을 져야 한다. 그가 여호와의 거룩한 것을 더럽혔기 때문이다. 그 사람은 자기 백성에게서 끊어질 것이다.",
+    "en": "Whoever eats it is to bear his iniquity, for he has profaned what is holy to YHWH; that person is to be cut off from his people."
+   },
+   "reason_ko": "\"먹는 이들\"은 복수이나 이어지는 말은 단수이다. \"더럽히다/profane\"(חִלֵּל)은 거룩한 것을 속되게 한다는 뜻으로 18:21과 맞춘다.",
+   "strongest_objection_ko": "\"더럽히다\"는 \"부정하게 하다\"(טִמֵּא)와 한국어에서 가깝게 들린다.",
+   "current_opinion_ko": "18:21, 출애굽기 31:14와 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"자기 죄벌을 져야 한다\"는 히브리어로 \"자기 죄악을 질 것이다\"이다. 여기서 \"죄악\"은 그 벌까지 포함한다.",
+     "en": "\"He is to bear his iniquity\" is literal; \"iniquity\" here includes its punishment."
+    }
+   ]
+  },
+  {
+   "id": "Lev.19.9",
+   "hebrew_sha256": "252fb10a63e15ce2287f2717ceebca3b1e265c0ba462b37e24f49428824c7349",
+   "translations": {
+    "ko": "너희가 너희 땅의 곡식을 거둘 때에, 네 밭의 구석까지 다 거두지 말고, 거두다가 떨어진 이삭도 줍지 마라.",
+    "en": "When you reap the harvest of your land, you are not to reap to the very edge of your field, and you are not to gather the gleanings of your harvest."
+   },
+   "reason_ko": "\"페아\"(פֵּאָה)는 \"가장자리, 구석\"이며 27절의 머리와 수염의 \"가장자리\"와 같은 낱말이다. \"너희\"에서 \"너\"로 바뀐다.",
+   "strongest_objection_ko": "\"구석\"은 네 귀퉁이로 좁게 들릴 수 있다.",
+   "current_opinion_ko": "\"구석\"으로 두되 영어는 \"edge\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.19.10",
+   "hebrew_sha256": "ec70dec702f02a02d72b2f98358669f1c2c41bdf90c5a0e0c2fd8e47ec09fdc0",
+   "translations": {
+    "ko": "네 포도원도 남김없이 따지 말고, 네 포도원에 떨어진 포도도 줍지 마라. 가난한 이와 나그네를 위하여 그것들을 남겨 두어라. 나는 너희 하나님 여호와이다.",
+    "en": "You are not to strip your vineyard bare, and you are not to gather the fallen grapes of your vineyard; leave them for the poor and for the sojourner. I am YHWH your God."
+   },
+   "reason_ko": "\"가난한 이\"는 출애굽기 22:24와, \"나그네\"는 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "\"올렐\"(עוֹלֵל)은 한 번 딴 뒤에 다시 뒤져 따는 일을 가리키는 것으로 보인다.",
+   "current_opinion_ko": "\"남김없이 따다\"로 옮겨 뜻을 드러낸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.19.11",
+   "hebrew_sha256": "cbbb4a13ebce8e90432f01d366c933870b734b05f7d154d099c10d35f4a11ce0",
+   "translations": {
+    "ko": "너희는 도둑질하지 말고, 속이지 말고, 서로 거짓말하지 마라.",
+    "en": "You are not to steal, and you are not to deceive, and you are not to lie to one another."
+   },
+   "reason_ko": "세 금지가 나란히 있다. \"속이다\"(כִּחֵשׁ)는 5:21-22와 맞춘다. \"서로\"는 \"사람이 자기 이웃에게\"이다.",
+   "strongest_objection_ko": "\"자기 이웃에게\"를 드러낼 수도 있다.",
+   "current_opinion_ko": "뜻이 같으므로 \"서로\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.19.12",
+   "hebrew_sha256": "b7b2b592c1b7da881b08252265023377be4ff979d7d9caaf9c7f18c674658688",
+   "translations": {
+    "ko": "너희는 내 이름으로 거짓 맹세하지 마라. 그러면 네가 네 하나님의 이름을 더럽히게 된다. 나는 여호와이다.",
+    "en": "You are not to swear falsely by my name and so profane the name of your God. I am YHWH."
+   },
+   "reason_ko": "거짓 맹세가 곧 하나님의 이름을 더럽히는 일이라고 한다. 18:21의 말과 맞춘다. \"너희\"에서 \"너\"로 바뀐다.",
+   "strongest_objection_ko": "뒷말은 \"네 하나님의 이름을 더럽히지 마라\"는 또 하나의 금지로도 읽을 수 있다.",
+   "current_opinion_ko": "앞말의 결과로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.19.13",
+   "hebrew_sha256": "ca72f1c6f5523771e8e11101796eed0663b58b9a02c4bbe67f20b5ce02770c37",
+   "translations": {
+    "ko": "네 이웃을 억누르지 말고, 빼앗지 마라. 품꾼의 품삯을 아침까지 네게 묵혀 두지 마라.",
+    "en": "You are not to extort from your neighbor, and you are not to rob. The wages of a hired worker are not to stay with you overnight until morning."
+   },
+   "reason_ko": "\"아샤크\"(עָשַׁק)는 5:21에서 \"억눌러 빼앗다/extort\"로 옮긴 말이며, 뒤의 \"빼앗다\"(גָּזַל)와 구별하려고 한국어는 \"억누르다\"로 둔다.",
+   "strongest_objection_ko": "한국어 \"억누르다\"에는 재물을 빼앗는 뜻이 덜 드러난다.",
+   "current_opinion_ko": "바로 뒤에 \"빼앗지 마라\"가 이어지므로 뜻이 통한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.19.14",
+   "hebrew_sha256": "6d8ab88022166257d69300dbafb7bb01b0860f41681ea02425d651d9b6ac71de",
+   "translations": {
+    "ko": "듣지 못하는 사람을 저주하지 말고, 보지 못하는 사람 앞에 걸려 넘어질 것을 놓지 마라. 네 하나님을 두려워하여라. 나는 여호와이다.",
+    "en": "You are not to curse the deaf, and you are not to put a stumbling block before the blind; you are to fear your God. I am YHWH."
+   },
+   "reason_ko": "\"귀먹은 이\", \"눈먼 이\"를 낮추는 느낌 없이 옮긴다. \"두려워하다\"는 3절과 같은 동사이다.",
+   "strongest_objection_ko": "\"저주하다\"(קִלֵּל)는 \"업신여기다\"의 뜻도 있다.",
+   "current_opinion_ko": "\"저주하다\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.19.15",
+   "hebrew_sha256": "30fa39d478ebc135e3c872ff0ca2aa0a0275e07e51e371d82f43b67c656acc2c",
+   "translations": {
+    "ko": "너희는 재판에서 불의한 일을 하지 마라. 가난한 사람이라고 편들지 말고, 힘 있는 사람이라고 높여 주지 마라. 의롭게 네 이웃을 재판하여라.",
+    "en": "You are not to do injustice in judgment. You are not to be partial to the poor or defer to the great; in righteousness you are to judge your neighbor."
+   },
+   "reason_ko": "\"얼굴을 들어 주다\"는 편드는 일을, \"얼굴을 높이다\"는 떠받드는 일을 뜻한다. 출애굽기 23:3, 6과 이어진다.",
+   "strongest_objection_ko": "\"가난한 사람\"(דַּל)은 10절의 \"가난한 이\"(עָנִי)와 다른 낱말이다.",
+   "current_opinion_ko": "뜻이 가까우므로 한국어는 거의 같게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"편들지\"는 히브리어로 \"얼굴을 들어 주지\"이다.",
+     "en": "\"Be partial to\" is literally \"lift the face of.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.19.16",
+   "hebrew_sha256": "ba5a62f412c6f894b49fe916e6f7e7f87b87e2135cfdf562b8cead8a7b8d90e2",
+   "translations": {
+    "ko": "네 백성 가운데서 헐뜯는 말을 퍼뜨리고 다니지 마라. 네 이웃의 피를 두고 가만히 서 있지 마라. 나는 여호와이다.",
+    "en": "You are not to go about as a slanderer among your people. You are not to stand by at the blood of your neighbor. I am YHWH."
+   },
+   "reason_ko": "\"라킬\"(רָכִיל)은 남을 헐뜯는 말을 옮기고 다니는 사람을 가리킨다.",
+   "strongest_objection_ko": "\"네 이웃의 피 위에 서다\"는 뜻이 확실하지 않다. 위험에 빠진 이웃을 버려두는 것으로도, 이웃의 목숨을 노리는 것으로도 읽을 수 있다.",
+   "current_opinion_ko": "앞의 뜻을 본문에, 뒤의 뜻을 각주에 둔다.",
+   "reconsider_if_ko": "이 표현의 쓰임에 관한 새 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "뒤 문장은 히브리어로 \"네 이웃의 피 위에 서지 마라\"이며 뜻이 확실하지 않다. 또는 \"네 이웃의 목숨을 노리고 나서지 마라.\"",
+     "en": "The second sentence is literally \"do not stand upon the blood of your neighbor,\" and its meaning is uncertain. Or \"do not rise up against the life of your neighbor.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.19.17",
+   "hebrew_sha256": "de437777453f32dfaa064db5a3f2037686448bfd6796494ea291c11143cc95c1",
+   "translations": {
+    "ko": "네 형제를 마음속으로 미워하지 마라. 네 이웃을 반드시 타일러라. 그래야 네가 그 사람 때문에 죄를 지지 않을 것이다.",
+    "en": "You are not to hate your brother in your heart. You must surely reprove your neighbor, so that you do not bear sin because of him."
+   },
+   "reason_ko": "미움을 마음에 품는 일과 드러내어 타이르는 일이 맞선다. \"반드시/surely\"는 동사를 겹쳐 쓴 강조이다.",
+   "strongest_objection_ko": "끝말은 \"그 때문에 죄를 지지 마라\", 또는 \"그에게 죄를 지우지 마라\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"그 사람 때문에\"로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"네가 그 사람 때문에 죄를 지지 않을 것이다\"는 이웃의 죄에 함께 책임을 지지 않는다는 뜻으로도, 미움으로 죄를 짓지 않는다는 뜻으로도 이해할 수 있다. 또는 \"그 사람에게 죄를 지우지 마라.\"",
+     "en": "\"Not bear sin because of him\" may mean not sharing the blame for his sin, or not sinning through hatred of him. Or \"do not lay sin upon him.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.19.18",
+   "hebrew_sha256": "063a1db1c65ddfa562179f6a612f65cc41341ac1b62c9f1b4a831585027b6195",
+   "translations": {
+    "ko": "네 백성의 자손에게 원수를 갚지 말고 앙심을 품지 마라. 네 이웃을 너 자신과 같이 사랑하여라. 나는 여호와이다.",
+    "en": "You are not to take vengeance or bear a grudge against the children of your people, but you are to love your neighbor as yourself. I am YHWH."
+   },
+   "reason_ko": "\"레아\"(רֵעַ)는 13, 16절의 \"이웃\"과 같다. 34절에서는 나그네에게도 같은 말을 한다.",
+   "strongest_objection_ko": "\"카모카\"(כָּמוֹךָ)는 \"너와 같은 이인 네 이웃을\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"너 자신과 같이\"를 본문에 두고 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"너와 같은 사람인 네 이웃을 사랑하여라.\"",
+     "en": "Or \"love your neighbor, who is like you.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.19.19",
+   "hebrew_sha256": "adc93e4c7fa5cdb60a90107e3317bdda2687e2b7e8f90cd71229cca321f7359d",
+   "translations": {
+    "ko": "너희는 내 규례를 지켜라. 네 가축을 두 종류로 섞어 교배시키지 말고, 네 밭에 두 종류의 씨를 섞어 뿌리지 말고, 두 종류의 실을 섞어 짠 옷을 네 몸에 걸치지 마라.",
+    "en": "You are to keep my statutes. You are not to breed your livestock as two kinds together; you are not to sow your field with two kinds of seed; and a garment of two kinds of material mixed together is not to come upon you."
+   },
+   "reason_ko": "\"킬아임\"(כִּלְאַיִם, 두 종류)이 세 번 되풀이된다.",
+   "strongest_objection_ko": "\"샤아트네즈\"(שַׁעַטְנֵז)는 뜻이 확실하지 않은 드문 말이다.",
+   "current_opinion_ko": "\"섞어 짠\"으로 풀고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"섞어 짠\"으로 옮긴 히브리어 \"샤아트네즈\"는 드문 말로, 신명기 22:11에서는 양털과 아마를 함께 쓴 것을 가리킨다.",
+     "en": "The Hebrew shaatnez, rendered \"mixed together,\" is a rare word; in Deuteronomy 22:11 it refers to wool and linen together."
+    }
+   ]
+  }
+ ]
+}
