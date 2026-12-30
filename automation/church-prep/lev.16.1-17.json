@@ -1,0 +1,366 @@
+{
+ "unit_id": "lev.16.1-17",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:17:29Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.16.1-17.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.16.1",
+    "question_ko": "MT는 두 아들이 \"여호와 앞에 가까이 나아갔다가\" 죽었다고 한다. 열어 본 칠십인역은 \"다른 불을 여호와 앞에 드리다가\"로 읽어 10:1과 같은 말을 쓴다."
+   },
+   {
+    "verses": "Lev.16.8, 16.10",
+    "question_ko": "MT의 \"아사셀에게(לַעֲזָאזֵל)\"를 열어 본 칠십인역은 8절에서 \"내보내는 이에게\" 또는 \"내보내지는 것에게\"(τῷ ἀποπομπαίῳ), 10절에서 \"내보냄을 위하여\"(εἰς τὴν ἀποπομπήν)로 풀었다. 이름이 아니라 \"보내다\"와 관련된 말로 이해한 것이다."
+   },
+   {
+    "verses": "Lev.16.10",
+    "question_ko": "MT는 숫염소를 산 채로 \"세워 두어야 한다\"(수동)이나 열어 본 칠십인역은 \"그가 세울 것이다\"(능동)이다. 끝에는 \"그리고 그것을 광야로 놓아줄 것이다\"라고 동사를 하나 더 둔다."
+   },
+   {
+    "verses": "Lev.16.17",
+    "question_ko": "MT는 \"이스라엘의 온 총회\", 열어 본 칠십인역은 \"이스라엘 자손의 온 회중\"이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:15:09.677777+00:00",
+    "excerpt": "Lev.16.1 וידבר יהוה אל משה אחרי מות שני בני אהרן בקרבתם לפני יהוה וימתו ; Lev.16.8 ונתן אהרן על שני השעירם גורלות גורל אחד ליהוה וגורל אחד לעזאזל ; Lev.16.10 והשעיר אשר עלה עליו הגורל לעזאזל יעמד חי לפני יהוה לכפר עליו לשלח אתו לעזאזל המדברה ; Lev.16.17 וכל אדם לא יהיה ׀ באהל מועד בבאו לכפר בקדש עד צאתו וכפר בעדו ובעד ביתו ובעד כל קהל ישראל (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 16 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV16.htm",
+    "accessed_utc": "2026-12-30T12:12:32Z",
+    "excerpt": "1 ἐν τῷ προσάγειν αὐτοὺς πῦρ ἀλλότριον ἔναντι Κυρίου ; 8 κλῆρον ἕνα τῷ Κυρίῳ, καὶ κλῆρον ἕνα τῷ ἀποπομπαίῳ ; 10 στήσει αὐτὸν ζῶντα ἔναντι Κυρίου … ὥστε ἀποστεῖλαι αὐτὸν εἰς τὴν ἀποπομπήν, καὶ ἀφήσει αὐτὸν εἰς τὴν ἔρημον ; 17 καὶ περὶ πάσης συναγωγῆς υἱῶν Ἰσραήλ",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 1절의 칠십인역은 10:1에 맞춘 풀이일 수 있다. 아사셀은 MT의 낱말을 소리대로 적고, 그 뜻을 정하지 않은 채 각주로 다른 이해를 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "오류 없음. 16:16 ko \"곧\"과 en \"for all their sins\"의 연결 방식이 조금 다름"
+   ],
+   "fixed": [
+    "en을 \"that is, all their sins\"로 맞춤"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "16:8 각주 ko \"떠나보내는\"과 en \"goes away\"가 다름",
+    "16:16 ko/en 차이",
+    "16:2 닫는 따옴표가 ko/en에서 다름",
+    "16:1 각주 ko의 \"죽은\"과 \"(10:1)\" 표기",
+    "16:10 의견과 각주의 읽기 수가 다름",
+    "16:16 의견의 \"머물다\" 설명이 불분명함"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고치지 않음: 두 언어 모두 절 끝에 닫는 따옴표가 없음(말씀이 34절까지 이어짐)",
+    "고침",
+    "각주에 더함",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.16.1",
+   "hebrew_sha256": "dcc66c5e14ffd0dd9ab689ed148cb5965f9430515a2860d60a5362c42992b33b",
+   "translations": {
+    "ko": "아론의 두 아들이 여호와 앞에 가까이 나아갔다가 죽은 뒤에, 여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses after the death of the two sons of Aaron, when they had drawn near before YHWH and died."
+   },
+   "reason_ko": "10:1-2의 나답과 아비후를 가리킨다. 이 장의 규례가 그 일 뒤에 주어졌음을 밝힌다.",
+   "strongest_objection_ko": "히브리어는 \"두 아들의 죽음 뒤에 … 그리고 그들이 죽었다\"로 죽음을 두 번 말한다.",
+   "current_opinion_ko": "한국어는 한 번으로 합치고 영어는 두 번을 살린다.",
+   "reconsider_if_ko": "죽음을 두 번 말하는 것을 한국어에도 드러내기로 할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 \"그들이 다른 불을 여호와 앞에 드리다가\"로 읽는다(10:1과 비교하라).",
+     "en": "The Septuagint text consulted reads \"when they brought strange fire before YHWH\" (compare 10:1)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.2",
+   "hebrew_sha256": "f005642677f2de4e845a1e4602200cf3ad10398fa2d692c7dd732e3b148cc0f3",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"네 형 아론에게 말하여, 아무 때나 휘장 안쪽 성소에, 곧 궤 위에 있는 속죄판 앞에 들어오지 못하게 하여라. 그래야 그가 죽지 않을 것이다. 내가 구름 가운데서 속죄판 위에 나타날 것이기 때문이다.",
+    "en": "YHWH said to Moses, \"Tell Aaron your brother that he is not to come at just any time into the holy place inside the veil, before the atonement cover that is on the ark, so that he does not die; for in the cloud I will appear over the atonement cover."
+   },
+   "reason_ko": "\"휘장 안쪽 성소\"는 출애굽기 26:33의 지성소를 가리킨다. 16장은 그곳을 줄여 \"성소\"라고 부른다. \"속죄판/atonement cover\"는 출애굽기 25:17과 맞춘다.",
+   "strongest_objection_ko": "\"형\"은 히브리어 \"형제\"이다. 출애굽기 7:7에 아론이 나이가 많다.",
+   "current_opinion_ko": "한국어는 \"형\"으로, 영어는 \"brother\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"휘장 안쪽 성소\"는 지성소를 가리킨다(출애굽기 26:33).",
+     "en": "\"The holy place inside the veil\" is the Most Holy Place (Exodus 26:33)."
+    },
+    {
+     "ko": "\"속죄판\"은 또는 \"덮개\".",
+     "en": "\"Atonement cover\" may also be simply \"cover.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.3",
+   "hebrew_sha256": "a3222cfc8e51db83e977bb4b783db387e14e92364f685c3c4a034d77a61b9532",
+   "translations": {
+    "ko": "아론은 이렇게 하고서 성소에 들어와야 한다. 곧 속죄제물로 수송아지 한 마리와 번제물로 숫양 한 마리를 가지고 들어와야 한다.",
+    "en": "This is how Aaron is to come into the holy place: with a young bull for a sin offering and a ram for a burnt offering."
+   },
+   "reason_ko": "\"이것으로\"(בְּזֹאת)는 들어오는 조건을 가리킨다. \"수송아지/young bull\"은 4:3과 맞춘다.",
+   "strongest_objection_ko": "짐승을 성소 안까지 데리고 들어간다는 뜻으로 오해할 수 있다.",
+   "current_opinion_ko": "뒤의 절들이 피만 들여간다고 밝히므로 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"속죄제물\"은 \"정결하게 하는 제물\"로도 옮길 수 있다.",
+     "en": "\"Sin offering\" may also be rendered \"purification offering.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.4",
+   "hebrew_sha256": "c595a044673efe6ab4382b276b16894b7a652065bb93ed2a037305dc3c32415b",
+   "translations": {
+    "ko": "그는 거룩한 아마포 속옷을 입고, 아마포 속바지를 맨몸에 입고, 아마포 띠를 매고, 아마포 두건을 써야 한다. 이것들은 거룩한 옷이다. 그는 물로 몸을 씻고 나서 그것들을 입어야 한다.",
+    "en": "He is to put on the holy linen tunic, and linen undergarments are to be on his body; he is to gird himself with the linen sash and wrap on the linen turban. They are holy garments. He is to bathe his body in water and then put them on."
+   },
+   "reason_ko": "이날에는 겉옷, 에봇, 금패를 말하지 않고 아마포 옷만 말한다. 용어는 6:3, 8:7-9와 맞춘다.",
+   "strongest_objection_ko": "\"맨몸\"의 \"맨\"은 히브리어 \"그의 살 위에\"를 푼 것이다.",
+   "current_opinion_ko": "6:3과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.5",
+   "hebrew_sha256": "6e1ba1f7f323b67320a6f793ae9c84c673bad4a7118cf7dcba175447fda24cf2",
+   "translations": {
+    "ko": "그는 이스라엘 자손의 회중에게서 속죄제물로 숫염소 두 마리와 번제물로 숫양 한 마리를 받아야 한다.",
+    "en": "From the congregation of the children of Israel he is to take two male goats for a sin offering and one ram for a burnt offering."
+   },
+   "reason_ko": "숫염소 두 마리가 함께 \"속죄제물로\"라고 불린다.",
+   "strongest_objection_ko": "뒤에서 한 마리만 속죄제물로 드려진다.",
+   "current_opinion_ko": "본문대로 두 마리에 \"속죄제물로\"를 붙인다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.6",
+   "hebrew_sha256": "c37dc613ea101ef7fb48aad096df8e75b09599f489f8931c20f623004add81e6",
+   "translations": {
+    "ko": "아론은 자기를 위한 속죄제물의 수소를 바쳐, 자기와 자기 집을 위하여 속죄하여야 한다.",
+    "en": "Aaron is to present the bull of the sin offering that is for himself and make atonement for himself and for his house."
+   },
+   "reason_ko": "\"가까이 가져오다\"(הִקְרִיב)를 \"바치다/present\"로 옮긴다. 잡는 일은 11절에 나온다.",
+   "strongest_objection_ko": "\"바쳐\"가 이미 잡은 것으로 들릴 수 있다.",
+   "current_opinion_ko": "11절과 같은 문장으로 두어 되풀이를 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.7",
+   "hebrew_sha256": "d09f5b8d112e00d501ddf5ce3e2efdaaad5b50bde3940b03b0181a75fbd1b63a",
+   "translations": {
+    "ko": "그는 숫염소 두 마리를 가져다가 회막 어귀, 여호와 앞에 세워야 한다.",
+    "en": "He is to take the two goats and set them before YHWH at the entrance of the tent of meeting."
+   },
+   "reason_ko": "8절의 제비뽑기를 준비한다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.8",
+   "hebrew_sha256": "26b99449e2ac035bfb8a32d4d2267713e3fbf1b3a751cac70963bd000c0ef673",
+   "translations": {
+    "ko": "아론은 그 숫염소 두 마리를 두고 제비를 뽑되, 제비 하나는 여호와의 것으로, 제비 하나는 아사셀의 것으로 하여야 한다.",
+    "en": "Aaron is to cast lots over the two goats, one lot for YHWH and one lot for Azazel."
+   },
+   "reason_ko": "\"아사셀\"(עֲזָאזֵל)은 뜻이 확실하지 않아 소리대로 적는다. \"여호와께\"와 \"아사셀에게\"가 같은 전치사로 짝을 이룬다.",
+   "strongest_objection_ko": "아사셀을 어떤 존재의 이름, 염소를 부르는 말, 또는 장소로 달리 이해할 수 있다.",
+   "current_opinion_ko": "본문은 소리대로 적고 각주에서 정하지 않은 채 설명한다.",
+   "reconsider_if_ko": "낱말의 뜻을 정할 만한 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"아사셀\"은 뜻이 확실하지 않다. 어떤 존재의 이름, 광야의 어떤 곳, 또는 \"떠나가는 염소\"로 이해되어 왔다. 열어 본 칠십인역은 \"내보내다\"와 관련된 말로 옮겼다.",
+     "en": "The meaning of \"Azazel\" is uncertain. It has been understood as the name of a being, as a place in the wilderness, or as \"the goat that goes away.\" The Septuagint text consulted renders it with a word related to \"sending away.\""
+    },
+    {
+     "ko": "\"제비를 뽑되\"는 히브리어로 \"제비를 놓되\"이다.",
+     "en": "\"Cast lots over\" is literally \"put lots on.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.9",
+   "hebrew_sha256": "65f42b2a9ade26d47363466fa7b437e4bdf5a4bdbc2d1ce445b90bc90e5d3f50",
+   "translations": {
+    "ko": "아론은 여호와의 것으로 제비 뽑힌 숫염소를 바쳐 속죄제물로 드려야 한다.",
+    "en": "Aaron is to present the goat on which the lot for YHWH fell and offer it as a sin offering."
+   },
+   "reason_ko": "\"제비가 올라온\"을 \"제비 뽑힌\"으로 풀었다.",
+   "strongest_objection_ko": "\"아사\"(עָשָׂה)는 \"속죄제물로 삼다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "15:15와 같이 \"드리다\"로 옮긴다. 잡는 일은 15절에 나온다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"제비 뽑힌\"은 히브리어로 \"제비가 올라온\"이다.",
+     "en": "\"The lot … fell\" is literally \"the lot … came up.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.10",
+   "hebrew_sha256": "4b3db3e1ba4f7e920d90fb9ab0caa51bab7f5b9e1f9f980801ba4b8a8945f4e6",
+   "translations": {
+    "ko": "그러나 아사셀의 것으로 제비 뽑힌 숫염소는 산 채로 여호와 앞에 세워 두어, 그것을 두고 속죄하고, 그것을 광야로, 아사셀에게 보내야 한다.",
+    "en": "But the goat on which the lot for Azazel fell is to be set alive before YHWH, to make atonement over it, to send it away to Azazel into the wilderness."
+   },
+   "reason_ko": "산 염소도 여호와 앞에 선다. 보내는 일은 21-22절에 자세히 나온다.",
+   "strongest_objection_ko": "\"그것을 두고 속죄하다\"(לְכַפֵּר עָלָיו)는 \"그것 위에서\", \"그것으로\", \"그것을 위하여\"로 달리 읽을 수 있다.",
+   "current_opinion_ko": "\"그것을 두고/over it\"으로 두고 다른 읽기를 각주에 적는다.",
+   "reconsider_if_ko": "21절의 의식과 이 말의 관계를 더 밝힐 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그것을 두고 속죄하고\"는 또는 \"그것으로 속죄하고\", \"그것을 위하여 속죄하고.\"",
+     "en": "\"To make atonement over it\" may also be \"to make atonement by means of it\" or \"for it.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.11",
+   "hebrew_sha256": "18575802c8e6792eaede91be64ae6da33160cc6badc0badaf9ca4ba4bb8c5d09",
+   "translations": {
+    "ko": "아론은 자기를 위한 속죄제물의 수소를 바쳐, 자기와 자기 집을 위하여 속죄하여야 한다. 그는 자기를 위한 속죄제물의 수소를 잡아야 한다.",
+    "en": "Aaron is to present the bull of the sin offering that is for himself and make atonement for himself and for his house. He is to slaughter the bull of the sin offering that is for himself."
+   },
+   "reason_ko": "6절의 말을 되풀이하고 잡는 일로 나아간다.",
+   "strongest_objection_ko": "되풀이가 군더더기로 보일 수 있다.",
+   "current_opinion_ko": "본문의 되풀이를 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.12",
+   "hebrew_sha256": "ec48749b67ae1e3ac1b0f5621f68aedde252eaaaf90b3fe5ed4d803b23588de4",
+   "translations": {
+    "ko": "그는 여호와 앞에 있는 제단에서 불타는 숯을 향로에 가득 담고, 곱게 빻은 향기로운 향을 두 손에 가득 담아, 휘장 안쪽으로 들여가야 한다.",
+    "en": "He is to take a firepan full of burning coals from the altar before YHWH, and two handfuls of finely ground fragrant incense, and bring them inside the veil."
+   },
+   "reason_ko": "\"향로/firepan\"은 10:1과, \"향기로운 향\"은 출애굽기 30:7과 맞춘다.",
+   "strongest_objection_ko": "어느 제단인지 말하지 않는다. \"여호와 앞\"은 번제 제단으로도 향 제단으로도 이해할 수 있다.",
+   "current_opinion_ko": "본문대로 \"여호와 앞에 있는 제단\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.13",
+   "hebrew_sha256": "25e13b91d2f3adfa8b4b8688c677e4d269fdbba34540a5f0fe1d4e6c43fc6a02",
+   "translations": {
+    "ko": "그는 여호와 앞에서 그 향을 불 위에 얹어, 향의 구름이 증언 위에 있는 속죄판을 덮게 하여야 한다. 그래야 그가 죽지 않을 것이다.",
+    "en": "He is to put the incense on the fire before YHWH, so that the cloud of the incense covers the atonement cover that is over the Testimony, and he does not die."
+   },
+   "reason_ko": "\"증언\"은 궤 안에 넣은 증언(출애굽기 25:21)이다. 2절의 \"구름\"과 같은 낱말이 쓰인다.",
+   "strongest_objection_ko": "\"증언\"만으로는 궤를 가리키는지 분명하지 않다.",
+   "current_opinion_ko": "출애굽기의 용어대로 \"증언\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.14",
+   "hebrew_sha256": "79956e9999ca52d32609f03826d6e31b94f9b26427ce2cd1834c3277c135fac4",
+   "translations": {
+    "ko": "그는 그 수소의 피를 얼마쯤 가져다가 손가락으로 속죄판 앞면, 곧 동쪽에 뿌리고, 속죄판 앞쪽에 그 피를 손가락으로 일곱 번 뿌려야 한다.",
+    "en": "He is to take some of the bull's blood and sprinkle it with his finger on the front of the atonement cover, on the east side, and in front of the atonement cover he is to sprinkle some of the blood with his finger seven times."
+   },
+   "reason_ko": "뿌리는 동작이 둘이다. 하나는 속죄판의 동쪽 면이고 하나는 그 앞이다. \"뿌리다/sprinkle\"(הִזָּה)은 4:6과 맞춘다.",
+   "strongest_objection_ko": "\"알 페네\"(עַל־פְּנֵי)는 \"위에, 겉에\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"앞면\"으로 옮기고 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"속죄판 앞면, 곧 동쪽에\"는 또는 \"속죄판 위 동쪽에.\"",
+     "en": "\"On the front of the atonement cover, on the east side\" may also be \"on the surface of the atonement cover, toward the east.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.15",
+   "hebrew_sha256": "8668ace38e8919bd0497e9afb3f803847d355b03157cf7928b8f3c3332b6406e",
+   "translations": {
+    "ko": "그는 백성을 위한 속죄제물의 숫염소를 잡아 그 피를 휘장 안쪽으로 들여가서, 수소의 피로 한 것과 같이 그 피로도 하여, 그것을 속죄판 위와 속죄판 앞에 뿌려야 한다.",
+    "en": "He is to slaughter the goat of the sin offering that is for the people, bring its blood inside the veil, and do with its blood as he did with the bull's blood: he is to sprinkle it on the atonement cover and in front of the atonement cover."
+   },
+   "reason_ko": "9절에서 여호와의 것으로 뽑힌 숫염소이다. 14절의 두 동작을 되풀이한다.",
+   "strongest_objection_ko": "14절의 \"앞면\"과 여기의 \"위\"(עַל)는 히브리어 표현이 조금 다르다.",
+   "current_opinion_ko": "표현의 차이를 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.16",
+   "hebrew_sha256": "406d88dccf3657c060d7734acc4b72407c7570e174bf4adab1ab5d8a794adbdb",
+   "translations": {
+    "ko": "이렇게 그는 이스라엘 자손의 부정함과 거역, 곧 그들의 모든 죄 때문에 성소를 위하여 속죄하여야 한다. 그들의 부정함 한가운데 그들과 함께 머무는 회막을 위하여도 그렇게 하여야 한다.",
+    "en": "So he is to make atonement for the holy place because of the uncleannesses of the children of Israel and because of their rebellions, that is, all their sins; and so he is to do for the tent of meeting, which dwells with them in the midst of their uncleannesses."
+   },
+   "reason_ko": "속죄의 대상이 사람이 아니라 장소이다. 부정함이 성소에 미친다는 15:31의 생각과 이어진다. \"거역/rebellion\"은 출애굽기 34:7과 맞춘다.",
+   "strongest_objection_ko": "\"~때문에\"(מִן)는 \"~에서 (깨끗하게)\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"때문에\"로 두고 다른 읽기를 각주에 둔다. \"머무는\"은 \"거하다\"(שָׁכַן)를 옮긴 말이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"이스라엘 자손의 부정함과 거역에서 성소를 정결하게 하여야 한다.\"",
+     "en": "Or \"he is to purge the holy place of the uncleannesses of the children of Israel and of their rebellions.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.17",
+   "hebrew_sha256": "829e85c621fcb4d11d9fcb4e5e17c7f2908d1e9b7dc309ea8ef913efd9ec0bde",
+   "translations": {
+    "ko": "그가 성소에서 속죄하려고 들어갈 때부터 나올 때까지, 회막 안에는 아무도 없어야 한다. 그는 자기와 자기 집과 이스라엘의 온 총회를 위하여 속죄하여야 한다.",
+    "en": "No one is to be in the tent of meeting from the time he goes in to make atonement in the holy place until he comes out. He is to make atonement for himself, for his house, and for the whole assembly of Israel."
+   },
+   "reason_ko": "\"카할\"(קָהָל)은 4:13, 21과 같이 \"총회/assembly\"로, 5절의 \"에다\"(עֵדָה)는 \"회중/congregation\"으로 구별한다.",
+   "strongest_objection_ko": "둘째 문장은 \"이렇게 그는 … 속죄한다\"는 맺음말로도 읽을 수 있다.",
+   "current_opinion_ko": "앞 절들과 같은 지시로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
