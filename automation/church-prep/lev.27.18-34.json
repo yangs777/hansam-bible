@@ -1,0 +1,356 @@
+{
+ "unit_id": "lev.27.18-34",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:42:24Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.27.18-34.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.27.23",
+    "question_ko": "MT의 \"네가 매긴 값의 액수\"에서 열어 본 칠십인역은 \"값의 끝(전체)\"(τὸ τέλος τῆς τιμῆς)으로 옮겼고, \"희년까지\"를 \"희년부터\"(ἐκ τοῦ ἐνιαυτοῦ τῆς ἀφέσεως)로 읽는다."
+   },
+   {
+    "verses": "Lev.27.26",
+    "question_ko": "MT의 \"여호와께 맏배로 난 짐승의 맏배\"에서 열어 본 칠십인역은 \"네 짐승들 가운데 난 모든 맏배는 주의 것이다\"로 읽는다."
+   },
+   {
+    "verses": "Lev.27.27",
+    "question_ko": "MT의 \"값을 치르고 되찾다\"(פָּדָה)에서 열어 본 칠십인역은 \"바꾸다\"(ἀλλάξῃ)이다."
+   },
+   {
+    "verses": "Lev.27.31",
+    "question_ko": "열어 본 칠십인역에는 \"그러면 그것은 그의 것이 될 것이다\"가 더 있다."
+   },
+   {
+    "verses": "Lev.27.33",
+    "question_ko": "MT의 \"좋은지 나쁜지 살피지 말고\"에서 열어 본 칠십인역은 \"너는 좋은 것을 나쁜 것으로, 나쁜 것을 좋은 것으로 바꾸지 마라\"로 읽어 10절과 같다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:41:12.339283+00:00",
+    "excerpt": "Lev.27.23 וחשב לו הכהן את מכסת הערכך עד שנת היבל ונתן את הערכך ביום ההוא קדש ליהוה ; Lev.27.26 אך בכור אשר יבכר ליהוה בבהמה לא יקדיש איש אתו אם שור אם שה ליהוה הוא ; Lev.27.27 ואם בבהמה הטמאה ופדה בערכך ויסף חמשתו עליו ואם לא יגאל ונמכר בערכך ; Lev.27.31 ואם גאל יגאל איש ממעשרו חמשיתו יסף עליו ; Lev.27.33 לא יבקר בין טוב לרע ולא ימירנו ואם המר ימירנו והיה הוא ותמורתו יהיה קדש לא יגאל (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 27 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV27.htm",
+    "accessed_utc": "2026-12-30T12:36:31Z",
+    "excerpt": "23 λογιεῖται πρὸς αὐτὸν ὁ ἱερεὺς τὸ τέλος τῆς τιμῆς ἐκ τοῦ ἐνιαυτοῦ τῆς ἀφέσεως ; 26 Καὶ πᾶν πρωτότοκον ὃ ἐὰν γένηται ἐν τοῖς κτήνεσί σου, ἔσται τῷ Κυρίῳ ; 27 Ἐὰν δὲ τῶν τετραπόδων τῶν ἀκαθάρτων ἀλλάξῃ κατὰ τὴν τιμὴν αὐτοῦ ; 31 τὸ ἐπίπεμπτον προσθήσει πρὸς αὐτὸν, καὶ ἔσται αὐτῷ ; 33 Οὐκ ἀλλάξεις καλὸν πονηρῷ, οὐδὲ πονηρὸν καλῷ",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 31절과 33절의 칠십인역은 19절과 10절 같은 앞의 규정에 맞춘 것일 수 있으나 확정하지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "27:33 닫는 따옴표가 ko/en에서 다름",
+    "27:23 ko \"셈하여 주어야\""
+   ],
+   "fixed": [
+    "고치지 않음: 27:2의 여는 방식(ko는 두 겹, en은 콜론)에 맞음",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "27:18 ko/en 줄이는 뜻이 틀리게 읽힘",
+    "27:23, 18 ko \"그에게 셈하여\"",
+    "27:28-29 각주 히브리어 절 번호",
+    "27:29 각주의 근거 없는 \"이해되기도 한다\"",
+    "27:28 반론의 단정",
+    "27:33 닫는 따옴표",
+    "27:27, 31 en 두 it"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "함께 적음",
+    "고침",
+    "고침",
+    "고치지 않음: 위와 같음",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.27.18",
+   "hebrew_sha256": "5a7072a9f8c1385e70975b3656555b0b23732dac02b976451fd18e293e4e1541",
+   "translations": {
+    "ko": "그러나 그가 희년 뒤에 자기 밭을 구별하여 바치면, 제사장은 희년까지 남은 햇수에 따라 그를 위하여 은을 셈하여야 하고, 네가 매기는 값은 그에 맞추어 줄여야 한다.",
+    "en": "But if he consecrates his field after the jubilee, the priest is to reckon the silver for him according to the years that remain until the year of jubilee, and a deduction is to be made from your valuation."
+   },
+   "reason_ko": "25:15-16의 셈법과 같다. \"네가 매기는 값/your valuation\"은 이 장에서 통일한다.",
+   "strongest_objection_ko": "\"그에 맞추어\"는 히브리어에 없다.",
+   "current_opinion_ko": "뜻을 밝히려고 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.19",
+   "hebrew_sha256": "71ef7720b3f8a21856427f0fce832cd64675068e98825108a0cd9c2caaef8e7e",
+   "translations": {
+    "ko": "밭을 구별하여 바친 사람이 그것을 꼭 되사려고 하면, 그는 네가 매기는 값의 은에 그 오분의 일을 더하여야 한다. 그러면 그것은 그의 것으로 굳어질 것이다.",
+    "en": "And if the one who consecrated the field does wish to redeem it, he is to add a fifth of the silver of your valuation to it, and it is to be established as his."
+   },
+   "reason_ko": "15절의 집에 관한 규정과 같다. \"굳어지다/established\"(קוּם)는 25:30과 맞춘다.",
+   "strongest_objection_ko": "14, 17절에서는 같은 동사를 \"정해지다\"로 옮겼다.",
+   "current_opinion_ko": "소유가 굳어지는 뜻이므로 25:30을 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.20",
+   "hebrew_sha256": "58512ba6465836fd1a4059f0dcdf7b84de75358eaa76d552d5d46fd29a60e2b7",
+   "translations": {
+    "ko": "그러나 그가 그 밭을 되사지 않거나 그 밭을 다른 사람에게 팔았으면, 그것은 다시 되살 수 없다.",
+    "en": "But if he does not redeem the field, or if he has sold the field to another man, it may no longer be redeemed."
+   },
+   "reason_ko": "되살 권리를 잃는 두 경우를 말한다.",
+   "strongest_objection_ko": "히브리어는 \"그리고 만일\"로 이어져 있어 두 경우가 함께일 때로도 읽을 수 있다. 판 이가 누구인지도 밝히지 않는다.",
+   "current_opinion_ko": "두 경우로 읽고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"되사지 않거나 … 팔았으면\"은 또는 \"되사지 않고 … 팔았으면.\"",
+     "en": "\"If he does not redeem … or if he has sold\" may also be \"if he does not redeem … and has sold.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.27.21",
+   "hebrew_sha256": "1fa29b80796491107792159975d810c144bc1c31c76110d7deca141f95bfa28f",
+   "translations": {
+    "ko": "그 밭은 희년에 풀려날 때에, 온전히 바친 밭과 같이 여호와께 거룩한 것이 될 것이다. 그것은 제사장의 소유가 될 것이다.",
+    "en": "When the field goes out in the jubilee, it is to be holy to YHWH, like a devoted field; it is to become the priest's holding."
+   },
+   "reason_ko": "\"풀려나다/go out\"은 25장과 맞춘다. \"온전히 바친 것/devoted\"(חֵרֶם)은 28-29절에서 설명된다.",
+   "strongest_objection_ko": "\"헤렘\"은 출애굽기 22:19에서 멸망에 바치는 뜻으로 쓰인 말과 같은 뿌리이다.",
+   "current_opinion_ko": "\"온전히 바치다\"로 옮기고 28절에 각주를 둔다.",
+   "reconsider_if_ko": "채택 본문에서 \"헤렘\"의 용어를 통일할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.22",
+   "hebrew_sha256": "ef5e7a8037da1e29158c9ee851faab2409c7c4d252a2de3d7a1eaaa0070309dd",
+   "translations": {
+    "ko": "그가 자기가 소유한 밭에 들지 않는, 자기가 산 밭을 여호와께 구별하여 바치면,",
+    "en": "And if he consecrates to YHWH a field that he has bought, which is not part of the field of his holding,"
+   },
+   "reason_ko": "물려받은 밭(16절)과 산 밭을 구별한다. 문장은 23절로 이어진다.",
+   "strongest_objection_ko": "\"소유\"라는 말이 산 것도 넣는 듯 들릴 수 있다.",
+   "current_opinion_ko": "이 장의 용어를 유지한다. 여기서 \"소유한 밭\"은 물려받은 땅이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "여기서 \"소유한 밭\"은 집안이 물려받은 땅을 가리킨다.",
+     "en": "\"The field of his holding\" here means land inherited in the family."
+    }
+   ]
+  },
+  {
+   "id": "Lev.27.23",
+   "hebrew_sha256": "a6a99fb63a2f4f099a6f9059f78bfece3fabda2154c29d54f729bbda398c436c",
+   "translations": {
+    "ko": "제사장은 희년까지 네가 매기는 값의 액수를 그를 위하여 셈하여야 하고, 그는 네가 매기는 값을 그날에 여호와께 거룩한 것으로 내야 한다.",
+    "en": "the priest is to reckon for him the amount of your valuation until the year of jubilee, and he is to give your valuation on that day, as a holy thing to YHWH."
+   },
+   "reason_ko": "18절의 셈법과 같다. \"그날에\" 내야 한다는 말이 더 있다.",
+   "strongest_objection_ko": "\"미크사\"(מִכְסָה)는 \"셈한 액수\"이다.",
+   "current_opinion_ko": "\"액수/amount\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.24",
+   "hebrew_sha256": "c5003406f3b7726f1ca1d903b224c6f0317600da6c0d87db0d572d02c71d0728",
+   "translations": {
+    "ko": "희년에 그 밭은 그에게 판 사람, 곧 그 땅을 본디 소유한 사람에게 돌아갈 것이다.",
+    "en": "In the year of jubilee the field is to return to the one from whom he bought it, to the one to whom the holding of the land belongs."
+   },
+   "reason_ko": "25:10, 28의 규정에 따라 본디 임자에게 돌아간다.",
+   "strongest_objection_ko": "\"본디\"는 히브리어에 없다.",
+   "current_opinion_ko": "뜻을 밝히려고 한국어에 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.25",
+   "hebrew_sha256": "f9cb362889f6ef92d02417c1a80d4cc23b64e324c4a74cef73843658e451faf2",
+   "translations": {
+    "ko": "네가 매기는 모든 값은 성소의 세겔로 하여야 한다. 한 세겔은 스무 게라이다.",
+    "en": "And every valuation of yours is to be by the shekel of the sanctuary; the shekel is to be twenty gerahs."
+   },
+   "reason_ko": "출애굽기 30:13의 \"한 세겔은 스무 게라이다\"와 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.26",
+   "hebrew_sha256": "37c384307935880d3fa65c8d1a964ef84b0804472da03c27bec52251695fc22a",
+   "translations": {
+    "ko": "그러나 짐승 가운데 여호와의 것으로 난 맏배는 아무도 구별하여 바치지 말아야 한다. 소든 양이든 그것은 여호와의 것이다.",
+    "en": "But a firstborn among animals, which as a firstborn is YHWH's, no man is to consecrate; whether ox or sheep, it is YHWH's."
+   },
+   "reason_ko": "이미 여호와의 것이므로 다시 바칠 수 없다. 출애굽기 13:2, 34:19와 이어진다.",
+   "strongest_objection_ko": "\"여부카르\"(יְבֻכַּר)는 \"맏배로 나다\"라는 동사이다.",
+   "current_opinion_ko": "짧게 풀어 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"양\"으로 옮긴 히브리어는 염소도 포함한다.",
+     "en": "The Hebrew rendered \"sheep\" also includes goats."
+    }
+   ]
+  },
+  {
+   "id": "Lev.27.27",
+   "hebrew_sha256": "021820db48c27f5abc75b1f5e40633fc440395142f45aee7d066e824cc7a6e9d",
+   "translations": {
+    "ko": "그것이 부정한 짐승이면, 네가 매기는 값에 그 오분의 일을 더하여 값을 치르고 되찾을 수 있다. 되사지 않으면, 네가 매기는 값에 팔아야 한다.",
+    "en": "And if it is of the unclean animals, he may ransom it at your valuation, adding a fifth of that value to it; and if it is not redeemed, it is to be sold at your valuation."
+   },
+   "reason_ko": "\"값을 치르고 되찾다\"(פָּדָה)는 출애굽기 13:13과 맞추고, \"되사다\"(גָּאַל)와 구별한다. 영어는 ransom과 redeem으로 나눈다.",
+   "strongest_objection_ko": "출애굽기 13:13, 34:20은 나귀의 첫 새끼를 양으로 대신하거나 목을 꺾으라고 한다.",
+   "current_opinion_ko": "규정의 차이를 본문대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.28",
+   "hebrew_sha256": "c7103cb289edb81e3115d73ffe0489247e82fd7ee68f8f14cfd2c46fe08a0196",
+   "translations": {
+    "ko": "그러나 사람이 자기에게 있는 모든 것 가운데서, 사람이든 짐승이든 자기가 소유한 밭이든, 여호와께 온전히 바친 것은 무엇이든 팔지도 말고 되사지도 말아야 한다. 온전히 바친 것은 모두 여호와께 가장 거룩한 것이다.",
+    "en": "But any devoted thing that a man devotes to YHWH out of all that he has, whether man or animal or field of his holding, is not to be sold and is not to be redeemed; every devoted thing is most holy to YHWH."
+   },
+   "reason_ko": "\"헤렘\"(חֵרֶם)은 되돌릴 수 없게 여호와께 넘기는 일이다. \"가장 거룩한 것/most holy\"은 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "구별하여 바친 것(הִקְדִּישׁ)과의 주된 차이 가운데 하나는 되살 수 없다는 점이다.",
+   "current_opinion_ko": "두 말을 다르게 옮긴다.",
+   "reconsider_if_ko": "채택 본문에서 \"헤렘\"의 용어를 통일할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"온전히 바친 것\"은 히브리어 \"헤렘\"으로, 되돌릴 수 없게 여호와께 넘긴 것이다. 멸망시키는 일을 가리키기도 한다(출애굽기 22:19, 많은 번역본은 22:20).",
+     "en": "\"Devoted thing\" is the Hebrew herem, something irrevocably given over to YHWH; the word can also refer to destruction (Exodus 22:19; 22:20 in many English Bibles)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.27.29",
+   "hebrew_sha256": "f5ce954b9886340ba4ec1727929723413cad6264cfa69fd17a79d2b5966a01e2",
+   "translations": {
+    "ko": "사람 가운데 온전히 바쳐진 이는 누구든지 값을 치르고 되찾지 못한다. 그는 반드시 죽임을 당해야 한다.",
+    "en": "No one devoted from among human beings may be ransomed; he must be put to death."
+   },
+   "reason_ko": "28절의 \"사람\"과 이어진다. \"값을 치르고 되찾다/ransom\"은 27절과 맞춘다.",
+   "strongest_objection_ko": "누가 어떤 까닭으로 바쳐진 사람인지 밝히지 않는다. 죽을죄로 멸망에 바쳐진 사람을 가리킬 수 있다.",
+   "current_opinion_ko": "본문의 어려움을 누그러뜨리지 않고 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "이 규정의 범위를 밝혀 주는 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "어떤 사람을 가리키는지 본문은 밝히지 않는다. 출애굽기 22:19(많은 번역본은 22:20)와 같이 죄 때문에 멸망에 바쳐진 사람을 가리킬 수도 있다.",
+     "en": "The text does not say who is meant; it may refer to a person condemned to destruction for a crime, as in Exodus 22:19 (22:20 in many English Bibles)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.27.30",
+   "hebrew_sha256": "1a5e80fd203eeffce0976b936b3d9d41a1cb1f01ac1c748048cceac67bc1eb07",
+   "translations": {
+    "ko": "땅의 십분의 일은, 땅의 곡식이든 나무의 열매든, 모두 여호와의 것이다. 그것은 여호와께 거룩한 것이다.",
+    "en": "And every tenth of the land, whether of the seed of the land or of the fruit of the tree, is YHWH's; it is holy to YHWH."
+   },
+   "reason_ko": "\"십분의 일/tenth\"(מַעֲשֵׂר)은 창세기 14:20, 28:22와 맞춘다. \"씨\"를 \"곡식\"으로 풀었다.",
+   "strongest_objection_ko": "누구에게 주는지 이 절은 말하지 않는다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.31",
+   "hebrew_sha256": "2bef0245b2fb74f4a3c8e4372e4b2a0b5b49c2bbdc960969c9a93d9be3a3cd2a",
+   "translations": {
+    "ko": "사람이 자기의 십분의 일 가운데 얼마를 꼭 되사려고 하면, 거기에 그 오분의 일을 더하여야 한다.",
+    "en": "And if a man does wish to redeem any of his tenth, he is to add a fifth of its value to it."
+   },
+   "reason_ko": "13, 19절의 규정과 같다.",
+   "strongest_objection_ko": "\"얼마를\"은 히브리어의 \"~에서\"(מִן)를 옮긴 것이다.",
+   "current_opinion_ko": "뜻을 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그러면 그것은 그의 것이 될 것이다\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"and it shall be his.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.27.32",
+   "hebrew_sha256": "69cc9edd8f4cbe6f9fe57103e2b21bfb821a3ac94fb78bf1ee0b5b61c4aceb1e",
+   "translations": {
+    "ko": "소 떼와 양 떼의 모든 십분의 일, 곧 지팡이 밑으로 지나가는 모든 것 가운데 열째 것은 여호와께 거룩한 것이 되어야 한다.",
+    "en": "And every tenth of herd or flock, of all that passes under the staff, the tenth one is to be holy to YHWH."
+   },
+   "reason_ko": "목자가 지팡이 밑으로 지나가게 하며 세는 모습이다.",
+   "strongest_objection_ko": "\"양 떼\"(צֹאן)는 염소도 넣는다.",
+   "current_opinion_ko": "앞 장의 \"작은 가축\"보다 \"소 떼와 양 떼\"가 여기서 자연스럽다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.33",
+   "hebrew_sha256": "5739ee6939d5e24ce054468e7b790712dccf1026066c27539dafcc628819e95a",
+   "translations": {
+    "ko": "그는 그것이 좋은지 나쁜지 살피지 말고, 그것을 갈아 대지 말아야 한다. 만일 그것을 갈아 대면, 그것과 그것을 갈음한 것이 다 거룩할 것이다. 그것은 되살 수 없다.'\"",
+    "en": "He is not to inspect whether it is good or bad, and he is not to make a substitute for it. And if he does make a substitute for it, both it and its substitute are to be holy; it may not be redeemed.\""
+   },
+   "reason_ko": "10절의 규정을 되풀이한다. 용어를 맞춘다.",
+   "strongest_objection_ko": "10절에서는 \"바꾸면\"으로 풀었다.",
+   "current_opinion_ko": "같은 동사(הֵמִיר)를 \"갈아 대다\"로 통일한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.34",
+   "hebrew_sha256": "1e21755fdf57ee00d99e45ab2236ba956f081336a80edf35db3f2d462f2f6dbf",
+   "translations": {
+    "ko": "이것들은 여호와께서 시내 산에서 이스라엘 자손을 위하여 모세에게 명령하신 계명이다.",
+    "en": "These are the commandments that YHWH commanded Moses for the children of Israel on Mount Sinai."
+   },
+   "reason_ko": "레위기의 맺음말이다. 26:46의 맺음말과 짝을 이룬다.",
+   "strongest_objection_ko": "\"이스라엘 자손에게\"(אֶל)로도 옮길 수 있다.",
+   "current_opinion_ko": "\"위하여\"로 옮긴다. 뜻이 거의 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
