@@ -1,0 +1,350 @@
+{
+ "unit_id": "lev.27.1-17",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:41:35Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.27.1-17.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.27.2",
+    "question_ko": "MT의 \"네가 매기는 값에 따라 사람들의 목숨을\"(בְּעֶרְכְּךָ נְפָשֹׁת)에서 열어 본 칠십인역은 \"자기 목숨의 값을\"(τιμὴν τῆς ψυχῆς αὐτοῦ)로 읽는다. 히브리어의 \"너의\"(ךָ)는 발췌한 절들의 칠십인역에는 드러나지 않는다."
+   },
+   {
+    "verses": "Lev.27.3-7",
+    "question_ko": "MT의 \"세겔\"을 열어 본 칠십인역은 \"디드라크마\"(δίδραχμα)로 옮겼다. 수는 모두 같다."
+   },
+   {
+    "verses": "Lev.27.9",
+    "question_ko": "MT의 \"그것 가운데 여호와께 드리는 것은 무엇이든 거룩할 것이다\"에서 열어 본 칠십인역은 \"이것들 가운데 주께 드리는 이는 누구든지\"(ὃς ἂν δῷ)로 시작하나, \"거룩한 것\"(ἅγιον)이 중성이어서 드린 것을 가리키는 것으로 보인다."
+   },
+   {
+    "verses": "Lev.27.16",
+    "question_ko": "MT의 \"호메르\"를 열어 본 칠십인역은 \"코르\"(κόρου)로 옮겼다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:39:28.212282+00:00",
+    "excerpt": "Lev.27.2 דבר אל בני ישראל ואמרת אלהם איש כי יפלא נדר בערכך נפשת ליהוה ; Lev.27.3 והיה ערכך הזכר מבן עשרים שנה ועד בן ששים שנה והיה ערכך חמשים שקל כסף בשקל הקדש ; Lev.27.9 ואם בהמה אשר יקריבו ממנה קרבן ליהוה כל אשר יתן ממנו ליהוה יהיה קדש ; Lev.27.16 ואם ׀ משדה אחזתו יקדיש איש ליהוה והיה ערכך לפי זרעו זרע חמר שערים בחמשים שקל כסף (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 27 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV27.htm",
+    "accessed_utc": "2026-12-30T12:36:31Z",
+    "excerpt": "2 ὃς ἂν εὔξηται εὐχὴν ὥστε τιμὴν τῆς ψυχῆς αὐτοῦ τῷ Κυρίῳ ; 3 πεντήκοντα δίδραχμα ἀργυρίου τῷ σταθμῷ τῷ ἁγίῳ ; 4 ἡ συντίμησις τριάκοντα δίδραχμα ; 5 ἔσται ἡ τιμὴ τοῦ ἄρσενος εἴκοσι δίδραχμα· τῆς δὲ θηλείας, δέκα δίδραχμα ; 6 ἔσται ἡ τιμὴ τοῦ ἄρσενος πέντε δίδραχμα· τῆς δὲ θηλείας, τρία δίδραχμα ἀργυρίου ; 7 ἔσται ἡ τιμὴ αὐτοῦ πεντεκαίδεκα δίδραχμα ἀργυρίου· ἐὰν δὲ θήλεια, δέκα δίδραχμα ; 9 ὃς ἂν δῷ ἀπὸ τούτων τῷ Κυρίῳ, ἔσται ἅγιον ; 16 κόρου κριθῶν πεντήκοντα δίδραχμα ἀργυρίου",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 차이는 단위의 이름과 풀이에 관한 것이다. \"네가 매기는 값\"은 굳은 표현으로 \"정해진 값\"을 뜻할 수 있음을 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "27:8 이유의 5:7 비교",
+    "27:11 ko \"어떤\"이 빠짐",
+    "27:2 이문 항목과 ko의 수"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "27:8 5:7 비교",
+    "27:8 각주 ko/en 내용이 다름",
+    "27:9 이문 항목의 과장",
+    "27:2 ko \"목숨을\"의 오해",
+    "27:10 ko 두 동사가 섞임",
+    "27:12 이유의 단정",
+    "27:12, 14 en whether",
+    "27:3-7 칠십인역 발췌가 모자람"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고치고 각주를 더함",
+    "고침",
+    "늘림"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.27.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다. 26:46의 맺음말 뒤에 다시 시작한다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.2",
+   "hebrew_sha256": "f524734f2460fd3db8bf1e44ff0e494508130935ff104f9e4ab9af8868ba9ee4",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 말하여 그들에게 일러라. '누가 네가 매기는 값에 따라 사람들을 여호와께 드리기로 서원을 하면,",
+    "en": "\"Speak to the children of Israel and say to them: When a man makes a vow to YHWH of persons, at your valuation,"
+   },
+   "reason_ko": "\"에르케카\"(עֶרְכְּךָ)는 5:15, 18의 \"네가 매긴 값\"과 같은 말이다. 사람을 바치기로 한 서원을 은으로 갚는 규정이다.",
+   "strongest_objection_ko": "\"야플리\"(יַפְלִא)는 \"특별한 서원을 하다\"로도 이해된다. \"에르케카\"의 \"너의\"는 뜻이 없는 굳은 꼴일 수 있다. \"사람들\"은 히브리어로 \"목숨들\"(נְפָשֹׁת)이다.",
+   "current_opinion_ko": "\"네가\"를 살려 \"네가 매기는 값\"으로 통일한다.",
+   "reconsider_if_ko": "\"에르케카\"의 뜻을 정할 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"네가 매기는 값\"은 \"정해진 값\"을 뜻하는 굳은 표현일 수 있다.",
+     "en": "\"Your valuation\" may be a fixed expression meaning \"the set value.\""
+    },
+    {
+     "ko": "\"서원을 하면\"은 또는 \"특별한 서원을 하면\"(22:21).",
+     "en": "\"Makes a vow\" may also be \"makes a special vow\" (22:21)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.27.3",
+   "hebrew_sha256": "75e7a59821cd85645cbb829797ae06673c98b763744d107cf44b3bb907cf2740",
+   "translations": {
+    "ko": "네가 매기는 값은 이러하다. 스무 살부터 예순 살까지의 남자이면, 네가 매기는 값은 성소의 세겔로 은 오십 세겔이다.",
+    "en": "your valuation is to be as follows. For a male from twenty years old to sixty years old, your valuation is to be fifty shekels of silver, by the shekel of the sanctuary."
+   },
+   "reason_ko": "\"성소의 세겔/shekel of the sanctuary\"은 5:15와 맞춘다.",
+   "strongest_objection_ko": "값이 사람의 귀함을 뜻하는 것으로 오해될 수 있다.",
+   "current_opinion_ko": "본문은 까닭을 밝히지 않으므로 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.4",
+   "hebrew_sha256": "2a3811d49270639dc2256fd4e313b8ec0f2c73c5e83f2b0c6f4ff288a4d5df43",
+   "translations": {
+    "ko": "여자이면 네가 매기는 값은 삼십 세겔이다.",
+    "en": "And if it is a female, your valuation is to be thirty shekels."
+   },
+   "reason_ko": "3절의 나이에 해당하는 여자의 값이다.",
+   "strongest_objection_ko": "나이를 되풀이하지 않는다.",
+   "current_opinion_ko": "본문대로 짧게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.5",
+   "hebrew_sha256": "1f9c3328975f7d24381bac4588ffd90283466dfbfec36fdd04ed89098eea29a3",
+   "translations": {
+    "ko": "다섯 살부터 스무 살까지이면, 네가 매기는 값은 남자는 이십 세겔, 여자는 십 세겔이다.",
+    "en": "And if from five years old to twenty years old, your valuation is to be twenty shekels for a male and ten shekels for a female."
+   },
+   "reason_ko": "나이에 따라 값을 나눈다.",
+   "strongest_objection_ko": "스무 살이 3절과 겹친다.",
+   "current_opinion_ko": "본문의 셈을 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.6",
+   "hebrew_sha256": "92b2664caa470b495fece8d5c21bf94b1ed8f3b9f702ae818409ca7334e1ed87",
+   "translations": {
+    "ko": "한 달부터 다섯 살까지이면, 네가 매기는 값은 남자는 은 오 세겔, 여자는 네가 매기는 값이 은 삼 세겔이다.",
+    "en": "And if from one month old to five years old, your valuation is to be five shekels of silver for a male, and for a female your valuation is to be three shekels of silver."
+   },
+   "reason_ko": "\"네가 매기는 값\"이 두 번 나온다.",
+   "strongest_objection_ko": "한 달이 되지 않은 아이는 말하지 않는다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.7",
+   "hebrew_sha256": "01e754d60fd731b02926b57b86c5a3e368746455c2c295e720bf76fce19b860d",
+   "translations": {
+    "ko": "예순 살 이상이면, 남자이면 네가 매기는 값은 십오 세겔이고, 여자는 십 세겔이다.",
+    "en": "And if from sixty years old and upward, if a male, your valuation is to be fifteen shekels, and for a female ten shekels."
+   },
+   "reason_ko": "값의 목록을 맺는다.",
+   "strongest_objection_ko": "\"예순 살부터 위로\"를 \"예순 살이 넘었으면\"으로 옮기면 예순 살이 빠져 보인다.",
+   "current_opinion_ko": "\"예순 살 이상이면\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.8",
+   "hebrew_sha256": "e2dd5d0c0de5b6098a737b5e1643030cf6abe1f25f67bb15793b319cb125dba8",
+   "translations": {
+    "ko": "그가 네가 매기는 값을 내지 못할 만큼 가난하면, 그 사람을 제사장 앞에 세우고, 제사장이 그의 값을 매겨야 한다. 제사장은 서원한 사람의 힘이 미치는 데에 따라 그 값을 매겨야 한다.",
+    "en": "But if he is too poor for your valuation, the person is to be set before the priest, and the priest is to value him; according to what the hand of the one who vowed can reach, the priest is to value him."
+   },
+   "reason_ko": "\"힘이 미치다\"는 5:11, 25:26과 같은 표현이다(5:7은 동사가 다른 비슷한 표현이다). 가난한 이의 형편을 살피는 규정이다.",
+   "strongest_objection_ko": "\"그를 세우다\"에서 세우는 이와 세워지는 이가 누구인지 분명하지 않다.",
+   "current_opinion_ko": "바쳐진 사람을 세우는 것으로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"힘이 미치는 데에 따라\"는 히브리어로 \"손이 미치는 대로\"이며, 형편이 닿는 만큼이라는 뜻이다.",
+     "en": "\"What the hand … can reach\" is literal; it means what the person can afford."
+    }
+   ]
+  },
+  {
+   "id": "Lev.27.9",
+   "hebrew_sha256": "3a8731e7c723e2a49e2a05bffb219928060861376d28a0f3c9d21b1ffca7633e",
+   "translations": {
+    "ko": "그것이 여호와께 예물로 드리는 짐승이면, 그 가운데서 여호와께 드리는 것은 무엇이든 거룩할 것이다.",
+    "en": "And if it is an animal of the kind that is presented as an offering to YHWH, whatever of it one gives to YHWH is to be holy."
+   },
+   "reason_ko": "짐승을 바치는 서원으로 넘어간다. \"예물/offering\"(קָרְבָּן)은 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "\"거룩하다\"는 여호와의 것이 되어 다른 데 쓰지 못한다는 뜻이다.",
+   "current_opinion_ko": "낱말대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.10",
+   "hebrew_sha256": "d5ae0ab0d0dcd2c097dcbca7450c74c2917d7c9c4e3461bf441f3710b72c3876",
+   "translations": {
+    "ko": "그는 그것을 바꾸거나 갈아 대지 말아야 한다. 좋은 것을 나쁜 것으로도, 나쁜 것을 좋은 것으로도 갈아 대지 말아야 한다. 만일 짐승을 짐승으로 갈아 대면, 그것과 그것을 갈음한 것이 다 거룩할 것이다.",
+    "en": "He is not to exchange it or make a substitute for it, good for bad or bad for good; and if he does substitute one animal for another, both it and its substitute are to be holy."
+   },
+   "reason_ko": "\"헬리프\"(הֶחֱלִיף, exchange)와 \"헤미르\"(הֵמִיר, substitute)는 뜻이 가까운 두 동사이다.",
+   "strongest_objection_ko": "한국어는 \"좋은 것을 …\" 앞에서 문장을 나누었다.",
+   "current_opinion_ko": "뜻은 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.11",
+   "hebrew_sha256": "116faa87d3fdc23c8e9cf59d7d07262d374d48196de9dd1b41dbdbc575db6634",
+   "translations": {
+    "ko": "그것이 여호와께 예물로 드리지 못하는 어떤 부정한 짐승이면, 그 짐승을 제사장 앞에 세워야 한다.",
+    "en": "And if it is any unclean animal, of the kind that is not presented as an offering to YHWH, the animal is to be set before the priest,"
+   },
+   "reason_ko": "\"부정한 짐승\"은 11장의 구별을 따른다. 8절의 \"제사장 앞에 세우다\"와 같다.",
+   "strongest_objection_ko": "어떤 짐승인지 밝히지 않는다.",
+   "current_opinion_ko": "본문대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.12",
+   "hebrew_sha256": "d1ec215d0081b03bd9193deced71350561e81a5109a89987b28f68652b6b3ae9",
+   "translations": {
+    "ko": "제사장은 그것이 좋은지 나쁜지에 따라 그 값을 매겨야 한다. 제사장인 네가 매기는 값대로 될 것이다.",
+    "en": "and the priest is to value it, according to whether it is good or bad; as you, the priest, value it, so it is to be."
+   },
+   "reason_ko": "여기서는 \"너의\"가 제사장을 가리키는 것으로 읽을 수 있다.",
+   "strongest_objection_ko": "\"너의 매기는 값 제사장\"(כְּעֶרְכְּךָ הַכֹּהֵן)은 짜임이 매끄럽지 않아 \"너의\"가 굳은 꼴임을 보여 줄 수도 있다.",
+   "current_opinion_ko": "\"제사장인 네가\"로 옮기고 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"제사장이 정한 값대로 될 것이다.\"",
+     "en": "Or \"according to the priest's set value, so it is to be.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.27.13",
+   "hebrew_sha256": "c95f7b1fe1ede8419ac79ba30754606be97b563b627e1811c5a930720d581aa0",
+   "translations": {
+    "ko": "그가 그것을 꼭 되사려고 하면, 네가 매기는 값에 그 오분의 일을 더하여야 한다.",
+    "en": "And if he does wish to redeem it, he is to add a fifth of it to your valuation."
+   },
+   "reason_ko": "\"되사다/redeem\"는 25장과, \"오분의 일을 더하다\"는 5:16과 맞춘다.",
+   "strongest_objection_ko": "\"꼭\"은 겹쳐 쓴 동사의 강조를 푼 것이다.",
+   "current_opinion_ko": "강조의 뜻을 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.14",
+   "hebrew_sha256": "ae7c3759238fcc3f2d1d26edee30677af9b13bd2f43b0c9cf04225842e5caf97",
+   "translations": {
+    "ko": "누가 자기 집을 여호와께 거룩한 것으로 구별하여 바치면, 제사장은 그것이 좋은지 나쁜지에 따라 그 값을 매겨야 한다. 제사장이 매기는 대로 정해질 것이다.",
+    "en": "And when a man consecrates his house as holy to YHWH, the priest is to value it, according to whether it is good or bad; as the priest values it, so it is to stand."
+   },
+   "reason_ko": "12절과 짜임이 같다. \"서다\"(קוּם)를 \"정해지다/stand\"로 옮긴다.",
+   "strongest_objection_ko": "12절의 \"되다\"와 다른 동사이다.",
+   "current_opinion_ko": "차이를 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.15",
+   "hebrew_sha256": "da44f12eb5b04973e22b823c1dbe260db44e5cc021880d4811822df9b9aeda6b",
+   "translations": {
+    "ko": "집을 구별하여 바친 사람이 자기 집을 되사려고 하면, 그는 네가 매기는 값의 은에 그 오분의 일을 더하여야 한다. 그러면 그것은 그의 것이 될 것이다.",
+    "en": "And if the one who consecrates it wishes to redeem his house, he is to add a fifth of the silver of your valuation to it, and it is to be his."
+   },
+   "reason_ko": "13절의 규정을 집에도 쓴다.",
+   "strongest_objection_ko": "\"은\"은 \"돈\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "3절의 \"은\"과 같은 낱말이므로 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.27.16",
+   "hebrew_sha256": "c3e6d0f7a2dbe1655ad53e6a96712d7771eb9b0b5f5e45e9a09f5ad0160b6e45",
+   "translations": {
+    "ko": "누가 자기가 소유한 밭의 얼마를 여호와께 구별하여 바치면, 네가 매기는 값은 거기에 뿌리는 씨에 따라야 한다. 보리씨 한 호메르에 은 오십 세겔이다.",
+    "en": "And if a man consecrates to YHWH some of the field of his holding, your valuation is to be according to its seed: a homer of barley seed at fifty shekels of silver."
+   },
+   "reason_ko": "\"소유한 밭\"은 물려받은 땅으로, 22절의 산 밭과 구별된다. 25장의 \"소유지/holding\"와 같은 낱말이다.",
+   "strongest_objection_ko": "\"그 씨\"는 뿌리는 씨의 양으로도, 거두는 곡식의 양으로도 이해된다.",
+   "current_opinion_ko": "뿌리는 씨로 읽고 각주로 알린다.",
+   "reconsider_if_ko": "이 셈법을 밝혀 주는 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"거기에 뿌리는 씨\"는 또는 \"거기에서 거두는 곡식.\" 호메르는 마른 것을 재는 큰 단위이다.",
+     "en": "\"Its seed\" may mean the seed needed to sow it or the grain it yields. A homer was a large dry measure."
+    }
+   ]
+  },
+  {
+   "id": "Lev.27.17",
+   "hebrew_sha256": "31139814e633d06196bcb1ebb6d47150c611f3d46839d44903a4cbf9bd93a5e5",
+   "translations": {
+    "ko": "그가 희년부터 자기 밭을 구별하여 바치면, 네가 매기는 값대로 정해질 것이다.",
+    "en": "If he consecrates his field from the year of jubilee, it is to stand at your valuation."
+   },
+   "reason_ko": "희년에 바치면 값을 다 매긴다. 18절에서는 남은 햇수에 따라 줄인다.",
+   "strongest_objection_ko": "\"희년부터\"는 희년이 되자마자라는 뜻으로 읽는다.",
+   "current_opinion_ko": "18절의 \"희년 뒤에\"와 맞세운다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
