@@ -1,0 +1,441 @@
+{
+ "unit_id": "lev.23.1-22",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:32:43Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.23.1-22.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.23.3",
+    "question_ko": "MT는 \"일을 할 것이다\"(수동)이나 열어 본 칠십인역은 \"너는 일을 할 것이다\"(능동, 2인칭)이다. \"거룩한 모임\"에는 \"주께\"가 더 있다."
+   },
+   {
+    "verses": "Lev.23.8",
+    "question_ko": "MT의 \"살라 바치는 제물\"(단수)에서 열어 본 칠십인역은 \"번제물들\"(ὁλοκαυτώματα)이다."
+   },
+   {
+    "verses": "Lev.23.11",
+    "question_ko": "MT의 \"안식일 다음 날\"에서 열어 본 칠십인역은 \"첫날 다음 날\"(τῇ ἐπαύριον τῆς πρώτης)로 읽는다. 어느 날부터 세는지에 관한 해석이 담긴 차이이다."
+   },
+   {
+    "verses": "Lev.23.13",
+    "question_ko": "MT의 וְנִסְכֹּה는 패킷의 형태 정보에서 3인칭 남성 단수 접미사(\"그것의\")이다. 열어 본 칠십인역의 \"그것의 부어 드리는 제물\"(σπονδὴν αὐτοῦ)과 뜻이 같다."
+   },
+   {
+    "verses": "Lev.23.18",
+    "question_ko": "MT의 \"숫양 두 마리\"에서 열어 본 칠십인역에는 \"흠 없는\"이 더 있다."
+   },
+   {
+    "verses": "Lev.23.20",
+    "question_ko": "열어 본 칠십인역에는 \"그것들을 드리는 제사장의 것이 될 것이다\"라는 뜻의 더 긴 말이 있다. MT는 \"제사장의 것으로 여호와께 거룩한 것\"이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:29:28.306868+00:00",
+    "excerpt": "Lev.23.3 ששת ימים תעשה מלאכה וביום השביעי שבת שבתון מקרא קדש כל מלאכה לא תעשו שבת הוא ליהוה בכל מושבתיכם ; Lev.23.8 והקרבתם אשה ליהוה שבעת ימים ביום השביעי מקרא קדש כל מלאכת עבדה לא תעשו ; Lev.23.11 והניף את העמר לפני יהוה לרצנכם ממחרת השבת יניפנו הכהן ; Lev.23.13 ומנחתו שני עשרנים סלת בלולה בשמן אשה ליהוה ריח ניחח ונסכה יין רביעת ההין ; Lev.23.18 והקרבתם על הלחם שבעת כבשים תמימם בני שנה ופר בן בקר אחד ואילם שנים יהיו עלה ליהוה ומנחתם ונסכיהם אשה ריח ניחח ליהוה ; Lev.23.20 והניף הכהן ׀ אתם על לחם הבכורים תנופה לפני יהוה על שני כבשים קדש יהיו ליהוה לכהן (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 23 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV23.htm",
+    "accessed_utc": "2026-12-30T12:29:33Z",
+    "excerpt": "3 Ἓξ ἡμέρας ποιήσεις ἔργα, τῇ δὲ ἡμέρᾳ τῇ ἑβδόμῃ σάββατα, ἀνάπαυσις, κλητὴ ἁγία τῷ Κυρίῳ ; 8 Καὶ προσάξετε ὁλοκαυτώματα τῷ Κυρίῳ ἑπτὰ ἡμέρας ; 11 τῇ ἐπαύριον τῆς πρώτης ἀνοίσει αὐτό ὁ ἱερεύς ; 13 καὶ σπονδὴν αὐτοῦ τὸ τέταρτον τοῦ ἳν οἴνου ; 18 καὶ κριοὺς δύο ἀμώμους ; 20 ἅγια ἔσονται τῷ Κυρίῳ· τῷ ἱερεῖ τῷ προσφέροντι αὐτὰ αὐτῷ ἔσται",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 11절의 칠십인역은 \"안식일\"을 무교절 첫날로 이해한 풀이로 보인다. 본문은 \"안식일\"로 두고 각주로 알린다. 18절과 20절의 덧붙은 말은 기록만 한다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "23:8 닫는 따옴표가 없음",
+    "23:20 ko/en의 뜻이 다름",
+    "23:20 각주",
+    "23:18 en lambs",
+    "23:18 ko 접미사가 빠짐",
+    "23:15 ko לָכֶם"
+   ],
+   "fixed": [
+    "넣음",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "이유에 밝힘"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "23:8 닫는 따옴표",
+    "23:18, 20 en male lambs",
+    "23:20 각주·번역",
+    "23:21 ko \"선포하다/불러 모으다\"",
+    "23:14 ko \"하나님의 예물\"",
+    "23:3 칠십인역 발췌",
+    "23:8 근거 없는 문장",
+    "23:13 접미사 비교"
+   ],
+   "fixed": [
+    "넣음",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "늘림",
+    "지움",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.23.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.2",
+   "hebrew_sha256": "deb25e2a01782b4b7ef46ff342f39398ddda49e7f68099ab8e28bdcbf47cf37c",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 말하여 그들에게 일러라. '너희가 거룩한 모임으로 불러 모아야 할 여호와의 정해진 절기들, 나의 정해진 절기들은 이러하다.",
+    "en": "\"Speak to the children of Israel and say to them: The appointed times of YHWH, which you are to proclaim as holy gatherings, these are my appointed times."
+   },
+   "reason_ko": "\"모에드\"(מוֹעֵד)는 정해진 때이다. 6절의 \"절기\"(חַג)와 구별하여 \"정해진 절기/appointed times\"로 옮긴다. \"거룩한 모임/holy gathering\"은 출애굽기 12:16과 맞춘다.",
+   "strongest_objection_ko": "\"거룩한 모임\"(מִקְרָא קֹדֶשׁ)은 \"거룩한 선포\"로도 이해된다.",
+   "current_opinion_ko": "출애굽기의 용어를 따른다.",
+   "reconsider_if_ko": "채택 본문에서 \"모에드\"의 용어를 통일할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.3",
+   "hebrew_sha256": "d8e52c5ef83bf991218e98c92f89bbc9dbd4337e8c41b614c2100261e2eaf74e",
+   "translations": {
+    "ko": "엿새 동안은 일을 할 것이지만, 일곱째 날은 온전히 쉬는 안식일, 거룩한 모임이다. 너희는 아무 일도 하지 말아야 한다. 그것은 너희가 사는 모든 곳에서 여호와의 안식일이다.",
+    "en": "Six days work is to be done, but on the seventh day there is a Sabbath of complete rest, a holy gathering. You are not to do any work; it is a Sabbath to YHWH in all your dwelling places."
+   },
+   "reason_ko": "\"온전히 쉬는 안식일\"은 출애굽기 31:15, 레위기 16:31과, \"너희가 사는 모든 곳\"은 3:17과 맞춘다.",
+   "strongest_objection_ko": "안식일이 \"정해진 절기\"에 드는지는 4절에서 머리말이 다시 나와 분명하지 않다.",
+   "current_opinion_ko": "본문의 짜임을 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.4",
+   "hebrew_sha256": "832a9ace4c4b65b6f274311700dbf70ae67f994c41c226ea6e4997083bc7da0b",
+   "translations": {
+    "ko": "너희가 정해진 때에 불러 모아야 할 여호와의 정해진 절기들, 곧 거룩한 모임들은 이러하다.",
+    "en": "These are the appointed times of YHWH, holy gatherings, which you are to proclaim at their appointed time."
+   },
+   "reason_ko": "2절의 머리말을 다시 말한다. \"정해진 때\"와 \"정해진 절기\"는 같은 낱말이다.",
+   "strongest_objection_ko": "되풀이가 군더더기로 보일 수 있다.",
+   "current_opinion_ko": "본문의 되풀이를 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.5",
+   "hebrew_sha256": "cdc2cd125ff666bc665e8cface60700f0bc379696336b282e9898e6ea38d6744",
+   "translations": {
+    "ko": "첫째 달 그달 열나흘날 해 질 무렵은 여호와의 유월절이다.",
+    "en": "In the first month, on the fourteenth of the month, at twilight, is YHWH's Passover."
+   },
+   "reason_ko": "\"해 질 무렵/twilight\"은 출애굽기 12:6과 맞춘다.",
+   "strongest_objection_ko": "\"해 질 무렵\"(בֵּין הָעַרְבָּיִם)은 \"두 저녁 사이\"로 정확한 시각은 논의가 있다.",
+   "current_opinion_ko": "앞 책의 용어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.6",
+   "hebrew_sha256": "f6e1129b605e1f858bc04c4beb26ec3423c464dee88d88b9b5a7ecaaf6045f89",
+   "translations": {
+    "ko": "그달 열닷새날은 여호와의 무교절이다. 너희는 이레 동안 누룩 없는 빵을 먹어야 한다.",
+    "en": "And on the fifteenth day of this month is the Feast of Unleavened Bread to YHWH; for seven days you are to eat unleavened bread."
+   },
+   "reason_ko": "\"무교절\", \"누룩 없는 빵\"은 출애굽기 12:15, 17과 맞춘다.",
+   "strongest_objection_ko": "히브리어는 \"이달\"이다.",
+   "current_opinion_ko": "한국어는 앞 절을 받아 \"그달\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.7",
+   "hebrew_sha256": "2e419cb98ec5da895eb85a0f537649bf02d5b994fd95c4415dfabbbdd55917c5",
+   "translations": {
+    "ko": "첫째 날에는 너희에게 거룩한 모임이 있어야 한다. 어떤 고된 일도 하지 말아야 한다.",
+    "en": "On the first day there is to be a holy gathering for you; you are not to do any laborious work."
+   },
+   "reason_ko": "\"고된 일/laborious work\"(מְלֶאכֶת עֲבֹדָה)은 3절의 \"아무 일\"과 달리 좁은 말이다.",
+   "strongest_objection_ko": "\"생업으로 하는 일\"로도 이해된다.",
+   "current_opinion_ko": "두 표현을 구별하고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"고된 일\"은 또는 \"생업으로 하는 일.\"",
+     "en": "\"Laborious work\" may also be \"occupational work.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.8",
+   "hebrew_sha256": "ceac34440bad1f7b58c98be1f1b67fac4f8b921fce7caede330af856478f0cef",
+   "translations": {
+    "ko": "너희는 이레 동안 여호와께 살라 바치는 제물을 드려야 한다. 일곱째 날에는 거룩한 모임이 있다. 어떤 고된 일도 하지 말아야 한다.'\"",
+    "en": "For seven days you are to present an offering by fire to YHWH. On the seventh day there is a holy gathering; you are not to do any laborious work.\""
+   },
+   "reason_ko": "\"살라 바치는 제물/offering by fire\"는 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "어떤 제물인지 밝히지 않는다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"살라 바치는 제물\"로 옮긴 히브리어는 불과 상관없이 \"선물\"을 뜻할 수도 있다.",
+     "en": "The Hebrew rendered \"offering by fire\" may instead mean simply \"gift.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.9",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "1절과 같다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.10",
+   "hebrew_sha256": "571bafb74cfc1162253fdf0086e96c0801faa8278afb7f905552306b09594856",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 말하여 그들에게 일러라. '너희가 내가 너희에게 주는 땅에 들어가 그 곡식을 거두면, 너희가 거둔 것의 첫 단을 제사장에게 가져와야 한다.",
+    "en": "\"Speak to the children of Israel and say to them: When you come into the land that I am giving you and reap its harvest, you are to bring the first sheaf of your harvest to the priest."
+   },
+   "reason_ko": "\"오메르\"(עֹמֶר)는 여기서 곡식의 \"단\"이다. 출애굽기 16장의 부피 단위와 같은 꼴이다.",
+   "strongest_objection_ko": "\"레쉬트\"(רֵאשִׁית)는 \"첫 소산\"으로도 \"가장 좋은 것\"으로도 읽을 수 있다.",
+   "current_opinion_ko": "\"첫 단\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.11",
+   "hebrew_sha256": "7403cc5ec78c832f4cf634355169a0574a5355bdd930b3793e5f3d135fce9abc",
+   "translations": {
+    "ko": "제사장은 너희가 받아들여지도록 그 단을 여호와 앞에서 흔들어야 한다. 제사장은 안식일 다음 날에 그것을 흔들어야 한다.",
+    "en": "He is to wave the sheaf before YHWH so that you may be accepted; on the day after the Sabbath the priest is to wave it."
+   },
+   "reason_ko": "\"흔들다/wave\"(הֵנִיף)는 7:30과, \"받아들여지도록\"은 1:3과 맞춘다.",
+   "strongest_objection_ko": "\"안식일\"이 주간의 안식일인지 무교절 첫날인지는 오래된 논의이다.",
+   "current_opinion_ko": "\"안식일\"로 두고 다른 이해를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "이 \"안식일\"이 이레마다 오는 안식일인지, 무교절의 첫날인지는 분명하지 않다. 열어 본 칠십인역은 \"첫날 다음 날\"로 읽는다.",
+     "en": "It is not clear whether this \"Sabbath\" is the weekly Sabbath or the first day of the Feast of Unleavened Bread. The Septuagint text consulted reads \"the day after the first day.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.12",
+   "hebrew_sha256": "23e07bdcd04d56fda78f5e656423d50987fc39539221e6395f21a1aed92d6910",
+   "translations": {
+    "ko": "너희가 그 단을 흔드는 날에, 너희는 일 년 된 흠 없는 어린 숫양 한 마리를 여호와께 번제물로 드려야 한다.",
+    "en": "And on the day when you wave the sheaf, you are to offer a male lamb a year old without defect as a burnt offering to YHWH."
+   },
+   "reason_ko": "\"일 년 된 흠 없는\"은 9:3, 14:10과 맞춘다.",
+   "strongest_objection_ko": "단을 흔드는 이는 11절에서 제사장이나 여기서는 \"너희\"이다.",
+   "current_opinion_ko": "히브리어의 인칭을 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.13",
+   "hebrew_sha256": "4f3361a4c292043a1c86745e5afa6dc5c02de04a36d0adf5ab624f11b5064d3e",
+   "translations": {
+    "ko": "그 곡식 제물은 기름을 섞은 고운 가루 십분의 이 에바로, 여호와께 살라 바치는 제물, 향기로운 냄새이다. 부어 드리는 제물은 포도주 사분의 일 힌이다.",
+    "en": "And its grain offering is to be two-tenths of an ephah of fine flour mixed with oil, an offering by fire to YHWH, a pleasing aroma; and its drink offering is to be of wine, a quarter of a hin."
+   },
+   "reason_ko": "용어는 출애굽기 29:40-41과 맞춘다. \"에바\"는 히브리어의 \"십분의 일 둘\"을 밝힌 것이다.",
+   "strongest_objection_ko": "\"에바\"는 본문에 적혀 있지 않다.",
+   "current_opinion_ko": "출애굽기와 14:10의 처리를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": "복합 표시(complex_markup)는 OSHB의 편집 주석(n=\"q\") 때문이다. 주석은 BHS와 비교하여 케티브/케레를 버리거나 더하였고, 이 점에서 BHS가 아니라 레닌그라드 사본을 따랐다고 알린다. 패킷에는 וְנִסְכֹּה 한 꼴만 있고 형태 정보는 3인칭 남성 단수 접미사로 적는다. 이 꼴을 옛 철자의 \"그것의 부어 드리는 제물\"로 읽는다. BHS의 표기는 직접 확인하지 않았다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.14",
+   "hebrew_sha256": "7b6b4c5c83db94a67d20612257330ade3692e36b186bbbbb0e6fc3aff17520ae",
+   "translations": {
+    "ko": "너희는 바로 그날까지, 곧 너희 하나님께 드리는 예물을 가져올 때까지, 빵도 볶은 곡식도 풋이삭도 먹지 말아야 한다. 이것은 너희가 사는 모든 곳에서 너희가 대대로 지킬 영원한 규례이다.",
+    "en": "You are not to eat bread or roasted grain or fresh ears until that very day, until you bring the offering of your God. It is a perpetual statute throughout your generations, in all your dwelling places."
+   },
+   "reason_ko": "\"풋이삭/fresh ears\"(כַּרְמֶל)는 2:14의 말들과 이어진다. 끝말은 3:17과 맞춘다.",
+   "strongest_objection_ko": "2:14에서는 \"카르멜\"을 \"햇곡식\", \"아비브\"를 \"풋이삭\"으로 옮겼다.",
+   "current_opinion_ko": "여기서는 익은 빵, 볶은 것, 날것의 세 가지를 드러내려고 \"풋이삭\"으로 옮긴다.",
+   "reconsider_if_ko": "채택 본문에서 \"카르멜\"의 용어를 통일할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.15",
+   "hebrew_sha256": "727964681ec8a21bbaf1323b9c0ba08efec9e00eb469fc3b2e0827a70978c9bb",
+   "translations": {
+    "ko": "너희는 안식일 다음 날부터, 곧 흔들어 바치는 제물의 단을 가져온 날부터, 온전한 일곱 주를 세어야 한다.",
+    "en": "And you are to count for yourselves from the day after the Sabbath, from the day when you bring the sheaf of the wave offering: there are to be seven full weeks."
+   },
+   "reason_ko": "\"흔들어 바치는 제물/wave offering\"은 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "\"샤바토트\"(שַׁבָּתוֹת)는 \"안식일들\"로 \"온전한 일곱 안식일\"로도 읽을 수 있다.",
+   "current_opinion_ko": "날수를 세는 말이므로 \"주\"로 옮기고 각주로 알린다. \"너희를 위하여\"(לָכֶם)는 한국어에서 따로 옮기지 않았다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"주\"는 히브리어로 \"안식일들\"이다.",
+     "en": "\"Weeks\" is literally \"Sabbaths.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.16",
+   "hebrew_sha256": "4ecc146340a8bb881c042ae32780ec9eccfa69b399f6f0da346f534d0249b1ad",
+   "translations": {
+    "ko": "너희는 일곱째 안식일 다음 날까지 오십 일을 세어, 새 곡식 제물을 여호와께 드려야 한다.",
+    "en": "Until the day after the seventh Sabbath you are to count fifty days, and then you are to present a grain offering of new grain to YHWH."
+   },
+   "reason_ko": "출애굽기 34:22의 칠칠절에 해당한다. 이 장은 절기 이름을 말하지 않는다.",
+   "strongest_objection_ko": "\"일곱째 안식일\"은 15절의 \"주\"와 같은 낱말로 \"일곱째 주\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"다음 날\"과 함께 쓰이므로 \"안식일\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"일곱째 안식일\"은 또는 \"일곱째 주.\"",
+     "en": "\"The seventh Sabbath\" may also be \"the seventh week.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.17",
+   "hebrew_sha256": "08d0ab440411007253c924409c1d9df208620e9c2e8609146fb0d685e7eadd34",
+   "translations": {
+    "ko": "너희가 사는 곳에서 흔들어 바칠 빵 두 덩이를 가져와야 한다. 그것은 고운 가루 십분의 이 에바로 만들고 누룩을 넣어 구운 것이어야 한다. 그것은 여호와께 드리는 첫 열매이다.",
+    "en": "From your dwelling places you are to bring two loaves of bread as a wave offering. They are to be of two-tenths of an ephah of fine flour, baked with leaven, as firstfruits to YHWH."
+   },
+   "reason_ko": "\"첫 열매/firstfruits\"(בִּכּוּרִים)는 2:14와 맞춘다. 누룩을 넣은 빵이므로 제단에 올리지 않는다(2:11-12).",
+   "strongest_objection_ko": "\"덩이\"는 히브리어에 없고 \"둘\"만 있다.",
+   "current_opinion_ko": "뜻을 밝히려고 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.18",
+   "hebrew_sha256": "c33b391b73726edca3b431ead432eb56efa0bbcd2067b39b366ba78d74c9a338",
+   "translations": {
+    "ko": "너희는 그 빵과 함께 일 년 된 흠 없는 어린 숫양 일곱 마리와 수송아지 한 마리와 숫양 두 마리를 드려야 한다. 그것들은 그에 딸린 곡식 제물과 부어 드리는 제물과 함께 여호와께 드리는 번제물이 되어야 한다. 그것은 살라 바치는 제물, 여호와께 향기로운 냄새이다.",
+    "en": "And with the bread you are to present seven male lambs a year old without defect, one young bull, and two rams. They are to be a burnt offering to YHWH, with their grain offering and their drink offerings, an offering by fire, a pleasing aroma to YHWH."
+   },
+   "reason_ko": "\"수송아지/young bull\"은 4:3, 16:3과 맞춘다.",
+   "strongest_objection_ko": "\"빵과 함께\"(עַל)는 \"빵에 더하여\"로도 읽을 수 있다.",
+   "current_opinion_ko": "뜻이 거의 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.19",
+   "hebrew_sha256": "c5d30c9bfc7202a63f9619aba5f1239400a767342e0026891d00091fb4d45e0f",
+   "translations": {
+    "ko": "너희는 숫염소 한 마리를 속죄제물로, 일 년 된 어린 숫양 두 마리를 화목제물로 드려야 한다.",
+    "en": "And you are to offer one male goat for a sin offering and two male lambs a year old for a sacrifice of peace offerings."
+   },
+   "reason_ko": "용어는 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"속죄제물\"은 \"정결하게 하는 제물\"로도 옮길 수 있다.",
+     "en": "\"Sin offering\" may also be rendered \"purification offering.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.20",
+   "hebrew_sha256": "1fa1fb3b9385e47a26e309bf9b8c1c12f10958f989f406f3ceacb5ecae2eb057",
+   "translations": {
+    "ko": "제사장은 그것들을 첫 열매의 빵과 함께, 어린 숫양 두 마리와 함께, 흔들어 바치는 제물로 여호와 앞에서 흔들어야 한다. 그것들은 여호와께 거룩한 것으로 제사장의 것이 된다.",
+    "en": "The priest is to wave them with the bread of the firstfruits as a wave offering before YHWH, together with the two male lambs. They are to be holy to YHWH, for the priest."
+   },
+   "reason_ko": "19절의 화목제물 어린 숫양 두 마리를 빵과 함께 흔든다.",
+   "strongest_objection_ko": "\"알 셔네 커바심\"(עַל־שְׁנֵי כְּבָשִׂים)은 앞말에 덧붙은 듯하여 짜임이 어렵다.",
+   "current_opinion_ko": "한국어와 영어 모두 \"함께\"로 전치사를 살리고 각주로 알린다.",
+   "reconsider_if_ko": "이 구절의 짜임을 밝혀 주는 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어의 짜임이 어렵다. \"어린 숫양 두 마리와 함께\"는 앞의 \"그것들\"을 풀이하는 말일 수 있다.",
+     "en": "The Hebrew construction is difficult; \"together with the two male lambs\" may simply explain \"them.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.21",
+   "hebrew_sha256": "47add5a41acb975f4445afb0f88c474a90ec9b55a722f75ad06f91dd85e6edda",
+   "translations": {
+    "ko": "바로 그날에 너희는 모임을 불러 모아야 한다. 그날은 너희에게 거룩한 모임이 되어야 한다. 어떤 고된 일도 하지 말아야 한다. 이것은 너희가 사는 모든 곳에서 너희가 대대로 지킬 영원한 규례이다.",
+    "en": "And you are to make a proclamation on that very day; it is to be a holy gathering for you; you are not to do any laborious work. It is a perpetual statute in all your dwelling places throughout your generations."
+   },
+   "reason_ko": "14절의 끝말을 되풀이한다.",
+   "strongest_objection_ko": "\"선포하다\" 뒤에 목적어가 없다.",
+   "current_opinion_ko": "한국어는 \"모임을\"을 넣어 뜻을 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.22",
+   "hebrew_sha256": "380b67f909c96eb2f567f4115e859fd1969bcc9606bd1b2090164d4874dd9f42",
+   "translations": {
+    "ko": "너희가 너희 땅의 곡식을 거둘 때에, 네 밭의 구석까지 다 거두지 말고, 거두다가 떨어진 이삭도 줍지 마라. 가난한 이와 나그네를 위하여 그것들을 남겨 두어라. 나는 너희 하나님 여호와이다.'\"",
+    "en": "And when you reap the harvest of your land, you are not to reap to the very edge of your field, and you are not to gather the gleanings of your harvest; leave them for the poor and for the sojourner. I am YHWH your God.\""
+   },
+   "reason_ko": "19:9-10의 규정을 되풀이하므로 같은 말로 옮긴다.",
+   "strongest_objection_ko": "19:9와 동사 꼴이 조금 다르다.",
+   "current_opinion_ko": "뜻이 같으므로 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
