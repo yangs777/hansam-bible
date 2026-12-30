@@ -1,0 +1,339 @@
+{
+ "unit_id": "lev.20.1-14",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:25:44Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.20.1-14.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.20.2-5",
+    "question_ko": "MT의 \"몰렉\"에서 열어 본 칠십인역은 \"통치자\"(ἄρχοντι, 5절은 복수)로 읽는다. 자음이 같은 \"왕, 다스리는 이\"로 이해했을 가능성이 있다(18:21)."
+   },
+   {
+    "verses": "Lev.20.3",
+    "question_ko": "MT의 \"내 성소\"에서 열어 본 칠십인역은 \"나의 거룩한 것들\"(τὰ ἅγιά μου)이고, \"내 거룩한 이름\"은 \"나에게 거룩하게 된 이들의 이름\"이다."
+   },
+   {
+    "verses": "Lev.20.5",
+    "question_ko": "MT의 \"그를 따라 음행하는 모든 사람\"에서 열어 본 칠십인역은 \"그와 뜻을 같이하는 모든 사람\"(τοὺς ὁμονοοῦντας αὐτῷ)이다."
+   },
+   {
+    "verses": "Lev.20.7",
+    "question_ko": "열어 본 칠십인역에는 \"너희 자신을 거룩하게 구별하여라\"가 없고, 까닭은 \"나 주 너희 하나님이 거룩하기 때문이다\"로 읽어 \"거룩하기\"가 더 있다(19:2와 같다)."
+   },
+   {
+    "verses": "Lev.20.10",
+    "question_ko": "MT는 \"남의 아내와 간음하는\"과 \"자기 이웃의 아내와 간음하는\"을 잇달아 말한다. 열어 본 칠십인역은 사이에 \"또는\"(ἢ)을 둔다. MT가 같은 말을 거듭 적었을 가능성이 있다."
+   },
+   {
+    "verses": "Lev.20.12",
+    "question_ko": "MT의 \"어지러운 일(תֶּבֶל)을 행하였다\"에서 열어 본 칠십인역은 \"불경한 일을 하였기 때문이다\"(ἠσεβήκασι)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:23:40.464311+00:00",
+    "excerpt": "Lev.20.3 ואני אתן את פני באיש ההוא והכרתי אתו מקרב עמו כי מזרעו נתן למלך למען טמא את מקדשי ולחלל את שם קדשי ; Lev.20.5 ושמתי אני את פני באיש ההוא ובמשפחתו והכרתי אתו ואת ׀ כל הזנים אחריו לזנות אחרי המלך מקרב עמם ; Lev.20.7 והתקדשתם והייתם קדשים כי אני יהוה אלהיכם ; Lev.20.10 ואיש אשר ינאף את אשת איש אשר ינאף את אשת רעהו מות יומת הנאף והנאפת ; Lev.20.12 ואיש אשר ישכב את כלתו מות יומתו שניהם תבל עשו דמיהם בם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 20 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV20.htm",
+    "accessed_utc": "2026-12-30T12:22:24Z",
+    "excerpt": "2 ὃς ἂν δῷ τοῦ σπέρματος αὐτοῦ ἄρχοντι ; 4 ἐν τῷ δοῦναι αὐτὸν τοῦ σπέρματος αὐτοῦ ἄρχοντι ; 3 ὅτι τοῦ σπέρματος αὐτοῦ ἔδωκεν ἄρχοντι, ἵνα μιάνῃ τὰ ἅγιά μου, καὶ βεβηλώσῃ τὸ ὄνομα τῶν ἡγιασμένων μοι ; 5 καὶ πάντας τοὺς ὁμονοοῦντας αὐτῷ, ὥστε ἐκπορνεύειν αὐτὸν εἰς τοὺς ἄρχοντας ; 7 Καὶ ἔσεσθε ἅγιοι, ὅτι ἅγιος ἐγὼ Κύριος ὁ Θεὸς ὑμῶν ; 10 Ἄνθρωπος ὃς ἂν μοιχεύσηται γυναῖκα ἀνδρός, ἢ ὃς ἂν μοιχεύσηται γυναῖκα τοῦ πλησίον ; 12 ἠσεβήκασι γάρ, ἔνοχοί εἰσι",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 10절의 되풀이는 필사자가 거듭 적은 것일 수 있으나 MT 그대로 두고 각주로 알린다. 7절의 칠십인역은 19:2에 맞춘 것일 수 있다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "오류 없음"
+   ],
+   "fixed": [
+    "고칠 것 없음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "20:11 \"18장은\"이 과장임",
+    "20:2, 4 칠십인역 발췌가 없음",
+    "20:14 en에 혼인의 뜻이 드러나지 않음",
+    "20:4 \"짐짓/in fact\"",
+    "20:10 각주 ko/en 차이",
+    "20:3 목적/결과의 차이를 각주로 알리지 않음",
+    "20:3 각주의 직역 \"두고\""
+   ],
+   "fixed": [
+    "18:8로 좁힘",
+    "더함",
+    "고침",
+    "en을 deliberately로 고침",
+    "고침",
+    "각주를 더함",
+    "고치지 않음: נָתַן은 \"두다\"의 뜻으로도 쓰이며 17:10의 각주와 맞춤"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.20.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.2",
+   "hebrew_sha256": "ac92e1f8fb53c3c0deffd31764dabe74cee49b769119fe3dd8438693f06791df",
+   "translations": {
+    "ko": "\"너는 이스라엘 자손에게 이렇게 말하여라. '이스라엘 자손이나 이스라엘에 머물러 사는 나그네 가운데 누구든지 자기 자손 가운데 누구를 몰렉에게 주면, 그는 반드시 죽임을 당해야 한다. 그 땅의 백성이 그를 돌로 쳐야 한다.",
+    "en": "\"And to the children of Israel you are to say: Any man of the children of Israel, or of the sojourners who live in Israel, who gives any of his offspring to Molech must be put to death; the people of the land are to stone him with stones."
+   },
+   "reason_ko": "18:21의 금지에 벌을 붙인다. \"반드시 죽임을 당해야 한다\"는 출애굽기 21:15, 17과 맞춘다.",
+   "strongest_objection_ko": "\"그 땅의 백성\"은 지역 공동체의 성인들을 가리키는 말일 수 있다.",
+   "current_opinion_ko": "\"그 땅의 백성\"으로 두고 좁히지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": "복합 표시(complex_markup)는 OSHB의 편집 주석(n=\"1\") 때문이다. 레닌그라드 사본에서 꼴의 타당성에 의문이 있을 수 있는 곳에 BHS와 같은 꼴을 두었다고 알릴 뿐이며, 케티브/케레가 아니다. 번역의 뜻에는 영향이 없다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"몰렉에게 주는\" 일이 무엇인지는 18:21의 각주를 보라. 열어 본 칠십인역은 \"통치자에게\"로 읽는다.",
+     "en": "On giving offspring to Molech see the note on 18:21. The Septuagint text consulted reads \"to a ruler.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.3",
+   "hebrew_sha256": "3ea22b25c4760a87eb8ce2fac526c75e8abab30fa78faf435d3a7d80557492d7",
+   "translations": {
+    "ko": "나도 그 사람에게 내 얼굴을 돌려 맞서고, 그를 그의 백성 가운데서 끊어 버릴 것이다. 그가 자기 자손 가운데 누구를 몰렉에게 주어, 내 성소를 부정하게 하고 내 거룩한 이름을 더럽혔기 때문이다.",
+    "en": "I myself will set my face against that man and cut him off from among his people, because he has given some of his offspring to Molech, so as to make my sanctuary unclean and profane my holy name."
+   },
+   "reason_ko": "17:10의 \"내 얼굴을 돌려 맞서고\"와 맞춘다. \"나\"가 강조되어 있다. \"부정하게 하다\"(טִמֵּא)와 \"더럽히다\"(חִלֵּל)를 구별한다.",
+   "strongest_objection_ko": "\"~하려고\"(לְמַעַן)는 목적으로도 결과로도 읽을 수 있다.",
+   "current_opinion_ko": "한국어는 \"~하여\"로 결과로 읽히게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"내 얼굴을 돌려 맞서고\"는 히브리어로 \"내 얼굴을 두고\"이다.",
+     "en": "\"Set my face against\" is literally \"put my face against.\""
+    },
+    {
+     "ko": "\"부정하게 하고 … 더럽혔기\"는 또는 \"부정하게 하고 … 더럽히려고 하였기.\"",
+     "en": "\"So as to\" may express either result or purpose."
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.4",
+   "hebrew_sha256": "e9a238e8150900898c72ec61b94959886459071c820b2fc717576a07aced11e7",
+   "translations": {
+    "ko": "그 사람이 자기 자손 가운데 누구를 몰렉에게 줄 때에, 그 땅의 백성이 그에게서 짐짓 눈을 돌려 그를 죽이지 않으면,",
+    "en": "But if the people of the land deliberately close their eyes to that man when he gives some of his offspring to Molech, and do not put him to death,"
+   },
+   "reason_ko": "\"눈을 감추다\"의 강조를 \"짐짓\"으로 옮긴다. 문장은 5절로 이어진다.",
+   "strongest_objection_ko": "\"짐짓/deliberately\"는 겹쳐 쓴 동사의 강조를 푼 말로, 히브리어에 따로 있는 낱말은 아니다.",
+   "current_opinion_ko": "강조의 뜻을 살려 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.5",
+   "hebrew_sha256": "0a43ff4595cd28c9506b38b7742a7db6820750fc3c3783651918abf892203c73",
+   "translations": {
+    "ko": "내가 그 사람과 그의 집안에 내 얼굴을 돌려 맞서고, 그와, 그를 따라 음행하여 몰렉을 따라 음행하는 모든 사람을 그들의 백성 가운데서 끊어 버릴 것이다.",
+    "en": "then I myself will set my face against that man and against his clan, and I will cut off from among their people both him and all who follow him in whoring after Molech."
+   },
+   "reason_ko": "\"음행하다/whore\"는 17:7과 같이 다른 신을 섬기는 일을 빗댄 말이다. \"집안\"(מִשְׁפָּחָה)은 넓은 친족이다.",
+   "strongest_objection_ko": "3절의 \"두다\"(נָתַן)와 여기의 \"두다\"(שׂוּם)는 다른 동사이다.",
+   "current_opinion_ko": "뜻이 같으므로 같은 말로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"음행하는\"은 다른 신을 섬기는 일을 빗댄 말이다.",
+     "en": "\"Whoring\" is a figure for serving other gods."
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.6",
+   "hebrew_sha256": "3df4718dea600400740b7796261fd391531ccb1f75abfb60fb52730208e272a9",
+   "translations": {
+    "ko": "혼령들이나 알게 하는 영들에게로 돌아서서 그들을 따라 음행하는 사람이 있으면, 나는 그 사람에게 내 얼굴을 돌려 맞서고, 그를 그의 백성 가운데서 끊어 버릴 것이다.",
+    "en": "And as for the person who turns to ghosts or to familiar spirits, to whore after them, I will set my face against that person and cut him off from among his people."
+   },
+   "reason_ko": "19:31의 금지에 벌을 붙인다. 용어도 그대로 쓴다.",
+   "strongest_objection_ko": "\"네페쉬\"(여성)를 뒤에서 남성 대명사로 받는다.",
+   "current_opinion_ko": "뜻에는 차이가 없다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"혼령들이나 알게 하는 영들에게로\"는 또는 \"혼령을 부르는 이들에게나 영을 통해 아는 이들에게로\"(19:31).",
+     "en": "\"To ghosts or to familiar spirits\" may also be \"to mediums or to spiritists\" (19:31)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.7",
+   "hebrew_sha256": "264df203ba14c9d6af357929c56977939dd41d76e4a09841fec85aeab951c146",
+   "translations": {
+    "ko": "너희는 너희 자신을 거룩하게 구별하여 거룩한 사람이 되어라. 나는 너희 하나님 여호와이기 때문이다.",
+    "en": "Consecrate yourselves and be holy, for I am YHWH your God."
+   },
+   "reason_ko": "11:44의 말과 맞춘다. 여기서는 까닭이 \"나는 여호와이다\"뿐이다.",
+   "strongest_objection_ko": "19:2와 같이 \"내가 거룩하기 때문이다\"를 기대할 수 있다.",
+   "current_opinion_ko": "MT에 없는 말을 채우지 않고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 첫 명령이 없고 \"나 주 너희 하나님이 거룩하기 때문이다\"로 읽는다.",
+     "en": "The Septuagint text consulted lacks the first command and reads \"for I, the Lord your God, am holy.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.8",
+   "hebrew_sha256": "28b74ff1230c05752bcdd12d52fe21ea67014cb95494befd8a4b2abd00e15d3d",
+   "translations": {
+    "ko": "너희는 내 규례를 지키고 그것들을 행하여라. 나는 너희를 거룩하게 하는 여호와이다.",
+    "en": "You are to keep my statutes and do them. I am YHWH, who makes you holy."
+   },
+   "reason_ko": "\"너희를 거룩하게 하는 여호와\"는 출애굽기 31:13과 맞춘다. 7절의 \"거룩하게 구별하다\"와 같은 뿌리이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.9",
+   "hebrew_sha256": "48af6f3d18bc20e5fe816f289db7c9a43fbc46625f98c9539dcacb01a3410aab",
+   "translations": {
+    "ko": "누구든지 자기 아버지나 자기 어머니를 저주하면, 그는 반드시 죽임을 당해야 한다. 그가 자기 아버지나 자기 어머니를 저주하였으니, 그의 피가 그에게 돌아갈 것이다.",
+    "en": "For any man who curses his father or his mother must be put to death; he has cursed his father or his mother; his blood is upon him."
+   },
+   "reason_ko": "출애굽기 21:17과 맞춘다. \"그의 피가 그에게\"는 그 죽음의 책임이 본인에게 있다는 뜻이다. 11-13, 16, 27절에도 나온다.",
+   "strongest_objection_ko": "절 첫머리의 \"키\"(כִּי)를 한국어에서는 옮기지 않았다.",
+   "current_opinion_ko": "한국어에서는 앞 절과의 이어짐이 뚜렷하지 않아 생략하고 영어에만 \"For\"를 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그의 피가 그에게 돌아갈 것이다\"는 그가 죽는 책임이 그 자신에게 있다는 뜻이다.",
+     "en": "\"His blood is upon him\" means that he himself is responsible for his death."
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.10",
+   "hebrew_sha256": "0ebf5f5311f55fc8bee5b58e5c20c91ef87acd02f5747c55ce0ceb6976fd90f4",
+   "translations": {
+    "ko": "남의 아내와 간음하는 사람, 곧 자기 이웃의 아내와 간음하는 사람은, 간음한 남자와 간음한 여자가 다 반드시 죽임을 당해야 한다.",
+    "en": "And if a man commits adultery with another man's wife, that is, commits adultery with his neighbor's wife, the adulterer and the adulteress must both be put to death."
+   },
+   "reason_ko": "\"간음하다/commit adultery\"는 출애굽기 20:14와 맞춘다.",
+   "strongest_objection_ko": "되풀이는 필사자가 거듭 적은 것일 수 있다. 동사 \"죽임을 당하다\"는 단수이다.",
+   "current_opinion_ko": "되풀이를 \"곧\"으로 잇고 각주로 알린다.",
+   "reconsider_if_ko": "되풀이가 없는 히브리어 사본을 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어에는 \"남의 아내와 간음하는 사람, 자기 이웃의 아내와 간음하는 사람\"이 잇달아 나온다. 필사자가 실수로 거듭 적은 것일 수 있다.",
+     "en": "The Hebrew has \"a man who commits adultery with a man's wife, who commits adultery with his neighbor's wife\" in sequence; this may be an accidental repetition."
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.11",
+   "hebrew_sha256": "ae7a9b76b0c548e060c1295f6137c76c8aa891289347e1e6f696b9a64244d459",
+   "translations": {
+    "ko": "자기 아버지의 아내와 함께 눕는 사람은 자기 아버지의 벗은 몸을 드러낸 것이다. 두 사람은 다 반드시 죽임을 당해야 한다. 그들의 피가 그들에게 돌아갈 것이다.",
+    "en": "And if a man lies with his father's wife, he has uncovered his father's nakedness. Both of them must be put to death; their blood is upon them."
+   },
+   "reason_ko": "18:8의 금지에 벌을 붙인다. \"벗은 몸을 드러내다\"는 18장과 맞춘다.",
+   "strongest_objection_ko": "18:8은 \"드러내다\"만 말하고 여기서는 \"함께 눕다\"라고 밝힌다.",
+   "current_opinion_ko": "두 표현을 본문대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.12",
+   "hebrew_sha256": "65783fb5dd74279fb4624cfe2e030f349965a8041a226a13a6a24400122af15d",
+   "translations": {
+    "ko": "자기 며느리와 함께 눕는 사람이 있으면, 두 사람은 다 반드시 죽임을 당해야 한다. 그들은 어지러운 일을 하였다. 그들의 피가 그들에게 돌아갈 것이다.",
+    "en": "And if a man lies with his daughter-in-law, both of them must be put to death; they have committed perversion; their blood is upon them."
+   },
+   "reason_ko": "18:15의 금지에 벌을 붙인다. \"어지러운 일/perversion\"(תֶּבֶל)은 18:23과 맞춘다.",
+   "strongest_objection_ko": "\"테벨\"의 정확한 뜻은 확실하지 않다.",
+   "current_opinion_ko": "18:23과 같은 말로 옮긴다.",
+   "reconsider_if_ko": "낱말 뜻을 정할 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"어지러운 일\"은 드문 히브리어로, \"뒤섞임\"을 뜻하는 것으로 보인다(18:23).",
+     "en": "\"Perversion\" renders a rare Hebrew word that apparently means \"confusion\" or \"mixing\" (18:23)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.13",
+   "hebrew_sha256": "4088c185f7ed7867e2d9f42e57011c52f181d586f33757514a775f35f39e4f4e",
+   "translations": {
+    "ko": "여자와 눕듯이 남자와 함께 눕는 사람이 있으면, 두 사람은 다 역겨운 일을 한 것이다. 그들은 반드시 죽임을 당해야 한다. 그들의 피가 그들에게 돌아갈 것이다.",
+    "en": "And if a man lies with a male as one lies with a woman, both of them have committed an abomination. They must be put to death; their blood is upon them."
+   },
+   "reason_ko": "18:22의 금지에 벌을 붙인다. \"역겨운 일/abomination\"도 그대로 쓴다.",
+   "strongest_objection_ko": "\"미쉬케베 이샤\"의 정확한 범위는 논의될 수 있다.",
+   "current_opinion_ko": "18:22와 같은 말로 옮기고 뜻을 넓히거나 좁히지 않는다.",
+   "reconsider_if_ko": "이 표현의 쓰임에 관한 새 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"여자와 눕듯이\"는 히브리어로 \"여자의 눕는 일들\"이다(18:22).",
+     "en": "\"As one lies with a woman\" is literally \"the lyings of a woman\" (18:22)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.14",
+   "hebrew_sha256": "284952955485083d80ac9c85505e25fe6e0e0ca2320a60d0380995101085d2d4",
+   "translations": {
+    "ko": "한 여자와 그의 어머니를 함께 아내로 맞는 사람이 있으면, 그것은 추악한 일이다. 그와 그 여자들을 불에 태워, 너희 가운데 추악한 일이 없게 하여야 한다.",
+    "en": "And if a man takes both a woman and her mother as wives, it is depravity. He and the women are to be burned with fire, so that there is no depravity among you."
+   },
+   "reason_ko": "18:17과 이어진다. \"추악한 일/depravity\"(זִמָּה)가 두 번 나온다.",
+   "strongest_objection_ko": "\"그 여자들\"이 둘 다인지는 히브리어의 여성 복수 \"그들을\"에서 나온다.",
+   "current_opinion_ko": "복수대로 옮긴다. \"함께\"는 두 사람을 묶어 말하는 뜻을 살리려고 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
