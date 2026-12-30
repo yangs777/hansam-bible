@@ -1,0 +1,396 @@
+{
+ "unit_id": "lev.25.20-38",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:36:51Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.25.20-38.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.25.21",
+    "question_ko": "MT의 \"내 복을 명령하겠다\"에서 열어 본 칠십인역은 \"내 복을 보낸다\"(ἀποστέλλω, 현재형)로 읽는다."
+   },
+   {
+    "verses": "Lev.25.28",
+    "question_ko": "MT의 \"희년까지\"에서 열어 본 칠십인역은 \"해방의 여섯째 해까지\"(ἕως τοῦ ἕκτου ἔτους τῆς ἀφέσεως)로 읽는다."
+   },
+   {
+    "verses": "Lev.25.30",
+    "question_ko": "케티브(쓴 글) לא(\"없는\")와 케레(읽는 글) לוֹ(\"그것에게 있는\")의 차이로, 글자대로는 \"성벽이 없는\"과 \"성벽이 있는\"으로 뜻이 반대가 된다. 열어 본 칠십인역은 \"성벽을 가진\"(τῇ ἐχούσῃ τεῖχος)으로 케레와 맞는다."
+   },
+   {
+    "verses": "Lev.25.33",
+    "question_ko": "MT는 \"레위 사람들에게서 되사는 것은\"으로 뜻이 어렵다. 열어 본 칠십인역도 부정어 없이 \"레위 사람들에게서 되사는 이는\"으로 읽어 MT를 뒷받침한다. 열어 본 두 본문에는 부정어가 없으며, 다른 역본은 확인하지 않았다."
+   },
+   {
+    "verses": "Lev.25.35",
+    "question_ko": "MT의 \"나그네와 거류민(으로)\"에서 열어 본 칠십인역은 \"나그네와 거류민처럼\"(ὡς)으로 비교의 말을 넣는다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:34:25.200064+00:00",
+    "excerpt": "Lev.25.21 וצויתי את ברכתי לכם בשנה הששית ועשת את התבואה לשלש השנים ; Lev.25.28 ואם לא מצאה ידו די השיב לו והיה ממכרו ביד הקנה אתו עד שנת היובל ויצא ביבל ושב לאחזתו ; Lev.25.30 ואם לא יגאל עד מלאת לו שנה תמימה וקם הבית אשר בעיר אשר לא חמה לצמיתת לקנה אתו לדרתיו לא יצא ביבל ; Lev.25.33 ואשר יגאל מן הלוים ויצא ממכר בית ועיר אחזתו ביבל כי בתי ערי הלוים הוא אחזתם בתוך בני ישראל ; Lev.25.35 וכי ימוך אחיך ומטה ידו עמך והחזקת בו גר ותושב וחי עמך (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 25 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV25.htm",
+    "accessed_utc": "2026-12-30T12:29:35Z",
+    "excerpt": "21 Καὶ ἀποστέλλω τὴν εὐλογίαν μου ὑμῖν ; 28 ἕως τοῦ ἕκτου ἔτους τῆς ἀφέσεως ; 30 ἡ οἰκία ἡ οὖσα ἐν πόλει τῇ ἐχούσῃ τεῖχος ; 33 Καὶ ὃς ἂν λυτρώσηται παρὰ τῶν Λευιτῶν ; 35 ἀντιλήψῃ αὐτοῦ ὡς προσηλύτου καὶ παροίκου",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "30절은 케레로 읽는다. 29절의 \"성벽 있는 성읍\"과 31절의 \"성벽 없는 마을\"의 대조, 그리고 열어 본 칠십인역이 케레를 뒷받침한다. 나머지는 MT를 따르며, 33절은 어려운 MT를 그대로 옮기고 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:33 접속사와 \"그의\"가 드러나지 않음",
+    "25:23 ko \"~일 뿐이다\"",
+    "25:20 en may not"
+   ],
+   "fixed": [
+    "각주에 글자대로의 뜻을 더함",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:27 ko \"자기가 판 사람\"이 모호함",
+    "25:21 칠십인역 동사의 시제",
+    "25:33 \"추정\" 단정",
+    "25:24 각주 ko/en 내용이 다름",
+    "25:35 en 각주",
+    "25:36-37 단정",
+    "25:28 ko 문장"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.25.20",
+   "hebrew_sha256": "c9016d4f2f4b3e7bd7a9cdf76ede190bac027a1dd4082de150ba68ce619817c2",
+   "translations": {
+    "ko": "너희가 \"일곱째 해에 우리가 무엇을 먹겠는가? 보라, 우리는 씨를 뿌리지도 않고 우리 소출을 거두지도 않을 것이다\" 하고 말하면,",
+    "en": "And if you say, 'What are we to eat in the seventh year? Look, we will not sow, and we will not gather in our produce,'"
+   },
+   "reason_ko": "4-5절의 규정에 대한 물음을 미리 말한다. 대답은 21절에 이어진다.",
+   "strongest_objection_ko": "\"보라\"(הֵן)는 \"만일\"로도 읽을 수 있다.",
+   "current_opinion_ko": "물음의 까닭을 말하는 것으로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": "복합 표시(complex_markup)는 OSHB의 편집 주석 때문이다. 주석(n=\"c\")은 강세 부호를 BHS와 다르게 읽은 곳이라고, 주석(n=\"n\")은 예외적인 꼴이라고 알린다. 케티브/케레가 아니며 번역의 뜻에는 영향이 없다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.21",
+   "hebrew_sha256": "ec07bd931def6fa7501f5701f1abc139d0ccd87f09226999dbd98adda206eea8",
+   "translations": {
+    "ko": "내가 여섯째 해에 너희에게 내 복을 명령하여, 그 해가 세 해 동안 먹을 소출을 내게 하겠다.",
+    "en": "I will command my blessing for you in the sixth year, and it will yield produce for three years."
+   },
+   "reason_ko": "\"복을 명령하다\"는 히브리어 표현을 살린 것이다.",
+   "strongest_objection_ko": "\"그 해가\"는 \"그 땅이\"로도 읽을 수 있다. 동사는 여성 단수이다.",
+   "current_opinion_ko": "여섯째 해를 주어로 읽는다. 영어는 \"it\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 \"내 복을 보낸다\"로 읽는다.",
+     "en": "The Septuagint text consulted reads \"I send my blessing.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.22",
+   "hebrew_sha256": "85988073133a37fb334e878f129e215455c320438cfee62ae042a4b768088483",
+   "translations": {
+    "ko": "너희는 여덟째 해에 씨를 뿌리면서 묵은 소출을 먹을 것이다. 아홉째 해까지, 곧 그 소출이 들어올 때까지 너희는 묵은 것을 먹을 것이다.",
+    "en": "You will sow in the eighth year and eat of the old produce; until the ninth year, until its produce comes in, you will eat the old."
+   },
+   "reason_ko": "21절의 \"세 해\"를 풀이한다.",
+   "strongest_objection_ko": "햇수를 세는 방법에 따라 세 해의 뜻이 달라질 수 있다.",
+   "current_opinion_ko": "본문에 없는 셈을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.23",
+   "hebrew_sha256": "f8c7e429b9aab0c152647aa435269b5b6c6918bf4c8e3993aa2508cbb2212c4e",
+   "translations": {
+    "ko": "땅은 영영 팔지 말아야 한다. 땅은 내 것이기 때문이다. 너희는 나와 함께 있는 나그네요 거류민이기 때문이다.",
+    "en": "The land is not to be sold permanently, for the land is mine; for you are sojourners and residents with me."
+   },
+   "reason_ko": "희년 규정의 바탕이 되는 말이다. \"나그네요 거류민\"은 창세기 23:4와 맞춘다. \"거류민/resident\"은 25:6과 같다.",
+   "strongest_objection_ko": "둘째 \"때문이다\"(כִּי)는 \"실로\"로도 읽을 수 있다.",
+   "current_opinion_ko": "두 까닭을 나란히 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.24",
+   "hebrew_sha256": "d120b124362a69a84ec9c5b7eb96e6460cb2a7d9666971be84cef10d7c492eb6",
+   "translations": {
+    "ko": "너희가 소유한 온 땅에서 너희는 그 땅을 되살 수 있게 하여야 한다.",
+    "en": "And in all the land of your holding you are to allow the land to be redeemed."
+   },
+   "reason_ko": "\"게울라\"(גְּאֻלָּה)는 판 것을 값을 치르고 되찾는 일이다. 이 장에서 \"되사다/redeem\"로 옮긴다.",
+   "strongest_objection_ko": "같은 뿌리의 말을 출애굽기 6:6에서는 \"속량하다\"로 옮겼다.",
+   "current_opinion_ko": "땅과 집에는 \"되사다\"가 뜻이 분명하다.",
+   "reconsider_if_ko": "채택 본문에서 \"가알\"의 용어를 통일할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"되사다\"로 옮긴 히브리어 \"가알\"은 하나님이 자기 백성을 속량하신다고 할 때에도 쓰인다(출애굽기 6:6).",
+     "en": "The Hebrew ga'al, \"redeem,\" is also used of God's redeeming his people (Exodus 6:6)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.25",
+   "hebrew_sha256": "873c45019141fb953f290fd49542579fd436ef6592bfb1850f899cf84781d49e",
+   "translations": {
+    "ko": "네 형제가 가난하게 되어 자기 소유지를 얼마쯤 팔면, 그에게 가까운, 되살 책임이 있는 친족이 와서 자기 형제가 판 것을 되사야 한다.",
+    "en": "When your brother becomes poor and sells some of his holding, his redeemer who is nearest to him is to come and redeem what his brother has sold."
+   },
+   "reason_ko": "\"고엘\"(גֹּאֵל)은 \"되사는 이\"로, 가까운 친족의 책임이다. \"형제\"는 동족을 뜻한다.",
+   "strongest_objection_ko": "\"고엘\"을 한 낱말로 옮기지 못하고 풀었다.",
+   "current_opinion_ko": "뜻을 드러내어 풀고 각주로 알린다.",
+   "reconsider_if_ko": "채택 본문에서 \"고엘\"의 용어를 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"되살 책임이 있는 친족\"은 히브리어로 \"고엘\"(되사는 이)이다.",
+     "en": "\"Redeemer\" (Hebrew go'el) is a close relative with the duty of buying back."
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.26",
+   "hebrew_sha256": "60d012c5dcf1b1d32d759c9081286881216851341f62f6acffcb53d4f8258995",
+   "translations": {
+    "ko": "되살 친족이 없는 사람이 자기 힘이 미치게 되어 그것을 되살 만큼 마련하면,",
+    "en": "And if a man has no redeemer, but his own hand reaches and he finds enough to redeem it,"
+   },
+   "reason_ko": "\"자기 힘이 미치다\"는 5:7의 \"그의 힘이 … 미치지 못하면\"과 같은 표현이다. 문장은 27절로 이어진다.",
+   "strongest_objection_ko": "\"그의 손이 미치다\"를 풀었다.",
+   "current_opinion_ko": "앞 장의 처리와 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"자기 힘이 미치게 되어\"는 히브리어로 \"자기 손이 미치게 되어\"이다.",
+     "en": "\"His own hand reaches\" means that he comes to have the means."
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.27",
+   "hebrew_sha256": "c97e524d4262afcb7bcf071ab49e0ad95a955262cb2785f049d1665229fe2e2a",
+   "translations": {
+    "ko": "그는 그것을 판 뒤의 햇수를 셈하여, 남은 값을 그것을 산 사람에게 돌려주고, 자기 소유지로 돌아가야 한다.",
+    "en": "he is to reckon the years since its sale and return the balance to the man to whom he sold it, and he is to return to his holding."
+   },
+   "reason_ko": "15-16절의 셈법에 따라 남은 햇수의 값만 돌려준다.",
+   "strongest_objection_ko": "\"남은 것\"(הָעֹדֵף)이 무엇인지 본문은 짧게만 말한다.",
+   "current_opinion_ko": "한국어는 \"남은 값\"으로 뜻을 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.28",
+   "hebrew_sha256": "77dc5dbd0299925d7c4e8c324ba598d344e3b743e50ca0601e355e7091ed15fc",
+   "translations": {
+    "ko": "그러나 그 사람에게 돌려줄 만큼 마련할 힘이 없으면, 그가 판 것은 희년까지 그것을 산 사람의 손에 있을 것이다. 희년에는 그것이 풀려나, 그가 자기 소유지로 돌아갈 것이다.",
+    "en": "But if his hand does not find enough to repay him, what he sold is to remain in the hand of the one who bought it until the year of jubilee. In the jubilee it is to go out, and he is to return to his holding."
+   },
+   "reason_ko": "\"나가다\"(יָצָא)는 산 사람의 손에서 풀려난다는 뜻이다. 출애굽기 21:2의 종이 나가는 말과 같다.",
+   "strongest_objection_ko": "\"그것이 나가다\"의 주어를 판 사람으로도 읽을 수 있다.",
+   "current_opinion_ko": "판 땅이 풀려나는 것으로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.29",
+   "hebrew_sha256": "c1383a6205eb6a0aabf89235cbdb8c5fd0af6df593c5714475a87fd93cf7634b",
+   "translations": {
+    "ko": "누가 성벽 있는 성읍의 사는 집을 팔면, 판 지 한 해가 다 찰 때까지 그것을 되살 수 있다. 되살 수 있는 기간은 꼭 한 해이다.",
+    "en": "And if a man sells a dwelling house in a walled city, it may be redeemed until the end of the year of its sale; for a full year it may be redeemed."
+   },
+   "reason_ko": "\"야밈\"(יָמִים, 날들)은 여기서 한 해를 뜻하는 것으로 읽는다.",
+   "strongest_objection_ko": "\"며칠 동안\"으로 읽을 수도 있다.",
+   "current_opinion_ko": "앞말의 \"판 해가 다 찰 때까지\"와 30절의 \"온전한 한 해\"에 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"꼭 한 해\"로 옮긴 히브리어는 \"날들\"이다.",
+     "en": "\"A full year\" is literally \"days.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.30",
+   "hebrew_sha256": "c5e8cfed06d050e17af00181e6c1bf24f86eda4e63528538297b2347469fd141",
+   "translations": {
+    "ko": "온전한 한 해가 찰 때까지 되사지 않으면, 성벽 있는 성읍에 있는 그 집은 산 사람의 것으로 대대로 영영 굳어진다. 그것은 희년에도 풀려나지 않는다.",
+    "en": "But if it is not redeemed before a whole year has been completed, the house that is in the walled city is established permanently as belonging to the one who bought it, throughout his generations; it is not to go out in the jubilee."
+   },
+   "reason_ko": "\"영영/permanently\"(לַצְּמִיתֻת)은 23절과 같은 낱말로, 땅과 성읍의 집을 맞세운다.",
+   "strongest_objection_ko": "자음 표기는 \"성벽이 없는\"으로 읽힌다.",
+   "current_opinion_ko": "케레와 29절의 문맥을 따른다.",
+   "reconsider_if_ko": "케티브의 뜻을 뒷받침하는 근거가 나올 때.",
+   "hard_points_ko": "케티브/케레가 있는 절이다. 케티브 לא(\"없는\"), 케레 לוֹ(\"그것에게 있는\"). 패킷의 히브리어 줄에는 케티브가 들어 있다. 29절의 \"성벽 있는 성읍\"과 31절의 대조, 열어 본 칠십인역을 근거로 케레를 따른다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"성벽 있는\"은 읽는 전통(케레)을 따른 것이다. 자음 표기(케티브)는 글자대로 \"성벽이 없는\"이다.",
+     "en": "\"Walled\" follows the traditional reading (Qere); the written consonants (Ketiv) literally read \"that has no wall.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.31",
+   "hebrew_sha256": "841fc38a36e95884e1927f02a9e215e800f1805b6535fb7b7532a79adaf939b0",
+   "translations": {
+    "ko": "그러나 둘레에 성벽이 없는 마을의 집은 그 땅의 밭과 같이 여겨진다. 그것은 되살 수 있고, 희년에는 풀려난다.",
+    "en": "But the houses of villages that have no wall around them are to be counted with the fields of the land. They may be redeemed, and in the jubilee they are to go out."
+   },
+   "reason_ko": "29-30절과 맞선다. 히브리어는 집들을 뒤에서 단수로 받는다.",
+   "strongest_objection_ko": "\"하체르\"(חָצֵר)는 \"마당, 울타리 친 곳\"으로도 쓰인다.",
+   "current_opinion_ko": "성벽 있는 성읍과 맞서므로 \"마을\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.32",
+   "hebrew_sha256": "55553037e3276c079faa8b12c0dbe8ad10316e811944fa74bb305f48f0f6429d",
+   "translations": {
+    "ko": "레위 사람의 성읍들, 곧 그들이 소유한 성읍의 집들은 레위 사람이 언제든지 되살 수 있다.",
+    "en": "As for the cities of the Levites, the houses in the cities of their holding, the Levites are to have a perpetual right of redemption."
+   },
+   "reason_ko": "\"영원한 되사기\"를 \"언제든지 되살 수 있다\"로 풀었다. 30절의 한 해 규정에서 빠진다.",
+   "strongest_objection_ko": "레위 사람의 성읍은 이 책에서 아직 설명되지 않았다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.33",
+   "hebrew_sha256": "42ec2ad8a4f6b2b00aca44486466f84c0995771f2d9d84a461392765cc410eab",
+   "translations": {
+    "ko": "레위 사람들에게서 되사는 것, 곧 그들이 소유한 성읍에서 판 집은 희년에 풀려난다. 레위 사람의 성읍의 집들은 이스라엘 자손 가운데서 그들의 소유이기 때문이다.",
+    "en": "And what is redeemed from the Levites, a house sold in the city of their holding, is to go out in the jubilee; for the houses of the cities of the Levites are their holding among the children of Israel."
+   },
+   "reason_ko": "히브리어의 짜임이 어렵다. 레위 사람의 집은 어떤 경우든 희년에 돌아온다는 뜻으로 읽는다.",
+   "strongest_objection_ko": "\"레위 사람 가운데 누가 되사면\"으로도 읽을 수 있고, 뜻을 통하게 하려고 \"되사지 않으면\"으로 고쳐 읽자는 제안도 있을 수 있다.",
+   "current_opinion_ko": "MT를 고치지 않고 풀어 옮기며 글자대로의 뜻은 각주로 알린다.",
+   "reconsider_if_ko": "부정어가 있는 히브리어 사본을 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어의 뜻이 어렵다. \"그들이 소유한 성읍에서 판 집\"은 글자대로 \"판 집과 그의 소유 성읍\"이다. 첫머리는 또는 \"레위 사람 가운데 누가 되사는 것.\"",
+     "en": "The Hebrew is difficult. \"A house sold in the city of their holding\" is literally \"the sale of a house and the city of his holding.\" The opening may also be \"what one of the Levites redeems.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.34",
+   "hebrew_sha256": "7679e80d306711a0a484ee9c81bb128ed67dcdbf164f0714edd1673a643b69a0",
+   "translations": {
+    "ko": "그러나 그들의 성읍에 딸린 목초지의 밭은 팔지 말아야 한다. 그것은 그들의 영원한 소유이기 때문이다.",
+    "en": "But the fields of the pastureland of their cities are not to be sold, for that is their perpetual holding."
+   },
+   "reason_ko": "\"미그라쉬\"(מִגְרָשׁ)는 성읍 둘레의 트인 땅이다.",
+   "strongest_objection_ko": "\"목초지\"는 그 쓰임 가운데 하나를 드러낸 말이다.",
+   "current_opinion_ko": "흔히 이해되는 뜻으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.35",
+   "hebrew_sha256": "4d4bc8d8bf06e2f34b677bf930d6b000dd2a15a9df81771cea49763e3558b46f",
+   "translations": {
+    "ko": "네 형제가 가난하게 되어 네 곁에서 힘을 잃으면, 너는 그를 붙들어 주어야 한다. 그가 나그네요 거류민으로 네 곁에서 살게 하여라.",
+    "en": "And when your brother becomes poor and his hand falters beside you, you are to support him; as a sojourner and a resident he is to live with you."
+   },
+   "reason_ko": "\"나그네요 거류민\"은 23절과 같은 말이다. \"힘을 잃다\"는 히브리어로 \"그의 손이 흔들리다\"이다.",
+   "strongest_objection_ko": "\"나그네와 거류민\"이 앞말의 \"그를\"에 걸려 \"나그네든 거류민이든 붙들어 주어라\"로도 읽을 수 있다.",
+   "current_opinion_ko": "형제를 나그네처럼 대우하여 함께 살게 하는 것으로 읽고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"나그네든 거류민이든 그를 붙들어 주어, 그가 네 곁에서 살게 하여라.\" 열어 본 칠십인역은 \"나그네와 거류민처럼\"으로 읽는다.",
+     "en": "Or \"support him, whether sojourner or resident, so that he may live with you.\" The Septuagint text consulted has a word of comparison: \"like a sojourner and a resident.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.36",
+   "hebrew_sha256": "b7091b714e079f5d959b2d9ccac4127ef6cef3fe44d21f3bb14340c3f73f54ea",
+   "translations": {
+    "ko": "그에게서 이자나 덧붙인 것을 받지 말고, 네 하나님을 두려워하여, 네 형제가 네 곁에서 살게 하여라.",
+    "en": "Do not take interest or increase from him, but fear your God, so that your brother may live with you."
+   },
+   "reason_ko": "\"이자/interest\"(נֶשֶׁךְ)는 출애굽기 22:24와 맞춘다. \"덧붙인 것/increase\"(תַּרְבִּית)은 돌려받을 때 늘려 받는 것으로 이해된다.",
+   "strongest_objection_ko": "두 낱말의 차이는 확실하지 않다.",
+   "current_opinion_ko": "37절에서 돈과 양식으로 나누는 듯하나 정하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.37",
+   "hebrew_sha256": "cfdf1ce195618e0ddf7af46abb050028f3cb101b9c24c149498f19586b21a256",
+   "translations": {
+    "ko": "너는 이자를 받으려고 그에게 네 돈을 주지 말고, 덧붙여 받으려고 네 양식을 주지 마라.",
+    "en": "Your money you are not to give him at interest, and your food you are not to give him for increase."
+   },
+   "reason_ko": "36절의 두 말을 돈과 양식에 나누어 쓴다.",
+   "strongest_objection_ko": "\"마르비트\"(מַרְבִּית)는 36절의 \"타르비트\"와 꼴이 조금 다르다.",
+   "current_opinion_ko": "뿌리가 같고 뜻이 거의 같다고 보아 같은 말로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.38",
+   "hebrew_sha256": "03f15b70c0b81801b90e770345f535640fc29d99a7f88efad4cce9eb5c719a90",
+   "translations": {
+    "ko": "나는 너희에게 가나안 땅을 주고 너희의 하나님이 되려고 너희를 이집트 땅에서 이끌어 낸 너희 하나님 여호와이다.",
+    "en": "I am YHWH your God, who brought you out of the land of Egypt to give you the land of Canaan, to be your God."
+   },
+   "reason_ko": "19:36, 22:33의 말과 이어지며 단락을 닫는다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
