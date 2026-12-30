@@ -1,0 +1,374 @@
+{
+ "unit_id": "lev.25.1-19",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:35:39Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.25.1-19.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.25.5",
+    "question_ko": "MT의 \"가지를 치지 않은 네 포도나무\"(נְזִירֶךָ, \"네 구별된 것\")에서 열어 본 칠십인역은 \"네 거룩하게 한 것의 포도\"(τὴν σταφυλὴν τοῦ ἁγιάσματός σου)로 옮겼다. 11절도 비슷하다."
+   },
+   {
+    "verses": "Lev.25.10",
+    "question_ko": "MT의 \"요벨\"(יוֹבֵל)을 열어 본 칠십인역은 \"해방의 해, 신호\"(ἐνιαυτὸς ἀφέσεως σημασία)로 풀었다. 이름을 소리대로 적지 않았다."
+   },
+   {
+    "verses": "Lev.25.17",
+    "question_ko": "MT의 \"네 하나님을 두려워하여라\"에서 열어 본 칠십인역은 \"주 네 하나님을\"로 \"주\"가 더 있다."
+   },
+   {
+    "verses": "Lev.25.18",
+    "question_ko": "MT의 \"내 규례를 행하고 내 법규를 지키고\"에서 열어 본 칠십인역에는 \"모든\"이 두 번 더 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:33:12.050111+00:00",
+    "excerpt": "Lev.25.5 את ספיח קצירך לא תקצור ואת ענבי נזירך לא תבצר שנת שבתון יהיה לארץ ; Lev.25.10 וקדשתם את שנת החמשים שנה וקראתם דרור בארץ לכל ישביה יובל הוא תהיה לכם ושבתם איש אל אחזתו ואיש אל משפחתו תשבו ; Lev.25.17 ולא תונו איש את עמיתו ויראת מאלהיך כי אני יהוה אלהיכם ; Lev.25.18 ועשיתם את חקתי ואת משפטי תשמרו ועשיתם אתם וישבתם על הארץ לבטח (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 25 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV25.htm",
+    "accessed_utc": "2026-12-30T12:29:35Z",
+    "excerpt": "5 καἰ τὴν σταφυλὴν τοῦ ἁγιάσματός σου οὐκ ἐκτρυγήσεις ; 10 ἐνιαυτὸς ἀφέσεως σημασία αὕτη ἔσται ὑμῖν ; 11 καὶ οὐ τρυγήσετε τὰ ἡγιασμένα αὐτῆς ; 17 καὶ φοβηθήσῃ Κύριον τὸν Θεόν σου ; 18 Καὶ ποιήσετε πάντα τὰ δικαιώματά μου, καὶ πάσας τὰς κρίσεις μου",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 차이는 풀어 옮긴 말과 덧붙은 말에 관한 것이다. \"요벨\"은 익숙한 이름 \"희년\"으로 옮기고 각주로 낱말을 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:11 ko \"그해의\"가 빠짐",
+    "25:10 칠십인역 풀이의 격",
+    "25:5 이문 항목의 인용",
+    "25:8 ko לְךָ 생략"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고치지 않음: 뜻에 영향 없음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:2 en 닫는 따옴표가 있다는 지적",
+    "25:8 ko \"안식년\" 표현",
+    "25:10 칠십인역 풀이",
+    "25:5 이문 항목의 인용",
+    "25:16 en 문법, ko 표현",
+    "25:2 ko 어순",
+    "25:5 각주 ko/en",
+    "25:11 ko"
+   ],
+   "fixed": [
+    "고치지 않음: en 2절에는 닫는 따옴표가 없음(잘못 읽은 지적)",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.25.1",
+   "hebrew_sha256": "19c87eb4c9b256ddba3305b9116cbc4c3b4192e31bb9131aec4a331f03c544f2",
+   "translations": {
+    "ko": "여호와께서 시내 산에서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses on Mount Sinai, saying,"
+   },
+   "reason_ko": "장소를 밝히는 새 단락의 도입이다. 7:38의 \"시내 산에서\"와 이어진다.",
+   "strongest_objection_ko": "\"산에서\"(בְּהַר)는 \"산 곁에서\"로도 읽을 수 있다.",
+   "current_opinion_ko": "익숙한 뜻으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.2",
+   "hebrew_sha256": "a4de259b0677b7ec66446809fc5b3e5a280bcb974a2fb6f67bb3090a0c97b2bf",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 말하여 그들에게 일러라. '내가 너희에게 주는 땅에 너희가 들어가면, 그 땅은 여호와의 안식을 지켜야 한다.",
+    "en": "\"Speak to the children of Israel and say to them: When you come into the land that I am giving you, the land is to keep a Sabbath to YHWH."
+   },
+   "reason_ko": "땅을 사람처럼 말한다. \"안식하다\"와 \"안식\"이 같은 뿌리이다.",
+   "strongest_objection_ko": "\"쉬다\"로 풀 수도 있다.",
+   "current_opinion_ko": "안식일의 말과 이어짐을 드러내려고 \"안식\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.3",
+   "hebrew_sha256": "7971e1953af0c49b5abc0fefefa2b1e420f556867751a3d8d7812f199bd2d726",
+   "translations": {
+    "ko": "여섯 해 동안은 네 밭에 씨를 뿌리고, 여섯 해 동안은 네 포도원의 가지를 치고 그 소출을 거두어라.",
+    "en": "Six years you are to sow your field, and six years you are to prune your vineyard and gather in its produce."
+   },
+   "reason_ko": "안식일의 \"엿새 … 일곱째 날\"(23:3)과 같은 짜임이다. \"소출\"(תְּבוּאָה)은 19:25, 23:39와 맞춘다.",
+   "strongest_objection_ko": "\"그 소출\"의 \"그\"(여성)는 포도원이 아니라 땅을 가리킬 수 있다.",
+   "current_opinion_ko": "\"그 소출\"로 두고 좁히지 않는다. \"가지를 치다\"는 4절과 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.4",
+   "hebrew_sha256": "cd78882112583f5bac69d05468ec8597cd622cb163f152fe881974bcd8897edb",
+   "translations": {
+    "ko": "그러나 일곱째 해에는 그 땅에 온전히 쉬는 안식, 곧 여호와의 안식이 있어야 한다. 너는 네 밭에 씨를 뿌리지 말고, 네 포도원의 가지를 치지 마라.",
+    "en": "But in the seventh year there is to be a Sabbath of complete rest for the land, a Sabbath to YHWH. You are not to sow your field, and you are not to prune your vineyard."
+   },
+   "reason_ko": "\"온전히 쉬는 안식/Sabbath of complete rest\"은 16:31, 23:3과 같은 말이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.5",
+   "hebrew_sha256": "430b70548c87b80ffd4f66da21c3e2579c7bd101940fff4c0658b4e5adf0ac85",
+   "translations": {
+    "ko": "너는 네가 거둔 뒤에 저절로 자란 것을 거두지 말고, 가지를 치지 않은 네 포도나무의 포도를 따지 마라. 그해는 그 땅에 온전히 쉬는 해가 되어야 한다.",
+    "en": "What grows of itself from your harvest you are not to reap, and the grapes of your unpruned vines you are not to gather. It is to be a year of complete rest for the land."
+   },
+   "reason_ko": "\"싸피아흐\"(סָפִיחַ)는 거둘 때 떨어진 씨에서 저절로 난 것이다. \"나지르\"(נָזִיר)는 \"구별된 것\"으로, 깎지 않은 머리처럼 손대지 않은 포도나무를 가리키는 것으로 보인다.",
+   "strongest_objection_ko": "6절에서는 그해의 소출을 먹을 수 있다고 한다.",
+   "current_opinion_ko": "여기서는 임자가 평소처럼 거두는 일을 금하는 것으로 이해하고 본문대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"가지를 치지 않은 네 포도나무\"는 히브리어로 \"네 구별된 것\"(나지르)이다.",
+     "en": "\"Your unpruned vines\" is literally \"your consecrated thing\" (nazir)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.6",
+   "hebrew_sha256": "e909bf9c33fc59af0776a6e2c0fc1891527697c3df294caaba5442f78c22bc85",
+   "translations": {
+    "ko": "그 땅의 안식이 너희에게 먹을 것이 될 것이다. 너와 네 남종과 네 여종과, 너와 함께 머물러 사는 네 품꾼과 네 거류민에게,",
+    "en": "The Sabbath of the land is to be food for you: for you yourself, for your male slave and your female slave, for your hired worker and your resident who live with you,"
+   },
+   "reason_ko": "\"땅의 안식\"은 안식하는 해에 저절로 난 것을 가리킨다. \"거류민/resident\"과 \"품꾼\"은 22:10과 맞춘다.",
+   "strongest_objection_ko": "\"안식이 먹을 것이 된다\"는 말이 낯설다.",
+   "current_opinion_ko": "표현을 살리고 각주로 풀이한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그 땅의 안식\"은 안식하는 해에 그 땅에서 저절로 난 것을 가리킨다.",
+     "en": "\"The Sabbath of the land\" means what the land produces of itself during its Sabbath year."
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.7",
+   "hebrew_sha256": "166105e58265133b27999fc819ecf497942c6e3d0d4d900a7f4c129984750cc1",
+   "translations": {
+    "ko": "그리고 네 가축과 네 땅에 있는 들짐승에게, 그 모든 소출이 먹을 것이 될 것이다.",
+    "en": "and for your livestock and for the wild animals that are in your land; all its produce is to be for food."
+   },
+   "reason_ko": "6절의 목록을 잇는다. 들짐승까지 넣는다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.8",
+   "hebrew_sha256": "f231ef7a62658c2cd0be6e4188b675dd04ddca045c35211c756d2d2613716175",
+   "translations": {
+    "ko": "너는 일곱 해씩 일곱 묶음, 곧 일곱 해를 일곱 번 세어라. 그러면 그 일곱 묶음의 기간이 네게 사십구 년이 될 것이다.",
+    "en": "You are to count for yourself seven Sabbaths of years, seven years seven times, so that the days of the seven Sabbaths of years come to forty-nine years for you."
+   },
+   "reason_ko": "23:15의 일곱 주를 세는 말과 짜임이 같다.",
+   "strongest_objection_ko": "\"일곱 해씩 일곱 묶음\"은 히브리어로 \"햇수의 안식 일곱\"이다.",
+   "current_opinion_ko": "한국어는 뒤의 풀이에 맞추어 풀고 영어는 낱말을 살린다. 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"일곱 해씩 일곱 묶음\"은 히브리어로 \"햇수의 안식 일곱\"이다.",
+     "en": "\"Seven Sabbaths of years\" is literal; it means seven groups of seven years."
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.9",
+   "hebrew_sha256": "73c3d8758365ea506915cfa11941bd3247cabab5e34a97e672ac40bb0f8908ff",
+   "translations": {
+    "ko": "너는 일곱째 달 그달 열흘날에 외침의 뿔 나팔 소리가 울려 퍼지게 하여라. 속죄일에 너희는 너희 온 땅에 뿔 나팔 소리가 울려 퍼지게 하여야 한다.",
+    "en": "Then you are to sound abroad the ram's horn with a loud blast in the seventh month, on the tenth of the month; on the Day of Atonement you are to sound the ram's horn throughout all your land."
+   },
+   "reason_ko": "\"외침/loud blast\"(תְּרוּעָה)은 23:24와, \"속죄일\"은 23:27과 맞춘다. \"너\"에서 \"너희\"로 바뀐다.",
+   "strongest_objection_ko": "\"외침의 뿔 나팔\"이 한국어로 낯설다.",
+   "current_opinion_ko": "23:24와 같은 낱말임을 드러낸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.10",
+   "hebrew_sha256": "0f61a2845254dd4afeed44ea7d9cb6de9172fff1c09d07234cbb11332a860a8b",
+   "translations": {
+    "ko": "너희는 쉰째 해를 거룩하게 구별하고, 그 땅에서 그 모든 주민에게 해방을 선포하여라. 그해는 너희에게 희년이 될 것이다. 너희는 저마다 자기 소유지로 돌아가고, 저마다 자기 집안으로 돌아가야 한다.",
+    "en": "You are to consecrate the fiftieth year and proclaim release in the land to all its inhabitants. It is to be a jubilee for you: you are to return, each to his holding, and each to his clan you are to return."
+   },
+   "reason_ko": "\"데로르\"(דְּרוֹר)는 종과 땅이 풀려나는 일을 가리킨다. \"집안/clan\"(מִשְׁפָּחָה)은 20:5와 맞춘다.",
+   "strongest_objection_ko": "\"요벨\"(יוֹבֵל)은 숫양의 뿔을 뜻하는 말에서 온 것으로 보인다.",
+   "current_opinion_ko": "\"희년/jubilee\"로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "채택 본문에서 \"아후자\"(소유지)의 용어를 통일할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"희년\"은 히브리어 \"요벨\"로, \"숫양 뿔\"을 뜻하는 말에서 온 것으로 보인다.",
+     "en": "\"Jubilee\" is the Hebrew yovel, apparently from a word for \"ram's horn.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.25.11",
+   "hebrew_sha256": "e877a5e1fa45169dc3a4289701b7dd72392a9cc11be15071c88e719f7309193e",
+   "translations": {
+    "ko": "그 쉰째 해는 너희에게 희년이 될 것이다. 너희는 씨를 뿌리지 말고, 그해에 저절로 자란 것을 거두지 말고, 그해의 가지를 치지 않은 포도나무에서 따지 마라.",
+    "en": "That fiftieth year is to be a jubilee for you. You are not to sow, and you are not to reap what grows of itself in it, and you are not to gather from its unpruned vines."
+   },
+   "reason_ko": "4-5절의 규정을 쉰째 해에도 쓴다. 용어를 맞춘다.",
+   "strongest_objection_ko": "마흔아홉째 해와 잇달아 두 해를 쉬는지 본문은 밝히지 않는다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.12",
+   "hebrew_sha256": "2c03f00d847b61355618e5e774d2958e9533b66c39942607f158dc5ac8481eb8",
+   "translations": {
+    "ko": "그해는 희년이기 때문이다. 그것은 너희에게 거룩할 것이다. 너희는 밭에서 난 그 소출을 먹을 수 있다.",
+    "en": "For it is a jubilee; it is to be holy to you. You may eat its produce from the field."
+   },
+   "reason_ko": "6-7절과 같이 저절로 난 것을 먹는 일을 허락한다.",
+   "strongest_objection_ko": "\"먹을 것이다\"를 허락의 뜻으로 옮겼다.",
+   "current_opinion_ko": "6절과 이어 허락으로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.13",
+   "hebrew_sha256": "616bd25a4d129ac1ebbc5ac33593cac323783113fc21b7fbe4c01bff0df56f52",
+   "translations": {
+    "ko": "이 희년에 너희는 저마다 자기 소유지로 돌아가야 한다.",
+    "en": "In this year of jubilee you are to return, each to his holding."
+   },
+   "reason_ko": "10절의 말을 되풀이하며 14절의 규정으로 넘어간다.",
+   "strongest_objection_ko": "되풀이가 군더더기로 보일 수 있다.",
+   "current_opinion_ko": "본문의 되풀이를 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.14",
+   "hebrew_sha256": "6c6b6b5d9d9117f8124213cfa6f11d467d22a8d0f502d365ad9d75f44f9df430",
+   "translations": {
+    "ko": "네 이웃에게 무엇을 팔거나 네 이웃의 손에서 무엇을 살 때에, 너희는 서로 부당하게 대하지 마라.",
+    "en": "And when you sell anything to your neighbor or buy from your neighbor's hand, you are not to wrong one another."
+   },
+   "reason_ko": "\"호나\"(הוֹנָה)는 19:33에서 \"학대하다/mistreat\"로 옮긴 동사이다. 사고파는 문맥이므로 \"부당하게 대하다/wrong\"로 옮긴다.",
+   "strongest_objection_ko": "19:33과 다른 말이 된다.",
+   "current_opinion_ko": "문맥에 맞추고 여기에서 밝힌다. 17절도 같다.",
+   "reconsider_if_ko": "채택 본문에서 이 동사를 한 낱말로 통일할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.15",
+   "hebrew_sha256": "bea8359781106705ac3e45d44f05a70fe3bef4374e13d943b0e25e93250955fa",
+   "translations": {
+    "ko": "너는 희년 뒤의 햇수에 따라 네 이웃에게서 사고, 그는 소출을 거둘 햇수에 따라 너에게 팔아야 한다.",
+    "en": "According to the number of years after the jubilee you are to buy from your neighbor; according to the number of years of produce he is to sell to you."
+   },
+   "reason_ko": "땅 자체가 아니라 다음 희년까지 거둘 소출의 횟수를 사고판다는 뜻이다(16절).",
+   "strongest_objection_ko": "\"희년 뒤의 햇수\"는 지나간 햇수이고 \"소출의 햇수\"는 남은 햇수이다.",
+   "current_opinion_ko": "두 말을 본문대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.16",
+   "hebrew_sha256": "a71ca8d5270b2dfe70aedc1d84fbbb1a99b86a272b7c00f1aafab5a7f5631053",
+   "translations": {
+    "ko": "햇수가 많으면 그 값을 높게 매기고, 햇수가 적으면 그 값을 낮게 매겨야 한다. 그가 너에게 파는 것은 소출을 거둘 횟수이기 때문이다.",
+    "en": "The more the years, the higher you are to set its price, and the fewer the years, the lower you are to set its price, for it is the number of harvests that he is selling to you."
+   },
+   "reason_ko": "15절의 까닭을 밝힌다. \"미크나\"(מִקְנָה)는 여기서 사는 값이다.",
+   "strongest_objection_ko": "\"소출의 수\"를 \"소출을 거둘 횟수/number of harvests\"로 풀었다.",
+   "current_opinion_ko": "뜻이 분명해지므로 푼다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.17",
+   "hebrew_sha256": "6ed9852a7d64a5a334c7045f35021c4002e1146a5d5c6dcf0fd8a3b8582d67e9",
+   "translations": {
+    "ko": "너희는 서로 부당하게 대하지 마라. 네 하나님을 두려워하여라. 나는 너희 하나님 여호와이기 때문이다.",
+    "en": "You are not to wrong one another, and you are to fear your God, for I am YHWH your God."
+   },
+   "reason_ko": "14절의 금지를 되풀이한다. \"네 하나님을 두려워하여라\"는 19:14, 32와 맞춘다.",
+   "strongest_objection_ko": "14절은 \"자기 형제를\", 여기는 \"자기 이웃을\"이다.",
+   "current_opinion_ko": "한국어와 영어 모두 \"서로\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.18",
+   "hebrew_sha256": "436f58b3d749b3239a6b6ce9b3712b3a587b27ff00128d814f0481952a62e898",
+   "translations": {
+    "ko": "너희는 내 규례를 행하고 내 법규를 지키고 그것들을 행하여라. 그러면 너희는 그 땅에서 안전하게 살 것이다.",
+    "en": "You are to do my statutes and keep my rules and do them, and you will live in the land securely."
+   },
+   "reason_ko": "\"규례\", \"법규\"는 18:4-5, 19:37과 맞춘다.",
+   "strongest_objection_ko": "\"행하다\"가 두 번 나온다.",
+   "current_opinion_ko": "본문의 되풀이를 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.25.19",
+   "hebrew_sha256": "a2b14544caccf891b1578a9409d5a318ba0872c6d82282e4a7a72ff2061093ad",
+   "translations": {
+    "ko": "그 땅은 그 열매를 낼 것이고, 너희는 배불리 먹으며 그 땅에서 안전하게 살 것이다.",
+    "en": "The land will yield its fruit, and you will eat your fill and live in it securely."
+   },
+   "reason_ko": "18절의 \"안전하게 살 것이다\"를 되풀이한다. 20-22절의 물음을 준비한다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
