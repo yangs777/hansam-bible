@@ -1,0 +1,493 @@
+{
+ "unit_id": "lev.21.1-24",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:28:59Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.21.1-24.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.21.4",
+    "question_ko": "MT의 \"바알 버암마브\"(בַּעַל בְּעַמָּיו)는 뜻이 어렵다. 열어 본 칠십인역은 \"그의 백성 가운데서 갑자기(ἐξάπινα) 자기를 부정하게 하지 말 것이다\"로 읽는다."
+   },
+   {
+    "verses": "Lev.21.5",
+    "question_ko": "케티브(쓴 글) יקרחה와 케레(읽는 글) יִקְרְחוּ의 차이이다. 케레는 \"그들이 밀지 말 것이다\"(3인칭 남성 복수)이고 뒤의 동사들과 맞는다. 열어 본 칠십인역은 이 말을 2인칭 복수(\"너희는\")로 읽고 \"죽은 이 때문에\"가 더 있다."
+   },
+   {
+    "verses": "Lev.21.6",
+    "question_ko": "MT는 \"그들은 거룩함(단수 명사)이 되어야 한다\", 열어 본 칠십인역은 \"그들은 거룩한 이들이 될 것이다\"(복수)이다. 뜻은 비슷하다."
+   },
+   {
+    "verses": "Lev.21.8",
+    "question_ko": "MT의 \"너희를 거룩하게 하는\"에서 열어 본 칠십인역은 \"그들을 거룩하게 하는\"이다. \"그는 너에게 거룩한 이가 되어야 한다\"의 \"너에게\"도 칠십인역에는 없다."
+   },
+   {
+    "verses": "Lev.21.13",
+    "question_ko": "열어 본 칠십인역에는 \"자기 겨레 가운데서\"가 더 있다."
+   },
+   {
+    "verses": "Lev.21.23",
+    "question_ko": "MT의 \"내 성소들\"은 복수이나 열어 본 칠십인역은 \"그의 하나님의 거룩한 것\"이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:25:51.451368+00:00",
+    "excerpt": "Lev.21.4 לא יטמא בעל בעמיו להחלו ; Lev.21.6 קדשים יהיו לאלהיהם ולא יחללו שם אלהיהם כי את אשי יהוה לחם אלהיהם הם מקריבם והיו קדש ; Lev.21.8 וקדשתו כי את לחם אלהיך הוא מקריב קדש יהיה לך כי קדוש אני יהוה מקדשכם ; Lev.21.13 והוא אשה בבתוליה יקח ; Lev.21.23 אך אל הפרכת לא יבא ואל המזבח לא יגש כי מום בו ולא יחלל את מקדשי כי אני יהוה מקדשם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 21 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV21.htm",
+    "accessed_utc": "2026-12-30T12:22:25Z",
+    "excerpt": "4 Οὐ μιανθήσεται ἐξάπινα ἐν τῷ λαῷ αὐτοῦ εἰς βεβήλωσιν αὐτοῦ ; 5 οὐ ξυρηθήσεσθε τὴν κεφαλὴν ἐπὶ νεκρῷ ; 6 καὶ ἔσονται ἅγιοι ; 8 ἅγιος ἔσται· ὅτι ἅγιος ἐγὼ Κύριος ὁ ἁγιάζων αὐτούς ; 13 Οὗτος γυναῖκα παρθένον ἐκ τοῦ γένους αὐτοῦ λήψεται ; 23 καὶ οὐ βεβηλώσει τὸ ἅγιον τοῦ Θεοῦ αὐτοῦ",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따르고 5절은 케레로 읽는다. 4절은 MT가 어렵고 칠십인역도 풀이로 보이므로 다른 읽기를 정하지 않고 각주로 알린다. 5절의 \"죽은 이 때문에\"는 신명기 14:1이나 레위기 19:28에 맞춘 보충일 수 있다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "21:18 ko \"키\"의 생략을 밝히지 않음",
+    "21:18 ko/en 낱말 뜻이 다름, 각주 위치",
+    "21:10 ko 말이 꼬이고 \"거룩한\"이 더해짐",
+    "21:3 ko가 목록 전체를 받음",
+    "21:5 ko/en 범위가 다름"
+   ],
+   "fixed": [
+    "밝힘",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "신명기/레위기 표기",
+    "21:5 칠십인역의 인칭",
+    "21:5 ko/en 범위",
+    "21:9 각주 en",
+    "21:10, 12 같은 말의 다른 번역",
+    "21:18 ko/en",
+    "21:18 각주 위치",
+    "21:20 ko 병 이름"
+   ],
+   "fixed": [
+    "고침",
+    "더함",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.21.1",
+   "hebrew_sha256": "d05d3985e88b9cf07c01c0e387078edf283d4a6b29336cddd33fd542d7373bc0",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"아론의 아들들인 제사장들에게 말하여 그들에게 일러라. '제사장은 자기 백성 가운데서 죽은 이 때문에 자기를 부정하게 하지 말아야 한다.",
+    "en": "YHWH said to Moses, \"Speak to the priests, the sons of Aaron, and say to them: No one is to make himself unclean for a dead person among his people,"
+   },
+   "reason_ko": "\"네페쉬\"(נֶפֶשׁ)는 19:28과 같이 죽은 사람을 가리킨다. 동사는 단수이다.",
+   "strongest_objection_ko": "주어는 히브리어에 드러나 있지 않다.",
+   "current_opinion_ko": "한국어는 \"제사장은\"으로 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.2",
+   "hebrew_sha256": "83e032a0c7061b3473b6a34f892f157324008415727bfbcbcec39622dee9d4a5",
+   "translations": {
+    "ko": "다만 자기와 가까운 살붙이, 곧 자기 어머니와 아버지와 아들과 딸과 형제,",
+    "en": "except for his close kin: for his mother and for his father, for his son and for his daughter and for his brother,"
+   },
+   "reason_ko": "\"살붙이\"(שְׁאֵר)는 18:6, 12와 맞춘다. 19:3과 같이 어머니가 먼저 나온다.",
+   "strongest_objection_ko": "아내가 목록에 없다.",
+   "current_opinion_ko": "본문에 없는 말을 채우지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.3",
+   "hebrew_sha256": "095a96b3affb16f0f5f57634547b5fe0b62c0e4b9bf3ecee1ae8bcaa7fe1b6ea",
+   "translations": {
+    "ko": "그리고 자기와 가까이 있는, 남자에게 속한 적이 없는 처녀 누이는 예외이니, 그 누이 때문에는 자기를 부정하게 할 수 있다.",
+    "en": "and for his virgin sister who is near to him, who has not belonged to a man, for her he may make himself unclean."
+   },
+   "reason_ko": "시집가지 않은 누이를 가리킨다. 문장은 2절에서 이어진다.",
+   "strongest_objection_ko": "끝의 \"그 때문에\"(לָהּ)는 누이만 가리킨다.",
+   "current_opinion_ko": "한국어와 영어 모두 단수를 살린다. \"예외이니\"는 2절의 \"다만\"을 받아 문장을 맺는 말이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.4",
+   "hebrew_sha256": "91490251220f2630d7b75f987ca087119b3b650c9746fa842adaa570bbb188ad",
+   "translations": {
+    "ko": "그는 자기 백성 가운데서 남편으로서 자기를 부정하게 하여 자기를 더럽히지 말아야 한다.",
+    "en": "He is not to make himself unclean as a husband among his people, and so profane himself."
+   },
+   "reason_ko": "\"바알\"(בַּעַל)은 \"주인, 남편\"이다. \"더럽히다/profane\"(חִלֵּל)는 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "뜻이 어려운 절이다. \"우두머리로서\"로도, 혼인으로 맺은 친척에 관한 말로도 읽을 수 있다.",
+   "current_opinion_ko": "\"남편으로서\"를 본문에 두고 각주로 알린다.",
+   "reconsider_if_ko": "이 표현의 뜻을 밝혀 주는 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어의 뜻이 확실하지 않다. \"남편으로서\"는 또는 \"우두머리로서.\" 열어 본 칠십인역은 \"갑자기\"로 읽는다.",
+     "en": "The Hebrew is uncertain. \"As a husband\" may also be \"as a leader.\" The Septuagint text consulted reads \"suddenly.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.5",
+   "hebrew_sha256": "056da9b08640fff2af2d1645fb7e27de596841fdafc3a833f6230cb63dabfb97",
+   "translations": {
+    "ko": "그들은 머리털을 밀어 맨살을 드러내지 말고, 수염의 가장자리를 깎지 말고, 자기들의 몸에 상처를 내지 말아야 한다.",
+    "en": "They are not to make bald patches on their heads or shave off the edges of their beards or make cuts in their bodies."
+   },
+   "reason_ko": "19:27-28의 금지와 이어진다. \"가장자리\"와 \"상처\"의 용어를 맞춘다.",
+   "strongest_objection_ko": "애도하는 풍습으로 보이지만 이 절은 까닭을 밝히지 않는다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": "케티브/케레가 있는 절이다. 케티브 יקרחה, 케레 יִקְרְחוּ(\"그들이 밀지 말 것이다\"). OSHB의 형태 정보는 케티브를 3인칭 여성 단수로, 케레를 3인칭 남성 복수로 적는다. 뒤의 복수 동사들과 맞는 케레를 따른다.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"죽은 이 때문에\"가 더 있다(19:28과 비교하라).",
+     "en": "The Septuagint text consulted adds \"for the dead\" (compare 19:28)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.6",
+   "hebrew_sha256": "dd306965788637c587be727ed8f3be3d409587149c35418e5f7a8adf0612dc1c",
+   "translations": {
+    "ko": "그들은 자기들의 하나님께 거룩한 이들이 되어야 하고, 자기들의 하나님의 이름을 더럽히지 말아야 한다. 그들은 여호와께 살라 바치는 제물, 곧 자기들의 하나님의 음식을 드리는 이들이기 때문이다. 그들은 거룩해야 한다.",
+    "en": "They are to be holy to their God, and they are not to profane the name of their God, for they present YHWH's offerings by fire, the food of their God; they are to be holy."
+   },
+   "reason_ko": "\"살라 바치는 제물/offerings by fire\"는 앞 장들과, \"음식\"(לֶחֶם)은 3:11, 16과 맞춘다.",
+   "strongest_objection_ko": "\"하나님의 음식\"은 하나님이 드신다는 뜻으로 오해될 수 있다.",
+   "current_opinion_ko": "본문의 말을 그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"살라 바치는 제물\"로 옮긴 히브리어는 불과 상관없이 \"선물\"을 뜻할 수도 있다.",
+     "en": "The Hebrew rendered \"offerings by fire\" may instead mean simply \"gifts.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.7",
+   "hebrew_sha256": "fc0d713bd7b4f76a4ce68646859863552e131dbf8d99fe022f9e13a1c908d910",
+   "translations": {
+    "ko": "그들은 창녀나 더럽혀진 여자를 아내로 맞지 말고, 남편에게서 쫓겨난 여자를 아내로 맞지 말아야 한다. 제사장은 자기 하나님께 거룩하기 때문이다.",
+    "en": "They are not to marry a woman who is a prostitute or who has been profaned, and they are not to marry a woman divorced from her husband, for the priest is holy to his God."
+   },
+   "reason_ko": "\"더럽혀진\"(חֲלָלָה)은 \"더럽히다\"(חִלֵּל)와 같은 뿌리이다. \"제사장은\"은 히브리어의 \"그는\"을 밝힌 것이다.",
+   "strongest_objection_ko": "\"더럽혀진 여자\"가 어떤 경우인지 본문은 밝히지 않는다.",
+   "current_opinion_ko": "낱말 뜻대로 옮기고 좁히지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.8",
+   "hebrew_sha256": "d8aa60421133b56f01701b5d54b101ff6ea19fa19b0564100fab9ed5391b8860",
+   "translations": {
+    "ko": "너는 그를 거룩하게 구별하여야 한다. 그가 네 하나님의 음식을 드리기 때문이다. 그는 너에게 거룩한 이가 되어야 한다. 너희를 거룩하게 하는 나 여호와가 거룩하기 때문이다.",
+    "en": "You are to regard him as holy, for he presents the food of your God. He is to be holy to you, for I, YHWH, who make you holy, am holy."
+   },
+   "reason_ko": "\"너\"는 이스라엘을 가리키는 것으로 보인다. \"너희를 거룩하게 하는 여호와\"는 20:8과 맞춘다.",
+   "strongest_objection_ko": "\"거룩하게 구별하다\"는 모세가 하는 위임을 가리킬 수도 있다. 영어의 \"regard … as holy\"는 그 가운데 하나의 이해이다.",
+   "current_opinion_ko": "한국어는 앞 장들의 용어대로 두고 영어는 문맥의 뜻을 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 \"너희를\" 대신 \"그들을 거룩하게 하는\"으로 읽는다.",
+     "en": "The Septuagint text consulted reads \"who makes them holy.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.9",
+   "hebrew_sha256": "54715d9f2f663bdb83df9592bed2104060554b63bad2a37a4650d558819b6c9f",
+   "translations": {
+    "ko": "제사장의 딸이 창녀 짓을 하여 자기를 더럽히면, 그는 자기 아버지를 더럽히는 것이다. 그 여자는 불에 태워야 한다.",
+    "en": "And if the daughter of a priest profanes herself by prostitution, she profanes her father; she is to be burned with fire."
+   },
+   "reason_ko": "\"더럽히다\"가 두 번 나온다. \"불에 태우다\"는 20:14와 맞춘다.",
+   "strongest_objection_ko": "\"자나\"(זָנָה)는 창녀가 되는 것뿐 아니라 음행 전체를 가리킬 수 있다.",
+   "current_opinion_ko": "7절의 \"창녀\"와 이어지는 말로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"창녀 짓을 하여\"는 또는 \"음행하여.\"",
+     "en": "\"By prostitution\" may also be \"by sexual immorality.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.10",
+   "hebrew_sha256": "7eb5330a322c188019887509378a7bb3d45333518af0108beaa4f2b86dccae1b",
+   "translations": {
+    "ko": "자기 형제들 가운데서 대제사장, 곧 머리에 기름 붓는 기름이 부어지고 직분을 맡아 그 옷을 입는 이는, 머리를 풀지 말고 옷을 찢지 말아야 한다.",
+    "en": "The priest who is chief among his brothers, on whose head the anointing oil is poured and who has been ordained to wear the garments, is not to let his hair hang loose or tear his garments."
+   },
+   "reason_ko": "\"형제들보다 큰 제사장\"은 대제사장이다. \"머리를 풀다\", \"옷을 찢다\"는 10:6과, \"직분을 맡다/ordain\"은 8:33과 맞춘다.",
+   "strongest_objection_ko": "\"그 옷\"이 어떤 옷인지 밝히지 않는다.",
+   "current_opinion_ko": "대제사장의 옷으로 보이지만 본문대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"머리를 풀지 말고\"는 또는 \"머리쓰개를 벗지 말고\"(10:6).",
+     "en": "\"Let his hair hang loose\" may also be \"uncover his head\" (10:6)."
+    },
+    {
+     "ko": "\"직분을 맡아\"는 히브리어로 \"그의 손을 채워\"이다.",
+     "en": "\"Ordained\" is literally \"whose hand has been filled.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.11",
+   "hebrew_sha256": "b1d8174cb872c74d055ede55da40ff736870068da0037db2c8c3365fc89158ab",
+   "translations": {
+    "ko": "그는 어떤 주검에도 가까이 가지 말아야 한다. 자기 아버지나 어머니 때문에도 자기를 부정하게 하지 말아야 한다.",
+    "en": "He is not to go near any dead body; not even for his father or his mother is he to make himself unclean."
+   },
+   "reason_ko": "2절에서 보통 제사장에게 허락한 일을 대제사장에게는 금한다.",
+   "strongest_objection_ko": "\"도/even\"은 히브리어에 따로 없다.",
+   "current_opinion_ko": "2절과의 대조를 드러내려고 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.12",
+   "hebrew_sha256": "98c94032cf633c3deed5862e4812648fea102cdea8c91ef37cd0d08508ab3b25",
+   "translations": {
+    "ko": "그는 성소에서 나가지 말고, 자기 하나님의 성소를 더럽히지 말아야 한다. 자기 하나님의 기름 붓는 기름의 성별이 그의 위에 있기 때문이다. 나는 여호와이다.",
+    "en": "He is not to go out of the sanctuary, and he is not to profane the sanctuary of his God, for the consecration of the anointing oil of his God is on him. I am YHWH."
+   },
+   "reason_ko": "10:7의 \"여호와의 기름 붓는 기름이 너희 위에 있기 때문이다\"와 이어진다.",
+   "strongest_objection_ko": "\"네제르\"(נֵזֶר)는 8:9의 \"관\"과 같은 낱말로 \"관, 곧 기름 붓는 기름\"으로도 읽을 수 있다.",
+   "current_opinion_ko": "\"성별/consecration\"을 본문에, \"관\"을 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"성별\"은 또는 \"관.\"",
+     "en": "\"Consecration\" may also be \"diadem.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.13",
+   "hebrew_sha256": "3a3f726e68d6ecc339edbffb33b7cbe1289e6c512ce4f9160b6d82c8f6692212",
+   "translations": {
+    "ko": "그는 처녀를 아내로 맞아야 한다.",
+    "en": "He is to marry a woman in her virginity."
+   },
+   "reason_ko": "14절의 목록과 맞선다. \"그\"가 강조되어 있다.",
+   "strongest_objection_ko": "히브리어는 \"처녀 때의 여자\"이다.",
+   "current_opinion_ko": "14절의 \"처녀\"와 뜻이 같으므로 짧게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.14",
+   "hebrew_sha256": "90e0c8c829c3da21399161751a5f5e61ed0f9a95054e9da1ddf5aca2f03afbda",
+   "translations": {
+    "ko": "과부나 쫓겨난 여자나 더럽혀진 여자나 창녀, 이런 여자들은 아내로 맞지 말고, 오직 자기 백성 가운데서 처녀를 아내로 맞아야 한다.",
+    "en": "A widow, or a divorced woman, or one who has been profaned, a prostitute, these he is not to marry; only a virgin from his own people is he to take as his wife."
+   },
+   "reason_ko": "7절의 목록에 과부가 더해진다. 용어는 7절과 맞춘다.",
+   "strongest_objection_ko": "\"더럽혀진 여자, 창녀\" 사이에 접속사가 없어 한 사람을 두 말로 부르는 것일 수도 있다.",
+   "current_opinion_ko": "한국어는 나란히 늘어놓고 영어는 쉼표로 이어 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.15",
+   "hebrew_sha256": "22d6d0bf2012881595000cea0f0c13b128fa275536c3df62d8db69e315fdf44d",
+   "translations": {
+    "ko": "그래야 그가 자기 백성 가운데서 자기 자손을 더럽히지 않을 것이다. 나는 그를 거룩하게 하는 여호와이기 때문이다.'\"",
+    "en": "so that he does not profane his offspring among his people; for I am YHWH, who makes him holy.\""
+   },
+   "reason_ko": "14절의 까닭이다. \"자손\"(זֶרַע)은 18:21과 맞춘다.",
+   "strongest_objection_ko": "\"더럽히지 말아야 한다\"는 또 하나의 금지로도 읽을 수 있다.",
+   "current_opinion_ko": "앞 절의 결과로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.16",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.17",
+   "hebrew_sha256": "1f6c5254b232ea8e6fbbaa8fbcf70e8b5b2ecef26303c6cc6ff6c07c6d7bbfda",
+   "translations": {
+    "ko": "\"아론에게 이렇게 말하여라. '대대로 네 자손 가운데 몸에 흠이 있는 사람은 가까이 나아와 자기 하나님의 음식을 드리지 말아야 한다.",
+    "en": "\"Speak to Aaron, saying: No man of your offspring throughout their generations who has a defect is to come near to present the food of his God."
+   },
+   "reason_ko": "\"흠/defect\"(מוּם)은 제물의 \"흠 없는/without defect\"(תָּמִים)과 뜻이 이어지지만 다른 낱말이다.",
+   "strongest_objection_ko": "\"몸에\"는 히브리어의 \"그에게\"를 푼 것이다.",
+   "current_opinion_ko": "뒤의 목록이 모두 몸에 관한 것이므로 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.18",
+   "hebrew_sha256": "f0757c83daf6ff32ca6ce131776ad356f78c61438d019c38e504e61eab7a6004",
+   "translations": {
+    "ko": "흠이 있는 사람은 누구든지 가까이 나아오지 말아야 한다. 곧 보지 못하는 사람이나 다리를 저는 사람이나 얼굴이 상한 사람이나 팔다리 하나가 지나치게 긴 사람이나",
+    "en": "For no man who has a defect is to come near: a blind man, or one who is lame, or one with a mutilated face, or one with a limb too long,"
+   },
+   "reason_ko": "18-20절은 흠의 목록이다. 낮추는 느낌이 적은 말로 옮긴다.",
+   "strongest_objection_ko": "\"하룸\"(חָרֻם)과 \"사루아\"(שָׂרוּעַ)는 뜻이 확실하지 않은 드문 말이다.",
+   "current_opinion_ko": "흔히 이해되는 뜻으로 옮기고 이 절 각주로 알린다. 절 첫머리의 \"키\"(כִּי)는 한국어에서는 옮기지 않았다.",
+   "reconsider_if_ko": "낱말의 뜻을 정할 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"얼굴이 상한\"과 \"팔다리 하나가 지나치게 긴\"으로 옮긴 히브리어는 드문 말로 뜻이 확실하지 않다.",
+     "en": "The Hebrew terms rendered \"with a mutilated face\" and \"with a limb too long\" are rare, and their exact sense is uncertain."
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.19",
+   "hebrew_sha256": "f7ed2357682baa721567eed776fbed77e35b93bf4b439cd86b9bde18f981c56f",
+   "translations": {
+    "ko": "다리나 팔이 부러진 사람이나",
+    "en": "or a man who has a broken leg or a broken arm,"
+   },
+   "reason_ko": "\"레겔\"(רֶגֶל)과 \"야드\"(יָד)는 각각 \"발, 다리\", \"손, 팔\"이다.",
+   "strongest_objection_ko": "\"발이나 손\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "부러진 경우이므로 \"다리나 팔\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"발이나 손이.\"",
+     "en": "Or \"foot or hand.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.20",
+   "hebrew_sha256": "d89d3213b57f946084d8b67054cb087e4bd607d42c34519f5026ad8c82553c56",
+   "translations": {
+    "ko": "등이 굽은 사람이나 몸이 몹시 야윈 사람이나 눈에 흠이 있는 사람이나 헌데나 부스럼 딱지가 있는 사람이나 고환이 상한 사람이다.",
+    "en": "or who is hunchbacked, or abnormally thin, or has a blemish in his eye, or has a festering rash or scabs, or has a crushed testicle."
+   },
+   "reason_ko": "의학 이름을 붙이지 않고 드러난 상태로 옮긴다.",
+   "strongest_objection_ko": "\"다크\"(דַּק)는 \"야윈, 키가 작은\"으로도, 눈의 병으로도 이해된다. 여러 낱말의 뜻이 확실하지 않다.",
+   "current_opinion_ko": "흔히 이해되는 뜻으로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "낱말들의 뜻을 정할 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "이 목록의 여러 낱말은 드물어 뜻이 확실하지 않다. \"몸이 몹시 야윈\"은 또는 \"키가 몹시 작은.\"",
+     "en": "Several terms in this list are rare and uncertain. \"Abnormally thin\" may also be \"a dwarf.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.21",
+   "hebrew_sha256": "8ac8e8eb94e13c137c894680decb95b604c7098692f17a7025a1fbed10934547",
+   "translations": {
+    "ko": "제사장 아론의 자손 가운데 흠이 있는 사람은 누구든지 다가와 여호와께 살라 바치는 제물을 드리지 말아야 한다. 그에게 흠이 있으니, 그는 다가와 자기 하나님의 음식을 드리지 말아야 한다.",
+    "en": "No man of the offspring of Aaron the priest who has a defect is to approach to present YHWH's offerings by fire. He has a defect; he is not to approach to present the food of his God."
+   },
+   "reason_ko": "17절의 말을 되풀이하여 목록을 맺는다. \"다가오다\"(נָגַשׁ)는 17절의 \"가까이 나아오다\"(קָרַב)와 다른 동사이다.",
+   "strongest_objection_ko": "되풀이가 군더더기로 보일 수 있다.",
+   "current_opinion_ko": "본문의 되풀이를 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.22",
+   "hebrew_sha256": "859c6bb253fc1ba6d883ab131f11e9ac36c2991e04745242a9752596b3d66e8c",
+   "translations": {
+    "ko": "그는 자기 하나님의 음식을, 가장 거룩한 것과 거룩한 것 가운데서 먹을 수 있다.",
+    "en": "He may eat the food of his God, both of the most holy things and of the holy things."
+   },
+   "reason_ko": "흠이 있는 제사장도 몫을 받는다. \"가장 거룩한 것/most holy\"은 6:10, 7:6과 맞춘다.",
+   "strongest_objection_ko": "\"먹을 것이다\"를 허락의 뜻으로 옮겼다.",
+   "current_opinion_ko": "23절의 \"다만\"과 맞서므로 허락이 맞다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.21.23",
+   "hebrew_sha256": "5a90a352b107783fa4d4125ddb78d5ddb1c3a5e6c3094c3965374cd80062376a",
+   "translations": {
+    "ko": "다만 그에게 흠이 있으니, 휘장에 가까이 가지 말고 제단에 다가오지 말아야 한다. 그래야 그가 내 성소들을 더럽히지 않을 것이다. 나는 그것들을 거룩하게 하는 여호와이기 때문이다.'\"",
+    "en": "But he is not to go near the veil or approach the altar, because he has a defect, so that he does not profane my sanctuaries; for I am YHWH, who makes them holy.\""
+   },
+   "reason_ko": "\"휘장\"은 4:6, 16:2와, \"성소\"(מִקְדָּשׁ)는 12절과 맞춘다. 여기서는 복수이다.",
+   "strongest_objection_ko": "끝의 \"그것들을\"은 제사장들을 가리켜 \"그들을\"로도 읽을 수 있다.",
+   "current_opinion_ko": "가장 가까운 \"성소들\"을 받는 것으로 읽고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그것들을\"은 또는 \"그들을\", 곧 제사장들을.",
+     "en": "\"Them\" may refer to the sanctuaries or to the priests."
+    },
+    {
+     "ko": "\"성소들\"은 히브리어로 복수이며, 성소에 속한 거룩한 것들을 가리킬 수도 있다.",
+     "en": "\"Sanctuaries\" is plural in Hebrew and may refer to the holy things of the sanctuary."
+    }
+   ]
+  },
+  {
+   "id": "Lev.21.24",
+   "hebrew_sha256": "e4a89a5c631be71385abc849680c768f64d561c7fe4beabfa94dea523fe7b9c0",
+   "translations": {
+    "ko": "모세는 이것을 아론과 그의 아들들과 온 이스라엘 자손에게 말하였다.",
+    "en": "So Moses spoke to Aaron and to his sons and to all the children of Israel."
+   },
+   "reason_ko": "21장의 맺음말이다.",
+   "strongest_objection_ko": "\"이것을\"은 히브리어에 없다.",
+   "current_opinion_ko": "한국어 문장을 위하여 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
