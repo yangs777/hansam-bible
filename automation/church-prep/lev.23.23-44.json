@@ -1,0 +1,412 @@
+{
+ "unit_id": "lev.23.23-44",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:33:06Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.23.23-44.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.23.24",
+    "question_ko": "MT의 \"외침의 기념\"(זִכְרוֹן תְּרוּעָה)에서 열어 본 칠십인역은 \"나팔들의 기념\"(μνημόσυνον σαλπίγγων)이다."
+   },
+   {
+    "verses": "Lev.23.27",
+    "question_ko": "MT 첫머리의 \"다만\"(אַךְ)에서 열어 본 칠십인역은 \"그리고\"이다. 39절도 같다."
+   },
+   {
+    "verses": "Lev.23.40",
+    "question_ko": "열어 본 칠십인역은 나뭇가지의 목록에 \"버드나무와 냇가의 아그노스 가지\"를 말하여 MT의 \"시내 버들\" 하나를 둘로 나눈다. 끝에는 \"한 해의\"(τοῦ ἐνιαυτοῦ)가 더 있다."
+   },
+   {
+    "verses": "Lev.23.41",
+    "question_ko": "MT 첫머리의 \"너희는 그것을 한 해에 이레 동안 여호와의 절기로 지켜야 한다\"가 열어 본 칠십인역에는 없다. \"한 해의\"만 40절 끝에 남아 있다. 비슷한 말(\"이레\")이 되풀이되어 건너뛰었을 가능성이 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:30:52.225468+00:00",
+    "excerpt": "Lev.23.24 דבר אל בני ישראל לאמר בחדש השביעי באחד לחדש יהיה לכם שבתון זכרון תרועה מקרא קדש ; Lev.23.27 אך בעשור לחדש השביעי הזה יום הכפרים הוא מקרא קדש יהיה לכם ועניתם את נפשתיכם והקרבתם אשה ליהוה ; Lev.23.40 ולקחתם לכם ביום הראשון פרי עץ הדר כפת תמרים וענף עץ עבת וערבי נחל ושמחתם לפני יהוה אלהיכם שבעת ימים ; Lev.23.41 וחגתם אתו חג ליהוה שבעת ימים בשנה חקת עולם לדרתיכם בחדש השביעי תחגו אתו (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 23 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV23.htm",
+    "accessed_utc": "2026-12-30T12:29:33Z",
+    "excerpt": "24 ἔσται ὑμῖν ἀνάπαυσις, μνημόσυνον σαλπίγγων ; 27 καὶ τῇ δεκάτῃ τοῦ μηνὸς τοῦ ἐβδόμου τούτου, ἡμέρα ἐξιλασμοῦ ; 39 Καὶ ἐν τῇ πεντεκαιδεκάτῃ ἡμέρᾳ ; 40 καὶ ἰτέας, καὶ ἄγνου κλάδους ἐκ χειμάῤῥου, εὐφρανθῆναι ἔναντι Κυρίου τοῦ Θεοῦ ὑμῶν ἑπτὰ ἡμέρας τοῦ ἐνιαυτοῦ ; 41 Νόμιμον αἰώνιον εἰς τὰς γενεὰς ὑμῶν· ἐν τῷ μηνὶ τῷ ἑβδόμῳ ἑορτάσετε αὐτήν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 41절의 짧은 칠십인역은 비슷한 말 사이에서 건너뛴 것으로 볼 수 있으므로 MT의 긴 본문을 둔다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "23:37 ko \"화목의\"가 더해짐",
+    "23:37 ko \"불러 모아\"가 절기를 모은다는 말이 됨"
+   ],
+   "fixed": [
+    "고침",
+    "\"선포하여\"로 고침(2, 4, 21절도 앞 단위에서 함께 고침)"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "23:37 ko \"화목의\"",
+    "23:42-43 ko 같은 동사의 다른 번역",
+    "23:43 정관사 근거의 과장",
+    "23:40 반론과 각주의 읽기가 다름",
+    "23:40 ko \"가지고\"",
+    "23:27 en 문장",
+    "23:41 en \"in the year\""
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.23.23",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.24",
+   "hebrew_sha256": "dee9674a441804e06e1d00000765b9285f5dd142e56c750d5380e1ec646627d2",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 이렇게 말하여라. '일곱째 달 그달 초하루는 너희에게 온전히 쉬는 날, 외침으로 기념하는 날, 거룩한 모임이어야 한다.",
+    "en": "\"Speak to the children of Israel, saying: In the seventh month, on the first of the month, there is to be for you a day of complete rest, a memorial with a loud blast, a holy gathering."
+   },
+   "reason_ko": "\"테루아\"(תְּרוּעָה)는 크게 외치거나 뿔 나팔을 부는 소리이다. \"온전히 쉬는 날\"(שַׁבָּתוֹן)은 3절의 말과 이어진다.",
+   "strongest_objection_ko": "무엇을 기념하는지, 소리가 사람의 외침인지 나팔인지 본문은 밝히지 않는다.",
+   "current_opinion_ko": "한국어는 \"외침\", 영어는 \"loud blast\"로 두고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"외침\"은 사람의 함성이나 나팔 소리를 가리킨다. 열어 본 칠십인역은 \"나팔들의 기념\"으로 읽는다.",
+     "en": "\"A loud blast\" may be the shout of people or the sound of trumpets; the Septuagint text consulted reads \"a memorial of trumpets.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.25",
+   "hebrew_sha256": "7fd3e010466f00650c0a06915c24545c99e80651e18f522e4a69d8cbd9c24e73",
+   "translations": {
+    "ko": "너희는 어떤 고된 일도 하지 말아야 한다. 그리고 여호와께 살라 바치는 제물을 드려야 한다.'\"",
+    "en": "You are not to do any laborious work, and you are to present an offering by fire to YHWH.\""
+   },
+   "reason_ko": "\"고된 일\"과 \"살라 바치는 제물\"은 7-8절과 맞춘다.",
+   "strongest_objection_ko": "어떤 제물인지 밝히지 않는다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.26",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.27",
+   "hebrew_sha256": "fb4153f89f070248f00141024e881a8785e3665e9937be4de974404d02437c5a",
+   "translations": {
+    "ko": "\"다만 이 일곱째 달 열흘날은 속죄일이다. 그날은 너희에게 거룩한 모임이 되어야 한다. 너희는 스스로를 괴롭게 하고 여호와께 살라 바치는 제물을 드려야 한다.",
+    "en": "\"But the tenth of this seventh month is the Day of Atonement. It is to be a holy gathering for you, and you are to afflict yourselves and present an offering by fire to YHWH."
+   },
+   "reason_ko": "16:29-31의 날이다. \"스스로를 괴롭게 하다/afflict yourselves\"와 \"열흘날\"도 그곳과 맞춘다.",
+   "strongest_objection_ko": "\"아크\"(אַךְ)는 \"참으로\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"다만/But\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"스스로를 괴롭게 하고\"는 히브리어로 \"너희 영혼을 괴롭게 하고\"이며, 흔히 금식을 가리키는 것으로 이해된다.",
+     "en": "\"Afflict yourselves\" is literally \"afflict your souls\"; it is often understood to mean fasting."
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.28",
+   "hebrew_sha256": "0b70243f5811e8afe38b8c817d920a191a462539b20bf0ec583de3ccf3f9cd05",
+   "translations": {
+    "ko": "바로 그날에 너희는 아무 일도 하지 말아야 한다. 그날은 너희 하나님 여호와 앞에서 너희를 위하여 속죄하는 속죄일이기 때문이다.",
+    "en": "You are not to do any work on that very day, for it is a Day of Atonement, to make atonement for you before YHWH your God."
+   },
+   "reason_ko": "7, 25절의 \"고된 일\"이 아니라 \"아무 일도\" 금한다. 3절의 안식일과 같다.",
+   "strongest_objection_ko": "속죄하는 이가 누구인지 밝히지 않는다. 16:32는 제사장이라고 한다.",
+   "current_opinion_ko": "주어를 드러내지 않고 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.29",
+   "hebrew_sha256": "0f0627f95521a150bbbd582cfc378df45e7ac2db27188c1f3e8643a9f49e3755",
+   "translations": {
+    "ko": "바로 그날에 스스로를 괴롭게 하지 않는 사람은 누구든지 자기 백성에게서 끊어질 것이기 때문이다.",
+    "en": "For any person who does not afflict himself on that very day is to be cut off from his people."
+   },
+   "reason_ko": "\"자기 백성에게서 끊어지다\"는 7:20, 17:9와 맞춘다.",
+   "strongest_objection_ko": "\"백성\"이 복수 꼴이다.",
+   "current_opinion_ko": "7:20과 같이 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.30",
+   "hebrew_sha256": "ae8e029f849b6a046c1e9911c8f71e409bbb3ccd8108dd4b619093e4a5be8df7",
+   "translations": {
+    "ko": "바로 그날에 무슨 일이든 하는 사람은 누구든지, 내가 그 사람을 그의 백성 가운데서 없애 버릴 것이다.",
+    "en": "And any person who does any work on that very day, that person I will destroy from among his people."
+   },
+   "reason_ko": "\"없애 버리다/destroy\"(הֶאֱבִיד)는 29절의 \"끊다\"와 다른 동사이다.",
+   "strongest_objection_ko": "\"끊어 버리다\"와 같은 뜻으로 볼 수도 있다.",
+   "current_opinion_ko": "낱말의 차이를 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.31",
+   "hebrew_sha256": "2224a95f056792e4f4b727ceada5a636b8187898c5322c8b88127e65ce754a30",
+   "translations": {
+    "ko": "너희는 아무 일도 하지 말아야 한다. 이것은 너희가 사는 모든 곳에서 너희가 대대로 지킬 영원한 규례이다.",
+    "en": "You are not to do any work. It is a perpetual statute throughout your generations, in all your dwelling places."
+   },
+   "reason_ko": "28절의 금지를 되풀이한다. 끝말은 14절과 같다.",
+   "strongest_objection_ko": "되풀이가 군더더기로 보일 수 있다.",
+   "current_opinion_ko": "본문의 되풀이를 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.32",
+   "hebrew_sha256": "a17c86038342580b9eb55f5d61d9816ccd6c62d0dd779bce297ae80234455eec",
+   "translations": {
+    "ko": "그날은 너희에게 온전히 쉬는 안식일이다. 너희는 스스로를 괴롭게 하여야 한다. 그달 아흐렛날 저녁에, 저녁부터 저녁까지 너희는 너희의 안식을 지켜야 한다.\"",
+    "en": "It is a Sabbath of complete rest for you, and you are to afflict yourselves. On the ninth of the month at evening, from evening to evening, you are to keep your Sabbath.\""
+   },
+   "reason_ko": "16:31의 말과 맞춘다. 열흘날이 아흐렛날 저녁에 시작됨을 밝힌다.",
+   "strongest_objection_ko": "27절의 \"열흘날\"과 어긋나는 듯 보일 수 있다.",
+   "current_opinion_ko": "저녁에서 저녁까지를 하루로 셈하는 말로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.33",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.34",
+   "hebrew_sha256": "6af218ada53044d404149652289f6744b1e027fb5a0c5cbaa4b5fe92fd0e5ad5",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 이렇게 말하여라. '이 일곱째 달 열닷새날부터 이레 동안은 여호와의 초막절이다.",
+    "en": "\"Speak to the children of Israel, saying: On the fifteenth day of this seventh month is the Feast of Booths, seven days to YHWH."
+   },
+   "reason_ko": "\"초막절/Feast of Booths\"은 42-43절에서 그 까닭을 밝힌다. 출애굽기 23:16의 \"수장절\"과 같은 절기로 보인다.",
+   "strongest_objection_ko": "\"수코트\"(סֻכּוֹת)는 \"임시로 지은 막\"이다.",
+   "current_opinion_ko": "익숙한 이름을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.35",
+   "hebrew_sha256": "b33a4b7808339f29801ba18c29a0892ee63a18c9d337f5f9d6190dd292b20f4a",
+   "translations": {
+    "ko": "첫째 날에는 거룩한 모임이 있다. 어떤 고된 일도 하지 말아야 한다.",
+    "en": "On the first day there is a holy gathering; you are not to do any laborious work."
+   },
+   "reason_ko": "7절과 같은 규정이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "7절과 말을 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.36",
+   "hebrew_sha256": "e80225a627c4169d87756aa066e223dfc81efdc534a8730b6d67c399235d4ab4",
+   "translations": {
+    "ko": "너희는 이레 동안 여호와께 살라 바치는 제물을 드려야 한다. 여덟째 날에는 너희에게 거룩한 모임이 있어야 하고, 너희는 여호와께 살라 바치는 제물을 드려야 한다. 그것은 마무리 모임이다. 어떤 고된 일도 하지 말아야 한다.",
+    "en": "For seven days you are to present an offering by fire to YHWH. On the eighth day there is to be a holy gathering for you, and you are to present an offering by fire to YHWH. It is a closing assembly; you are not to do any laborious work."
+   },
+   "reason_ko": "이레 뒤에 여덟째 날이 더해진다.",
+   "strongest_objection_ko": "\"아체레트\"(עֲצֶרֶת)의 뜻은 \"엄숙한 모임\", \"일을 그침\", \"마무리\"로 달리 이해된다.",
+   "current_opinion_ko": "\"마무리 모임\"으로 두고 각주로 알린다.",
+   "reconsider_if_ko": "낱말의 뜻을 정할 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"마무리 모임\"은 또는 \"엄숙한 모임.\"",
+     "en": "\"Closing assembly\" may also be \"solemn assembly.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.37",
+   "hebrew_sha256": "d5bbc2a674fceb92927fcf7bd6fc8ba4f83f5fbe2d93dbd0a1233907b9da7d45",
+   "translations": {
+    "ko": "이것들이 여호와의 정해진 절기들이다. 너희는 그것들을 거룩한 모임으로 선포하여, 여호와께 살라 바치는 제물, 곧 번제물과 곡식 제물과 희생제물과 부어 드리는 제물을 날마다 그날에 정해진 대로 드려야 한다.",
+    "en": "These are the appointed times of YHWH, which you are to proclaim as holy gatherings, to present an offering by fire to YHWH: burnt offering and grain offering, sacrifice and drink offerings, each day's matter on its day;"
+   },
+   "reason_ko": "2, 4절의 머리말을 받아 맺는다. \"그날의 일을 그날에\"를 풀어 옮긴다.",
+   "strongest_objection_ko": "\"제바흐\"(זֶבַח)는 \"제물\"이라고만 되어 있다.",
+   "current_opinion_ko": "번제물과 짝을 이룰 때는 고기를 나누어 먹는 제물을 가리키는 것으로 본다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.38",
+   "hebrew_sha256": "6edc40b19d000566affb714cf76a26339f51c1503d6a26f09f79129a972b748d",
+   "translations": {
+    "ko": "이것은 여호와의 안식일들과, 너희의 예물들과, 너희의 모든 서원 제물과, 너희가 스스로 원하여 여호와께 드리는 모든 제물 외에 드리는 것이다.",
+    "en": "besides the Sabbaths of YHWH, and besides your gifts, and besides all your vows, and besides all your freewill offerings that you give to YHWH."
+   },
+   "reason_ko": "37절의 문장에 이어지는 말이다. \"외에\"가 네 번 되풀이되지만 한국어는 한 번으로 묶는다.",
+   "strongest_objection_ko": "\"예물\"(מַתָּנוֹת)은 앞 장들의 \"예물\"(קָרְבָּן)과 다른 낱말이다.",
+   "current_opinion_ko": "영어는 \"gifts\"로 구별한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.39",
+   "hebrew_sha256": "e4a5d2e7899d2c32016a6058040105105b46d27951bc3727ef42017ce2f62360",
+   "translations": {
+    "ko": "다만 일곱째 달 열닷새날에, 너희가 그 땅의 소출을 거두어들일 때에, 너희는 이레 동안 여호와의 절기를 지켜야 한다. 첫째 날은 온전히 쉬는 날이고, 여덟째 날도 온전히 쉬는 날이다.",
+    "en": "But on the fifteenth day of the seventh month, when you gather in the produce of the land, you are to celebrate the feast of YHWH for seven days. The first day is a day of complete rest, and the eighth day is a day of complete rest."
+   },
+   "reason_ko": "34-36절의 절기를 거두어들이는 일과 이어 다시 말한다. \"온전히 쉬는 날\"은 24절과 맞춘다.",
+   "strongest_objection_ko": "37-38절의 맺음말 뒤에 다시 시작하여 덧붙인 말로 보일 수 있다.",
+   "current_opinion_ko": "본문의 차례를 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.40",
+   "hebrew_sha256": "380faeedae07697b15c8f1d11d4c6245988c229de711704f9f22b055c2155f1a",
+   "translations": {
+    "ko": "첫째 날에 너희는 아름다운 나무의 열매와 종려나무 가지와 잎이 무성한 나뭇가지와 시내 버들을 가져오고, 너희 하나님 여호와 앞에서 이레 동안 기뻐하여야 한다.",
+    "en": "And on the first day you are to take for yourselves the fruit of splendid trees, branches of palm trees, boughs of leafy trees, and willows of the brook, and you are to rejoice before YHWH your God for seven days."
+   },
+   "reason_ko": "네 가지 식물을 말한다. 무엇에 쓰는지는 밝히지 않는다.",
+   "strongest_objection_ko": "\"아름다운 나무의 열매\"는 \"나무의 아름다운 열매\"로도 읽을 수 있다. 어떤 나무인지 밝히지 않는다.",
+   "current_opinion_ko": "낱말 뜻대로 옮기고 나무 이름을 정하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"아름다운 나무의 열매\"는 또는 \"나무의 아름다운 열매.\"",
+     "en": "\"The fruit of splendid trees\" may also be \"splendid fruit of trees.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.41",
+   "hebrew_sha256": "6d078b32d533778a523a86fdbcce5379cb3ae7b72d692d4a20ffdb068dc35b69",
+   "translations": {
+    "ko": "너희는 해마다 이레 동안 그것을 여호와의 절기로 지켜야 한다. 이것은 너희가 대대로 지킬 영원한 규례이다. 너희는 일곱째 달에 그것을 지켜야 한다.",
+    "en": "You are to celebrate it as a feast to YHWH for seven days each year. It is a perpetual statute throughout your generations; in the seventh month you are to celebrate it."
+   },
+   "reason_ko": "\"지키다/celebrate\"(חָגַג)는 39절과 같은 동사이다.",
+   "strongest_objection_ko": "\"해마다\"는 히브리어의 \"한 해에\"를 푼 것이다.",
+   "current_opinion_ko": "뜻이 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 첫 문장이 없다.",
+     "en": "The Septuagint text consulted lacks the first sentence."
+    }
+   ]
+  },
+  {
+   "id": "Lev.23.42",
+   "hebrew_sha256": "3a6ac6dff266b094f25cc0bfefce500cff333bd5ebc147e042bbe621a9510f67",
+   "translations": {
+    "ko": "너희는 이레 동안 초막에서 지내야 한다. 이스라엘에서 난 사람은 모두 초막에서 지내야 한다.",
+    "en": "You are to live in booths for seven days; every native in Israel is to live in booths,"
+   },
+   "reason_ko": "\"에즈라흐\"(אֶזְרָח)는 앞 장들의 \"그 땅에서 난 사람/native\"과 같은 낱말이다.",
+   "strongest_objection_ko": "앞 장들과 달리 나그네를 함께 말하지 않는다.",
+   "current_opinion_ko": "본문대로 두고 채우지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.43",
+   "hebrew_sha256": "113faa226c9cba4d45a335336db6ce221795a95545ac759a2e24b1d72ac021ec",
+   "translations": {
+    "ko": "이는 내가 이스라엘 자손을 이집트 땅에서 이끌어 낼 때에 그들을 초막에서 지내게 한 것을 너희 대대의 자손이 알게 하려는 것이다. 나는 너희 하나님 여호와이다.'\"",
+    "en": "so that your generations may know that I made the children of Israel live in booths when I brought them out of the land of Egypt. I am YHWH your God.\""
+   },
+   "reason_ko": "절기의 까닭을 밝힌다. \"이끌어 내다\"는 19:36과 맞춘다.",
+   "strongest_objection_ko": "\"수코트\"를 출애굽기 12:37의 지명으로 읽을 수도 있으나 마소라의 모음 표기로는 정관사가 있다.",
+   "current_opinion_ko": "\"초막\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.23.44",
+   "hebrew_sha256": "3384fc0efb1e443c528cab2afbcc9563111a9d6c70160b35410449e9cfec91dc",
+   "translations": {
+    "ko": "이렇게 모세는 여호와의 정해진 절기들을 이스라엘 자손에게 말하였다.",
+    "en": "So Moses declared the appointed times of YHWH to the children of Israel."
+   },
+   "reason_ko": "23장의 맺음말로 2절의 \"정해진 절기들\"을 받는다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
