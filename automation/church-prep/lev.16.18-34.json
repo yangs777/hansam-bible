@@ -1,0 +1,372 @@
+{
+ "unit_id": "lev.16.18-34",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:18:42Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.16.18-34.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.16.21",
+    "question_ko": "케티브(쓴 글) ידו와 케레(읽는 글) יָדָיו의 차이이다. 앞에 \"둘\"(שְׁתֵּי)이 있고 형태 정보도 쌍수이므로 뜻은 둘 다 \"그의 두 손\"이다. 열어 본 칠십인역은 \"두\" 없이 \"그의 손들\"이다."
+   },
+   {
+    "verses": "Lev.16.20",
+    "question_ko": "열어 본 칠십인역은 \"그리고 제사장들을 위하여 정결하게 할 것이다\"가 더 있다."
+   },
+   {
+    "verses": "Lev.16.24",
+    "question_ko": "열어 본 칠십인역은 \"자기 집을 위하여\"와 \"제사장들을 위함과 같이\"가 더 있다."
+   },
+   {
+    "verses": "Lev.16.26",
+    "question_ko": "MT의 \"아사셀에게\"에서 열어 본 칠십인역은 \"떠나보내려고 구별된\"(τὸν διεσταλμένον εἰς ἄφεσιν)으로 풀었다."
+   },
+   {
+    "verses": "Lev.16.34",
+    "question_ko": "MT는 \"그가 … 행하였다\"는 과거의 보고이나, 열어 본 칠십인역은 \"한 해에 한 번 행해질 것이다, 주께서 모세에게 명령하신 대로\"로 규례의 일부로 읽는다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:16:20.047361+00:00",
+    "excerpt": "Lev.16.20 וכלה מכפר את הקדש ואת אהל מועד ואת המזבח והקריב את השעיר החי ; Lev.16.24 ורחץ את בשרו במים במקום קדוש ולבש את בגדיו ויצא ועשה את עלתו ואת עלת העם וכפר בעדו ובעד העם ; Lev.16.26 והמשלח את השעיר לעזאזל יכבס בגדיו ורחץ את בשרו במים ואחרי כן יבוא אל המחנה ; Lev.16.34 והיתה זאת לכם לחקת עולם לכפר על בני ישראל מכל חטאתם אחת בשנה ויעש כאשר צוה יהוה את משה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 16 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV16.htm",
+    "accessed_utc": "2026-12-30T12:12:32Z",
+    "excerpt": "20 καὶ περὶ τῶν ἱερέων καθαριεῖ ; 21 Καὶ ἐπιθήσει Ἀαρὼν τὰς χεῖρας αὐτοῦ ; 24 καὶ ἐξιλάσεται περὶ αὐτοῦ, καὶ περὶ τοῦ οἴκου αὐτοῦ, καὶ περὶ τοῦ λαοῦ, ὡς περὶ τῶν ἱερέων ; 26 τὸν χίμαρον τὸν διεσταλμένον εἰς ἄφεσιν ; 34 ἅπαξ τοῦ ἐνιαυτοῦ ποιηθήσεται, καθὰ συνέταξε Κύριος τῷ Μωυσῇ",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따르고 21절은 케레로 읽는다. 20절과 24절의 덧붙은 말은 6, 17, 33절에 맞춘 보충일 수 있으나 확정하지 않고 각주로 알린다. 34절은 MT의 과거 보고를 본문에 둔다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "오류 없음"
+   ],
+   "fixed": [
+    "고칠 것 없음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "16:22 각주 ko/en의 뜻이 다름",
+    "16:22 \"놓아 보내다\"가 21, 26절의 \"보내다\"와 다름",
+    "16:29 ko \"십일에\"가 11일로도 읽힘"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "\"열흘날에\"로 고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.16.18",
+   "hebrew_sha256": "5cbd53f782bafa0633bf76c3798c3b5a447121942d8c8cfc9d7911a1637897a2",
+   "translations": {
+    "ko": "그런 다음 그는 여호와 앞에 있는 제단으로 나와 그것을 위하여 속죄하여야 한다. 그는 그 수소의 피와 그 숫염소의 피를 얼마쯤 가져다가 제단 사면의 뿔들에 발라야 한다.",
+    "en": "Then he is to go out to the altar that is before YHWH and make atonement for it. He is to take some of the bull's blood and some of the goat's blood and put it on the horns of the altar all around."
+   },
+   "reason_ko": "8:15의 \"제단 사면의 뿔들에 발라\"와 용어를 맞춘다. 두 짐승의 피를 함께 쓴다.",
+   "strongest_objection_ko": "어느 제단인지 밝히지 않는다. \"나와\"를 어디에서 나오는 것으로 보느냐에 따라 번제 제단이나 향 제단으로 이해할 수 있다.",
+   "current_opinion_ko": "12절과 같이 \"여호와 앞에 있는 제단\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그것을 위하여\"는 또는 \"그 위에서.\"",
+     "en": "\"For it\" may also be \"on it.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.19",
+   "hebrew_sha256": "8478a44d7755a6ddc86d5e690dd4a701aadc0e0035e39d700455156b938ba65c",
+   "translations": {
+    "ko": "그는 손가락으로 그 피를 얼마쯤 제단 위에 일곱 번 뿌려, 이스라엘 자손의 부정함에서 그것을 정결하게 하고 거룩하게 구별하여야 한다.",
+    "en": "He is to sprinkle some of the blood on it with his finger seven times, and cleanse it and consecrate it from the uncleannesses of the children of Israel."
+   },
+   "reason_ko": "\"정결하게 하다\"와 \"거룩하게 구별하다\"를 나란히 둔다.",
+   "strongest_objection_ko": "\"부정함에서\"는 두 동사에 다 걸릴 수 있다.",
+   "current_opinion_ko": "한국어는 \"정결하게 하고\" 앞에 두어 두 동사에 모두 이어지게 한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.20",
+   "hebrew_sha256": "2cb4dfa4d2bfffbb8fcfa742e263232102979922813098fb75102bcdf1409108",
+   "translations": {
+    "ko": "성소와 회막과 제단을 위하여 속죄하기를 마치면, 그는 살아 있는 숫염소를 바쳐야 한다.",
+    "en": "When he has finished making atonement for the holy place, the tent of meeting, and the altar, he is to present the live goat."
+   },
+   "reason_ko": "\"살아 있는 숫염소\"는 10절에서 아사셀의 것으로 뽑힌 염소이다. \"바치다/present\"(הִקְרִיב)는 6, 9, 11절과 맞춘다.",
+   "strongest_objection_ko": "\"바치다\"가 제물로 잡는 것으로 들릴 수 있다.",
+   "current_opinion_ko": "같은 동사이므로 같은 말로 옮긴다. 다음 절이 하는 일을 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그리고 제사장들을 위하여 정결하게 할 것이다\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"and he shall make purification for the priests.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.21",
+   "hebrew_sha256": "82883880dbae3a0e0cae02b3b95aa6b96694b5320c100d832608429fe3de8ca5",
+   "translations": {
+    "ko": "아론은 살아 있는 숫염소의 머리에 자기의 두 손을 얹고, 이스라엘 자손의 모든 죄악과 모든 거역, 곧 그들의 모든 죄를 그 위에 고백하여야 한다. 그는 그것들을 숫염소의 머리에 두고, 준비된 사람의 손에 맡겨 광야로 보내야 한다.",
+    "en": "Aaron is to lay both his hands on the head of the live goat and confess over it all the iniquities of the children of Israel and all their rebellions, all their sins. He is to put them on the head of the goat and send it away into the wilderness by the hand of a man who stands ready."
+   },
+   "reason_ko": "죄악(עָוֹן), 거역(פֶּשַׁע), 죄(חַטָּאת)를 출애굽기 34:7과 같이 구별한다. 앞 장들의 \"손을 얹다\"와 달리 두 손이다.",
+   "strongest_objection_ko": "\"이쉬 이티\"(אִישׁ עִתִּי)는 여기에만 나오는 드문 말로 \"때\"(עֵת)와 관련된다. \"정해진 사람\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "\"준비된 사람\"으로 두고 각주로 알린다.",
+   "reconsider_if_ko": "낱말의 뜻을 정할 만한 근거가 나올 때.",
+   "hard_points_ko": "케티브/케레가 있는 절이다. 케티브 ידו, 케레 יָדָיו(\"그의 손들\"). 본문은 케레를 따른다. \"둘\"이 앞에 있어 어느 쪽이든 뜻은 \"그의 두 손\"이다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"준비된 사람\"은 \"때에 맞는 사람\"이라는 뜻의 드문 말이다. 또는 \"정해진 사람.\"",
+     "en": "\"A man who stands ready\" renders a rare word related to \"time\"; or \"a man appointed for it.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.22",
+   "hebrew_sha256": "97367e3122bc241cbd38533bf371f80e9f4c503bdbd375b79b0e73119489907f",
+   "translations": {
+    "ko": "그 숫염소는 그들의 모든 죄악을 짊어지고 외딴 땅으로 갈 것이다. 그는 그 숫염소를 광야에서 보내야 한다.",
+    "en": "The goat will bear on itself all their iniquities to a cut-off land; and he is to send the goat away in the wilderness."
+   },
+   "reason_ko": "\"에레츠 그제라\"(אֶרֶץ גְּזֵרָה)는 \"자르다\"에서 온 말로 끊어진 땅을 뜻한다. \"갈 것이다\"는 \"~으로\"(אֶל)를 풀어 쓴 말이다.",
+   "strongest_objection_ko": "둘째 문장의 주어가 아론인지 데려간 사람인지 밝히지 않는다.",
+   "current_opinion_ko": "21절의 \"보내다\"와 같은 동사이므로 \"그\"로만 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"외딴 땅\"은 히브리어로 \"잘려 나간 땅\"이며, 멀리 떨어진 땅을 뜻하는 것으로 보인다.",
+     "en": "\"A cut-off land\" is literal; it apparently means a remote, isolated land."
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.23",
+   "hebrew_sha256": "f32da75daa311f917650b546787a8ee90884b2c3a284357238af623affe39106",
+   "translations": {
+    "ko": "그런 다음 아론은 회막에 들어가, 성소에 들어갈 때 입었던 아마포 옷을 벗어 거기에 두어야 한다.",
+    "en": "Then Aaron is to go into the tent of meeting, take off the linen garments that he put on when he went into the holy place, and leave them there."
+   },
+   "reason_ko": "4절의 아마포 옷을 벗는다.",
+   "strongest_objection_ko": "옷을 어디서 벗고 몸을 가리는지 본문은 말하지 않는다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.24",
+   "hebrew_sha256": "eca52e4dd76224dda1403fe6a9e9e9bb09ce38971bdb1d801fb905f3982a15b8",
+   "translations": {
+    "ko": "그는 거룩한 곳에서 물로 몸을 씻고 자기 옷을 입고 나와서, 자기의 번제물과 백성의 번제물을 드려, 자기와 백성을 위하여 속죄하여야 한다.",
+    "en": "He is to bathe his body in water in a holy place, put on his garments, and come out and offer his burnt offering and the burnt offering of the people, and make atonement for himself and for the people."
+   },
+   "reason_ko": "3절과 5절의 숫양 두 마리가 여기서 드려진다. \"거룩한 곳\"(מָקוֹם קָדוֹשׁ)은 \"성소\"(הַקֹּדֶשׁ)와 다른 말이다.",
+   "strongest_objection_ko": "\"자기 옷\"이 평소의 제사장 옷인지 본문은 밝히지 않는다.",
+   "current_opinion_ko": "그대로 \"자기 옷\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 \"자기와 자기 집과 백성을 위하여, 제사장들을 위함과 같이\"로 읽는다.",
+     "en": "The Septuagint text consulted reads \"for himself and for his house and for the people, as for the priests.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.25",
+   "hebrew_sha256": "99c09d4f2448a9833260d5cbd8482f2e5e9cb8c5d3d67258bbe5f4898367534b",
+   "translations": {
+    "ko": "그는 속죄제물의 기름을 제단에서 살라 연기로 올려야 한다.",
+    "en": "The fat of the sin offering he is to turn into smoke on the altar."
+   },
+   "reason_ko": "\"살라 연기로 올리다/turn into smoke\"(הִקְטִיר)는 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "속죄제물은 수소와 숫염소 둘인데 여기서는 단수이다.",
+   "current_opinion_ko": "단수를 묶어 부르는 말로 보고 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.26",
+   "hebrew_sha256": "87b81368d5e30ce0c53d19763c659c88d3b4b2240e83462f936050d18dba158a",
+   "translations": {
+    "ko": "숫염소를 아사셀에게 보낸 사람은 자기 옷을 빨고 물로 몸을 씻어야 한다. 그런 뒤에야 그는 진영에 들어올 수 있다.",
+    "en": "The one who sends the goat away to Azazel is to wash his clothes and bathe his body in water, and after that he may come into the camp."
+   },
+   "reason_ko": "21절의 데려간 사람을 가리키는 것으로 보인다. \"아사셀\"은 8, 10절과 같다.",
+   "strongest_objection_ko": "\"저녁까지 부정하다\"는 말이 없다.",
+   "current_opinion_ko": "본문에 없는 말을 채우지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"아사셀\"은 8절의 각주를 보라. 열어 본 칠십인역은 \"떠나보내려고 구별된 숫염소\"로 읽는다.",
+     "en": "For \"Azazel\" see the note on verse 8. The Septuagint text consulted reads \"the goat set apart for release.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.27",
+   "hebrew_sha256": "f05df3c2c0698ae81234e9e122b4311dcb96535bc06c60d7ead5198e20eac532",
+   "translations": {
+    "ko": "성소에서 속죄하려고 그 피를 들여간 속죄제물의 수소와 속죄제물의 숫염소는 진영 바깥으로 내가고, 그 가죽과 고기와 똥을 불에 태워야 한다.",
+    "en": "The bull of the sin offering and the goat of the sin offering, whose blood was brought in to make atonement in the holy place, are to be brought outside the camp, and their hides, their flesh, and their dung are to be burned with fire."
+   },
+   "reason_ko": "4:11-12, 6:23의 규정과 같다. \"태우다\"(שָׂרַף)는 \"살라 연기로 올리다\"와 구별한다.",
+   "strongest_objection_ko": "\"내가다\"는 단수, \"태우다\"는 복수 동사로 누구인지 적혀 있지 않다.",
+   "current_opinion_ko": "주어를 드러내지 않고 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.28",
+   "hebrew_sha256": "287b8a5862861d0e9b31f2f6cdef5e018ce20f4881baa1838c35c439013c4cfe",
+   "translations": {
+    "ko": "그것들을 태운 사람은 자기 옷을 빨고 물로 몸을 씻어야 한다. 그런 뒤에야 그는 진영에 들어올 수 있다.",
+    "en": "The one who burns them is to wash his clothes and bathe his body in water, and after that he may come into the camp."
+   },
+   "reason_ko": "26절과 같은 규정이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "26절과 말을 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.29",
+   "hebrew_sha256": "0f85cefa2bc739aebbea1c20bdc0da9ddf30104beadbdb3127ae61fdfc0a2425",
+   "translations": {
+    "ko": "이것은 너희에게 영원한 규례가 될 것이다. 일곱째 달 그달 열흘날에, 너희는 스스로를 괴롭게 하고 아무 일도 하지 말아야 한다. 그 땅에서 난 사람이나 너희 가운데 머물러 사는 나그네나 다 그러하다.",
+    "en": "And it will be to you a perpetual statute: in the seventh month, on the tenth of the month, you are to afflict yourselves and do no work at all, neither the native nor the sojourner who lives among you."
+   },
+   "reason_ko": "여기서부터 \"너희\"에게 말한다. \"나그네/sojourner\"와 \"그 땅에서 난 사람/native\"은 출애굽기 12:19, 49와 맞춘다.",
+   "strongest_objection_ko": "\"네페쉬를 괴롭게 하다\"는 흔히 금식으로 이해되지만 본문은 무엇을 하는지 밝히지 않는다.",
+   "current_opinion_ko": "\"스스로를 괴롭게 하다\"로 두고 금식은 각주에만 적는다.",
+   "reconsider_if_ko": "채택 본문에서 \"스스로 낮추다\"로 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"스스로를 괴롭게 하고\"는 히브리어로 \"너희 영혼을 괴롭게 하고\"이며, 흔히 금식을 가리키는 것으로 이해된다.",
+     "en": "\"Afflict yourselves\" is literally \"afflict your souls\"; it is often understood to mean fasting."
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.30",
+   "hebrew_sha256": "289b3c26ec8c0bf81d9f9fe49fc79690120bc2bc9c61e12dfb77d824acfcb0ca",
+   "translations": {
+    "ko": "이날에 너희를 정결하게 하려고 너희를 위하여 속죄할 것이기 때문이다. 너희는 여호와 앞에서 너희의 모든 죄에서 정결하게 될 것이다.",
+    "en": "For on this day atonement will be made for you, to cleanse you; from all your sins you will be clean before YHWH."
+   },
+   "reason_ko": "\"너희의 모든 죄에서\"를 뒤의 \"정결하게 될 것이다\"에 잇는다. 강세 부호도 \"너희를 정결하게 하려고\" 뒤에서 끊는다.",
+   "strongest_objection_ko": "\"속죄할 것이다\"의 주어가 드러나 있지 않다. 32절은 제사장이라고 한다.",
+   "current_opinion_ko": "영어는 수동태로, 한국어는 주어 없이 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"너희의 모든 죄에서 너희를 정결하게 하려고 … 너희는 여호와 앞에서 정결하게 될 것이다.\"",
+     "en": "Or \"to cleanse you from all your sins; you will be clean before YHWH.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.31",
+   "hebrew_sha256": "479153cbd821e6c2fbf7a4357cd8f5ff3e7ffeb9affe756d5ed430e99c399cc7",
+   "translations": {
+    "ko": "이날은 너희에게 온전히 쉬는 안식일이다. 너희는 스스로를 괴롭게 하여야 한다. 이것은 영원한 규례이다.",
+    "en": "It is a Sabbath of complete rest for you, and you are to afflict yourselves; it is a perpetual statute."
+   },
+   "reason_ko": "\"온전히 쉬는 안식일/Sabbath of complete rest\"(שַׁבַּת שַׁבָּתוֹן)은 출애굽기 31:15, 35:2와 맞춘다.",
+   "strongest_objection_ko": "히브리어에는 \"이날은\"이 \"그것은\"으로만 되어 있다.",
+   "current_opinion_ko": "29-30절의 날을 가리키므로 \"이날은\"으로 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.16.32",
+   "hebrew_sha256": "ab1b110b8ee7aa3046d8c2997a17baf654d21ad0fccd02b4842e2a6a9e00036e",
+   "translations": {
+    "ko": "기름 부음을 받고 직분을 맡아 자기 아버지를 이어 제사장으로 섬기는 제사장이 속죄하여야 한다. 그는 아마포 옷, 곧 거룩한 옷을 입고,",
+    "en": "The priest who is anointed and ordained to serve as priest in his father's place is to make atonement. He is to put on the linen garments, the holy garments,"
+   },
+   "reason_ko": "아론 뒤의 제사장들에게 규례를 넓힌다. \"직분을 맡기다/ordain\"은 출애굽기와 8:33의 용어와 맞춘다.",
+   "strongest_objection_ko": "히브리어는 \"그가 그에게 기름을 붓고 그의 손을 채울\" 제사장으로, 누가 하는지 밝히지 않는다.",
+   "current_opinion_ko": "수동의 뜻으로 옮긴다. 문장을 33절로 잇는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"직분을 맡아\"는 히브리어로 \"그의 손을 채워\"이다.",
+     "en": "\"Ordained\" is literally \"whose hand is filled.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.33",
+   "hebrew_sha256": "da324ae539c52b113da5e6a693706c5271417e8c75e1ce6914dc136d2f2d1574",
+   "translations": {
+    "ko": "지극히 거룩한 성소를 위하여 속죄하고, 회막과 제단을 위하여 속죄하여야 한다. 그리고 제사장들을 위하여, 총회의 온 백성을 위하여 속죄하여야 한다.",
+    "en": "and make atonement for the most holy sanctuary, and for the tent of meeting and the altar he is to make atonement; and for the priests and for all the people of the assembly he is to make atonement."
+   },
+   "reason_ko": "\"속죄하다\"가 세 번 나온다. 장소와 사람을 나누어 말한다.",
+   "strongest_objection_ko": "\"미크다쉬 하코데쉬\"(מִקְדַּשׁ הַקֹּדֶשׁ)는 \"거룩함의 성소\"로, 흔한 지성소라는 말(קֹדֶשׁ הַקֳּדָשִׁים)과 다르다.",
+   "current_opinion_ko": "20절의 \"성소\", 곧 휘장 안쪽을 가리키는 것으로 보고 \"지극히 거룩한 성소\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"지극히 거룩한 성소\"는 히브리어로 \"거룩함의 성소\"이며, 휘장 안쪽을 가리키는 것으로 보인다.",
+     "en": "\"The most holy sanctuary\" is literally \"the sanctuary of holiness\"; it apparently means the area inside the veil."
+    }
+   ]
+  },
+  {
+   "id": "Lev.16.34",
+   "hebrew_sha256": "68ae2874a32597a0b73f718019f6e954e9d8f8254b3371fc899d0758f30ab685",
+   "translations": {
+    "ko": "이것은 너희에게 영원한 규례가 될 것이니, 이스라엘 자손의 모든 죄 때문에 한 해에 한 번 그들을 위하여 속죄하려는 것이다.\" 그는 여호와께서 모세에게 명령하신 대로 행하였다.",
+    "en": "This will be to you a perpetual statute, to make atonement for the children of Israel because of all their sins once in the year.\" And he did as YHWH had commanded Moses."
+   },
+   "reason_ko": "여호와의 말씀이 끝나고 짧은 보고가 이어진다. \"한 해에 한 번\"은 출애굽기 30:10과 맞춘다.",
+   "strongest_objection_ko": "\"그\"는 아론으로도 모세로도 읽을 수 있다. 열어 본 칠십인역은 보고가 아니라 규례로 읽는다.",
+   "current_opinion_ko": "MT의 과거형을 따르고 주어는 \"그\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그\"는 아론을 가리키는 것으로 보인다. 열어 본 칠십인역은 \"한 해에 한 번, 주께서 모세에게 명령하신 대로 행해질 것이다\"로 읽는다.",
+     "en": "\"He\" is apparently Aaron. The Septuagint text consulted reads \"once in the year it shall be done, as the Lord commanded Moses.\""
+    }
+   ]
+  }
+ ]
+}
