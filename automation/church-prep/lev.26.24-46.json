@@ -1,0 +1,464 @@
+{
+ "unit_id": "lev.26.24-46",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:41:07Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.26.24-46.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.26.24",
+    "question_ko": "MT의 \"맞섬으로\"(בְּקֶרִי)에서 열어 본 칠십인역은 \"비뚤어진 분노로\"(θυμῷ πλαγίῳ)로 \"분노\"를 더한다(28절의 MT와 같다)."
+   },
+   {
+    "verses": "Lev.26.39",
+    "question_ko": "MT의 \"그들과 함께(אִתָּם) 썩어 갈 것이다\"에 해당하는 말이 열어 본 칠십인역에는 없고 \"그들 원수들의 땅에서 녹아 없어질 것이다\"로 읽는다. MT의 \"너희 원수들의 땅\"은 칠십인역에서 \"그들 원수들의 땅\"이다."
+   },
+   {
+    "verses": "Lev.26.41",
+    "question_ko": "MT의 \"내가 그들을 그들 원수들의 땅으로 데려갔다\"에서 열어 본 칠십인역은 \"내가 그들을 그들 원수들의 땅에서 멸할 것이다\"(ἀπολῶ)로 읽는다."
+   },
+   {
+    "verses": "Lev.26.45",
+    "question_ko": "열어 본 칠십인역에는 \"종살이하던 집에서\"(ἐξ οἴκου δουλείας)가 더 있다. MT의 \"앞선 이들의 언약\"은 칠십인역에서 \"그들의 이전 언약\"이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:39:03.396072+00:00",
+    "excerpt": "Lev.26.24 והלכתי אף אני עמכם בקרי והכיתי אתכם גם אני שבע על חטאתיכם ; Lev.26.39 והנשארים בכם ימקו בעונם בארצת איביכם ואף בעונת אבתם אתם ימקו ; Lev.26.41 אף אני אלך עמם בקרי והבאתי אתם בארץ איביהם או אז יכנע לבבם הערל ואז ירצו את עונם ; Lev.26.45 וזכרתי להם ברית ראשנים אשר הוצאתי אתם מארץ מצרים לעיני הגוים להית להם לאלהים אני יהוה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 26 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV26.htm",
+    "accessed_utc": "2026-12-30T12:36:30Z",
+    "excerpt": "24 πορεύσομαι κᾀγὼ μεθʼ ὑμῶν θυμῷ πλαγίῳ ; 39 διὰ τὰς ἁμαρτίας τῶν πατέρων αὐτῶν· ἐν τῇ γῇ τῶν ἐχθρῶν αὐτῶν τακήσονται ; 41 καὶ ἀπολῶ αὐτοὺς ἐν τῇ γῇ τῶν ἐχθρῶν αὐτῶν ; 45 Καὶ μνησθήσομαι διαθήκης αὐτῶν τῆς προτέρας … ἐξ οἴκου δουλείας ἔναντι τῶν ἐθνῶν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 24절의 \"분노\"는 28절에, 45절의 \"종살이하던 집에서\"는 출애굽기 20:2 같은 말에 맞춘 보충일 수 있으나 확정하지 않는다. 41절의 차이는 뜻을 바꾸므로 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "26:41 시제의 다른 읽기가 각주에 없음",
+    "26:43 en \"For\"",
+    "26:40 ko \"또한\"이 빠짐",
+    "26:31 en 수",
+    "26:45 닫는 따옴표가 ko/en에서 다름",
+    "26:25 이유의 인용"
+   ],
+   "fixed": [
+    "더함",
+    "고침",
+    "고침",
+    "고침",
+    "고치지 않음: 25:2의 여는 방식(ko는 두 겹, en은 콜론)에 맞음",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "26:41 시제 각주",
+    "26:41 칠십인역 각주가 끊김",
+    "26:26 각주 ko/en 내용이 다름",
+    "26:43 en \"For\"",
+    "26:43 ko 어색함",
+    "26:45 ko \"그들\"이 모호함",
+    "26:39 각주 ko",
+    "26:30 ko \"던지겠다\""
+   ],
+   "fixed": [
+    "더함",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.26.24",
+   "hebrew_sha256": "4c2ae2e7cac23c6be0a6bc6b6b7ed3d6b59edc8bb4d42910d36269b37d2c829c",
+   "translations": {
+    "ko": "나도 너희에게 맞서 살 것이며, 나도 너희 죄 때문에 너희를 일곱 배로 치겠다.",
+    "en": "then I in turn will walk contrary to you, and I myself will strike you seven times for your sins."
+   },
+   "reason_ko": "23절의 조건에 대한 결과이다. 21, 23절의 \"맞서 살다\"를 하나님이 그대로 갚으신다.",
+   "strongest_objection_ko": "하나님께 \"살다\"를 쓰는 것이 낯설다.",
+   "current_opinion_ko": "사람에게 쓴 말과 똑같이 옮겨 되갚음을 드러낸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"분노\"가 더 있다(28절과 비교하라).",
+     "en": "The Septuagint text consulted adds \"with wrath\" (compare verse 28)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.26.25",
+   "hebrew_sha256": "f5cfa1bc8959cdb6e1b524b5e04284476b67b65de953c20093d79f214359866c",
+   "translations": {
+    "ko": "나는 언약을 어긴 것을 되갚는 칼을 너희에게 들여오겠다. 너희가 너희 성읍들로 모여들면, 내가 너희 가운데 전염병을 보낼 것이고, 너희는 원수의 손에 넘겨질 것이다.",
+    "en": "I will bring a sword upon you that executes vengeance for the covenant. You will gather into your cities, and I will send pestilence among you, and you will be given into the hand of the enemy."
+   },
+   "reason_ko": "히브리어로 \"언약의 원한을 갚는 칼\"은 언약을 깨뜨린 일(15절)에 대한 것이다. \"전염병/pestilence\"은 출애굽기 9:3과 맞춘다.",
+   "strongest_objection_ko": "\"어긴 것\"은 히브리어에 없다.",
+   "current_opinion_ko": "15절과 이어 뜻을 밝히려고 한국어에 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.26",
+   "hebrew_sha256": "dc5c211869af15016249dae2a45d871abde8cb1304dafe4a920faf27c5ddcd04",
+   "translations": {
+    "ko": "내가 너희가 의지하는 빵을 끊을 때에, 열 여자가 한 화덕에서 너희 빵을 구워 저울에 달아 너희에게 돌려줄 것이다. 너희는 먹어도 배부르지 않을 것이다.",
+    "en": "When I break your staff of bread, ten women will bake your bread in a single oven and hand your bread back by weight, and you will eat and not be satisfied."
+   },
+   "reason_ko": "양식이 모자라 한 화덕으로 넉넉하고 달아서 나눌 만큼이라는 뜻이다. 5절의 \"배불리\"와 맞선다.",
+   "strongest_objection_ko": "\"빵의 지팡이\"를 한국어는 \"의지하는 빵\"으로 풀었다.",
+   "current_opinion_ko": "영어는 비유를 살리고 한국어는 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"너희가 의지하는 빵을 끊을\"은 히브리어로 \"너희에게 빵의 지팡이를 꺾을\"이다. \"지팡이\"는 삶이 의지하는 빵을 빗댄 말이다.",
+     "en": "\"Break your staff of bread\" is literal; the staff is the bread on which life leans."
+    }
+   ]
+  },
+  {
+   "id": "Lev.26.27",
+   "hebrew_sha256": "a45185aa737b01b69ee79ac5f9e02a4ad405ecc5d470f8e77450c7ba7e49842c",
+   "translations": {
+    "ko": "이렇게 하여도 너희가 내 말을 듣지 않고 나에게 맞서 살면,",
+    "en": "And if in spite of this you do not listen to me, but walk contrary to me,"
+   },
+   "reason_ko": "조건이 네 번째로 되풀이되며 28절로 이어진다.",
+   "strongest_objection_ko": "18, 21, 23절과 말이 조금씩 다르다.",
+   "current_opinion_ko": "되풀이의 틀을 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.28",
+   "hebrew_sha256": "18a9893b953bfedadd86d137746a64514c62f05da6d906595139f912ba75126f",
+   "translations": {
+    "ko": "나는 분노하여 너희에게 맞서 살 것이며, 나도 너희 죄 때문에 너희를 일곱 배로 징계하겠다.",
+    "en": "then I will walk contrary to you in wrath, and I myself will discipline you seven times for your sins."
+   },
+   "reason_ko": "24절에 \"분노\"(חֵמָה)가 더해진다. \"징계하다\"는 18, 23절과 맞춘다.",
+   "strongest_objection_ko": "히브리어는 \"맞섬의 분노로\"이다.",
+   "current_opinion_ko": "어순을 자연스럽게 바꾼다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": "복합 표시(complex_markup)는 OSHB의 편집 주석(n=\"1\") 때문이다. 레닌그라드 사본에서 꼴의 타당성에 의문이 있을 수 있는 곳에 BHS와 같은 꼴을 두었다고 알릴 뿐이며, 케티브/케레가 아니다. 번역의 뜻에는 영향이 없다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.29",
+   "hebrew_sha256": "4053d119d0f206f88db83e1251944e7ded27b6ba9ede7d8907f1dd0d7985abf0",
+   "translations": {
+    "ko": "너희는 너희 아들들의 살을 먹고, 너희 딸들의 살을 먹을 것이다.",
+    "en": "You will eat the flesh of your sons, and the flesh of your daughters you will eat."
+   },
+   "reason_ko": "굶주림이 끝까지 이른 모습이다. 앞뒤의 짜임을 살린다.",
+   "strongest_objection_ko": "끔찍한 말이다.",
+   "current_opinion_ko": "누그러뜨리지 않고 본문대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.30",
+   "hebrew_sha256": "41cb85150fddd4eadf4c09637a09c27d421942e7e3c62ec7dd7f9b8b124dcef9",
+   "translations": {
+    "ko": "나는 너희 산당들을 무너뜨리고, 너희 향 제단들을 부수고, 너희 주검들을 너희 우상들의 주검들 위에 두겠다. 내 마음이 너희를 싫어하여 물리칠 것이다.",
+    "en": "I will destroy your high places and cut down your incense altars, and I will put your corpses on the corpses of your idols, and my soul will abhor you."
+   },
+   "reason_ko": "\"싫어하여 물리치다/abhor\"는 11절의 약속을 뒤집은 말이다. \"길룰림\"(גִּלּוּלִים)은 우상을 낮추어 부르는 말로 19:4, 26:1의 \"헛된 신들\"과 다른 낱말이다.",
+   "strongest_objection_ko": "\"함마님\"(חַמָּנִים)은 \"향 제단\"으로도 \"해를 섬기는 기둥\"으로도 이해된다.",
+   "current_opinion_ko": "\"향 제단\"으로 두고 각주로 알린다.",
+   "reconsider_if_ko": "낱말의 뜻을 정할 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"향 제단들\"의 정확한 뜻은 확실하지 않다. \"우상들의 주검들\"은 부서진 우상들을 가리킨다.",
+     "en": "The exact sense of \"incense altars\" is uncertain. \"The corpses of your idols\" means the broken idols."
+    }
+   ]
+  },
+  {
+   "id": "Lev.26.31",
+   "hebrew_sha256": "ac2bef30360fc4e570a6696a596f4a0869a42c010ce581174d9db363dee213a8",
+   "translations": {
+    "ko": "나는 너희 성읍들을 폐허로 만들고, 너희 성소들을 황폐하게 하고, 너희의 향기로운 냄새를 맡지 않겠다.",
+    "en": "I will lay your cities in ruins and make your sanctuaries desolate, and I will not smell your pleasing aroma."
+   },
+   "reason_ko": "\"향기로운 냄새/pleasing aroma\"는 1:9 등에서 제물에 쓴 말이다. 제물을 받지 않으시겠다는 뜻이다.",
+   "strongest_objection_ko": "\"성소들\"은 복수로, 여러 예배 장소를 가리킬 수 있다.",
+   "current_opinion_ko": "복수를 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.32",
+   "hebrew_sha256": "7223c7aa07d37995d72f1e2368cc8e426e4afb6a860e1e0e3647150b21d86390",
+   "translations": {
+    "ko": "내가 그 땅을 황폐하게 할 것이니, 거기에 자리 잡은 너희 원수들이 그 땅을 보고 놀랄 것이다.",
+    "en": "And I myself will make the land desolate, and your enemies who settle in it will be appalled at it."
+   },
+   "reason_ko": "\"황폐하게 하다\"와 \"놀라다\"는 같은 뿌리(שׁמם)이다. \"나\"가 강조된다.",
+   "strongest_objection_ko": "그 말놀이가 번역에서는 드러나지 않는다.",
+   "current_opinion_ko": "뜻을 살려 옮기고 여기에서 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.33",
+   "hebrew_sha256": "2a0f65e8ad3794d7824456b290141993afa91fcf61377ac60c96e98b705f218d",
+   "translations": {
+    "ko": "나는 너희를 민족들 가운데로 흩고, 너희 뒤에서 칼을 빼겠다. 너희 땅은 황무지가 되고 너희 성읍들은 폐허가 될 것이다.",
+    "en": "And you I will scatter among the nations, and I will draw the sword after you. Your land will be a desolation, and your cities will be a ruin."
+   },
+   "reason_ko": "\"황무지\"는 출애굽기 23:29와, \"폐허\"는 31절과 맞춘다. \"너희를\"이 앞에 놓여 강조된다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.34",
+   "hebrew_sha256": "9d0add29dc3183b976702f4e3fb0fc6fb6ba09b16d62eb4664a90498f147868b",
+   "translations": {
+    "ko": "그때에, 황폐하게 되어 있는 모든 날 동안, 너희가 너희 원수들의 땅에 있는 동안, 그 땅은 자기 안식을 누릴 것이다. 그때에 그 땅은 쉬면서 자기 안식을 누릴 것이다.",
+    "en": "Then the land will enjoy its Sabbaths all the days that it lies desolate, while you are in the land of your enemies; then the land will rest and enjoy its Sabbaths."
+   },
+   "reason_ko": "25:2-7의 땅의 안식과 이어진다.",
+   "strongest_objection_ko": "\"라차\"(רָצָה)는 \"기쁘게 받다\"도 \"갚다\"도 될 수 있다. 41, 43절에서도 같은 동사가 쓰인다.",
+   "current_opinion_ko": "여기서는 \"누리다\"로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "이 동사의 뜻을 정할 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"안식을 누릴\"은 또는 \"안식의 빚을 갚을.\"",
+     "en": "\"Enjoy its Sabbaths\" may also be \"make up for its Sabbaths.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.26.35",
+   "hebrew_sha256": "16a885fda4d88c86c759fb9f9d0c566a5a5cad99257b7cd3a7ab43ab822e4a0f",
+   "translations": {
+    "ko": "황폐하게 되어 있는 모든 날 동안 그 땅은 쉴 것이다. 그것은 너희가 거기에 살 때에 너희의 안식 때에 쉬지 못한 안식이다.",
+    "en": "All the days that it lies desolate it will rest, the rest that it did not have on your Sabbaths when you were living on it."
+   },
+   "reason_ko": "34절의 까닭을 밝힌다. 땅이 지키지 못한 안식을 채운다.",
+   "strongest_objection_ko": "히브리어는 \"너희의 안식들에 쉬지 않은 것을 쉴 것이다\"이다.",
+   "current_opinion_ko": "뜻이 통하도록 문장을 나눈다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.36",
+   "hebrew_sha256": "2919d66d04434716109895d2116daf8076b04ea64778a3f17786b85fc09b21eb",
+   "translations": {
+    "ko": "너희 가운데 남은 이들로 말하면, 내가 그들 원수들의 땅에서 그들의 마음에 두려움을 들여보내겠다. 바람에 날리는 잎사귀 소리가 그들을 뒤쫓을 것이니, 그들은 칼을 피하여 달아나듯 달아나고, 뒤쫓는 자가 없어도 쓰러질 것이다.",
+    "en": "As for those of you who are left, I will bring faintness into their hearts in the lands of their enemies. The sound of a driven leaf will pursue them, and they will flee as one flees from the sword, and they will fall when no one is pursuing."
+   },
+   "reason_ko": "17절의 \"뒤쫓는 자가 없어도\"를 넓힌다. 7-8절의 복과 맞선다.",
+   "strongest_objection_ko": "\"모레크\"(מֹרֶךְ)는 \"약함, 무름\"으로 여기에만 나오는 말이다.",
+   "current_opinion_ko": "한국어는 \"두려움\", 영어는 \"faintness\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"두려움\"은 히브리어로 \"무름, 약함\"에 가깝다.",
+     "en": "\"Faintness\" is literally \"softness.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.26.37",
+   "hebrew_sha256": "7c9fc0feaf792dc3ff54540ea45b72df7cdfb458ad3599c8c16d6e2cb643abf3",
+   "translations": {
+    "ko": "그들은 뒤쫓는 자가 없는데도 칼 앞에서처럼 서로 걸려 넘어질 것이다. 너희는 너희 원수들 앞에서 버티고 서지 못할 것이다.",
+    "en": "They will stumble over one another as if before the sword, though no one is pursuing, and you will have no power to stand before your enemies."
+   },
+   "reason_ko": "\"그들\"에서 \"너희\"로 바뀐다.",
+   "strongest_objection_ko": "인칭이 바뀌어 어색할 수 있다.",
+   "current_opinion_ko": "히브리어의 인칭을 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.38",
+   "hebrew_sha256": "05dc1104933436d409dfb3bf6d59347a9b030a146cf984ce9ebaf2048197a091",
+   "translations": {
+    "ko": "너희는 민족들 가운데서 망하고, 너희 원수들의 땅이 너희를 삼킬 것이다.",
+    "en": "You will perish among the nations, and the land of your enemies will devour you."
+   },
+   "reason_ko": "\"먹다\"(אָכַל)를 땅에 쓴 비유이다.",
+   "strongest_objection_ko": "\"아바드\"(אָבַד)는 \"길을 잃다, 사라지다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "뒷말과 이어 \"망하다\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.39",
+   "hebrew_sha256": "edf40a89d39c7f5a30449dc61d079466695929aa52b03aa76a357908641b2901",
+   "translations": {
+    "ko": "너희 가운데 남은 이들은 너희 원수들의 땅에서 자기들의 죄악 때문에 썩어 갈 것이다. 또 자기 조상들의 죄악 때문에 그들과 함께 썩어 갈 것이다.",
+    "en": "And those of you who are left will rot away because of their iniquity in the lands of your enemies, and also because of the iniquities of their fathers they will rot away with them."
+   },
+   "reason_ko": "\"썩어 가다\"(נָמַק)가 두 번 나온다. \"죄악/iniquity\"은 16:21과 맞춘다.",
+   "strongest_objection_ko": "\"그들과 함께\"(אִתָּם)는 조상들과 함께인지, 그들에게 있는 죄악인지 분명하지 않다.",
+   "current_opinion_ko": "\"그들과 함께\"로 두고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그들과 함께 썩어 갈\"은 또는 \"자기들에게 있는 조상들의 죄악 때문에 썩어 갈.\"",
+     "en": "\"Because of the iniquities of their fathers they will rot away with them\" may also be \"because of the iniquities of their fathers that are with them they will rot away.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.26.40",
+   "hebrew_sha256": "d6601858d5057e4064a0a8eead7e2e4f9669163b26b0db4252b5c25084d4b9ba",
+   "translations": {
+    "ko": "그러나 그들은 나에게 신실하지 못한 일을 저지르고 또한 나에게 맞서 산 자기들의 죄악과 자기 조상들의 죄악을 고백할 것이다.",
+    "en": "But they will confess their iniquity and the iniquity of their fathers, in the breach of faith that they committed against me, and also that they walked contrary to me,"
+   },
+   "reason_ko": "돌이킴이 시작된다. \"고백하다\"는 16:21과, \"신실하지 못한 일/breach of faith\"(מַעַל)은 5:15와 맞춘다.",
+   "strongest_objection_ko": "\"그러나 그들이 고백하면\"으로 조건으로도 읽을 수 있다.",
+   "current_opinion_ko": "히브리어에 조건의 말이 없으므로 서술로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그러나 그들이 … 고백하면.\"",
+     "en": "Or \"But if they confess …\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.26.41",
+   "hebrew_sha256": "0d250fbebb862e71775fa8d7cae3db9eed53dcf6c9fda4877a2e12271abafe7f",
+   "translations": {
+    "ko": "그래서 나도 그들에게 맞서 살며 그들을 그들 원수들의 땅으로 데려갔다. 또는 그때에 그들의 할례받지 않은 마음이 낮아지고, 그때에 그들은 자기들의 죄악의 벌을 달게 받을 것이다.",
+    "en": "so that I in turn walked contrary to them and brought them into the land of their enemies; or then their uncircumcised heart will be humbled, and then they will accept the punishment of their iniquity."
+   },
+   "reason_ko": "\"할례받지 않은 마음\"은 고집스러운 마음을 빗댄 말이다. \"달게 받다\"(רָצָה)는 34절의 \"누리다\"와 같은 동사이다.",
+   "strongest_objection_ko": "\"또는 그때에\"(אוֹ־אָז)는 어려운 말로 \"그때에 마침내\"로 이해되기도 한다. 앞의 두 동사는 앞날의 일로도 읽을 수 있다.",
+   "current_opinion_ko": "낱말대로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "이 표현의 뜻을 정할 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"맞서 살며 … 데려갔다\"는 또는 \"맞서 살며 … 데려갈 것이다.\"",
+     "en": "\"Walked contrary to them and brought them\" may also be \"will walk contrary to them and bring them.\""
+    },
+    {
+     "ko": "\"또는 그때에\"는 뜻이 어려우며, \"그때에 마침내\"로도 이해된다. \"죄악의 벌을 달게 받을\"은 또는 \"죄악의 빚을 갚을.\"",
+     "en": "\"Or then\" is difficult and may mean \"then at last.\" \"Accept the punishment of their iniquity\" may also be \"make up for their iniquity.\""
+    },
+    {
+     "ko": "열어 본 칠십인역은 \"그들을 그들 원수들의 땅으로 데려갔다\" 대신 \"그들을 그들 원수들의 땅에서 멸할 것이다\"로 읽는다.",
+     "en": "For \"brought them into the land of their enemies\" the Septuagint text consulted reads \"I will destroy them in the land of their enemies.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.26.42",
+   "hebrew_sha256": "8efceae6f9f084eed3f2f6636f59f8dd453be036fde91590b889be1c257a52d3",
+   "translations": {
+    "ko": "그러면 나는 야곱과 맺은 내 언약을 기억하고, 이삭과 맺은 내 언약과 아브라함과 맺은 내 언약도 기억하고, 그 땅도 기억할 것이다.",
+    "en": "And I will remember my covenant with Jacob, and also my covenant with Isaac, and also my covenant with Abraham I will remember, and the land I will remember."
+   },
+   "reason_ko": "\"언약을 기억하다\"는 출애굽기 2:24와 맞춘다. 여기서는 야곱에서 아브라함으로 거슬러 올라간다.",
+   "strongest_objection_ko": "히브리어는 \"내 언약 야곱\"으로 짧다.",
+   "current_opinion_ko": "\"~와 맺은\"으로 푼다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.43",
+   "hebrew_sha256": "d092fe73e7d8e3562191740ef2bab96eb3ac71697d0063f8b053a7135702ed4a",
+   "translations": {
+    "ko": "그 땅은 그들이 떠나 버려진 채, 그들이 없이 황폐하게 되어 있는 동안 자기 안식을 누릴 것이다. 그들은 자기들의 죄악의 벌을 달게 받을 것이니, 그들이 내 법규를 물리치고 그들의 마음이 내 규례를 싫어하여 물리쳤기 때문이다.",
+    "en": "But the land will be left by them and will enjoy its Sabbaths while it lies desolate without them, and they will accept the punishment of their iniquity, because, indeed because, they spurned my rules and their soul abhorred my statutes."
+   },
+   "reason_ko": "34, 41절의 말을 모은다. \"라차\"가 땅과 사람에게 나란히 쓰인다. 15절의 \"물리치다\", \"싫어하여 물리치다\"를 되풀이한다.",
+   "strongest_objection_ko": "\"야안 우버야안\"(יַעַן וּבְיַעַן)의 강조를 한국어는 드러내지 않았다.",
+   "current_opinion_ko": "영어에만 겹쳐 쓴 강조를 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.44",
+   "hebrew_sha256": "2cace48bed91bc399a4f451c8a6ea0decd15f9dae3454a336e61fd003e311198",
+   "translations": {
+    "ko": "그러나 이런 일이 있어도, 그들이 그들 원수들의 땅에 있을 때에 나는 그들을 물리치지 않고, 그들을 싫어하여 물리쳐 다 없애거나 그들과 맺은 내 언약을 깨뜨리지 않을 것이다. 나는 그들의 하나님 여호와이기 때문이다.",
+    "en": "Yet even so, when they are in the land of their enemies, I will not spurn them, and I will not abhor them so as to make an end of them and break my covenant with them, for I am YHWH their God."
+   },
+   "reason_ko": "15절의 \"물리치다, 싫어하여 물리치다, 언약을 깨뜨리다\"를 모두 부정한다.",
+   "strongest_objection_ko": "동사는 완료형으로 \"물리치지 않았다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "앞날의 다짐으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"물리치지 않고 … 않을 것이다\"는 또는 \"물리치지 않았고 … 않았다.\"",
+     "en": "\"I will not spurn … will not abhor\" may also be \"I have not spurned … have not abhorred.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.26.45",
+   "hebrew_sha256": "b90f839968bcb6d9bb7ac84fa2d4da14c72f3461fc379e557647129c101096e3",
+   "translations": {
+    "ko": "나는 그들을 위하여 그들의 조상들과 맺은 언약을 기억할 것이다. 나는 그 조상들의 하나님이 되려고 민족들의 눈앞에서 그 조상들을 이집트 땅에서 이끌어 냈다. 나는 여호와이다.'\"",
+    "en": "I will remember for them the covenant with their forebears, whom I brought out of the land of Egypt before the eyes of the nations, to be their God. I am YHWH.\""
+   },
+   "reason_ko": "42절의 \"기억하다\"를 되풀이하며 25:2에서 시작한 말씀을 닫는다.",
+   "strongest_objection_ko": "\"리쇼님\"(רִאשֹׁנִים)은 \"앞선 이들\"로, 이집트에서 나온 세대를 가리킨다.",
+   "current_opinion_ko": "한국어는 \"그들의 조상들\"로 옮기고 문장을 나누었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.26.46",
+   "hebrew_sha256": "ca44e0f8a34900732bd85a08c793390dc00a8f86c889b4751df5e439afc0aac2",
+   "translations": {
+    "ko": "이것들은 여호와께서 시내 산에서 모세를 통하여 자기와 이스라엘 자손 사이에 주신 규례와 법규와 율법이다.",
+    "en": "These are the statutes and the rules and the laws that YHWH gave between himself and the children of Israel on Mount Sinai through Moses."
+   },
+   "reason_ko": "25:1의 \"시내 산에서\"를 받아 맺는다. \"토라\"의 복수(תּוֹרֹת)이다.",
+   "strongest_objection_ko": "\"훅킴\"(חֻקִּים)은 앞 장들의 \"훅코트\"(חֻקּוֹת)와 꼴이 다르나 뜻이 같다.",
+   "current_opinion_ko": "\"규례\"로 같이 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
