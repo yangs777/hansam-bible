@@ -1,0 +1,318 @@
+{
+ "unit_id": "lev.20.15-27",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:27:02Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.20.15-27.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.20.17",
+    "question_ko": "MT는 \"그가 자기 죄벌을 질 것이다\"(단수)이나 열어 본 칠십인역은 \"그들이 죄를 받을 것이다\"(복수)로 읽는다."
+   },
+   {
+    "verses": "Lev.20.19",
+    "question_ko": "MT는 \"네 어머니의 자매와 네 아버지의 누이\"의 차례이나 열어 본 칠십인역은 \"네 아버지의 누이와 네 어머니의 자매\"이다."
+   },
+   {
+    "verses": "Lev.20.20",
+    "question_ko": "MT의 \"그들은 자기들의 죄를 지고\"가 열어 본 칠십인역에는 없다. 또 MT의 \"자기 숙부의\"에서 칠십인역은 \"자기 친족의\"(τῆς συγγενείας αὐτοῦ)로 읽는다."
+   },
+   {
+    "verses": "Lev.20.23",
+    "question_ko": "MT의 \"그 민족\"은 단수이나 열어 본 칠십인역은 복수 \"민족들\"이다."
+   },
+   {
+    "verses": "Lev.20.25",
+    "question_ko": "열어 본 칠십인역은 \"그것들을 구별하여라\"로 \"그것들을\"이 더 있고, 새에서는 \"정결한 것과 부정한 것\"의 차례로 읽는다. MT는 새에서 \"부정한 것과 정결한 것\"의 차례이다."
+   },
+   {
+    "verses": "Lev.20.27",
+    "question_ko": "MT는 \"혼령이나 알게 하는 영이 그들 안에 있는\" 남자나 여자를 말하나, 열어 본 칠십인역은 \"복화술하는 이나 주문 외는 이가 된\" 사람으로 읽는다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:24:40.736658+00:00",
+    "excerpt": "Lev.20.17 ואיש אשר יקח את אחתו בת אביו או בת אמו וראה את ערותה והיא תראה את ערותו חסד הוא ונכרתו לעיני בני עמם ערות אחתו גלה עונו ישא ; Lev.20.19 וערות אחות אמך ואחות אביך לא תגלה כי את שארו הערה עונם ישאו ; Lev.20.20 ואיש אשר ישכב את דדתו ערות דדו גלה חטאם ישאו ערירים ימתו ; Lev.20.23 ולא תלכו בחקת הגוי אשר אני משלח מפניכם כי את כל אלה עשו ואקץ בם ; Lev.20.25 והבדלתם בין הבהמה הטהרה לטמאה ובין העוף הטמא לטהר ולא תשקצו את נפשתיכם בבהמה ובעוף ובכל אשר תרמש האדמה אשר הבדלתי לכם לטמא ; Lev.20.27 ואיש או אשה כי יהיה בהם אוב או ידעני מות יומתו באבן ירגמו אתם דמיהם בם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 20 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV20.htm",
+    "accessed_utc": "2026-12-30T12:22:24Z",
+    "excerpt": "17 ἀσχημοσύνην ἀδελφῆς αὐτοῦ ἀπεκάλυψεν, ἁμαρτίαν κομιοῦνται ; 19 Καὶ ἀσχημοσύνην ἀδελφῆς πατρὸς σου, καὶ ἀδελφῆς μητρός σου οὐκ ἀποκαλύψεις ; 20 ἀσχημοσύνην τῆς συγγενείας αὐτοῦ ἀπεκάλυψεν, ἄτεκνοι ἀποθανοῦνται ; 23 τοῖς νομίμοις τῶν ἐθνῶν ; 25 Καὶ ἀφοριεῖτε αὐτοὺς … καὶ ἀναμέσον τῶν πετεινῶν τῶν καθαρῶν καὶ τῶν ἀκαθάρτων ; 27 Καὶ ἀνὴρ ἢ γυνὴ ὃς ἂν γένηται αὐτῶν ἐγγαστρίμυθος ἢ ἐπαοιδός",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 차이는 대체로 수, 차례, 풀어 옮긴 말에 관한 것이며, 20절에 빠진 말은 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "20:17 ko 주어가 빠짐",
+    "20:21 ko \"아내로 삼는\"이 더해짐",
+    "20:23 ko에 까닭의 연결이 빠짐",
+    "20:27 닫는 따옴표가 ko/en에서 다름"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고치지 않음: 20:2의 여는 방식(ko는 두 겹, en은 콜론)에 맞음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "20:17 ko 주어",
+    "20:18 ko \"그의\"가 모호함",
+    "20:18-19 ko에서 두 동사가 구별되지 않음",
+    "20:20 칠십인역 \"친족의\" 차이가 빠짐",
+    "20:21 각주의 과장",
+    "20:17, 21 같은 동사의 다른 번역",
+    "20:23 ko 까닭",
+    "20:15, 26 히브리어 절 번호 표시"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "설명을 더함",
+    "더함",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.20.15",
+   "hebrew_sha256": "f1184cc54a13c09b4ac1a86411c9b0c61970a374c9dd1d111914d70743dc6f6e",
+   "translations": {
+    "ko": "짐승과 함께 눕는 남자는 반드시 죽임을 당해야 한다. 너희는 그 짐승도 죽여야 한다.",
+    "en": "And if a man lies with an animal, he must be put to death, and you are to kill the animal."
+   },
+   "reason_ko": "18:23, 출애굽기 22:18(히브리어 절 번호)과 이어진다.",
+   "strongest_objection_ko": "히브리어는 \"자기 정액을 짐승에게 주는\"에 가깝다.",
+   "current_opinion_ko": "18:20, 23과 같이 뜻을 분명한 말로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.16",
+   "hebrew_sha256": "9369c7bf0243254263546397c1ecccddb227ec0ca9f67a5d47b3856199c8bd99",
+   "translations": {
+    "ko": "어떤 짐승에게든 가까이하여 그것과 교합하는 여자가 있으면, 너는 그 여자와 그 짐승을 죽여야 한다. 그들은 반드시 죽임을 당해야 한다. 그들의 피가 그들에게 돌아갈 것이다.",
+    "en": "And if a woman comes near any animal to mate with it, you are to kill the woman and the animal. They must be put to death; their blood is upon them."
+   },
+   "reason_ko": "18:23의 둘째 금지에 벌을 붙인다. \"교합하다/mate\"는 그곳과 맞춘다.",
+   "strongest_objection_ko": "\"너는 죽여야 한다\"는 단수로 15절의 복수와 다르다.",
+   "current_opinion_ko": "히브리어의 수를 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.17",
+   "hebrew_sha256": "501ca712a54b363f1a7f56cccffc2ca50fbe1900afded95da717a14b79095c1f",
+   "translations": {
+    "ko": "어떤 남자가 자기 누이, 곧 자기 아버지의 딸이나 자기 어머니의 딸을 데려다가 그 여자의 벗은 몸을 보고 그 여자도 그의 벗은 몸을 보면, 그것은 수치스러운 일이다. 그들은 자기 백성의 자손이 보는 앞에서 끊어질 것이다. 그는 자기 누이의 벗은 몸을 드러냈으니, 자기 죄벌을 져야 한다.",
+    "en": "And if a man takes his sister, his father's daughter or his mother's daughter, and he sees her nakedness and she sees his nakedness, it is a disgrace. They are to be cut off in the sight of the children of their people. He has uncovered his sister's nakedness; he is to bear his iniquity."
+   },
+   "reason_ko": "18:9의 금지에 벌을 붙인다. \"보다\"는 여기서 \"드러내다\"와 같은 뜻으로 이어진다.",
+   "strongest_objection_ko": "\"헤세드\"(חֶסֶד)는 흔히 \"인애\"이지만 여기서는 \"수치\"를 뜻하는 다른 말로 이해된다.",
+   "current_opinion_ko": "\"수치스러운 일\"로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "낱말 뜻에 관한 새 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"수치스러운 일\"은 히브리어 \"헤세드\"이다. 흔히 \"인애\"를 뜻하는 낱말과 꼴이 같다.",
+     "en": "\"Disgrace\" renders the Hebrew hesed, identical in form to the common word for \"steadfast love.\""
+    },
+    {
+     "ko": "\"자기 죄벌을 져야 한다\"는 히브리어로 \"자기 죄악을 질 것이다\"이다. 여기서 \"죄악\"은 그 벌까지 포함한다.",
+     "en": "\"He is to bear his iniquity\" is literal; \"iniquity\" here includes its punishment."
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.18",
+   "hebrew_sha256": "f43e9fa2586f3f90ed0e0898c1cf606a7420e2653d8ea3b379159dd19b4c4131",
+   "translations": {
+    "ko": "월경으로 앓는 여자와 함께 누워 그 여자의 벗은 몸을 드러내는 남자가 있으면, 그는 그 여자의 근원을 드러냈고, 그 여자도 자기 피의 근원을 드러낸 것이다. 두 사람은 다 자기 백성 가운데서 끊어질 것이다.",
+    "en": "And if a man lies with a woman who is infirm with her menstruation and uncovers her nakedness, he has laid bare her source, and she has uncovered the source of her blood. Both of them are to be cut off from among their people."
+   },
+   "reason_ko": "18:19의 금지에 벌을 붙인다. \"피의 근원\"은 12:7과, \"월경으로 앓는\"(דָּוָה)은 15:33과 맞춘다.",
+   "strongest_objection_ko": "15:24는 같은 일에 이레의 부정함만 말한다.",
+   "current_opinion_ko": "두 규정의 차이를 본문에서 풀지 않는다. 히브리어는 \"헤에라\"(הֶעֱרָה)와 \"길라\"(גִּלָּה)를 구별하나 한국어는 둘 다 \"드러내다\"로, 영어는 lay bare와 uncover로 옮긴다(19절도 같다).",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"월경으로 앓는\"은 히브리어로 \"앓는\"이다. 15:33과 같이 월경을 가리키는 것으로 읽는다.",
+     "en": "\"Infirm with her menstruation\" is literally \"infirm\"; as in 15:33 it is read as referring to menstruation."
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.19",
+   "hebrew_sha256": "780edd6d95479fa7db01431cbdd7cd41a9411f1cf27dd4f54985ec6bc13040d9",
+   "translations": {
+    "ko": "네 어머니의 자매나 네 아버지의 누이의 벗은 몸을 드러내지 마라. 그렇게 하는 사람은 자기 살붙이를 드러낸 것이다. 그들은 자기들의 죄벌을 져야 한다.",
+    "en": "You are not to uncover the nakedness of your mother's sister or of your father's sister, for that is to lay bare one's own flesh; they are to bear their iniquity."
+   },
+   "reason_ko": "18:12-13의 금지를 되풀이한다. \"살붙이\"(שְׁאֵר)도 그곳과 맞춘다.",
+   "strongest_objection_ko": "\"너\"에서 \"그\"로, 다시 \"그들\"로 바뀐다.",
+   "current_opinion_ko": "한국어는 \"그렇게 하는 사람은\"으로 이어 준다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.20",
+   "hebrew_sha256": "09342f88f1794ccfa89ed75e9253607d8c3dbf9c375e3f9f7af91fef472b5ee5",
+   "translations": {
+    "ko": "자기 숙모와 함께 눕는 사람은 자기 숙부의 벗은 몸을 드러낸 것이다. 그들은 자기들의 죄를 지고, 자식 없이 죽을 것이다.",
+    "en": "And if a man lies with his aunt, he has uncovered his uncle's nakedness. They are to bear their sin; they will die childless."
+   },
+   "reason_ko": "18:14의 금지에 벌을 붙인다. \"자식 없이\"(עֲרִירִים)는 창세기 15:2와 맞춘다.",
+   "strongest_objection_ko": "\"죄\"(חֵטְא)는 19절의 \"죄벌/죄악\"(עָוֺן)과 다른 낱말이다.",
+   "current_opinion_ko": "한국어와 영어 모두 구별한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그들은 자기들의 죄를 지고\"가 없다.",
+     "en": "The Septuagint text consulted lacks \"they are to bear their sin.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.21",
+   "hebrew_sha256": "58f268cd38340e6b5c04f501b151688c0048c11e61693d76f20f602e778bcf36",
+   "translations": {
+    "ko": "자기 형제의 아내를 데려오는 사람이 있으면, 그것은 부정한 일이다. 그는 자기 형제의 벗은 몸을 드러낸 것이다. 그들은 자식이 없을 것이다.",
+    "en": "And if a man takes his brother's wife, it is an impurity. He has uncovered his brother's nakedness; they will be childless."
+   },
+   "reason_ko": "18:16의 금지에 벌을 붙인다. \"닛다\"(נִדָּה)는 15장에서 \"월경\"으로 옮긴 말이나 여기서는 넓게 부정한 일을 가리킨다.",
+   "strongest_objection_ko": "신명기 25:5-10의 규정과의 관계를 본문은 말하지 않는다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"부정한 일\"은 히브리어 \"닛다\"로, 흔히 월경의 부정함을 가리킨다.",
+     "en": "\"An impurity\" renders the Hebrew niddah, which often refers to menstrual impurity."
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.22",
+   "hebrew_sha256": "63547d26556e0c307224c6186a26734284481b2a26d1a57f8888b240e581c8ad",
+   "translations": {
+    "ko": "너희는 내 모든 규례와 내 모든 법규를 지키고 그것들을 행하여라. 그래야 내가 너희를 데리고 들어가 살게 할 그 땅이 너희를 토해 내지 않을 것이다.",
+    "en": "You are to keep all my statutes and all my rules and do them, so that the land into which I am bringing you to live does not vomit you out."
+   },
+   "reason_ko": "18:26-28의 말을 되풀이한다. \"토해 내다\"의 비유도 그대로 쓴다.",
+   "strongest_objection_ko": "\"그래야\"는 히브리어에 \"그리고\"로 이어져 있다.",
+   "current_opinion_ko": "19:37과 말을 맞추고 결과로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.23",
+   "hebrew_sha256": "8c420f47738108f5d6aec5f0095fb59c6559179e0da16daa60ce44dabb21d75a",
+   "translations": {
+    "ko": "너희는 내가 너희 앞에서 내보내는 민족의 규례를 따라 살지 마라. 그들이 이 모든 일을 하였으므로 내가 그들을 몹시 싫어하였기 때문이다.",
+    "en": "You are not to walk in the statutes of the nation that I am sending out from before you, for they did all these things, and I loathed them."
+   },
+   "reason_ko": "18:3, 24, 28의 말과 맞춘다. \"몹시 싫어하다/loathe\"(קוּץ)는 창세기 27:46과 같은 동사이다.",
+   "strongest_objection_ko": "\"민족\"은 단수이나 \"그들\"로 받는다.",
+   "current_opinion_ko": "단수를 살려 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.24",
+   "hebrew_sha256": "a6c10730e1e611e0ed9e00455dd24fc49b0d19fa9b90c2ee1446fc3c068c5e80",
+   "translations": {
+    "ko": "나는 너희에게 말하였다. 너희가 그들의 땅을 차지할 것이다. 내가 그 땅을 너희에게 주어 차지하게 하겠다. 그것은 젖과 꿀이 흐르는 땅이다. 나는 너희를 여러 백성에게서 구별한 너희 하나님 여호와이다.",
+    "en": "I have said to you: You will possess their land, and I myself will give it to you to possess, a land flowing with milk and honey. I am YHWH your God, who has set you apart from the peoples."
+   },
+   "reason_ko": "\"젖과 꿀이 흐르는 땅\"은 출애굽기 3:8과 맞춘다. \"구별하다\"(הִבְדִּיל)가 25-26절에서도 되풀이된다.",
+   "strongest_objection_ko": "첫 \"땅\"(אֲדָמָה)과 뒤의 \"땅\"(אֶרֶץ)은 다른 낱말이다.",
+   "current_opinion_ko": "한국어와 영어에서는 같은 말로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.25",
+   "hebrew_sha256": "195309e8df077ed05ea3e5e2f6c822cd4c20f2fcd6d00a3d99719b3a92fe6836",
+   "translations": {
+    "ko": "그러므로 너희는 정결한 짐승과 부정한 짐승을, 부정한 새와 정결한 새를 구별하여야 한다. 너희는 짐승이나 새나 땅에서 움직이는 어떤 것으로도 너희 자신을 혐오스럽게 만들지 마라. 그것들은 내가 너희를 위하여 부정한 것으로 구별한 것이다.",
+    "en": "So you are to distinguish between the clean animal and the unclean, and between the unclean bird and the clean. You are not to make yourselves detestable by animal or by bird or by anything with which the ground teems, which I have set apart for you as unclean."
+   },
+   "reason_ko": "11:43, 47의 말과 맞춘다. 24절에서 \"구별한\"(set apart)과 같은 동사를 영어는 \"distinguish\"와 \"set apart\"로 나누어 옮긴다.",
+   "strongest_objection_ko": "\"땅이 움직이는 모든 것\"은 땅이 기는 것으로 가득하다는 표현이다.",
+   "current_opinion_ko": "한국어는 \"땅에서 움직이는 어떤 것\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"너희 자신\"은 히브리어로 \"너희 영혼\"이다. \"부정한 것으로 구별한\"은 또는 \"부정하다고 선언하려고 구별한.\"",
+     "en": "\"Yourselves\" is literally \"your souls.\" \"Set apart for you as unclean\" may also be \"set apart for you to pronounce unclean.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.20.26",
+   "hebrew_sha256": "6a3ae4902c4a3ecc1bf36c14349294ce61091a58ce6ba0da10197c05ffd31a1c",
+   "translations": {
+    "ko": "너희는 나에게 거룩한 사람이 되어라. 나 여호와가 거룩하기 때문이다. 내가 너희를 여러 백성에게서 구별하여 내 것이 되게 하였다.",
+    "en": "You are to be holy to me, for I, YHWH, am holy, and I have set you apart from the peoples to be mine."
+   },
+   "reason_ko": "19:2의 말과 24절의 \"구별하다\"를 하나로 묶는다.",
+   "strongest_objection_ko": "\"나에게 거룩한 사람\"은 \"나를 위하여 거룩한 사람\"으로도 읽을 수 있다.",
+   "current_opinion_ko": "출애굽기 22:30(히브리어 절 번호)의 \"나에게 거룩한 사람들\"과 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.20.27",
+   "hebrew_sha256": "a3a18ed26ec6d0e9bd32ea811b909344dafa4908eba6572cd7b95e5388eca473",
+   "translations": {
+    "ko": "남자든 여자든, 그 안에 혼령이나 알게 하는 영이 있는 사람은 반드시 죽임을 당해야 한다. 그들을 돌로 쳐야 한다. 그들의 피가 그들에게 돌아갈 것이다.'\"",
+    "en": "And a man or a woman in whom there is a ghost or a familiar spirit must be put to death. They are to be stoned with stones; their blood is upon them.\""
+   },
+   "reason_ko": "19:31, 20:6의 용어를 그대로 쓴다. 여기서는 영이 사람 \"안에\" 있다고 한다.",
+   "strongest_objection_ko": "\"그들 안에\"는 \"그들 가운데\"로도 읽을 수 있어, 혼령을 부르는 사람을 뜻할 수도 있다.",
+   "current_opinion_ko": "\"그 안에\"로 옮기고 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"혼령을 부르는 이이거나 영을 통해 아는 이인 사람은.\"",
+     "en": "Or \"who is a medium or a spiritist.\""
+    }
+   ]
+  }
+ ]
+}
