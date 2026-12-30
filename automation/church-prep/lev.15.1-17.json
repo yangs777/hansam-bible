@@ -1,0 +1,375 @@
+{
+ "unit_id": "lev.15.1-17",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:13:54Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.15.1-17.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.15.3",
+    "question_ko": "열어 본 칠십인역은 절 끝에 \"그의 몸이 흘리는 모든 날, 곧 흘러나오는 것 때문에 그의 몸이 막혀 있는 동안, 그것이 그의 부정함이다\"라는 뜻의 말이 더 있다. MT는 \"그것이 그의 부정함이다\"로 끝난다. MT에서 비슷한 말이 되풀이되다가 빠졌을 가능성이 있다."
+   },
+   {
+    "verses": "Lev.15.9",
+    "question_ko": "열어 본 칠십인역은 \"나귀의 안장\"으로 읽고 끝에 \"저녁까지\"가 더 있다."
+   },
+   {
+    "verses": "Lev.15.12",
+    "question_ko": "열어 본 칠십인역은 끝에 \"그러면 정결하게 될 것이다\"가 더 있다."
+   },
+   {
+    "verses": "Lev.15.13",
+    "question_ko": "MT의 \"샘물(살아 있는 물)\"에서 열어 본 칠십인역은 \"물\"로만 읽는다."
+   },
+   {
+    "verses": "Lev.15.14",
+    "question_ko": "MT의 \"와서\"(בָא)에서 열어 본 칠십인역은 \"그것들을 가져올 것이다\"(οἴσει αὐτά)로 읽는다."
+   },
+   {
+    "verses": "Lev.15.2",
+    "question_ko": "MT는 \"말하여라\"와 \"그들에게 일러라\"가 모두 복수이나, 열어 본 칠십인역은 모두 단수이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:10:57.307485+00:00",
+    "excerpt": "Lev.15.2 דברו אל בני ישראל ואמרתם אלהם איש איש כי יהיה זב מבשרו זובו טמא הוא ; Lev.15.3 וזאת תהיה טמאתו בזובו רר בשרו את זובו או החתים בשרו מזובו טמאתו הוא ; Lev.15.9 וכל המרכב אשר ירכב עליו הזב יטמא ; Lev.15.12 וכלי חרש אשר יגע בו הזב ישבר וכל כלי עץ ישטף במים ; Lev.15.13 וכי יטהר הזב מזובו וספר לו שבעת ימים לטהרתו וכבס בגדיו ורחץ בשרו במים חיים וטהר (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 15 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV15.htm",
+    "accessed_utc": "2026-12-30T12:11:17Z",
+    "excerpt": "2 λάλησον τοῖς υἱοῖς Ἰσραὴλ, καὶ ἐρεῖς αὐτοῖς ; 3 πᾶσαι αἱ ἡμέραι ῥύσεως σώματος αὐτοῦ, ᾗ συνέστηκε τὸ σῶμα αὐτοῦ διὰ τῆς ῥύσεως, ἀκαθαρσία αὐτοῦ ἐστι ; 9 Καὶ πᾶν ἐπίσαγμα ὄνου … ἀκάθαρτον ἔσται ἕως ἑσπέρας ; 12 νιφήσεται ὕδατι, καὶ καθαρὸν ἔσται ; 13 καὶ λούσεται τὸ σῶμα ὕδατι, καὶ καθαρὸς ἔσται ; 14 καὶ οἴσει αὐτὰ ἔναντι Κυρίου",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 3절의 더 긴 본문은 되풀이되는 말 때문에 MT에서 빠졌을 수도 있고 칠십인역 쪽에서 풀어 쓴 것일 수도 있다. 증거 하나만 열어 보았으므로 본문에 넣지 않고 각주로 알린다. 9절과 12절의 덧붙은 말은 주변 규정에 맞춘 보충일 수 있으나 확정하지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "15:10 ko \"무엇이든\"의 어순",
+    "15:15 ko \"다른 한 마리\"가 아님",
+    "15:13, 14 ko에 לוֹ가 드러나지 않음"
+   ],
+   "fixed": [
+    "고침",
+    "고치지 않음: 12:8, 14:31과 같은 틀을 유지",
+    "고치지 않음: 한국어에서 군더더기가 되는 말이며 뜻은 같음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "15:14 칠십인역 차이의 근거 발췌가 없음",
+    "15:3 칠십인역 풀이에 \"모든 날\"이 두 번 적힘",
+    "15:5 \"11절까지 몸이라는 말이 없다\"는 틀림",
+    "15:11 ko 옷을 빠는 이가 모호함",
+    "15:10 ko 어순",
+    "15:16 이유의 \"흘리는 병\"이라는 표현",
+    "15:16-17 en emission of semen / semen 차이의 설명 없음"
+   ],
+   "fixed": [
+    "발췌와 이문 항목을 더함",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "설명을 더함"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.15.1",
+   "hebrew_sha256": "940742080c8783db0a7a475a03fcfd88f28d3bd374e6e5e64dac3565c3dbf5d9",
+   "translations": {
+    "ko": "여호와께서 모세와 아론에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses and Aaron, saying,"
+   },
+   "reason_ko": "11:1, 13:1, 14:33과 같이 모세와 아론에게 함께 말씀하신다.",
+   "strongest_objection_ko": "\"이르시되\"(לֵאמֹר)를 따로 드러내지 않았다.",
+   "current_opinion_ko": "한국어에서는 \"말씀하셨다\"와 이어지는 따옴표로 그 뜻이 드러난다.",
+   "reconsider_if_ko": "채택 본문에서 \"이르시되\"를 늘 따로 적기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.2",
+   "hebrew_sha256": "037e950615f1bb36eb5c176f5bdd51f6f6c2e0992818f588ffb4049196921f55",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 말하여 그들에게 일러라. '어떤 남자든지 자기 몸에서 흘러나오는 것이 있으면, 그가 흘리는 것은 부정하다.",
+    "en": "\"Speak to the children of Israel and say to them: When any man has a discharge from his body, his discharge is unclean."
+   },
+   "reason_ko": "\"자브\"(זָב)는 \"흐르다\"의 분사이다. 병 이름을 붙이지 않고 \"흘러나오는 것\"으로 옮긴다. \"어떤 남자든지\"는 \"남자 남자\"(אִישׁ אִישׁ)이다.",
+   "strongest_objection_ko": "마지막 말은 \"그가 흘리는 것으로 말미암아 그는 부정하다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"그가 흘리는 것\"을 주어로 읽고 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "3절과 이어지는 구문을 달리 볼 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그는 흘러나오는 것 때문에 부정하다.\"",
+     "en": "Or \"because of his discharge he is unclean.\""
+    },
+    {
+     "ko": "\"몸\"은 히브리어로 \"살\"이며, 여기서는 생식기를 에둘러 가리키는 말일 수 있다.",
+     "en": "\"Body\" is literally \"flesh\"; here it may be a euphemism for the genitals."
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.3",
+   "hebrew_sha256": "5508efcea675c15290e30421f6c5ca495f56b61f76ece3c1812dc6ee1a277fc5",
+   "translations": {
+    "ko": "그가 흘리는 것으로 말미암은 그의 부정함은 이러하다. 그의 몸이 그것을 흘려 내보내든지, 그의 몸이 흘러나오는 것으로 막혀 있든지, 그것은 그의 부정함이다.",
+    "en": "And this will be his uncleanness in his discharge: whether his body runs with his discharge or his body is blocked up by his discharge, it is his uncleanness."
+   },
+   "reason_ko": "\"라르\"(רָר, 흘리다)와 \"헤흐팀\"(הֶחְתִּים, 봉하다·막다)이 맞선다. 흐르든 막히든 부정하다.",
+   "strongest_objection_ko": "열어 본 칠십인역의 더 긴 본문이 원래의 것이고 MT가 비슷한 말 사이에서 빠뜨렸을 수 있다.",
+   "current_opinion_ko": "MT를 본문에 두고 긴 본문을 각주로 알린다.",
+   "reconsider_if_ko": "히브리어 사본에서 긴 본문을 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 그의 몸이 흘리거나 막혀 있는 모든 날 동안 그가 부정하다는 뜻의 말이 더 있다.",
+     "en": "The Septuagint text consulted adds words to the effect that he is unclean all the days that his body discharges or is blocked up."
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.4",
+   "hebrew_sha256": "443e33bf6666216ac4a8dfd9e612f11f5626817e6faaf4370fce66233b27b764",
+   "translations": {
+    "ko": "흘리는 사람이 눕는 잠자리는 모두 부정하게 되고, 그가 앉는 물건도 모두 부정하게 된다.",
+    "en": "Every bed on which the man with the discharge lies will become unclean, and every article on which he sits will become unclean."
+   },
+   "reason_ko": "\"켈리\"(כְּלִי)는 그릇, 기구, 가구를 두루 가리키므로 \"물건\"으로 옮긴다.",
+   "strongest_objection_ko": "\"흘리는 사람\"만으로는 무엇을 흘리는지 덜 분명하다.",
+   "current_opinion_ko": "2절에서 이미 밝혔으므로 짧게 둔다.",
+   "reconsider_if_ko": "채택 본문에서 \"유출\"과 같은 용어를 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.5",
+   "hebrew_sha256": "333846a03d46df69115498c7158e729698005a3283b8a7b2a0d086fcfcd7a373",
+   "translations": {
+    "ko": "그의 잠자리에 닿는 사람은 자기 옷을 빨고 물로 씻어야 하며, 저녁까지 부정하다.",
+    "en": "Anyone who touches his bed is to wash his clothes and bathe in water, and he will be unclean until evening."
+   },
+   "reason_ko": "되풀이되는 정결 규정의 틀이다. \"씻다\"에는 목적어가 없어 \"물로 씻다\"로 둔다.",
+   "strongest_objection_ko": "\"씻다\"를 \"몸을 씻다\"로 풀 수도 있다.",
+   "current_opinion_ko": "5-11절의 \"씻다\"에는 \"몸\"이라는 목적어가 없으므로 넣지 않는다. 13절과 16절에는 있다.",
+   "reconsider_if_ko": "채택 본문에서 \"몸을 씻다\"로 통일할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.6",
+   "hebrew_sha256": "b7fae25ad49fdc34c8264b0a2e527c5d345bfe549291643fc0891b5458e853bb",
+   "translations": {
+    "ko": "흘리는 사람이 앉는 물건에 앉는 사람은 자기 옷을 빨고 물로 씻어야 하며, 저녁까지 부정하다.",
+    "en": "Whoever sits on an article on which the man with the discharge sits is to wash his clothes and bathe in water, and he will be unclean until evening."
+   },
+   "reason_ko": "되풀이되는 정결 규정의 틀이다. \"씻다\"에는 목적어가 없어 \"물로 씻다\"로 둔다.",
+   "strongest_objection_ko": "\"앉는\"을 \"앉았던\"으로 옮길 수도 있다.",
+   "current_opinion_ko": "4절과 같은 미완료형이므로 \"앉는\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.7",
+   "hebrew_sha256": "907a707c654b18a7a8f06e01d93c733fef3b384eef8b918b6155315e829d9668",
+   "translations": {
+    "ko": "흘리는 사람의 몸에 닿는 사람은 자기 옷을 빨고 물로 씻어야 하며, 저녁까지 부정하다.",
+    "en": "Whoever touches the body of the man with the discharge is to wash his clothes and bathe in water, and he will be unclean until evening."
+   },
+   "reason_ko": "\"바사르\"(בָּשָׂר)를 \"몸\"으로 옮긴다. 5절의 잠자리에 이어 그 사람 자신에게 닿는 경우이다.",
+   "strongest_objection_ko": "2-3절처럼 특정한 신체 부위를 가리킬 수도 있다.",
+   "current_opinion_ko": "여기서는 몸 전체로 읽는 것이 자연스럽다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.8",
+   "hebrew_sha256": "7eccf1ba0a725e9734c30903d9e3b6be09f054884f0cb52616e2b1ed1b749cc3",
+   "translations": {
+    "ko": "흘리는 사람이 정결한 사람에게 침을 뱉으면, 그 정결한 사람은 자기 옷을 빨고 물로 씻어야 하며, 저녁까지 부정하다.",
+    "en": "If the man with the discharge spits on someone who is clean, that person is to wash his clothes and bathe in water, and he will be unclean until evening."
+   },
+   "reason_ko": "옷을 빨고 씻는 이는 침이 묻은 정결한 사람이다.",
+   "strongest_objection_ko": "히브리어는 뒤의 동사들의 주어를 밝히지 않는다.",
+   "current_opinion_ko": "문맥에 따라 \"그 정결한 사람은\"을 주어로 드러낸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.9",
+   "hebrew_sha256": "dcd070a438a938323d4060cc5255b48cd638704361ca0fa52010b095e4473e63",
+   "translations": {
+    "ko": "흘리는 사람이 타는 안장은 모두 부정하게 된다.",
+    "en": "Every saddle on which the man with the discharge rides will become unclean."
+   },
+   "reason_ko": "\"메르카브\"(מֶרְכָּב)는 \"타다\"에서 나온 말로 탈 때 깔고 앉는 것을 가리킨다.",
+   "strongest_objection_ko": "\"탈것\"처럼 더 넓게 볼 수도 있다.",
+   "current_opinion_ko": "\"안장\"으로 두고 넓은 뜻을 각주에 둔다.",
+   "reconsider_if_ko": "낱말의 쓰임을 더 조사하여 넓은 뜻이 확인될 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"타는 데 쓰는 모든 것.\" 열어 본 칠십인역은 \"나귀의 안장\"으로 읽고 \"저녁까지\"가 더 있다.",
+     "en": "Or \"anything used for riding.\" The Septuagint text consulted reads \"donkey's saddle\" and adds \"until evening.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.10",
+   "hebrew_sha256": "0fa536e99069f29c6efdee12e4146f05b6802133f4f1293a1343693e221016be",
+   "translations": {
+    "ko": "그의 밑에 있던 것은 무엇이든, 거기에 닿는 사람은 누구든지 저녁까지 부정하다. 그런 것들을 나르는 사람은 자기 옷을 빨고 물로 씻어야 하며, 저녁까지 부정하다.",
+    "en": "Anyone who touches anything that was under him will be unclean until evening, and whoever carries such things is to wash his clothes and bathe in water, and he will be unclean until evening."
+   },
+   "reason_ko": "닿는 것과 나르는 것을 구별한다. 나르는 사람에게는 옷을 빨고 씻으라는 말이 더 있다.",
+   "strongest_objection_ko": "\"있던\"은 미완료형 \"있을\"을 옮긴 것이다.",
+   "current_opinion_ko": "그 물건이 그의 밑에 놓인 뒤에 닿는 경우로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.11",
+   "hebrew_sha256": "63bf5a750c5b32f8c6fdeb8f41a65a2df1e4b7ac2790989199f06e759bea31e7",
+   "translations": {
+    "ko": "흘리는 사람이 물로 손을 헹구지 않은 채 어떤 사람을 만지면, 그가 만진 그 사람은 자기 옷을 빨고 물로 씻어야 하며, 저녁까지 부정하다.",
+    "en": "Anyone whom the man with the discharge touches without having rinsed his hands in water is to wash his clothes and bathe in water, and he will be unclean until evening."
+   },
+   "reason_ko": "\"샤타프\"(שָׁטַף)는 \"헹구다\"로 \"씻다\"(רָחַץ)와 구별한다. 손을 헹구지 않은 이는 흘리는 사람이다.",
+   "strongest_objection_ko": "\"그가 닿는 모든 것\"으로 물건까지 넣어 읽을 수도 있다.",
+   "current_opinion_ko": "옷을 빨아야 하므로 사람으로 읽는다. 그릇은 12절에서 따로 다룬다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.12",
+   "hebrew_sha256": "00552b3d12f8f4b90e0c8e83afcdf789a44109c8d614f11c9b1296b0ad94835d",
+   "translations": {
+    "ko": "흘리는 사람이 닿은 질그릇은 깨뜨려야 하고, 나무 그릇은 모두 물로 헹구어야 한다.",
+    "en": "An earthenware vessel that the man with the discharge touches is to be broken, and every wooden vessel is to be rinsed in water."
+   },
+   "reason_ko": "6:21과 11:33처럼 질그릇은 깨뜨린다. 11:32의 나무 그릇은 물에 담그지만 여기서는 헹군다.",
+   "strongest_objection_ko": "\"나무 그릇\"은 나무로 만든 물건 전체일 수 있다.",
+   "current_opinion_ko": "질그릇과 짝을 이루므로 \"그릇\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그러면 정결하게 될 것이다\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"and it will be clean.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.13",
+   "hebrew_sha256": "5f959d2e0a754aed2a5b466a8fadfd14b533da1b47900c4f131319935d73a453",
+   "translations": {
+    "ko": "흘리는 사람이 흘리던 것에서 정결하게 되면, 그는 자기가 정결하게 되기 위하여 이레를 세고, 자기 옷을 빨고 샘물로 몸을 씻어야 한다. 그러면 정결하게 된다.",
+    "en": "When the man with the discharge becomes clean from his discharge, he is to count for himself seven days for his cleansing, wash his clothes, and bathe his body in fresh water, and he will be clean."
+   },
+   "reason_ko": "14:5의 \"샘물/fresh water\"(מַיִם חַיִּים)와 용어를 맞춘다.",
+   "strongest_objection_ko": "첫 \"정결하게 되면\"은 흐르던 것이 그친 상태를 뜻한다. 마지막 \"정결하게 된다\"와 뜻이 다르다.",
+   "current_opinion_ko": "같은 동사이므로 같은 말로 옮기고 각주로 풀이한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"정결하게 되면\"은 여기서 흘러나오던 것이 그침을 뜻한다.",
+     "en": "\"Becomes clean\" here means that the discharge has stopped."
+    },
+    {
+     "ko": "\"샘물\"은 히브리어로 \"살아 있는 물\"이다. 열어 본 칠십인역은 \"물\"로만 읽는다.",
+     "en": "\"Fresh water\" is literally \"living water\"; the Septuagint text consulted has only \"water.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.14",
+   "hebrew_sha256": "358c6c7b8e033932b5a30146ea5409d958825bc0a848c0d098177b663a4dfdf3",
+   "translations": {
+    "ko": "여덟째 날에 그는 산비둘기 두 마리나 집비둘기 새끼 두 마리를 가지고 회막 어귀, 여호와 앞으로 와서 그것들을 제사장에게 주어야 한다.",
+    "en": "On the eighth day he is to take for himself two turtledoves or two young pigeons, come before YHWH to the entrance of the tent of meeting, and give them to the priest."
+   },
+   "reason_ko": "12:8, 14:22-23과 용어를 맞춘다. 여기서는 그가 직접 \"와서 준다.\"",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"와서\" 대신 \"그것들을 가져와\"로 읽는다.",
+   "current_opinion_ko": "MT의 \"와서\"를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.15",
+   "hebrew_sha256": "fa5a01708999b46c6113605c40ee744a96f434ef37677ce837ad760db5bcba04",
+   "translations": {
+    "ko": "제사장은 그것들을 드리되, 한 마리는 속죄제물로, 한 마리는 번제물로 드려야 한다. 이렇게 제사장은 그가 흘리던 것으로 말미암아 여호와 앞에서 그를 위하여 속죄하여야 한다.",
+    "en": "The priest is to offer them, one as a sin offering and the other as a burnt offering. So the priest is to make atonement for him before YHWH because of his discharge."
+   },
+   "reason_ko": "\"아사\"(עָשָׂה)는 제물 문맥에서 \"드리다\"이다.",
+   "strongest_objection_ko": "\"속죄\"라는 말이 흘리는 것을 죄로 보이게 할 수 있다.",
+   "current_opinion_ko": "본문은 그가 죄를 지었다고 하지 않는다. 용어는 앞 장들과 맞추고 각주에 \"정결\"의 뜻을 알린다.",
+   "reconsider_if_ko": "채택 본문에서 하타트를 \"정결제물\"로 바꿀 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"속죄제물\"은 \"정결하게 하는 제물\"로도 옮길 수 있다.",
+     "en": "\"Sin offering\" may also be rendered \"purification offering.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.16",
+   "hebrew_sha256": "9fdfa3ee7e52128c5fb959c74c5976dd864240d96b1d8cf5fb105e190145fb49",
+   "translations": {
+    "ko": "남자에게서 정액이 나오면, 그는 물로 온몸을 씻어야 하며, 저녁까지 부정하다.",
+    "en": "When a man has an emission of semen, he is to bathe his whole body in water, and he will be unclean until evening."
+   },
+   "reason_ko": "\"시크바트 제라\"(שִׁכְבַת־זֶרַע)는 정액 또는 그 사출을 가리키는 말이다. 앞의 흘러나오는 경우와 달리 제물이 없다.",
+   "strongest_objection_ko": "히브리어 첫 낱말은 \"사람이, 남자가\"로 2절의 \"어떤 남자든지\"와 다르다.",
+   "current_opinion_ko": "2절과 구별하여 \"남자에게서\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"정액\"은 히브리어로 \"씨의 쏟음\" 또는 \"씨의 누움\"이다.",
+     "en": "\"Emission of semen\" is literally \"an outpouring (or a lying) of seed.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.17",
+   "hebrew_sha256": "752b1063637db0a7c31bd373a07b311cbb2374ba1032c22801f56ca7df982441",
+   "translations": {
+    "ko": "정액이 묻은 옷과 가죽은 모두 물로 빨아야 하며, 저녁까지 부정하다.",
+    "en": "Every garment and every hide on which there is semen is to be washed with water, and it will be unclean until evening."
+   },
+   "reason_ko": "\"베게드\"(옷)와 \"오르\"(가죽)는 11:32, 13:47-59의 용어와 맞춘다. \"시크바트 제라\"는 여기서 묻은 정액 자체를 가리키므로 영어도 semen으로만 옮긴다.",
+   "strongest_objection_ko": "\"베게드\"는 옷이 아닌 천도 포함할 수 있다.",
+   "current_opinion_ko": "\"옷\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
