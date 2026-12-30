@@ -6,7 +6,7 @@
   "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
   "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
  },
- "executed_at_utc": "2026-12-30T12:28:06Z",
+ "executed_at_utc": "2026-12-30T12:43:03Z",
  "packet_ref": {
   "packet": "automation/church-prep/lev.22.1-17.packet.json",
   "source": {
@@ -60,7 +60,7 @@
     "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
    }
   ],
-  "assessment_ko": "모든 절에서 MT를 따른다. 차이는 수와 풀이에 관한 것이며 뜻을 크게 바꾸지 않는다. 9절의 가리킴은 각주로 알린다.",
+  "assessment_ko": "모든 절에서 MT를 따른다. 차이는 덧붙은 말(3, 5, 9절), 전치사구(3절), 수(9, 11절), 접속사(13절)에 관한 것이다. 9절의 가리킴은 각주로 알린다.",
   "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
  },
  "self_review": [
@@ -68,20 +68,34 @@
    "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
    "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
    "findings_ko": [
-    "검토 전"
+    "22:11 ko \"소유\"가 빠짐",
+    "22:10 en resident outsider가 outsider와 섞임"
    ],
    "fixed": [
-    "대기"
+    "고침",
+    "resident로 고침(출애굽기 12:45의 en과 달라짐)"
    ]
   },
   {
    "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
    "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
    "findings_ko": [
-    "검토 전"
+    "평가의 차이 설명이 맞지 않음",
+    "22:11 ko \"소유\"",
+    "22:10 en",
+    "22:5 en his가 모호함",
+    "22:16 ko/en의 뜻이 다름",
+    "22:8 en \"found dead\"",
+    "22:15 en \"lift up\""
    ],
    "fixed": [
-    "대기"
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고치지 않음: 7:24, 17:15의 en 용어와 맞춤",
+    "고침"
    ]
   }
  ],
@@ -149,7 +163,7 @@
    "hebrew_sha256": "2bc9b728a11a853e73be4717282e2938c70c90bd80235e345230edf6e05ced8f",
    "translations": {
     "ko": "자기를 부정하게 하는, 떼 지어 기는 어떤 것에든 닿은 사람이나, 어떤 부정함으로든 자기를 부정하게 하는 사람에게 닿은 사람이나,",
-    "en": "or a man who touches any swarming thing by which he becomes unclean, or a person by whom he becomes unclean, whatever his uncleanness,"
+    "en": "or a man who touches any swarming thing by which he becomes unclean, or a person by whom he becomes unclean, whatever that person's uncleanness may be,"
    },
    "reason_ko": "\"떼 지어 기는 것/swarming thing\"(שֶׁרֶץ)은 11장과 맞춘다.",
    "strongest_objection_ko": "\"그의 모든 부정함에 따라\"가 누구의 부정함인지는 닿은 상대의 것으로 읽는다.",
@@ -219,9 +233,9 @@
    "hebrew_sha256": "8acfb55a3f219c69aa13f38f2267d8e5637fa08d8baf8d9b173983a987b83a07",
    "translations": {
     "ko": "제사장이 아닌 사람은 아무도 거룩한 것을 먹지 말아야 한다. 제사장에게 머물러 사는 거류민이나 품꾼도 거룩한 것을 먹지 말아야 한다.",
-    "en": "No outsider is to eat of a holy thing. A resident outsider staying with a priest, or a hired worker, is not to eat of a holy thing."
+    "en": "No outsider is to eat of a holy thing. A resident staying with a priest, or a hired worker, is not to eat of a holy thing."
    },
-   "reason_ko": "\"제사장이 아닌 사람/outsider\"(זָר)는 출애굽기 29:33과, \"거류민\", \"품꾼\"은 출애굽기 12:45와 맞춘다.",
+   "reason_ko": "\"제사장이 아닌 사람/outsider\"(זָר)는 출애굽기 29:33과, \"거류민\", \"품꾼\"은 출애굽기 12:45와 맞춘다. 영어는 \"제사장이 아닌 사람/outsider\"와 섞이지 않게 \"resident\"로만 옮긴다.",
    "strongest_objection_ko": "\"품꾼\"도 제사장의 품꾼으로 읽는 것이 자연스럽다.",
    "current_opinion_ko": "히브리어에서 \"제사장의\"는 \"거류민\"에만 붙어 있으므로 그대로 둔다.",
    "reconsider_if_ko": "없음.",
@@ -231,7 +245,7 @@
    "id": "Lev.22.11",
    "hebrew_sha256": "4389ba079606ee67742cafd6ae8b2f9dc293b34401e81dee88b08073b40eea5d",
    "translations": {
-    "ko": "그러나 제사장이 자기 돈으로 사람을 사면, 그 사람은 그것을 먹을 수 있다. 그의 집에서 태어난 이들도 그의 음식을 먹을 수 있다.",
+    "ko": "그러나 제사장이 자기 돈으로 사람을 사서 소유로 삼으면, 그 사람은 그것을 먹을 수 있다. 그의 집에서 태어난 이들도 그의 음식을 먹을 수 있다.",
     "en": "But if a priest buys a person as property with his money, that person may eat of it; and those born in his house, they may eat of his food."
    },
    "reason_ko": "종은 제사장의 집안사람으로 여겨진다. \"돈으로 산\", \"집에서 태어난\"은 창세기 17:12-13과 맞춘다.",
@@ -289,7 +303,7 @@
    "hebrew_sha256": "804bab4afee42466aa79421a25184ca004136a58abd10e4f6489eb93612c6ee7",
    "translations": {
     "ko": "제사장들은 이스라엘 자손이 여호와께 들어 바치는 거룩한 것들을 더럽히지 말아야 한다.",
-    "en": "They are not to profane the holy things of the children of Israel, which they lift up to YHWH,"
+    "en": "They are not to profane the holy things of the children of Israel, which they contribute to YHWH,"
    },
    "reason_ko": "주어 \"그들\"을 제사장들로 읽는다. \"들어 바치다\"(הֵרִים)는 12절의 테루마와 같은 뿌리이다.",
    "strongest_objection_ko": "\"그들\"은 거룩한 것을 먹은 사람들을 가리킬 수도 있다.",
@@ -301,16 +315,16 @@
    "id": "Lev.22.16",
    "hebrew_sha256": "c73640224d825820f0696c5a1c658fbae2a84b422978b10a8184f32c1366485e",
    "translations": {
-    "ko": "그래야 제사장들이, 사람들이 자기들의 거룩한 것들을 먹을 때에 그들에게 죄책의 죄벌을 지우지 않을 것이다. 나는 그것들을 거룩하게 하는 여호와이기 때문이다.'\"",
+    "ko": "그래야 제사장들이, 사람들이 자기들의 거룩한 것들을 먹을 때에 그들에게 죄책이 따르는 죄악을 지우지 않을 것이다. 나는 그것들을 거룩하게 하는 여호와이기 때문이다.'\"",
     "en": "and so cause them to bear iniquity that brings guilt when they eat their holy things; for I am YHWH, who makes them holy.\""
    },
-   "reason_ko": "\"지우다\"(הִשִּׂיא)는 \"지다\"의 사역형이다. \"죄벌/iniquity\"(עָוֺן)는 5:1과, \"죄책/guilt\"(אַשְׁמָה)는 5:24와 맞춘다.",
+   "reason_ko": "\"지우다\"(הִשִּׂיא)는 \"지다\"의 사역형이다. \"죄악/iniquity\"(עָוֺן)는 5:1의 \"죄벌\"과 같은 낱말이고, \"죄책/guilt\"(אַשְׁמָה)는 5:24와 맞춘다.",
    "strongest_objection_ko": "\"그들에게\"는 \"자기들 자신에게\"로도 읽을 수 있다. 끝의 \"그것들을\"도 사람들을 가리킬 수 있다.",
    "current_opinion_ko": "백성에게 지우는 것으로 읽고 다른 읽기를 각주에 둔다.",
    "reconsider_if_ko": "없음.",
    "footnote_candidates": [
     {
-     "ko": "또는 \"제사장들이 거룩한 것들을 먹을 때에 자기 자신에게 죄책의 죄벌을 지우지 않을 것이다.\"",
+     "ko": "또는 \"제사장들이 거룩한 것들을 먹을 때에 자기 자신에게 죄책이 따르는 죄악을 지우지 않을 것이다.\"",
      "en": "Or \"and so bring on themselves iniquity that brings guilt when they eat the holy things.\""
     },
     {
