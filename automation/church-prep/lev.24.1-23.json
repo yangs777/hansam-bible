@@ -1,0 +1,451 @@
+{
+ "unit_id": "lev.24.1-23",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:34:20Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.24.1-23.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.24.3",
+    "question_ko": "MT는 \"아론이\" 보살핀다고 하나 열어 본 칠십인역은 \"아론과 그의 아들들이\" 켠다고 한다(출애굽기 27:21과 같다)."
+   },
+   {
+    "verses": "Lev.24.4",
+    "question_ko": "MT의 끝말 \"늘\"(תָּמִיד)에서 열어 본 칠십인역은 \"아침까지\"이다."
+   },
+   {
+    "verses": "Lev.24.7",
+    "question_ko": "열어 본 칠십인역은 유향에 \"소금\"(ἅλα)을 더한다. 끝의 \"살라 바치는 제물\"에 해당하는 말은 없고 \"주께 차려 놓은 것\"으로 읽는다."
+   },
+   {
+    "verses": "Lev.24.16",
+    "question_ko": "MT 끝의 \"그 이름\"에서 열어 본 칠십인역은 \"주의 이름\"으로 읽는다. \"모독하다\"(נָקַב)는 \"이름을 부르다\"(ὀνομάζων)로 옮겼다."
+   },
+   {
+    "verses": "Lev.24.17",
+    "question_ko": "열어 본 칠십인역에는 \"그가 죽으면\"이 더 있다."
+   },
+   {
+    "verses": "Lev.24.21",
+    "question_ko": "MT 앞부분의 \"짐승을 쳐 죽인 사람은 그것을 갚아야 한다\"가 열어 본 칠십인역에는 없다. 18절의 되풀이이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:32:48.651236+00:00",
+    "excerpt": "Lev.24.3 מחוץ לפרכת העדת באהל מועד יערך אתו אהרן מערב עד בקר לפני יהוה תמיד חקת עולם לדרתיכם ; Lev.24.4 על המנרה הטהרה יערך את הנרות לפני יהוה תמיד ; Lev.24.7 ונתת על המערכת לבנה זכה והיתה ללחם לאזכרה אשה ליהוה ; Lev.24.16 ונקב שם יהוה מות יומת רגום ירגמו בו כל העדה כגר כאזרח בנקבו שם יומת ; Lev.24.21 ומכה בהמה ישלמנה ומכה אדם יומת (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 24 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV24.htm",
+    "accessed_utc": "2026-12-30T12:29:34Z",
+    "excerpt": "3 καὶ καύσουσιν αὐτὸ Ἀαρὼν καὶ οἱ υἱοὶ αὐτοῦ ἀπὸ ἑσπέρας ἕως πρωῒ ; 4 καύσετε τοὺς λύχνους ἐναντίον Κυρίου ἕως εἰς τοπρωΐ ; 7 Καὶ ἐπιθήσετε ἐπὶ τὸ θέμα λίβανον καθαρὸν καὶ ἅλα, καὶ ἔσονται εἰς ἄρτους εἰς ἀνάμνησιν προκείμενα τῷ Κυρίῳ ; 16 Ὀνομάζων δὲ τὸ ὄνομα Κυρίου, θανάτῳ θανατούσθω … ἐν τῷ ὀνομάσαι αὐτὸν τὸ ὄνομα Κυρίου, τελευτάτω ; 17 ὃς ἂν πατάξῃ ψυχὴν ἀνθρώπου, καὶ ἀποθάνῃ ; 21 Ὃς ἂν πατάξῃ ἄνθρωπον, καὶ ἀποθάνῃ, θανάτῳ θανατούσθω",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 3절의 칠십인역은 출애굽기 27:21에 맞춘 것일 수 있다. 21절의 짧은 칠십인역은 18절과 겹치는 말을 줄인 것일 수 있으나 확정하지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "24:8 ko/en의 뜻이 다름",
+    "24:18 en \"목숨\"이 빠짐",
+    "24:6 \"순금 상\" 각주가 없음"
+   ],
+   "fixed": [
+    "고치고 각주를 더함",
+    "고침",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "24:4 각주 ko/en의 뜻이 다름",
+    "24:8 ko/en",
+    "24:6 각주",
+    "24:22 출애굽기 12:49의 낱말이 다름",
+    "24:22 ko \"나는 … 때문이다\"",
+    "24:20 이유의 장절 표기",
+    "24:18 이유의 단정",
+    "24:7 칠십인역 발췌가 줄어 있음"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "더함",
+    "밝힘",
+    "고치지 않음: 11:44, 20:7, 25:17과 같은 틀을 유지",
+    "고침",
+    "고침",
+    "늘림"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.24.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.2",
+   "hebrew_sha256": "2fcdae8d8a981618ea711ba410c82b985bf07dc01499d998cb8b473a532dad2f",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 명령하여, 등잔에 쓸, 찧어 낸 맑은 올리브기름을 너에게 가져오게 하고, 등잔불을 늘 켜 두게 하여라.",
+    "en": "\"Command the children of Israel to bring you clear oil of beaten olives for the light, to keep a lamp burning always."
+   },
+   "reason_ko": "출애굽기 27:20과 거의 같은 말이므로 용어를 맞춘다.",
+   "strongest_objection_ko": "\"늘\"(תָּמִיד)은 \"날마다 거르지 않고\"의 뜻일 수 있다.",
+   "current_opinion_ko": "출애굽기의 처리를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.3",
+   "hebrew_sha256": "176860fba5cd0cc7c57a92cf4d613c865e2fc854121d2325bbea472e52cb7823",
+   "translations": {
+    "ko": "회막 안, 증언의 휘장 바깥에서, 아론이 저녁부터 아침까지 여호와 앞에서 그 등잔불을 늘 보살펴야 한다. 이것은 너희가 대대로 지킬 영원한 규례이다.",
+    "en": "Outside the veil of the Testimony, in the tent of meeting, Aaron is to tend it from evening until morning before YHWH always; it is a perpetual statute throughout your generations."
+   },
+   "reason_ko": "\"보살피다/tend\"(עָרַךְ)는 출애굽기 27:21과 맞춘다. 8절에서는 같은 동사가 \"차려 놓다\"이다.",
+   "strongest_objection_ko": "출애굽기 27:21에는 \"그의 아들들\"도 나온다.",
+   "current_opinion_ko": "MT대로 아론만 적고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 \"아론과 그의 아들들이\"로 읽는다(출애굽기 27:21과 비교하라).",
+     "en": "The Septuagint text consulted reads \"Aaron and his sons\" (compare Exodus 27:21)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.24.4",
+   "hebrew_sha256": "ac518cd3f2fd6c90bdd62ed3a531a8f1d84e4d985e6f9e4e413ad9e66bdc2d4f",
+   "translations": {
+    "ko": "그는 순금 등잔대 위에 있는 등잔들을 여호와 앞에서 늘 보살펴야 한다.",
+    "en": "On the pure lampstand he is to tend the lamps before YHWH always."
+   },
+   "reason_ko": "\"순금 등잔대/pure lampstand\"는 출애굽기 31:8과 맞춘다.",
+   "strongest_objection_ko": "\"순금\"은 히브리어로 \"깨끗한\"이다.",
+   "current_opinion_ko": "출애굽기의 용어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"순금 등잔대\"는 히브리어로 \"깨끗한 등잔대\"이며, 순금 등잔대를 뜻하는 것으로 보인다.",
+     "en": "\"The pure lampstand\" is literal; it apparently means a lampstand of pure gold."
+    }
+   ]
+  },
+  {
+   "id": "Lev.24.5",
+   "hebrew_sha256": "3ac71f90b859b3f9a57af11d44226414b92ba177aa04f3eada708d3bc9cb1b91",
+   "translations": {
+    "ko": "너는 고운 가루를 가져다가 둥근 빵 열두 개를 구워라. 빵 한 개에 십분의 이 에바씩 들어야 한다.",
+    "en": "You are to take fine flour and bake twelve loaves of it; each loaf is to be two-tenths of an ephah."
+   },
+   "reason_ko": "\"둥근 빵\"(חַלָּה)은 7:12-13과 맞춘다. \"에바\"는 히브리어의 \"십분의 일 둘\"을 밝힌 것이다.",
+   "strongest_objection_ko": "7:12의 영어는 \"cakes\"이다.",
+   "current_opinion_ko": "상에 차리는 큰 빵이므로 영어는 \"loaves\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.6",
+   "hebrew_sha256": "9b061fd6433cb4ffec03d3d8e10cae41f30c9445bf93aa02c3d0e4a013e12c5b",
+   "translations": {
+    "ko": "너는 그것들을 두 줄로, 한 줄에 여섯 개씩, 여호와 앞 순금 상 위에 놓아라.",
+    "en": "You are to set them in two rows, six to a row, on the pure table before YHWH."
+   },
+   "reason_ko": "출애굽기 25:30, 40:23의 상과 빵이다.",
+   "strongest_objection_ko": "\"마아레케트\"(מַעֲרֶכֶת)는 \"줄\"도 \"더미\"도 될 수 있다.",
+   "current_opinion_ko": "\"줄\"을 본문에, \"더미\"를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"순금 상\"은 히브리어로 \"깨끗한 상\"이다.",
+     "en": "\"The pure table\" is literal; it apparently means the table overlaid with pure gold."
+    },
+    {
+     "ko": "\"줄\"은 또는 \"더미.\"",
+     "en": "\"Rows\" may also be \"piles.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.24.7",
+   "hebrew_sha256": "069cac518b147228c960f07102492c9ef8cad5e11947b75b52b1a0c75686372a",
+   "translations": {
+    "ko": "너는 각 줄 위에 순전한 유향을 놓아라. 그것은 그 빵을 위한 기념물, 곧 여호와께 살라 바치는 제물이 될 것이다.",
+    "en": "You are to put pure frankincense on each row, and it is to be a memorial portion for the bread, an offering by fire to YHWH."
+   },
+   "reason_ko": "\"기념물/memorial portion\"(אַזְכָּרָה)은 2장, 6:8과 맞춘다. 빵은 먹고 유향을 사른다.",
+   "strongest_objection_ko": "\"빵을 위한\"은 \"빵과 함께\", \"빵 대신\"으로도 읽을 수 있다.",
+   "current_opinion_ko": "\"빵을 위한\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"소금\"이 더 있다.",
+     "en": "The Septuagint text consulted adds \"and salt.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.24.8",
+   "hebrew_sha256": "6ecf937e991984fdd196655c8fa8e27d9d0bf7a5ee978233f39ecdb5cdb8f4f0",
+   "translations": {
+    "ko": "아론은 안식일마다 그것을 여호와 앞에 늘 차려 놓아야 한다. 그것은 이스라엘 자손에게서 받는 것으로, 영원한 언약이다.",
+    "en": "Sabbath day after Sabbath day he is to set it out before YHWH always, from the children of Israel, an everlasting covenant."
+   },
+   "reason_ko": "\"안식일에 안식일에\"를 \"안식일마다\"로 옮긴다. \"영원한 언약\"은 출애굽기 31:16과 맞춘다.",
+   "strongest_objection_ko": "주어 \"그\"는 아론으로 보인다. \"~에게서\"(מֵאֵת)는 이스라엘 자손이 대는 것이라는 뜻으로도, 그들을 위한다는 뜻으로도 읽힌다.",
+   "current_opinion_ko": "앞의 뜻으로 옮기고 다른 뜻을 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"이스라엘 자손에게서 받는 것으로\"는 또는 \"이스라엘 자손을 위하여.\"",
+     "en": "\"From the children of Israel\" may also be \"on behalf of the children of Israel.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.24.9",
+   "hebrew_sha256": "5bec1df1ffa8a88f177b2ef892b99fb26bd19013f4cb4e6fcdb6168675c8dd4b",
+   "translations": {
+    "ko": "그것은 아론과 그의 아들들의 것이 되며, 그들은 그것을 거룩한 곳에서 먹어야 한다. 그것은 여호와께 살라 바치는 제물들 가운데서 그에게 가장 거룩한 것이며, 그가 받을 영원한 몫이기 때문이다.\"",
+    "en": "It is to belong to Aaron and his sons, and they are to eat it in a holy place, for it is most holy to him from YHWH's offerings by fire, a perpetual due.\""
+   },
+   "reason_ko": "\"몫/due\"(חֹק)은 6:11, 7:34와, \"거룩한 곳\"은 7:6과 맞춘다.",
+   "strongest_objection_ko": "\"그에게\"는 단수로 아론을 가리킨다.",
+   "current_opinion_ko": "단수를 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.10",
+   "hebrew_sha256": "af1901df03cea45ad9ac75a955b74f760d1b2d4a8e58c380560ee4e8f79067a6",
+   "translations": {
+    "ko": "어머니는 이스라엘 여자이고 아버지는 이집트 사람인 어떤 이가 이스라엘 자손 가운데로 나왔다. 이 이스라엘 여자의 아들과 한 이스라엘 남자가 진영에서 싸웠다.",
+    "en": "Now the son of an Israelite woman, who was also the son of an Egyptian man, went out among the children of Israel, and the son of the Israelite woman and an Israelite man fought in the camp."
+   },
+   "reason_ko": "이야기가 시작된다. \"이스라엘 여자의 아들\"이라는 말이 11절까지 되풀이된다.",
+   "strongest_objection_ko": "한국어는 \"~의 아들\"을 \"어머니는, 아버지는\"으로 풀었다.",
+   "current_opinion_ko": "뜻이 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.11",
+   "hebrew_sha256": "826eb8827b4bac4eada62b61cd6c1019c85b5b5200d08140a9b535a020489394",
+   "translations": {
+    "ko": "그 이스라엘 여자의 아들이 그 이름을 모독하고 저주하였다. 그래서 사람들이 그를 모세에게 데려왔다. 그의 어머니의 이름은 슬로밋으로, 단 지파 디브리의 딸이었다.",
+    "en": "The son of the Israelite woman blasphemed the Name and cursed, and they brought him to Moses. His mother's name was Shelomith, the daughter of Dibri, of the tribe of Dan."
+   },
+   "reason_ko": "\"그 이름\"은 여호와의 이름이다(16절). \"모독하다\"(נָקַב)와 \"저주하다\"(קִלֵּל)는 다른 동사이다.",
+   "strongest_objection_ko": "\"나카브\"는 \"똑똑히 부르다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "저주와 이어지므로 \"모독하다\"로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"모독하고\"는 또는 \"입에 올리고.\" \"그 이름\"은 여호와의 이름을 가리킨다.",
+     "en": "\"Blasphemed\" may also be \"pronounced.\" \"The Name\" is the name of YHWH."
+    }
+   ]
+  },
+  {
+   "id": "Lev.24.12",
+   "hebrew_sha256": "ad68af1374148374e97bf0989420f389db0766971f3881e9f78b1f528ecd057c",
+   "translations": {
+    "ko": "그들은 여호와의 말씀으로 자기들에게 분명히 밝혀질 때까지 그를 가두어 두었다.",
+    "en": "They put him in custody, until it should be made clear to them by the word of YHWH."
+   },
+   "reason_ko": "\"여호와의 입을 따라\"는 여호와께서 직접 하시는 말씀이다.",
+   "strongest_objection_ko": "\"분명히 밝히다\"의 주어가 적혀 있지 않다.",
+   "current_opinion_ko": "수동의 뜻으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.13",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "1절과 같다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.14",
+   "hebrew_sha256": "b72dc637bbcd8221855fc5914a6283c27b0ca1aa44ad5a1e3229001bdbae4fe4",
+   "translations": {
+    "ko": "\"저주한 자를 진영 바깥으로 끌어내어라. 들은 사람들은 모두 그의 머리에 손을 얹고, 온 회중이 그를 돌로 쳐야 한다.",
+    "en": "\"Bring the one who cursed outside the camp. All who heard are to lay their hands on his head, and the whole congregation is to stone him."
+   },
+   "reason_ko": "\"손을 얹다\"는 제물의 머리에 손을 얹는 말과 같다. \"회중/congregation\"(עֵדָה)은 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "손을 얹는 까닭을 본문은 말하지 않는다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.15",
+   "hebrew_sha256": "1b22692c57d8cfe2cab3af534b56c85e5714e1ce0e91dd804aed4a6126c13883",
+   "translations": {
+    "ko": "너는 이스라엘 자손에게 이렇게 말하여라. '누구든지 자기 하나님을 저주하면, 그는 자기 죄를 져야 한다.",
+    "en": "And to the children of Israel you are to speak, saying: Any man who curses his God is to bear his sin,"
+   },
+   "reason_ko": "\"죄를 지다\"(נָשָׂא חֵטְא)는 19:17, 20:20, 22:9와 맞춘다.",
+   "strongest_objection_ko": "\"자기 하나님\"(אֱלֹהָיו)은 이방 사람의 \"자기 신들\"로도 읽을 수 있다.",
+   "current_opinion_ko": "이스라엘 자손에게 하는 말이므로 \"자기 하나님\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.16",
+   "hebrew_sha256": "c3bafa5fb345307cc25b23e3bcfadb64e674cc7f70b65f1bd8fc74d4c4cbeb95",
+   "translations": {
+    "ko": "여호와의 이름을 모독하는 사람은 반드시 죽임을 당해야 한다. 온 회중이 반드시 그를 돌로 쳐야 한다. 나그네든 그 땅에서 난 사람이든, 그 이름을 모독하면 죽임을 당해야 한다.",
+    "en": "and whoever blasphemes the name of YHWH must be put to death; the whole congregation must surely stone him. Sojourner and native alike, when he blasphemes the Name, he is to be put to death."
+   },
+   "reason_ko": "11절의 \"모독하다\"와 같은 동사이다. \"나그네\", \"그 땅에서 난 사람\"은 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "\"똑똑히 부르다\"로 읽으면 이름을 입에 올리는 일 자체를 금하는 말이 된다.",
+   "current_opinion_ko": "11절, 15절과 이어 \"모독하다\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.17",
+   "hebrew_sha256": "215d3d71816c6dfc2e26633af256cfadd52522f5f0f8fc39d09b9012ffdea554",
+   "translations": {
+    "ko": "누가 어떤 사람이든 쳐서 죽이면, 그는 반드시 죽임을 당해야 한다.",
+    "en": "And if a man strikes down any human being, he must be put to death."
+   },
+   "reason_ko": "\"사람의 목숨을 치다\"는 쳐서 죽인다는 뜻이다. 출애굽기 21:12와 이어진다.",
+   "strongest_objection_ko": "실수로 죽인 경우를 말하지 않는다.",
+   "current_opinion_ko": "본문에 없는 설명을 더하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.18",
+   "hebrew_sha256": "a5f251975f3b97d90b271d6fcc78b0f105f62cef22a7a0eb904f5015f55004eb",
+   "translations": {
+    "ko": "짐승의 목숨을 쳐서 죽인 사람은 그것을 갚아야 한다. 목숨에는 목숨이다.",
+    "en": "Whoever strikes down the life of an animal is to make it good, life for life."
+   },
+   "reason_ko": "\"목숨에는 목숨\"은 출애굽기 21:23과 맞춘다. 여기서는 짐승을 짐승으로 갚는 뜻으로 보인다.",
+   "strongest_objection_ko": "사람의 경우로 오해될 수 있다.",
+   "current_opinion_ko": "앞말이 짐승을 말하므로 뜻이 통한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.19",
+   "hebrew_sha256": "5ccdefd8add26767b174d909a0f2486d2a6a106def5b0f6fffc5c07c040374ff",
+   "translations": {
+    "ko": "누가 자기 이웃에게 흠을 입히면, 그가 한 대로 그에게도 그렇게 하여야 한다.",
+    "en": "And if a man causes a defect in his neighbor, as he has done, so it is to be done to him:"
+   },
+   "reason_ko": "\"흠/defect\"(מוּם)은 21-22장의 말과 같다. \"이웃\"(עָמִית)은 18:20, 19:11과 맞춘다.",
+   "strongest_objection_ko": "한국어에서 사람에게 \"흠을 입히다\"는 덜 자연스럽다.",
+   "current_opinion_ko": "같은 낱말임을 드러내려고 둔다.",
+   "reconsider_if_ko": "채택 본문에서 \"상처를 입히다\"로 풀기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.20",
+   "hebrew_sha256": "6892b1d1df1a7bb7ac01ab44da830e52a9ad75556b1c7c6f87533aff0d415b7a",
+   "translations": {
+    "ko": "부러진 데에는 부러짐으로, 눈에는 눈으로, 이에는 이로, 그가 사람에게 흠을 입힌 대로 그에게도 그렇게 입혀야 한다.",
+    "en": "fracture for fracture, eye for eye, tooth for tooth; as he causes a defect in a person, so it is to be caused in him."
+   },
+   "reason_ko": "출애굽기 21:23-25의 짜임과 맞춘다. \"부러짐\"(שֶׁבֶר)은 레위기 21:19와 같은 낱말이다.",
+   "strongest_objection_ko": "실제로 어떻게 시행하였는지는 말하지 않는다.",
+   "current_opinion_ko": "본문대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.21",
+   "hebrew_sha256": "23936a7e81eccaf93e53cf482330577c49ea1f758d118d7e7c712271f39826d8",
+   "translations": {
+    "ko": "짐승을 쳐서 죽인 사람은 그것을 갚아야 하고, 사람을 쳐서 죽인 사람은 죽임을 당해야 한다.",
+    "en": "Whoever strikes down an animal is to make it good, and whoever strikes down a human being is to be put to death."
+   },
+   "reason_ko": "17-18절을 차례를 바꾸어 묶는다.",
+   "strongest_objection_ko": "되풀이가 군더더기로 보일 수 있다.",
+   "current_opinion_ko": "본문의 되풀이를 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 짐승에 관한 앞부분이 없다.",
+     "en": "The Septuagint text consulted lacks the first clause about an animal."
+    }
+   ]
+  },
+  {
+   "id": "Lev.24.22",
+   "hebrew_sha256": "3b53db11fe75f6588f8fbbe6fdc43383ae72e0a11d060fb4be80ea91578ec020",
+   "translations": {
+    "ko": "너희에게 법은 하나이다. 나그네에게나 그 땅에서 난 사람에게나 같아야 한다. 나는 너희 하나님 여호와이기 때문이다.'\"",
+    "en": "You are to have one rule; it is to be the same for the sojourner as for the native, for I am YHWH your God.\""
+   },
+   "reason_ko": "출애굽기 12:49와 이어진다. \"미쉬파트\"(מִשְׁפָּט)는 다른 곳에서 \"법규/rule\"로 옮긴 말이다.",
+   "strongest_objection_ko": "한국어는 \"법규\"가 아니라 \"법\"으로 두었다.",
+   "current_opinion_ko": "출애굽기 12:49와 뜻이 가까워 같은 말을 쓴다. 그 구절의 낱말은 \"토라\"(תּוֹרָה)로 히브리어는 다르다.",
+   "reconsider_if_ko": "채택 본문에서 \"법규\"로 통일할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.24.23",
+   "hebrew_sha256": "b1b48eb5904792049b429446ebf43003ebb45bafb434304ee9c4577c43f7d637",
+   "translations": {
+    "ko": "모세가 이스라엘 자손에게 말하니, 그들은 저주한 자를 진영 바깥으로 끌어내어 돌로 쳤다. 이렇게 이스라엘 자손은 여호와께서 모세에게 명령하신 대로 하였다.",
+    "en": "Moses spoke to the children of Israel, and they brought the one who had cursed outside the camp and stoned him with stones. So the children of Israel did as YHWH had commanded Moses."
+   },
+   "reason_ko": "14절의 명령대로 하였음을 알린다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "14절과 용어를 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
