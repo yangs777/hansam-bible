@@ -1,0 +1,311 @@
+{
+ "unit_id": "lev.18.1-15",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:20:53Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.18.1-15.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.18.5",
+    "question_ko": "열어 본 칠십인역은 \"나의 모든 규례와 나의 모든 법규를 지키고 그것들을 행하여라\"로 \"모든\"과 \"행하여라\"가 더 있고, 끝을 \"나는 주 너희 하나님이다\"로 읽는다. MT는 \"나는 여호와이다\"이다."
+   },
+   {
+    "verses": "Lev.18.14",
+    "question_ko": "MT의 \"그는 네 숙모이다\"에서 열어 본 칠십인역은 \"그는 네 친족이기 때문이다\"로 읽는다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:18:56.769113+00:00",
+    "excerpt": "Lev.18.5 ושמרתם את חקתי ואת משפטי אשר יעשה אתם האדם וחי בהם אני יהוה ; Lev.18.7 ערות אביך וערות אמך לא תגלה אמך הוא לא תגלה ערותה ; Lev.18.14 ערות אחי אביך לא תגלה אל אשתו לא תקרב דדתך הוא (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 18 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV18.htm",
+    "accessed_utc": "2026-12-30T12:17:45Z",
+    "excerpt": "5 Καὶ φυλάξεσθε πάντα τὰ προστάγματά μου, καὶ πάντα τὰ κρίματά μου, καὶ ποιήσετε αὐτά … ἐγὼ Κύριος ὁ Θεὸς ὑμῶν ; 7 Ἀσχημοσύνην πατρός σου καὶ ἀσχημοσύνην μητρός σου ; 14 συγγενὴς γάρ σου ἐστίν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 5절의 덧붙은 말은 4절에 맞춘 보충일 수 있으나 확정하지 않고 각주로 알린다. 나머지 차이는 뜻을 크게 바꾸지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "오류 없음"
+   ],
+   "fixed": [
+    "고칠 것 없음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "18:11 ko 금지를 두 번 적은 것을 밝히지 않음",
+    "18:10 ko/en 끝 구절의 뜻이 다름",
+    "18:6 ko에 \"누구든지\"가 빠짐",
+    "18:5 이유의 단정",
+    "18:2 en에 안쪽 따옴표가 없음"
+   ],
+   "fixed": [
+    "밝힘",
+    "고치고 각주를 더함",
+    "고침",
+    "고침",
+    "고치지 않음: 앞 단위들의 영어 표기 방식(콜론)을 유지"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.18.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.18.2",
+   "hebrew_sha256": "0fff0960a79a6fca824d4d145ca6f172c5bb616d02021b92d82df0a8e07f13ec",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 말하여 그들에게 일러라. '나는 너희 하나님 여호와이다.",
+    "en": "\"Speak to the children of Israel and say to them: I am YHWH your God."
+   },
+   "reason_ko": "이 장 전체의 근거가 되는 선언이다. 11:44와 용어를 맞춘다.",
+   "strongest_objection_ko": "\"나 여호와는 너희 하나님이다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "출애굽기 20:2, 레위기 11:44와 같은 틀로 옮긴다.",
+   "reconsider_if_ko": "채택 본문에서 이 표현을 달리 통일할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.18.3",
+   "hebrew_sha256": "c63aeb3969544674164a67921e03edbd7717d094ea952305c9886030379a7e3c",
+   "translations": {
+    "ko": "너희는 너희가 살던 이집트 땅에서 하는 대로 하지 말고, 내가 너희를 데리고 들어갈 가나안 땅에서 하는 대로도 하지 마라. 너희는 그들의 규례를 따라 살지 마라.",
+    "en": "You are not to do as is done in the land of Egypt, where you lived, and you are not to do as is done in the land of Canaan, into which I am bringing you. You are not to walk in their statutes."
+   },
+   "reason_ko": "\"마아세\"(מַעֲשֶׂה)는 그 땅에서 하는 일, 곧 풍습이다. \"규례/statutes\"(חֻקֹּת)는 4절의 \"내 규례\"와 맞선다.",
+   "strongest_objection_ko": "\"살지 마라\"는 \"걷지 마라\"를 푼 것이다.",
+   "current_opinion_ko": "한국어는 \"따라 살다\", 영어는 \"walk in\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.18.4",
+   "hebrew_sha256": "7326e441b112fda82bc8b44cadff3ea0489808d685288956361cee88fd4d519f",
+   "translations": {
+    "ko": "너희는 내 법규를 행하고 내 규례를 지켜, 그것을 따라 살아야 한다. 나는 너희 하나님 여호와이다.",
+    "en": "My rules you are to do, and my statutes you are to keep, to walk in them. I am YHWH your God."
+   },
+   "reason_ko": "\"법규/rules\"(מִשְׁפָּטִים)는 출애굽기 21:1과, \"규례/statutes\"는 10:11과 맞춘다. 목적어를 앞에 두어 3절의 \"그들의 규례\"와 맞세운다.",
+   "strongest_objection_ko": "한국어 어순에서는 그 강조가 덜 드러난다.",
+   "current_opinion_ko": "\"내 법규\", \"내 규례\"로 대조를 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.18.5",
+   "hebrew_sha256": "bc92e157d39b91b2a2f1ac2d83adc34d881ea1d8e810f2f1ca5fd94248b64356",
+   "translations": {
+    "ko": "너희는 내 규례와 내 법규를 지켜야 한다. 사람이 그것을 행하면 그것으로 살 것이다. 나는 여호와이다.",
+    "en": "You are to keep my statutes and my rules; the person who does them will live by them. I am YHWH."
+   },
+   "reason_ko": "\"바하이 바헴\"(וָחַי בָּהֶם)의 \"살다\"는 생명을 얻는 뜻으로 읽는다. 3-4절의 \"따라 살다\"(걷다)와 다른 동사이다.",
+   "strongest_objection_ko": "\"그것 안에서 살 것이다\", 곧 그것을 삶의 틀로 삼는다는 뜻으로도 읽을 수 있다.",
+   "current_opinion_ko": "\"그것으로 살 것이다\"로 두고 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그것으로 살 것이다\"는 또는 \"그것 안에서 살 것이다.\"",
+     "en": "\"Live by them\" may also be \"live in them.\""
+    },
+    {
+     "ko": "열어 본 칠십인역은 \"나의 모든 규례와 나의 모든 법규를 지키고 그것들을 행하여라\"로 읽고, 끝에 \"너희 하나님\"이 더 있다.",
+     "en": "The Septuagint text consulted reads \"keep all my statutes and all my rules and do them,\" and at the end adds \"your God.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.18.6",
+   "hebrew_sha256": "a3f27353c6434808c15213628f143d7ec4a4c158d67eac9f3b360a59dcb67218",
+   "translations": {
+    "ko": "너희 가운데 아무도 자기 살붙이 누구에게도 가까이하여 벗은 몸을 드러내서는 안 된다. 나는 여호와이다.",
+    "en": "No man among you is to come near to anyone who is his own flesh and blood to uncover nakedness. I am YHWH."
+   },
+   "reason_ko": "7-18절 규정의 머리말이다. \"셰에르 버사로\"(שְׁאֵר בְּשָׂרוֹ)는 \"그의 살의 살\", 곧 가까운 혈족이다.",
+   "strongest_objection_ko": "\"너희 가운데\"는 히브리어에 없으나 동사가 2인칭 복수이다.",
+   "current_opinion_ko": "동사의 \"너희\"를 살려 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"벗은 몸을 드러내다\"는 성관계를 에둘러 이르는 말이다. \"살붙이\"는 히브리어로 \"그의 살의 살\"이다.",
+     "en": "\"To uncover nakedness\" is a euphemism for sexual relations. \"His own flesh and blood\" is literally \"the flesh of his flesh.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.18.7",
+   "hebrew_sha256": "95f84f15c1ed1e72468204979074321b22bd56909c97f5ec5d0bf474b42e4646",
+   "translations": {
+    "ko": "네 아버지의 벗은 몸, 곧 네 어머니의 벗은 몸을 드러내지 마라. 그는 네 어머니이다. 너는 그의 벗은 몸을 드러내지 마라.",
+    "en": "You are not to uncover the nakedness of your father, that is, the nakedness of your mother. She is your mother; you are not to uncover her nakedness."
+   },
+   "reason_ko": "뒤 문장이 어머니만 말하므로 \"아버지의 벗은 몸\"은 8절처럼 아버지의 아내를 가리키는 것으로 읽는다.",
+   "strongest_objection_ko": "\"네 아버지의 벗은 몸과 네 어머니의 벗은 몸\"으로 두 사람을 따로 금한다고도 읽을 수 있다.",
+   "current_opinion_ko": "8, 14, 16절의 쓰임에 따라 \"곧\"으로 옮기고 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "이 구문에서 \"그리고\"만 가능하다는 근거가 나올 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"네 아버지의 벗은 몸과 네 어머니의 벗은 몸을.\"",
+     "en": "Or \"the nakedness of your father and the nakedness of your mother.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.18.8",
+   "hebrew_sha256": "ddd616db6c76030d4c77c550333fadda41c8ef7fe2e4feee58cc8aaea23f6c16",
+   "translations": {
+    "ko": "네 아버지의 아내의 벗은 몸을 드러내지 마라. 그것은 네 아버지의 벗은 몸이다.",
+    "en": "You are not to uncover the nakedness of your father's wife; it is your father's nakedness."
+   },
+   "reason_ko": "7절의 어머니와 구별되는 아버지의 다른 아내이다.",
+   "strongest_objection_ko": "\"그것은\"은 \"그 여자는\"으로도 읽을 수 있다.",
+   "current_opinion_ko": "벗은 몸을 가리키는 것으로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.18.9",
+   "hebrew_sha256": "69e8c7d0f3aa37e6bbf54d3c7c14e96c4cd4b0fc517629d4b85dc19cb78a25b0",
+   "translations": {
+    "ko": "네 누이의 벗은 몸을 드러내지 마라. 네 아버지의 딸이든 네 어머니의 딸이든, 집에서 났든 밖에서 났든, 그들의 벗은 몸을 드러내지 마라.",
+    "en": "The nakedness of your sister, whether your father's daughter or your mother's daughter, whether born in the household or born outside, their nakedness you are not to uncover."
+   },
+   "reason_ko": "아버지나 어머니 한쪽만 같은 누이도 넣는다. \"집에서 났든 밖에서 났든\"은 태어난 형편을 가리지 않는다는 뜻이다.",
+   "strongest_objection_ko": "\"몰레데트\"(מוֹלֶדֶת)는 \"태생, 친족\"의 뜻이며 정확한 구별은 분명하지 않다.",
+   "current_opinion_ko": "낱말 뜻대로 \"났든\"으로 옮긴다. 금지는 히브리어에 한 번이지만 한국어는 문장을 나누어 두 번 적는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.18.10",
+   "hebrew_sha256": "5693ea011f93d637f9693c502d2db39ec562c3c6e6030878652793b2b192e52b",
+   "translations": {
+    "ko": "네 아들의 딸이나 네 딸의 딸의 벗은 몸을 드러내지 마라. 그들은 곧 네 벗은 몸이기 때문이다.",
+    "en": "The nakedness of your son's daughter or of your daughter's daughter, their nakedness you are not to uncover, for they are your own nakedness."
+   },
+   "reason_ko": "손녀들을 가리킨다.",
+   "strongest_objection_ko": "\"그들은 네 벗은 몸이다\"라는 말은 한국어에서 낯설다.",
+   "current_opinion_ko": "히브리어 표현 그대로 두고 각주로 풀이한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "손녀들의 벗은 몸을 드러내는 것이 곧 자기 벗은 몸을 드러내는 것이라는 뜻으로 보인다.",
+     "en": "Apparently the sense is that to uncover their nakedness is to uncover your own."
+    }
+   ]
+  },
+  {
+   "id": "Lev.18.11",
+   "hebrew_sha256": "8f19a4feb5477dd98c804ec21cc17fbe80593c403fbb468bf2746224c4d0e1a2",
+   "translations": {
+    "ko": "네 아버지의 아내의 딸, 곧 네 아버지에게서 난 딸의 벗은 몸을 드러내지 마라. 그는 네 누이이다. 너는 그의 벗은 몸을 드러내지 마라.",
+    "en": "The nakedness of the daughter of your father's wife, one born to your father: she is your sister; you are not to uncover her nakedness."
+   },
+   "reason_ko": "9절의 누이와 겹쳐 보이지만 아버지의 다른 아내가 낳은 딸을 따로 밝힌다.",
+   "strongest_objection_ko": "\"몰레데트 아비카\"는 \"네 아버지의 친족\"으로도 읽을 수 있다.",
+   "current_opinion_ko": "9절의 \"몰레데트\"와 같이 \"난\"으로 옮긴다. 금지는 히브리어에 한 번이지만 한국어는 문장을 나누어 두 번 적는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.18.12",
+   "hebrew_sha256": "37db38fa5b33e374adedc21e45a8d1885e2fd3c499926f3ae72963fa92041357",
+   "translations": {
+    "ko": "네 아버지의 누이의 벗은 몸을 드러내지 마라. 그는 네 아버지의 살붙이이다.",
+    "en": "You are not to uncover the nakedness of your father's sister; she is your father's own flesh."
+   },
+   "reason_ko": "\"살붙이\"(שְׁאֵר)는 6절과 맞춘다.",
+   "strongest_objection_ko": "6절은 \"그의 살의 살\"이고 여기는 \"네 아버지의 살\"이다.",
+   "current_opinion_ko": "한국어는 같은 말로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.18.13",
+   "hebrew_sha256": "93bfb8a2a664a6eba8fa0c58d601fb69d8c8301a3da46d3df06cec1789d84575",
+   "translations": {
+    "ko": "네 어머니의 자매의 벗은 몸을 드러내지 마라. 그는 네 어머니의 살붙이이기 때문이다.",
+    "en": "You are not to uncover the nakedness of your mother's sister, for she is your mother's own flesh."
+   },
+   "reason_ko": "12절과 짝을 이루며 여기에는 \"때문이다\"(כִּי)가 있다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "12절과의 작은 차이를 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.18.14",
+   "hebrew_sha256": "1029bf05e431bbdf58ca0a2bd018a4dc24455df451453bed5fd2ca24a8ff7672",
+   "translations": {
+    "ko": "네 아버지의 형제의 벗은 몸을 드러내지 마라. 너는 그의 아내에게 가까이하지 마라. 그는 네 숙모이다.",
+    "en": "You are not to uncover the nakedness of your father's brother: you are not to come near his wife; she is your aunt."
+   },
+   "reason_ko": "둘째 문장이 첫 문장을 풀이한다. 숙부의 \"벗은 몸\"은 그의 아내를 가리킨다.",
+   "strongest_objection_ko": "첫 문장을 숙부 자신에 대한 금지로도 읽을 수 있다.",
+   "current_opinion_ko": "8, 16절의 쓰임과 바로 뒤의 풀이를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 \"그는 네 친족이기 때문이다\"로 읽는다.",
+     "en": "The Septuagint text consulted reads \"for she is your relative.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.18.15",
+   "hebrew_sha256": "c18e827ba4f9d4f93807b8e0337981f57b1afd054cd5f090b382d8e291faefe4",
+   "translations": {
+    "ko": "네 며느리의 벗은 몸을 드러내지 마라. 그는 네 아들의 아내이다. 너는 그의 벗은 몸을 드러내지 마라.",
+    "en": "You are not to uncover the nakedness of your daughter-in-law. She is your son's wife; you are not to uncover her nakedness."
+   },
+   "reason_ko": "7절과 같은 짜임으로 금지를 두 번 말한다.",
+   "strongest_objection_ko": "되풀이가 군더더기로 보일 수 있다.",
+   "current_opinion_ko": "본문의 되풀이를 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
