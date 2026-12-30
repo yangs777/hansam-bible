@@ -1,0 +1,374 @@
+{
+ "unit_id": "lev.17.1-16",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:20:34Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.17.1-16.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.17.3",
+    "question_ko": "열어 본 칠십인역은 \"이스라엘 자손 가운데서나 너희 가운데 머무는 나그네 가운데서\"로 읽어 나그네를 더한다. MT는 \"이스라엘 집에서\"만 말하며, \"집\"과 \"자손\"도 다르다."
+   },
+   {
+    "verses": "Lev.17.4",
+    "question_ko": "열어 본 칠십인역에는 \"주께 받아들여질 번제물이나 화목제물로 드려 향기로운 냄새가 되게\"라는 말과, 바깥에서 잡고 회막 어귀로 가져오지 않는다는 말이 한 번 더 있다. MT가 비슷한 말 사이에서 빠뜨렸을 가능성과 칠십인역 쪽이 늘렸을 가능성이 모두 있다."
+   },
+   {
+    "verses": "Lev.17.7",
+    "question_ko": "MT의 \"숫염소들(שְׂעִירִם)에게\"에서 열어 본 칠십인역은 \"헛된 것들에게\"(τοῖς ματαίοις)로 읽는다."
+   },
+   {
+    "verses": "Lev.17.11",
+    "question_ko": "MT 끝의 \"그 생명으로(בַּנֶּפֶשׁ) 속죄한다\"를 열어 본 칠십인역은 \"생명을 대신하여(ἀντὶ ψυχῆς) 속죄할 것이다\"로 옮겼다."
+   },
+   {
+    "verses": "Lev.17.14",
+    "question_ko": "MT의 \"그 피는 그 생명과 함께(בְנַפְשׁוֹ) 있다\"에서 열어 본 칠십인역은 \"그 피이다\"로만 읽는다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:17:40.260461+00:00",
+    "excerpt": "Lev.17.3 איש איש מבית ישראל אשר ישחט שור או כשב או עז במחנה או אשר ישחט מחוץ למחנה ; Lev.17.4 ואל פתח אהל מועד לא הביאו להקריב קרבן ליהוה לפני משכן יהוה דם יחשב לאיש ההוא דם שפך ונכרת האיש ההוא מקרב עמו ; Lev.17.7 ולא יזבחו עוד את זבחיהם לשעירם אשר הם זנים אחריהם חקת עולם תהיה זאת להם לדרתם ; Lev.17.11 כי נפש הבשר בדם הוא ואני נתתיו לכם על המזבח לכפר על נפשתיכם כי הדם הוא בנפש יכפר ; Lev.17.14 כי נפש כל בשר דמו בנפשו הוא ואמר לבני ישראל דם כל בשר לא תאכלו כי נפש כל בשר דמו הוא כל אכליו יכרת (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 17 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV17.htm",
+    "accessed_utc": "2026-12-30T12:12:33Z",
+    "excerpt": "3 ἄνθρωπος ἄνθρωπος τῶν υἱῶν Ἰσραὴλ, ἢ τῶν προσηλύτων τῶν προσκειμένων ἐν ὑμῖν ; 4 ὥστε ποιῆσαι αὐτὸ εἰς ὁλοκαύτωμα ἢ σωτήριον Κυρίῳ δεκτὸν εἰς ὀσμὴν εὐωδίας· καὶ ὃς ἂν σφάξῃ ἔξω, καὶ ἐπὶ τὴν θύραν τῆς σκηνῆς τοῦ μαρτυρίου μὴ ἐνέγκῃ αὐτὸ ; 7 Καὶ οὐ θύσουσιν ἔτι τὰς θυσίας αὐτῶν τοῖς ματαίοις ; 11 τὸ γὰρ αἷμα αὐτοῦ ἀντὶ ψυχῆς ἐξιλάσεται ; 14 Ἡ γὰρ ψυχὴ πάσης σαρκὸς αἷμα αὐτοῦ ἐστι",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 4절의 긴 본문은 뜻을 바꿀 수 있는 차이이지만 증거 하나만 열어 보았으므로 각주로 알린다. 11절과 14절의 칠십인역은 어려운 히브리어 전치사를 풀어 옮긴 것일 수 있다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "17:11 ko에 \"나\"의 강조가 없음",
+    "17:16 각주 ko/en 내용이 다름"
+   ],
+   "fixed": [
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "17:4 ko \"피를 흘린 것으로 여겨질\"에 죄책이 드러나지 않음",
+    "17:4 칠십인역 발췌가 짧음",
+    "17:4 δεκτόν의 연결이 각주와 이문 항목에서 다름",
+    "17:3 \"자손/집\" 차이와 발췌",
+    "17:3 각주 en \"are among you\"",
+    "17:15 en \"found dead\"",
+    "17:16 각주"
+   ],
+   "fixed": [
+    "고침",
+    "늘림",
+    "고침",
+    "고침",
+    "고침",
+    "고치지 않음: 7:24의 en 용어와 맞춤",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.17.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락의 도입이다.",
+   "strongest_objection_ko": "\"이르시되\"를 따로 드러내지 않았다.",
+   "current_opinion_ko": "앞 장들과 같은 처리이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.17.2",
+   "hebrew_sha256": "e76b1b7652041636dbcb2afc92e6580ab59f4ae0e8bddf023613f786352f48ae",
+   "translations": {
+    "ko": "\"아론과 그의 아들들과 온 이스라엘 자손에게 말하여 그들에게 일러라. '여호와께서 명령하신 일은 이러하다.",
+    "en": "\"Speak to Aaron and to his sons and to all the children of Israel, and say to them: This is the thing that YHWH has commanded:"
+   },
+   "reason_ko": "제사장과 온 백성에게 함께 하는 말씀이다. \"이것이 … 명령하신 일\"은 8:5, 9:6의 말과 같다.",
+   "strongest_objection_ko": "\"다바르\"(דָּבָר)는 \"말씀\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "명령의 내용이므로 \"일\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.17.3",
+   "hebrew_sha256": "463f22d5c93282c144dc6ae60dd6f3f4c279ee107a2b433b2a1b75b7d127b783",
+   "translations": {
+    "ko": "이스라엘 집에 속한 어떤 사람이든지, 소나 어린 양이나 염소를 진영 안에서 잡거나 진영 바깥에서 잡고서",
+    "en": "Any man of the house of Israel who slaughters an ox or a lamb or a goat in the camp, or who slaughters it outside the camp,"
+   },
+   "reason_ko": "\"어떤 사람이든지\"는 \"사람 사람\"(אִישׁ אִישׁ)이다. 문장은 4절로 이어진다.",
+   "strongest_objection_ko": "\"잡다\"(שָׁחַט)는 제물을 잡는 것인지 고기를 먹으려고 잡는 것도 넣는지 분명하지 않다.",
+   "current_opinion_ko": "\"잡다/slaughter\"로 두어 좁히지 않고 각주로 알린다.",
+   "reconsider_if_ko": "신명기 12장의 규정과의 관계를 본문에 반영하기로 할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "여기서 \"잡다\"가 모든 도살을 가리키는지, 제물로 잡는 것만 가리키는지는 분명하지 않다.",
+     "en": "It is not clear whether \"slaughters\" here covers all slaughter or only slaughter for sacrifice."
+    },
+    {
+     "ko": "열어 본 칠십인역에는 \"또는 너희 가운데 머무는 나그네\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"or of the sojourners who stay among you.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.17.4",
+   "hebrew_sha256": "d83b023aea05c7deb244717d29577bdd0d05c2593bbf2b9734e0cf792ed95d32",
+   "translations": {
+    "ko": "그것을 회막 어귀로 가져와 여호와의 성막 앞에서 여호와께 예물로 드리지 않으면, 그 사람에게 피 흘린 죄가 있다고 여겨질 것이다. 그가 피를 흘렸으니, 그 사람은 자기 백성 가운데서 끊어질 것이다.",
+    "en": "and does not bring it to the entrance of the tent of meeting to present it as an offering to YHWH before the tabernacle of YHWH, bloodguilt is to be counted against that man. He has shed blood, and that man is to be cut off from among his people."
+   },
+   "reason_ko": "\"피가 그 사람에게 여겨질 것이다\"는 피 흘린 죄를 그에게 묻는다는 뜻이다. \"끊어지다/cut off\"는 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "열어 본 칠십인역의 긴 본문이 원래의 것이고 MT가 빠뜨렸을 수 있다.",
+   "current_opinion_ko": "MT를 본문에 두고 긴 본문을 각주로 알린다.",
+   "reconsider_if_ko": "긴 본문을 담은 히브리어 사본을 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"피 흘린 죄가 있다고 여겨질 것이다\"는 히브리어로 \"피가 그 사람에게 여겨질 것이다\"이다.",
+     "en": "\"Bloodguilt is to be counted against that man\" is literally \"blood is to be counted to that man.\""
+    },
+    {
+     "ko": "열어 본 칠십인역에는 \"주께 받아들여질 번제물이나 화목제물로 드려 향기로운 냄새가 되게\"라는 뜻의 말과, 바깥에서 잡고 가져오지 않는 경우가 한 번 더 있다.",
+     "en": "The Septuagint text consulted adds words to the effect of \"to offer it as a burnt offering or peace offering, acceptable to the Lord as a pleasing aroma,\" and repeats the case of slaughtering outside and not bringing it."
+    }
+   ]
+  },
+  {
+   "id": "Lev.17.5",
+   "hebrew_sha256": "1e5e64fefbf43bfaf287377dd72a7ab9e22dc6fed2e57f825bc81e7ecdf603e1",
+   "translations": {
+    "ko": "이는 이스라엘 자손이 들판에서 바치던 제물을 가져오게 하려는 것이다. 그들은 그것을 회막 어귀로, 제사장에게, 여호와께 가져와서, 여호와께 화목제물로 바쳐야 한다.",
+    "en": "This is so that the children of Israel may bring their sacrifices that they have been sacrificing in the open field, and bring them to YHWH, to the entrance of the tent of meeting, to the priest, and sacrifice them as sacrifices of peace offerings to YHWH."
+   },
+   "reason_ko": "\"들판에서\"(עַל־פְּנֵי הַשָּׂדֶה)는 성막 밖의 트인 곳을 가리킨다. \"바치던\"은 분사 \"바치는\"을 문맥에 따라 풀었다.",
+   "strongest_objection_ko": "분사이므로 \"바치는\"으로 지금의 일로 옮길 수도 있다.",
+   "current_opinion_ko": "7절의 \"다시는\"과 맞추어 이제까지 해 온 일로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.17.6",
+   "hebrew_sha256": "79a7ec5f0f188b8b27b00b6f59419691732a2d228f4985943e159bfdf75ef746",
+   "translations": {
+    "ko": "제사장은 그 피를 회막 어귀에 있는 여호와의 제단에 뿌리고, 기름을 살라 연기로 올려 여호와께 향기로운 냄새가 되게 하여야 한다.",
+    "en": "The priest is to splash the blood on the altar of YHWH at the entrance of the tent of meeting and turn the fat into smoke for a pleasing aroma to YHWH."
+   },
+   "reason_ko": "\"뿌리다/splash\"(זָרַק), \"살라 연기로 올리다/turn into smoke\"는 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "한국어 \"뿌리다\"는 16:14의 \"뿌리다\"(הִזָּה)와 구별되지 않는다.",
+   "current_opinion_ko": "앞 장들의 용어를 그대로 쓴다.",
+   "reconsider_if_ko": "채택 본문에서 두 동사를 한국어로 구별하기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.17.7",
+   "hebrew_sha256": "a4daf4d7a4f9c03bccf0ec10468944c7e72f0e9d051dd0fddbf45cd60bb95feb",
+   "translations": {
+    "ko": "그들은 이제까지 따라다니며 음행하던 숫염소 귀신들에게 다시는 제물을 바치지 말아야 한다. 이것은 그들이 대대로 지킬 영원한 규례이다.'",
+    "en": "They are no longer to sacrifice their sacrifices to the goat demons after which they whore. This is to be a perpetual statute for them throughout their generations."
+   },
+   "reason_ko": "\"서이림\"(שְׂעִירִם)은 숫염소를 가리키는 말의 복수이다. 여기서는 제물을 받는 대상이므로 \"숫염소 귀신\"으로 풀었다. \"음행하다/whore\"는 출애굽기 34:15와 맞춘다.",
+   "strongest_objection_ko": "\"귀신\"은 히브리어에 없는 말이다. 숫염소 모양의 우상일 수도 있다.",
+   "current_opinion_ko": "본문은 섬김의 대상임을 드러내고 각주에 낱말 뜻을 적는다.",
+   "reconsider_if_ko": "채택 본문에서 \"숫염소 우상\"으로 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"숫염소 귀신들\"은 히브리어로 \"숫염소들\"이다. 숫염소 모양의 우상을 가리킬 수도 있다. 열어 본 칠십인역은 \"헛된 것들\"이다.",
+     "en": "\"Goat demons\" is literally \"he-goats\"; it may mean idols in the form of goats. The Septuagint text consulted reads \"the worthless things.\""
+    },
+    {
+     "ko": "\"음행하던\"은 다른 신을 섬기는 일을 빗댄 말이다.",
+     "en": "\"Whore\" is a figure for serving other gods."
+    }
+   ]
+  },
+  {
+   "id": "Lev.17.8",
+   "hebrew_sha256": "3344442124d1cbe32a20e3414e07dd4ec41905f708aeb3b2b5f090e5bfc7a7e8",
+   "translations": {
+    "ko": "너는 또 그들에게 일러라. '이스라엘 집에 속한 사람이나 그들 가운데 머물러 사는 나그네 가운데 누구든지, 번제물이나 다른 제물을 드리면서",
+    "en": "And to them you are to say: Any man of the house of Israel, or of the sojourners who live among them, who offers up a burnt offering or a sacrifice"
+   },
+   "reason_ko": "여기서는 MT도 나그네를 함께 말한다. \"다른 제물\"은 \"제바흐\"(זֶבַח)로 번제물과 짝을 이룬다.",
+   "strongest_objection_ko": "\"다른\"은 히브리어에 없다.",
+   "current_opinion_ko": "번제물도 제물이므로 한국어에서 뜻이 통하도록 \"다른\"을 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"다른 제물\"은 히브리어로 \"제물\"이며, 드린 사람이 고기를 나누어 먹는 제물을 가리키는 것으로 보인다.",
+     "en": "\"A sacrifice\" here apparently means one whose meat is shared by those who bring it."
+    }
+   ]
+  },
+  {
+   "id": "Lev.17.9",
+   "hebrew_sha256": "dc2217503689887fd278564a050da02d3632ebdce745abca0cc0777246da5516",
+   "translations": {
+    "ko": "그것을 여호와께 드리려고 회막 어귀로 가져오지 않으면, 그 사람은 자기 백성에게서 끊어질 것이다.",
+    "en": "and does not bring it to the entrance of the tent of meeting to offer it to YHWH, that man is to be cut off from his people."
+   },
+   "reason_ko": "4절과 달리 \"백성\"이 복수 꼴이며 \"가운데서\"가 없다. 7:20과 같은 표현이다.",
+   "strongest_objection_ko": "복수는 \"친족\"을 뜻할 수도 있다.",
+   "current_opinion_ko": "7:20과 같이 \"자기 백성에게서\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"자기 백성\"은 히브리어로 복수 꼴이며 \"자기 친족\"을 뜻할 수도 있다.",
+     "en": "\"His people\" is plural in Hebrew and may mean \"his kin.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.17.10",
+   "hebrew_sha256": "08c24e7d749d168017003e21ab7677f03803a5523db85f067fe2daa7a7e2dc3f",
+   "translations": {
+    "ko": "이스라엘 집에 속한 사람이나 그들 가운데 머물러 사는 나그네 가운데 누구든지 어떤 피든 먹으면, 나는 피를 먹는 그 사람에게 내 얼굴을 돌려 맞서고, 그를 그의 백성 가운데서 끊어 버릴 것이다.",
+    "en": "And any man of the house of Israel, or of the sojourners who live among them, who eats any blood, I will set my face against that person who eats the blood, and I will cut him off from among his people."
+   },
+   "reason_ko": "여호와께서 몸소 \"끊어 버리겠다\"고 하신다. \"그 사람\"은 \"네페쉬\"(נֶפֶשׁ)이다.",
+   "strongest_objection_ko": "\"내 얼굴을 두다\"는 한국어에서 낯선 말이다.",
+   "current_opinion_ko": "맞선다는 뜻을 드러내어 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"내 얼굴을 돌려 맞서고\"는 히브리어로 \"내 얼굴을 두고\"이다.",
+     "en": "\"Set my face against\" is literally \"put my face against.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.17.11",
+   "hebrew_sha256": "7f13f244d3f93468a26fc5f12e274ec3395cc579f91e1d390b5aae254fb59aa1",
+   "translations": {
+    "ko": "육체의 생명은 피에 있기 때문이다. 바로 내가 그것을 너희에게 주어, 제단 위에서 너희 생명을 위하여 속죄하게 하였다. 피는 그 안의 생명으로 속죄하기 때문이다.",
+    "en": "For the life of the flesh is in the blood, and I myself have given it to you on the altar to make atonement for your lives; for it is the blood that makes atonement by means of the life."
+   },
+   "reason_ko": "\"네페쉬\"를 세 번 모두 \"생명/life\"으로 옮겨 이어짐을 드러낸다. \"나\"가 강조되어 있다.",
+   "strongest_objection_ko": "끝의 \"바네페쉬\"(בַּנֶּפֶשׁ)는 \"생명으로\"도 \"생명을 위하여, 생명 대신\"도 될 수 있다.",
+   "current_opinion_ko": "\"생명으로\"를 본문에, 다른 읽기를 각주에 둔다. \"그 안의\"는 뜻을 밝히려고 넣은 말이다.",
+   "reconsider_if_ko": "전치사의 쓰임에 관한 근거가 \"대신\"을 뒷받침할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그 안의 생명으로\"는 또는 \"생명을 대신하여.\" 열어 본 칠십인역은 이렇게 읽는다.",
+     "en": "\"By means of the life\" may also be \"in exchange for the life,\" as in the Septuagint text consulted."
+    },
+    {
+     "ko": "\"생명\"으로 옮긴 히브리어 \"네페쉬\"는 \"영혼, 목숨, 사람\"을 뜻하기도 한다.",
+     "en": "The Hebrew nefesh, rendered \"life,\" can also mean \"soul\" or \"person.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.17.12",
+   "hebrew_sha256": "9b819262d8a3636dfe5d904aa8a4ac26b98e4a4bbe172bef3de20649fdb6ebea",
+   "translations": {
+    "ko": "그러므로 내가 이스라엘 자손에게 말하였다. 너희 가운데 아무도 피를 먹지 말아야 하고, 너희 가운데 머물러 사는 나그네도 피를 먹지 말아야 한다.",
+    "en": "Therefore I have said to the children of Israel: No person among you is to eat blood, and the sojourner who lives among you is not to eat blood."
+   },
+   "reason_ko": "11절의 까닭에 따른 금지이다. 나그네에게도 똑같이 쓰인다.",
+   "strongest_objection_ko": "\"내가 말하였다\"는 \"내가 말한다\"로도 옮길 수 있다.",
+   "current_opinion_ko": "앞서 말한 금지(3:17, 7:26)가 있으므로 과거로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.17.13",
+   "hebrew_sha256": "e93bb2025e769f75a28da757bec905274f0884025ca7ca71277fe2e52570d93b",
+   "translations": {
+    "ko": "이스라엘 자손 가운데서나 그들 가운데 머물러 사는 나그네 가운데서 누구든지 먹을 수 있는 짐승이나 새를 사냥하여 잡으면, 그 피를 쏟고 흙으로 덮어야 한다.",
+    "en": "And any man of the children of Israel, or of the sojourners who live among them, who hunts down any animal or bird that may be eaten is to pour out its blood and cover it with earth."
+   },
+   "reason_ko": "\"먹을 수 있는\"은 11장의 정결한 짐승을 가리킨다. 사냥한 짐승은 제단으로 가져오지 않는다.",
+   "strongest_objection_ko": "\"사냥하여 잡다\"는 \"사냥감을 사냥하다\"를 푼 것이다.",
+   "current_opinion_ko": "뜻이 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.17.14",
+   "hebrew_sha256": "669c95a76750c4b3f2249f87f78392f942d541b3ed689adcbc0f85a482af1ee8",
+   "translations": {
+    "ko": "모든 육체의 생명은 그 피이며, 피는 그 생명과 함께 있기 때문이다. 그래서 내가 이스라엘 자손에게 말하였다. 너희는 어떤 육체의 피도 먹지 말아야 한다. 모든 육체의 생명은 그 피이기 때문이다. 그것을 먹는 사람은 누구든지 끊어질 것이다.",
+    "en": "For the life of all flesh is its blood; it is with its life. So I said to the children of Israel: You are not to eat the blood of any flesh, for the life of all flesh is its blood; whoever eats it is to be cut off."
+   },
+   "reason_ko": "같은 까닭을 앞뒤로 두 번 말한다. 되풀이를 살린다.",
+   "strongest_objection_ko": "첫 문장의 \"다모 버나프쇼 후\"(דָּמוֹ בְנַפְשׁוֹ הוּא)는 어렵다. \"그 피가 곧 그 생명이다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"함께\"로 옮기고 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그 피이며, 피는 그 생명과 함께 있기\"는 히브리어가 어렵다. 또는 \"그 피가 곧 그 생명이기.\" 열어 본 칠십인역은 \"그 피이기\"로만 읽는다.",
+     "en": "The Hebrew of \"is its blood; it is with its life\" is difficult; or \"its blood is its very life.\" The Septuagint text consulted has only \"is its blood.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.17.15",
+   "hebrew_sha256": "bb43cd967cb569d609f2195ee7e56fd6215e44b302c37798d6fb661ecb703345",
+   "translations": {
+    "ko": "저절로 죽은 것이나 찢겨 죽은 것을 먹는 사람은 누구든지, 그 땅에서 난 사람이든 나그네든, 자기 옷을 빨고 물로 씻어야 하며, 저녁까지 부정하다. 그런 뒤에 그는 정결하게 된다.",
+    "en": "And any person, native or sojourner, who eats what was found dead or what was torn by beasts is to wash his clothes and bathe in water, and he will be unclean until evening; then he will be clean."
+   },
+   "reason_ko": "\"저절로 죽은 것\"(נְבֵלָה)과 \"찢겨 죽은 것\"(טְרֵפָה)은 7:24와 맞춘다. 11:40에는 옷을 빠는 일만 있고 여기에는 씻는 일도 있다.",
+   "strongest_objection_ko": "\"네벨라\"는 11장에서 \"주검\"으로 옮겼다.",
+   "current_opinion_ko": "찢긴 것과 나란히 있으므로 7:24를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.17.16",
+   "hebrew_sha256": "a222c71d42ba8c855b04c01ed4f7b91ee5e14afccbefd22d7403586e7ccd9693",
+   "translations": {
+    "ko": "그가 자기 옷을 빨지 않고 몸을 씻지 않으면, 자기 죄벌을 져야 한다.'\"",
+    "en": "But if he does not wash them and does not bathe his body, he is to bear his iniquity.\""
+   },
+   "reason_ko": "\"자기 죄벌을 지다/bear his iniquity\"는 5:1, 7:18과 맞춘다.",
+   "strongest_objection_ko": "\"자기 옷\"은 히브리어에 목적어 없이 \"빨다\"만 있다.",
+   "current_opinion_ko": "15절에서 이어지는 말이므로 한국어는 \"자기 옷\", 영어는 \"them\"으로 채운다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"자기 죄벌을 져야 한다\"는 히브리어로 \"자기 죄악을 질 것이다\"이다. 여기서 \"죄악\"은 그 벌까지 포함한다.",
+     "en": "\"He is to bear his iniquity\" is literal; \"iniquity\" here includes its punishment."
+    }
+   ]
+  }
+ ]
+}
