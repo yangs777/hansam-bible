@@ -1,0 +1,360 @@
+{
+ "unit_id": "lev.15.18-33",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-30T12:15:03Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/lev.15.18-33.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+   "file_sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Lev.xml sha256 e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Lev.15.23",
+    "question_ko": "MT는 \"그것이(또는 그가) 잠자리 위에 있거나\"로 시작하고 끝에 \"그것에 닿으면\"이라고 한다. 열어 본 칠십인역은 여자가 잠자리나 물건 위에 있을 때 누가 \"그 여자에게\" 닿는 경우로 읽는다."
+   },
+   {
+    "verses": "Lev.15.27",
+    "question_ko": "MT는 \"그것들에 닿는 사람\"이나 열어 본 칠십인역은 \"그 여자에게 닿는 사람\"이다."
+   },
+   {
+    "verses": "Lev.15.31",
+    "question_ko": "MT의 \"떼어 놓아라\"(הִזַּרְתֶּם)에서 열어 본 칠십인역은 \"조심하게 하여라\"(εὐλαβεῖς ποιήσετε)이다. 자음 ה 하나가 더 있는 \"경고하다\"(הזהרתם) 꼴을 읽었을 가능성이 있다."
+   },
+   {
+    "verses": "Lev.15.24",
+    "question_ko": "MT의 \"그 여자의 월경\"에서 열어 본 칠십인역은 \"그 여자의 부정함\"이다."
+   },
+   {
+    "verses": "Lev.15.33",
+    "question_ko": "MT는 \"부정한 여자\"와 함께 눕는 남자이나, 열어 본 칠십인역은 ἀποκαθημένης(따로 앉아 있는 여자, 곧 월경 중인 여자로 이해됨)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Lev.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Lev.xml",
+    "accessed_utc": "2026-12-30T12:12:45.615148+00:00",
+    "excerpt": "Lev.15.23 ואם על המשכב הוא או על הכלי אשר הוא ישבת עליו בנגעו בו יטמא עד הערב ; Lev.15.27 וכל הנוגע בם יטמא וכבס בגדיו ורחץ במים וטמא עד הערב ; Lev.15.31 והזרתם את בני ישראל מטמאתם ולא ימתו בטמאתם בטמאם את משכני אשר בתוכם ; Lev.15.33 והדוה בנדתה והזב את זובו לזכר ולנקבה ולאיש אשר ישכב עם טמאה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Lev 15 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/LEV15.htm",
+    "accessed_utc": "2026-12-30T12:11:17Z",
+    "excerpt": "23 Ἐὰν δὲ ἐν τῇ κοίτῃ αὐτῆς οὔσης … ἐν τῷ ἅπτεσθαι αὐτὸν αὐτῆς, ἀκάθαρτος ἔσται ἕως ἑσπέρας ; 24 καὶ γένηται ἡ ἀκαθαρσία αὐτῆς ἐπʼ αὐτῷ ; 27 Πᾶς ὁ ἁπτόμενος αὐτῆς ἀκάθαρτος ἔσται ; 31 Καὶ εὐλαβεῖς ποιήσετε τοὺς υἱοὺς Ἰσραὴλ ἀπὸ τῶν ἀκαθαρσιῶν αὐτῶν ; 33 καὶ τῷ ἀνδρὶ, ὃς ἂν κοιμηθῇ μετὰ ἀποκαθημένης",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 23절과 27절에서 열어 본 칠십인역은 여자에게 닿는 경우로 읽지만, MT는 23절에서는 잠자리나 물건 위에 있는 것에, 27절에서는 잠자리와 물건에 닿는 경우로 뜻이 통하므로 각주로만 알린다. 31절은 두 읽기가 모두 가능하나 MT의 \"떼어 놓다\"가 문맥에 맞으므로 본문에 둔다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "15:23 ko \"그의 잠자리\"의 \"그의\"가 히브리어에 없음",
+    "15:25 ko 사람을 날에 견줌",
+    "15:31 ko \"때문에\"와 en \"in\"이 다름",
+    "15:31 \"자음 하나가 다른\"은 부정확함",
+    "15:33 ko/en 닫는 따옴표가 다름",
+    "15:28-29 ko에 לָהּ가 드러나지 않음"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "ko는 30절에서 안쪽 인용을 닫음",
+    "고치지 않음: 한국어에서 군더더기가 되는 말이며 뜻은 같음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "15:23 ko \"그의 잠자리\"",
+    "15:23 본문과 평가의 설명이 어긋남",
+    "15:25 ko 어색함",
+    "15:31 자음 설명",
+    "15:31 ko/en 차이",
+    "15:26, 32 \"흘리는\"에 목적어가 없음",
+    "15:33 닫는 따옴표의 위치"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "26절은 고침. 32절 \"흘리는 사람\"은 4-15절의 용어로 두어 고치지 않음",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Lev.15.18",
+   "hebrew_sha256": "9fa5e2c5dbe8ea7852378295b1d085614359c2208d8cbda61f92bf7a05255e9f",
+   "translations": {
+    "ko": "남자가 여자와 함께 누워 정액이 나오면, 두 사람은 물로 씻어야 하며, 저녁까지 부정하다.",
+    "en": "When a man lies with a woman and there is an emission of semen, both of them are to bathe in water, and they will be unclean until evening."
+   },
+   "reason_ko": "16절의 \"정액이 나온\" 경우를 남녀가 함께 누운 경우로 넓힌다. 동사 \"씻다\"와 \"부정하다\"는 복수이다.",
+   "strongest_objection_ko": "히브리어는 \"여자, 곧 남자가 그와 함께 눕는 여자\"로 시작하여 여자를 앞에 내세운다.",
+   "current_opinion_ko": "자연스러운 조건문으로 옮기고 복수 주어를 \"두 사람\"으로 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.19",
+   "hebrew_sha256": "d76e5c882d69b3bdd0b9ed04764cdf19445a1be25e9d0e20823ce2a13c755a3f",
+   "translations": {
+    "ko": "여자에게 흘러나오는 것이 있어, 그 몸에서 흘러나오는 것이 피이면, 그는 이레 동안 월경 중에 있는 것이다. 그에게 닿는 사람은 누구든지 저녁까지 부정하다.",
+    "en": "When a woman has a discharge, and the discharge from her body is blood, she will be in her menstruation for seven days, and anyone who touches her will be unclean until evening."
+   },
+   "reason_ko": "\"닛다\"(נִדָּה)는 12:2, 5와 같이 \"월경\"으로 옮긴다. 2절의 \"흐르다\"와 같은 동사가 쓰인다.",
+   "strongest_objection_ko": "\"닛다\"는 월경 때문에 생긴 부정한 상태를 가리킬 수도 있다.",
+   "current_opinion_ko": "본문은 \"월경\"으로 두고 다른 뜻을 각주에 적는다.",
+   "reconsider_if_ko": "채택 본문에서 닛다의 용어를 통일할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"월경 중에 있는 것이다\"는 또는 \"월경의 부정함 가운데 있다.\"",
+     "en": "Or \"she will be in her menstrual impurity.\""
+    },
+    {
+     "ko": "\"몸\"은 히브리어로 \"살\"이다(2절).",
+     "en": "\"Body\" is literally \"flesh\" (see verse 2)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.20",
+   "hebrew_sha256": "dbb5b0a3eb6762bc473f177debe4d6d79cb7acbe458644f1a502c9bb95d822e1",
+   "translations": {
+    "ko": "그가 월경 중에 눕는 자리는 모두 부정하게 되고, 그가 앉는 자리도 모두 부정하게 된다.",
+    "en": "Everything on which she lies during her menstruation will become unclean, and everything on which she sits will become unclean."
+   },
+   "reason_ko": "4절과 짝을 이루지만 여기서는 \"잠자리, 물건\" 대신 \"~하는 모든 것\"이라고만 한다.",
+   "strongest_objection_ko": "\"자리\"는 히브리어에 없는 말이다.",
+   "current_opinion_ko": "한국어 문장을 위하여 \"자리\"를 넣되 뜻은 \"모든 것\"이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.21",
+   "hebrew_sha256": "89f7d64635b7f31fe2e2afa30281e4be9819154c2f1303b3961b853ccaf41691",
+   "translations": {
+    "ko": "그의 잠자리에 닿는 사람은 누구든지 자기 옷을 빨고 물로 씻어야 하며, 저녁까지 부정하다.",
+    "en": "Anyone who touches her bed is to wash his clothes and bathe in water, and he will be unclean until evening."
+   },
+   "reason_ko": "5절과 같은 규정이 여자의 잠자리에도 쓰인다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "5절과 용어를 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.22",
+   "hebrew_sha256": "b34e30284ffb0cd46856f754f22752153ddece833f931de0915320f0c177e285",
+   "translations": {
+    "ko": "그가 앉는 물건은 무엇이든, 거기에 닿는 사람은 누구든지 자기 옷을 빨고 물로 씻어야 하며, 저녁까지 부정하다.",
+    "en": "Anyone who touches any article on which she sits is to wash his clothes and bathe in water, and he will be unclean until evening."
+   },
+   "reason_ko": "\"켈리\"를 4, 6절과 같이 \"물건\"으로 옮긴다.",
+   "strongest_objection_ko": "6절은 앉는 경우이고 여기서는 닿는 경우이다.",
+   "current_opinion_ko": "그 차이를 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.23",
+   "hebrew_sha256": "c7659488b8370550b31d7982500823dc6643934dfa0ad8c5f29e2b96257075f1",
+   "translations": {
+    "ko": "그것이 그 잠자리 위에 있거나 그가 앉아 있는 물건 위에 있을 때에도, 그것에 닿는 사람은 저녁까지 부정하다.",
+    "en": "And if it is on the bed or on the article on which she is sitting, when someone touches it he will be unclean until evening."
+   },
+   "reason_ko": "\"후\"(הוּא)를 잠자리나 물건 위에 놓인 어떤 것으로 읽고, \"그것에 닿을 때\"의 \"그것\"도 같은 것으로 읽는다.",
+   "strongest_objection_ko": "\"후\"는 앞 절들에 나온 사람을 가리켜 \"그 사람이 잠자리 위에 있거나\"로도 읽을 수 있다. 자음 표기 그대로라면 \"그 여자가\"라는 읽기도 생각할 수 있다.",
+   "current_opinion_ko": "무엇이 놓였는지 본문이 밝히지 않으므로 \"그것\"으로 둔다.",
+   "reconsider_if_ko": "대명사의 가리킴을 밝혀 주는 사본 증거를 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "무엇을 가리키는지 분명하지 않다. 또는 \"그 사람이 그 잠자리 위에 있거나 … 물건 위에 있으면서 그것에 닿으면.\" 열어 본 칠십인역은 여자가 거기에 있을 때 그 여자에게 닿는 경우로 읽는다.",
+     "en": "What \"it\" refers to is not clear. Or \"if he is on the bed or on the article … when he touches it.\" The Septuagint text consulted takes it of touching the woman while she is there."
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.24",
+   "hebrew_sha256": "b52ccdd73591581f3dabce7a0aac976500dd3ecc89bc2f0784b518dc9afeb00e",
+   "translations": {
+    "ko": "어떤 남자가 그와 함께 누워 그의 월경이 그 남자에게 묻으면, 그 남자는 이레 동안 부정하고, 그 남자가 눕는 잠자리도 모두 부정하게 된다.",
+    "en": "If a man does lie with her and her menstruation comes upon him, he will be unclean for seven days, and every bed on which he lies will become unclean."
+   },
+   "reason_ko": "\"닛다\"가 그 남자 \"위에 있다\"고 한다. 피가 묻는 것으로도, 부정함이 옮는 것으로도 읽힌다.",
+   "strongest_objection_ko": "\"묻으면\"은 피가 묻는 뜻으로 좁힌다.",
+   "current_opinion_ko": "본문은 \"월경\"이라는 낱말에 맞추고 부정함이 옮는 뜻을 각주에 둔다.",
+   "reconsider_if_ko": "\"닛다\"가 여기서 부정함만을 가리킨다고 판단할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그의 월경의 부정함이 그 남자에게 옮으면.\" 열어 본 칠십인역은 \"그의 부정함\"으로 읽는다.",
+     "en": "Or \"and her menstrual impurity comes upon him.\" The Septuagint text consulted reads \"her uncleanness.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.25",
+   "hebrew_sha256": "4737f3c6c6097639b8adb2d095c7feb155a8890b793de9b1947e907256dfc976",
+   "translations": {
+    "ko": "어떤 여자가 월경 기간이 아닌데도 여러 날 동안 피를 흘리거나, 월경 기간을 넘겨 흘리면, 부정한 것이 흘러나오는 모든 날 동안 그는 월경하는 날들과 같은 상태에 있다. 그는 부정하다.",
+    "en": "When a woman has a discharge of blood for many days, not at the time of her menstruation, or when she has a discharge beyond her menstruation, all the days of her unclean discharge she will be as in the days of her menstruation; she is unclean."
+   },
+   "reason_ko": "두 경우를 나눈다. 월경 기간이 아닌 때와 월경 기간을 넘긴 때이다.",
+   "strongest_objection_ko": "\"알 닛다타\"(עַל־נִדָּתָהּ)는 \"월경에 더하여\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"넘겨\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.26",
+   "hebrew_sha256": "73eb58d9d0d63825d9ff54d1befb99c4992361348b96f200f2be206de6eb599f",
+   "translations": {
+    "ko": "흘러나오는 것이 있는 모든 날 동안 그가 눕는 잠자리는 모두 그에게 월경 때의 잠자리와 같고, 그가 앉는 물건은 모두 월경 때의 부정함과 같이 부정하다.",
+    "en": "Every bed on which she lies all the days of her discharge will be for her like her bed during menstruation, and every article on which she sits will be unclean, like the uncleanness of her menstruation."
+   },
+   "reason_ko": "20절의 규정을 오래 흘리는 경우에 그대로 쓴다.",
+   "strongest_objection_ko": "\"월경의 잠자리\", \"월경의 부정함\"을 \"월경 때의\"로 풀었다.",
+   "current_opinion_ko": "뜻이 달라지지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.27",
+   "hebrew_sha256": "fba41b5bd433f5362306e50997dd3873f62d7d1cf5ec3ee2fffb072279a5db6f",
+   "translations": {
+    "ko": "그것들에 닿는 사람은 누구든지 부정하게 된다. 그는 자기 옷을 빨고 물로 씻어야 하며, 저녁까지 부정하다.",
+    "en": "Anyone who touches them will become unclean; he is to wash his clothes and bathe in water, and he will be unclean until evening."
+   },
+   "reason_ko": "\"그것들\"은 26절의 잠자리와 물건이다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"그 여자에게\" 닿는 사람으로 읽는다.",
+   "current_opinion_ko": "MT의 복수 \"그것들\"을 따른다.",
+   "reconsider_if_ko": "히브리어 사본에서 \"그 여자에게\"를 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 \"그 여자에게 닿는 사람\"으로 읽는다.",
+     "en": "The Septuagint text consulted reads \"anyone who touches her.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.28",
+   "hebrew_sha256": "5bb5a82b82f2d4394b1636e9bd378f5e14cd84311e15966b83113c198b4df004",
+   "translations": {
+    "ko": "그가 흘리던 것에서 정결하게 되면, 그는 이레를 세어야 한다. 그 뒤에 그는 정결하게 된다.",
+    "en": "When she becomes clean from her discharge, she is to count for herself seven days, and after that she will be clean."
+   },
+   "reason_ko": "13절과 같은 구조이나 옷을 빨고 씻으라는 말은 없다.",
+   "strongest_objection_ko": "씻는 일이 빠진 것이 이상해 보일 수 있다.",
+   "current_opinion_ko": "본문에 없는 말을 채우지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"정결하게 되면\"은 여기서 흘러나오던 것이 그침을 뜻한다(13절).",
+     "en": "\"Becomes clean\" here means that the discharge has stopped (see verse 13)."
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.29",
+   "hebrew_sha256": "3841497cea64dec544a98ee374ec1feebc2e069242a43bd6514bcf4c2b931445",
+   "translations": {
+    "ko": "여덟째 날에 그는 산비둘기 두 마리나 집비둘기 새끼 두 마리를 가지고, 그것들을 회막 어귀로, 제사장에게 가져와야 한다.",
+    "en": "On the eighth day she is to take for herself two turtledoves or two young pigeons and bring them to the priest, to the entrance of the tent of meeting."
+   },
+   "reason_ko": "14절과 용어를 맞춘다. 여기에는 \"여호와 앞\"이 없다.",
+   "strongest_objection_ko": "14절은 \"와서 주다\"이고 여기서는 \"가져오다\"이다.",
+   "current_opinion_ko": "차이를 그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.30",
+   "hebrew_sha256": "3dd802deb0aeff137e37c962231f13f068e0098d0ce02b52ed446640a8059400",
+   "translations": {
+    "ko": "제사장은 한 마리는 속죄제물로, 한 마리는 번제물로 드려야 한다. 이렇게 제사장은 그의 부정한 것이 흘러나온 일로 말미암아 여호와 앞에서 그를 위하여 속죄하여야 한다.'",
+    "en": "The priest is to offer one as a sin offering and the other as a burnt offering. So the priest is to make atonement for her before YHWH because of her unclean discharge."
+   },
+   "reason_ko": "15절과 짝을 이룬다.",
+   "strongest_objection_ko": "\"속죄\"가 그 여자의 병을 죄로 보이게 할 수 있다.",
+   "current_opinion_ko": "본문은 죄를 지었다고 하지 않는다. 15절과 같은 각주를 둔다.",
+   "reconsider_if_ko": "채택 본문에서 하타트를 \"정결제물\"로 바꿀 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"속죄제물\"은 \"정결하게 하는 제물\"로도 옮길 수 있다.",
+     "en": "\"Sin offering\" may also be rendered \"purification offering.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.31",
+   "hebrew_sha256": "e3cf6ccacebc5d74dbd1112e8ceb071d4ae0adceee4a09e3a1a4a7312c2ef033",
+   "translations": {
+    "ko": "너희는 이스라엘 자손을 그들의 부정함에서 떼어 놓아야 한다. 그래야 그들이 자기들 가운데 있는 내 성막을 부정하게 하여 자기들의 부정함 가운데서 죽는 일이 없을 것이다.",
+    "en": "You are to keep the children of Israel separate from their uncleanness, so that they do not die in their uncleanness by making my tabernacle, which is among them, unclean."
+   },
+   "reason_ko": "15장 규정의 까닭을 밝힌다. 죽음의 까닭은 성막을 부정하게 하는 것이다. \"너희\"는 모세와 아론이므로 백성에게 전할 말은 30절에서 끝나는 것으로 본다. \"떼어 놓다\"(הִזִּיר)는 구별하여 멀리하게 한다는 뜻이다.",
+   "strongest_objection_ko": "열어 본 칠십인역을 보면 \"경고하다\"로 읽었을 가능성이 있다.",
+   "current_opinion_ko": "MT를 본문에, 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "\"경고하다\"로 읽는 히브리어 사본을 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 \"이스라엘 자손이 자기들의 부정함을 조심하게 하여라\"로 읽는다.",
+     "en": "The Septuagint text consulted reads \"make the children of Israel wary of their uncleanness.\""
+    }
+   ]
+  },
+  {
+   "id": "Lev.15.32",
+   "hebrew_sha256": "a5a30be77896b37350eac1bb5efe1cb93b0b42e213554ec969c7ca96f6b71023",
+   "translations": {
+    "ko": "이것은 흘리는 사람과, 정액이 나와 그것으로 부정하게 된 사람과,",
+    "en": "This is the law for the man with a discharge, and for the one from whom an emission of semen comes, so that he becomes unclean by it,"
+   },
+   "reason_ko": "32-33절은 15장의 맺음말이다. 33절까지 한 문장으로 잇는다.",
+   "strongest_objection_ko": "한국어에서는 \"~에 관한 법\"이 33절 끝으로 밀린다.",
+   "current_opinion_ko": "12:7, 14:54-57의 맺음말처럼 처리한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Lev.15.33",
+   "hebrew_sha256": "d42ceeda23487d7fd93b38df39cdce61d59ce6965746857c3e8a310d347e7490",
+   "translations": {
+    "ko": "월경으로 앓는 여자와, 남자든 여자든 무엇을 흘리는 사람과, 부정한 여자와 함께 눕는 남자에 관한 법이다.\"",
+    "en": "and for the woman who is infirm with her menstruation, and for anyone, male or female, who has a discharge, and for a man who lies with an unclean woman.\""
+   },
+   "reason_ko": "\"다와\"(דָּוָה)는 12:2의 \"월경으로 앓는\"과 맞춘다. \"남자든 여자든\"은 흘리는 사람을 풀이한다.",
+   "strongest_objection_ko": "\"부정한 여자\"가 누구인지 밝히지 않으나 문맥은 24절의 경우를 가리킨다.",
+   "current_opinion_ko": "\"부정한 여자\"로 두고 좁히지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
