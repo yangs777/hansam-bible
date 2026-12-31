@@ -1,0 +1,277 @@
+{
+ "unit_id": "num.8.14-26",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:59:49Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.8.14-26.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.8.15",
+    "question_ko": "열어 본 칠십인역에는 끝에 \"주 앞에\"(ἔναντι Κυρίου)가 더 있다."
+   },
+   {
+    "verses": "Num.8.19",
+    "question_ko": "MT \"이스라엘 자손에게 재앙이 내리지 않을 것이다, 이스라엘 자손이 성소에 가까이 갈 때에\"에서 열어 본 칠십인역은 \"이스라엘 자손 가운데 거룩한 것들에 가까이 가는 이가 없을 것이다\"로 짧다."
+   },
+   {
+    "verses": "Num.8.24",
+    "question_ko": "MT의 스물다섯 살은 4:3의 서른 살과 다르다. 열어 본 칠십인역은 여기서 MT와 같이 스물다섯 살이다."
+   },
+   {
+    "verses": "Num.8.26",
+    "question_ko": "열어 본 칠십인역은 \"그의 형제가 섬길 것이다\"(λειτουργήσει ὁ ἀδελφὸς αὑτοῦ)로 주어가 다르다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:57:38.014046+00:00",
+    "excerpt": "Num.8.15 ואחרי כן יבאו הלוים לעבד את אהל מועד וטהרת אתם והנפת אתם תנופה ; Num.8.19 ואתנה את הלוים נתנים  לאהרן ולבניו מתוך בני ישראל לעבד את עבדת בני ישראל באהל מועד ולכפר על בני ישראל ולא יהיה בבני ישראל נגף בגשת בני ישראל אל הקדש ; Num.8.24 זאת אשר ללוים מבן חמש ועשרים שנה ומעלה יבוא לצבא צבא בעבדת אהל מועד ; Num.8.26 ושרת את אחיו באהל מועד לשמר משמרת ועבדה לא יעבד ככה תעשה ללוים במשמרתם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 8 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM08.htm",
+    "accessed_utc": "2026-12-31T04:42:42Z",
+    "excerpt": "15 καὶ καθαριεῖς αὐτοὺς, καὶ ἀποδώσεις αὐτοὺς ἔναντι Κυρίου. ; 19 καὶ οὐκ ἔσται ἐν τοῖς υἱοῖς Ἰσραὴλ προσεγγίζων πρὸς τὰ ἅγια. ; 24 ἀπὸ πέντε καὶ εἰκοσαετοῦς καὶ ἐπάνω, εἰσελεύσονται ἐνεργεῖν ; 26 Καὶ λειτουργήσει ὁ ἀδελφὸς αὑτοῦ ἐν τῇ σκηνῇ τοῦ μαρτυρίου φυλάσσειν φυλακὰς",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 19절의 짧은 읽기는 이문 항목에만 적는다. 24절의 나이가 4장과 다른 것은 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "8:26 ko \"그 일\"이 모순으로 읽힘",
+    "8:24 칠십인역 4장 근거",
+    "8:22 ko",
+    "8:21 둘째 \"아론\" 빠짐"
+   ],
+   "fixed": [
+    "고침",
+    "발췌가 있는 자료를 적음",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "8:26 ko",
+    "8:22 ko 동사",
+    "8:20, 22 \"그렇게\" 빠짐",
+    "8:24 칠십인역 근거",
+    "8:16 ko \"나와 나에게\"",
+    "8:21 둘째 \"아론\""
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.8.14",
+   "hebrew_sha256": "f2dce18aa8082074deb8324454b294758932877b9d74304195a169f395976e98",
+   "translations": {
+    "ko": "너는 레위 사람들을 이스라엘 자손 가운데서 갈라놓아라. 레위 사람들은 내 것이 될 것이다.",
+    "en": "You are to separate the Levites from among the children of Israel, and the Levites are to be mine."
+   },
+   "reason_ko": "\"내 것이 될 것이다/are to be mine\"은 3:12과 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.15",
+   "hebrew_sha256": "1e2f9aad3736c84ffafb2f9650c45f0ebb9c0d7eda2cde21fccae92927f36ade",
+   "translations": {
+    "ko": "그런 다음에 레위 사람들이 들어가 회막의 일을 하여야 한다. 너는 그들을 정결하게 하고, 그들을 흔들어 바치는 제물로 바쳐라.",
+    "en": "After that the Levites are to go in to do the service of the tent of meeting. You are to cleanse them and present them as a wave offering,"
+   },
+   "reason_ko": "\"흔들어 바치는 제물/wave offering\"은 11, 13절과 맞춘다.",
+   "strongest_objection_ko": "뒤 문장은 앞의 명령(7, 13절)을 되풀이한다. \"너는 그들을 정결하게 하고 … 바친 뒤에\"로 이어 볼 수도 있다.",
+   "current_opinion_ko": "순서를 풀지 않고 적힌 대로 둔다.",
+   "reconsider_if_ko": "11, 13, 15, 21절을 함께 다시 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.16",
+   "hebrew_sha256": "568de6bc0555a570091c943793d4be7b89ce6a926f57e006899ac79bd9109706",
+   "translations": {
+    "ko": "그들은 이스라엘 자손 가운데서 나에게 온전히 주어진 사람들이기 때문이다. 태를 처음 여는 모든 것, 곧 이스라엘 자손의 모든 맏이를 대신하여 내가 그들을 내 것으로 삼았다.",
+    "en": "for they are wholly given to me from among the children of Israel. In place of all that first open the womb, the firstborn of all from the children of Israel, I have taken them for myself."
+   },
+   "reason_ko": "\"온전히 주어진/wholly given\"은 3:9과 맞춘다. 3:9은 \"그에게\", 여기는 \"나에게\"이다.",
+   "strongest_objection_ko": "בכור כל의 말 차례가 보통과 다르다. \"모든 이의 맏이\"로 풀 수 있다.",
+   "current_opinion_ko": "한국어는 \"모든 맏이\"로, 영어는 \"the firstborn of all\"로 옮긴다.",
+   "reconsider_if_ko": "이 말의 다른 히브리어 증거를 직접 볼 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.17",
+   "hebrew_sha256": "d5abb6455189f6e0171484f7c54e6fd0999aa06dd52568b321a1200020782c45",
+   "translations": {
+    "ko": "이스라엘 자손 가운데 모든 맏이가, 사람이든 짐승이든, 내 것이기 때문이다. 내가 이집트 땅에서 모든 맏이를 치던 날에 그들을 나에게 거룩히 구별하였다.",
+    "en": "For every firstborn among the children of Israel is mine, both human and animal. On the day I struck down every firstborn in the land of Egypt, I set them apart as holy to me."
+   },
+   "reason_ko": "3:13과 거의 같은 말이다. 그곳과 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.18",
+   "hebrew_sha256": "675b6becdb901774782b034aba0dc8c1389d118803b3e6d26b64217c2524c9ab",
+   "translations": {
+    "ko": "나는 이스라엘 자손 가운데 모든 맏이를 대신하여 레위 사람들을 데려왔다.",
+    "en": "And I have taken the Levites in place of every firstborn among the children of Israel,"
+   },
+   "reason_ko": "3:12의 말과 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.19",
+   "hebrew_sha256": "177fa6707b1f3fc66c7088eeb951dc0eeee6397c410a6b728b458481b99c637d",
+   "translations": {
+    "ko": "나는 이스라엘 자손 가운데서 레위 사람들을 아론과 그의 아들들에게 주어진 사람들로 주었다. 회막에서 이스라엘 자손의 일을 하고, 이스라엘 자손을 위하여 속죄하게 하려는 것이다. 그래야 이스라엘 자손이 성소에 가까이 갈 때에 이스라엘 자손에게 재앙이 내리지 않을 것이다.\"",
+    "en": "and I have given the Levites as men given to Aaron and to his sons from among the children of Israel, to do the service of the children of Israel in the tent of meeting and to make atonement for the children of Israel, so that no plague comes on the children of Israel when the children of Israel come near the sanctuary.\""
+   },
+   "reason_ko": "\"이스라엘 자손\"이 다섯 번 나오는 것을 다 살린다. \"재앙/plague\"은 출 30:12과 맞춘다. 6절에서 시작한 말씀이 여기서 끝난다.",
+   "strongest_objection_ko": "הקדשׁ는 4:15처럼 \"거룩한 것들\"로도 볼 수 있다. כפר를 레위 사람들이 하는 일로 말한 것이 드물다.",
+   "current_opinion_ko": "가까이 가는 곳을 말하므로 \"성소\"로 옮기고, \"속죄하다\"를 그대로 둔다.",
+   "reconsider_if_ko": "4:15의 הקדשׁ와 함께 다시 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.20",
+   "hebrew_sha256": "1ddc3ad9144c67702ea1c98fdc765ddb74fea8b8b4710792088bb71baca2fc18",
+   "translations": {
+    "ko": "모세와 아론과 이스라엘 자손의 온 회중은 레위 사람들에게 행하였다. 여호와께서 레위 사람들에 관하여 모세에게 명령하신 모든 것대로 이스라엘 자손은 그들에게 그렇게 하였다.",
+    "en": "So Moses and Aaron and the whole congregation of the children of Israel did to the Levites; according to all that YHWH had commanded Moses concerning the Levites, so the children of Israel did to them."
+   },
+   "reason_ko": "되풀이되는 \"하였다\"를 다 살린다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.21",
+   "hebrew_sha256": "14c176868c7b8c86dd2fcd894f8167104581fe9d11cd204ace7608cb267b1676",
+   "translations": {
+    "ko": "레위 사람들은 자기들을 정결하게 하고 옷을 빨았다. 아론은 그들을 여호와 앞에 흔들어 바치는 제물로 바쳤다. 아론은 그들을 정결하게 하려고 그들을 위하여 속죄하였다.",
+    "en": "The Levites purified themselves and washed their garments. Aaron presented them as a wave offering before YHWH, and Aaron made atonement for them to cleanse them."
+   },
+   "reason_ko": "ויתחטאו는 7절의 \"속죄의 물\"과 같은 뿌리로, \"죄나 부정을 없애다\"이다. 끝의 טהר와 구별하여 영어는 purify와 cleanse로 옮긴다.",
+   "strongest_objection_ko": "한국어에서는 두 동사가 모두 \"정결하게 하다\"가 된다.",
+   "current_opinion_ko": "한국어에서 다른 말로 나누면 뜻이 달라질 수 있어 노트로만 알린다.",
+   "reconsider_if_ko": "두 동사를 한국어에서도 구별하기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.22",
+   "hebrew_sha256": "391f6b4fa6bc98e55218169dab4a3bd704b8e240b8e49725848f22342d51eb01",
+   "translations": {
+    "ko": "그런 다음에 레위 사람들은 아론 앞과 그의 아들들 앞에서, 회막에서 자기들의 일을 하려고 들어갔다. 여호와께서 레위 사람들에 관하여 모세에게 명령하신 대로 그들에게 그렇게 하였다.",
+    "en": "After that the Levites went in to do their service in the tent of meeting before Aaron and before his sons. As YHWH had commanded Moses concerning the Levites, so they did to them."
+   },
+   "reason_ko": "15절의 명령이 이루어졌다.",
+   "strongest_objection_ko": "\"그들에게 하였다\"의 주어는 적혀 있지 않다. 20절의 이스라엘 자손으로 볼 수 있다.",
+   "current_opinion_ko": "주어를 넣지 않고 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.23",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "24-26절의 말씀을 여는 말이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.24",
+   "hebrew_sha256": "d8306a085324b71feb0734cc4240d59ed8d558d4bd4729db604c226132c17bc8",
+   "translations": {
+    "ko": "\"레위 사람들에 관한 규정은 이러하다. 스물다섯 살 이상 된 사람은 들어와 회막의 일에 복무하여야 한다.",
+    "en": "\"This is what applies to the Levites: from twenty-five years old and up, each is to come in to perform service in the work of the tent of meeting."
+   },
+   "reason_ko": "\"복무/service\"는 4:3, 23과 맞춘다.",
+   "strongest_objection_ko": "4:3, 23, 30은 서른 살부터라고 한다. 두 규정이 왜 다른지 본문은 설명하지 않는다. 칠십인역의 4장은 num.4.1-25 자료에 발췌가 있다.",
+   "current_opinion_ko": "두 곳을 맞추지 않고 각주로 알린다.",
+   "reconsider_if_ko": "두 나이의 관계를 각주에서 더 풀기로 할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "4:3에는 \"서른 살 이상\"으로 되어 있다.",
+     "en": "In 4:3 the age is \"thirty years old and up.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.8.25",
+   "hebrew_sha256": "207d7b00eebf2e9bb2ef64437ac44967b7bf37a119a88d218b826b6315363f5e",
+   "translations": {
+    "ko": "쉰 살부터는 그 일의 복무에서 물러나 더는 일하지 말아야 한다.",
+    "en": "From fifty years old each is to withdraw from the service of the work and is to work no more."
+   },
+   "reason_ko": "\"복무\"(צבא)와 \"일\"(עבדה)을 다 살린다. 4장도 쉰 살까지라고 한다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.26",
+   "hebrew_sha256": "de0ca47424d0bcc9f9fc0d3a6f25b0322d2dad5307c57013896250d0fbfccbc0",
+   "translations": {
+    "ko": "그는 회막에서 맡은 일을 지키며 자기 형제들을 도울 수 있으나, 일은 하지 말아야 한다. 너는 레위 사람들이 맡은 일에 관하여 그들에게 이렇게 하여라.\"",
+    "en": "He may assist his brothers in the tent of meeting in keeping charge, but he is to do no work. This is what you are to do with the Levites concerning their charges.\""
+   },
+   "reason_ko": "שׁרת는 여기서 형제들을 \"돕다\"이다. \"맡은 일을 지키다/keep charge\"는 1:53, 3:7과 맞춘다.",
+   "strongest_objection_ko": "ושׁרת는 \"도와야 한다\"로도 옮길 수 있다. 지키는 일을 하는 이는 그 자신일 수도 형제들일 수도 있다.",
+   "current_opinion_ko": "물러난 뒤에 허락된 일로 보아 \"할 수 있으나/may\"로 옮긴다.",
+   "reconsider_if_ko": "משׁמרת의 뜻을 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  }
+ ]
+}
