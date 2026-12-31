@@ -1,0 +1,414 @@
+{
+ "unit_id": "num.14.24-45",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:22:55Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.14.24-45.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.14.31",
+    "question_ko": "MT \"알게 될 것이다\"(וידעו)에서 열어 본 칠십인역은 \"물려받을 것이다\"(κληρονομήσουσι)이다."
+   },
+   {
+    "verses": "Num.14.34",
+    "question_ko": "MT의 드문 말 תנואתי에서 열어 본 칠십인역은 \"내 진노의 분노\"(τὸν θυμὸν τῆς ὀργῆς μου)이다."
+   },
+   {
+    "verses": "Num.14.36",
+    "question_ko": "WLC에는 적힌 글자(Ketiv) וילונו(\"불평하였다\")와 읽는 전통(Qere) וילינו(\"불평하게 하였다\")가 함께 있다."
+   },
+   {
+    "verses": "Num.14.45",
+    "question_ko": "열어 본 칠십인역에는 끝에 \"그들은 진영으로 돌아왔다\"(καὶ ἀπεστράφησαν εἰς τὴν παρεμβολήν)가 더 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:21:44.518062+00:00",
+    "excerpt": "Num.14.27 עד מתי לעדה הרעה הזאת אשר המה מלינים עלי את תלנות בני ישראל אשר המה מלינים עלי שמעתי ; Num.14.33 ובניכם יהיו רעים במדבר ארבעים שנה ונשאו את זנותיכם עד תם פגריכם במדבר ; Num.14.34 במספר הימים אשר תרתם את הארץ ארבעים יום יום לשנה יום לשנה תשאו את עונתיכם ארבעים שנה וידעתם את תנואתי ; Num.14.36 והאנשים אשר שלח משה לתור את הארץ וישבו וילונו עליו את כל העדה להוציא דבה על הארץ ; Num.14.44 ויעפלו לעלות אל ראש ההר וארון ברית יהוה ומשה לא משו מקרב המחנה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 14 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM14.htm",
+    "accessed_utc": "2026-12-31T12:11:17Z",
+    "excerpt": "31 καὶ κληρονομήσουσι τὴν γῆν, ἣν ὑμεῖς ἁπέστητε ἀπʼ αὐτῆς. ; 33 Οἱ δὲ υἱοὶ ὑμῶν ἔσονται νεμόμενοι ἐν τῇ ἐρήμῳ τεσσαράκοντα ἔτη ; 34 καὶ γνώσεσθε τὸν θυμὸν τῆς ὀργῆς μου. ; 44 Καὶ διαβιασάμενοι, ἀνέβησαν ἐπὶ τὴν κορυφὴν τοῦ ὄρους ; 45 καὶ ἀπεστράφησαν εἰς τὴν παρεμβολήν.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "본문은 MT를 따르고, 36절은 문맥에 맞는 읽는 전통(Qere)을 따른다. 칠십인역의 차이는 31절은 노트에, 34절과 45절은 각주에 적었다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "14:27 ko/en 보충이 다르고 노트가 맞지 않음",
+    "14:41 ko 의도/en 진행",
+    "14:44 ko \"올라갔다\""
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "14:27",
+    "14:29 ko 어색함",
+    "14:30 en 모호함",
+    "14:31 ko 어순",
+    "14:33 칠십인역 설명이 지나침",
+    "14:38 ko \"그\"",
+    "14:41 ko",
+    "14:44 각주 없음",
+    "14:45 ko 어색함"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "고침",
+    "더함",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.14.24",
+   "hebrew_sha256": "567a27d0837ac0867808d8532a88e5f67b44611a1270a02166abcb4a9a4ff2b1",
+   "translations": {
+    "ko": "그러나 내 종 갈렙은, 그에게 다른 영이 있어 나를 온전히 따랐으므로, 그가 들어갔던 땅으로 내가 그를 데려가겠다. 그의 자손이 그 땅을 차지할 것이다.",
+    "en": "But my servant Caleb, because a different spirit was with him and he followed me fully, I will bring into the land into which he went, and his offspring will possess it."
+   },
+   "reason_ko": "רוח는 11장의 \"영\"과 같은 말이다. מלא אחרי는 \"온전히 따르다\"이다.",
+   "strongest_objection_ko": "\"영\"은 여기서 마음가짐을 가리킬 수 있다.",
+   "current_opinion_ko": "\"영/spirit\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.25",
+   "hebrew_sha256": "b6cba847f0c3eb58b791aefa24a02120e08dd735cef0d046c5d1a68c11041397",
+   "translations": {
+    "ko": "아말렉 사람과 가나안 사람이 골짜기에 살고 있다. 너희는 내일 돌아서서 갈대 바다 길을 따라 광야로 떠나라.\"",
+    "en": "Now the Amalekites and the Canaanites live in the valley. Tomorrow turn and set out for the wilderness, by the way of the Sea of Reeds.\""
+   },
+   "reason_ko": "ים סוף는 출애굽기와 맞추어 \"갈대 바다/Sea of Reeds\"로 옮긴다.",
+   "strongest_objection_ko": "45절에서는 이들이 산지에 산다고 하여 \"골짜기\"와 달라 보인다.",
+   "current_opinion_ko": "차이를 고치지 않고 그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.26",
+   "hebrew_sha256": "940742080c8783db0a7a475a03fcfd88f28d3bd374e6e5e64dac3565c3dbf5d9",
+   "translations": {
+    "ko": "여호와께서 모세와 아론에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses and to Aaron, saying,"
+   },
+   "reason_ko": "새 말씀 단락이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.27",
+   "hebrew_sha256": "0e90562a95cbbb9f645c33ce1f2eff7bf63b69dff2f02c06123ee308bdff5db8",
+   "translations": {
+    "ko": "\"내게 불평하는 이 악한 회중을 언제까지 그대로 두겠느냐? 이스라엘 자손이 내게 불평하는 그 불평을 내가 들었다.",
+    "en": "\"How long must I bear with this evil congregation that grumbles against me? I have heard the grumblings of the children of Israel, which they grumble against me."
+   },
+   "reason_ko": "히브리어는 \"언제까지 이 악한 회중에게…\"로 문장이 다 끝나지 않는다. \"불평하다\"가 거듭 나온다.",
+   "strongest_objection_ko": "ko의 \"그대로 두다\"와 en의 \"bear with\"는 히브리어에 없는 보충이다.",
+   "current_opinion_ko": "두 보충은 같은 뜻으로, 여호와께서 참으시는 기간을 묻는 말로 이해한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.28",
+   "hebrew_sha256": "239a2a38e810f12c38810fa2974ad2265db60b51831fa179ccfa7114512801b2",
+   "translations": {
+    "ko": "그들에게 말하여라. '여호와의 말이다. 내가 살아 있음을 두고 맹세한다. 너희가 내 귀에 들리게 말한 그대로 내가 너희에게 행하겠다.",
+    "en": "Say to them: 'As surely as I live, declares YHWH, just as you have spoken in my ears, so I will do to you."
+   },
+   "reason_ko": "2절의 \"이 광야에서 죽었더라면\"을 그대로 되돌리는 말씀이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.29",
+   "hebrew_sha256": "d2f85051f7292732d1a6b36462b70be7649bd3bf1c588bbeb5f12c3eb7c3adde",
+   "translations": {
+    "ko": "이 광야에서 너희의 주검이 쓰러질 것이다. 스무 살 이상으로 점검받은 너희 모두, 너희의 수대로 모두, 곧 나에게 불평한 이들이다.",
+    "en": "In this wilderness your corpses will fall, all of you who were mustered, your whole number, from twenty years old and upward, who have grumbled against me."
+   },
+   "reason_ko": "פקדיכם은 1장의 \"점검받은 사람/mustered\"과 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.30",
+   "hebrew_sha256": "307b039bf76d827ed3de25a4b1413b1d158e25ff9dd5039c343c21d81a4cdfc0",
+   "translations": {
+    "ko": "너희는, 내가 너희를 살게 하겠다고 손을 들어 맹세한 그 땅에 결코 들어가지 못할 것이다. 여분네의 아들 갈렙과 눈의 아들 여호수아만은 들어갈 것이다.",
+    "en": "You will certainly not come into the land where I swore with raised hand that I would settle you, except Caleb son of Jephunneh and Joshua son of Nun."
+   },
+   "reason_ko": "\"손을 들다\"는 맹세하는 몸짓이다. \"맹세\"를 보충하여 뜻을 밝혔다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.31",
+   "hebrew_sha256": "08bfd5910332e32fd67048b3b170ccc8f8a95fce41043f570a7295bd5e1ddce2",
+   "translations": {
+    "ko": "약탈물이 될 것이라고 너희가 말한 너희의 어린것들은 내가 데리고 들어가겠다. 그들은 너희가 물리친 그 땅을 알게 될 것이다.",
+    "en": "But your little ones, who you said would become plunder, I will bring in, and they will know the land that you have rejected."
+   },
+   "reason_ko": "3절의 말을 되돌린다. מאס는 11:20과 같이 \"물리치다/reject\"이다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"알게 되다\" 대신 \"물려받다\"(κληρονομήσουσι)이다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.32",
+   "hebrew_sha256": "e1c667b9acc4be48462653fef7e9d867b0f0f99eff9a543ddc5295847a5d6d85",
+   "translations": {
+    "ko": "그러나 너희, 너희의 주검은 이 광야에서 쓰러질 것이다.",
+    "en": "But as for you, your corpses will fall in this wilderness."
+   },
+   "reason_ko": "29절을 되풀이하며 \"너희\"를 강조한다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.33",
+   "hebrew_sha256": "7a217808193038aab1101d246dc6947cacdf1e36b73decc9aca1c18ad4e6b618",
+   "translations": {
+    "ko": "너희의 자녀들은 사십 년 동안 광야에서 양치기로 지내며, 너희의 주검이 광야에서 다 없어질 때까지 너희의 음행을 짊어질 것이다.",
+    "en": "And your children will be shepherds in the wilderness for forty years, and they will bear your whoring, until your corpses come to an end in the wilderness."
+   },
+   "reason_ko": "זנות는 \"음행\"이며 여기서는 여호와를 저버린 것을 비유한다. נשׂא는 그 결과를 \"짊어지다\"이다.",
+   "strongest_objection_ko": "רעים 대신 \"떠돌다\"로 읽어야 한다는 견해가 있을 수 있다. 열어 본 칠십인역의 νεμόμενοι는 \"풀을 뜯다, 먹고 살다\"의 뜻이어서 MT를 부분적으로만 뒷받침한다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"음행\"은 여호와를 저버린 것을 가리키는 비유이다.",
+     "en": "\"Whoring\" is a figure for unfaithfulness to YHWH."
+    }
+   ]
+  },
+  {
+   "id": "Num.14.34",
+   "hebrew_sha256": "9f081ca6bd1971264fb93fd0c0dbaf3addd45601472ebbfdf492db4a18f4c1ff",
+   "translations": {
+    "ko": "너희가 그 땅을 살펴본 날수, 사십 일의 하루를 한 해로, 하루를 한 해로 쳐서, 너희는 사십 년 동안 너희의 죄악을 짊어질 것이다. 그래서 너희는 내가 등 돌리는 것이 어떤 것인지 알게 될 것이다.",
+    "en": "According to the number of the days that you explored the land, forty days, a year for each day, a year for each day, you will bear your guilt for forty years, and you will know what it is for me to turn away."
+   },
+   "reason_ko": "יום לשׁנה의 되풀이를 둘 다 옮겼다. 13:25의 40일과 이어진다.",
+   "strongest_objection_ko": "תנואתי는 드문 말이며 \"내가 물리침\" 또는 \"나를 거스름\"으로 이해된다.",
+   "current_opinion_ko": "\"등 돌리다/turn away\"로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "תנואה의 뜻에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"내가 등 돌리는 것\"으로 옮긴 히브리어의 뜻은 확실하지 않다. 열어 본 칠십인역에는 \"내 진노의 분노\"로 되어 있다.",
+     "en": "The meaning of the Hebrew for \"for me to turn away\" is uncertain. The Septuagint text consulted has \"the fury of my anger.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.14.35",
+   "hebrew_sha256": "e15cc073a6709c64b80552926879a023c38817c342c3c4935b8840656d6f2451",
+   "translations": {
+    "ko": "나 여호와가 말하였다. 나를 거슬러 모인 이 악한 온 회중에게 내가 반드시 이렇게 행하겠다. 그들은 이 광야에서 끝이 나고, 거기서 죽을 것이다.'\"",
+    "en": "I, YHWH, have spoken. Surely this is what I will do to all this evil congregation who have gathered against me: in this wilderness they will come to an end, and there they will die.'\""
+   },
+   "reason_ko": "אם לא는 강한 긍정의 맹세이다. \"악한 회중\"은 27절과 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.36",
+   "hebrew_sha256": "25a59e93cae2e852d2080dd2a60b5a0393f202488fbf6a81f6146f5da886cee3",
+   "translations": {
+    "ko": "모세가 그 땅을 살펴보라고 보낸 사람들, 곧 돌아와서 그 땅에 관한 나쁜 소문을 퍼뜨려 온 회중이 모세에게 불평하게 한 사람들,",
+    "en": "As for the men whom Moses had sent to explore the land, who came back and made the whole congregation grumble against him by spreading a bad report about the land,"
+   },
+   "reason_ko": "37절까지 한 문장이다. \"나쁜 소문\"은 13:32와 같은 말(דבה)이다. ko는 \"그에게\"를 \"모세에게\"로 밝혔다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "읽는 전통(Qere)을 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "적힌 글자(Ketiv)는 וילונו(\"불평하였다\"), 읽는 전통(Qere)은 וַיַּלִּינוּ(\"불평하게 하였다\")이다. 뒤에 목적어 \"온 회중을\"이 있어 Qere를 따른다."
+  },
+  {
+   "id": "Num.14.37",
+   "hebrew_sha256": "c626321b0bddbe9010c031f09525e5cbba74acde839ad38bf6433d0c82b61b62",
+   "translations": {
+    "ko": "그 땅에 관하여 악한 소문을 퍼뜨린 그 사람들은 여호와 앞에서 재앙으로 죽었다.",
+    "en": "those men who had spread the evil report about the land died by the plague before YHWH."
+   },
+   "reason_ko": "מגפה는 \"재앙/plague\"이다. 여기서는 דבה에 \"악한\"(רעה)이 붙는다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.38",
+   "hebrew_sha256": "989d40737a4d64298b3698a221d524a2d150493badb6a77ee78c1f30b035f121",
+   "translations": {
+    "ko": "그 땅을 살펴보러 갔던 그 사람들 가운데 눈의 아들 여호수아와 여분네의 아들 갈렙만 살아남았다.",
+    "en": "Of those men who had gone to explore the land, only Joshua son of Nun and Caleb son of Jephunneh remained alive."
+   },
+   "reason_ko": "\"만/only\"은 문맥에서 보충했다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.39",
+   "hebrew_sha256": "907ed80984eb9f5bbe8e2b8f71fb6bf9e5dea00cc8a35b53798cf5a960f1586c",
+   "translations": {
+    "ko": "모세가 이 말씀을 이스라엘의 모든 자손에게 전하니, 백성이 몹시 슬퍼하였다.",
+    "en": "When Moses spoke these words to all the children of Israel, the people mourned greatly."
+   },
+   "reason_ko": "התאבל은 죽음을 애도하듯 슬퍼하는 것이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.40",
+   "hebrew_sha256": "3700b42a67f79cce9554f18029ff80ac42a76075614c631bf5a784fd39eeca0f",
+   "translations": {
+    "ko": "그들은 아침 일찍 일어나 산지 꼭대기로 올라가며 말하였다. \"우리가 여기 있습니다. 여호와께서 말씀하신 곳으로 올라가겠습니다. 우리가 죄를 지었기 때문입니다.\"",
+    "en": "They rose early in the morning and went up toward the top of the hill country, saying, \"Here we are. We will go up to the place that YHWH has spoken of, for we have sinned.\""
+   },
+   "reason_ko": "ההר는 13:17과 같이 \"산지\"이다.",
+   "strongest_objection_ko": "כי는 \"참으로\"로도 읽을 수 있다.",
+   "current_opinion_ko": "ko는 문장을 나누었고 en은 for로 옮겼다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.41",
+   "hebrew_sha256": "6b00ce6b50286557d2a6fd5d6d4f16922a0ebaa253a4c35fc1824dd4cdab92e4",
+   "translations": {
+    "ko": "모세가 말하였다. \"여러분은 어찌하여 여호와의 명령을 어기고 있습니까? 이 일은 잘되지 않을 것입니다.",
+    "en": "But Moses said, \"Why are you overstepping the command of YHWH? It will not succeed."
+   },
+   "reason_ko": "פי יהוה는 \"여호와의 입\", 곧 명령이다. 여성 대명사 היא는 이 일 전체를 가리킨다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.42",
+   "hebrew_sha256": "02c570d2d4a3c98847cc6b6cb146770757b22d721ded92257dbd4466c654e91c",
+   "translations": {
+    "ko": "올라가지 마십시오. 여호와께서 여러분 가운데 계시지 않으니, 여러분이 원수들 앞에서 패하지 않도록 하십시오.",
+    "en": "Do not go up, for YHWH is not among you, so that you will not be struck down before your enemies."
+   },
+   "reason_ko": "נגף는 \"치다, 패하게 하다\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.43",
+   "hebrew_sha256": "48f9ebf7b073ca0e4444e1f46763ab7f353cc8bcd185ad3b4a97cb9d84ed33c3",
+   "translations": {
+    "ko": "아말렉 사람과 가나안 사람이 거기 여러분 앞에 있으니, 여러분은 칼에 쓰러질 것입니다. 여러분이 여호와를 따르지 않고 돌아섰으므로, 여호와께서 여러분과 함께하지 않으실 것입니다.\"",
+    "en": "For the Amalekites and the Canaanites are there before you, and you will fall by the sword. Because you have turned back from following YHWH, YHWH will not be with you.\""
+   },
+   "reason_ko": "\"칼에 쓰러지다\"는 3절의 두려움과 같은 말이다.",
+   "strongest_objection_ko": "כי על כן은 앞 절에 걸릴 수도 있다.",
+   "current_opinion_ko": "뒤에 걸리는 까닭으로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.44",
+   "hebrew_sha256": "e8973b43349e02737424402fd24889a96404594d1c519e26d32a927e798182ee",
+   "translations": {
+    "ko": "그런데도 그들은 고집을 부려 산지 꼭대기로 올라가려 하였다. 그러나 여호와의 언약궤와 모세는 진영을 떠나지 않았다.",
+    "en": "Yet they presumed to go up to the top of the hill country; but the ark of the covenant of YHWH and Moses did not move from within the camp."
+   },
+   "reason_ko": "עפל은 드문 말로 \"부풀다\"에서 온 것으로 보이며, \"고집을 부리다/presume\"로 옮겼다.",
+   "strongest_objection_ko": "뜻이 확실하지 않다. 열어 본 칠십인역은 \"억지로 밀고 나아가\"(διαβιασάμενοι)이다.",
+   "current_opinion_ko": "문맥에 맞는 뜻으로 옮긴다.",
+   "reconsider_if_ko": "עפל의 어원에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"고집을 부려\"로 옮긴 히브리어의 뜻은 확실하지 않다.",
+     "en": "The meaning of the Hebrew for \"presumed\" is uncertain."
+    }
+   ]
+  },
+  {
+   "id": "Num.14.45",
+   "hebrew_sha256": "4bce5088c6e7b1c01851aa31c13b2155336c0018f8895288df7e4fe4a959b3d3",
+   "translations": {
+    "ko": "그 산지에 살던 아말렉 사람과 가나안 사람이 내려와 그들을 치고, 호르마에 이르기까지 쳐부수었다.",
+    "en": "Then the Amalekites and the Canaanites who lived in that hill country came down and struck them, and beat them down as far as Hormah."
+   },
+   "reason_ko": "두 동사(치다, 부수다)를 모두 옮겼다. 호르마는 여기서 관사가 붙어 있다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그들은 진영으로 돌아왔다\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"and they returned to the camp.\""
+    }
+   ]
+  }
+ ]
+}
