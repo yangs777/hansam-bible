@@ -1,0 +1,353 @@
+{
+ "unit_id": "num.3.1-17",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:46:15Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.3.1-17.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.3.4",
+    "question_ko": "MT \"아버지 아론의 앞에서/생전에\"(על־פני)에서 열어 본 칠십인역은 \"아버지 아론과 함께\"(μετὰ)이다."
+   },
+   {
+    "verses": "Num.3.7",
+    "question_ko": "MT \"온 회중\"에서 열어 본 칠십인역은 \"이스라엘 자손\"이다."
+   },
+   {
+    "verses": "Num.3.9",
+    "question_ko": "MT \"그에게\"(לו)에서 열어 본 칠십인역은 \"나에게\"(μοι)이다."
+   },
+   {
+    "verses": "Num.3.10",
+    "question_ko": "열어 본 칠십인역에는 \"증언의 장막을 맡도록\"과 \"제단에 관한 모든 일과 휘장 안의 일\"이 더 있다."
+   },
+   {
+    "verses": "Num.3.12",
+    "question_ko": "열어 본 칠십인역에는 \"그들은 그들의 몸값이 될 것이다\"(λύτρα αὐτῶν ἔσονται)가 더 있다."
+   },
+   {
+    "verses": "Num.3.16",
+    "question_ko": "열어 본 칠십인역은 \"모세와 아론이\" 점검하였다고 한다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:43:06.220590+00:00",
+    "excerpt": "Num.3.4 וימת נדב ואביהוא לפני יהוה בהקרבם אש זרה לפני יהוה במדבר סיני ובנים לא היו להם ויכהן אלעזר ואיתמר על פני אהרן אביהם ; Num.3.7 ושמרו את משמרתו ואת משמרת כל העדה לפני אהל מועד לעבד את עבדת המשכן ; Num.3.9 ונתתה את הלוים לאהרן ולבניו נתונם נתונם המה לו מאת בני ישראל ; Num.3.10 ואת אהרן ואת בניו תפקד ושמרו את כהנתם והזר הקרב יומת ; Num.3.12 ואני הנה לקחתי את הלוים מתוך בני ישראל תחת כל בכור פטר רחם מבני ישראל והיו לי הלוים ; Num.3.16 ויפקד אתם משה על פי יהוה כאשר צוה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 3 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM03.htm",
+    "accessed_utc": "2026-12-31T04:38:17Z",
+    "excerpt": "4 καὶ ἱεράτευσεν Ἐλεάζαρ καὶ Ἰθάμαρ μετὰ Ἀαρὼν τοῦ πατρὸς αὐτῶν. ; 7 καὶ τὰς φυλακὰς τῶν υἱῶν Ἰσραὴλ ἔναντι τῆς σκηνῆς τοῦ μαρτυρίου ; 9 δεδομένοι δόμα οὗτοί μοι εἰσὶν ἀπὸ τῶν υἱῶν Ἰσραήλ. ; 10 καταστήσεις ἐπὶ τῆς σκηνῆς τοῦ μαρτυρίου· καὶ φυλάξουσι τὴν ἱερατείαν αὐτῶν, καὶ πάντα τὰ κατὰ τὸν βωμὸν, καὶ ἔσω τοῦ καταπετάσματος· ; 12 λύτρα αὐτῶν ἔσονται, καὶ ἔσονται ἐμοὶ οἱ Λευῖται. ; 16 Καὶ ἐπεσκέψαντο αὐτοὺς Μωυσῆς καὶ Ἀαρὼν διὰ φωνῆς Κυρίου",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 9, 10, 12절의 차이는 각주로 알린다. 10절과 12절의 긴 본문은 비슷한 다른 구절에 맞춘 것일 수 있으나 확정하지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "3:13 노트의 횟수가 틀림",
+    "3:10 각주 ko/en이 다름",
+    "3:12-13 ko/en 시제"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "3:13 노트의 횟수",
+    "3:10 각주",
+    "3:12-13 \"내 것이다\"",
+    "3:12 각주 \"그 몸값\"",
+    "3:12 강조가 ko에 없음"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.3.1",
+   "hebrew_sha256": "bed0dab6efcdf72e8a62c1191b89d89875592caba121f8471231c3149cb162ea",
+   "translations": {
+    "ko": "여호와께서 시내산에서 모세와 말씀하시던 때에 아론과 모세의 계보는 이러하다.",
+    "en": "These are the generations of Aaron and Moses at the time when YHWH spoke with Moses on Mount Sinai."
+   },
+   "reason_ko": "ביום은 글자대로 \"~하시던 날에\"이며 여기서는 때를 말한다.",
+   "strongest_objection_ko": "제목에는 모세도 있으나 이어지는 이름은 아론의 아들들뿐이다. \"계보\" 대신 \"내력\"으로 옮길 수도 있다.",
+   "current_opinion_ko": "본문의 말을 고치지 않고 \"아론과 모세의 계보\"로 둔다.",
+   "reconsider_if_ko": "תולדת를 책 전체에서 한 말로 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.2",
+   "hebrew_sha256": "47a23c61bb2050eb13399b12ee34edc12b334f05f4035f05d48c0d6fbe7d5ba2",
+   "translations": {
+    "ko": "아론의 아들들의 이름은 이러하다. 맏아들은 나답이고, 그다음은 아비후와 엘르아살과 이다말이다.",
+    "en": "These are the names of the sons of Aaron: Nadab the firstborn, and Abihu, Eleazar, and Ithamar."
+   },
+   "reason_ko": "이름 표기는 출 6:23, 28:1과 같다.",
+   "strongest_objection_ko": "\"그다음은\"은 히브리어에 없다.",
+   "current_opinion_ko": "한국어 문장을 이으려고 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.3",
+   "hebrew_sha256": "3da2244b986faee900a202e5344c74ae96a0d9b27cb555f010714fa9d2ec9c86",
+   "translations": {
+    "ko": "이것이 아론의 아들들, 곧 기름 부음을 받고 제사장으로 섬기도록 직분을 맡은 제사장들의 이름이다.",
+    "en": "These are the names of the sons of Aaron, the anointed priests, who were ordained to serve as priests."
+   },
+   "reason_ko": "\"손을 채우다\"는 직분을 맡긴다는 관용 표현이다(출 28:41).",
+   "strongest_objection_ko": "히브리어의 주어는 \"그가\"이며, 그가 모세인지 아론인지 적혀 있지 않다.",
+   "current_opinion_ko": "주어를 드러내지 않는 말로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"그가 그들의 손을 채워 제사장으로 섬기게 한\".",
+     "en": "Hebrew \"whose hand he filled to serve as priests.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.3.4",
+   "hebrew_sha256": "8fad1ee5c3c67b10b955f46d8f5a38b500d0e23e12153e4657350e51321f52e8",
+   "translations": {
+    "ko": "나답과 아비후는 시내 광야에서 여호와 앞에 다른 불을 드리다가 여호와 앞에서 죽었다. 그들에게는 아들이 없었다. 그래서 엘르아살과 이다말이 아버지 아론이 살아 있는 동안 제사장으로 섬겼다.",
+    "en": "Nadab and Abihu died before YHWH when they presented strange fire before YHWH in the wilderness of Sinai, and they had no sons. So Eleazar and Ithamar served as priests in the lifetime of Aaron their father."
+   },
+   "reason_ko": "\"다른 불/strange fire\"은 레 10:1과 같다. 두 번 나오는 \"여호와 앞\"을 다 살린다.",
+   "strongest_objection_ko": "על־פני는 \"아버지 아론 앞에서, 그의 감독 아래\"로도 이해할 수 있다. 열어 본 칠십인역은 \"아버지 아론과 함께\"(μετὰ)이다.",
+   "current_opinion_ko": "\"살아 있는 동안\"을 본문에 두고 다른 뜻은 각주로 둔다.",
+   "reconsider_if_ko": "같은 표현의 다른 용례를 모아 뜻을 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"살아 있는 동안\"으로 옮긴 말은 \"앞에서\"로도 이해할 수 있다.",
+     "en": "Or \"in the presence of Aaron their father.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.3.5",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "6-10절의 말씀을 여는 말이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.6",
+   "hebrew_sha256": "4c21be1e3966b4cde4afd5b1cb26362add2bb6c0f0117a5925e9c1ff75153321",
+   "translations": {
+    "ko": "\"레위 지파를 가까이 오게 하여 제사장 아론 앞에 세워라. 그들이 그를 섬겨야 한다.",
+    "en": "\"Bring the tribe of Levi near and have it stand before Aaron the priest, and they are to minister to him."
+   },
+   "reason_ko": "히브리어는 지파를 단수로 받다가 \"그들이 섬겨야 한다\"는 복수로 바뀐다. 영어는 이를 살렸다.",
+   "strongest_objection_ko": "שׁרת를 \"시중들다, 돕다\"로 옮길 수도 있다.",
+   "current_opinion_ko": "1:50과 같은 동사이므로 \"섬기다\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.7",
+   "hebrew_sha256": "f9f74877db3e96df35515be2647577492cf1fa3df513c978d78becfbefb9b031",
+   "translations": {
+    "ko": "그들은 회막 앞에서 아론이 맡은 일과 온 회중이 맡은 일을 지켜, 성막의 일을 하여야 한다.",
+    "en": "They are to keep his charge and the charge of the whole congregation before the tent of meeting, doing the service of the tabernacle."
+   },
+   "reason_ko": "משׁמרת는 맡아 지키는 일이다. 1:53의 \"맡은 일을 지키다/keep charge\"와 맞춘다. 한국어는 \"그의\"를 아론으로 밝힌다.",
+   "strongest_objection_ko": "\"아론을 위하여, 온 회중을 위하여 맡은 일\"로도 이해할 수 있다.",
+   "current_opinion_ko": "글자대로 \"~의 맡은 일\"로 둔다.",
+   "reconsider_if_ko": "משׁמרת의 소유 관계를 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.8",
+   "hebrew_sha256": "e8ed46afa410f00fef0b1ff8b6a4580cac5a3fff5c484e65b2f06dd8bda6f421",
+   "translations": {
+    "ko": "그들은 회막의 모든 기구를 지키고 이스라엘 자손이 맡은 일을 지켜, 성막의 일을 하여야 한다.",
+    "en": "They are to keep all the furnishings of the tent of meeting and the charge of the children of Israel, doing the service of the tabernacle."
+   },
+   "reason_ko": "앞 절과 짝을 이룬다. 한 동사 \"지키다\"가 기구와 맡은 일을 함께 받는다.",
+   "strongest_objection_ko": "기구에는 \"돌보다\"가 더 자연스러울 수 있다.",
+   "current_opinion_ko": "같은 동사를 그대로 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.9",
+   "hebrew_sha256": "016b037221c3d6c065a8a49a940d1ff793dcb7b6c62d9ba668abe90710ce5b56",
+   "translations": {
+    "ko": "너는 레위 사람들을 아론과 그의 아들들에게 주어라. 그들은 이스라엘 자손에게서 나와 그에게 온전히 주어진 사람들이다.",
+    "en": "You are to give the Levites to Aaron and to his sons; they are wholly given to him from among the children of Israel."
+   },
+   "reason_ko": "נתונם נתונם \"주어진 이들, 주어진 이들\"은 되풀이하여 뜻을 굳힌다. \"온전히/wholly\"로 옮긴다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"그에게\"가 아니라 \"나에게\"(μοι)이다. 8:16에 \"나에게\"로 된 비슷한 말이 있다.",
+   "current_opinion_ko": "MT를 본문에 두고 다른 읽기는 각주로 둔다.",
+   "reconsider_if_ko": "\"나에게\"를 지지하는 다른 증거를 직접 볼 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그에게\"가 \"나에게\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"to me\" instead of \"to him.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.3.10",
+   "hebrew_sha256": "7db270eebb7952362fb75c98e9f66247fc742333f37f8aa4b596eec333f10367",
+   "translations": {
+    "ko": "너는 아론과 그의 아들들을 세워 제사장 직분을 지키게 하여라. 제사장이 아닌 사람이 가까이 오면 죽임을 당해야 한다.\"",
+    "en": "Aaron and his sons you are to appoint, and they are to keep their priesthood. Any outsider who comes near is to be put to death.\""
+   },
+   "reason_ko": "פקד가 여기서는 \"점검하다\"가 아니라 직무에 \"세우다\"이다. זר는 문맥에 따라 \"제사장이 아닌 사람\"이다(1:51에서는 레위 사람이 아닌 이).",
+   "strongest_objection_ko": "זר를 1:51과 한 말로 통일할 수도 있다.",
+   "current_opinion_ko": "제사장 직분을 말하는 자리이므로 구별한다. 영어는 outsider로 통일한다.",
+   "reconsider_if_ko": "זר를 책 전체에서 한 말로 통일할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"증언의 장막을 맡도록\"과 \"제단에 관한 모든 일과 휘장 안의 일을\"이 더 있다.",
+     "en": "The Septuagint text consulted adds \"over the tent of testimony\" and \"and everything concerning the altar and what is inside the veil.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.3.11",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "12-13절의 말씀을 여는 말이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.12",
+   "hebrew_sha256": "c1fb7b1ac542b560de792aff0304dae19ad5d56d74feea326d49ce3b41cb3576",
+   "translations": {
+    "ko": "\"보라, 바로 내가 이스라엘 자손 가운데서 태를 처음 열고 나온 모든 맏이를 대신하여, 이스라엘 자손 가운데서 레위 사람들을 데려왔다. 레위 사람들은 내 것이 될 것이다.",
+    "en": "\"As for me, see, I have taken the Levites from among the children of Israel in place of every firstborn that first opens the womb among the children of Israel. The Levites are to be mine,"
+   },
+   "reason_ko": "\"태를 처음 여는 것\"은 출 13:2의 말과 맞춘다. 앞의 \"나\"를 힘주어 말한다.",
+   "strongest_objection_ko": "이미 데려왔다고 말하므로 והיו לי를 \"내 것이다\"로도 옮길 수 있다.",
+   "current_opinion_ko": "동사 형태에 따라 \"내 것이 될 것이다/are to be mine\"으로 옮기고 13절도 그렇게 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그들은 그들의 몸값이 될 것이다\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"they will be their ransom.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.3.13",
+   "hebrew_sha256": "a54d05a44c1da509985e46ab2a30bb026c4b8621b7ce21900ff099a204efee0c",
+   "translations": {
+    "ko": "모든 맏이가 내 것이기 때문이다. 내가 이집트 땅에서 모든 맏이를 치던 날에, 이스라엘의 모든 맏이를 사람부터 짐승까지 나에게 거룩히 구별하였다. 그들은 내 것이 될 것이다. 나는 여호와이다.\"",
+    "en": "for every firstborn is mine. On the day I struck down every firstborn in the land of Egypt, I set apart as holy to me every firstborn in Israel, from people to animals. They are to be mine; I am YHWH.\""
+   },
+   "reason_ko": "출 12:12, 13:2의 말과 맞춘다. 세 번 나오는 \"모든 맏이\"를 다 살린다.",
+   "strongest_objection_ko": "\"그들은 나 여호와의 것이 될 것이다\"로 끊어 읽을 수도 있다.",
+   "current_opinion_ko": "악센트가 \"내 것이 될 것이다\"와 \"나는 여호와이다\"를 나누므로 두 문장으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.14",
+   "hebrew_sha256": "ae21f5a1b19bd1a68799583f69d0c8146130de9dd267c0bacf2d1765aca5b209",
+   "translations": {
+    "ko": "여호와께서 시내 광야에서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses in the wilderness of Sinai, saying,"
+   },
+   "reason_ko": "새 명령이 시작된다. 장소를 다시 말한다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.15",
+   "hebrew_sha256": "73f13eabc33c167a2172fb8d21fbe2f6bc57ce5fd624cdc47331b6e47cae367c",
+   "translations": {
+    "ko": "\"레위 자손을 조상의 집안과 가문에 따라 점검하여라. 태어난 지 한 달 이상 된 모든 남자를 점검하여라.\"",
+    "en": "\"Muster the sons of Levi by their ancestral houses, by their clans; every male from a month old and up you are to muster.\""
+   },
+   "reason_ko": "다른 지파는 스무 살부터(1:3), 레위는 한 달부터 센다. 두 번 나오는 \"점검하다\"를 살린다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.16",
+   "hebrew_sha256": "a598d536472afe40cf5798b5a3ee224083138bb76edc39720b2fef8fa6752120",
+   "translations": {
+    "ko": "모세는 여호와의 말씀에 따라, 명령받은 대로 그들을 점검하였다.",
+    "en": "So Moses mustered them according to the word of YHWH, as he had been commanded."
+   },
+   "reason_ko": "על־פי는 \"~의 입(말씀)에 따라\"이다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"모세와 아론\"이 점검하였다고 한다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "39절에서 아론을 함께 적은 까닭을 다룰 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.17",
+   "hebrew_sha256": "8b08c16b6ff692a1e8644e120444f45049e90c18c38d4a6a45fd7921476c22fc",
+   "translations": {
+    "ko": "레위의 아들들은 그 이름대로 이러하였다. 게르손과 고핫과 므라리이다.",
+    "en": "These were the sons of Levi by their names: Gershon and Kohath and Merari."
+   },
+   "reason_ko": "이름 표기는 출 6:16과 같다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
