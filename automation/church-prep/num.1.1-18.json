@@ -1,0 +1,367 @@
+{
+ "unit_id": "num.1.1-18",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:40:31Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.1.1-18.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.1.2",
+    "question_ko": "MT \"이스라엘 자손의 온 회중\"에서 열어 본 칠십인역은 \"이스라엘의 온 회중\"이다. 또 \"모든 남자\"는 칠십인역에서 3절 첫머리에 놓인다."
+   },
+   {
+    "verses": "Num.1.14",
+    "question_ko": "MT \"드우엘\"에서 열어 본 칠십인역은 \"라구엘\"(Ῥαγουήλ)이다."
+   },
+   {
+    "verses": "Num.1.16",
+    "question_ko": "Ketiv קריאי 대 Qere קרואי. 열어 본 칠십인역은 ἐπίκλητοι \"부름받은 이들\"이다."
+   },
+   {
+    "verses": "Num.1.18",
+    "question_ko": "열어 본 칠십인역에는 \"모든 남자\"(πᾶν ἀρσενικὸν)가 더 있다. 날짜에도 ἔτους(해의)가 더 있어 \"둘째 해의 그 달 초하루\"로도 읽을 수 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:38:12.543237+00:00",
+    "excerpt": "Num.1.2 שאו את ראש כל עדת בני ישראל למשפחתם לבית אבתם במספר שמות כל זכר לגלגלתם ; Num.1.14 לגד אליסף בן דעואל ; Num.1.16 אלה קריאי העדה נשיאי מטות אבותם ראשי אלפי ישראל הם ; Num.1.18 ואת כל העדה הקהילו באחד לחדש השני ויתילדו על משפחתם לבית אבתם במספר שמות מבן עשרים שנה ומעלה לגלגלתם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 1 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM01.htm",
+    "accessed_utc": "2026-12-31T04:38:17Z",
+    "excerpt": "2 λάβετε ἀρχὴν πάσης συναγωγῆς Ἰσραὴλ κατὰ συγγενείας ; 3 πᾶς ἄρσην ἀπὸ εἰκοσαετοῦς καὶ ἐπάνω ; 14 Τῶν Γὰδ, Ἐλισὰφ υἱὸς Ῥαγουήλ. ; 16 Οὗτοι ἐπίκλητοι τῆς συναγωγῆς, ἄρχοντες τῶν φυλῶν κατὰ πατριὰς αὐτῶν, χιλίαρχοι Ἰσραήλ εἰσι. ; 18 ἐν μιᾷ τοῦ μηνὸς τοῦ δευτέρου ἔτους ; 18 πᾶν ἀρσενικὸν κατὰ κεφαλὴν αὐτῶν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따르고 16절은 Qere를 따른다. 14절의 이름 차이는 각주로 알린다. 2절의 차이는 뜻을 크게 바꾸지 않는다. 18절 날짜는 1절과 맞는 MT의 \"둘째 달\"을 따른다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "1:3 각주 ko/en이 다름",
+    "1:2 ko \"세어라\"가 두 번",
+    "1:2 각주 머리/skulls",
+    "1:2 칠십인역 3절 발췌 없음",
+    "1:10 en sons of Joseph"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "발췌를 더함",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "1:18 칠십인역 날짜 설명과 평가",
+    "1:2 칠십인역 3절 발췌 없음",
+    "1:17 ko \"이름이 지명된\"",
+    "1:2 ko \"세어라\"가 두 번",
+    "1:2 각주 직역 수준"
+   ],
+   "fixed": [
+    "고침",
+    "발췌를 더함",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.1.1",
+   "hebrew_sha256": "563247fba6ead11683d96ac220f975b8f7139dd9866d593efd8e357ba3538e48",
+   "translations": {
+    "ko": "이집트 땅에서 나온 뒤 둘째 해 둘째 달 초하루에, 여호와께서 시내 광야의 회막에서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses in the wilderness of Sinai, in the tent of meeting, on the first day of the second month, in the second year after they came out of the land of Egypt, saying,"
+   },
+   "reason_ko": "장소 둘과 날짜를 모두 살렸다. 히브리어의 순서는 장소가 먼저이고 날짜가 뒤인데, 한국어는 때를 앞에 둔다.",
+   "strongest_objection_ko": "한국어에서 \"그들이\"가 드러나지 않는다.",
+   "current_opinion_ko": "한국어에서는 누가 나왔는지 문맥으로 분명하므로 줄인다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.2",
+   "hebrew_sha256": "7984a4d650c68c122a99175f106e33ae5d48a1cf4ea4d89075cf34f4a7957f1f",
+   "translations": {
+    "ko": "\"너희는 이스라엘 자손의 온 회중을 그 가문과 조상의 집안에 따라, 모든 남자의 이름을 적어 한 사람 한 사람 세어라.",
+    "en": "\"Take the count of the whole congregation of the children of Israel, by their clans, by their ancestral houses, listing the names of every male, head by head."
+   },
+   "reason_ko": "\"머리를 들다\"(נשׂא ראשׁ)는 수를 센다는 관용 표현이다(출 30:12). 명령은 복수로, 모세와 아론에게 한다(3절).",
+   "strongest_objection_ko": "\"이름의 수에 따라\"(במספר שמות)를 \"이름을 적어\"로 옮기면 적는다는 말을 더한 것이다.",
+   "current_opinion_ko": "이름을 하나씩 헤아린다는 뜻을 살리되 직역은 각주로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"이름의 수에 따라, 모든 남자를 그 머리대로\".",
+     "en": "Hebrew \"by the number of names, every male by their heads\" (literally \"skulls\")."
+    }
+   ]
+  },
+  {
+   "id": "Num.1.3",
+   "hebrew_sha256": "ccbb8a00b7f0b7cdab5bb3429bfe28e1be8c939871f47d673db728d40f0473e4",
+   "translations": {
+    "ko": "이스라엘에서 군대에 나갈 수 있는 스무 살 이상인 사람을 모두, 너와 아론이 부대별로 점검하여라.",
+    "en": "From twenty years old and up, all in Israel who go out to the army, you and Aaron are to muster them by their divisions."
+   },
+   "reason_ko": "פקד는 출 30:12과 같이 \"점검하다/muster\"로, צבאות은 출 12:41과 같이 \"부대/divisions\"로 옮긴다.",
+   "strongest_objection_ko": "יצא צבא는 \"군대에 나가는 사람\"이며 \"나갈 수 있는\"은 풀이이다.",
+   "current_opinion_ko": "나이로 자격을 정하는 문맥이므로 한국어는 풀어 옮긴다.",
+   "reconsider_if_ko": "이 장 전체에서 다른 표현으로 통일할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"군대에 나가는 모든 사람\".",
+     "en": "Hebrew \"everyone who goes out to the army\"; probably all who are able to serve."
+    }
+   ]
+  },
+  {
+   "id": "Num.1.4",
+   "hebrew_sha256": "61f7663007a2ee8b5c42973ef2065d0b50010d64fac53be3d6e8a130f89f92c4",
+   "translations": {
+    "ko": "지파마다 한 사람씩, 곧 자기 조상 집안의 우두머리인 사람이 너희와 함께 있어야 한다.",
+    "en": "With you there is to be a man from each tribe, each one the head of his ancestral house."
+   },
+   "reason_ko": "איש איש는 \"저마다 한 사람씩\"이라는 배분 표현이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.5",
+   "hebrew_sha256": "53d45ca85d7c24c195d4ff515ddf2ca49d942be9bf00fa13403b1f7e60eccb38",
+   "translations": {
+    "ko": "너희와 함께 설 사람들의 이름은 이러하다. 르우벤에서는 스데울의 아들 엘리술,",
+    "en": "These are the names of the men who are to stand with you: from Reuben, Elizur son of Shedeur;"
+   },
+   "reason_ko": "\"서다\"(עמד)는 곁에서 돕는다는 뜻을 품는다. 여기서부터 15절까지 한 목록이다.",
+   "strongest_objection_ko": "\"돕다\"로 풀 수도 있다.",
+   "current_opinion_ko": "글자대로 \"서다/stand\"를 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.6",
+   "hebrew_sha256": "0982523030ddb4aef421935a4dbb240fc07740f69a5bc42a8390f6bc1e8f1c99",
+   "translations": {
+    "ko": "시므온에서는 수리삿대의 아들 슬루미엘,",
+    "en": "from Simeon, Shelumiel son of Zurishaddai;"
+   },
+   "reason_ko": "5절에서 시작한 이름 목록이 이어진다. 히브리어의 짧은 틀 \"~에게는 아무개의 아들 아무개\"를 같은 틀로 옮긴다.",
+   "strongest_objection_ko": "전치사 ל은 \"~에게는, ~을 위하여\"로도 옮길 수 있다.",
+   "current_opinion_ko": "각 지파를 대표하는 사람이므로 \"~에서는/from\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.7",
+   "hebrew_sha256": "edde4dfa6d16d963dac784bb3592841aea0bdba4357fc9151441afca93412a7d",
+   "translations": {
+    "ko": "유다에서는 암미나답의 아들 나손,",
+    "en": "from Judah, Nahshon son of Amminadab;"
+   },
+   "reason_ko": "출 6:23에 나온 나손과 같은 이름, 같은 아버지이다. 표기를 그곳과 맞춘다.",
+   "strongest_objection_ko": "전치사 ל은 \"~에게는, ~을 위하여\"로도 옮길 수 있다.",
+   "current_opinion_ko": "각 지파를 대표하는 사람이므로 \"~에서는/from\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.8",
+   "hebrew_sha256": "0c0491f7de8d56931fbbd6852a2f133d0ccd3ef415967302a1fd6447e72ef827",
+   "translations": {
+    "ko": "잇사갈에서는 수알의 아들 느다넬,",
+    "en": "from Issachar, Nethanel son of Zuar;"
+   },
+   "reason_ko": "5절에서 시작한 이름 목록이 이어진다. 히브리어의 짧은 틀 \"~에게는 아무개의 아들 아무개\"를 같은 틀로 옮긴다.",
+   "strongest_objection_ko": "전치사 ל은 \"~에게는, ~을 위하여\"로도 옮길 수 있다.",
+   "current_opinion_ko": "각 지파를 대표하는 사람이므로 \"~에서는/from\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.9",
+   "hebrew_sha256": "3c1932f0fe65cbf3e7a7c09f4e969cfe0ee286ef829702178861220163799726",
+   "translations": {
+    "ko": "스불론에서는 헬론의 아들 엘리압,",
+    "en": "from Zebulun, Eliab son of Helon;"
+   },
+   "reason_ko": "5절에서 시작한 이름 목록이 이어진다. 히브리어의 짧은 틀 \"~에게는 아무개의 아들 아무개\"를 같은 틀로 옮긴다.",
+   "strongest_objection_ko": "전치사 ל은 \"~에게는, ~을 위하여\"로도 옮길 수 있다.",
+   "current_opinion_ko": "각 지파를 대표하는 사람이므로 \"~에서는/from\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.10",
+   "hebrew_sha256": "b6b47336bd70cacbe380c341d6aa4030769d7e05d31e25bc5f2a94b9b7182eb0",
+   "translations": {
+    "ko": "요셉의 자손 가운데 에브라임에서는 암미훗의 아들 엘리사마, 므낫세에서는 브다술의 아들 가말리엘,",
+    "en": "from the children of Joseph: from Ephraim, Elishama son of Ammihud; from Manasseh, Gamaliel son of Pedahzur;"
+   },
+   "reason_ko": "요셉의 자손 아래에 에브라임과 므낫세 두 지파를 함께 둔 틀을 살린다.",
+   "strongest_objection_ko": "בני יוסף는 \"요셉의 아들들\"로도 옮길 수 있다.",
+   "current_opinion_ko": "지파를 말하는 자리이므로 한국어는 \"자손\"으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.11",
+   "hebrew_sha256": "3f43190029dfea58dfc2d8b9ba8c8e4ceee6b923910ba9423fe5e597ea259d9f",
+   "translations": {
+    "ko": "베냐민에서는 기드오니의 아들 아비단,",
+    "en": "from Benjamin, Abidan son of Gideoni;"
+   },
+   "reason_ko": "5절에서 시작한 이름 목록이 이어진다. 히브리어의 짧은 틀 \"~에게는 아무개의 아들 아무개\"를 같은 틀로 옮긴다.",
+   "strongest_objection_ko": "전치사 ל은 \"~에게는, ~을 위하여\"로도 옮길 수 있다.",
+   "current_opinion_ko": "각 지파를 대표하는 사람이므로 \"~에서는/from\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.12",
+   "hebrew_sha256": "6c5e9d2201de389044ef57ba1f5753d7cfbaf987582e6b6c3cb5c56866275b12",
+   "translations": {
+    "ko": "단에서는 암미삿대의 아들 아히에셀,",
+    "en": "from Dan, Ahiezer son of Ammishaddai;"
+   },
+   "reason_ko": "5절에서 시작한 이름 목록이 이어진다. 히브리어의 짧은 틀 \"~에게는 아무개의 아들 아무개\"를 같은 틀로 옮긴다.",
+   "strongest_objection_ko": "전치사 ל은 \"~에게는, ~을 위하여\"로도 옮길 수 있다.",
+   "current_opinion_ko": "각 지파를 대표하는 사람이므로 \"~에서는/from\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.13",
+   "hebrew_sha256": "ee2f11b28f436720f066afcfab63e63e55ffeb078b3c463833cbe95ab5736bee",
+   "translations": {
+    "ko": "아셀에서는 오그란의 아들 바기엘,",
+    "en": "from Asher, Pagiel son of Ochran;"
+   },
+   "reason_ko": "5절에서 시작한 이름 목록이 이어진다. 히브리어의 짧은 틀 \"~에게는 아무개의 아들 아무개\"를 같은 틀로 옮긴다.",
+   "strongest_objection_ko": "전치사 ל은 \"~에게는, ~을 위하여\"로도 옮길 수 있다.",
+   "current_opinion_ko": "각 지파를 대표하는 사람이므로 \"~에서는/from\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.14",
+   "hebrew_sha256": "d3f04bebf8306a718af3bef1b9c6eb072675f0fd77fbde4be339ddb7cc87ed04",
+   "translations": {
+    "ko": "갓에서는 드우엘의 아들 엘리아삽,",
+    "en": "from Gad, Eliasaph son of Deuel;"
+   },
+   "reason_ko": "5절에서 시작한 이름 목록이 이어진다. 히브리어의 짧은 틀 \"~에게는 아무개의 아들 아무개\"를 같은 틀로 옮긴다.",
+   "strongest_objection_ko": "열어 본 칠십인역의 이름은 라구엘(Ῥαγουήλ)이다. 히브리 글자 ד와 ר는 모양이 비슷하다.",
+   "current_opinion_ko": "MT의 드우엘을 본문에 두고 칠십인역은 각주로 알린다.",
+   "reconsider_if_ko": "민 2:14의 이름과 다른 증거를 함께 대조할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"라구엘\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"Raguel.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.1.15",
+   "hebrew_sha256": "a18007f9f597e9103492bb38e1733ca46674eb277072bbf7569b076aa27e69e4",
+   "translations": {
+    "ko": "납달리에서는 에난의 아들 아히라이다.\"",
+    "en": "from Naphtali, Ahira son of Enan.\""
+   },
+   "reason_ko": "이름 목록의 마지막이며, 여호와의 말씀도 여기서 끝난 것으로 본다.",
+   "strongest_objection_ko": "16절까지 말씀으로 볼 수도 있다.",
+   "current_opinion_ko": "16절은 목록을 맺는 서술로 보아 따옴표를 여기서 닫는다.",
+   "reconsider_if_ko": "따옴표의 끝을 16절로 볼 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.16",
+   "hebrew_sha256": "767383a10463a775a236b5f80b6b53268f18de306d0d75d3a53374a428875e75",
+   "translations": {
+    "ko": "이들은 회중에서 부름받은 사람들로, 그 조상 지파의 지도자들이며 이스라엘의 천 명씩을 이끄는 우두머리들이다.",
+    "en": "These are the ones called from the congregation, leaders of their ancestral tribes; they are the heads of the thousands of Israel."
+   },
+   "reason_ko": "읽는 전통(Qere) קְרוּאֵי \"부름받은 사람들\"을 따른다. נשׂיא는 \"지도자/leader\"로 옮긴다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 씨족 단위로 볼 수도 있다. 그러면 \"이스라엘 씨족들의 우두머리\"가 된다.",
+   "current_opinion_ko": "\"천\"을 본문에 두고 다른 뜻은 각주로 둔다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "hard_points_ko": "Ketiv/Qere가 있는 절이다. 적힌 글자(Ketiv)는 קריאי(OSHB는 형용사 복수 연계형으로 분석), 읽는 전통(Qere)은 קְרוּאֵי(칼 수동 분사)이다. 두 형태의 뜻은 거의 같다. 본문은 Qere를 따랐다.",
+   "footnote_candidates": [
+    {
+     "ko": "적힌 글자(Ketiv)는 קריאי, 읽는 전통(Qere)은 קְרוּאֵי이다. 뜻은 거의 같다.",
+     "en": "The written text (Ketiv) has qry'y, the reading tradition (Qere) qeru'ey; the sense is nearly the same."
+    },
+    {
+     "ko": "\"천 명씩\"으로 옮긴 말은 \"씨족들\"로도 이해할 수 있다.",
+     "en": "Or \"heads of the clans of Israel.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.1.17",
+   "hebrew_sha256": "1087f0d9d359f65ec275185480d8256f66ebebf59013c500f9948323a463f431",
+   "translations": {
+    "ko": "모세와 아론은 이름으로 지명된 이 사람들을 데리고,",
+    "en": "Moses and Aaron took these men who had been designated by name,"
+   },
+   "reason_ko": "נקבו בשמות는 \"이름으로 지정되다\"이다. 18절로 문장이 이어진다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.18",
+   "hebrew_sha256": "e996897656caa8ccb7aeca6de3e21cea428bad00d710859570e2f5bbb7b9a3ae",
+   "translations": {
+    "ko": "둘째 달 초하루에 온 회중을 모았다. 그러자 그들은 가문과 조상의 집안에 따라, 스무 살 이상인 사람의 이름을 적어 한 사람 한 사람 자기 혈통을 등록하였다.",
+    "en": "and they assembled the whole congregation on the first day of the second month. The people registered their descent by their clans, by their ancestral houses, listing the names of those twenty years old and up, head by head."
+   },
+   "reason_ko": "ויתילדו는 ילד의 히트파엘 형태로 \"자기 출생을 밝히다\"이다.",
+   "strongest_objection_ko": "등록하였다는 말은 풀이이다. \"태생을 밝혔다\"가 더 글자에 가깝다.",
+   "current_opinion_ko": "인구를 세는 문맥에 맞추어 \"혈통을 등록하다\"로 옮긴다.",
+   "reconsider_if_ko": "이 동사의 다른 용례가 확인될 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"이름의 수에 따라\".",
+     "en": "Hebrew \"by the number of names.\""
+    }
+   ]
+  }
+ ]
+}
