@@ -1,0 +1,313 @@
+{
+ "unit_id": "num.23.16-30",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:44:40Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.23.16-30.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.23.20",
+    "question_ko": "MT \"그가 축복하셨다\"에서 열어 본 칠십인역은 \"내가 축복하겠다\"(εὐλογήσω)이다."
+   },
+   {
+    "verses": "Num.23.21",
+    "question_ko": "MT \"보지 않으셨다\"에서 열어 본 칠십인역은 \"야곱에게 괴로움이 없을 것이다\"(Οὐκ ἔσται μόχθος)로 읽고, \"왕을 환호하는 소리\" 대신 \"통치자들의 영광\"(τὰ ἔνδοξα ἀρχόντων)이다."
+   },
+   {
+    "verses": "Num.23.22",
+    "question_ko": "MT תועפת에서 열어 본 칠십인역은 \"영광\"(δόξα)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:43:49.997035+00:00",
+    "excerpt": "Num.23.19 לא איש אל ויכזב ובן אדם ויתנחם ההוא אמר ולא יעשה ודבר ולא יקימנה ; Num.23.20 הנה ברך לקחתי וברך ולא אשיבנה ; Num.23.21 לא הביט און ביעקב ולא ראה עמל בישראל יהוה אלהיו עמו ותרועת מלך בו ; Num.23.22 אל מוציאם ממצרים כתועפת ראם לו ; Num.23.23 כי לא נחש ביעקב ולא קסם בישראל כעת יאמר ליעקב ולישראל מה פעל אל (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 23 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM23.htm",
+    "accessed_utc": "2026-12-31T12:30:41Z",
+    "excerpt": "20 Ἰδοὺ εὐλογεῖν παρείλημμαι· εὐλογήσω, καὶ οὐ μὴ ἀποστρέψω. ; 21 Οὐκ ἔσται μόχθος ἐν Ἰακὼβ, οὐδὲ ὀφθήσεται πόνος ἐν Ἰσραήλ ; 21 τὰ ἔνδοξα ἀρχόντων ἐν αὐτῷ. ; 22 ὡς δόξα μονοκέρωτος αὐτῷ. ; 23 Οὐ γάρ ἐστιν οἰωνισμὸς ἐν Ἰακὼβ",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 21-23절은 다르게 이해할 수 있는 말이 많아 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "23:22 ko/en 시제",
+    "23:21 ko 시제",
+    "23:23 ko \"주술\"과 en 두 낱말",
+    "23:23 ko כי",
+    "23:16-17 노트의 비교"
+   ],
+   "fixed": [
+    "맞춤",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "23:21",
+    "23:22",
+    "23:23 세 가지",
+    "23:25 ko 강조",
+    "23:27 ko 구문",
+    "23:28 ko 어순",
+    "23:30 ko"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.23.16",
+   "hebrew_sha256": "592b7a6ac3e9be63e2a087b1e20bcda85cf4d60b1c040e36385cd0a6c3da303c",
+   "translations": {
+    "ko": "여호와께서 발람을 만나 주시고, 그의 입에 말씀을 넣어 주시며 말씀하셨다. \"발락에게 돌아가 이렇게 말하여라.\"",
+    "en": "And YHWH met Balaam and put a word in his mouth and said, \"Go back to Balak, and thus you are to speak.\""
+   },
+   "reason_ko": "4절의 첫머리와 5절을 합친 것과 비슷하다. 4절의 \"하나님\"이 여기서는 \"여호와\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.17",
+   "hebrew_sha256": "24d41b41acbffa9649ae3631e7005c93bf1d153c6a4d54df647884f2d5fe922b",
+   "translations": {
+    "ko": "그가 발락에게 가니, 보라, 발락이 자기 번제물 곁에 서 있고 모압의 지도자들이 그와 함께 있었다. 발락이 그에게 말하였다. \"여호와께서 무슨 말씀을 하셨습니까?\"",
+    "en": "He came to him, and look, he was standing beside his burnt offering, and the princes of Moab with him. And Balak said to him, \"What has YHWH spoken?\""
+   },
+   "reason_ko": "6절과 비슷하나 \"모든\"이 없고, 발락의 물음이 더 있다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.18",
+   "hebrew_sha256": "86ffda8746ecd35d18547a5445458ec85197d026b6895884f2f286cb29e359be",
+   "translations": {
+    "ko": "발람이 자기 노래를 읊었다. \"발락아, 일어나 들어라. 십볼의 아들아, 내게 귀를 기울여라.",
+    "en": "And he took up his poem and said: \"Rise, Balak, and hear; give ear to me, son of Zippor!"
+   },
+   "reason_ko": "노래 안에서는 낮춤말로 옮겼다. 나란한 두 줄이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.19",
+   "hebrew_sha256": "919d4b05ea7e976e930202f432bbda9826e519df3a1e7c7b5902e4df96c27a0c",
+   "translations": {
+    "ko": "하나님은 사람이 아니시니 거짓말하지 않으시고, 사람의 아들이 아니시니 마음을 바꾸지 않으신다. 말씀하시고서 행하지 않으시겠느냐? 이르시고서 이루지 않으시겠느냐?",
+    "en": "God is not a man, that he should lie, nor a son of man, that he should change his mind. Has he said, and will he not do it? Has he spoken, and will he not fulfill it?"
+   },
+   "reason_ko": "네 줄을 모두 옮겼다. התנחם은 \"뉘우치다, 뜻을 돌이키다\"이다.",
+   "strongest_objection_ko": "출 32:12, 14에서는 여호와께서 뜻을 돌이키신다.",
+   "current_opinion_ko": "두 본문을 맞추려고 고치지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.20",
+   "hebrew_sha256": "45ac42e5a73ba7ccc6460a4621a525a9b23e24aaeb6b7df4e7bf85318ee7ba81",
+   "translations": {
+    "ko": "보라, 나는 축복하라는 말씀을 받았다. 그분이 축복하셨으니, 나는 그것을 돌이킬 수 없다.",
+    "en": "Look, I have received a command to bless; he has blessed, and I cannot turn it back."
+   },
+   "reason_ko": "히브리어는 \"축복하기를 받았다\"이다. \"말씀/command\"을 보충하였다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"내가 축복하겠다\"(εὐλογήσω)로 읽는다.",
+   "current_opinion_ko": "MT의 \"그가 축복하셨다\"를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.21",
+   "hebrew_sha256": "3e3b0b64100d98ed468a6438fedda1928499588d7677e08ea0d3de72fc75fe3e",
+   "translations": {
+    "ko": "그분은 야곱에게서 불의를 보지 않으셨고, 이스라엘에게서 고난을 보지 않으셨다. 여호와 그의 하나님이 그와 함께 계시고, 왕을 환호하는 소리가 그 가운데 있다.",
+    "en": "He has not looked on wickedness in Jacob, nor has he seen trouble in Israel. YHWH his God is with him, and the shout of acclaim for a king is in him."
+   },
+   "reason_ko": "און과 עמל은 나란한 말로 \"불의/wickedness\"와 \"고난/trouble\"로 옮겼다. תרועה는 10:5의 \"크게 울려 불다\"와 같은 말이다.",
+   "strongest_objection_ko": "און도 \"재앙\"으로 볼 수 있어, 야곱에게 재앙이 보이지 않는다는 뜻일 수 있다. \"보다\"의 주어도 밝혀지지 않는다.",
+   "current_opinion_ko": "두 낱말의 흔한 뜻을 본문에 두고 다른 이해를 각주에 둔다.",
+   "reconsider_if_ko": "און과 עמל의 짝을 다른 용례와 함께 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"야곱에게서 재앙이 보이지 않고, 이스라엘에게서 고난이 보이지 않는다\".",
+     "en": "Or \"No misfortune is to be seen in Jacob, and no trouble in Israel.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.23.22",
+   "hebrew_sha256": "d6350bb917818c96e08a714da1689847aff3581e387560b36f39854e3fe89cf0",
+   "translations": {
+    "ko": "그들을 이집트에서 이끌어 내신 하나님은 그에게 들소의 뿔과 같으시다.",
+    "en": "God, who brought them out of Egypt, is for him like the horns of the wild ox."
+   },
+   "reason_ko": "ראם은 \"들소\"이다. \"이끌어 내신\"은 히브리어에서 분사이다. תועפות는 드문 말로 뿔이나 힘을 가리키는 것으로 이해하였다.",
+   "strongest_objection_ko": "\"그에게\"는 이스라엘이나 하나님을 가리킬 수 있다. 열어 본 칠십인역은 \"외뿔 짐승의 영광처럼\"(ὡς δόξα μονοκέρωτος)이다.",
+   "current_opinion_ko": "\"뿔/horns\"로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "תועפות의 뜻에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"뿔\"로 옮긴 히브리어의 뜻은 확실하지 않다. \"힘\"으로 이해하기도 한다. 24:8도 같다.",
+     "en": "The meaning of the Hebrew for \"horns\" is uncertain; it is also understood as \"strength.\" So too in 24:8."
+    }
+   ]
+  },
+  {
+   "id": "Num.23.23",
+   "hebrew_sha256": "3f8d232a34bb447e060c8f2491a9a6e0f83390f051a613adce5ecd98015ddebb",
+   "translations": {
+    "ko": "참으로 야곱을 해칠 징조가 없고, 이스라엘을 해칠 점술이 없다. 이제 야곱을 두고, 이스라엘을 두고 이렇게 말할 것이다. '하나님께서 어떤 일을 하셨는가!'",
+    "en": "For there is no omen against Jacob, and no divination against Israel. Now it will be said of Jacob and of Israel, 'What God has done!'"
+   },
+   "reason_ko": "קסם은 22:7의 \"점치는 값\"과 같은 말이다. ב을 \"~을 해칠/against\"로 이해하였다.",
+   "strongest_objection_ko": "ב은 \"야곱 가운데\"로도 읽을 수 있으며, 열어 본 칠십인역이 그러하다(ἐν Ἰακὼβ).",
+   "current_opinion_ko": "발락이 점쟁이를 부른 문맥에 맞추고 다른 이해를 각주에 둔다. כי를 ko는 \"참으로\", en은 For로 옮겼다.",
+   "reconsider_if_ko": "ב의 뜻을 21절의 \"야곱에게서\"와 함께 다시 볼 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"야곱 가운데에는 징조를 읽는 일이 없고, 이스라엘 가운데에는 점술이 없다\".",
+     "en": "Or \"there is no omen-reading in Jacob, and no divination in Israel.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.23.24",
+   "hebrew_sha256": "2912230b6ad5fd79f63c24d9a7cf7262e7d83a521e2d62646f82930ef3538034",
+   "translations": {
+    "ko": "보라, 한 백성이 암사자처럼 일어나고 사자처럼 몸을 일으킨다. 먹이를 먹고 죽인 것들의 피를 마실 때까지 눕지 않는다.\"",
+    "en": "Look, a people rises like a lioness and lifts itself up like a lion. It does not lie down until it has eaten the prey and drunk the blood of the slain.\""
+   },
+   "reason_ko": "창 49:9의 유다를 두고 한 말과 비슷한 그림이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.25",
+   "hebrew_sha256": "bb0256f5246310bcbabe7bb7f56192362160d6019a4609ec09154f37dc13ff7a",
+   "translations": {
+    "ko": "발락이 발람에게 말하였다. \"그들을 아예 저주하지도 말고, 아예 축복하지도 마십시오.\"",
+    "en": "And Balak said to Balaam, \"Do not curse them at all, and do not bless them at all!\""
+   },
+   "reason_ko": "두 번의 강조(קב לא תקבנו, ברך לא תברכנו)가 나란하다. \"아예/at all\"로 살렸다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.26",
+   "hebrew_sha256": "da2381f9aa7fe4a869e807017adf0721601b3682d13a6309e515170ae4eceaa4",
+   "translations": {
+    "ko": "발람이 발락에게 대답하였다. \"여호와께서 말씀하시는 것은 무엇이든 제가 해야 한다고 당신에게 말하지 않았습니까?\"",
+    "en": "But Balaam answered Balak, \"Did I not tell you, 'Whatever YHWH speaks, that I must do'?\""
+   },
+   "reason_ko": "22:20, 38의 말을 되짚는다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.27",
+   "hebrew_sha256": "1bd0b4cc28a25f875797e25fa6fa39db03d98fb31c7b04984f40cedcfbf16eb0",
+   "translations": {
+    "ko": "발락이 발람에게 말하였다. \"부디 오십시오. 제가 당신을 다른 곳으로 데려가겠습니다. 어쩌면 하나님의 눈에 옳게 보여, 당신이 거기서 저를 위하여 그들을 저주할 수 있을지도 모릅니다.\"",
+    "en": "And Balak said to Balaam, \"Please come, I will take you to another place. Perhaps it will be right in the eyes of God, and you may curse them for me from there.\""
+   },
+   "reason_ko": "\"눈에 옳다\"는 \"눈에 나쁘다\"(22:34)와 짝이 되는 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.28",
+   "hebrew_sha256": "8628fdead401ff54319f9a57d89ec90cf53953efc22b215ac935e1daac25fe3f",
+   "translations": {
+    "ko": "발락이 황야를 내려다보는 브올 꼭대기로 발람을 데려갔다.",
+    "en": "So Balak took Balaam to the top of Peor, which looks down over the wasteland."
+   },
+   "reason_ko": "\"황야를 내려다보는\"은 21:20과 같은 말이다. 브올은 25장의 바알브올과 이어지는 이름이다.",
+   "strongest_objection_ko": "ישׁימן은 지명 \"여시몬\"일 수도 있다.",
+   "current_opinion_ko": "21:20과 같게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.29",
+   "hebrew_sha256": "92d657652c52b8a95d9526a427e03f858bc9eb333cdebec74b6d24660e69b212",
+   "translations": {
+    "ko": "발람이 발락에게 말하였다. \"저를 위하여 여기에 제단 일곱을 쌓고, 여기에 황소 일곱 마리와 숫양 일곱 마리를 준비해 주십시오.\"",
+    "en": "Balaam said to Balak, \"Build me seven altars here, and prepare for me here seven bulls and seven rams.\""
+   },
+   "reason_ko": "1절과 글자까지 같다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.30",
+   "hebrew_sha256": "90956118e878dad7c0c6f4bb4f9f86404f10fd780c65379926d2c8fefd7cc983",
+   "translations": {
+    "ko": "발락은 발람이 말한 대로 하고, 제단마다 황소 한 마리와 숫양 한 마리를 드렸다.",
+    "en": "And Balak did as Balaam had said, and offered up a bull and a ram on each altar."
+   },
+   "reason_ko": "2절과 비슷하나 여기서는 발락이 드린다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
