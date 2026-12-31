@@ -1,0 +1,365 @@
+{
+ "unit_id": "num.18.1-16",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:35:58Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.18.1-16.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.18.1",
+    "question_ko": "MT \"성소의 죄벌\"에서 열어 본 칠십인역은 \"거룩한 것들의 죄\"(τὰς ἀμαρτίας τῶν ἁγίων)이다."
+   },
+   {
+    "verses": "Num.18.6",
+    "question_ko": "열어 본 칠십인역에는 \"너희에게\"에 해당하는 말이 없고 \"주께 드려진 선물\"(δόμα δεδομένον Κυρίῳ)로만 되어 있다."
+   },
+   {
+    "verses": "Num.18.8",
+    "question_ko": "MT משׁחה에서 열어 본 칠십인역은 \"영예의 몫으로\"(εἰς γέρας)이다."
+   },
+   {
+    "verses": "Num.18.10",
+    "question_ko": "MT בקדשׁ הקדשׁים을 열어 본 칠십인역은 장소로 읽는다(Ἐν τῷ ἁγίῳ τῶν ἁγίων)."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:34:45.043263+00:00",
+    "excerpt": "Num.18.1 ויאמר יהוה אל אהרן אתה ובניך ובית אביך אתך תשאו את עון המקדש ואתה ובניך אתך תשאו את עון כהנתכם ; Num.18.7 ואתה ובניך אתך תשמרו את כהנתכם לכל דבר המזבח ולמבית לפרכת ועבדתם עבדת מתנה אתן את כהנתכם והזר הקרב יומת ; Num.18.8 וידבר יהוה אל אהרן ואני הנה נתתי לך את משמרת תרומתי לכל קדשי בני ישראל לך נתתים למשחה ולבניך לחק עולם ; Num.18.10 בקדש הקדשים תאכלנו כל זכר יאכל אתו קדש יהיה לך (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 18 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM18.htm",
+    "accessed_utc": "2026-12-31T12:21:21Z",
+    "excerpt": "1 λήψεσθε τὰς ἀμαρτίας τῶν ἁγίων ; 6 δόμα δεδομένον Κυρίῳ ; 8 σοὶ δέδωκα αὐτὰ εἰς γέρας ; 10 Ἐν τῷ ἁγίῳ τῶν ἁγίων φάγεσθε αὐτά",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 8절과 10절의 다른 이해는 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "18:2 끝 절 ko/en이 다름",
+    "18:7 \"선물의 일\" ko/en",
+    "18:8 구문 ko/en",
+    "18:8 ko \"받은 이\"",
+    "18:9 ko",
+    "18:11 ko \"가운데서\"",
+    "18:15 각주 문법",
+    "18:16 ko \"때가 된\""
+   ],
+   "fixed": [
+    "맞추고 다른 이해를 각주로 옮김",
+    "고침",
+    "맞춤",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "18:1, 2, 7, 11 ko 어색함",
+    "18:2",
+    "18:6 ko \"택하였다\"",
+    "18:7",
+    "18:8 두 가지",
+    "18:9",
+    "18:11",
+    "18:15 각주",
+    "18:16 ko와 다른 이해"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고치고 각주를 더함"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.18.1",
+   "hebrew_sha256": "6b2511f81ba13ebad686a2681f1eac1cd125b628321196a53d1a474d0012c6aa",
+   "translations": {
+    "ko": "여호와께서 아론에게 말씀하셨다. \"너와, 너와 함께 있는 네 아들들과 네 조상의 집안은 성소에 관한 죄벌을 질 것이다. 그리고 너와, 너와 함께 있는 네 아들들은 너희의 제사장 직분에 관한 죄벌을 질 것이다.",
+    "en": "YHWH said to Aaron, \"You and your sons and your ancestral house with you will bear the iniquity connected with the sanctuary, and you and your sons with you will bear the iniquity connected with your priesthood."
+   },
+   "reason_ko": "여호와께서 아론에게 직접 말씀하시는 드문 경우이며 17:28의 물음에 이어진다. נשׂא עון은 레 5:1과 같이 \"죄벌을 지다/bear iniquity\"이다.",
+   "strongest_objection_ko": "\"성소의 죄\"는 성소에 대하여 저지른 잘못에 책임을 진다는 뜻으로 이해한다.",
+   "current_opinion_ko": "\"~에 관한/connected with\"을 넣어 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "성소와 제사장 직분에 관하여 저질러진 잘못의 책임을 진다는 뜻으로 보인다.",
+     "en": "Apparently this means being answerable for offenses against the sanctuary and the priesthood."
+    }
+   ]
+  },
+  {
+   "id": "Num.18.2",
+   "hebrew_sha256": "57acbb9f1f87a1bfe2e5ca6b3704a118f2d2e261b3245e9fe56038d744868310",
+   "translations": {
+    "ko": "네 형제들, 곧 네 조상의 지파인 레위 지파도 너와 함께 가까이 오게 하여라. 그들이 너에게 합하여 너를 섬기게 하여라. 너와, 너와 함께 있는 네 아들들이 증언의 천막 앞에 있을 때에 그리하게 하여라.",
+    "en": "Bring near with you your brothers also, the tribe of Levi, the tribe of your father, and let them be joined to you and minister to you, while you and your sons with you are before the tent of the Testimony."
+   },
+   "reason_ko": "ילוו(\"합하다\")는 \"레위\"와 소리가 이어진다. \"지파\"는 מטה와 שׁבט의 두 말로 나온다.",
+   "strongest_objection_ko": "끝 절은 \"그러나 너와 네 아들들은 증언의 천막 앞에 있어야 한다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "히브리어에는 동사가 없어 보충한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그러나 너와 네 아들들은 증언의 천막 앞에 있어야 한다\".",
+     "en": "Or \"but you and your sons with you are to be before the tent of the Testimony.\""
+    },
+    {
+     "ko": "\"합하다\"는 히브리어에서 \"레위\"와 소리가 비슷하다.",
+     "en": "The Hebrew for \"be joined\" sounds like \"Levi.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.18.3",
+   "hebrew_sha256": "9d9db8b6179284f4a15e15ec0e02e2fd7e739467354c9f94ac17468d01f0bf3f",
+   "translations": {
+    "ko": "그들은 네가 맡긴 일과 천막 전체에 대하여 맡은 일을 지켜야 한다. 다만 거룩한 기구와 제단에는 가까이 가지 말아야 한다. 그래야 그들도 너희도 죽지 않을 것이다.",
+    "en": "They are to keep your charge and the charge of the whole tent; only they must not come near the holy utensils or the altar, so that they do not die, neither they nor you."
+   },
+   "reason_ko": "משׁמרת는 앞 장들과 같이 \"맡은 일/charge\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.18.4",
+   "hebrew_sha256": "357821f727e8c3c37930fd3c7faf290a0c03ffcc917cc38cf321bfc2112010e0",
+   "translations": {
+    "ko": "그들은 너에게 합하여, 천막의 모든 일에서 회막에 대하여 맡은 일을 지켜야 한다. 다른 사람은 너희에게 가까이 오지 못한다.",
+    "en": "They are to be joined to you and keep the charge of the tent of meeting, for all the service of the tent; and no outsider is to come near you."
+   },
+   "reason_ko": "זר는 여기서 레위 사람이 아닌 사람을 가리키는 것으로 보인다.",
+   "strongest_objection_ko": "\"다른 사람\"이 누구인지 본문이 밝히지 않는다.",
+   "current_opinion_ko": "ko는 \"다른 사람\", en은 outsider로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.18.5",
+   "hebrew_sha256": "d7f1810f0363ffc9754f409d4843008806df821658de1ac80beff26d6b02bf86",
+   "translations": {
+    "ko": "너희는 성소에 대하여 맡은 일과 제단에 대하여 맡은 일을 지켜야 한다. 그래야 이스라엘 자손에게 다시는 진노가 내리지 않을 것이다.",
+    "en": "You are to keep the charge of the sanctuary and the charge of the altar, so that wrath may never again come upon the children of Israel."
+   },
+   "reason_ko": "הקדשׁ는 여기서 \"성소\"로 옮겼다. \"진노\"(קצף)는 17:11과 같은 말이다.",
+   "strongest_objection_ko": "הקדשׁ는 \"거룩한 것\"일 수도 있다.",
+   "current_opinion_ko": "제단과 나란하므로 \"성소\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.18.6",
+   "hebrew_sha256": "b855a33f6b2d9e48fbd963c38a24071d94fe6db74d28c1258cb3eb5813a11315",
+   "translations": {
+    "ko": "보아라, 내가 너희 형제 레위 사람들을 이스라엘 자손 가운데서 취하였다. 그들은 회막의 일을 하도록 여호와께 드려진 이들이며, 너희에게 주는 선물이다.",
+    "en": "As for me, look, I have taken your brothers the Levites from among the children of Israel. They are a gift to you, given to YHWH, to do the service of the tent of meeting."
+   },
+   "reason_ko": "\"드려진 이들\"(נתנים)은 3:9, 8:16, 19의 \"주어진 사람들\"과 같은 말이다.",
+   "strongest_objection_ko": "\"너희에게\"와 \"여호와께\"가 나란하여 누구에게 준 선물인지 겹친다.",
+   "current_opinion_ko": "둘을 모두 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.18.7",
+   "hebrew_sha256": "9c044c52a1e7b9ab53e78607dcfe66d81f56ef71495f82ff5ef9a0a8d89b2988",
+   "translations": {
+    "ko": "그러나 너와, 너와 함께 있는 네 아들들은 제단에 관한 모든 일과 휘장 안의 일에서 너희의 제사장 직분을 지키며 일하여야 한다. 내가 너희의 제사장 직분을 선물로 주는 섬김의 일로 준다. 다른 사람이 가까이 오면 죽임을 당해야 한다.\"",
+    "en": "But you and your sons with you are to keep your priesthood in everything that concerns the altar and what is inside the curtain, and you are to serve. I give you your priesthood as a service that is a gift; and any outsider who comes near is to be put to death.\""
+   },
+   "reason_ko": "עבדת מתנה는 \"선물의 일\"로, 제사장의 일이 선물로 주어진 것이라고 이해하였다. \"일하다\"(עבד)와 \"일\"(עבודה)이 이어진다.",
+   "strongest_objection_ko": "עבדת מתנה의 문장 속 자리가 매끄럽지 않다.",
+   "current_opinion_ko": "ko/en 모두 \"선물로 주는 섬김의 일\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.18.8",
+   "hebrew_sha256": "8204334d8a6b342d2e17f1ba84a2f128bc88cb99426973d21e59402d9e22716f",
+   "translations": {
+    "ko": "여호와께서 아론에게 말씀하셨다. \"보아라, 나는 내게 올리는 예물, 곧 이스라엘 자손이 거룩하게 바치는 모든 것에 관하여 맡은 일을 너에게 주었다. 나는 그것들을 너와 네 아들들에게 기름 부음의 몫으로, 영원한 몫으로 주었다.",
+    "en": "And YHWH spoke to Aaron: \"Look, I have given you charge of my contributions, all the holy gifts of the children of Israel. I have given them to you and to your sons as an anointing portion, as a perpetual due."
+   },
+   "reason_ko": "משׁחה는 레 7:35에서 \"몫\"이나 \"기름 부음\"으로 볼 수 있는 말이며, 여기서는 두 뜻을 함께 옮겼다. חק는 \"몫/due\"이다.",
+   "strongest_objection_ko": "משׁחה가 그저 \"몫\"이라는 뜻일 수 있다. 열어 본 칠십인역은 \"영예의 몫\"(γέρας)이다.",
+   "current_opinion_ko": "두 뜻을 살리고 각주를 단다.",
+   "reconsider_if_ko": "משׁחה의 뜻을 레 7:35와 함께 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 그저 \"몫으로\".",
+     "en": "Or simply \"as a portion.\""
+    }
+   ],
+   "hard_points_ko": "패킷의 원본 XML에는 이 절의 악센트를 BHS와 다르게 읽었다는 편집 주가 있다. 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.18.9",
+   "hebrew_sha256": "245bc6e5338e0fe8aca3f25aaad9f3d3b0caf3486cb9a241dd25c043281f6450",
+   "translations": {
+    "ko": "가장 거룩한 것들, 곧 불에서 남긴 것 가운데 네 것은 이러하다. 그들이 내게 돌려 드리는 모든 예물, 곧 그들의 모든 곡식 제물과 모든 속죄제물과 모든 속건제물이다. 그것은 가장 거룩한 것이며, 너와 네 아들들의 것이다.",
+    "en": "This is to be yours of the most holy things, from the fire: every offering of theirs, every grain offering of theirs and every sin offering of theirs and every guilt offering of theirs, which they return to me, is most holy; it is for you and for your sons."
+   },
+   "reason_ko": "\"불에서\"는 제단에서 다 사르지 않고 남긴 것이라는 뜻으로 이해하였다. 제물 이름은 레위기와 맞춘다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"불에서 남긴 것\"은 히브리어로 \"불에서\"이다.",
+     "en": "That is, what is kept back from the altar fire."
+    }
+   ]
+  },
+  {
+   "id": "Num.18.10",
+   "hebrew_sha256": "1522bf1b5e3d43de7183b7bb0ff206831051099485f0bfdbb2306ebef06cc3c4",
+   "translations": {
+    "ko": "너는 그것을 가장 거룩한 것으로 먹어야 한다. 남자는 모두 그것을 먹을 수 있다. 그것은 너에게 거룩한 것이다.",
+    "en": "You are to eat it as a most holy thing. Every male may eat it; it is to be holy to you."
+   },
+   "reason_ko": "בקדשׁ הקדשׁים은 \"가장 거룩한 것으로\"로 옮겼다.",
+   "strongest_objection_ko": "\"가장 거룩한 곳에서\"로 읽을 수도 있으며, 열어 본 칠십인역이 그러하다(ἐν τῷ ἁγίῳ τῶν ἁγίων).",
+   "current_opinion_ko": "먹는 방식으로 읽고 다른 이해를 각주에 둔다.",
+   "reconsider_if_ko": "먹는 곳에 관한 규정(레 6장)과 함께 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"가장 거룩한 곳에서\".",
+     "en": "Or \"in a most holy place.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.18.11",
+   "hebrew_sha256": "6c549ee110db9dc356756b73842e6646c5a8bd0b8dd895d500c9d6ea390e4484",
+   "translations": {
+    "ko": "이것도 네 것이다. 이스라엘 자손이 흔들어 바치는 모든 제물과 함께, 그들이 선물로 떼어 올리는 예물이다. 내가 그것들을 너와, 너와 함께 있는 네 아들들과 딸들에게 영원한 몫으로 주었다. 네 집안에서 정결한 사람은 누구나 그것을 먹을 수 있다.",
+    "en": "This also is yours: the contribution of their gifts, with all the wave offerings of the children of Israel. I have given them to you and to your sons and your daughters with you as a perpetual due. Everyone in your house who is clean may eat it."
+   },
+   "reason_ko": "תרומה와 תנופה를 앞의 번역과 맞춘다. 9-10절과 달리 딸들과 집안 모두가 먹는다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.18.12",
+   "hebrew_sha256": "04eb9567df65cd46081e48137fe02e43254474ddebdaf5352a781ce003371d72",
+   "translations": {
+    "ko": "가장 좋은 기름 모두와 가장 좋은 새 포도주와 곡식 모두, 곧 그들이 여호와께 드리는 첫 몫을 내가 너에게 주었다.",
+    "en": "All the best of the oil and all the best of the new wine and of the grain, the first of them that they give to YHWH, I have given to you."
+   },
+   "reason_ko": "חלב는 글자대로 \"기름기\"로, 가장 좋은 부분을 가리킨다. 29-32절에도 나온다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.18.13",
+   "hebrew_sha256": "05a6987e280a71c322b131ca19a3df064c8d4c0f24462e3bb20ae5f21b014267",
+   "translations": {
+    "ko": "그들의 땅에 있는 모든 것의 첫 열매로 그들이 여호와께 가져오는 것은 네 것이 될 것이다. 네 집안에서 정결한 사람은 누구나 그것을 먹을 수 있다.",
+    "en": "The first fruits of all that is in their land, which they bring to YHWH, will be yours. Everyone in your house who is clean may eat it."
+   },
+   "reason_ko": "בכורים은 출 23:19의 \"첫 열매/first fruits\"와 같다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.18.14",
+   "hebrew_sha256": "81af7a7c40a17369a8905e1490f4e9299a67a381129dd085a0309554d632aac3",
+   "translations": {
+    "ko": "이스라엘에서 온전히 바친 것은 모두 네 것이 될 것이다.",
+    "en": "Every devoted thing in Israel will be yours."
+   },
+   "reason_ko": "חרם은 레 27장과 같이 \"온전히 바친 것/devoted thing\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.18.15",
+   "hebrew_sha256": "0ff2cbc98a2da61ea62f92c6efcb5287ebf344595ccdeef1cfbc1b2d3eab91ab",
+   "translations": {
+    "ko": "그들이 여호와께 드리는, 모든 육체 가운데서 태를 처음 여는 것은 사람이든 짐승이든 모두 네 것이 될 것이다. 다만 사람의 맏이는 반드시 값을 받고 돌려주어야 하고, 부정한 짐승의 맏배도 값을 받고 돌려주어야 한다.",
+    "en": "Everything that first opens the womb, of all flesh, which they present to YHWH, whether human or animal, will be yours. Yet the firstborn of a human you must surely redeem, and the firstborn of an unclean animal you are to redeem."
+   },
+   "reason_ko": "\"너\"(아론)가 주어이므로 ko는 \"값을 받고 돌려주다\"로 옮겼다. 부모 쪽에서는 \"값을 치르고 되찾다\"(출 13:13)이다.",
+   "strongest_objection_ko": "ko가 en보다 풀어 옮긴 것이다.",
+   "current_opinion_ko": "누가 값을 주고받는지 분명하게 하려고 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어는 \"값을 치르고 되찾다\"이다. 여기서는 아론이 그 값을 받는다는 뜻으로 옮겼다. 16-17절도 같다.",
+     "en": "That is, accept the price for which the parents or owners buy it back; so too in verses 16-17."
+    }
+   ]
+  },
+  {
+   "id": "Num.18.16",
+   "hebrew_sha256": "0ad65ef0aaec55c6c210e9fea4630705261eafa0d4e2cbdf7cbb7fc8d4484ce2",
+   "translations": {
+    "ko": "값을 받고 돌려줄 것은 한 달 된 때부터, 네가 매기는 값으로, 성소의 세겔로 은 다섯 세겔을 받고 돌려주어라. 한 세겔은 스무 게라이다.",
+    "en": "As to those that are to be redeemed, from a month old you are to redeem them, at your valuation, for five shekels of silver by the shekel of the sanctuary, which is twenty gerahs."
+   },
+   "reason_ko": "\"네가 매기는 값\"(ערכך)은 레 27장과 같다. 다섯 세겔은 3:47과 같다.",
+   "strongest_objection_ko": "이 값이 사람의 맏이에게만 해당하는지 부정한 짐승에게도 해당하는지 본문이 밝히지 않는다.",
+   "current_opinion_ko": "사람이라고 덧붙이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그 되찾는 값은\".",
+     "en": "Or \"As to its redemption price.\""
+    }
+   ]
+  }
+ ]
+}
