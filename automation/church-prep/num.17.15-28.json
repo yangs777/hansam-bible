@@ -1,0 +1,310 @@
+{
+ "unit_id": "num.17.15-28",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:34:43Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.17.15-28.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.17.19",
+    "question_ko": "MT \"내가 너희와 만나는\"에서 열어 본 칠십인역은 \"내가 너에게 알려질\"(γνωσθήσομαί σοι)이다."
+   },
+   {
+    "verses": "Num.17.23",
+    "question_ko": "열어 본 칠십인역에는 \"모세와 아론이\"(Μωυσῆς καὶ Ἀαρὼν) 들어갔다고 되어 있고, 열매는 \"견과\"(κάρυα)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:32:38.231686+00:00",
+    "excerpt": "Num.17.18 ואת שם אהרן תכתב על מטה לוי כי מטה אחד לראש בית אבותם ; Num.17.19 והנחתם באהל מועד לפני העדות אשר אועד לכם שמה ; Num.17.23 ויהי ממחרת ויבא משה אל אהל העדות והנה פרח מטה אהרן לבית לוי ויצא פרח ויצץ ציץ ויגמל שקדים ; Num.17.25 ויאמר יהוה אל משה השב את מטה אהרן לפני העדות למשמרת לאות לבני מרי ותכל תלונתם מעלי ולא ימתו (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 17 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM17.htm",
+    "accessed_utc": "2026-12-31T12:21:20Z",
+    "excerpt": "19 ἐν οἷς γνωσθήσομαί σοι ἐκεῖ. ; 23 καὶ εἰσῆλθε Μωυσῆς καὶ Ἀαρὼν ἐν τῇ σκηνῇ τοῦ μαρτυρίου ; 23 καὶ ἐβλάστησε κάρυα. ; 25 ἀπόθες τὴν ῥάβδον Ἀαρὼν ἐνώπιον τῶν μαρτυρίων",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 19절의 \"너희\"와 23절의 \"모세\"도 MT대로 둔다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "17:25 \"그치게 하다\"의 주어 설명이 문법에 맞지 않음",
+    "17:25 ko 조건/en 목적",
+    "17:25 \"내게서\"",
+    "17:18 en \"their\"",
+    "17:15 ko/en 이음",
+    "17:23 \"ripe\"",
+    "17:24 노트 \"나오다\""
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "고침",
+    "ko에도 넣음",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "17:25 노트, ko/en, \"내게서\"",
+    "17:23 ko \"순\"",
+    "17:24 노트",
+    "17:27 ko 시제",
+    "17:27-28 en 낱말"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.17.15",
+   "hebrew_sha256": "db06b76ede57bcdb4580a0216d640584fee94df7ef745669b2412b541db11068",
+   "translations": {
+    "ko": "재앙이 그치자, 아론이 회막 어귀에 있는 모세에게로 돌아왔다.",
+    "en": "Then Aaron returned to Moses at the entrance of the tent of meeting, the plague having been stopped."
+   },
+   "reason_ko": "마지막 절은 배경을 말하는 것으로 보았다.",
+   "strongest_objection_ko": "\"재앙이 그쳤기 때문에\"로 이을 수도 있다.",
+   "current_opinion_ko": "둘 다 재앙이 그친 뒤에 돌아온 것을 말한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.50에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.16",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 말씀을 여는 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 성경의 17:16-28은 많은 번역본의 17:1-13이다.",
+     "en": "Hebrew 17:16-28 is 17:1-13 in many English versions."
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.1에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.17",
+   "hebrew_sha256": "b90295a21718dfa2d41a06812def07a0473abe2f75b1de26620422469c8b960e",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 말하여, 그들에게서 조상의 집안마다 지팡이 하나씩, 곧 그들의 조상의 집안에 따라 모든 지도자에게서 지팡이 열두 개를 받아라. 각 사람의 이름을 그의 지팡이에 써라.",
+    "en": "\"Speak to the children of Israel, and take from them a staff for each ancestral house, from all their leaders according to their ancestral houses, twelve staffs. Write the name of each man on his staff,"
+   },
+   "reason_ko": "מטה는 \"지팡이\"와 \"지파\"를 모두 뜻하는 말이다. \"조상의 집안\"과 \"지도자\"는 1장의 번역과 맞춘다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"마테\"는 \"지팡이\"와 \"지파\"를 모두 뜻한다.",
+     "en": "Hebrew matteh means both \"staff\" and \"tribe.\""
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.2에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.18",
+   "hebrew_sha256": "68021207b841e9bc2c9525af4c0c9ac455c7ee6191831ebe33530594d97cc93b",
+   "translations": {
+    "ko": "레위의 지팡이에는 아론의 이름을 써라. 그들의 조상의 집안의 우두머리마다 지팡이가 하나씩 있어야 하기 때문이다.",
+    "en": "and write the name of Aaron on the staff of Levi, for there is to be one staff for the head of each of their ancestral houses."
+   },
+   "reason_ko": "ראשׁ는 \"우두머리/head\"이다.",
+   "strongest_objection_ko": "열두 개에 아론의 지팡이가 드는지 따로인지 본문이 밝히지 않는다.",
+   "current_opinion_ko": "수를 풀이하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.3에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.19",
+   "hebrew_sha256": "237550660d435c9b746d7b9b44bffb221dc84bac3560b14ce9eccca67d49ffc1",
+   "translations": {
+    "ko": "너는 그것들을 회막 안 증언 앞에, 내가 너희와 만나는 곳에 놓아두어라.",
+    "en": "You are to place them in the tent of meeting before the Testimony, where I meet with you."
+   },
+   "reason_ko": "העדות는 궤 안의 증언판 또는 증언의 궤를 가리킨다. \"너희\"는 복수이다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"내가 너에게 알려질\"(γνωσθήσομαί σοι)이다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"증언\"은 증언의 궤 또는 그 안의 증언판을 가리킨다.",
+     "en": "\"The Testimony\" refers to the ark of the Testimony or the tablets in it."
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.4에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.20",
+   "hebrew_sha256": "5c30bcb424c3b4748b4cdd07e3b7a7e5f93743cdccb2a57f8c2ba47949fd4dae",
+   "translations": {
+    "ko": "내가 택하는 사람의 지팡이에서 싹이 틀 것이다. 이렇게 하여 나는, 이스라엘 자손이 너희에게 불평하는 그 불평을 내게서 그치게 하겠다.\"",
+    "en": "The staff of the man whom I choose will sprout, and I will rid myself of the grumblings of the children of Israel, which they grumble against you.\""
+   },
+   "reason_ko": "השׁכתי מעלי는 \"내 위에서 가라앉히다\", 곧 불평이 더 들리지 않게 하는 것이다. \"택하다\"는 16:5, 7과 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.5에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.21",
+   "hebrew_sha256": "9253a2d9f7fd79840869864d8c411a056f7a9502d188ebe9c0cdbfd97b8f55de",
+   "translations": {
+    "ko": "모세가 이스라엘 자손에게 말하니, 그들의 모든 지도자가 조상의 집안에 따라 지도자마다 지팡이 하나씩, 곧 지팡이 열두 개를 그에게 주었다. 아론의 지팡이는 그들의 지팡이들 가운데 있었다.",
+    "en": "So Moses spoke to the children of Israel, and all their leaders gave him staffs, one staff for each leader according to their ancestral houses, twelve staffs; and the staff of Aaron was among their staffs."
+   },
+   "reason_ko": "\"지도자마다 하나씩\"의 되풀이는 배분을 나타낸다.",
+   "strongest_objection_ko": "\"가운데\"는 열두 개에 들어 있다는 뜻일 수도, 한가운데 놓였다는 뜻일 수도 있다.",
+   "current_opinion_ko": "\"가운데/among\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.6에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.22",
+   "hebrew_sha256": "34a9980075205cc4b8c5166de84114b29a34e5b0ada0929da5cb7adf4cae7250",
+   "translations": {
+    "ko": "모세가 그 지팡이들을 증언의 천막 안, 여호와 앞에 놓아두었다.",
+    "en": "And Moses placed the staffs before YHWH in the tent of the Testimony."
+   },
+   "reason_ko": "\"증언의 천막\"은 9:15과 같은 이름이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.7에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.23",
+   "hebrew_sha256": "b39f4193f504e76db3c8073ab3a2ef3c7ee88a7584cb787adfe838510a852325",
+   "translations": {
+    "ko": "이튿날 모세가 증언의 천막에 들어가니, 보라, 레위 집안을 위한 아론의 지팡이에서 싹이 돋아 있었다. 그것은 꽃봉오리를 내고 꽃을 피우고 익은 감복숭아를 맺었다.",
+    "en": "The next day Moses went into the tent of the Testimony, and look, the staff of Aaron for the house of Levi had sprouted. It had put out buds and blossomed and borne ripe almonds."
+   },
+   "reason_ko": "싹이 돋다, 꽃봉오리를 내다, 꽃을 피우다, 열매를 맺다의 네 단계를 모두 옮겼다.",
+   "strongest_objection_ko": "גמל은 \"익게 하다\"의 뜻도 있다.",
+   "current_opinion_ko": "\"익은 … 맺었다/borne ripe\"로 두 뜻을 함께 살렸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.8에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.24",
+   "hebrew_sha256": "fd1ad5ecb4ee1a6fbac98dd26700705cf51e637814041ffe88566867dd402b4c",
+   "translations": {
+    "ko": "모세가 모든 지팡이를 여호와 앞에서 이스라엘의 모든 자손에게로 내어 오니, 그들이 보고 저마다 자기 지팡이를 가져갔다.",
+    "en": "Moses brought out all the staffs from before YHWH to all the children of Israel, and they looked, and each man took his staff."
+   },
+   "reason_ko": "내어 오다, 보다, 가져가다의 순서를 그대로 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.9에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.25",
+   "hebrew_sha256": "20bcf5af00adc2ead8f1b6df602a2be58bcf5c65166cd389f8d51f449f071c2f",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"아론의 지팡이를 증언 앞에 도로 갖다 두어, 거역하는 자들에게 표징으로 간직되게 하여라. 그리하여 그들의 불평을 내게서 그치게 하여, 그들이 죽지 않게 하여라.\"",
+    "en": "And YHWH said to Moses, \"Put the staff of Aaron back before the Testimony, to be kept as a sign for the rebels, so that you may put an end to their grumblings, away from me, and they will not die.\""
+   },
+   "reason_ko": "בני מרי는 \"거역의 자손\", 곧 거역하는 이들이다. \"표징\"은 3절과 같은 말이다.",
+   "strongest_objection_ko": "\"그치게 하다\"의 꼴(תכל)은 3인칭 여성으로도 볼 수 있어, \"간직함\"(משׁמרת)이 불평을 그치게 한다는 뜻일 수도 있다.",
+   "current_opinion_ko": "모세에게 하시는 2인칭으로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.10에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.26",
+   "hebrew_sha256": "e73676709639f79659289bb31cc8327fd96e8d5555b04c820f443d7352a8631f",
+   "translations": {
+    "ko": "모세가 그대로 하였다. 여호와께서 자기에게 명령하신 대로 하였다.",
+    "en": "Moses did so; just as YHWH had commanded him, so he did."
+   },
+   "reason_ko": "같은 동사가 처음과 끝에 나온다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.11에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.27",
+   "hebrew_sha256": "9a3ea5b213a153ed30cd20ee6f4c1c9ad480af3f611484a0bc0d2415ba78f68c",
+   "translations": {
+    "ko": "이스라엘 자손이 모세에게 말하였다. \"보십시오, 우리는 숨이 끊어지게 되었습니다. 우리는 망하게 되었습니다. 우리가 모두 망하게 되었습니다.",
+    "en": "And the children of Israel said to Moses, \"Look, we are dying, we perish, we all perish!"
+   },
+   "reason_ko": "גוע는 \"숨이 끊어지다\", אבד는 \"망하다\"이며 뒤의 것이 두 번 나온다. 히브리어의 완료형은 이미 정해진 일처럼 말한다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.12에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.28",
+   "hebrew_sha256": "6345f3c01f85515992abf35e2444a9e23b5b005743f4cfd12bab2af46826ffce",
+   "translations": {
+    "ko": "가까이 가는 사람, 여호와의 성막에 가까이 가는 사람은 누구든지 죽을 것입니다. 우리가 모두 숨이 끊어지고 말 것입니까?\"",
+    "en": "Everyone who comes near, who comes near to the tabernacle of YHWH, will die. Are we to die to the last one?\""
+   },
+   "reason_ko": "הקרב의 되풀이를 살렸다. תמנו는 \"우리가 다 끝나다\"이다. 이 물음은 18장의 규정으로 이어진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.17.13에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  }
+ ]
+}
