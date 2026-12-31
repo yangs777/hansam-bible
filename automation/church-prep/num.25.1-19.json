@@ -1,0 +1,405 @@
+{
+ "unit_id": "num.25.1-19",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:47:19Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.25.1-19.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.25.1",
+    "question_ko": "MT \"음행하기 시작하였다\"(ויחל)에서 열어 본 칠십인역은 \"스스로를 더럽혔다\"(ἐβεβηλώθη)로 읽는다. 같은 자음을 \"더럽히다\"로 읽은 것으로 보인다."
+   },
+   {
+    "verses": "Num.25.4",
+    "question_ko": "MT הוקע에서 열어 본 칠십인역은 \"본보기로 드러내라\"(παραδειγμάτισον)이다."
+   },
+   {
+    "verses": "Num.25.5",
+    "question_ko": "MT \"재판관들에게\"에서 열어 본 칠십인역은 \"지파들에게\"(ταῖς φυλαῖς)이다."
+   },
+   {
+    "verses": "Num.25.6",
+    "question_ko": "MT \"미디안 여자를 자기 형제들에게 데려왔다\"에서 열어 본 칠십인역은 \"자기 형제를 미디안 여자에게 데려왔다\"(τὸν ἀδελφὸν αὐτοῦ πρὸς τὴν Μαδιανίτιν)이다."
+   },
+   {
+    "verses": "Num.25.8",
+    "question_ko": "MT 드문 말 קבה에서 열어 본 칠십인역은 \"화덕\"(εἰς τὴν κάμινον)이다."
+   },
+   {
+    "verses": "Num.25.16",
+    "question_ko": "열어 본 칠십인역에는 \"이스라엘 자손에게 말하여라\"(λάλησον τοῖς υἱοῖς Ἰσραὴλ)가 더 있다."
+   },
+   {
+    "verses": "Num.25.19",
+    "question_ko": "MT의 25:19은 문장이 끝나지 않으며, 열어 본 칠십인역의 25장은 18절(διὰ Φογώρ)에서 끝난다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:46:19.714713+00:00",
+    "excerpt": "Num.25.1 וישב ישראל בשטים ויחל העם לזנות אל בנות מואב ; Num.25.4 ויאמר יהוה אל משה קח את כל ראשי העם והוקע אותם ליהוה נגד השמש וישב חרון אף יהוה מישראל ; Num.25.8 ויבא אחר איש ישראל אל הקבה וידקר את שניהם את איש ישראל ואת האשה אל קבתה ותעצר המגפה מעל בני ישראל ; Num.25.15 ושם האשה המכה המדינית כזבי בת צור ראש אמות בית אב במדין הוא (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 25 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM25.htm",
+    "accessed_utc": "2026-12-31T12:30:43Z",
+    "excerpt": "1 καὶ ἐβεβηλώθη ὁ λαὸς ἐκπορνεῦσαι εἰς τὰς θυγατέρας Μωάβ. ; 4 καὶ παραδειγμάτισον αὐτοὺς Κυρίῳ κατέναντι τοῦ ἡλίου ; 5 Καὶ εἶπε Μωυσῆς ταῖς φυλαῖς Ἰσραήλ ; 6 προσήγαγε τὸν ἀδελφὸν αὐτοῦ πρὸς τὴν Μαδιανίτιν ; 8 εἰς τὴν κάμινον ; 16 λάλησον τοῖς υἱοῖς Ἰσραὴλ, λέγων ; 18 τὴν πεπληγυῖαν ἐν τῇ ἡμέρᾳ τῆς πληγῆς διὰ Φογώρ.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 1절, 4절, 6절의 차이는 각주로 알린다. 19절은 26장으로 이어지는 끊긴 문장을 그대로 옮긴다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:5 en 대명사",
+    "25:8, 16 칠십인역 차이가 빠짐",
+    "25:3 각주 ko/en",
+    "25:18 en 끝부분",
+    "25:19 ויהי"
+   ],
+   "fixed": [
+    "고침",
+    "더함",
+    "맞춤",
+    "고침",
+    "노트에 밝힘"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "25:5 en",
+    "25:18 시제와 끝부분",
+    "25:8 en 모호함",
+    "25:8, 16 칠십인역",
+    "25:19 근거가 발췌에 없음",
+    "25:3 각주",
+    "25:14 노트",
+    "25:6 ko \"그들\""
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "18절 끝을 발췌에 더함",
+    "맞춤",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.25.1",
+   "hebrew_sha256": "175bb8afcabff32c5a2ffdfea9c12196aef33ba76bf72d6c3e1f7df92e000f29",
+   "translations": {
+    "ko": "이스라엘이 싯딤에 머물렀을 때, 백성이 모압의 딸들과 음행하기 시작하였다.",
+    "en": "While Israel was staying at Shittim, the people began to go whoring with the daughters of Moab."
+   },
+   "reason_ko": "זנה는 14:33, 15:39의 \"음행/whoring\"과 같은 어근이다. 2-3절에서 다른 신을 섬기는 일로 이어진다.",
+   "strongest_objection_ko": "זנה는 남녀 사이의 일과 다른 신을 따르는 일을 함께 가리킬 수 있다.",
+   "current_opinion_ko": "앞의 번역과 같은 말로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"시작하였다\" 대신 \"백성이 스스로를 더럽혔다\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"the people profaned themselves\" instead of \"began.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.25.2",
+   "hebrew_sha256": "99dc8fb5243fb8c0765138f6f205be749d9e2a48b6b1ec5eebfa184898705d17",
+   "translations": {
+    "ko": "그 여자들이 자기 신들에게 드리는 제사에 백성을 부르니, 백성이 먹고 그 신들에게 엎드려 절하였다.",
+    "en": "They invited the people to the sacrifices of their gods, and the people ate and bowed down to their gods."
+   },
+   "reason_ko": "\"그들의 신들\"의 \"그들\"은 히브리어에서 여성이다. 출 34:15의 경고와 이어지는 내용이다.",
+   "strongest_objection_ko": "אלהיהן은 단수 \"그들의 신\"일 수도 있다.",
+   "current_opinion_ko": "복수로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "패킷의 원본 XML에 이 절의 낱말 형태에 관한 편집 주가 있다. BHS와 같은 꼴을 지켰다는 내용이며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.25.3",
+   "hebrew_sha256": "3d4b08be01cacfa8f735c3b0204cc48dbb7ebd0d9b549e06e79b0674d6f0b6e1",
+   "translations": {
+    "ko": "이스라엘이 바알브올에게 붙으니, 여호와께서 이스라엘에게 노하셨다.",
+    "en": "So Israel joined itself to Baal of Peor, and the anger of YHWH burned against Israel."
+   },
+   "reason_ko": "צמד는 \"매이다, 붙다\"이다. 브올은 23:28의 산 이름과 같다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"바알브올\"은 \"브올의 바알\"이라는 뜻이다.",
+     "en": "Hebrew Baal-peor, that is, \"the Baal of Peor.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.25.4",
+   "hebrew_sha256": "8e088ddb7dd797762b9bf250fcf60adc51d0d61548919a9095facd64b5f26b52",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"백성의 우두머리들을 모두 데려다가, 해를 마주하여 여호와 앞에 매달아라. 그러면 여호와의 타오르는 진노가 이스라엘에게서 돌아설 것이다.\"",
+    "en": "And YHWH said to Moses, \"Take all the heads of the people and hang them before YHWH, facing the sun, so that the burning anger of YHWH may turn away from Israel.\""
+   },
+   "reason_ko": "הוקע는 드문 말로, 처형하여 드러내 보이는 벌로 이해하였다. ליהוה는 \"여호와께/여호와 앞에\"이다.",
+   "strongest_objection_ko": "처형의 방식은 확실하지 않다. \"그들\"(אותם)이 우두머리들인지 죄지은 이들인지도 5절과 견주면 분명하지 않다.",
+   "current_opinion_ko": "글자대로 우두머리들로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "הוקע의 뜻에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"매달아라\"로 옮긴 히브리어의 뜻은 확실하지 않으며, 처형하여 드러내 보이는 벌로 보인다. 열어 본 칠십인역에는 \"본보기로 드러내라\"로 되어 있다.",
+     "en": "The meaning of the Hebrew for \"hang\" is uncertain; it apparently means execution with public exposure. The Septuagint text consulted has \"make them an example.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.25.5",
+   "hebrew_sha256": "8b595ee3436502db378f0bfede9b60a4ad49364f30276532f98b24fee04c4444",
+   "translations": {
+    "ko": "모세가 이스라엘의 재판관들에게 말하였다. \"여러분은 저마다 자기 사람들 가운데서 바알브올에게 붙은 자들을 죽이십시오.\"",
+    "en": "And Moses said to the judges of Israel, \"Each of you, kill those of your men who have joined themselves to Baal of Peor.\""
+   },
+   "reason_ko": "\"붙다\"는 3절과 같은 말이다.",
+   "strongest_objection_ko": "4절의 명령과 대상이 다르게 보인다.",
+   "current_opinion_ko": "차이를 맞추어 고치지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.6",
+   "hebrew_sha256": "eb047ba65bc665740f2209c351b1949b9a9a861db674318831650ab745649b13",
+   "translations": {
+    "ko": "그때, 보라, 이스라엘 자손 가운데 한 사람이 와서, 모세의 눈앞과 이스라엘 자손의 온 회중의 눈앞에서 미디안 여자를 자기 형제들에게 데려왔다. 이때 온 회중은 회막 어귀에서 울고 있었다.",
+    "en": "And look, a man of the children of Israel came and brought the Midianite woman to his brothers, before the eyes of Moses and before the eyes of the whole congregation of the children of Israel, while they were weeping at the entrance of the tent of meeting."
+   },
+   "reason_ko": "앞의 모압 여자들에 이어 여기서는 미디안 여자가 나온다. 히브리어에는 관사가 있어 en은 the로 옮겼다. 이름은 15절에 나온다. ko는 \"그들\"을 \"온 회중\"으로 밝혔다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"자기 형제를 미디안 여자에게 데려왔다\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"brought his brother to the Midianite woman.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.25.7",
+   "hebrew_sha256": "ce9d064cb781c963311d480529f64bf0b15a25528ac3c822a3ef8a717ef3c834",
+   "translations": {
+    "ko": "제사장 아론의 손자요 엘르아살의 아들인 비느하스가 이것을 보고, 회중 가운데서 일어나 손에 창을 들었다.",
+    "en": "When Phinehas son of Eleazar, son of Aaron the priest, saw it, he rose from among the congregation and took a spear in his hand."
+   },
+   "reason_ko": "비느하스는 출 6:25에 처음 나온다. \"제사장\"은 아론을 꾸미는 것으로 보았다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.8",
+   "hebrew_sha256": "744c4b7bbdbe6a3e3b07c7278c1aced7b2d12433c5bd89e1835c7549888c6fe7",
+   "translations": {
+    "ko": "그가 그 이스라엘 사람을 따라 천막 안방으로 들어가, 두 사람, 곧 그 이스라엘 사람과 그 여자를 찔렀는데, 여자는 배를 찔렸다. 그러자 이스라엘 자손에게서 재앙이 그쳤다.",
+    "en": "He went after the man of Israel into the inner tent and pierced the two of them, the man of Israel and the woman, the woman through her belly. And the plague was stopped from the children of Israel."
+   },
+   "reason_ko": "\"재앙이 그쳤다\"는 17:13과 같은 말이다. 재앙은 여기서 처음 말한다.",
+   "strongest_objection_ko": "קבה는 여기에만 나오는 말로 천막이나 그 안쪽 방을 가리키는 것으로 보인다. קבתה(\"그의 배\")와 소리가 이어진다.",
+   "current_opinion_ko": "\"천막 안방/inner tent\"로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "קבה의 뜻에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"천막 안방\"으로 옮긴 히브리어는 여기에만 나오며 뜻이 확실하지 않다. 열어 본 칠십인역에는 \"화덕\"으로 되어 있다.",
+     "en": "The Hebrew for \"inner tent\" occurs only here, and its meaning is uncertain. The Septuagint text consulted has \"the furnace.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.25.9",
+   "hebrew_sha256": "1a19a279fbd81830f1539a647751395fada5b95917b6022c03ac1adc0dd4842a",
+   "translations": {
+    "ko": "그 재앙으로 죽은 사람은 이만 사천 명이었다.",
+    "en": "Those who died by the plague were twenty-four thousand."
+   },
+   "reason_ko": "17:14과 같은 틀이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.10",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 말씀을 여는 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.11",
+   "hebrew_sha256": "98274a77ab32b7d08f2dd1683a2e34bdbd5cc1719ce96863d263b396360dcc4f",
+   "translations": {
+    "ko": "\"제사장 아론의 손자요 엘르아살의 아들인 비느하스가 이스라엘 자손 가운데서 내 질투로 질투하여, 이스라엘 자손에게서 내 분노를 돌이켰다. 그래서 나는 내 질투로 이스라엘 자손을 없애 버리지 않았다.",
+    "en": "\"Phinehas son of Eleazar, son of Aaron the priest, has turned back my wrath from the children of Israel by being jealous with my jealousy among them, so that I did not consume the children of Israel in my jealousy."
+   },
+   "reason_ko": "קנא의 되풀이를 살렸다. \"질투\"는 5장과 출 20:5의 번역과 같다. \"없애 버리다\"는 16:21과 같은 말이다.",
+   "strongest_objection_ko": "קנאה는 \"열심\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "앞의 번역과 맞추어 \"질투/jealousy\"로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "קנאה를 책 전체에서 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"질투\"는 \"열심\"으로도 옮길 수 있다. 13절도 같다.",
+     "en": "Or \"zeal\"; so too in verse 13."
+    }
+   ]
+  },
+  {
+   "id": "Num.25.12",
+   "hebrew_sha256": "c2eca6f444a2fe3f2be15b7f96a477203590103e2ee6e59549bcbb9e96371029",
+   "translations": {
+    "ko": "그러므로 말하여라. '보아라, 내가 그에게 내 평화의 언약을 준다.",
+    "en": "Therefore say: 'Look, I am giving him my covenant of peace."
+   },
+   "reason_ko": "בריתי שׁלום은 \"내 언약, 평화\"로 나란히 놓인 말이며 \"내 평화의 언약\"으로 이해하였다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.13",
+   "hebrew_sha256": "6c80303e654eda0536b94dc3236f0b377020bf8e2b21d1e8d5e78697136eeb15",
+   "translations": {
+    "ko": "이것은 그와 그의 뒤를 잇는 자손에게 영원한 제사장 직분의 언약이 될 것이다. 그가 자기 하나님을 위하여 질투하고 이스라엘 자손을 위하여 속죄하였기 때문이다.'\"",
+    "en": "It will be for him and for his offspring after him a covenant of perpetual priesthood, because he was jealous for his God and made atonement for the children of Israel.'\""
+   },
+   "reason_ko": "\"질투하다\"는 11절, \"속죄하다\"는 17:11-12와 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.14",
+   "hebrew_sha256": "6b53403e3e029ef58c358424305c73761e457136a309a82954f03b27add860cb",
+   "translations": {
+    "ko": "죽임당한 이스라엘 사람, 곧 미디안 여자와 함께 죽임당한 사람의 이름은 살루의 아들 시므리로, 시므온 사람들의 조상 집안의 지도자였다.",
+    "en": "The name of the man of Israel who was struck down, who was struck down with the Midianite woman, was Zimri son of Salu, a leader of an ancestral house of the Simeonites."
+   },
+   "reason_ko": "같은 어근(נכה)의 두 꼴이 나오는 것을 살렸다. \"지도자\"와 \"조상의 집안\"은 1장의 번역과 맞춘다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.15",
+   "hebrew_sha256": "20e5f3e9763585361c72b044aa42c28154bb89c3e781cd760251fe1b2457dc32",
+   "translations": {
+    "ko": "죽임당한 미디안 여자의 이름은 수르의 딸 고스비였다. 수르는 미디안에서 한 조상 집안에 속한 부족들의 우두머리였다.",
+    "en": "And the name of the Midianite woman who was struck down was Cozbi daughter of Zur; he was head of the tribes of an ancestral house in Midian."
+   },
+   "reason_ko": "אמות는 창 25:16에 나오는 드문 말로 부족 무리를 가리킨다.",
+   "strongest_objection_ko": "אמות와 \"조상의 집안\"의 관계가 분명하지 않다.",
+   "current_opinion_ko": "글자의 차례대로 이어 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.16",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 말씀을 여는 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.17",
+   "hebrew_sha256": "ae4cc0a8156bfac7e29c4516b4caf4a8571738fc962aa7245772986dc3724e35",
+   "translations": {
+    "ko": "\"미디안 사람들을 원수로 대하고 그들을 쳐라.",
+    "en": "\"Treat the Midianites as enemies and strike them,"
+   },
+   "reason_ko": "צרר는 \"적으로 대하다, 괴롭히다\"이며 18절에서 되풀이된다. 이 명령은 31장으로 이어진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.18",
+   "hebrew_sha256": "751e8c58c3fa746b060339f27574c06a34aac7c84a34de89c99be03bdbc061b4",
+   "translations": {
+    "ko": "그들이 브올의 일과 그들의 누이, 곧 미디안 지도자의 딸 고스비의 일에서 너희를 속인 그 속임수로 너희를 원수로 대하고 있기 때문이다. 고스비는 브올의 일로 재앙이 내린 날에 죽임당하였다.\"",
+    "en": "for they are treating you as enemies with their deceits, with which they deceived you in the matter of Peor and in the matter of Cozbi, the daughter of a leader of Midian, their sister, who was struck down on the day of the plague that came because of Peor.\""
+   },
+   "reason_ko": "\"속임수로 속이다\"의 어근 되풀이와 \"~의 일\"(על דבר)의 되풀이를 살렸다. ko는 끝부분을 새 문장으로 나누었다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.25.19",
+   "hebrew_sha256": "920e3b14c5148d8e0bb0fb7908cfb8a17e64061806989f7434f3f7c73952343d",
+   "translations": {
+    "ko": "재앙이 있은 뒤에,",
+    "en": "After the plague,"
+   },
+   "reason_ko": "첫말 ויהי(\"~ 일이 있었다\")는 따로 옮기지 않았다. 문장이 끝나지 않은 채 단락 표시가 나오며 26:1로 이어진다.",
+   "strongest_objection_ko": "많은 번역본은 이 말을 26:1에 넣는다.",
+   "current_opinion_ko": "히브리어의 절 나눔을 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어에서는 여기서 문장이 끊기고 26:1로 이어진다. 많은 번역본에서는 이 말이 26:1에 들어 있다.",
+     "en": "In Hebrew the sentence breaks off here and continues in 26:1; many versions place these words in 26:1."
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.26.1에 해당한다고 적고, 낱말 형태에 관한 편집 주와 단락 표시(פ)를 함께 둔다. 문장을 채우지 않고 옮겼다."
+  }
+ ]
+}
