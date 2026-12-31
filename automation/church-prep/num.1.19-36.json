@@ -1,0 +1,339 @@
+{
+ "unit_id": "num.1.19-36",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:41:36Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.1.19-36.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.1.22",
+    "question_ko": "MT에는 \"점검받은 이들\"(פקדיו)이 있으나 열어 본 칠십인역에는 이에 해당하는 말이 없다."
+   },
+   {
+    "verses": "Num.1.24-36",
+    "question_ko": "MT는 24절부터 \"모든 남자\"와 \"머리대로\"를 적지 않으나, 열어 본 칠십인역은 모든 지파에 적는다."
+   },
+   {
+    "verses": "Num.1.24-25",
+    "question_ko": "MT에서 갓은 시므온 다음이다. 열어 본 칠십인역에서는 베냐민 다음인 36-37절에 있어, 그 사이 지파들의 절 번호도 MT와 다르다. 수는 이 단위의 모든 지파에서 MT와 같다(발췌는 갓의 수만 적었다)."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:39:23.714907+00:00",
+    "excerpt": "Num.1.22 לבני שמעון תולדתם למשפחתם לבית אבתם פקדיו במספר שמות לגלגלתם כל זכר מבן עשרים שנה ומעלה כל יצא צבא ; Num.1.24 לבני גד תולדתם למשפחתם לבית אבתם במספר שמות מבן עשרים שנה ומעלה כל יצא צבא ; Num.1.25 פקדיהם למטה גד חמשה וארבעים אלף ושש מאות וחמשים (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 1 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM01.htm",
+    "accessed_utc": "2026-12-31T04:38:17Z",
+    "excerpt": "18 πᾶν ἀρσενικὸν κατὰ κεφαλὴν αὐτῶν, 19 ὃν τρόπον συνέταξε Κύριος τῷ Μωυσῇ· ; 22 Τοῖς υἱοῖς Συμεὼν κατὰ συγγενείας αὐτῶν, κατὰ δήμους αὐτῶν, κατʼ οἴκους πατριῶν αὐτῶν, κατὰ ἀριθμὸν ὀνομάτων αὐτῶν, κατὰ κεφαλὴν αὐτῶν, πάντα ἀρσενικὰ ἀπὸ εἰκοσαετοῦς καὶ ἐπάνω ; 24 Τοῖς υἱοῖς Ἰούδα κατὰ συγγενείας αὐτῶν, κατὰ δήμους αὐτῶν, κατʼ οἴκους πατριῶν αὐτῶν, κατὰ ἀριθμὸν ὀνομάτων αὐτῶν, κατὰ κεφαλὴν αὐτῶν, πάντα ἀρσενικὰ ; 36 Τοῖς υἱοῖς Γὰδ κατὰ συγγενείας αὐτῶν ; 37 ἐκ τῆς φυλῆς Γὰδ, πέντε καὶ τεσσαράκοντα χιλιάδες καὶ ἑξακόσιοι καὶ πεντήκοντα.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT의 짧은 틀과 지파 순서를 따른다. 갓 지파의 자리와 22절의 차이는 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "1:20, 22 ko에서 둘째 \"모든\"이 빠짐",
+    "1:32 en children/sons 다름",
+    "칠십인역 발췌가 짧음"
+   ],
+   "fixed": [
+    "고침",
+    "1:10과 맞춘 것이므로 그대로 두고 까닭을 적음",
+    "늘림"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "1:22, 24 칠십인역 발췌가 근거로 부족",
+    "다른 지파의 수는 발췌에 없음",
+    "1:19 칠십인역 발췌 없음",
+    "1:32 en children/sons",
+    "\"군대에 나갈 수 있는\"이 뜻을 더함"
+   ],
+   "fixed": [
+    "늘림",
+    "발췌 범위를 밝힘",
+    "더함",
+    "까닭을 적음",
+    "1:3에서 정하고 각주로 알린 말이므로 그대로 둠"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.1.19",
+   "hebrew_sha256": "d5e514ef69657f8f1092f6a2c79b59a32f1612b1d7166b748ad770cba4c6236e",
+   "translations": {
+    "ko": "여호와께서 모세에게 명령하신 대로, 모세는 시내 광야에서 그들을 점검하였다.",
+    "en": "As YHWH had commanded Moses, he mustered them in the wilderness of Sinai."
+   },
+   "reason_ko": "새 문장으로 옮겨 점검이 명령대로 이루어졌음을 살린다.",
+   "strongest_objection_ko": "\"여호와께서 명령하신 대로\"를 18절에 붙여 읽을 수도 있다. 열어 본 칠십인역의 문장이 그렇게 이어진다.",
+   "current_opinion_ko": "19절 안에서 앞뒤가 완결되므로 한 문장으로 둔다.",
+   "reconsider_if_ko": "18절과 이어 읽을 근거가 더 나올 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.20",
+   "hebrew_sha256": "87b95f8ce1487a3e25f537464b20dc6375880958e113baab0ad99ccef204637a",
+   "translations": {
+    "ko": "이스라엘의 맏아들 르우벤의 자손은 이러하였다. 그들의 계보에서, 그 가문과 조상의 집안에 따라 한 사람 한 사람 이름을 적은, 스무 살 이상인 모든 남자, 곧 군대에 나갈 수 있는 모든 사람,",
+    "en": "The sons of Reuben, Israel's firstborn, were these: their lineage by their clans, by their ancestral houses, listing the names head by head, every male twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "첫 지파에는 \"모든 남자\"와 \"한 사람 한 사람(머리대로)\"이 다 적혀 있다. 문장은 다음 절의 수로 이어진다.",
+   "strongest_objection_ko": "ויהיו를 \"이러하였다\"로 푼 것은 우리말에 맞춘 것이다. תולדתם은 \"그들의 자손\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "\"계보/lineage\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.21",
+   "hebrew_sha256": "e508c5df2352752b3e86e383666e0ffd5cadec68cebc13794cdfb80a8ff6a6a2",
+   "translations": {
+    "ko": "곧 르우벤 지파에서 점검을 받은 사람은 사만 육천오백 명이었다.",
+    "en": "those mustered of the tribe of Reuben were forty-six thousand five hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.22",
+   "hebrew_sha256": "2f0db4e7b4c65596f50464615d3451a4f36940160294073ba065cbf39c0c70af",
+   "translations": {
+    "ko": "시므온 자손의 계보에서 점검을 받은 이들, 곧 그 가문과 조상의 집안에 따라 한 사람 한 사람 이름을 적은, 스무 살 이상인 모든 남자, 곧 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the sons of Simeon, their lineage by their clans, by their ancestral houses, those of them mustered, listing the names head by head, every male twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "이 절에만 פקדיו \"그 점검받은 이들\"이 틀 가운데 더 들어 있어 살렸다.",
+   "strongest_objection_ko": "열어 본 칠십인역에는 이 말이 없으며, 다음 절의 말이 앞당겨 들어온 것일 수 있다.",
+   "current_opinion_ko": "MT에 있는 말이므로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "이 말이 없는 다른 증거를 직접 볼 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 이 절에 \"점검을 받은 이들\"이 없다.",
+     "en": "The Septuagint text consulted lacks \"those of them mustered\" in this verse."
+    }
+   ]
+  },
+  {
+   "id": "Num.1.23",
+   "hebrew_sha256": "a721fde39a5a57883468d0745f02ef18fed7b8e24ed892c8a69a832092fa8a52",
+   "translations": {
+    "ko": "곧 시므온 지파에서 점검을 받은 사람은 오만 구천삼백 명이었다.",
+    "en": "those mustered of the tribe of Simeon were fifty-nine thousand three hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.24",
+   "hebrew_sha256": "eb5722182a334c935146401f06ea238810fabbfa94162012750186ad5b1e7f87",
+   "translations": {
+    "ko": "갓 자손의 계보에서, 그 가문과 조상의 집안에 따라 이름을 적은, 스무 살 이상으로 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the sons of Gad, their lineage by their clans, by their ancestral houses, listing the names of those twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "이 절부터 MT에는 \"모든 남자\"와 \"한 사람 한 사람(머리대로)\"이 없다. 없는 말을 채워 넣지 않는다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 모든 지파에 \"모든 남자\"와 \"머리대로\"를 적고, 갓을 베냐민 뒤(36-37절)에 둔다.",
+   "current_opinion_ko": "MT의 짧은 틀과 순서를 따른다.",
+   "reconsider_if_ko": "지파 순서에 관한 다른 증거를 직접 볼 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 갓 지파가 베냐민 지파 뒤에 나온다.",
+     "en": "In the Septuagint text consulted, Gad comes after Benjamin."
+    }
+   ]
+  },
+  {
+   "id": "Num.1.25",
+   "hebrew_sha256": "6ed3aff7fac4ba7b58797121c1a03482de06038c2c4cb0835a0975b9d5ee2c60",
+   "translations": {
+    "ko": "곧 갓 지파에서 점검을 받은 사람은 사만 오천육백오십 명이었다.",
+    "en": "those mustered of the tribe of Gad were forty-five thousand six hundred and fifty."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.26",
+   "hebrew_sha256": "2d8186b7bef776ed518a42594c72934dcee7ba64583953c484615858dea5ee5b",
+   "translations": {
+    "ko": "유다 자손의 계보에서, 그 가문과 조상의 집안에 따라 이름을 적은, 스무 살 이상으로 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the sons of Judah, their lineage by their clans, by their ancestral houses, listing the names of those twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "같은 틀이 지파마다 되풀이된다. 1:2-3의 말을 그대로 쓴다. 문장은 다음 절의 수로 이어진다.",
+   "strongest_objection_ko": "תולדתם은 \"그들의 자손\"으로도 옮길 수 있다. \"이름을 적은\"은 히브리어로 \"이름의 수에 따라\"이다.",
+   "current_opinion_ko": "\"계보/lineage\"로 옮기고 되풀이되는 틀을 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.27",
+   "hebrew_sha256": "fa08f19dd56e2e17e864fbb61cfc18fe14048f6c473d1123ff74c79911d631a3",
+   "translations": {
+    "ko": "곧 유다 지파에서 점검을 받은 사람은 칠만 사천육백 명이었다.",
+    "en": "those mustered of the tribe of Judah were seventy-four thousand six hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.28",
+   "hebrew_sha256": "858e978a8058f6b444831555e47b3b9ddfd3920df3369a9aae51a88aaa5a7685",
+   "translations": {
+    "ko": "잇사갈 자손의 계보에서, 그 가문과 조상의 집안에 따라 이름을 적은, 스무 살 이상으로 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the sons of Issachar, their lineage by their clans, by their ancestral houses, listing the names of those twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "같은 틀이 지파마다 되풀이된다. 1:2-3의 말을 그대로 쓴다. 문장은 다음 절의 수로 이어진다.",
+   "strongest_objection_ko": "תולדתם은 \"그들의 자손\"으로도 옮길 수 있다. \"이름을 적은\"은 히브리어로 \"이름의 수에 따라\"이다.",
+   "current_opinion_ko": "\"계보/lineage\"로 옮기고 되풀이되는 틀을 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.29",
+   "hebrew_sha256": "1403c72727f587d2c240bee8bdc022ed96c3dcc13b50d05aefbf68ea5616b4b0",
+   "translations": {
+    "ko": "곧 잇사갈 지파에서 점검을 받은 사람은 오만 사천사백 명이었다.",
+    "en": "those mustered of the tribe of Issachar were fifty-four thousand four hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.30",
+   "hebrew_sha256": "fab9b64ffdc53c9ca4e3781197561e0ea508a0a15409ca2c320ac983e81b8ae8",
+   "translations": {
+    "ko": "스불론 자손의 계보에서, 그 가문과 조상의 집안에 따라 이름을 적은, 스무 살 이상으로 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the sons of Zebulun, their lineage by their clans, by their ancestral houses, listing the names of those twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "같은 틀이 지파마다 되풀이된다. 1:2-3의 말을 그대로 쓴다. 문장은 다음 절의 수로 이어진다.",
+   "strongest_objection_ko": "תולדתם은 \"그들의 자손\"으로도 옮길 수 있다. \"이름을 적은\"은 히브리어로 \"이름의 수에 따라\"이다.",
+   "current_opinion_ko": "\"계보/lineage\"로 옮기고 되풀이되는 틀을 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.31",
+   "hebrew_sha256": "7d52203f1767a586e51329de759c5faa3b7531335843b8ce5d02c1e957d86d02",
+   "translations": {
+    "ko": "곧 스불론 지파에서 점검을 받은 사람은 오만 칠천사백 명이었다.",
+    "en": "those mustered of the tribe of Zebulun were fifty-seven thousand four hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.32",
+   "hebrew_sha256": "086c405af31d1570bd38835d8b9fc076c1512c2c253d125bb46df019780b65e8",
+   "translations": {
+    "ko": "요셉의 자손 가운데 에브라임 자손의 계보에서, 그 가문과 조상의 집안에 따라 이름을 적은, 스무 살 이상으로 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the children of Joseph, of the sons of Ephraim, their lineage by their clans, by their ancestral houses, listing the names of those twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "\"요셉의 자손\"은 에브라임과 므낫세(34절)를 함께 묶는 머리말이다. 1:10의 틀과 같으며, 영어도 그곳과 같이 요셉에는 children, 한 지파에는 sons를 쓴다.",
+   "strongest_objection_ko": "히브리어는 \"요셉의 자손에게는, 에브라임의 자손에게는\"으로 나란히 놓였을 뿐이다.",
+   "current_opinion_ko": "1:10과 같이 \"요셉의 자손 가운데\"로 풀어 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.33",
+   "hebrew_sha256": "e2ec7b7fefcc4d9ac25686915809f89ae79224fdfba8b18d0fd4b28e9ae5b5b3",
+   "translations": {
+    "ko": "곧 에브라임 지파에서 점검을 받은 사람은 사만 오백 명이었다.",
+    "en": "those mustered of the tribe of Ephraim were forty thousand five hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.34",
+   "hebrew_sha256": "aea79fdcccb7f8d8ac890028e4d4db5f5160256fb64f5aeb6721d55ffc86058a",
+   "translations": {
+    "ko": "므낫세 자손의 계보에서, 그 가문과 조상의 집안에 따라 이름을 적은, 스무 살 이상으로 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the sons of Manasseh, their lineage by their clans, by their ancestral houses, listing the names of those twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "같은 틀이 지파마다 되풀이된다. 1:2-3의 말을 그대로 쓴다. 문장은 다음 절의 수로 이어진다.",
+   "strongest_objection_ko": "תולדתם은 \"그들의 자손\"으로도 옮길 수 있다. \"이름을 적은\"은 히브리어로 \"이름의 수에 따라\"이다.",
+   "current_opinion_ko": "\"계보/lineage\"로 옮기고 되풀이되는 틀을 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.35",
+   "hebrew_sha256": "9c9b24746872f7cc15d83bfae66ae150bfc47d51e42d2adad567af171d255a10",
+   "translations": {
+    "ko": "곧 므낫세 지파에서 점검을 받은 사람은 삼만 이천이백 명이었다.",
+    "en": "those mustered of the tribe of Manasseh were thirty-two thousand two hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.36",
+   "hebrew_sha256": "4e24272eec8462742201f0489c5ca9d0fbda3e92ca30d6293feb126aa768b96d",
+   "translations": {
+    "ko": "베냐민 자손의 계보에서, 그 가문과 조상의 집안에 따라 이름을 적은, 스무 살 이상으로 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the sons of Benjamin, their lineage by their clans, by their ancestral houses, listing the names of those twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "같은 틀이 되풀이된다. 이 단위는 여기서 끝나지만 문장은 37절의 수로 이어진다.",
+   "strongest_objection_ko": "תולדתם은 \"그들의 자손\"으로도 옮길 수 있다. \"이름을 적은\"은 히브리어로 \"이름의 수에 따라\"이다.",
+   "current_opinion_ko": "\"계보/lineage\"로 옮기고 되풀이되는 틀을 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
