@@ -1,0 +1,317 @@
+{
+ "unit_id": "num.17.1-14",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:32:36Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.17.1-14.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.17.2",
+    "question_ko": "열어 본 칠십인역은 불을 \"이 다른 불\"(τὸ πῦρ τὸ ἀλλότριον τοῦτο)이라고 하며, MT \"그것들이 거룩하게 되었다\"를 \"그들이 이 죄인들의 향로들을 거룩하게 하였다\"(ὅτι ἡγίασαν τὰ πυρεῖα)로 읽어 3절에 잇는다."
+   },
+   {
+    "verses": "Num.17.6",
+    "question_ko": "열어 본 칠십인역에는 \"온 회중\"이 없고 \"이스라엘 자손이\"(οἱ υἱοὶ Ἰσραὴλ)로만 되어 있다."
+   },
+   {
+    "verses": "Num.17.9",
+    "question_ko": "열어 본 칠십인역에는 \"모세와 아론에게\"(πρὸς Μωυσῆν καὶ Ἀαρὼν)로 되어 있다. MT에는 \"모세에게\"만 있으나 10절의 명령은 복수이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:30:59.679791+00:00",
+    "excerpt": "Num.17.2 אמר אל אלעזר בן אהרן הכהן וירם את המחתת מבין השרפה ואת האש זרה הלאה כי קדשו ; Num.17.3 את מחתות החטאים האלה בנפשתם ועשו אתם רקעי פחים צפוי למזבח כי הקריבם לפני יהוה ויקדשו ויהיו לאות לבני ישראל ; Num.17.7 ויהי בהקהל העדה על משה ועל אהרן ויפנו אל אהל מועד והנה כסהו הענן וירא כבוד יהוה ; Num.17.12 ויקח אהרן כאשר דבר משה וירץ אל תוך הקהל והנה החל הנגף בעם ויתן את הקטרת ויכפר על העם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 17 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM17.htm",
+    "accessed_utc": "2026-12-31T12:21:20Z",
+    "excerpt": "2 τὸ πῦρ τὸ ἀλλότριον τοῦτο σπεῖρον ἐκεῖ, ὅτι ἡγίασαν τὰ πυρεῖα τῶν ἁμαρτωλῶν τούτων ; 6 Καὶ ἐγόγγυσαν οἱ υἱοὶ Ἰσραὴλ τῇ ἐπαύριον ; 9 Καὶ ἐλάλησε Κύριος πρὸς Μωυσῆν καὶ Ἀαρὼν ; 14 τεσσαρεσκαίδεκα χιλιάδες καὶ ἑπτακόσιοι",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 칠십인역의 차이는 이야기의 뼈대를 바꾸지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "17:2 en 명령의 대상",
+    "17:2 각주 없음",
+    "17:2 칠십인역 발췌가 모자람",
+    "17:3 ko",
+    "17:4 ko 문장",
+    "17:5 \"엘르아살에게\" 각주 없음"
+   ],
+   "fixed": [
+    "고침",
+    "더함",
+    "더함",
+    "고침",
+    "고침",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "17:2 칠십인역 설명",
+    "17:3 ko 뜻과 문체",
+    "17:4 ko",
+    "17:5 각주",
+    "17:12 ko \"피우고\""
+   ],
+   "fixed": [
+    "발췌를 더하고 고침",
+    "고침",
+    "고침",
+    "더함",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.17.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 말씀을 여는 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 성경의 17:1-15은 많은 번역본의 16:36-50이다.",
+     "en": "Hebrew 17:1-15 is 16:36-50 in many English versions."
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.36에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.2",
+   "hebrew_sha256": "755ae0438b76773e0a87ef2f2d355f3b909c1e47afdf26a6c04f6ecfadcc6123",
+   "translations": {
+    "ko": "\"제사장 아론의 아들 엘르아살에게 말하여, 불탄 자리에서 향로들을 집어내고 그 불은 멀리 흩어 버리게 하여라. 그것들이 거룩하게 되었기 때문이다.",
+    "en": "\"Tell Eleazar son of Aaron the priest to lift the censers out of the burning, and to scatter the fire far away, for they have become holy."
+   },
+   "reason_ko": "שׂרפה는 \"불탐, 불탄 자리\"이다. 16:35의 불을 가리킨다. \"흩어라\"(זרה)는 모세에게 하는 명령일 수도 있으나 엘르아살이 할 일로 이어 옮겼다.",
+   "strongest_objection_ko": "거룩하게 된 것이 향로들인지 불인지 문장만으로는 분명하지 않다.",
+   "current_opinion_ko": "3절에 비추어 향로들로 이해한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"흩어 버리게\"는 모세에게 하시는 명령일 수도 있고, \"그것들\"은 불을 가리킬 수도 있다.",
+     "en": "The command to scatter may be addressed to Moses, and \"they\" may refer to the fire rather than the censers."
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.37에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.3",
+   "hebrew_sha256": "b3e493a8d885dd9b7fdc9f97e1f3b759654fa4baf304804e7a5ae0b399c6365a",
+   "translations": {
+    "ko": "죄를 지어 자기 목숨으로 값을 치른 이 사람들의 향로들을 두드려 펴서 얇은 판으로 만들어 제단에 씌우게 하여라. 그들이 여호와 앞에 드렸으므로 그 향로들이 거룩하게 되었기 때문이다. 그것들은 이스라엘 자손에게 표징이 될 것이다.\"",
+    "en": "As for the censers of these men who sinned at the cost of their lives, let them be made into hammered sheets as a covering for the altar, for they presented them before YHWH and they became holy. They will be a sign to the children of Israel.\""
+   },
+   "reason_ko": "בנפשׁתם은 \"자기들의 목숨으로\", 곧 목숨을 값으로 치렀다는 뜻으로 이해하였다. \"표징\"은 14:11과 같은 말이다.",
+   "strongest_objection_ko": "בנפשׁתם은 \"자기 자신들에게\" 죄지은 것으로도 읽을 수 있다.",
+   "current_opinion_ko": "\"자기 목숨으로 값을 치른/at the cost of their lives\"로 옮긴다.",
+   "reconsider_if_ko": "ב의 뜻을 달리 볼 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"자기들의 목숨에 죄를 지은 이 사람들\".",
+     "en": "Or \"these men who sinned against their own lives.\""
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.38에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.4",
+   "hebrew_sha256": "699cb25d6f32a3651370ed41773d37555d6443218bf73c9e936b52d60ac0355d",
+   "translations": {
+    "ko": "제사장 엘르아살이, 불타 죽은 이들이 드렸던 청동 향로들을 가져왔고, 사람들이 그것들을 두드려 펴서 제단에 씌웠다.",
+    "en": "So Eleazar the priest took the bronze censers that those who were burned had presented, and they were hammered out as a covering for the altar,"
+   },
+   "reason_ko": "וירקעום은 복수 \"그들이 두드려 폈다\"로, 주어가 밝혀지지 않아 ko는 \"사람들이\", en은 수동으로 옮겼다.",
+   "strongest_objection_ko": "출 38:2에서 제단은 이미 청동으로 씌워졌다.",
+   "current_opinion_ko": "둘의 관계를 설명하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.39에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.5",
+   "hebrew_sha256": "0ed759937aee6f5c8c2d1b385ab346dbe009aabfb63d30456aa0164e1990eb56",
+   "translations": {
+    "ko": "이것은 이스라엘 자손에게 기념물이 되어, 아론의 자손이 아닌 다른 사람은 아무도 여호와 앞에 향을 사르려고 가까이 오지 못하게 하고, 고라와 그의 무리처럼 되지 않게 하려는 것이었다. 여호와께서 모세를 통하여 엘르아살에게 말씀하신 대로였다.",
+    "en": "a reminder to the children of Israel, so that no outsider, no one who is not of the offspring of Aaron, should come near to burn incense before YHWH, and so that he should not become like Korah and his company, just as YHWH had spoken to him by the hand of Moses."
+   },
+   "reason_ko": "אישׁ זר는 앞의 \"제사장이 아닌 사람/outsider\"이며, 바로 뒤에 \"아론의 자손이 아닌\"이라는 설명이 있어 ko는 \"다른 사람\"으로 옮겼다. ko는 끝의 \"그에게\"를 \"엘르아살에게\"로 밝혔다.",
+   "strongest_objection_ko": "\"그에게\"(לו)는 아론이나 고라를 가리킬 수도 있다.",
+   "current_opinion_ko": "2절의 명령을 받은 엘르아살로 이해하고 en은 him으로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"엘르아살에게\"는 히브리어로 \"그에게\"이다.",
+     "en": "Hebrew \"to him,\" probably Eleazar."
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.40에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.6",
+   "hebrew_sha256": "d09f578cab6931a22b6ec8dac690ba05b5bf66959d77d81233891d4ded55d62f",
+   "translations": {
+    "ko": "이튿날 이스라엘 자손의 온 회중이 모세와 아론에게 불평하였다. \"당신들이 여호와의 백성을 죽였습니다.\"",
+    "en": "The next day the whole congregation of the children of Israel grumbled against Moses and against Aaron, saying, \"You have put the people of YHWH to death.\""
+   },
+   "reason_ko": "\"당신들/You\"은 히브리어에서 강조된다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.41에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.7",
+   "hebrew_sha256": "fda3880184b644cb3039d9d2dded79221e13010d5bce36f5573a15a05d488291",
+   "translations": {
+    "ko": "회중이 모세와 아론에게 맞서 모였을 때, 그들이 회막 쪽을 돌아보니, 보라, 구름이 회막을 덮고 여호와의 영광이 나타났다.",
+    "en": "When the congregation assembled against Moses and against Aaron, they turned toward the tent of meeting, and look, the cloud had covered it, and the glory of YHWH appeared."
+   },
+   "reason_ko": "16:19과 같은 상황이 되풀이된다.",
+   "strongest_objection_ko": "\"그들\"이 회중인지 모세와 아론인지 분명하지 않다.",
+   "current_opinion_ko": "\"그들/they\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.42에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.8",
+   "hebrew_sha256": "2620a38d560b127eeb39921ea823ce432a76cc579e67a4c27af0b82c9c630260",
+   "translations": {
+    "ko": "모세와 아론이 회막 앞으로 갔다.",
+    "en": "And Moses and Aaron came to the front of the tent of meeting."
+   },
+   "reason_ko": "אל פני는 \"앞쪽으로\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.43에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.9",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 말씀을 여는 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.44에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.10",
+   "hebrew_sha256": "20027ce62a8aa5384a285bbafa690154e753e765d479916e2cd4d6a9a6615cba",
+   "translations": {
+    "ko": "\"너희는 이 회중 가운데서 물러나라. 그러면 내가 그들을 한순간에 없애 버리겠다.\" 그러자 그들이 얼굴을 땅에 대고 엎드렸다.",
+    "en": "\"Move away from among this congregation, so that I may consume them in a moment.\" And they fell on their faces."
+   },
+   "reason_ko": "16:21-22과 거의 같은 말이다. 동사는 הרמו(\"물러나라\")로 다르다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.45에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.11",
+   "hebrew_sha256": "142f7823b531cab6d8f5bde24e4a41062bc767a3b8d92ee23ecc32ed421bd399",
+   "translations": {
+    "ko": "모세가 아론에게 말하였다. \"향로를 가져다가 제단에서 불을 담고 향을 얹어, 어서 회중에게 가지고 가서 그들을 위하여 속죄하십시오. 여호와에게서 진노가 나와 재앙이 시작되었기 때문입니다.\"",
+    "en": "Moses said to Aaron, \"Take the censer, put fire on it from the altar and lay incense on it, and carry it quickly to the congregation and make atonement for them; for wrath has gone out from YHWH; the plague has begun.\""
+   },
+   "reason_ko": "קצף는 \"진노/wrath\", נגף는 \"재앙/plague\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.46에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.12",
+   "hebrew_sha256": "8f4a5193027ae31e25f0e55707434af35a5b74e21fef5ced9eb2f0995da7d51d",
+   "translations": {
+    "ko": "아론이 모세가 말한 대로 향로를 가지고 총회 가운데로 달려갔다. 보라, 백성 가운데 재앙이 이미 시작되어 있었다. 그는 향을 얹고 백성을 위하여 속죄하였다.",
+    "en": "So Aaron took it as Moses had said and ran into the midst of the assembly, and look, the plague had already begun among the people. He put on the incense and made atonement for the people."
+   },
+   "reason_ko": "ויתן את הקטרת는 \"향을 얹다\"이며 11절의 명령과 맞춘다. ko는 \"가졌다\"의 목적어 \"향로\"를 밝혔다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.47에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다. 이 절에는 낱말 형태에 관한 편집 주도 있으나 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.17.13",
+   "hebrew_sha256": "d2ecfcee8527a212c354dcd2f523b4d25bf68ce84ce2cecb2972c8fe155678ed",
+   "translations": {
+    "ko": "그가 죽은 사람들과 산 사람들 사이에 서자, 재앙이 그쳤다.",
+    "en": "He stood between the dead and the living, and the plague was stopped."
+   },
+   "reason_ko": "מגפה는 11-12절의 נגף와 같은 어근이며 둘 다 \"재앙\"으로 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.48에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  },
+  {
+   "id": "Num.17.14",
+   "hebrew_sha256": "057f5212738e420974afd70d5f29412fc8322bd3ae3953971890bd8a69c3f2f1",
+   "translations": {
+    "ko": "그 재앙으로 죽은 사람은, 고라의 일로 죽은 사람들 말고도, 만 사천칠백 명이었다.",
+    "en": "Those who died by the plague were fourteen thousand seven hundred, besides those who died because of Korah."
+   },
+   "reason_ko": "수는 히브리어대로이다. 열어 본 칠십인역의 수도 같다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.16.49에 해당한다고 적는다. 절 번호는 히브리어 성경을 따른다."
+  }
+ ]
+}
