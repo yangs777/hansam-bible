@@ -1,0 +1,315 @@
+{
+ "unit_id": "num.2.18-34",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:44:41Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.2.18-34.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.2.20, 2.22, 2.29",
+    "question_ko": "열어 본 칠십인역은 세 절 모두 \"이어서 진을 치는 이들은\"(οἱ παρεμβάλλοντες ἐχόμενοι)으로 적는다. MT 20절에는 \"그 곁에\"만 있고 22절과 29절에는 둘 다 없다."
+   },
+   {
+    "verses": "Num.2.31",
+    "question_ko": "MT \"깃발을 따라\"에서 열어 본 칠십인역은 \"자기 부대(대열)에 따라\"(κατὰ τάγμα αὐτῶν)이다. 옮긴 말의 차이일 수 있어 다른 히브리어 본문의 증거로 보지 않는다. 총수는 같다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:42:16.340769+00:00",
+    "excerpt": "Num.2.20 ועליו מטה מנשה ונשיא לבני מנשה גמליאל בן פדהצור ; Num.2.22 ומטה בנימן ונשיא לבני בנימן אבידן בן גדעני ; Num.2.29 ומטה נפתלי ונשיא לבני נפתלי אחירע בן עינן ; Num.2.31 כל הפקדים למחנה דן מאת אלף ושבעה וחמשים אלף ושש מאות לאחרנה יסעו לדגליהם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 2 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM02.htm",
+    "accessed_utc": "2026-12-31T04:38:17Z",
+    "excerpt": "20 Καὶ οἱ παρεμβάλλοντες ἐχόμενοι φυλῆς Μανασσῆ ; 22 Καὶ οἱ παρεμβάλλοντες ἐχόμενοι φυλῆς Βενιαμὶν ; 29 Καὶ οἱ παρεμβάλλοντες ἐχόμενοι φυλῆς Νεφθαλί ; 31 ἑκατὸν καὶ πεντηκονταεπτὰ χιλιάδες καὶ ἑξακόσιοι· ἔσχατοι ἐξαροῦσι κατὰ τάγμα αὐτῶν.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 열어 본 칠십인역의 차이는 되풀이되는 틀을 맞춘 정도여서 뜻을 크게 바꾸지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "2:33 ko가 명령을 어긴 뜻으로 읽힘",
+    "2:20, 22, 29 칠십인역 설명이 부정확",
+    "2:18, 25 ko의 주어가 바뀜"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "까닭을 노트에 적음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "2:18, 25 ko \"부대들\"이 en과 다름",
+    "2:20, 22, 29 칠십인역 설명",
+    "2:31 칠십인역 차이는 옮긴 말의 차이일 수 있음",
+    "2:34 \"모든 것대로\"가 어색함"
+   ],
+   "fixed": [
+    "\"부대별로\"로 고치고 주어를 푼 까닭을 적음",
+    "고침",
+    "더함",
+    "1:54와 같은 말이므로 그대로 둠"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.2.18",
+   "hebrew_sha256": "2216c20876b724c5463476a3e7e9fe5c1eaad739449b67bb611fa734eea3567c",
+   "translations": {
+    "ko": "서쪽에는 에브라임 진영의 깃발에 딸린 이들이 부대별로 있다. 에브라임 자손의 지도자는 암미훗의 아들 엘리사마이고,",
+    "en": "The standard of the camp of Ephraim, by their divisions, is to the west: the leader of the sons of Ephraim is Elishama son of Ammihud,"
+   },
+   "reason_ko": "ימה는 글자대로 \"바다 쪽으로\"이며 서쪽을 가리킨다. 2:10과 같은 틀이다.",
+   "strongest_objection_ko": "히브리어의 주어는 \"깃발\"이고 동사는 없다. 한국어는 \"깃발에 딸린 이들이 ~ 있다\"로 풀었다.",
+   "current_opinion_ko": "2:3, 10과 맞추어 풀어 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"바다 쪽\".",
+     "en": "Hebrew \"seaward.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.2.19",
+   "hebrew_sha256": "d1edd7d07cecc5e5954067fbcf23e167fb9a1fa7769b2d63a004dfbbfbfa11cc",
+   "translations": {
+    "ko": "그의 부대, 곧 점검을 받은 사람은 사만 오백 명이다.",
+    "en": "and his division, their mustered men: forty thousand five hundred."
+   },
+   "reason_ko": "수는 1장에 적힌 그 지파의 수와 같다. \"점검을 받은 사람\"은 1장의 말과 맞춘다.",
+   "strongest_objection_ko": "앞은 \"그의 부대\"이고 뒤는 \"그들의(פקדיהם) 점검받은 이들\"로 인칭이 바뀐다.",
+   "current_opinion_ko": "한국어는 뒤의 소유 표현을 줄이고 영어는 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.20",
+   "hebrew_sha256": "08bb151ef9c2e57d7dab2db30398dae290f30cba2660cb71fd2e88a2a32ca9c5",
+   "translations": {
+    "ko": "그 곁에는 므낫세 지파가 있다. 므낫세 자손의 지도자는 브다술의 아들 가말리엘이고,",
+    "en": "Beside him is the tribe of Manasseh: the leader of the sons of Manasseh is Gamaliel son of Pedahzur,"
+   },
+   "reason_ko": "이름은 1장의 목록과 같다.",
+   "strongest_objection_ko": "다른 진영의 틀(2:5, 12, 27)과 달리 \"진을 칠 이들은\"이 없다. 열어 본 칠십인역에는 있다.",
+   "current_opinion_ko": "MT의 짧은 말을 채우지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.21",
+   "hebrew_sha256": "55a5278d1a17d396d2c0cfb1d0901683ebaaa819a8b724c4a0acdbcb7d7228d1",
+   "translations": {
+    "ko": "그의 부대, 곧 점검을 받은 사람은 삼만 이천이백 명이다.",
+    "en": "and his division, their mustered men: thirty-two thousand two hundred."
+   },
+   "reason_ko": "수는 1장에 적힌 그 지파의 수와 같다. \"점검을 받은 사람\"은 1장의 말과 맞춘다.",
+   "strongest_objection_ko": "앞은 \"그의 부대\"이고 뒤는 \"그들의(פקדיהם) 점검받은 이들\"로 인칭이 바뀐다.",
+   "current_opinion_ko": "한국어는 뒤의 소유 표현을 줄이고 영어는 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.22",
+   "hebrew_sha256": "3faa0dffae118077a615e264849eb62e1c1242ae56862faaaf19f2cbfc2ff1fe",
+   "translations": {
+    "ko": "그다음은 베냐민 지파이다. 베냐민 자손의 지도자는 기드오니의 아들 아비단이고,",
+    "en": "Then the tribe of Benjamin: the leader of the sons of Benjamin is Abidan son of Gideoni,"
+   },
+   "reason_ko": "이름은 1장의 목록과 같다.",
+   "strongest_objection_ko": "\"그다음은/Then\"은 접속사 ו를 풀어 옮긴 것이다.",
+   "current_opinion_ko": "목록이 이어짐을 알리려고 이렇게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.23",
+   "hebrew_sha256": "6dbe42267da3b03f23942ad86198a999e0b498561e6b95b703c69d03ee9c7dca",
+   "translations": {
+    "ko": "그의 부대, 곧 점검을 받은 사람은 삼만 오천사백 명이다.",
+    "en": "and his division, their mustered men: thirty-five thousand four hundred."
+   },
+   "reason_ko": "수는 1장에 적힌 그 지파의 수와 같다. \"점검을 받은 사람\"은 1장의 말과 맞춘다.",
+   "strongest_objection_ko": "앞은 \"그의 부대\"이고 뒤는 \"그들의(פקדיהם) 점검받은 이들\"로 인칭이 바뀐다.",
+   "current_opinion_ko": "한국어는 뒤의 소유 표현을 줄이고 영어는 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.24",
+   "hebrew_sha256": "ca993cf74d7e605d902114e5b564159f227b6e754fb157c421d239d86e312055",
+   "translations": {
+    "ko": "에브라임 진영에서 점검을 받은 사람은 부대별로 모두 십만 팔천백 명이다. 이들이 세 번째로 떠나야 한다.",
+    "en": "All those mustered of the camp of Ephraim are one hundred and eight thousand one hundred, by their divisions. They are to set out third."
+   },
+   "reason_ko": "19, 21, 23절의 수를 더한 값과 맞는다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.25",
+   "hebrew_sha256": "627f039eee6758942e3bc3684db18caff48e6aa328ade190f6e0bb6913609465",
+   "translations": {
+    "ko": "북쪽에는 단 진영의 깃발에 딸린 이들이 부대별로 있다. 단 자손의 지도자는 암미삿대의 아들 아히에셀이고,",
+    "en": "The standard of the camp of Dan is to the north, by their divisions: the leader of the sons of Dan is Ahiezer son of Ammishaddai,"
+   },
+   "reason_ko": "2:10과 같은 틀이다.",
+   "strongest_objection_ko": "히브리어의 주어는 \"깃발\"이고 동사는 없다. 한국어는 \"깃발에 딸린 이들이 ~ 있다\"로 풀었다.",
+   "current_opinion_ko": "2:3, 10과 맞추어 풀어 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.26",
+   "hebrew_sha256": "5588a9bb43f83194a3591d05c3751def6945417434682da30bdcd06b38dc490e",
+   "translations": {
+    "ko": "그의 부대, 곧 점검을 받은 사람은 육만 이천칠백 명이다.",
+    "en": "and his division, their mustered men: sixty-two thousand seven hundred."
+   },
+   "reason_ko": "수는 1장에 적힌 그 지파의 수와 같다. \"점검을 받은 사람\"은 1장의 말과 맞춘다.",
+   "strongest_objection_ko": "앞은 \"그의 부대\"이고 뒤는 \"그들의(פקדיהם) 점검받은 이들\"로 인칭이 바뀐다.",
+   "current_opinion_ko": "한국어는 뒤의 소유 표현을 줄이고 영어는 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.27",
+   "hebrew_sha256": "ffc6c3b5045f95b07f8690fb855f44ece8d562ea25be5c5fd66f59b4abd48f57",
+   "translations": {
+    "ko": "그 곁에 진을 칠 이들은 아셀 지파이다. 아셀 자손의 지도자는 오그란의 아들 바기엘이고,",
+    "en": "Those who camp beside him are the tribe of Asher: the leader of the sons of Asher is Pagiel son of Ochran,"
+   },
+   "reason_ko": "이름은 1장의 목록과 같다.",
+   "strongest_objection_ko": "עליו의 \"그\"는 단을 가리킨다.",
+   "current_opinion_ko": "\"그 곁에/beside him\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.28",
+   "hebrew_sha256": "709885add1fc5668d0a571ffe760d2ad93f43678347b797542175c861b54abcc",
+   "translations": {
+    "ko": "그의 부대, 곧 점검을 받은 사람은 사만 천오백 명이다.",
+    "en": "and his division, their mustered men: forty-one thousand five hundred."
+   },
+   "reason_ko": "수는 1장에 적힌 그 지파의 수와 같다. \"점검을 받은 사람\"은 1장의 말과 맞춘다.",
+   "strongest_objection_ko": "앞은 \"그의 부대\"이고 뒤는 \"그들의(פקדיהם) 점검받은 이들\"로 인칭이 바뀐다.",
+   "current_opinion_ko": "한국어는 뒤의 소유 표현을 줄이고 영어는 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.29",
+   "hebrew_sha256": "2957b9150b2ecf5e835d1b8e08965788fe2763487a2104c31c29fea294a5ac75",
+   "translations": {
+    "ko": "그다음은 납달리 지파이다. 납달리 자손의 지도자는 에난의 아들 아히라이고,",
+    "en": "Then the tribe of Naphtali: the leader of the sons of Naphtali is Ahira son of Enan,"
+   },
+   "reason_ko": "이름은 1장의 목록과 같다.",
+   "strongest_objection_ko": "\"그다음은/Then\"은 접속사 ו를 풀어 옮긴 것이다.",
+   "current_opinion_ko": "목록이 이어짐을 알리려고 이렇게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.30",
+   "hebrew_sha256": "2a7fb54fdd180c3dcb65a7b23ca5d521654c57361981a49c3c6c6ef25d3242a2",
+   "translations": {
+    "ko": "그의 부대, 곧 점검을 받은 사람은 오만 삼천사백 명이다.",
+    "en": "and his division, their mustered men: fifty-three thousand four hundred."
+   },
+   "reason_ko": "수는 1장에 적힌 그 지파의 수와 같다. \"점검을 받은 사람\"은 1장의 말과 맞춘다.",
+   "strongest_objection_ko": "앞은 \"그의 부대\"이고 뒤는 \"그들의(פקדיהם) 점검받은 이들\"로 인칭이 바뀐다.",
+   "current_opinion_ko": "한국어는 뒤의 소유 표현을 줄이고 영어는 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.31",
+   "hebrew_sha256": "3706f11da08f41d62a24b711cf04f59e25bc10f9f99f3a1c69eddd4af1cef2aa",
+   "translations": {
+    "ko": "단 진영에서 점검을 받은 사람은 모두 십오만 칠천육백 명이다. 이들이 맨 나중에 자기 깃발을 따라 떠나야 한다.\"",
+    "en": "All those mustered of the camp of Dan are one hundred and fifty-seven thousand six hundred. They are to set out last, by their standards.\""
+   },
+   "reason_ko": "26, 28, 30절의 수를 더한 값과 맞는다. 다른 진영과 달리 \"부대별로\"가 아니라 \"깃발을 따라\"가 적혀 있다. 2절에서 시작한 말씀은 여기서 끝난다.",
+   "strongest_objection_ko": "말씀이 어디에서 끝나는지는 히브리어에 표시가 없다.",
+   "current_opinion_ko": "32절은 \"이들은 ~이다\"로 맺는 서술이므로 31절에서 따옴표를 닫는다.",
+   "reconsider_if_ko": "32절까지 말씀으로 볼 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.32",
+   "hebrew_sha256": "eb00e0d97777de10d3ad3e24735afbb46800e26febd79b40afbacfca6dd5e846",
+   "translations": {
+    "ko": "이들은 이스라엘 자손 가운데 조상의 집안에 따라 점검을 받은 사람들이다. 여러 진영에서 부대별로 점검을 받은 사람은 모두 육십만 삼천오백오십 명이었다.",
+    "en": "These are the ones mustered of the children of Israel by their ancestral houses; all those mustered of the camps, by their divisions, were six hundred and three thousand five hundred and fifty."
+   },
+   "reason_ko": "1:46의 수와 같고, 네 진영의 수를 더한 값과도 맞는다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.33",
+   "hebrew_sha256": "88b4a23b30b66275f98e00b1bdec9d1dfe2bea411c2175e43aea585252f35bce",
+   "translations": {
+    "ko": "그러나 레위 사람들은 이스라엘 자손 가운데서 점검을 받지 않았다. 여호와께서 모세에게 명령하신 대로였다.",
+    "en": "But the Levites were not mustered among the children of Israel, as YHWH had commanded Moses."
+   },
+   "reason_ko": "1:47-49의 내용을 다시 말한다.",
+   "strongest_objection_ko": "한 문장으로 옮기면 한국어와 영어 모두 명령을 어긴 것처럼 잘못 읽힐 틈이 있다.",
+   "current_opinion_ko": "한국어는 문장을 나누고 영어는 쉼표로 나누어 명령대로 하였음을 드러낸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.2.34",
+   "hebrew_sha256": "6e38843d2438e52e6bf12e1a627ec4f505e0074f7879eadd79452be5946799f7",
+   "translations": {
+    "ko": "이스라엘 자손은 여호와께서 모세에게 명령하신 모든 것대로 하였다. 그들은 그대로 자기 깃발을 따라 진을 치고, 그대로 저마다 자기 가문별로 조상의 집안을 따라 떠났다.",
+    "en": "The children of Israel did according to all that YHWH had commanded Moses: so they camped by their standards, and so they set out, each by his clans, according to his ancestral house."
+   },
+   "reason_ko": "두 번 나오는 כן \"그대로\"를 다 살린다.",
+   "strongest_objection_ko": "진을 치고 떠나는 일이 되풀이되었다는 뜻으로 \"진을 치고 떠나곤 하였다\"로도 옮길 수 있다.",
+   "current_opinion_ko": "명령대로 행한 사실을 말하는 문장으로 보아 단순 과거로 둔다.",
+   "reconsider_if_ko": "이 책에서 같은 동사 형태를 되풀이로 옮기기로 할 때.",
+   "footnote_candidates": []
+  }
+ ]
+}
