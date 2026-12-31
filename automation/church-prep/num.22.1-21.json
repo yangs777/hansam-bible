@@ -1,0 +1,410 @@
+{
+ "unit_id": "num.22.1-21",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:41:57Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.22.1-21.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.22.5",
+    "question_ko": "MT \"그의 백성의 자손의 땅\"과 열어 본 칠십인역(γῆς υἱῶν λαοῦ αὐτοῦ)이 같다. 이 말이 지명인지가 물음으로 남는다."
+   },
+   {
+    "verses": "Num.22.10",
+    "question_ko": "열어 본 칠십인역에는 \"말하였습니다\"(λέγων)에 해당하는 말이 더 있다."
+   },
+   {
+    "verses": "Num.22.13",
+    "question_ko": "MT \"너희 땅으로\", \"여호와께서\"에서 열어 본 칠십인역은 \"너희 주인에게로\"(πρὸς τὸν κύριον ὑμῶν), \"하나님께서\"(ὁ Θεὸς)이다."
+   },
+   {
+    "verses": "Num.22.18",
+    "question_ko": "열어 본 칠십인역에는 끝에 \"내 마음으로\"(ἐν τῇ διανοίᾳ μου)가 더 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:41:11.430008+00:00",
+    "excerpt": "Num.22.5 וישלח מלאכים אל בלעם בן בעור פתורה אשר על הנהר ארץ בני עמו לקרא לו לאמר הנה עם יצא ממצרים הנה כסה את עין הארץ והוא ישב ממלי ; Num.22.7 וילכו זקני מואב וזקני מדין וקסמים בידם ויבאו אל בלעם וידברו אליו דברי בלק ; Num.22.18 ויען בלעם ויאמר אל עבדי בלק אם יתן לי בלק מלא ביתו כסף וזהב לא אוכל לעבר את פי יהוה אלהי לעשות קטנה או גדולה ; Num.22.20 ויבא אלהים אל בלעם לילה ויאמר לו אם לקרא לך באו האנשים קום לך אתם ואך את הדבר אשר אדבר אליך אתו תעשה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 22 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM22.htm",
+    "accessed_utc": "2026-12-31T12:30:40Z",
+    "excerpt": "5 Φαθουρὰ, ὅ ἐστιν ἐπὶ τοῦ ποταμοῦ γῆς υἱῶν λαοῦ αὐτοῦ ; 7 καὶ τὰ μαντεῖα ἐν ταῖς χερσὶν αὐτῶν ; 10 ἀπέστειλεν αὐτοὺς πρὸς μὲ, λέγων ; 13 ἀποτρέχετε πρὸς τὸν κύριον ὑμῶν, οὐκ ἀφίησί με ὁ Θεὸς ; 18 ἐν τῇ διανοίᾳ μου.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 하나님의 이름과 \"하나님\"이 바뀌는 곳도 MT대로 둔다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "22:3 en이 한 낱말을 둘로 옮김",
+    "22:6 노트 \"처음\"",
+    "22:13-14 ko \"거절\"",
+    "22:16 ko \"마다하다\"",
+    "22:17 ko 까닭이 빠짐",
+    "22:13 ko \"내가\"",
+    "22:16, 20 ko \"그에게\"",
+    "22:10 이문 항목"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "22:1 ko \"맞은편\"",
+    "22:3 en",
+    "22:5 ko \"제\"",
+    "22:6 노트와 en",
+    "22:13 두 가지",
+    "22:15 ko \"그들\"",
+    "22:16",
+    "22:17",
+    "22:20 ko 모호함"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.22.1",
+   "hebrew_sha256": "8a1464d448f67f485fb018c384f6c2a978cb7b646bc38f20eadcbc809e7f9598",
+   "translations": {
+    "ko": "이스라엘 자손이 떠나, 여리고 부근 요단 건너편 모압 평지에 진을 쳤다.",
+    "en": "Then the children of Israel set out and camped in the plains of Moab, beyond the Jordan at Jericho."
+   },
+   "reason_ko": "ערבות מואב는 요단 동쪽의 평지이다. \"요단 건너\"는 가나안 쪽에서 본 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.2",
+   "hebrew_sha256": "42ae10cf1ba2d874af41a3409e5bc43afe4ae1e61fb61e2b71f4952c93744832",
+   "translations": {
+    "ko": "십볼의 아들 발락은 이스라엘이 아모리 사람에게 한 모든 일을 보았다.",
+    "en": "Balak son of Zippor saw all that Israel had done to the Amorites."
+   },
+   "reason_ko": "21장의 승리를 받아 새 이야기를 연다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.3",
+   "hebrew_sha256": "224049a4968ab3bd1f89124d7fb7b3885d398e8edca8e53ed0ec66df6ac12a9a",
+   "translations": {
+    "ko": "모압은 그 백성을 몹시 두려워하였다. 그들이 많았기 때문이다. 모압은 이스라엘 자손 때문에 몸서리쳤다.",
+    "en": "Moab was in great dread of the people, because they were many, and Moab was filled with dread because of the children of Israel."
+   },
+   "reason_ko": "ויקץ는 \"지긋지긋해하다, 두려워 떨다\"로 출 1:12과 같은 말이다.",
+   "strongest_objection_ko": "קוץ는 21:5에서 \"지긋지긋하다\"로 옮긴 말이다.",
+   "current_opinion_ko": "앞의 \"두려워하다\"와 나란하므로 두려움으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.4",
+   "hebrew_sha256": "5e78bd19af40d8df0362f37f417c7de9437266bf06afc5aac2023195410ea9d9",
+   "translations": {
+    "ko": "모압이 미디안의 장로들에게 말하였다. \"이제 이 무리가, 소가 들의 풀을 핥아 먹듯이 우리 둘레의 모든 것을 핥아 먹을 것이오.\" 그때 모압의 왕은 십볼의 아들 발락이었다.",
+    "en": "And Moab said to the elders of Midian, \"Now this horde will lick up everything around us, as the ox licks up the grass of the field.\" Balak son of Zippor was king of Moab at that time."
+   },
+   "reason_ko": "הקהל은 이스라엘의 \"총회\"와 같은 말이나 모압의 말이므로 \"무리/horde\"로 옮겼다. \"핥다\"의 그림을 살렸다.",
+   "strongest_objection_ko": "같은 말을 앞 장들과 다르게 옮겼다.",
+   "current_opinion_ko": "말하는 이의 눈으로 보아 나눈다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.5",
+   "hebrew_sha256": "9fda594f1f176f4f06c4ae22ed197343f723cfc5f164e9bd0bfb82b3e6f00c56",
+   "translations": {
+    "ko": "그가 브올의 아들 발람에게, 그의 백성의 자손이 사는 땅 그 강 가의 브돌로 사자들을 보내어 그를 불러 말하게 하였다. \"보십시오, 한 백성이 이집트에서 나왔습니다. 보십시오, 그들이 땅의 겉면을 덮고 저의 맞은편에 자리 잡고 있습니다.",
+    "en": "He sent messengers to Balaam son of Beor, to Pethor, which is on the River, in the land of the sons of his people, to call him, saying, \"Look, a people has come out of Egypt; look, they have covered the face of the land, and they are settling opposite me."
+   },
+   "reason_ko": "\"그 강\"은 보통 유브라데를 가리킨다. \"땅의 눈을 덮다\"는 출 10:5와 같은 말이다.",
+   "strongest_objection_ko": "בני עמו는 \"그의 백성의 자손\" 또는 지명 \"아마우\"나 \"암몬 자손\"으로 읽는 견해가 있을 수 있다.",
+   "current_opinion_ko": "MT 글자대로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "이 말의 다른 옛 읽기를 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그 강\"은 유브라데로 여겨진다. \"그의 백성의 자손의 땅\"은 뜻이 분명하지 않다.",
+     "en": "\"The River\" is taken to be the Euphrates. \"The land of the sons of his people\" is unclear."
+    }
+   ]
+  },
+  {
+   "id": "Num.22.6",
+   "hebrew_sha256": "4eaef846832583a659b4abc10c1b83ddb56639bd888df786007abe2827e45ae1",
+   "translations": {
+    "ko": "그러니 이제 부디 와서, 저를 위하여 이 백성을 저주해 주십시오. 그들이 저보다 강하기 때문입니다. 어쩌면 제가 그들을 쳐서 이 땅에서 쫓아낼 수 있을 것입니다. 당신이 축복하는 이는 복을 받고, 당신이 저주하는 이는 저주를 받는 줄을 제가 알기 때문입니다.\"",
+    "en": "So now, please come, curse this people for me, for they are mightier than I. Perhaps I will be able to strike them and drive them out of the land; for I know that whoever you bless is blessed, and whoever you curse is cursed.\""
+   },
+   "reason_ko": "ארר(\"저주하다\")가 이 이야기에서 처음 나온다. 이 말은 창 12:3을 떠올리게 한다.",
+   "strongest_objection_ko": "נכה는 \"우리가 치다\"로 읽힐 수 있다.",
+   "current_opinion_ko": "앞뒤의 \"나\"에 맞추어 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.7",
+   "hebrew_sha256": "c06fae30bee545566862aa3ad7dec964fb695476542d31da68e3289923a8aa33",
+   "translations": {
+    "ko": "모압의 장로들과 미디안의 장로들이 점치는 값을 손에 들고 떠나, 발람에게 이르러 발락의 말을 그에게 전하였다.",
+    "en": "The elders of Moab and the elders of Midian went with the fees for divination in their hand, and they came to Balaam and spoke to him the words of Balak."
+   },
+   "reason_ko": "קסמים은 \"점\"이며, 손에 들었으므로 그 값으로 이해하였다.",
+   "strongest_objection_ko": "점치는 데 쓰는 도구일 수도 있다. 열어 본 칠십인역은 \"점치는 것들\"(τὰ μαντεῖα)이다.",
+   "current_opinion_ko": "값으로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"점치는 도구\". 히브리어는 \"점\"이다.",
+     "en": "Or \"instruments of divination.\" Hebrew \"divinations.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.22.8",
+   "hebrew_sha256": "2e093fee7e46b85411e8c429ac8338bcbf113ac19becc8a46cdbac448206a519",
+   "translations": {
+    "ko": "발람이 그들에게 말하였다. \"오늘 밤 여기에서 묵으십시오. 여호와께서 저에게 말씀하시는 대로 여러분에게 대답해 드리겠습니다.\" 그래서 모압의 지도자들이 발람과 함께 머물렀다.",
+    "en": "He said to them, \"Lodge here tonight, and I will bring back word to you, just as YHWH speaks to me.\" So the princes of Moab stayed with Balaam."
+   },
+   "reason_ko": "이스라엘 사람이 아닌 발람이 여호와의 이름을 쓴다. שׂרים은 21:18과 같이 \"지도자들/princes\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.9",
+   "hebrew_sha256": "2cc71bec3bee2e5a6b54a956ddb52fdc2ecfb0e33f0f7f41e8bd4f145b89253f",
+   "translations": {
+    "ko": "하나님께서 발람에게 오셔서 말씀하셨다. \"너와 함께 있는 이 사람들은 누구냐?\"",
+    "en": "God came to Balaam and said, \"Who are these men with you?\""
+   },
+   "reason_ko": "이야기는 여기서 \"하나님\"(אלהים)을, 8절의 발람의 말은 \"여호와\"를 쓴다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.10",
+   "hebrew_sha256": "1c878daab550dce57180890d6e29e9919e88c52895f5f7e45d2bceed54f1ee6a",
+   "translations": {
+    "ko": "발람이 하나님께 말하였다. \"십볼의 아들, 모압 왕 발락이 저에게 사람을 보내어 말하였습니다.",
+    "en": "And Balaam said to God, \"Balak son of Zippor, king of Moab, has sent to me, saying,"
+   },
+   "reason_ko": "ko/en 모두 \"말하였다/saying\"을 보충하여 11절의 말을 잇는다.",
+   "strongest_objection_ko": "히브리어에는 \"말하였다\"가 없으나 열어 본 칠십인역에는 있다(λέγων).",
+   "current_opinion_ko": "뜻이 바뀌지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.11",
+   "hebrew_sha256": "dd7a22ae68c2f8b1f08b73464af488260b43d328961aeaff521db620ab35157d",
+   "translations": {
+    "ko": "'보십시오, 이집트에서 나온 백성이 땅의 겉면을 덮었습니다. 이제 와서, 저를 위하여 그들을 저주해 주십시오. 어쩌면 제가 그들과 싸워 쫓아낼 수 있을 것입니다.'\"",
+    "en": "'Look, the people that has come out of Egypt has covered the face of the land. Now come, curse them for me; perhaps I will be able to fight against them and drive them out.'\""
+   },
+   "reason_ko": "6절의 말을 조금 바꾸어 전한다. 여기의 \"저주하다\"(קבב)는 6절의 ארר와 다른 말이다.",
+   "strongest_objection_ko": "두 낱말의 다름이 번역에 드러나지 않는다.",
+   "current_opinion_ko": "각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "여기와 17절의 \"저주하다\"는 6절의 말과 다른 히브리어이다.",
+     "en": "The Hebrew for \"curse\" here and in verse 17 is a different word from that in verse 6."
+    }
+   ]
+  },
+  {
+   "id": "Num.22.12",
+   "hebrew_sha256": "6827f2856a56eb09162b53258e8bf309ba2d8e65ec382b1daaf6bbd1290b3d89",
+   "translations": {
+    "ko": "하나님께서 발람에게 말씀하셨다. \"너는 그들과 함께 가지 마라. 그 백성을 저주하지 마라. 그들은 복을 받은 백성이기 때문이다.\"",
+    "en": "And God said to Balaam, \"You must not go with them. You must not curse the people, for they are blessed.\""
+   },
+   "reason_ko": "\"저주하다\"는 6절과 같은 ארר이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.13",
+   "hebrew_sha256": "9d8d128e80389708958823ea5e68cfd9a706f39b97ab3f0a25028d81196472d1",
+   "translations": {
+    "ko": "발람이 아침에 일어나 발락의 지도자들에게 말하였다. \"여러분의 땅으로 돌아가십시오. 제가 여러분과 함께 가게 하기를 여호와께서 거절하셨기 때문입니다.\"",
+    "en": "Balaam rose in the morning and said to the princes of Balak, \"Go to your own land, for YHWH has refused to let me go with you.\""
+   },
+   "reason_ko": "מאן은 20:21의 \"거절하다\"와 같은 말이다. 발람은 저주하지 말라는 말씀은 전하지 않는다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.14",
+   "hebrew_sha256": "06b038984fef7283fb4092526f101ab2ad6b05d87c9c891a11329ac53c8402ad",
+   "translations": {
+    "ko": "모압의 지도자들이 일어나 발락에게 가서 말하였다. \"발람이 우리와 함께 오기를 거절하였습니다.\"",
+    "en": "So the princes of Moab rose and went to Balak and said, \"Balaam refused to come with us.\""
+   },
+   "reason_ko": "13절의 \"여호와께서 거절하셨다\"가 \"발람이 거절하였다\"로 바뀌어 전해진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.15",
+   "hebrew_sha256": "652433a8ac474a38ee005cef9d1cd36d800d6a7f8bb24e98a8f436b9de342753",
+   "translations": {
+    "ko": "발락이 다시, 먼저 보낸 이들보다 더 많고 더 존귀한 지도자들을 보냈다.",
+    "en": "Once again Balak sent princes, more in number and more honored than these."
+   },
+   "reason_ko": "נכבדים은 17절의 \"존귀하게 하다\"와 같은 어근이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.16",
+   "hebrew_sha256": "bdeebdd8c58084c28cba94d4d89b3302d0624eef28152c4a3d4e8624e2fb2130",
+   "translations": {
+    "ko": "그들이 발람에게 가서 그에게 말하였다. \"십볼의 아들 발락이 이렇게 말합니다. '부디 무엇에도 막히지 말고 저에게 오십시오.",
+    "en": "They came to Balaam and said to him, \"Thus says Balak son of Zippor: 'Please let nothing keep you from coming to me,"
+   },
+   "reason_ko": "\"이렇게 말합니다\"는 예언자가 여호와의 말씀을 전할 때도 쓰는 틀이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.17",
+   "hebrew_sha256": "6227ff9b410c9a0595cb31bfa3511627478b91ce8387f431cd723f0cc64d16be",
+   "translations": {
+    "ko": "제가 당신을 참으로 크게 존귀하게 할 것이기 때문입니다. 당신이 저에게 말씀하시는 것은 무엇이든 하겠습니다. 그러니 부디 와서, 저를 위하여 이 백성을 저주해 주십시오.'\"",
+    "en": "for I will surely honor you greatly, and whatever you say to me I will do. Please come, curse this people for me.'\""
+   },
+   "reason_ko": "כבד אכבדך의 강조를 \"참으로/surely\"로 옮겼다. 24:11에서 다시 나온다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.18",
+   "hebrew_sha256": "422ad6042afc7b161b999731be79f47c3a959015880851748f344b8d14ecc976",
+   "translations": {
+    "ko": "발람이 발락의 신하들에게 대답하였다. \"발락이 은과 금으로 가득한 자기 집을 저에게 준다 하더라도, 저는 작은 일이든 큰 일이든 저의 하나님 여호와의 명령을 어기고 할 수 없습니다.",
+    "en": "But Balaam answered the servants of Balak, \"Even if Balak were to give me his house full of silver and gold, I could not go beyond the command of YHWH my God, to do anything small or great."
+   },
+   "reason_ko": "\"명령을 어기다\"(עבר את פי)는 14:41과 같은 말이다. 발람이 여호와를 \"저의 하나님\"이라고 부른다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.19",
+   "hebrew_sha256": "6b3a0c092828ae03ec6ca8683e913b90c0037ca75d28da8be174c543abc25d17",
+   "translations": {
+    "ko": "그러니 이제 여러분도 부디 오늘 밤 여기에 머무르십시오. 여호와께서 저에게 무엇을 더 말씀하실지 알아보겠습니다.\"",
+    "en": "So now, please stay here tonight, you too, that I may know what more YHWH will say to me.\""
+   },
+   "reason_ko": "\"더 말씀하다\"(יסף)는 15절의 \"다시\"와 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.22.20",
+   "hebrew_sha256": "dd0c56bd20e2e73c7268308822e8893b6b00c796a03fe2cda8d5c91000f40a41",
+   "translations": {
+    "ko": "밤에 하나님께서 발람에게 오셔서 그에게 말씀하셨다. \"그 사람들이 너를 부르러 왔으니, 일어나 그들과 함께 가거라. 그러나 너는 내가 너에게 이르는 말대로만 행하여야 한다.\"",
+    "en": "God came to Balaam at night and said to him, \"Since the men have come to call you, rise, go with them; but only the word that I speak to you, that is what you are to do.\""
+   },
+   "reason_ko": "12절의 금지와 달리 가는 것을 허락하신다.",
+   "strongest_objection_ko": "אם은 \"만일 ~면\"으로도 읽을 수 있다.",
+   "current_opinion_ko": "이미 와 있으므로 \"~ 으니/since\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그 사람들이 너를 부르러 왔으면\".",
+     "en": "Or \"If the men have come to call you.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.22.21",
+   "hebrew_sha256": "afe91582f49e055635c50617ba5a34c07fa5ff384785aaa46effe3202833d295",
+   "translations": {
+    "ko": "발람이 아침에 일어나 자기 암나귀에 안장을 지우고, 모압의 지도자들과 함께 갔다.",
+    "en": "So Balaam rose in the morning and saddled his donkey and went with the princes of Moab."
+   },
+   "reason_ko": "אתון은 암나귀이다. en은 donkey로 옮기고 뒤에서 she로 받는다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
