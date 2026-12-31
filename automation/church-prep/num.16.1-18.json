@@ -1,0 +1,373 @@
+{
+ "unit_id": "num.16.1-18",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:27:03Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.16.1-18.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.16.1",
+    "question_ko": "MT 첫 동사 ויקח(\"데려갔다\")에는 목적어가 없다. 열어 본 칠십인역은 \"말하였다\"(ἐλάλησε)이다."
+   },
+   {
+    "verses": "Num.16.5",
+    "question_ko": "MT \"아침에\"(בקר)에서 열어 본 칠십인역은 \"살피셨다\"(ἐπέσκεπται)이고, 동사들이 과거이다. 같은 자음을 \"살피다\"로 읽은 것으로 보인다."
+   },
+   {
+    "verses": "Num.16.11",
+    "question_ko": "WLC에는 적힌 글자(Ketiv) תלונו와 읽는 전통(Qere) תלינו가 함께 있다. 뜻은 같다."
+   },
+   {
+    "verses": "Num.16.15",
+    "question_ko": "MT \"나귀\"(חמור)에서 열어 본 칠십인역은 \"탐낼 만한 것\"(ἐπιθύμημα)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:25:51.556292+00:00",
+    "excerpt": "Num.16.1 ויקח קרח בן יצהר בן קהת בן לוי ודתן ואבירם בני אליאב ואון בן פלת בני ראובן ; Num.16.11 לכן אתה וכל עדתך הנעדים על יהוה ואהרן מה הוא כי תלונו עליו ; Num.16.14 אף לא אל ארץ זבת חלב ודבש הביאתנו ותתן לנו נחלת שדה וכרם העיני האנשים ההם תנקר לא נעלה ; Num.16.15 ויחר למשה מאד ויאמר אל יהוה אל תפן אל מנחתם לא חמור אחד מהם נשאתי ולא הרעתי את אחד מהם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 16 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM16.htm",
+    "accessed_utc": "2026-12-31T12:11:20Z",
+    "excerpt": "1 Καὶ ἐλάλησε Κορὲ υἱὸς Ἰσαὰρ υἱοῦ Καὰθ υἱοῦ Λευί ; 5 ἐπέσκεπται καὶ ἔγνω ὁ Θεὸς τοὺς ὄντας αὐτοῦ καὶ τοὺς ἁγίους ; 14 τοὺς ὀφθαλμοὺς τῶν ἀνθρώπων ἐκείνων ἄν ἐξέκοψας; ; 15 οὐκ ἐπιθύμημα οὐδενὸς αὐτῶν εἴληφα",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "본문은 MT를 따른다. 5절도 MT의 \"아침에\"를 따른다. 1절은 목적어를 보충하고 각주로 알린다. 15절의 차이도 각주로 알린다. 11절의 적힌 글자와 읽는 전통은 뜻이 같다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "16:9 노트의 인용",
+    "16:15 ko \"빼앗다\"",
+    "16:14 각주 ko/en",
+    "16:5 칠십인역에 대한 판단 없음",
+    "16:1 ko에서 \"르우벤 자손\"의 범위",
+    "16:8 ko \"또\""
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "고침",
+    "뺌"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "16:2 \"모임에서\"",
+    "16:2-3 en assembly가 두 낱말을 옮김",
+    "16:1 ko",
+    "16:13 ko \"그래서\"",
+    "16:14 ko \"물려주다\"",
+    "16:14 각주",
+    "16:15 ko/en",
+    "16:3 ko \"그들에게\"",
+    "16:8 ko \"또\""
+   ],
+   "fixed": [
+    "고침",
+    "2절을 meeting으로 고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "뺌"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.16.1",
+   "hebrew_sha256": "33dc397bc48a2cfc219fa0fa1c3a1a2b13ef017263e4ea65720d816f8e0ba8b9",
+   "translations": {
+    "ko": "레위의 증손이요 고핫의 손자요 이스할의 아들인 고라가, 르우벤 자손들인 다단과 아비람과 온, 곧 엘리압의 아들 다단과 아비람과 벨렛의 아들 온과 함께 사람들을 모아,",
+    "en": "Now Korah son of Izhar, son of Kohath, son of Levi, took men, with Dathan and Abiram the sons of Eliab, and On son of Peleth, sons of Reuben,"
+   },
+   "reason_ko": "첫 동사 ויקח(\"데려갔다, 가졌다\")에는 목적어가 없다. \"사람들을/men\"을 보충하였다. 온은 이 뒤로 다시 나오지 않는다.",
+   "strongest_objection_ko": "\"함께\"는 히브리어에서 \"그리고\"이며, 다단과 아비람과 온도 이 동사의 주어일 수 있다.",
+   "current_opinion_ko": "목적어를 보충하고 각주로 알린다.",
+   "reconsider_if_ko": "이 동사의 다른 뜻이나 다른 읽기를 뒷받침할 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어에는 \"고라가 … 데려갔다\"의 목적어가 없어 \"사람들을\"을 보충하였다. 열어 본 칠십인역에는 \"고라가 … 말하였다\"로 되어 있다.",
+     "en": "The Hebrew verb \"took\" has no object; \"men\" is supplied. The Septuagint text consulted has \"Korah … spoke.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.16.2",
+   "hebrew_sha256": "ce05af3afbea05653398468b3540018f48e154167c97e086394205030e2d7837",
+   "translations": {
+    "ko": "모세 앞에 들고일어났다. 이스라엘 자손 가운데 이백오십 명이 함께하였는데, 그들은 회중의 지도자들이요, 모임에 부름받은 이들이며, 이름 있는 사람들이었다.",
+    "en": "and they rose up before Moses, together with two hundred and fifty men of the children of Israel, leaders of the congregation, those called to the meeting, men of renown."
+   },
+   "reason_ko": "קראי מועד는 \"모임의 부름받은 이들\"이며 \"모임에 부름받은\"으로 이해하였다. 1:16의 \"회중에서 부름받은\"과 비슷한 말이다. נשׂיא는 \"지도자/leader\"이다.",
+   "strongest_objection_ko": "לפני 는 단순히 \"앞에서\"이며, 맞선다는 뜻은 문맥에서 온다.",
+   "current_opinion_ko": "\"앞에 들고일어나다/rise up before\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.3",
+   "hebrew_sha256": "9773b12d6a61846fade20c69708e38eec0914f72d06d32ee990fae120eb83762",
+   "translations": {
+    "ko": "그들이 모세와 아론에게 맞서 모여서 그들에게 말하였다. \"당신들은 지나칩니다. 온 회중이 모두 거룩하고, 여호와께서 그들 가운데 계시기 때문입니다. 그런데 어찌하여 당신들은 여호와의 총회 위에 스스로를 높입니까?\"",
+    "en": "They assembled against Moses and against Aaron and said to them, \"You have gone too far! For the whole congregation, all of them, are holy, and YHWH is among them. Why then do you exalt yourselves over the assembly of YHWH?\""
+   },
+   "reason_ko": "רב לכם은 \"너희에게 많다\", 곧 지나치다는 말이며 7절에서 모세가 되돌려 말한다. עדה는 \"회중/congregation\", קהל은 \"총회/assembly\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.4",
+   "hebrew_sha256": "8cefb3ac65975ea719f62669051e8b0057ecc7602bdd08e08724ff85b805a083",
+   "translations": {
+    "ko": "모세가 듣고 얼굴을 땅에 대고 엎드렸다.",
+    "en": "When Moses heard it, he fell on his face."
+   },
+   "reason_ko": "14:5와 같은 몸짓이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.5",
+   "hebrew_sha256": "4646b4c0d4df64ba4961fcece8b9084cd439e0a7d796cb6c1ac1bcc2021328ac",
+   "translations": {
+    "ko": "그가 고라와 그의 온 무리에게 말하였다. \"아침에 여호와께서 누가 자기에게 속하였는지, 누가 거룩한지를 알리시고, 그를 자기에게 가까이 오게 하실 것입니다. 여호와께서는 자기가 택하시는 사람을 자기에게 가까이 오게 하실 것입니다.",
+    "en": "He spoke to Korah and to all his company, saying, \"In the morning YHWH will make known who is his and who is holy, and will bring him near to himself. The one whom he chooses he will bring near to himself."
+   },
+   "reason_ko": "고라의 עדה는 이스라엘의 \"회중\"과 같은 말이나 ko는 \"무리\", en은 company로 나누었다. \"가까이 오게 하다\"(הקריב)가 두 번 나온다.",
+   "strongest_objection_ko": "같은 말을 다르게 옮겨 원문의 되풀이가 가려진다.",
+   "current_opinion_ko": "가리키는 모임이 다르므로 나누고 각주를 단다. 첫말은 MT의 \"아침에\"를 따르고, 열어 본 칠십인역의 \"살피셨다\"는 따르지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"무리\"는 이스라엘의 \"회중\"과 같은 히브리어이다. 이 장의 다른 곳도 같다.",
+     "en": "\"Company\" is the same Hebrew word as \"congregation\"; so also elsewhere in this chapter."
+    }
+   ]
+  },
+  {
+   "id": "Num.16.6",
+   "hebrew_sha256": "d4868ff038319c0f2d2b473ca4b9544353434b7dd2c6ed4cca8825f3fb5ba32b",
+   "translations": {
+    "ko": "이렇게 하십시오. 고라와 그의 온 무리여, 향로를 가져다가,",
+    "en": "Do this: take censers for yourselves, Korah and all his company,"
+   },
+   "reason_ko": "מחתה는 불이나 재를 담는 그릇이며, 향을 피우는 데 쓰이므로 레 10:1과 같이 \"향로\"로 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.7",
+   "hebrew_sha256": "15d123712f9510524a983db42689df221990f3967ed91ad59211fce175542833",
+   "translations": {
+    "ko": "내일 여호와 앞에서 거기에 불을 담고 그 위에 향을 얹으십시오. 여호와께서 택하시는 그 사람이 거룩한 사람입니다. 레위 자손이여, 당신들은 지나칩니다.\"",
+    "en": "and tomorrow put fire in them and lay incense on them before YHWH. The man whom YHWH chooses, he is the holy one. You have gone too far, sons of Levi!\""
+   },
+   "reason_ko": "3절의 \"지나칩니다\"(רב לכם)를 되돌려 준다.",
+   "strongest_objection_ko": "\"이만하면 되었다\"로 이해할 수도 있다.",
+   "current_opinion_ko": "3절과 같은 말로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.8",
+   "hebrew_sha256": "faee570e99e91943ec3248bbc7193de931a27bcb9dcea8d1650b07b476011458",
+   "translations": {
+    "ko": "모세가 고라에게 말하였다. \"레위 자손이여, 부디 들으십시오.",
+    "en": "Moses said to Korah, \"Please listen, sons of Levi!"
+   },
+   "reason_ko": "고라에게 말하면서 레위 자손 전체를 부른다.",
+   "strongest_objection_ko": "7절까지의 말에 이어지는 말인데 말씀 표지가 다시 나온다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.9",
+   "hebrew_sha256": "9b9293465285532393e4fd05771e956d9d31e3561a6e93fd3b9f2f5a592a0e40",
+   "translations": {
+    "ko": "이스라엘의 하나님께서 당신들을 이스라엘 회중에서 구별하여 자기에게 가까이 오게 하시고, 여호와의 성막의 일을 하며 회중 앞에 서서 그들을 섬기게 하신 것이 당신들에게 작은 일입니까?",
+    "en": "Is it too small a thing for you that the God of Israel has separated you from the congregation of Israel, to bring you near to himself, to do the service of the tabernacle of YHWH, and to stand before the congregation to serve them?"
+   },
+   "reason_ko": "\"작은 일입니까\"(המעט)는 13절에서 다단과 아비람이 같은 말로 되받는다. עבודה는 \"일/service\"로 앞 장들과 맞춘다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.10",
+   "hebrew_sha256": "531d0181db55cca7c5e4f4bcfd25aa46c710e5a2d4b05d522bcf8736353a0677",
+   "translations": {
+    "ko": "하나님께서 그대를, 그리고 그대와 함께 그대의 형제 레위 자손을 모두 가까이 오게 하셨습니다. 그런데도 당신들은 제사장 직분까지 구합니까?",
+    "en": "He has brought you near, and all your brothers, the sons of Levi, with you. And would you seek the priesthood as well?"
+   },
+   "reason_ko": "\"그대\"는 단수(고라), \"당신들\"은 복수이다. ko는 \"그가\"를 \"하나님께서\"로 밝혔다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.11",
+   "hebrew_sha256": "82390547b7b11ea29b942bf9d82d8982d925a3e365d8d37599699e828957da8b",
+   "translations": {
+    "ko": "그러므로 그대와 그대의 온 무리는 여호와를 거슬러 모인 것입니다. 아론이 무엇이기에 당신들이 그에게 불평합니까?\"",
+    "en": "Therefore it is against YHWH that you and all your company have gathered. And Aaron, what is he, that you grumble against him?\""
+   },
+   "reason_ko": "נועד על은 14:35의 \"거슬러 모이다\"와 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "읽는 전통(Qere)을 따르나 뜻의 차이는 없다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "적힌 글자(Ketiv)는 תלונו, 읽는 전통(Qere)은 תַלִּינוּ이다. 둘 다 \"불평하다\"이며 번역은 같다."
+  },
+  {
+   "id": "Num.16.12",
+   "hebrew_sha256": "0aba8d33fc959bfdef2f08170e11d32967ac1f3af0193eb80d1bf3f9f28cb67d",
+   "translations": {
+    "ko": "모세가 사람을 보내어 엘리압의 아들 다단과 아비람을 불렀으나, 그들이 말하였다. \"우리는 올라가지 않겠소.",
+    "en": "Moses sent to call Dathan and Abiram, the sons of Eliab, but they said, \"We will not come up!"
+   },
+   "reason_ko": "\"올라가지 않겠다\"는 14절 끝에서 되풀이된다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.13",
+   "hebrew_sha256": "8ca4340b86ac96f0cf3e5a020d04d0eb79180627c90ce594eb3be661c735fba7",
+   "translations": {
+    "ko": "당신이 우리를 젖과 꿀이 흐르는 땅에서 데리고 올라와 광야에서 죽이려는 것이 작은 일이오? 그것도 모자라 우리 위에 군림하기까지 하려는 것이오?",
+    "en": "Is it a small thing that you have brought us up from a land flowing with milk and honey to kill us in the wilderness, that you must also lord it over us?"
+   },
+   "reason_ko": "다단과 아비람은 이집트를 \"젖과 꿀이 흐르는 땅\"이라고 부른다. 9절의 \"작은 일\"을 되받는다. השׂתרר의 강조는 \"군림하기까지/must also\"에 담았다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "여기서 \"젖과 꿀이 흐르는 땅\"은 이집트를 가리킨다.",
+     "en": "Here \"a land flowing with milk and honey\" refers to Egypt."
+    }
+   ]
+  },
+  {
+   "id": "Num.16.14",
+   "hebrew_sha256": "d9430c62b4e6c07e0c894f8f3947be49878d951385f0bad8c4b6e17f3c340b65",
+   "translations": {
+    "ko": "더욱이 당신은 우리를 젖과 꿀이 흐르는 땅으로 데려가지도 않았고, 밭과 포도원을 상속 재산으로 주지도 않았소. 당신이 이 사람들의 눈을 후벼 내려는 것이오? 우리는 올라가지 않겠소.\"",
+    "en": "Moreover, you have not brought us into a land flowing with milk and honey, nor given us an inheritance of fields and vineyards. Would you gouge out the eyes of these men? We will not come up!\""
+   },
+   "reason_ko": "\"눈을 후벼 내다\"의 그림을 그대로 두었다. 히브리어의 \"그 사람들\"(האנשׁים ההם)은 \"이 사람들/these men\"으로 옮겼다.",
+   "strongest_objection_ko": "\"그 사람들\"이 말하는 이들 자신인지, 함께한 이들인지 분명하지 않다.",
+   "current_opinion_ko": "그림을 본문에 두고 뜻은 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"눈을 후벼 내다\"는 사람들을 속여 보지 못하게 한다는 뜻으로 보인다. \"이 사람들\"은 히브리어로 \"그 사람들\"이다.",
+     "en": "\"Gouge out the eyes\" apparently means to deceive people so that they cannot see. \"These men\" is literally \"those men.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.16.15",
+   "hebrew_sha256": "d14c07507c5599843595a1303f85abdecfc1ef039c31055814ac0501ee60e514",
+   "translations": {
+    "ko": "모세가 몹시 노하여 여호와께 말하였다. \"그들의 예물을 돌아보지 마십시오. 저는 그들에게서 나귀 한 마리도 가져가지 않았고, 그들 가운데 한 사람에게도 해를 끼치지 않았습니다.\"",
+    "en": "Moses was very angry, and he said to YHWH, \"Do not turn to their offering. I have not taken a single donkey from them, nor have I harmed a single one of them.\""
+   },
+   "reason_ko": "מנחה는 여기서 일반적인 \"예물\"로 옮겼다. הרע는 11:11의 \"나쁘게 하다\"와 같은 말이다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"나귀\" 대신 \"탐낼 만한 것\"(ἐπιθύμημα)이다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"나귀 한 마리\" 대신 \"탐낼 만한 것\"으로 되어 있다.",
+     "en": "The Septuagint text consulted has \"desirable thing\" instead of \"donkey.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.16.16",
+   "hebrew_sha256": "acbadd111e1b83febdbae926c4c29d7e3ab1036b5be96d3707b6a2bd8e1cece1",
+   "translations": {
+    "ko": "모세가 고라에게 말하였다. \"그대와 그대의 온 무리는 내일 여호와 앞에 나오십시오. 그대와 그들과 아론이 나와야 합니다.",
+    "en": "And Moses said to Korah, \"You and all your company, be before YHWH tomorrow, you and they and Aaron."
+   },
+   "reason_ko": "5-7절의 시험을 자세히 되풀이한다.",
+   "strongest_objection_ko": "היו לפני는 글자대로 \"앞에 있으라\"이다.",
+   "current_opinion_ko": "ko는 \"나오다\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.17",
+   "hebrew_sha256": "e42c1eb539690225063615895c60432f0a7467ad6db866772ee1265a0e0b2aec",
+   "translations": {
+    "ko": "저마다 자기 향로를 가지고 거기에 향을 얹어, 저마다 그 향로를 여호와 앞에 가져오십시오. 향로는 이백오십 개입니다. 그대와 아론도 저마다 자기 향로를 가져오십시오.\"",
+    "en": "Let each of you take his censer and put incense on it, and let each of you present his censer before YHWH, two hundred and fifty censers; you too, and Aaron, each his censer.\""
+   },
+   "reason_ko": "\"저마다 자기 향로\"가 세 번 나온다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.18",
+   "hebrew_sha256": "9e7e6676813b60b5fee3d28afc51e4e3f603e57639c781ac12867dcad43b7234",
+   "translations": {
+    "ko": "그래서 그들은 저마다 자기 향로를 가지고 거기에 불을 담고 향을 얹어, 모세와 아론과 함께 회막 어귀에 섰다.",
+    "en": "So each took his censer, and they put fire in them and laid incense on them, and they stood at the entrance of the tent of meeting with Moses and Aaron."
+   },
+   "reason_ko": "\"모세와 아론\"은 히브리어에서 문장 끝에 \"그리고 모세와 아론\"으로 붙어 있다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
