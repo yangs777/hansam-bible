@@ -1,0 +1,328 @@
+{
+ "unit_id": "num.13.1-17",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:18:26Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.13.1-17.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.13.2",
+    "question_ko": "열어 본 칠십인역은 \"이스라엘 자손에게\" 다음에 \"소유로\"(εἰς κατάσχεσιν)를 더하고, MT에서 두 번 나오는 \"한 사람\"을 한 번만 적는다."
+   },
+   {
+    "verses": "Num.13.4-15",
+    "question_ko": "열어 본 칠십인역에서는 4절 \"삼무아\"가 \"사무엘\"(Σαμουὴλ)이고, 7절 \"이갈\"은 \"일라알\"(Ἰλαὰλ)이다."
+   },
+   {
+    "verses": "Num.13.17",
+    "question_ko": "MT \"네겝\"에서 열어 본 칠십인역은 \"광야\"(τῇ ἐρήμῳ)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:16:35.877914+00:00",
+    "excerpt": "Num.13.2 שלח לך אנשים ויתרו את ארץ כנען אשר אני נתן לבני ישראל איש אחד איש אחד למטה אבתיו תשלחו כל נשיא בהם ; Num.13.8 למטה אפרים הושע בן נון ; Num.13.16 אלה שמות האנשים אשר שלח משה לתור את הארץ ויקרא משה להושע בן נון יהושע ; Num.13.17 וישלח אתם משה לתור את ארץ כנען ויאמר אלהם עלו זה בנגב ועליתם את ההר (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 13 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM13.htm",
+    "accessed_utc": "2026-12-31T12:11:16Z",
+    "excerpt": "2 ἣν ἐγὼ δίδωμι τοῖς υἱοῖς Ἰσραὴλ εἰς κατάσχεσιν· ἄνδρα ἕνα κατὰ φυλήν ; 4 τῆς φυλῆς Ῥουβὴν, Σαμουὴλ υἱὸς Ζαχούρ. ; 7 Τῆς φυλῆς Ἰσσάχαρ, Ἰλαὰλ υἱὸς Ἰωσήφ. ; 16 καὶ ἐπωνόμασε Μωυσῆς τὸν Αὐσὴ υἱὸν Ναυὴ, Ἰησοῦν. ; 17 ἀνάβητε ταύτῃ τῇ ἐρήμῳ",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 칠십인역의 차이는 뜻을 크게 바꾸지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "13:4-15 이름 표기 설명이 14절 노트와 어긋남",
+    "13:2 칠십인역에 \"한 사람\"이 한 번뿐임"
+   ],
+   "fixed": [
+    "모두 고침",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "13:17 ko \"이 길로\"가 모호함",
+    "13:2 ko 어색함",
+    "13:2 단수/복수 명령 설명 없음",
+    "13:2 칠십인역 차이",
+    "13:4-15 이문 근거가 4절뿐",
+    "이름 표기 설명",
+    "13:16 en 모호함"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "더함",
+    "더함",
+    "7절 발췌를 더함",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.13.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락을 여는 말씀 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.2",
+   "hebrew_sha256": "a99557d498c4ce57eb76f9ac2d1e998d403afc3154f186d9457ceac3a0f82508",
+   "translations": {
+    "ko": "\"사람들을 보내어, 내가 이스라엘 자손에게 주는 가나안 땅을 살펴보게 하여라. 조상 지파마다 한 사람씩 보내되, 모두 그들 가운데서 지도자여야 한다.\"",
+    "en": "\"Send men to explore the land of Canaan, which I am giving to the children of Israel. From each of their ancestral tribes you are to send one man, every one a leader among them.\""
+   },
+   "reason_ko": "תור는 \"두루 다니며 살피다\"로, 이 이야기의 핵심 낱말이다(10:33에도 나온다). 히브리어는 \"한 사람 한 사람\"으로 되풀이한다. שׁלח לך의 לך는 따로 옮기지 않았다. 명령은 처음에 단수(모세)이고 뒤의 \"보내다\"는 복수(תשׁלחו)이나 ko/en에는 드러나지 않는다.",
+   "strongest_objection_ko": "תור를 \"정탐하다\"로 옮길 수도 있다.",
+   "current_opinion_ko": "\"살펴보다/explore\"로 옮겨 군사적 뜻을 미리 넣지 않는다.",
+   "reconsider_if_ko": "תור를 책 전체에서 한 말로 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.3",
+   "hebrew_sha256": "b8d8fd6d43544e3247bee97fbb551ca9aea49672b4a73be9807b02aaa62b5d95",
+   "translations": {
+    "ko": "모세가 여호와의 명령에 따라 바란 광야에서 그들을 보냈다. 그들은 모두 이스라엘 자손의 우두머리인 사람들이었다.",
+    "en": "So Moses sent them from the wilderness of Paran at the command of YHWH. All of them were men who were heads of the children of Israel."
+   },
+   "reason_ko": "על פי יהוה는 \"여호와의 입에 따라\", 곧 명령에 따른 것이다. ראשׁ는 \"우두머리/head\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.4",
+   "hebrew_sha256": "89121a1987b46a4baf4e781e6cbb1a0fc17deec000a4a17e1e0e739c66900642",
+   "translations": {
+    "ko": "그들의 이름은 이러하다. 르우벤 지파에서는 삭굴의 아들 삼무아",
+    "en": "These were their names: from the tribe of Reuben, Shammua son of Zaccur;"
+   },
+   "reason_ko": "15절까지 이어지는 명단의 시작이다. 이름은 한국어 성경에서 널리 쓰는 표기를 따랐다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"사무엘\"(Σαμουὴλ)이다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.5",
+   "hebrew_sha256": "8a1e97faa3d8889cb09c3144bbf4f25b2544968303c0a08dfc2c7e0e97a677f1",
+   "translations": {
+    "ko": "시므온 지파에서는 호리의 아들 사밧",
+    "en": "from the tribe of Simeon, Shaphat son of Hori;"
+   },
+   "reason_ko": "이름은 한국어 성경에서 널리 쓰는 표기를 따랐다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.6",
+   "hebrew_sha256": "bf54b2f54f65371e391f3a3c9f1f5adda24873886e53f96a3c700e6b846e0f1a",
+   "translations": {
+    "ko": "유다 지파에서는 여분네의 아들 갈렙",
+    "en": "from the tribe of Judah, Caleb son of Jephunneh;"
+   },
+   "reason_ko": "30절과 14장에서 중요한 구실을 하는 갈렙이 처음 나온다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.7",
+   "hebrew_sha256": "ff3a434c3ce81d15d381ebf23e38385315b1cb02fa884ee455bdedb17c566e37",
+   "translations": {
+    "ko": "잇사갈 지파에서는 요셉의 아들 이갈",
+    "en": "from the tribe of Issachar, Igal son of Joseph;"
+   },
+   "reason_ko": "이름은 한국어 성경에서 널리 쓰는 표기를 따랐다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.8",
+   "hebrew_sha256": "95d047ab85d8cc90b5b4e4cd0ec8154b1af400116ce3be3b022744200c9f734a",
+   "translations": {
+    "ko": "에브라임 지파에서는 눈의 아들 호세아",
+    "en": "from the tribe of Ephraim, Hoshea son of Nun;"
+   },
+   "reason_ko": "MT는 여기서 \"호세아\"로 적고, 16절에서 여호수아라는 이름을 설명한다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.9",
+   "hebrew_sha256": "7f645f59e2a528258093656806236e76c9bbaa4527f81c47e9f7138f01af826d",
+   "translations": {
+    "ko": "베냐민 지파에서는 라부의 아들 발디",
+    "en": "from the tribe of Benjamin, Palti son of Raphu;"
+   },
+   "reason_ko": "이름은 한국어 성경에서 널리 쓰는 표기를 따랐다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.10",
+   "hebrew_sha256": "3676b4bf758a38c7ff637f8265f153dd9fc5f42a53b140d0cf1be77f5f9d7e5b",
+   "translations": {
+    "ko": "스불론 지파에서는 소디의 아들 갓디엘",
+    "en": "from the tribe of Zebulun, Gaddiel son of Sodi;"
+   },
+   "reason_ko": "이름은 한국어 성경에서 널리 쓰는 표기를 따랐다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.11",
+   "hebrew_sha256": "67ef1cf21c302ebbb5ab2f6af9dbd9596ca9aba06ab07e0548d0c6f65d3d0007",
+   "translations": {
+    "ko": "요셉 지파 곧 므낫세 지파에서는 수시의 아들 갓디",
+    "en": "from the tribe of Joseph, that is, the tribe of Manasseh, Gaddi son of Susi;"
+   },
+   "reason_ko": "히브리어는 \"요셉 지파에서, 므낫세 지파에서\"로 나란히 적는다.",
+   "strongest_objection_ko": "에브라임도 요셉의 자손인데 요셉은 므낫세에만 붙어 있다.",
+   "current_opinion_ko": "\"곧/that is\"를 넣어 잇는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.12",
+   "hebrew_sha256": "c0bf1ecfc3020afc4f49fefda30103e05956365ff36c63791892f4821853f311",
+   "translations": {
+    "ko": "단 지파에서는 그말리의 아들 암미엘",
+    "en": "from the tribe of Dan, Ammiel son of Gemalli;"
+   },
+   "reason_ko": "이름은 한국어 성경에서 널리 쓰는 표기를 따랐다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.13",
+   "hebrew_sha256": "8f429786defa003818a0b5bb4d477823702b0c7f4155be3f5475b1b439d0af52",
+   "translations": {
+    "ko": "아셀 지파에서는 미가엘의 아들 스둘",
+    "en": "from the tribe of Asher, Sethur son of Michael;"
+   },
+   "reason_ko": "이름은 한국어 성경에서 널리 쓰는 표기를 따랐다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.14",
+   "hebrew_sha256": "2d14af44e4b6e334e917943116ba11ad7a03db36ba4e6fef3bc38f889dc84bee",
+   "translations": {
+    "ko": "납달리 지파에서는 웝시의 아들 나비",
+    "en": "from the tribe of Naphtali, Nahbi son of Vophsi;"
+   },
+   "reason_ko": "이름은 한국어 성경에서 널리 쓰는 표기를 따랐다.",
+   "strongest_objection_ko": "히브리어 이름은 \"나흐비\"에 가깝다.",
+   "current_opinion_ko": "ko는 널리 쓰는 꼴 \"나비\"로 적는다.",
+   "reconsider_if_ko": "고유명사 표기를 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.15",
+   "hebrew_sha256": "43a58b174b559ebb5a9fe94b12abb45bca752880177a23a6f9a7e5fafc55528c",
+   "translations": {
+    "ko": "갓 지파에서는 마기의 아들 그우엘이었다.",
+    "en": "from the tribe of Gad, Geuel son of Machi."
+   },
+   "reason_ko": "명단의 끝이다. 이름은 한국어 성경에서 널리 쓰는 표기를 따랐다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.16",
+   "hebrew_sha256": "c7f1b23e15c4104ed930fde77946aae01d816c9d98565af7a30abe598b55bfae",
+   "translations": {
+    "ko": "이것이 모세가 그 땅을 살펴보라고 보낸 사람들의 이름이다. 모세는 눈의 아들 호세아를 여호수아라고 불렀다.",
+    "en": "These are the names of the men whom Moses sent to explore the land. And Moses gave Hoshea son of Nun the name Joshua."
+   },
+   "reason_ko": "명단을 닫는 말이다. 이름을 바꾼 까닭은 본문에 없다.",
+   "strongest_objection_ko": "여호수아는 출 17:9부터 이미 이 이름으로 나온다.",
+   "current_opinion_ko": "까닭을 보태지 않고 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"호세아\"는 \"구원\"과 관계있는 이름이고, \"여호수아\"는 \"여호와는 구원이시다\"로 이해된다.",
+     "en": "\"Hoshea\" is related to the word for salvation; \"Joshua\" is understood as \"YHWH is salvation.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.13.17",
+   "hebrew_sha256": "9023a06f17e2a4f5c569814c759d6a241a320a1a701922a4125fbc1d9f7c018b",
+   "translations": {
+    "ko": "모세가 그들을 보내어 가나안 땅을 살펴보게 하며 그들에게 말하였다. \"이쪽으로 네겝으로 올라가서, 산지로 올라가시오.",
+    "en": "Moses sent them to explore the land of Canaan, and said to them, \"Go up this way into the Negeb, and go up into the hill country."
+   },
+   "reason_ko": "זה는 \"이쪽으로\" 또는 \"이제\"로 이해한다. 네겝은 가나안 남쪽 지역의 이름이다. ההר는 \"산지\"이다.",
+   "strongest_objection_ko": "네겝은 방향으로서 \"남쪽\"을 뜻하기도 한다.",
+   "current_opinion_ko": "지명으로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"네겝\"은 가나안 남쪽의 메마른 지역이다.",
+     "en": "The Negeb is the dry region in the south of Canaan."
+    }
+   ]
+  }
+ ]
+}
