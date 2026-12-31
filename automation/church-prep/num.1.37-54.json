@@ -1,0 +1,357 @@
+{
+ "unit_id": "num.1.37-54",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:42:35Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.1.37-54.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.1.36-37",
+    "question_ko": "MT에서 베냐민 다음은 단이나, 열어 본 칠십인역에서는 갓(36-37절)이 그 사이에 있다. 37-46절의 수는 지파별로 MT와 같다."
+   },
+   {
+    "verses": "Num.1.44",
+    "question_ko": "열어 본 칠십인역에는 \"한 지파에 한 사람씩\"(ἀνὴρ εἷς κατὰ φυλὴν μίαν)이 더 있다."
+   },
+   {
+    "verses": "Num.1.45",
+    "question_ko": "MT \"조상의 집안에 따라\"에서 열어 본 칠십인역은 \"그들의 군대와 함께\"(σὺν δυνάμει αὐτῶν)이다."
+   },
+   {
+    "verses": "Num.1.53",
+    "question_ko": "MT \"진노\"(קצף)에서 열어 본 칠십인역은 \"죄\"(ἁμάρτημα)이고, \"회중\"에 해당하는 말이 없다."
+   },
+   {
+    "verses": "Num.1.54",
+    "question_ko": "열어 본 칠십인역에는 \"모세\" 뒤에 \"와 아론\"이 더 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:40:11.489757+00:00",
+    "excerpt": "Num.1.44 אלה הפקדים אשר פקד משה ואהרן ונשיאי ישראל שנים עשר איש איש אחד לבית אבתיו היו ; Num.1.45 ויהיו כל פקודי בני ישראל לבית אבתם מבן עשרים שנה ומעלה כל יצא צבא בישראל ; Num.1.53 והלוים יחנו סביב למשכן העדת ולא יהיה קצף על עדת בני ישראל ושמרו הלוים את משמרת משכן העדות ; Num.1.54 ויעשו בני ישראל ככל אשר צוה יהוה את משה כן עשו (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 1 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM01.htm",
+    "accessed_utc": "2026-12-31T04:38:17Z",
+    "excerpt": "37 ἐκ τῆς φυλῆς Γὰδ, πέντε καὶ τεσσαράκοντα χιλιάδες ; 44 ἀνὴρ εἷς κατὰ φυλὴν μίαν, κατὰ φυλὴν οἴκων πατριᾶς ἦσαν. ; 45 πᾶσα ἡ ἐπίσκεψις υἱῶν Ἰσραὴλ σὺν δυνάμει αὐτῶν ; 52 ἀνὴρ κατὰ τὴν ἑαυτοῦ ἡγεμονίαν ; 53 καὶ οὐκ ἔσται ἁμάρτημα ἐν υἱοῖς Ἰσραήλ. ; 54 κατὰ πάντα ἃ ἐνετείλατο Κύριος τῷ Μωυσῇ καὶ Ἀαρὼν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 44절과 53절의 차이는 각주로 알린다. 어느 쪽이 먼저인지 이 자료만으로는 가릴 수 없다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "1:44 en이 \"함께\"로 되어 히브리어·ko와 다름",
+    "1:51 각주 ko/en이 다르고 en이 단정적"
+   ],
+   "fixed": [
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "1:42 설명: 르우벤도 전치사가 없음",
+    "1:47 ko가 다른 뜻으로 읽힘",
+    "1:52 각주 \"부대\"가 겹침",
+    "1:45-46 ko 주어가 겹침",
+    "\"군대에 나갈 수 있는\"이 풀이임",
+    "1:53 설명과 ko가 다름"
+   ],
+   "fixed": [
+    "1:20을 확인하고 고침",
+    "고침",
+    "고침",
+    "고침",
+    "1:3에서 정하고 각주로 알린 말이므로 그대로 둠",
+    "ko를 고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.1.37",
+   "hebrew_sha256": "b94186905ea42bbfbfc35e4b2d6dac722d092280e5c0abbb68a9ae36922725ab",
+   "translations": {
+    "ko": "곧 베냐민 지파에서 점검을 받은 사람은 삼만 오천사백 명이었다.",
+    "en": "those mustered of the tribe of Benjamin were thirty-five thousand four hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "이 단위가 문장 중간에서 시작한다. 앞 절(1:36)과 이어 읽어야 한다.",
+   "current_opinion_ko": "36절의 문장을 여기서 맺는다.",
+   "reconsider_if_ko": "단위를 합쳐 다시 나눌 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.38",
+   "hebrew_sha256": "893c02acca65b440968b6cb886c51e6047472e7419847037cc3e4cf32a90ab71",
+   "translations": {
+    "ko": "단 자손의 계보에서, 그 가문과 조상의 집안에 따라 이름을 적은, 스무 살 이상으로 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the sons of Dan, their lineage by their clans, by their ancestral houses, listing the names of those twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "같은 틀이 지파마다 되풀이된다. 1:2-3의 말을 그대로 쓴다. 문장은 다음 절의 수로 이어진다.",
+   "strongest_objection_ko": "תולדתם은 \"그들의 자손\"으로도 옮길 수 있다. \"이름을 적은\"은 히브리어로 \"이름의 수에 따라\"이다.",
+   "current_opinion_ko": "\"계보/lineage\"로 옮기고 되풀이되는 틀을 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.39",
+   "hebrew_sha256": "07224938dc9d25a42d6fae0d38a410117412261f409c45c27f78b9c098c47034",
+   "translations": {
+    "ko": "곧 단 지파에서 점검을 받은 사람은 육만 이천칠백 명이었다.",
+    "en": "those mustered of the tribe of Dan were sixty-two thousand seven hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.40",
+   "hebrew_sha256": "27bdb1e6989bd69157a611d19423fe36e6fb5af8fa6f325c3a7a73f2959c78ac",
+   "translations": {
+    "ko": "아셀 자손의 계보에서, 그 가문과 조상의 집안에 따라 이름을 적은, 스무 살 이상으로 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the sons of Asher, their lineage by their clans, by their ancestral houses, listing the names of those twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "같은 틀이 지파마다 되풀이된다. 1:2-3의 말을 그대로 쓴다. 문장은 다음 절의 수로 이어진다.",
+   "strongest_objection_ko": "תולדתם은 \"그들의 자손\"으로도 옮길 수 있다. \"이름을 적은\"은 히브리어로 \"이름의 수에 따라\"이다.",
+   "current_opinion_ko": "\"계보/lineage\"로 옮기고 되풀이되는 틀을 줄이지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.41",
+   "hebrew_sha256": "df20644caf6d54ac3e57aa0a2743d99231dcc81007b0321e22eb0e8b3aeafbbf",
+   "translations": {
+    "ko": "곧 아셀 지파에서 점검을 받은 사람은 사만 천오백 명이었다.",
+    "en": "those mustered of the tribe of Asher were forty-one thousand five hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.42",
+   "hebrew_sha256": "21498cff42c2344e8137b12f062644e0380810dc64f4558669e1d2e736de1120",
+   "translations": {
+    "ko": "납달리 자손의 계보에서, 그 가문과 조상의 집안에 따라 이름을 적은, 스무 살 이상으로 군대에 나갈 수 있는 모든 사람,",
+    "en": "Of the sons of Naphtali, their lineage by their clans, by their ancestral houses, listing the names of those twenty years old and up, all who go out to the army:"
+   },
+   "reason_ko": "르우벤(1:20)을 뺀 다른 지파와 달리 MT는 이 절을 전치사 ל 없이 \"납달리의 자손\"으로 시작한다. 뜻의 차이는 거의 없어 같은 틀로 옮긴다.",
+   "strongest_objection_ko": "글자대로면 \"납달리의 자손, 그들의 계보는\"이 된다.",
+   "current_opinion_ko": "목록의 마지막 항목이므로 앞의 틀에 맞춘다.",
+   "reconsider_if_ko": "ל이 없는 까닭을 번역에 드러내기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.43",
+   "hebrew_sha256": "f3aa5226c924beec275912c4592f6d3425ae20b3d98e2c21082ee96aca4fd259",
+   "translations": {
+    "ko": "곧 납달리 지파에서 점검을 받은 사람은 오만 삼천사백 명이었다.",
+    "en": "those mustered of the tribe of Naphtali were fifty-three thousand four hundred."
+   },
+   "reason_ko": "פקדיהם은 \"그들 가운데 점검받은 이들\"이다. 1:3의 \"점검하다/muster\"와 맞춘다. 수는 히브리어에 말로 적힌 그대로이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "수를 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.44",
+   "hebrew_sha256": "643e42129ced261b87f65b46db2880aab105f4390543c2379b94f2115cc00b1f",
+   "translations": {
+    "ko": "이들은 모세와 아론과 이스라엘의 지도자들이 점검한 사람들이다. 그 지도자들은 열두 사람으로, 저마다 자기 조상의 집안을 대표하였다.",
+    "en": "These are the ones mustered, whom Moses and Aaron and the leaders of Israel mustered, twelve men, each one for his ancestral house."
+   },
+   "reason_ko": "נשׂיא는 1:16과 같이 \"지도자/leader\"이다. \"점검한 사람들\"은 점검을 받은 사람들을 가리킨다.",
+   "strongest_objection_ko": "\"대표하였다\"는 히브리어에 없다. 글자대로는 \"그 조상의 집안에 한 사람씩이었다\"이다.",
+   "current_opinion_ko": "1:4의 내용과 맞추어 뜻을 풀어 준다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"한 사람씩 그 조상의 집안을 위하여 있었다\". 열어 본 칠십인역에는 \"한 지파에 한 사람씩\"이 더 있다.",
+     "en": "Hebrew \"one man each for his ancestral house they were.\" The Septuagint text consulted also has \"one man for each tribe.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.1.45",
+   "hebrew_sha256": "fe95d11aa7c255fedd12aeb0178c435042abc16236e015897dc141782eb12f72",
+   "translations": {
+    "ko": "이스라엘 자손 가운데 조상의 집안에 따라 점검을 받은 모든 사람, 곧 이스라엘에서 군대에 나갈 수 있는 스무 살 이상인 모든 사람,",
+    "en": "All those mustered of the children of Israel by their ancestral houses, from twenty years old and up, all in Israel who go out to the army—"
+   },
+   "reason_ko": "문장은 46절의 총수로 이어진다. 46절이 \"점검을 받은 모든 사람\"을 되풀이하여 받는다.",
+   "strongest_objection_ko": "ויהיו \"그리고 ~이었다\"를 따로 옮기지 않았다.",
+   "current_opinion_ko": "46절에서 같은 동사로 문장을 맺으므로 한 번만 드러낸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.46",
+   "hebrew_sha256": "40a299c61280b9fad884ce9392bca0d9149970019c8b296a49c023304e081d5f",
+   "translations": {
+    "ko": "곧 점검을 받은 그 모든 사람은 육십만 삼천오백오십 명이었다.",
+    "en": "all those mustered were six hundred and three thousand five hundred and fifty."
+   },
+   "reason_ko": "출 38:26의 수와 같다. 1:21-43의 열두 수를 더한 값과도 맞는다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 부대나 씨족 단위로 보자는 견해가 있을 수 있다.",
+   "current_opinion_ko": "열두 수의 합이 \"천\"으로 셀 때 맞으므로 그대로 옮긴다.",
+   "reconsider_if_ko": "אלף의 뜻을 이 책 전체에서 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.47",
+   "hebrew_sha256": "59550c81f2b8a567a6b51a1094b67ef2a38b06019205fafacab87bbffbcbfee4",
+   "translations": {
+    "ko": "그러나 레위 사람들은, 그 조상의 지파로서, 그들 가운데서 점검을 받지 않았다.",
+    "en": "But the Levites, by the tribe of their fathers, were not mustered among them."
+   },
+   "reason_ko": "למטה אבתם은 레위 사람들을 조상의 지파라는 단위로 가리킨다.",
+   "strongest_objection_ko": "\"그 조상의 지파로서\"는 \"조상 때부터 레위 지파에 속한\"이라는 뜻으로도 읽을 수 있다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "같은 표현이 다른 곳에서 뜻이 정해질 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.48",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "다음 절의 명령을 여는 말이다.",
+   "strongest_objection_ko": "47절보다 앞선 때로 보아 \"말씀하셨던 것이다\"로 옮길 수도 있다.",
+   "current_opinion_ko": "히브리어 동사는 보통의 이야기 과거이므로 그대로 둔다.",
+   "reconsider_if_ko": "47-49절의 시간 순서를 드러내기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.49",
+   "hebrew_sha256": "7289cdfed86ea13e981c932509af7d092a770e72a2eec6ef17ff96dbc668ce8a",
+   "translations": {
+    "ko": "\"다만 레위 지파는 점검하지 말고, 이스라엘 자손 가운데서 그들의 수를 세지 마라.",
+    "en": "\"Only the tribe of Levi you are not to muster, and you are not to take their count among the children of Israel."
+   },
+   "reason_ko": "\"머리를 들다\"는 1:2과 같이 수를 센다는 뜻이다. 두 금지를 다 살린다.",
+   "strongest_objection_ko": "אך를 \"반드시\"로 볼 수도 있다.",
+   "current_opinion_ko": "앞의 점검에서 레위를 빼는 말이므로 \"다만/Only\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.50",
+   "hebrew_sha256": "96d868cff58e93a22b2671c8165760e004c16240f9061a4c96fe1e83ada0025c",
+   "translations": {
+    "ko": "너는 레위 사람들에게 증언의 성막과 그 모든 기구와 거기에 딸린 모든 것을 맡겨라. 그들은 성막과 그 모든 기구를 나르고, 그것을 돌보며 섬기고, 성막 둘레에 진을 쳐야 한다.",
+    "en": "You are to put the Levites in charge of the tabernacle of the Testimony, of all its furnishings and of everything that belongs to it. They are to carry the tabernacle and all its furnishings, they are to attend to it, and around the tabernacle they are to camp."
+   },
+   "reason_ko": "הפקד는 1:3의 \"점검하다\"와 같은 뿌리로, 여기서는 \"맡기다\"이다. 점검에서 빠지는 대신 맡는 일이 있다. \"증언의 성막\"은 출 38:21과 같다.",
+   "strongest_objection_ko": "ישׁרתהו의 \"그것\"은 성막이며 \"돌보며\"는 풀이이다.",
+   "current_opinion_ko": "물건을 섬긴다는 말이 어색하지 않게 \"돌보며 섬기고\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.1.51",
+   "hebrew_sha256": "4e998300be3a700eba67e8ff80e0a24ec9b0c228d28b365baf940da0c8d0ec9e",
+   "translations": {
+    "ko": "성막이 떠날 때에는 레위 사람들이 그것을 거두어 내리고, 성막이 진을 칠 때에는 레위 사람들이 그것을 세워야 한다. 레위 사람이 아닌 이가 가까이 오면 죽임을 당해야 한다.",
+    "en": "When the tabernacle sets out, the Levites are to take it down, and when the tabernacle camps, the Levites are to set it up. Any outsider who comes near is to be put to death."
+   },
+   "reason_ko": "זר는 앞에서 \"제사장이 아닌 사람\"으로 옮겼으나 여기서는 레위 사람과 견주므로 \"레위 사람이 아닌 이\"로 옮긴다. 영어는 outsider를 유지한다.",
+   "strongest_objection_ko": "זר가 누구를 가리키는지 본문이 직접 말하지 않는다. 다른 데서는 제사장이 아닌 사람을 뜻한다.",
+   "current_opinion_ko": "이 절의 문맥에 따르고 글자대로의 뜻은 각주로 둔다.",
+   "reconsider_if_ko": "זר를 책 전체에서 한 말로 통일할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"바깥사람\". 여기서는 레위 사람이 아닌 이로 이해하였다.",
+     "en": "Hebrew \"outsider\"; here probably anyone who is not a Levite."
+    }
+   ]
+  },
+  {
+   "id": "Num.1.52",
+   "hebrew_sha256": "1f0f973b0006dffb886bd53d68ff71a3dfd64f43f562a8f7cc18071634b22731",
+   "translations": {
+    "ko": "이스라엘 자손은 부대별로, 저마다 자기 진영에, 저마다 자기 깃발 아래에 진을 쳐야 한다.",
+    "en": "The children of Israel are to camp by their divisions, each man at his own camp and each man by his own standard."
+   },
+   "reason_ko": "דגל은 \"깃발/standard\"로 옮긴다.",
+   "strongest_objection_ko": "דגל을 깃발이 아니라 그 깃발에 딸린 부대로 볼 수도 있다. 열어 본 칠십인역은 \"자기 지휘 아래\"(κατὰ τὴν ἑαυτοῦ ἡγεμονίαν)이다.",
+   "current_opinion_ko": "\"깃발\"을 본문에 두고 다른 뜻은 각주로 둔다.",
+   "reconsider_if_ko": "2장에서 이 말의 뜻을 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"깃발\"로 옮긴 말은 그 깃발에 딸린 \"무리\"로도 이해할 수 있다.",
+     "en": "Or \"by his own company.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.1.53",
+   "hebrew_sha256": "d9c4ab996eb42c976f72ac0c3583162a742cb67c1c61985d3070842ce69b3f70",
+   "translations": {
+    "ko": "그러나 레위 사람들은 증언의 성막 둘레에 진을 쳐서, 이스라엘 자손의 회중에게 진노가 내리지 않게 하여야 한다. 레위 사람들은 증언의 성막에 대하여 맡은 일을 지켜야 한다.\"",
+    "en": "But the Levites are to camp around the tabernacle of the Testimony, so that no wrath comes on the congregation of the children of Israel; and the Levites are to keep charge of the tabernacle of the Testimony.\""
+   },
+   "reason_ko": "שׁמר משׁמרת는 맡은 일을 지킨다는 말이다. 레 22:9의 \"맡긴 일을 지키다/keep my charge\"와 맞춘다. 여호와의 말씀은 여기서 끝난다.",
+   "strongest_objection_ko": "ולא יהיה קצף는 글자대로 \"그리고 진노가 있지 않을 것이다\"이다.",
+   "current_opinion_ko": "앞 명령의 목적으로 보고 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 \"진노\" 대신 \"죄\"(ἁμάρτημα)로 옮겼다.",
+     "en": "The Septuagint text consulted has \"sin\" instead of \"wrath.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.1.54",
+   "hebrew_sha256": "b29a4462118dd79645271c695712c003e85ccb7855b655e2cbb3785b2b30e570",
+   "translations": {
+    "ko": "이스라엘 자손은 여호와께서 모세에게 명령하신 모든 것대로 하였다. 그들은 그대로 하였다.",
+    "en": "The children of Israel did according to all that YHWH had commanded Moses; so they did."
+   },
+   "reason_ko": "두 번 나오는 \"하였다\"를 다 살린다.",
+   "strongest_objection_ko": "열어 본 칠십인역에는 \"모세와 아론에게\"로 되어 있다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
