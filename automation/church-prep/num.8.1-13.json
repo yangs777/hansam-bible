@@ -1,0 +1,290 @@
+{
+ "unit_id": "num.8.1-13",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:57:53Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.8.1-13.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.8.4",
+    "question_ko": "MT \"밑받침부터 꽃까지\"에서 열어 본 칠십인역은 \"그 줄기와 그 백합들\"(ὁ καυλὸς αὐτῆς, καὶ τὰ κρίνα αὐτῆς)이다."
+   },
+   {
+    "verses": "Num.8.8",
+    "question_ko": "MT \"둘째 수송아지\"에서 열어 본 칠십인역은 \"일 년 된 수송아지\"(μόσχον ἐνιαύσιον)이다. 히브리어의 \"둘째\"(שׁני)와 \"해\"(שׁנה)는 글자가 비슷하다."
+   },
+   {
+    "verses": "Num.8.13",
+    "question_ko": "열어 본 칠십인역에는 \"주 앞에, 그리고 아론 앞에\"로 \"주 앞에\"가 더 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:56:29.743691+00:00",
+    "excerpt": "Num.8.4 וזה מעשה המנרה מקשה זהב עד ירכה עד פרחה מקשה הוא כמראה אשר הראה יהוה את משה כן עשה את המנרה ; Num.8.8 ולקחו פר בן בקר ומנחתו סלת בלולה בשמן ופר שני בן בקר תקח לחטאת ; Num.8.13 והעמדת את הלוים לפני אהרן ולפני בניו והנפת אתם תנופה ליהוה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 8 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM08.htm",
+    "accessed_utc": "2026-12-31T04:42:42Z",
+    "excerpt": "4 στερεὰ, χρυσῆ, ὁ καυλὸς αὐτῆς, καὶ τὰ κρίνα αὐτῆς, στερεὰ ὅλη· ; 8 καὶ μόσχον ἐνιαύσιον ἐκ βοῶν λήψῃ περὶ ἁμαρτίας. ; 13 Καὶ στήσεις τοὺς Λευίτας ἔναντι Κυρίου, καὶ ἔναντι Ἀαρὼν, καὶ ἔναντι τῶν υἱῶν αὐτοῦ",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 열어 본 칠십인역의 차이는 각주로 올릴 만큼 크지 않다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "8:3 ko \"비추도록\"",
+    "8:7 각주 ko/en이 다름",
+    "8:4 en 꽃의 수",
+    "8:13 각주 없음",
+    "8:7 끝 동사"
+   ],
+   "fixed": [
+    "뺌",
+    "고침",
+    "고침",
+    "더함",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "8:3 ko \"비추도록\"",
+    "8:11 ko/en 말투",
+    "8:7 각주",
+    "8:8 ko \"다른\"",
+    "8:7 끝",
+    "8:12 ko \"수소\""
+   ],
+   "fixed": [
+    "뺌",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.8.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "2절의 말씀을 여는 말이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.2",
+   "hebrew_sha256": "2ffeb5c790c83fbba1ca651cd26b140b2c523a88862a540c52e40a581d45a2f8",
+   "translations": {
+    "ko": "\"아론에게 말하여 그에게 일러라. 네가 등잔들을 올려놓을 때에는 일곱 등잔이 등잔대 앞쪽을 비추어야 한다.\"",
+    "en": "\"Speak to Aaron and say to him: When you raise the lamps into place, the seven lamps are to shine toward the area in front of the lampstand.\""
+   },
+   "reason_ko": "출 25:37의 명령과 같은 내용이며 말도 그곳과 맞춘다.",
+   "strongest_objection_ko": "העלה는 \"등잔에 불을 켜다\"로도 이해할 수 있다.",
+   "current_opinion_ko": "출 25:37과 같이 \"올려놓다\"로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "같은 동사를 등잔에 쓴 다른 곳과 함께 다시 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"올려놓을 때에는\"은 \"불을 켤 때에는\"으로도 이해할 수 있다.",
+     "en": "Or \"When you light the lamps.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.8.3",
+   "hebrew_sha256": "86d204ee424d1c73598982ba668b5d687443f77e527664fc2c88bd841245c332",
+   "translations": {
+    "ko": "아론은 그대로 하였다. 여호와께서 모세에게 명령하신 대로, 등잔대 앞쪽을 향하게 그 등잔들을 올려놓았다.",
+    "en": "Aaron did so; he raised its lamps into place toward the area in front of the lampstand, as YHWH had commanded Moses."
+   },
+   "reason_ko": "2절의 말을 되풀이한다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "2절에 있는 \"비추다\"가 이 절에는 없으므로 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.4",
+   "hebrew_sha256": "c6d4e367b8c954afcdd35464d2a6b4414beb0e5d7bd174a639008e90ca75babd",
+   "translations": {
+    "ko": "등잔대의 만듦새는 이러하였다. 그것은 금을 두들겨 만든 것으로, 그 밑받침부터 꽃까지 두들겨 만든 것이었다. 여호와께서 모세에게 보여 주신 모양대로 그는 그 등잔대를 만들었다.",
+    "en": "This was the workmanship of the lampstand: it was hammered work of gold; from its base to its blossom it was hammered work. According to the form that YHWH had shown Moses, so he made the lampstand."
+   },
+   "reason_ko": "밑받침, 꽃, \"두들겨 만들다\"는 출 25:31과 맞춘다. 여기의 \"꽃\"은 단수이다. 두 번 나오는 \"두들겨 만든 것\"을 다 살린다.",
+   "strongest_objection_ko": "ירך는 \"줄기\"로, 열어 본 칠십인역도 \"줄기\"(ὁ καυλὸς)로 옮긴다. \"그는\"은 모세일 수도 만든 장인일 수도 있다.",
+   "current_opinion_ko": "출애굽기의 말과 맞추고 주어는 풀지 않는다.",
+   "reconsider_if_ko": "출 25:31의 말을 바꿀 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.5",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "6절부터 시작하는 말씀을 여는 말이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.6",
+   "hebrew_sha256": "ef5e5d9ef71ede352aba5e2550fbab780ac90966a93f304e7ff5c37223389ec6",
+   "translations": {
+    "ko": "\"이스라엘 자손 가운데서 레위 사람들을 데려다가 그들을 정결하게 하여라.",
+    "en": "\"Take the Levites from among the children of Israel, and cleanse them."
+   },
+   "reason_ko": "טהר는 레위기와 같이 \"정결하게 하다/cleanse\"로 옮긴다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.7",
+   "hebrew_sha256": "e0d8113738f3fbf1e99d9e4ebd41f46d8733b88a45e37727ec6cfa820161947d",
+   "translations": {
+    "ko": "그들을 정결하게 하려면 그들에게 이렇게 하여라. 그들에게 속죄의 물을 뿌리고, 그들은 온몸에 면도칼을 대어 밀고 옷을 빨아 정결하게 되어야 한다.",
+    "en": "This is what you are to do to them to cleanse them: sprinkle on them the water of purification; and they are to pass a razor over their whole body and wash their garments, and so be clean."
+   },
+   "reason_ko": "\"뿌리다/sprinkle\"은 הזה를 옮긴 말이고, \"면도칼\"은 6:5과 맞춘다.",
+   "strongest_objection_ko": "מי חטאת는 \"속죄제물(חטאת)의 물\", 또는 \"죄를 씻는 물\"이다. 한국어는 \"속죄의 물\", 영어는 water of purification으로 달리 옮겼다.",
+   "current_opinion_ko": "레위기에서 חטאת에 단 \"정결\"의 각주를 따라 각주로 뜻을 알린다.",
+   "reconsider_if_ko": "19:9의 같은 말과 함께 다시 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"속죄제물의 물\" 또는 \"정결하게 하는 물\".",
+     "en": "Hebrew \"water of sin offering\" or \"water of purification.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.8.8",
+   "hebrew_sha256": "939fa4c73f95a5e4239c813d96669375bce103c879b8580733e423e19e07efe2",
+   "translations": {
+    "ko": "그들은 수송아지 한 마리와, 그에 딸린 곡식 제물로 기름을 섞은 고운 가루를 가져와야 한다. 너는 속죄제물로 둘째 수송아지 한 마리를 가져와라.",
+    "en": "They are to take a young bull with its grain offering, fine flour mixed with oil; and a second young bull you are to take for a sin offering."
+   },
+   "reason_ko": "\"그들\"과 \"너\"로 주어가 바뀌는 것을 살린다. 첫째 수송아지는 번제물이다(12절).",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.9",
+   "hebrew_sha256": "5093557a68e7f2d12077f9b2dc2c5f90962804e1108704939d82805f08f94d13",
+   "translations": {
+    "ko": "너는 레위 사람들을 회막 앞으로 가까이 오게 하고, 이스라엘 자손의 온 회중을 모아라.",
+    "en": "You are to bring the Levites near, in front of the tent of meeting, and assemble the whole congregation of the children of Israel."
+   },
+   "reason_ko": "\"회중을 모으다/assemble\"은 1:18과 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.10",
+   "hebrew_sha256": "c5532acf1b5c7e3253d4c18ac50c590fa6b8f49ed36bc0d9a8c5fe653d5e8c5a",
+   "translations": {
+    "ko": "너는 레위 사람들을 여호와 앞으로 가까이 오게 하고, 이스라엘 자손이 레위 사람들에게 손을 얹게 하여라.",
+    "en": "You are to bring the Levites near before YHWH, and the children of Israel are to lay their hands on the Levites."
+   },
+   "reason_ko": "제물에 손을 얹는 것(레 1:4)과 같은 말을 레위 사람들에게 쓴다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.11",
+   "hebrew_sha256": "a4aab490241cfe69007a8edcaebffa2c6aec47ba5d0638d89e2dd5e67ec0222f",
+   "translations": {
+    "ko": "아론은 레위 사람들을 이스라엘 자손이 드리는 흔들어 바치는 제물로 여호와 앞에 바쳐, 그들이 여호와의 일을 하게 하여야 한다.",
+    "en": "Aaron is to present the Levites before YHWH as a wave offering from the children of Israel, and they are to do the service of YHWH."
+   },
+   "reason_ko": "הניף … תנופה는 레위기에서 \"흔들어 바치는 제물로 흔들다\"로 옮긴 말이다. 사람에게 쓴 것이어서 영어는 present로 옮긴다.",
+   "strongest_objection_ko": "사람을 실제로 어떻게 흔들었는지는 본문이 말하지 않는다.",
+   "current_opinion_ko": "\"흔들어 바치다\"를 지키고 각주로 알린다.",
+   "reconsider_if_ko": "תנופה를 \"들어 올려 바치는 제물\"로 다시 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"흔들어 바치는 제물로 흔들어야 한다\". 사람에게 어떻게 하였는지는 본문에 적혀 있지 않다.",
+     "en": "Hebrew \"wave the Levites as a wave offering\"; the text does not say how this was done."
+    }
+   ]
+  },
+  {
+   "id": "Num.8.12",
+   "hebrew_sha256": "685b3df9c9ddeb1ee6978bb3eecd210cdac4bf89b2a6e0a364e80f84b6a5e3e7",
+   "translations": {
+    "ko": "레위 사람들은 그 수송아지들의 머리에 손을 얹어야 한다. 너는 레위 사람들을 위하여 속죄하려고 한 마리는 속죄제물로, 한 마리는 번제물로 여호와께 바쳐라.",
+    "en": "The Levites are to lay their hands on the heads of the bulls; and you are to offer the one as a sin offering and the other as a burnt offering to YHWH, to make atonement for the Levites."
+   },
+   "reason_ko": "8절의 두 수송아지를 가리킨다. 히브리어의 \"머리\"는 단수이다.",
+   "strongest_objection_ko": "ועשׂה의 명령을 받는 이는 모세이다. 아론이 바친 것으로 볼 수도 있다.",
+   "current_opinion_ko": "히브리어의 2인칭 명령을 그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.8.13",
+   "hebrew_sha256": "f749fbb88bca59928527f7826a61f2d1be550194d99a58444557c09060f68a61",
+   "translations": {
+    "ko": "너는 레위 사람들을 아론 앞과 그의 아들들 앞에 세우고, 그들을 여호와께 흔들어 바치는 제물로 바쳐라.",
+    "en": "You are to have the Levites stand before Aaron and before his sons, and present them as a wave offering to YHWH."
+   },
+   "reason_ko": "11절에서는 아론이, 여기서는 모세가 흔들어 바친다. 말씀은 다음 단위로 이어진다.",
+   "strongest_objection_ko": "11절과 주어가 달라 같은 일을 두 번 말하는지, 두 번 하는지 분명하지 않다.",
+   "current_opinion_ko": "주어를 맞추지 않고 적힌 대로 옮긴다.",
+   "reconsider_if_ko": "11, 13, 15, 21절을 함께 다시 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "11절의 각주를 보라.",
+     "en": "See the note at verse 11."
+    }
+   ]
+  }
+ ]
+}
