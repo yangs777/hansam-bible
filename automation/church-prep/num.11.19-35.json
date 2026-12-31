@@ -1,0 +1,372 @@
+{
+ "unit_id": "num.11.19-35",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:15:19Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.11.19-35.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.11.20",
+    "question_ko": "MT \"너희가 여호와를 물리쳤다\"에서 열어 본 칠십인역은 \"너희가 주께 순종하지 않았다\"(ἠπειθήσατε)이다."
+   },
+   {
+    "verses": "Num.11.25",
+    "question_ko": "MT ולא יספו는 \"더 하지 않았다\"이다. 열어 본 칠십인역도 \"더는 계속하지 않았다\"(οὐκ ἔτι προσέθεντο)로 읽는다. 같은 자음을 \"그치지 않았다\"로 읽는 이해도 가능하다."
+   },
+   {
+    "verses": "Num.11.28",
+    "question_ko": "MT מבחריו는 \"젊을 때부터\"나 \"그가 뽑은 이들 가운데\"로 읽을 수 있다. 열어 본 칠십인역은 \"뽑힌 사람\"(ὁ ἐκλεκτός)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:14:11.160162+00:00",
+    "excerpt": "Num.11.20 עד חדש ימים עד אשר יצא מאפכם והיה לכם לזרא יען כי מאסתם את יהוה אשר בקרבכם ותבכו לפניו לאמר למה זה יצאנו ממצרים ; Num.11.25 וירד יהוה בענן וידבר אליו ויאצל מן הרוח אשר עליו ויתן על שבעים איש הזקנים ויהי כנוח עליהם הרוח ויתנבאו ולא יספו ; Num.11.28 ויען יהושע בן נון משרת משה מבחריו ויאמר אדני משה כלאם ; Num.11.31 ורוח נסע מאת יהוה ויגז שלוים מן הים ויטש על המחנה כדרך יום כה וכדרך יום כה סביבות המחנה וכאמתים על פני הארץ (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 11 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM11.htm",
+    "accessed_utc": "2026-12-31T12:11:15Z",
+    "excerpt": "20 ὅτι ἠπειθήσατε Κυρίῳ ; 22 Μὴ πρόβατα καὶ βόες σφαγήσονται αὐτοῖς, καὶ ἀρκέσει αὐτοῖς; ; 25 καὶ ἐπροφήτευσαν, καὶ οὐκ ἔτι προσέθεντο. ; 28 ὁ παρεστηκὼς Μωυσῇ, ὁ ἐκλεκτὸς ; 31 ὡσεὶ δίπηχυ ἀπὸ τῆς γῆς. ; 33 Τὰ κρέα ἔτι ἦν ἐν τοῖς ὀδοῦσιν αὐτῶν πρινὴ ἐκλείπειν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 25절은 열어 본 칠십인역도 MT의 모음과 같은 이해를 보인다. 28절의 다른 이해는 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "11:20 ko/en \"업신여기다/reject\"",
+    "11:21 ko \"남자만\"은 더한 말",
+    "11:32 ko에서 להם이 빠짐",
+    "11:31 ko가 쌓인 높이로 기욺",
+    "11:22, 33 칠십인역 발췌 없음"
+   ],
+   "fixed": [
+    "ko를 \"물리치다\"로 고침",
+    "고치고 각주로 옮김",
+    "고침",
+    "고침",
+    "발췌에 더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "11:20 ko/en",
+    "11:21 \"남자만\"",
+    "11:22 ko에서 להם이 빠짐",
+    "11:22, 33 발췌 없음",
+    "11:25 ko \"그의 위에\"",
+    "11:32 להם",
+    "11:32 \"펴 널어\"가 목적을 암시함"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "\"모세 위에\"로 고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.11.19",
+   "hebrew_sha256": "40c461433b45f6126e641a763ad3d9812ab231f68e254e5485efc190b229f81a",
+   "translations": {
+    "ko": "너희가 하루만 먹을 것이 아니고, 이틀만도 아니며, 닷새만도, 열흘만도, 스무 날만도 아니다.",
+    "en": "Not for one day will you eat it, nor for two days, nor for five days, nor for ten days, nor for twenty days,"
+   },
+   "reason_ko": "18절에 이어지는, 백성에게 전할 말씀이다. 다섯 번의 부정을 모두 옮겼다.",
+   "strongest_objection_ko": "\"만\"은 히브리어에 없다.",
+   "current_opinion_ko": "20절의 \"한 달 내내\"와 맞서는 뜻을 살리려고 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.20",
+   "hebrew_sha256": "1fbd287d3dcf0c608e93d3020e37a927cb5294ecf536502ebd67e28d097ffe2e",
+   "translations": {
+    "ko": "한 달 내내, 그것이 너희 콧구멍에서 나와 너희에게 역겨운 것이 될 때까지 먹을 것이다. 너희 가운데 있는 여호와를 너희가 물리치고, 그 앞에서 울며 \"우리가 어찌하여 이집트에서 나왔던가?\" 하고 말하였기 때문이다.' \"",
+    "en": "but for a whole month, until it comes out of your nostrils and becomes loathsome to you, because you have rejected YHWH, who is among you, and have wept before him, saying, \"Why did we ever come out of Egypt?\"'\""
+   },
+   "reason_ko": "חדשׁ ימים은 \"한 달 내내\"이다. זרא는 여기에만 나오는 말로 문맥에 따라 \"역겨운 것\"으로 옮겼다. 18절에서 시작한 말씀이 여기서 끝난다.",
+   "strongest_objection_ko": "מאס는 \"업신여기다\"로 옮길 수도 있다. \"먹을 것이다\"는 히브리어에서 앞 절의 동사가 걸린다.",
+   "current_opinion_ko": "ko와 en을 같은 뜻으로 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.21",
+   "hebrew_sha256": "e9c3b1eafb570e0ceafadee1fe208fad6678860f7d56959cb695766515314f0c",
+   "translations": {
+    "ko": "모세가 말하였다. \"제가 함께 있는 이 백성은 걸어서 가는 사람이 육십만 명입니다. 그런데 주님께서는 '내가 그들에게 고기를 주어 한 달 내내 먹게 하겠다' 하고 말씀하십니다.",
+    "en": "Moses said, \"The people in whose midst I am number six hundred thousand on foot, and you have said, 'I will give them meat, and they will eat for a whole month.'"
+   },
+   "reason_ko": "רגלי는 \"걸어가는 사람들\"이다. 출 12:37의 수와 같다.",
+   "strongest_objection_ko": "이 수가 남자만 센 것임은 이 절에 드러나지 않는다.",
+   "current_opinion_ko": "רגלי를 그대로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "출 12:37에서는 이 수가 아이들을 뺀 남자의 수이다.",
+     "en": "In Exodus 12:37 this is the number of the men, not counting children."
+    }
+   ]
+  },
+  {
+   "id": "Num.11.22",
+   "hebrew_sha256": "3255e5227d1d97bd3cf8dc008fc53422c61a0789f0a9e656482d62dde76141dd",
+   "translations": {
+    "ko": "그들을 위하여 양 떼와 소 떼를 잡는다고 그들에게 넉넉하겠습니까? 그들을 위하여 바다의 물고기를 모두 모은다고 그들에게 넉넉하겠습니까?\"",
+    "en": "Are flocks and herds to be slaughtered for them, so that there is enough for them? Or are all the fish of the sea to be gathered for them, so that there is enough for them?\""
+   },
+   "reason_ko": "나란한 두 질문이다. מצא להם은 \"그들에게 넉넉하다\"로 옮겼다.",
+   "strongest_objection_ko": "מצא는 보통 \"찾다\"이며, \"넉넉하다\"는 뜻은 드물다.",
+   "current_opinion_ko": "열어 본 칠십인역의 \"넉넉할 것이다\"(ἀρκέσει)도 이 이해와 맞는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.23",
+   "hebrew_sha256": "ea25d3bd9661dd9181641bbfcdc6425d71a12221feec575fa8ebda29168038f3",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"여호와의 손이 짧아졌느냐? 내 말이 네게 이루어지는지 그렇지 않은지, 네가 이제 볼 것이다.\"",
+    "en": "YHWH said to Moses, \"Is the hand of YHWH too short? Now you will see whether my word will come true for you or not.\""
+   },
+   "reason_ko": "손이 짧다는 그림을 그대로 두었다. קרה는 \"일어나다, 닥치다\"이다.",
+   "strongest_objection_ko": "\"손\"을 \"능력\"으로 풀 수도 있다.",
+   "current_opinion_ko": "그림을 본문에 두고 뜻은 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "손이 짧다는 것은 힘이 미치지 못한다는 뜻이다.",
+     "en": "A \"short hand\" means a lack of power to act."
+    }
+   ]
+  },
+  {
+   "id": "Num.11.24",
+   "hebrew_sha256": "5022b12a9cc02a36938a6344994a99c6f71dffd6ebd9f5287551529ffc75b812",
+   "translations": {
+    "ko": "모세가 나가 여호와의 말씀을 백성에게 전하였다. 그리고 백성의 장로들 가운데서 일흔 명을 모아 천막 둘레에 세웠다.",
+    "en": "Moses went out and spoke the words of YHWH to the people. He gathered seventy men of the elders of the people and had them stand around the tent."
+   },
+   "reason_ko": "האהל은 16절의 회막을 가리키는데, 히브리어대로 \"천막\"으로 두었다.",
+   "strongest_objection_ko": "\"회막\"으로 밝힐 수도 있다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.25",
+   "hebrew_sha256": "4692743bee69107370f0be9e6c974cb004c0a76f7e34b2a4c453a7a68eaae667",
+   "translations": {
+    "ko": "여호와께서 구름 가운데 내려오셔서 모세에게 말씀하시고, 모세 위에 있는 영에서 얼마를 덜어 장로 일흔 명에게 주셨다. 영이 그들 위에 머물자 그들이 예언하였으나, 다시는 그렇게 하지 않았다.",
+    "en": "YHWH came down in the cloud and spoke to him, and he took some of the spirit that was on him and put it on the seventy men, the elders. When the spirit rested on them, they prophesied, but they did not do so again."
+   },
+   "reason_ko": "17절의 약속이 이루어지는 장면이므로 같은 말로 옮겼다. התנבא는 \"예언하다\" 또는 \"예언자처럼 행동하다\"이다. ko는 대명사 \"그\"를 \"모세\"로 밝혔다.",
+   "strongest_objection_ko": "ולא יספו는 \"더 하지 않았다\"로도, 모음을 달리하면 \"그치지 않았다\"로도 읽힌다.",
+   "current_opinion_ko": "MT의 모음을 따른다.",
+   "reconsider_if_ko": "다른 옛 증거를 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"예언하다\"로 옮긴 말은 예언자처럼 황홀한 상태에서 행동하거나 말하는 것을 가리킬 수도 있다. 26-27절도 같다.",
+     "en": "The verb for \"prophesied\" may also mean to act or speak ecstatically, as prophets did; so too in verses 26-27."
+    },
+    {
+     "ko": "같은 자음을 \"그치지 않았다\"로 읽기도 한다.",
+     "en": "The same consonants can also be read \"and they did not cease.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.11.26",
+   "hebrew_sha256": "ba4f26be726c255455c318df61ea85ae62f9ec8790e661865887961e2e23472d",
+   "translations": {
+    "ko": "두 사람이 진영에 남아 있었는데, 한 사람의 이름은 엘닷이고 다른 사람의 이름은 메닷이었다. 영이 그들 위에 머물렀다. 그들은 적힌 이들 가운데 있었으나 천막으로 나가지 않았다. 그들은 진영에서 예언하였다.",
+    "en": "Two men had remained in the camp; the name of one was Eldad, and the name of the other Medad. The spirit rested on them. They were among those who were written down, but they had not gone out to the tent; and they prophesied in the camp."
+   },
+   "reason_ko": "כתבים은 \"적힌 이들\"이다. 이름이 적힌 명단을 가리키는 것으로 보인다.",
+   "strongest_objection_ko": "일흔 명 안에 드는지, 그 밖의 두 사람인지 본문이 밝히지 않는다.",
+   "current_opinion_ko": "\"적힌 이들\"로만 옮기고 수를 추론하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.27",
+   "hebrew_sha256": "ed03041d3cac27322676dad3063e8b8cc37119d93d410cb7fd3367e221e479ad",
+   "translations": {
+    "ko": "한 젊은이가 달려가 모세에게 알렸다. \"엘닷과 메닷이 진영에서 예언하고 있습니다.\"",
+    "en": "A young man ran and told Moses: \"Eldad and Medad are prophesying in the camp.\""
+   },
+   "reason_ko": "\"알리고 말하였다\"의 두 동사를 \"알렸다\"와 직접 인용으로 옮겼다.",
+   "strongest_objection_ko": "הנער에는 관사가 있다.",
+   "current_opinion_ko": "이야기에 처음 나오는 사람이므로 \"한 젊은이\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.28",
+   "hebrew_sha256": "3522256f4f2d29e892e8a2f93a9fd2787b22afe4668852810aa5bc5ca5a9f818",
+   "translations": {
+    "ko": "젊을 때부터 모세를 섬겨 온 눈의 아들 여호수아가 나서서 말하였다. \"제 주 모세여, 그들을 막으십시오.\"",
+    "en": "Joshua son of Nun, who had attended Moses from his youth, answered and said, \"My lord Moses, stop them!\""
+   },
+   "reason_ko": "משׁרת는 출 33:11과 같이 \"섬기다/attend\"로 옮겼다.",
+   "strongest_objection_ko": "מבחריו는 \"그가 뽑은 이들 가운데 하나\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"젊을 때부터\"를 본문에 두고 다른 이해를 각주에 둔다.",
+   "reconsider_if_ko": "בחורים의 용례 조사가 다른 쪽을 뒷받침할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"모세가 뽑은 이들 가운데 하나로서 그를 섬기던\". 열어 본 칠십인역은 \"뽑힌 사람\"이다.",
+     "en": "Or \"one of his chosen men.\" The Septuagint text consulted has \"the chosen one.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.11.29",
+   "hebrew_sha256": "6a48df43b3c30cd64a9a13259bb2fe9d45ada67724e68b3e763011299de8544a",
+   "translations": {
+    "ko": "모세가 그에게 말하였다. \"네가 나를 위하여 시기하느냐? 여호와의 온 백성이 예언자라면, 여호와께서 자기 영을 그들 위에 주신다면 얼마나 좋겠느냐!\"",
+    "en": "Moses said to him, \"Are you jealous for my sake? If only all the people of YHWH were prophets, that YHWH would put his spirit on them!\""
+   },
+   "reason_ko": "מי יתן은 소원을 나타내는 관용구이다. 25절과 같은 \"주다\"(נתן) 동사가 나온다.",
+   "strongest_objection_ko": "כי를 까닭(\"주실 것이므로\")으로 읽을 수도 있다.",
+   "current_opinion_ko": "소원이 이어지는 것으로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.30",
+   "hebrew_sha256": "110615760a81e8f603fb24dbe8ac81f194e11e47c76b692e96e690a46c195bd9",
+   "translations": {
+    "ko": "모세가 이스라엘의 장로들과 함께 진영으로 돌아갔다.",
+    "en": "Then Moses went back to the camp, he and the elders of Israel."
+   },
+   "reason_ko": "נאסף는 \"모이다, 물러가다\"이며 여기서는 진영으로 돌아가는 것이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "\"돌아가다/went back\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.31",
+   "hebrew_sha256": "170a15f5ff3dedc3bb6b87b97183d84429e3a00d23cb24f808af9a315c3b59eb",
+   "translations": {
+    "ko": "여호와에게서 바람이 일어나 바다에서 메추라기를 몰아왔다. 바람은 메추라기를 진영에, 이쪽으로 하룻길, 저쪽으로 하룻길쯤, 진영 둘레에 떨어뜨려 놓았는데, 땅 위로 두 규빗쯤이었다.",
+    "en": "A wind set out from YHWH and swept quail in from the sea, and let them fall upon the camp, about a day's journey on this side and about a day's journey on that side, all around the camp, and about two cubits above the surface of the ground."
+   },
+   "reason_ko": "רוח는 17-29절의 \"영\"과 같은 말이지만 여기서는 바람이다. נטשׁ는 \"내버려 두다, 떨어뜨리다\"이다.",
+   "strongest_objection_ko": "\"두 규빗\"이 쌓인 높이인지 날아온 높이인지 본문이 밝히지 않는다.",
+   "current_opinion_ko": "어느 쪽인지 정하지 않고 옮기고 각주를 단다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"바람\"은 앞에서 \"영\"으로 옮긴 말과 같은 히브리어이다.",
+     "en": "\"Wind\" is the same Hebrew word translated \"spirit\" above."
+    },
+    {
+     "ko": "두 규빗은 약 90센티미터이다. 쌓인 높이일 수도 있고 땅 위로 날아온 높이일 수도 있다.",
+     "en": "Two cubits is about 90 centimeters (3 feet). It may be the depth of the quail or the height at which they flew."
+    }
+   ]
+  },
+  {
+   "id": "Num.11.32",
+   "hebrew_sha256": "f33593f001ec9a3c09a6733495a86aafa7a74a812bfcb2a92d5a01bc093aac1b",
+   "translations": {
+    "ko": "백성은 일어나 그날 온종일과 온 밤, 그리고 이튿날도 온종일 메추라기를 모았다. 가장 적게 모은 사람도 열 호멜을 모았다. 그들은 자기들을 위하여 그것을 진영 둘레에 널리 펴 놓았다.",
+    "en": "The people rose all that day and all night and all the next day, and gathered the quail. The one who gathered least gathered ten homers. And they spread them out for themselves all around the camp."
+   },
+   "reason_ko": "시간을 나타내는 세 말을 모두 옮겼다. שׁטח שׁטוח의 강조는 \"널리 펴 놓다/spread out\"에 담았다.",
+   "strongest_objection_ko": "펴 놓은 목적(말리기 등)은 본문에 없다.",
+   "current_opinion_ko": "목적을 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "호멜은 곡식 따위를 재는 큰 단위이며, 열 호멜은 매우 많은 양이다.",
+     "en": "A homer was a large dry measure; ten homers was a very great amount."
+    }
+   ]
+  },
+  {
+   "id": "Num.11.33",
+   "hebrew_sha256": "7d7751632cf89f7b499b660387100f74ff57605d5a8516609b29fd702846a312",
+   "translations": {
+    "ko": "고기가 아직 그들의 이 사이에 있어 다 없어지기도 전에, 여호와께서 백성에게 노하셨다. 여호와께서 백성을 매우 큰 재앙으로 치셨다.",
+    "en": "The meat was still between their teeth, before it was consumed, when the anger of YHWH burned against the people, and YHWH struck the people with a very great plague."
+   },
+   "reason_ko": "יכרת는 \"끊어지다\"인데, 고기가 다 떨어지는 것으로 이해하였다. מכה는 \"타격, 재앙\"이다.",
+   "strongest_objection_ko": "יכרת는 \"씹히다\"로 이해하기도 한다.",
+   "current_opinion_ko": "열어 본 칠십인역의 \"떨어지다\"(ἐκλείπειν)와 맞게 옮긴다.",
+   "reconsider_if_ko": "כרת의 \"씹다\" 용례가 확인될 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"씹히기도 전에\".",
+     "en": "Or \"before it was chewed.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.11.34",
+   "hebrew_sha256": "0ae64ffc50b0035d1f51afcd9bea511a91e52e1fe95c6d57e41b85bb86bc823e",
+   "translations": {
+    "ko": "그곳의 이름을 기브롯핫다아와라고 하였다. 욕심에 사로잡힌 백성을 거기에 묻었기 때문이다.",
+    "en": "The name of that place was called Kibroth-hattaavah, because there they buried the people who had the craving."
+   },
+   "reason_ko": "지명은 \"욕심의 무덤들\"이며, 4절의 \"욕심\"(תאוה)과 이어진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "지명은 소리대로 옮기고 뜻은 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"기브롯핫다아와\"는 \"욕심의 무덤들\"이라는 뜻이다.",
+     "en": "\"Kibroth-hattaavah\" means \"graves of craving.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.11.35",
+   "hebrew_sha256": "96d0c5adcc240bec31867e2b4fea37026c36a9383f04af189e766856d06e5e40",
+   "translations": {
+    "ko": "백성은 기브롯핫다아와에서 하세롯으로 떠나, 하세롯에 머물렀다.",
+    "en": "From Kibroth-hattaavah the people set out for Hazeroth, and they stayed in Hazeroth."
+   },
+   "reason_ko": "ויהיו는 글자대로 \"그들이 있었다\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "\"머물렀다/stayed\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
