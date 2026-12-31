@@ -1,0 +1,294 @@
+{
+ "unit_id": "num.20.16-29",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:39:21Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.20.16-29.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.20.19",
+    "question_ko": "MT \"큰길로\"(במסלה)에서 열어 본 칠십인역은 \"산 곁으로\"(παρὰ τὸ ὄρος)이다."
+   },
+   {
+    "verses": "Num.20.24",
+    "question_ko": "MT \"그는 … 들어가지 못할 것이다\"에서 열어 본 칠십인역은 \"너희는 … 들어가지 못할 것이다\"(οὐ μὴ εἰσέλθητε)이다."
+   },
+   {
+    "verses": "Num.20.25",
+    "question_ko": "열어 본 칠십인역에는 \"온 회중 앞에서\"(ἔναντι πάσης τῆς συναγωγῆς)가 더 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:38:37.310197+00:00",
+    "excerpt": "Num.20.16 ונצעק אל יהוה וישמע קלנו וישלח מלאך ויצאנו ממצרים והנה אנחנו בקדש עיר קצה גבולך ; Num.20.19 ויאמרו אליו בני ישראל במסלה נעלה ואם מימיך נשתה אני ומקני ונתתי מכרם רק אין דבר ברגלי אעברה ; Num.20.24 יאסף אהרן אל עמיו כי לא יבא אל הארץ אשר נתתי לבני ישראל על אשר מריתם את פי למי מריבה ; Num.20.26 והפשט את אהרן את בגדיו והלבשתם את אלעזר בנו ואהרן יאסף ומת שם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 20 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM20.htm",
+    "accessed_utc": "2026-12-31T12:21:23Z",
+    "excerpt": "19 παρὰ τὸ ὄρος παρελευσόμεθα ; 24 ὅτι οὐ μὴ εἰσέλθητε εἰς τὴν γῆν ; 25 ἔναντι πάσης τῆς συναγωγῆς",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 24절의 인칭도 MT대로 아론을 가리키는 3인칭으로 둔다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "20:24 ko에서 첫째 까닭이 빠짐",
+    "20:21 ko \"거절하다\"",
+    "20:16 ko \"보십시오\"",
+    "20:16 반론",
+    "20:29 en"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "더함",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "20:24",
+    "20:18, 20 ko \"맞으러\"",
+    "20:19 ko \"우리\"",
+    "20:20 ko \"많은 백성\"",
+    "20:29 en과 ko 이음",
+    "20:21"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.20.16",
+   "hebrew_sha256": "e26a02e3934231c3f5781ff358521c13f3918ca80665772978a0ab6b4e1e1aaf",
+   "translations": {
+    "ko": "우리가 여호와께 부르짖자, 여호와께서 우리의 목소리를 들으시고 천사를 보내어 우리를 이집트에서 이끌어 내셨습니다. 보십시오, 이제 우리는 당신의 영토 끝에 있는 성읍 가데스에 있습니다.",
+    "en": "When we cried out to YHWH, he heard our voice and sent an angel and brought us out of Egypt. And now look, we are in Kadesh, a town on the edge of your territory."
+   },
+   "reason_ko": "מלאך는 14절의 \"사자\"와 같은 말이나, 여호와께서 보내신 이이므로 \"천사/angel\"로 옮겼다.",
+   "strongest_objection_ko": "\"사자/messenger\"로 볼 수도 있다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"천사\"는 14절의 \"사자\"와 같은 히브리어이다.",
+     "en": "\"Angel\" is the same Hebrew word as \"messenger\" in verse 14."
+    }
+   ]
+  },
+  {
+   "id": "Num.20.17",
+   "hebrew_sha256": "240652bd51a67480d9b60f29652c9f1473b19d9faaa7df955dc70bcc412239e2",
+   "translations": {
+    "ko": "부디 우리가 당신의 땅을 지나가게 해 주십시오. 밭이나 포도원을 지나가지 않고, 우물물도 마시지 않겠습니다. 우리는 왕의 길로 가며, 당신의 영토를 다 지나갈 때까지 오른쪽으로도 왼쪽으로도 벗어나지 않겠습니다.\"",
+    "en": "Please let us pass through your land. We will not pass through field or vineyard, and we will not drink water from a well. We will go by the King's Highway; we will not turn aside to the right or to the left until we have passed through your territory.\""
+   },
+   "reason_ko": "\"왕의 길\"은 큰길의 이름으로 보인다. 21:22에 거의 같은 말이 나온다.",
+   "strongest_objection_ko": "길 이름이 아니라 \"왕이 다니는 길\"일 수 있다.",
+   "current_opinion_ko": "ko는 \"왕의 길\", en은 이름으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.18",
+   "hebrew_sha256": "9857522b31db88ccbbb320f0465dac9001e447dda2209d2d38e759b31e8404c0",
+   "translations": {
+    "ko": "에돔이 그에게 말하였다. \"너는 나를 지나가지 못한다. 지나가면 내가 칼을 들고 너와 맞서러 나가겠다.\"",
+    "en": "But Edom said to him, \"You shall not pass through me, or I will come out with the sword to meet you.\""
+   },
+   "reason_ko": "나라 이름이 한 사람처럼 말한다. \"나를 지나가다\"를 그대로 두었다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.19",
+   "hebrew_sha256": "e703b5ba0744102142a53da3d5f0d4373ed732d7047c8ebc234e1e2f522b50dd",
+   "translations": {
+    "ko": "이스라엘 자손이 그에게 말하였다. \"우리는 큰길로 올라가겠습니다. 우리가, 곧 나와 내 가축이 당신의 물을 마시면 내가 그 값을 치르겠습니다. 다른 일은 없습니다. 걸어서 지나가기만 하겠습니다.\"",
+    "en": "The children of Israel said to him, \"We will go up by the highway, and if we drink your water, I and my livestock, I will pay its price. It is nothing more; let me only pass through on foot.\""
+   },
+   "reason_ko": "\"우리\"에서 \"나\"로 바뀌는 것을 살렸다. מסלה는 \"큰길\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "패킷의 원본 XML에 이 절의 낱말 형태에 관한 편집 주가 있다. BHS와 같은 꼴을 지켰다는 내용이며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.20.20",
+   "hebrew_sha256": "e12312f95308113b22abcd14643c6185fa8e27ad6b82fd267c62949525b5001b",
+   "translations": {
+    "ko": "그러나 그는 \"너는 지나가지 못한다\" 하고 말하였다. 에돔이 많은 무리를 거느리고 강한 손으로 그와 맞서러 나왔다.",
+    "en": "But he said, \"You shall not pass through.\" And Edom came out to meet him with a heavy force of people and with a strong hand."
+   },
+   "reason_ko": "\"강한 손\"은 출애굽기에서 여호와의 힘을 말할 때 쓰는 말이다.",
+   "strongest_objection_ko": "\"강한 손\"은 \"강한 군대\"로 풀 수도 있다.",
+   "current_opinion_ko": "그림을 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.21",
+   "hebrew_sha256": "8e6770b05798b2eb6682c5368871a0947bf1ff69834a1fa4424976df19eec093",
+   "translations": {
+    "ko": "이스라엘이 자기 영토를 지나가는 것을 에돔이 거절하니, 이스라엘이 그를 떠나 돌아섰다.",
+    "en": "So Edom refused to let Israel pass through his territory, and Israel turned away from him."
+   },
+   "reason_ko": "מאן은 \"거절하다\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.22",
+   "hebrew_sha256": "6710e4350950ac34b257abc56cbb20c4a6512d46ba78d4547fec1c27d50139cb",
+   "translations": {
+    "ko": "이스라엘 자손, 곧 온 회중이 가데스에서 떠나 호르산에 이르렀다.",
+    "en": "They set out from Kadesh, and the children of Israel, the whole congregation, came to Mount Hor."
+   },
+   "reason_ko": "1절과 같은 \"이스라엘 자손, 곧 온 회중\"이 나온다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.23",
+   "hebrew_sha256": "13c158623ee6d7309ef7c4390c268fbddeebbc95184a0d7957e62e34936d0d51",
+   "translations": {
+    "ko": "여호와께서 에돔 땅의 경계에 있는 호르산에서 모세와 아론에게 말씀하셨다.",
+    "en": "And YHWH said to Moses and to Aaron at Mount Hor, on the border of the land of Edom,"
+   },
+   "reason_ko": "장소를 밝히는 말씀 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.24",
+   "hebrew_sha256": "9ea48f55aa1f4103542456c40b44929ae221c211c73dc6569c944fc90380216e",
+   "translations": {
+    "ko": "\"아론은 자기 백성에게로 거두어질 것이다. 내가 이스라엘 자손에게 준 땅에 그가 들어가지 못할 것이기 때문이다. 이는 너희가 므리바 물에서 내 명령을 거역한 까닭이다.",
+    "en": "\"Aaron will be gathered to his people, for he will not enter the land that I have given to the children of Israel, because you rebelled against my command at the waters of Meribah."
+   },
+   "reason_ko": "\"자기 백성에게로 거두어지다\"는 죽음을 말하는 관용구로 창 25:8과 같다. 히브리어에는 까닭을 나타내는 말이 두 번 나온다.",
+   "strongest_objection_ko": "첫째 כי는 \"참으로\"로 볼 수도 있다.",
+   "current_opinion_ko": "두 까닭을 차례로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.25",
+   "hebrew_sha256": "1bdea5b345150645ac30ac8fe6916d49785c544b6b919f5894a1924a4a4c3523",
+   "translations": {
+    "ko": "너는 아론과 그의 아들 엘르아살을 데리고 호르산으로 올라가거라.",
+    "en": "Take Aaron and Eleazar his son, and bring them up Mount Hor,"
+   },
+   "reason_ko": "명령은 모세에게 하시는 단수이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.26",
+   "hebrew_sha256": "323f9fd97e0ffb92e29fa73a7ebe31a229dde142b521e4952fe3bc794e475953",
+   "translations": {
+    "ko": "아론의 옷을 벗겨 그의 아들 엘르아살에게 입혀라. 아론은 거두어져 거기서 죽을 것이다.\"",
+    "en": "and strip Aaron of his garments and put them on Eleazar his son; and Aaron will be gathered and will die there.\""
+   },
+   "reason_ko": "제사장의 옷을 물려주는 것은 직분을 잇게 함을 보인다. \"거두어지다\"는 24절의 관용구를 줄인 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"거두어져\"는 24절의 \"자기 백성에게로 거두어지다\"를 줄인 말이다.",
+     "en": "\"Gathered\" is short for \"gathered to his people,\" as in verse 24."
+    }
+   ]
+  },
+  {
+   "id": "Num.20.27",
+   "hebrew_sha256": "00e24c6e574969425569168fa34609d60160953838bdf58761f8ac3a8b12d83e",
+   "translations": {
+    "ko": "모세가 여호와께서 명령하신 대로 하였다. 그들은 온 회중의 눈앞에서 호르산으로 올라갔다.",
+    "en": "Moses did as YHWH had commanded, and they went up Mount Hor before the eyes of the whole congregation."
+   },
+   "reason_ko": "\"눈앞에서\"는 8절, 12절과 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.28",
+   "hebrew_sha256": "8158e6797b46f762b0b1f1c5a572b92e2c55aeea2ebc79f6f8fafc5813572242",
+   "translations": {
+    "ko": "모세가 아론의 옷을 벗겨 그의 아들 엘르아살에게 입혔다. 아론은 거기 산꼭대기에서 죽었다. 모세와 엘르아살이 산에서 내려왔다.",
+    "en": "Moses stripped Aaron of his garments and put them on Eleazar his son, and Aaron died there on the top of the mountain. Then Moses and Eleazar came down from the mountain."
+   },
+   "reason_ko": "26절의 명령이 그대로 이루어진다. 셋이 올라가고 둘이 내려온다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.29",
+   "hebrew_sha256": "25e9cd7f4981cca415a2d207d6a90414085fdc5a896c607ef4ed6a7ab768e94b",
+   "translations": {
+    "ko": "온 회중이 아론의 숨이 끊어진 것을 보자, 이스라엘 온 집이 아론을 위하여 삼십 일 동안 울었다.",
+    "en": "When the whole congregation saw that Aaron had breathed his last, all the house of Israel wept for Aaron thirty days."
+   },
+   "reason_ko": "גוע는 3절과 같은 말이다.",
+   "strongest_objection_ko": "\"보다\"는 \"알게 되다\"의 뜻일 수 있다.",
+   "current_opinion_ko": "글자대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
