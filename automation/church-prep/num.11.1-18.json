@@ -1,0 +1,385 @@
+{
+ "unit_id": "num.11.1-18",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:14:09Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.11.1-18.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.11.4",
+    "question_ko": "MT \"다시 울며\"(וישבו, \"돌아서다, 다시 하다\")에서 열어 본 칠십인역은 \"앉아서 울었다\"(καθίσαντες)이다. 같은 자음을 \"앉다\"로 읽은 것으로 보인다."
+   },
+   {
+    "verses": "Num.11.7",
+    "question_ko": "MT \"브돌라흐\"에서 열어 본 칠십인역은 \"수정\"(κρυστάλλου)이다."
+   },
+   {
+    "verses": "Num.11.8",
+    "question_ko": "MT \"기름의 לשד\"는 드문 말이다. 열어 본 칠십인역은 \"기름으로 만든 과자\"(ἐγκρὶς ἐξ ἐλαίου)이다."
+   },
+   {
+    "verses": "Num.11.15",
+    "question_ko": "MT \"내 불행\". \"당신의\"나 \"그들의\"로 읽는 다른 전승이 있는지가 물음이나, 열어 본 칠십인역은 MT와 같이 \"내 불행\"(τὴν κάκωσίν μου)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:11:01.024777+00:00",
+    "excerpt": "Num.11.1 ויהי העם כמתאננים רע באזני יהוה וישמע יהוה ויחר אפו ותבער בם אש יהוה ותאכל בקצה המחנה ; Num.11.8 שטו העם ולקטו וטחנו ברחים או דכו במדכה ובשלו בפרור ועשו אתו עגות והיה טעמו כטעם לשד השמן ; Num.11.15 ואם ככה את עשה לי הרגני נא הרג אם מצאתי חן בעיניך ואל אראה ברעתי ; Num.11.17 וירדתי ודברתי עמך שם ואצלתי מן הרוח אשר עליך ושמתי עליהם ונשאו אתך במשא העם ולא תשא אתה לבדך (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 11 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM11.htm",
+    "accessed_utc": "2026-12-31T12:11:15Z",
+    "excerpt": "4 Καὶ ὁ ἐπίμικτος ὁ ἐν αὐτοῖς ἐπεθύμησεν ἐπιθυμίαν· καὶ καθίσαντες ἔκλαιον ; 5 καὶ τὰ πράσα, καὶ τὰ κρόμμυα, καὶ τὰ σκόρδα. ; 7 καὶ τὸ εἶδος αὐτοῦ εἶδος κρυστάλλου. ; 8 ὡσεὶ γεῦμα ἐγκρὶς ἐξ ἐλαίου. ; 15 ἵνα μὴ ἴδω τὴν κάκωσίν μου.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "본문의 글자는 모든 절에서 MT를 따른다. 다만 8절의 드문 말 לשד는 열어 본 칠십인역의 이해를 빌려 옮겼다. 4절의 \"앉아서\"와 8절의 드문 말은 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "11:5 부추의 칠십인역 근거가 발췌에 없음",
+    "11:8 ko \"~하기도\"가 en, 히브리어와 다름",
+    "11:10 ko \"언짢았다\"가 약함",
+    "11:13 ko에서 까닭이 빠짐",
+    "11:18 ko에서 כי가 빠짐",
+    "11:4 \"탐욕\"이 강함",
+    "11:6 \"이 만나\"의 \"이\"",
+    "11:11 ko 시제",
+    "11:18 en 따옴표"
+   ],
+   "fixed": [
+    "발췌에 더함",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "\"강한 욕심\"으로 고침",
+    "뺌",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "11:12 ko에서 \"땅으로\"가 걸리는 곳과 \"어찌하여\"",
+    "11:18 ko \"좋았다\"가 모호함",
+    "11:8 ko 선택문",
+    "11:8 칠십인역의 이해를 빌린 것을 밝히지 않음",
+    "11:10 ko",
+    "11:6 ko가 갈증으로 읽힘",
+    "11:5 발췌 없음",
+    "11:1 각주 ko/en",
+    "11:15 ko \"하시려거든\"",
+    "11:15 이문 항목이 이문이 아님"
+   ],
+   "fixed": [
+    "간접 인용으로 고침",
+    "고침",
+    "고침",
+    "평가와 각주에 밝힘",
+    "고침",
+    "고침",
+    "더함",
+    "고침",
+    "고침",
+    "물음으로 고쳐 적음"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.11.1",
+   "hebrew_sha256": "1b949e242f99f10e59c10d37369aca6d18241183d63d4a64e9a5f87ca62c2631",
+   "translations": {
+    "ko": "백성이 불평하는 사람들처럼 되어, 그 악한 말이 여호와의 귀에 들렸다. 여호와께서 들으시고 노하셨다. 여호와의 불이 그들 가운데서 타올라 진영의 끝자락을 삼켰다.",
+    "en": "The people became like complainers, speaking evil in the ears of YHWH. YHWH heard, and his anger burned; and the fire of YHWH burned among them and consumed the outskirts of the camp."
+   },
+   "reason_ko": "כמתאננים는 \"불평하는 사람들처럼\"이다. רע는 그 불평의 내용이나 성격을 가리키는 것으로 보고 \"악한 말/evil\"로 옮겼다.",
+   "strongest_objection_ko": "רע는 \"불행\"으로도 읽을 수 있어서, 백성이 겪는 어려움을 두고 불평하였다는 뜻일 수 있다.",
+   "current_opinion_ko": "여호와의 귀에 들린 것이 רע이므로 말의 성격으로 읽고, 다른 이해는 각주에 둔다.",
+   "reconsider_if_ko": "רע באזני의 용례 조사가 \"불행을 불평하다\"를 뒷받침할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"백성이 불행을 두고 불평하는 사람들처럼 여호와의 귀에 들리게 하였다\".",
+     "en": "Or \"The people were like those who complain of misfortune in the ears of YHWH.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.11.2",
+   "hebrew_sha256": "5166761d6a796637e04780209900f231eb4a1baa37b1eef1861038aa29bb62a1",
+   "translations": {
+    "ko": "백성이 모세에게 부르짖자, 모세가 여호와께 기도하였고, 불이 잦아들었다.",
+    "en": "The people cried out to Moses, and Moses prayed to YHWH, and the fire died down."
+   },
+   "reason_ko": "세 동작의 순서를 그대로 옮겼다. שקע는 \"가라앉다\"이다.",
+   "strongest_objection_ko": "\"꺼졌다\"로 옮길 수도 있다.",
+   "current_opinion_ko": "말뜻에 가까운 \"잦아들다/died down\"을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.3",
+   "hebrew_sha256": "f4332455216a9f3daa724168dcc305eeb3a5ac95e94f2e3c42cf6ac2eccca0d4",
+   "translations": {
+    "ko": "그곳의 이름을 다베라라고 하였다. 여호와의 불이 그들 가운데서 타올랐기 때문이다.",
+    "en": "The name of that place was called Taberah, because the fire of YHWH had burned among them."
+   },
+   "reason_ko": "지명 \"다베라\"는 \"타오르다\"(בער)와 소리가 이어진다. ויקרא는 주어를 밝히지 않아 \"~라고 하였다/was called\"로 옮겼다.",
+   "strongest_objection_ko": "\"그가(모세가) 불렀다\"로 읽을 수도 있다.",
+   "current_opinion_ko": "주어가 드러나지 않은 채로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"다베라\"는 \"타오름\"이라는 뜻으로 풀이된다.",
+     "en": "\"Taberah\" is explained as \"burning.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.11.4",
+   "hebrew_sha256": "1150b52417b4fb9df64136f6ddf67c363dd25a389b23550a510a508048ab85c4",
+   "translations": {
+    "ko": "그들 가운데 섞여 있던 무리가 강한 욕심에 사로잡혔다. 이스라엘 자손도 다시 울며 말하였다. \"누가 우리에게 고기를 먹여 줄까?",
+    "en": "The mixed crowd that was among them had a strong craving; and the children of Israel, too, wept again and said, \"Who will feed us meat?"
+   },
+   "reason_ko": "האספסף는 여기에만 나오는 말로, \"모으다\"(אסף)에서 온 것으로 보여 \"섞여 있던 무리\"로 옮겼다. 같은 어근을 겹친 התאוו תאוה는 강한 욕구를 나타낸다. 이 욕구(תאוה)는 34절의 지명과 이어진다.",
+   "strongest_objection_ko": "\"다시\"가 가리키는 앞선 울음이 분명하지 않다. 열어 본 칠십인역은 \"앉아서 울었다\"이다.",
+   "current_opinion_ko": "MT의 \"돌이켜 ~하다\"를 관용대로 \"다시\"로 옮긴다.",
+   "reconsider_if_ko": "칠십인역의 읽기를 뒷받침하는 히브리어 증거를 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"다시 울며\" 대신 \"앉아서 울며\"로 되어 있다.",
+     "en": "The Septuagint text consulted reads \"sat down and wept\" instead of \"wept again.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.11.5",
+   "hebrew_sha256": "37bcba1843f721a03d5224f20ff3001aed0987dbf2bd83bcef50616b3f4b1867",
+   "translations": {
+    "ko": "우리는 이집트에서 거저 먹던 생선이 생각난다. 오이와 수박과 부추와 양파와 마늘도 생각난다.",
+    "en": "We remember the fish that we used to eat in Egypt for nothing, the cucumbers and the watermelons and the leeks and the onions and the garlic."
+   },
+   "reason_ko": "다섯 가지 채소를 순서대로 옮겼다. נאכל은 이집트에서 되풀이하던 일로 보아 \"먹던\"으로 옮겼다. ko는 동사를 한 번 되풀이하여 문장을 나누었다.",
+   "strongest_objection_ko": "채소 이름은 오늘날의 품종과 정확히 맞지 않을 수 있다. חציר는 다른 곳에서 \"풀\"을 뜻한다.",
+   "current_opinion_ko": "채소 목록 안에서는 열어 본 칠십인역(πράσα)처럼 \"부추/leeks\"로 옮긴다.",
+   "reconsider_if_ko": "식물 이름을 책 전체에서 다시 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.6",
+   "hebrew_sha256": "f4bdc468d1596ab0da3b40e081a9333bd06295ee8ee569af064445787666a7a3",
+   "translations": {
+    "ko": "그런데 이제 우리 목이 바싹 말라붙었고, 아무것도 없다. 우리 눈에 보이는 것은 만나뿐이다.\"",
+    "en": "But now our throat is dry; there is nothing at all. There is only the manna before our eyes.\""
+   },
+   "reason_ko": "נפשׁ는 마르다(יבשׁה)와 함께 쓰여 \"목\"으로 옮겼다. 끝부분은 글자대로 \"우리 눈은 만나를 향할 뿐이다\"이다.",
+   "strongest_objection_ko": "נפשׁ는 \"기력\"이나 \"목숨\"일 수도 있다.",
+   "current_opinion_ko": "마르다와 가장 잘 맞는 \"목/throat\"을 쓰고 각주를 단다.",
+   "reconsider_if_ko": "נפשׁ를 이 문맥에서 달리 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"우리 기력이 다 말랐고\". 히브리어 \"네페시\"는 목, 목숨, 기력을 뜻할 수 있다.",
+     "en": "Or \"our strength is dried up.\" Hebrew nefesh can mean throat, life or vitality."
+    }
+   ]
+  },
+  {
+   "id": "Num.11.7",
+   "hebrew_sha256": "99c6df2883c1656fda7b7458899eee5c4200102ab9104701c02305bc7cc9b492",
+   "translations": {
+    "ko": "만나는 고수 씨와 같았고, 그 모양은 브돌라흐와 같았다.",
+    "en": "Now the manna was like coriander seed, and its appearance was like the appearance of bdellium."
+   },
+   "reason_ko": "이야기를 멈추고 만나를 설명하는 절이다. עין은 여기서 \"모양, 빛깔\"이다. 브돌라흐는 창 2:12에도 나온다.",
+   "strongest_objection_ko": "브돌라흐가 나무진인지 보석인지 분명하지 않다.",
+   "current_opinion_ko": "소리대로 옮기고 각주로 설명한다.",
+   "reconsider_if_ko": "브돌라흐의 정체가 확인될 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"브돌라흐\"는 향기 나는 나무진으로 여겨진다. 열어 본 칠십인역에는 \"수정\"으로 되어 있다.",
+     "en": "Bdellium is usually taken to be a fragrant resin. The Septuagint text consulted has \"crystal.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.11.8",
+   "hebrew_sha256": "849f241bdb1403e91d242a02efde1b43e7f141d15274fa4a5c338cf2de6cb169",
+   "translations": {
+    "ko": "백성은 돌아다니며 그것을 거두어, 맷돌로 갈거나 절구에 찧어, 솥에 삶고, 그것으로 납작한 빵을 만들었다. 그 맛은 기름에 구운 과자의 맛과 같았다.",
+    "en": "The people would go about and gather it, and grind it with hand mills or pound it in a mortar, and boil it in a pot and make it into flat cakes; and its taste was like the taste of a cake baked with oil."
+   },
+   "reason_ko": "되풀이하던 일을 말한다. 돌아다니다, 거두다, 갈다, 찧다, 삶다, 만들다의 여섯 동작을 모두 옮겼다.",
+   "strongest_objection_ko": "לשׁד השׁמן은 뜻이 확실하지 않다. \"기름의 진액\"이나 \"기름진 것\"으로 볼 수도 있다.",
+   "current_opinion_ko": "열어 본 칠십인역의 \"기름으로 만든 과자\"와 맞추어 옮기고 각주를 단다.",
+   "reconsider_if_ko": "לשׁד의 어원에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"기름에 구운 과자\"로 옮긴 히브리어의 뜻은 확실하지 않아, 열어 본 칠십인역의 이해를 따랐다. \"기름의 진액\"으로 이해하기도 한다.",
+     "en": "The meaning of the Hebrew for \"cake baked with oil\" is uncertain, and this rendering follows the understanding of the Septuagint text consulted; it is also understood as \"the rich essence of oil.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.11.9",
+   "hebrew_sha256": "d98d907546a7f1f04e92ae0ca59c78f039b993aaef2fa36878d100d114d1228b",
+   "translations": {
+    "ko": "밤에 이슬이 진영에 내릴 때, 만나도 그 위에 내리곤 하였다.",
+    "en": "When the dew came down on the camp at night, the manna would come down on it."
+   },
+   "reason_ko": "되풀이하던 일로 옮겼다. עליו는 \"그 위에\"이다.",
+   "strongest_objection_ko": "עליו의 \"그\"는 진영일 수도 이슬일 수도 있다.",
+   "current_opinion_ko": "ko/en 모두 가리키는 것을 정하지 않고 둔다.",
+   "reconsider_if_ko": "출 16:13-14와 함께 순서를 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.10",
+   "hebrew_sha256": "7abe4ab141d22fade5ab17384063a8567d7b0caa867f24c9ebdefb451065f0ff",
+   "translations": {
+    "ko": "모세는 백성이 가문마다, 저마다 자기 천막 어귀에서 우는 소리를 들었다. 여호와께서 몹시 노하셨고, 모세의 눈에도 그 일이 나빴다.",
+    "en": "Moses heard the people weeping, clan by clan, each at the entrance of his tent. The anger of YHWH burned hot, and in the eyes of Moses it was evil."
+   },
+   "reason_ko": "משׁפחה는 앞 장들과 같이 \"가문/clan\"이다. 끝부분은 글자대로 \"모세의 눈에 나빴다\"이다.",
+   "strongest_objection_ko": "모세의 눈에 나쁘게 보인 것이 백성의 울음인지, 여호와의 노하심인지, 상황 전체인지 드러나지 않는다.",
+   "current_opinion_ko": "가리키는 것을 정하지 않고 \"그 일/it\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.11",
+   "hebrew_sha256": "ece1408b35ebc0b96eb96643d9cec0292e867c84086744d5c1e7957e0ad7c93e",
+   "translations": {
+    "ko": "모세가 여호와께 말하였다. \"어찌하여 주님의 종에게 이렇게 나쁘게 하셨습니까? 어찌하여 제가 주님의 눈에 은혜를 입지 못하여, 이 온 백성의 짐을 제게 지우십니까?",
+    "en": "Moses said to YHWH, \"Why have you dealt so badly with your servant? And why have I not found favor in your eyes, that you lay the burden of all this people on me?"
+   },
+   "reason_ko": "הרעת는 앞 절의 \"나빴다\"(רע)와 같은 어근이다. \"은혜를 입다\"는 출 33:13과 맞춘다.",
+   "strongest_objection_ko": "לשׂום은 결과(~하여 지우십니까)로도, 은혜를 얻지 못한 까닭의 설명으로도 읽을 수 있다.",
+   "current_opinion_ko": "결과로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.12",
+   "hebrew_sha256": "9066fc84ac7aa3c4adb032b0e87972e2d0d6aaf6ec68ecdabb005df27c543491",
+   "translations": {
+    "ko": "제가 이 온 백성을 배었습니까? 제가 그들을 낳았습니까? 그런데 주님께서는 제게, 보육자가 젖먹이를 안고 가듯이 그들을 품에 안고 주님께서 그들의 조상들에게 맹세하신 땅으로 가라고 말씀하십니까?",
+    "en": "Was it I who conceived all this people? Was it I who gave birth to them, that you should say to me, 'Carry them in your bosom, as a guardian carries the nursing child,' to the land that you swore to their fathers?"
+   },
+   "reason_ko": "\"제가\"를 강조하는 히브리어를 en에서는 Was it I로 옮겼다. האמן은 남성형이어서 \"보육자/guardian\"로 옮겼다. 히브리어에서 \"그들\"은 백성을 받는 단수이다.",
+   "strongest_objection_ko": "\"당신께서 맹세하신\"은 모세의 말이므로, 앞에 인용한 여호와의 말씀이 어디서 끝나는지 분명하지 않다.",
+   "current_opinion_ko": "ko는 간접 인용으로 옮겨 \"~ 땅으로\"가 \"안고 가다\"에 걸리게 하고, en은 직접 인용 뒤에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.13",
+   "hebrew_sha256": "6f7db11561d01e4f4dd87f5cc5490df620f71008be9b0048f9c43f19a2fbcf76",
+   "translations": {
+    "ko": "이 온 백성에게 줄 고기를 제가 어디서 얻겠습니까? 그들이 제게 울며 '우리에게 고기를 주어 먹게 해 주시오' 하고 말하기 때문입니다.",
+    "en": "Where am I to get meat to give to all this people? For they weep to me, saying, 'Give us meat, so that we may eat!'"
+   },
+   "reason_ko": "כי는 고기를 구해야 하는 까닭을 말한다. ko는 문장을 나누어 까닭을 드러낸다.",
+   "strongest_objection_ko": "עלי는 \"나를 거슬러\"로도 읽을 수 있다.",
+   "current_opinion_ko": "\"내게 울며\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.14",
+   "hebrew_sha256": "5d7d0d891a86768552ac5ec2c2a9ab947d11a2f3bb50aed6367e2bbb61f6f517",
+   "translations": {
+    "ko": "저 혼자서는 이 온 백성을 짊어질 수 없습니다. 제게 너무 무겁습니다.",
+    "en": "I am not able to carry all this people by myself, for it is too heavy for me."
+   },
+   "reason_ko": "נשׂא는 12절의 \"안다/carry\"와 같은 동사이다. ko는 문장을 나누었다.",
+   "strongest_objection_ko": "\"무겁다\"의 주어가 드러나지 않는다.",
+   "current_opinion_ko": "주어를 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.15",
+   "hebrew_sha256": "c9b792908ea66abb50c61001144200aa78a2046244cb5d41d31d103c59f05a7b",
+   "translations": {
+    "ko": "제게 이렇게 하실 바에는, 제가 주님의 눈에 은혜를 입었다면, 부디 저를 아주 죽여 주십시오. 그래서 제가 제 불행을 보지 않게 해 주십시오.\"",
+    "en": "If this is how you deal with me, please kill me outright, if I have found favor in your eyes, and do not let me see my misery.\""
+   },
+   "reason_ko": "הרגני הרג의 강조를 \"아주/outright\"로 옮겼다. 11절의 \"은혜\"와 \"나쁘게 하다\"가 되풀이된다.",
+   "strongest_objection_ko": "MT의 \"당신\"(אתּ)은 보통 여성형으로 쓰는 꼴이다.",
+   "current_opinion_ko": "문맥상 여호와를 가리키므로 뜻은 바뀌지 않는다. \"내 불행\"은 MT를 따른다.",
+   "reconsider_if_ko": "다른 히브리어 증거에서 \"당신의\"나 \"그들의\"가 확인될 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.16",
+   "hebrew_sha256": "3a1b3f641060d865fa2f4320a71d31fad10e5d64e169ed308797ab1c52fd1cb0",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"이스라엘의 장로들 가운데서, 백성의 장로이며 관리라고 네가 아는 사람 일흔 명을 나에게 모아라. 그들을 회막으로 데려와, 거기서 너와 함께 서게 하여라.",
+    "en": "YHWH said to Moses, \"Gather for me seventy men of the elders of Israel, whom you know to be the elders of the people and their officials. Bring them to the tent of meeting, and have them take their stand there with you."
+   },
+   "reason_ko": "שׁטרים은 출 5장에서는 \"작업 반장\"이었으나 여기서는 일반적인 \"관리/officials\"이다.",
+   "strongest_objection_ko": "והתיצבו는 \"그들이 설 것이다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "앞의 명령에 이어지는 것으로 보고 명령으로 옮긴다.",
+   "reconsider_if_ko": "שׁטר를 책 전체에서 한 말로 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.17",
+   "hebrew_sha256": "0654245f4919afe279fb78aa6c729fc9bd5f71f9623cb6734296972d33cb0d60",
+   "translations": {
+    "ko": "내가 내려가 거기서 너와 말하고, 네 위에 있는 영에서 얼마를 덜어 그들 위에 두겠다. 그러면 그들이 너와 함께 백성의 짐을 질 것이고, 너 혼자 지지 않게 될 것이다.",
+    "en": "I will come down and speak with you there, and I will take some of the spirit that is on you and put it on them. They will carry the burden of the people with you, and you will not carry it alone."
+   },
+   "reason_ko": "אצל은 \"따로 떼다\"이다. מן은 일부를 가리켜 \"얼마를/some of\"로 옮겼다. \"짐\"은 11절과 같은 말이다.",
+   "strongest_objection_ko": "\"영\"을 하나님의 영으로 밝힐 수도 있다(29절).",
+   "current_opinion_ko": "여기서는 히브리어대로 \"영/the spirit\"으로 둔다.",
+   "reconsider_if_ko": "25절, 29절과 함께 표기를 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.11.18",
+   "hebrew_sha256": "25593011016f1dbbbe5f599b96b0329753a08add77853e6c30b4be8208a57c97",
+   "translations": {
+    "ko": "너는 또 백성에게 말하여라. '내일을 위하여 너희 자신을 거룩하게 하여라. 너희가 고기를 먹게 될 것이다. 너희가 여호와의 귀에 들리게 울며 \"누가 우리에게 고기를 먹여 줄까? 이집트에서는 우리가 잘 지냈는데\" 하고 말하였기 때문이다. 여호와께서 너희에게 고기를 주실 것이니, 너희가 먹게 될 것이다.",
+    "en": "And to the people you are to say, 'Make yourselves holy for tomorrow, and you will eat meat; for you have wept in the ears of YHWH, saying, \"Who will feed us meat? For it was well with us in Egypt.\" So YHWH will give you meat, and you will eat."
+   },
+   "reason_ko": "백성의 말은 4절을 되풀이한다. 백성에게 전할 말은 20절까지 이어진다.",
+   "strongest_objection_ko": "\"거룩하게 하다\"는 여기서 준비를 뜻하므로 \"정결하게 하다\"로도 옮길 수 있다.",
+   "current_opinion_ko": "출 19:10과 같은 어근이므로 \"거룩하게\"를 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
