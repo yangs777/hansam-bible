@@ -1,0 +1,387 @@
+{
+ "unit_id": "num.7.24-46",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:55:49Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.7.24-46.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.7.29, 35, 41",
+    "question_ko": "MT \"일 년 된 어린 숫양\"에서 열어 본 칠십인역은 \"일 년 된 어린 암양\"(ἀμνάδας)이다. \"소 두 마리\"는 \"암송아지 두 마리\"(δαμάλεις δύο)이다. 수는 같다. 발췌는 29절만 적었으며 35절과 41절도 같다."
+   },
+   {
+    "verses": "Num.7.42",
+    "question_ko": "MT \"드우엘\"에서 열어 본 칠십인역은 \"라구엘\"(Ῥαγουήλ)이다. MT 2:14에는 \"르우엘\"로 적혀 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:54:37.132004+00:00",
+    "excerpt": "Num.7.29 ולזבח השלמים בקר שנים אילם חמשה עתדים חמשה כבשים בני שנה חמשה זה קרבן אליאב בן חלן ; Num.7.42 ביום הששי נשיא לבני גד אליסף בן דעואל (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 7 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM07.htm",
+    "accessed_utc": "2026-12-31T04:42:42Z",
+    "excerpt": "29 Καὶ εἰς θυσίαν σωτηρίου δαμάλεις δύο, κριοὺς πέντε, τράγους πέντε, ἀμνάδας ἐνιαυσίας πέντε ; 42 Τῇ ἡμέρᾳ τῇ ἕκτῃ ἄρχων τῶν υἱῶν Γὰδ, Ἐλεισὰφ υἱὸς Ῥαγουήλ.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 열어 본 칠십인역의 수와 순서는 MT와 같다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "문제 없음"
+   ],
+   "fixed": [
+    "고칠 것 없음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "7:29, 35, 41 칠십인역 발췌에 \"어린 암양\"이 없음",
+    "7:32, 40 절 끝 표시가 없음을 적지 않음"
+   ],
+   "fixed": [
+    "늘림",
+    "적음"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.7.24",
+   "hebrew_sha256": "368d172cf55e535f2911a7ae7a44b0326b63123a8605fdb13fc41d7093a08e7a",
+   "translations": {
+    "ko": "셋째 날에는 스불론 자손의 지도자, 헬론의 아들 엘리압이 예물을 드렸다.",
+    "en": "On the third day it was the leader of the sons of Zebulun, Eliab son of Helon."
+   },
+   "reason_ko": "이름은 1장의 목록과 같고, 순서는 2장의 진영 순서와 같다.",
+   "strongest_objection_ko": "히브리어에는 동사가 없다.",
+   "current_opinion_ko": "한국어는 18절과 같이 \"예물을 드렸다\"를 넣고, 영어는 it was로 문장을 이룬다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.25",
+   "hebrew_sha256": "56e66ed2c19891723d0f39f852770bb3df576a541256817a0b274a23b452ba2a",
+   "translations": {
+    "ko": "그의 예물은 무게가 백삼십 세겔인 은접시 하나와 성소의 세겔로 칠십 세겔인 은대접 하나였다. 두 그릇에는 곡식 제물로 쓸, 기름을 섞은 고운 가루가 가득 담겨 있었다.",
+    "en": "His offering was one silver plate weighing a hundred and thirty shekels and one silver bowl of seventy shekels by the shekel of the sanctuary, both full of fine flour mixed with oil for a grain offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "\"무게가 백삼십\" 뒤에는 히브리어에 \"세겔\"이 없다.",
+   "current_opinion_ko": "바로 뒤의 \"칠십 세겔\"과 85절에 따라 단위를 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.26",
+   "hebrew_sha256": "bbd4711e9b57ce512ac0d91a4b223743ca16c4235040f1b16a800b55e0ec4b56",
+   "translations": {
+    "ko": "또 금 열 세겔로 만든 향 그릇 하나가 있었는데, 향이 가득 담겨 있었다.",
+    "en": "one gold incense dish of ten shekels, full of incense;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "히브리어는 \"금 열\"이라고만 하고 단위를 적지 않는다.",
+   "current_opinion_ko": "86절에 따라 \"세겔\"을 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.27",
+   "hebrew_sha256": "e2cd064f252a56299e8d36adb3fa6c8869da2f0a5b7014f6df8aeaf3948cc76f",
+   "translations": {
+    "ko": "번제물은 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리였다.",
+    "en": "one young bull, one ram, and one male lamb a year old, for a burnt offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "\"수송아지/young bull\"은 \"소 떼의 새끼인 황소\"를 줄인 말이다.",
+   "current_opinion_ko": "레 4:3, 23:18과 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.28",
+   "hebrew_sha256": "88feae13c019920bd50606d8bc674e7f149c30b9b23a8e7e51e8b151ef413e28",
+   "translations": {
+    "ko": "속죄제물은 숫염소 한 마리였다.",
+    "en": "one male goat for a sin offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.29",
+   "hebrew_sha256": "407f1d02989270d05834e8c267b62da731501e92e4a3a46f37f1f0f02928a69e",
+   "translations": {
+    "ko": "화목제물은 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리였다. 이것이 헬론의 아들 엘리압의 예물이었다.",
+    "en": "and for the sacrifice of the peace offerings, two oxen, five rams, five he-goats, and five male lambs a year old. This was the offering of Eliab son of Helon."
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "עתודים은 앞 절의 שׂעיר עזים과 다른 말이나 한국어로는 둘 다 \"숫염소\"이다.",
+   "current_opinion_ko": "영어는 he-goats와 male goat로 구별하고, 한국어는 17절의 각주로 알린다.",
+   "reconsider_if_ko": "두 말을 한국어에서도 구별하기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.30",
+   "hebrew_sha256": "69c9d895bf6120adc22e1764c49ecc07204b6b8c4032f84a713d24d1d7d6548c",
+   "translations": {
+    "ko": "넷째 날에는 르우벤 자손의 지도자, 스데울의 아들 엘리술이 예물을 드렸다.",
+    "en": "On the fourth day it was the leader of the sons of Reuben, Elizur son of Shedeur."
+   },
+   "reason_ko": "이름은 1장의 목록과 같고, 순서는 2장의 진영 순서와 같다.",
+   "strongest_objection_ko": "히브리어에는 동사가 없다.",
+   "current_opinion_ko": "한국어는 18절과 같이 \"예물을 드렸다\"를 넣고, 영어는 it was로 문장을 이룬다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.31",
+   "hebrew_sha256": "56e66ed2c19891723d0f39f852770bb3df576a541256817a0b274a23b452ba2a",
+   "translations": {
+    "ko": "그의 예물은 무게가 백삼십 세겔인 은접시 하나와 성소의 세겔로 칠십 세겔인 은대접 하나였다. 두 그릇에는 곡식 제물로 쓸, 기름을 섞은 고운 가루가 가득 담겨 있었다.",
+    "en": "His offering was one silver plate weighing a hundred and thirty shekels and one silver bowl of seventy shekels by the shekel of the sanctuary, both full of fine flour mixed with oil for a grain offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "\"무게가 백삼십\" 뒤에는 히브리어에 \"세겔\"이 없다.",
+   "current_opinion_ko": "바로 뒤의 \"칠십 세겔\"과 85절에 따라 단위를 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.32",
+   "hebrew_sha256": "318b54425e2bac2fa016003ad479a4e8b39a5d76850ab0b3df6e57e4be0ff8b0",
+   "translations": {
+    "ko": "또 금 열 세겔로 만든 향 그릇 하나가 있었는데, 향이 가득 담겨 있었다.",
+    "en": "one gold incense dish of ten shekels, full of incense;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "히브리어는 \"금 열\"이라고만 하고 단위를 적지 않는다.",
+   "current_opinion_ko": "86절에 따라 \"세겔\"을 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": "패킷이 특별 표시(complex_markup)를 붙인 절이다. Qere/Ketiv는 없다. OSHB가 마지막 낱말 뒤에 주를 달아, BHS가 레닌그라드 사본의 형태를 따르며 OSHB도 그 형태를 그대로 둔다고 밝힌다. 이 절은 다른 날의 같은 절과 달리 끝에 절 끝 표시(소프 파수크)가 없다. 자음과 뜻은 되풀이되는 다른 날의 같은 절과 같다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.33",
+   "hebrew_sha256": "e2cd064f252a56299e8d36adb3fa6c8869da2f0a5b7014f6df8aeaf3948cc76f",
+   "translations": {
+    "ko": "번제물은 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리였다.",
+    "en": "one young bull, one ram, and one male lamb a year old, for a burnt offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "\"수송아지/young bull\"은 \"소 떼의 새끼인 황소\"를 줄인 말이다.",
+   "current_opinion_ko": "레 4:3, 23:18과 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.34",
+   "hebrew_sha256": "88feae13c019920bd50606d8bc674e7f149c30b9b23a8e7e51e8b151ef413e28",
+   "translations": {
+    "ko": "속죄제물은 숫염소 한 마리였다.",
+    "en": "one male goat for a sin offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.35",
+   "hebrew_sha256": "c29896c5cd6d8e5726a51879453a44ebc056c028b97b577834c69f9247a3befa",
+   "translations": {
+    "ko": "화목제물은 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리였다. 이것이 스데울의 아들 엘리술의 예물이었다.",
+    "en": "and for the sacrifice of the peace offerings, two oxen, five rams, five he-goats, and five male lambs a year old. This was the offering of Elizur son of Shedeur."
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "עתודים은 앞 절의 שׂעיר עזים과 다른 말이나 한국어로는 둘 다 \"숫염소\"이다.",
+   "current_opinion_ko": "영어는 he-goats와 male goat로 구별하고, 한국어는 17절의 각주로 알린다.",
+   "reconsider_if_ko": "두 말을 한국어에서도 구별하기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.36",
+   "hebrew_sha256": "cd0c0c6226a5073c466af6da77ef1b1f064699e712fc1d2fca896ac8414a0fe4",
+   "translations": {
+    "ko": "다섯째 날에는 시므온 자손의 지도자, 수리삿대의 아들 슬루미엘이 예물을 드렸다.",
+    "en": "On the fifth day it was the leader of the sons of Simeon, Shelumiel son of Zurishaddai."
+   },
+   "reason_ko": "이름은 1장의 목록과 같고, 순서는 2장의 진영 순서와 같다.",
+   "strongest_objection_ko": "히브리어에는 동사가 없다.",
+   "current_opinion_ko": "한국어는 18절과 같이 \"예물을 드렸다\"를 넣고, 영어는 it was로 문장을 이룬다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.37",
+   "hebrew_sha256": "56e66ed2c19891723d0f39f852770bb3df576a541256817a0b274a23b452ba2a",
+   "translations": {
+    "ko": "그의 예물은 무게가 백삼십 세겔인 은접시 하나와 성소의 세겔로 칠십 세겔인 은대접 하나였다. 두 그릇에는 곡식 제물로 쓸, 기름을 섞은 고운 가루가 가득 담겨 있었다.",
+    "en": "His offering was one silver plate weighing a hundred and thirty shekels and one silver bowl of seventy shekels by the shekel of the sanctuary, both full of fine flour mixed with oil for a grain offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "\"무게가 백삼십\" 뒤에는 히브리어에 \"세겔\"이 없다.",
+   "current_opinion_ko": "바로 뒤의 \"칠십 세겔\"과 85절에 따라 단위를 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.38",
+   "hebrew_sha256": "bbd4711e9b57ce512ac0d91a4b223743ca16c4235040f1b16a800b55e0ec4b56",
+   "translations": {
+    "ko": "또 금 열 세겔로 만든 향 그릇 하나가 있었는데, 향이 가득 담겨 있었다.",
+    "en": "one gold incense dish of ten shekels, full of incense;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "히브리어는 \"금 열\"이라고만 하고 단위를 적지 않는다.",
+   "current_opinion_ko": "86절에 따라 \"세겔\"을 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.39",
+   "hebrew_sha256": "e2cd064f252a56299e8d36adb3fa6c8869da2f0a5b7014f6df8aeaf3948cc76f",
+   "translations": {
+    "ko": "번제물은 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리였다.",
+    "en": "one young bull, one ram, and one male lamb a year old, for a burnt offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "\"수송아지/young bull\"은 \"소 떼의 새끼인 황소\"를 줄인 말이다.",
+   "current_opinion_ko": "레 4:3, 23:18과 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.40",
+   "hebrew_sha256": "a4717dbe2cfd8c1be6ff59b5e61b72648e2aaf31a45293851e02c6023bc89113",
+   "translations": {
+    "ko": "속죄제물은 숫염소 한 마리였다.",
+    "en": "one male goat for a sin offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": "패킷이 특별 표시(complex_markup)를 붙인 절이다. Qere/Ketiv는 없다. OSHB가 마지막 낱말 뒤에 주를 달아, BHS가 레닌그라드 사본의 형태를 따르며 OSHB도 그 형태를 그대로 둔다고 밝힌다. 이 절은 다른 날의 같은 절과 달리 끝에 절 끝 표시(소프 파수크)가 없다. 자음과 뜻은 되풀이되는 다른 날의 같은 절과 같다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.41",
+   "hebrew_sha256": "d55e4178db77350dd850a9ba8d0521db57656e57a9576c906ad1209f5bfafc94",
+   "translations": {
+    "ko": "화목제물은 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리였다. 이것이 수리삿대의 아들 슬루미엘의 예물이었다.",
+    "en": "and for the sacrifice of the peace offerings, two oxen, five rams, five he-goats, and five male lambs a year old. This was the offering of Shelumiel son of Zurishaddai."
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "עתודים은 앞 절의 שׂעיר עזים과 다른 말이나 한국어로는 둘 다 \"숫염소\"이다.",
+   "current_opinion_ko": "영어는 he-goats와 male goat로 구별하고, 한국어는 17절의 각주로 알린다.",
+   "reconsider_if_ko": "두 말을 한국어에서도 구별하기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.42",
+   "hebrew_sha256": "c713337d42264913770a6c553ec6a47981b1ddf56688f4febd5240193ab899d8",
+   "translations": {
+    "ko": "여섯째 날에는 갓 자손의 지도자, 드우엘의 아들 엘리아삽이 예물을 드렸다.",
+    "en": "On the sixth day it was the leader of the sons of Gad, Eliasaph son of Deuel."
+   },
+   "reason_ko": "이름은 1:14과 같이 \"드우엘\"이다. MT는 2:14에서만 \"르우엘\"로 적는다.",
+   "strongest_objection_ko": "히브리어에는 동사가 없다.",
+   "current_opinion_ko": "한국어는 18절과 같이 \"예물을 드렸다\"를 넣고, 영어는 it was로 문장을 이룬다.",
+   "reconsider_if_ko": "1:14, 2:14, 10:20의 증거를 함께 대조할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "2:14에는 \"르우엘\"로 적혀 있다. 열어 본 칠십인역은 여기서 \"라구엘\"이다.",
+     "en": "In 2:14 the name is written \"Reuel.\" The Septuagint text consulted has \"Raguel\" here."
+    }
+   ]
+  },
+  {
+   "id": "Num.7.43",
+   "hebrew_sha256": "56e66ed2c19891723d0f39f852770bb3df576a541256817a0b274a23b452ba2a",
+   "translations": {
+    "ko": "그의 예물은 무게가 백삼십 세겔인 은접시 하나와 성소의 세겔로 칠십 세겔인 은대접 하나였다. 두 그릇에는 곡식 제물로 쓸, 기름을 섞은 고운 가루가 가득 담겨 있었다.",
+    "en": "His offering was one silver plate weighing a hundred and thirty shekels and one silver bowl of seventy shekels by the shekel of the sanctuary, both full of fine flour mixed with oil for a grain offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "\"무게가 백삼십\" 뒤에는 히브리어에 \"세겔\"이 없다.",
+   "current_opinion_ko": "바로 뒤의 \"칠십 세겔\"과 85절에 따라 단위를 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.44",
+   "hebrew_sha256": "bbd4711e9b57ce512ac0d91a4b223743ca16c4235040f1b16a800b55e0ec4b56",
+   "translations": {
+    "ko": "또 금 열 세겔로 만든 향 그릇 하나가 있었는데, 향이 가득 담겨 있었다.",
+    "en": "one gold incense dish of ten shekels, full of incense;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "히브리어는 \"금 열\"이라고만 하고 단위를 적지 않는다.",
+   "current_opinion_ko": "86절에 따라 \"세겔\"을 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.45",
+   "hebrew_sha256": "e2cd064f252a56299e8d36adb3fa6c8869da2f0a5b7014f6df8aeaf3948cc76f",
+   "translations": {
+    "ko": "번제물은 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리였다.",
+    "en": "one young bull, one ram, and one male lamb a year old, for a burnt offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "\"수송아지/young bull\"은 \"소 떼의 새끼인 황소\"를 줄인 말이다.",
+   "current_opinion_ko": "레 4:3, 23:18과 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.46",
+   "hebrew_sha256": "88feae13c019920bd50606d8bc674e7f149c30b9b23a8e7e51e8b151ef413e28",
+   "translations": {
+    "ko": "속죄제물은 숫염소 한 마리였다.",
+    "en": "one male goat for a sin offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
