@@ -1,0 +1,234 @@
+{
+ "unit_id": "num.6.15-27",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:54:32Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.6.15-27.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.6.20",
+    "question_ko": "MT \"넓적다리\"(שׁוק)는 열어 본 칠십인역에서 \"어깨(팔)\"(βραχίονος)이다."
+   },
+   {
+    "verses": "Num.6.23",
+    "question_ko": "열어 본 칠십인역은 \"그들에게 말하면서\"(λέγοντες αὐτοῖς)로 읽는다."
+   },
+   {
+    "verses": "Num.6.27",
+    "question_ko": "열어 본 칠십인역은 \"나 주가 그들에게 복을 주겠다\"(ἐγὼ Κύριος εὐλογήσω αὐτούς)로 \"주\"가 더 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:52:29.011300+00:00",
+    "excerpt": "Num.6.20 והניף אותם הכהן  תנופה לפני יהוה קדש הוא לכהן על חזה התנופה ועל שוק התרומה ואחר ישתה הנזיר יין ; Num.6.23 דבר אל אהרן ואל בניו לאמר כה תברכו את בני ישראל אמור להם ; Num.6.27 ושמו את שמי על בני ישראל ואני אברכם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 6 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM06.htm",
+    "accessed_utc": "2026-12-31T04:42:42Z",
+    "excerpt": "20 καὶ ἐπὶ τοῦ βραχίονος τοῦ ἀφαιρέματος· ; 23 οὕτως εὐλογήσετε τοὺς υἱοὺς Ἰσραὴλ, λέγοντες αὐτοῖς ; 27 Καὶ ἐπιθήσουσι τὸ ὄνομά μου ἐπὶ τοὺς υἱοὺς Ἰσραὴλ, καὶ ἐγὼ Κύριος εὐλογήσω αὐτούς.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 24-26절은 패킷에 없어 다루지 않는다. 23절과 27절은 그 본문을 사이에 두고 읽어야 한다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "6:21 en 각주 \"his\"",
+    "6:21 노트의 레 12:8",
+    "6:23 ko 작은따옴표가 닫히지 않음",
+    "6:20, 27 칠십인역 설명의 근거"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "작은따옴표를 뺌",
+    "근거가 보이지 않는 두 문장을 뺌"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "6:21 ko/en이 다름",
+    "6:23 노트와 ko가 다름",
+    "6:20, 27 칠십인역 설명",
+    "6:21 en 각주",
+    "6:20 en이 어색함",
+    "6:19 ko/en"
+   ],
+   "fixed": [
+    "고치고 다른 읽기를 적음",
+    "고침(\"이렇게\"는 לאמר를 옮긴 말이므로 둠)",
+    "뺌",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.6.15",
+   "hebrew_sha256": "5a1d1f7280ad61fb635005b20a192b6ff7b3b1e6fec47c065ca76a7dcdc2b66b",
+   "translations": {
+    "ko": "누룩 없는 빵 한 바구니, 곧 고운 가루에 기름을 섞어 만든 둥근 빵과 기름을 바른 누룩 없는 얇은 빵과, 그것들에 딸린 곡식 제물과 부어 드리는 제물이다.",
+    "en": "and a basket of unleavened bread, cakes of fine flour mixed with oil and unleavened wafers spread with oil, with their grain offering and their drink offerings."
+   },
+   "reason_ko": "14절에서 시작한 예물의 목록을 맺는다. 빵의 말은 출 29:2, 레 7:12과 맞춘다.",
+   "strongest_objection_ko": "\"그것들에 딸린\"의 \"그것들\"은 빵이 아니라 14절의 짐승 제물이다. 한국어와 영어는 이를 드러내지 않는다.",
+   "current_opinion_ko": "본문이 밝히지 않으므로 그대로 두고 여기에 적는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.6.16",
+   "hebrew_sha256": "324bdf2d396c0f46d9e13555461daba695dbcb921cd578d3f0f942d7cfd6a608",
+   "translations": {
+    "ko": "제사장은 그것들을 여호와 앞에 드리고, 그의 속죄제물과 번제물을 바쳐야 한다.",
+    "en": "The priest is to present them before YHWH and offer the Nazirite's sin offering and burnt offering."
+   },
+   "reason_ko": "\"그것들을\"은 히브리어에 없어 한국어와 영어에서 넣었다.",
+   "strongest_objection_ko": "\"그의\"가 제사장이 아니라 나실인을 가리킨다.",
+   "current_opinion_ko": "영어는 Nazirite's로 밝히고, 한국어는 문맥으로 드러나므로 \"그의\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.6.17",
+   "hebrew_sha256": "18090ae53b2ed170b01cc376db22adb1317d779e61c8125d02b65f7b2bff79ef",
+   "translations": {
+    "ko": "그 숫양은 누룩 없는 빵 바구니와 함께 여호와께 화목제물로 바쳐야 한다. 제사장은 그에 딸린 곡식 제물과 부어 드리는 제물도 바쳐야 한다.",
+    "en": "The ram he is to offer as a sacrifice of peace offerings to YHWH, with the basket of unleavened bread; and the priest is to offer its grain offering and its drink offering."
+   },
+   "reason_ko": "14절의 세 짐승 가운데 숫양의 차례이다. על은 여기서 \"~와 함께\"이다.",
+   "strongest_objection_ko": "\"그에 딸린\"은 \"나실인의\"로도 옮길 수 있다.",
+   "current_opinion_ko": "15절과 맞추어 제물에 딸린 것으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.6.18",
+   "hebrew_sha256": "92d79e6de03ba6f90d8a202d5fd89def6e13cad2e2676b7dd5f0c39e2280dfbd",
+   "translations": {
+    "ko": "나실인은 회막 어귀에서 자기가 구별한 머리를 밀고, 구별한 머리의 털을 가져다가 화목제물 밑에 있는 불 위에 놓아야 한다.",
+    "en": "The Nazirite is to shave the consecrated head at the entrance of the tent of meeting, take the hair of the consecrated head, and put it on the fire that is under the sacrifice of the peace offerings."
+   },
+   "reason_ko": "\"구별한 머리/consecrated head\"는 6:9과 맞춘다. 두 번 나오는 것을 다 살린다.",
+   "strongest_objection_ko": "9절에서는 부정하게 되었을 때 밀고, 여기서는 날이 찼을 때 민다.",
+   "current_opinion_ko": "같은 동사를 같게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.6.19",
+   "hebrew_sha256": "346e68d3808b22e614744a564228db187d47be4762724f2041653e32dc16fa86",
+   "translations": {
+    "ko": "나실인이 구별한 머리털을 민 뒤에, 제사장은 그 숫양의 삶은 어깨와, 바구니에서 누룩 없는 둥근 빵 하나와 누룩 없는 얇은 빵 하나를 가져다가 나실인의 두 손바닥에 얹어야 한다.",
+    "en": "The priest is to take the boiled shoulder of the ram, one unleavened cake from the basket, and one unleavened wafer, and put them on the palms of the Nazirite, after the Nazirite has shaved off the consecrated hair."
+   },
+   "reason_ko": "히브리어의 \"뒤에\"는 문장 끝에 있다. 한국어는 앞으로 옮겼다. \"두 손바닥/palms\"는 출 29:24과 맞춘다.",
+   "strongest_objection_ko": "\"구별한 머리\"는 여기서 נזר 한 말로, 글자대로는 \"그의 구별을 밀다\"이다. 한국어와 영어 모두 \"머리털\"로 풀었다.",
+   "current_opinion_ko": "18절과 맞추어 뜻을 풀어 준다.",
+   "reconsider_if_ko": "נזר를 이 장에서 한 말로 통일할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.6.20",
+   "hebrew_sha256": "087830e96a6e4af9bf10829afb05c2172220c85e532be35db2510d2ce2c08207",
+   "translations": {
+    "ko": "제사장은 여호와 앞에서 그것들을 흔들어 바치는 제물로 흔들어야 한다. 그것은 흔들어 바치는 제물의 가슴과 들어 바치는 제물의 넓적다리와 함께 제사장에게 돌아갈 거룩한 것이다. 그런 다음에 나실인은 포도주를 마실 수 있다.",
+    "en": "The priest is to wave them as a wave offering before YHWH. It is a holy portion for the priest, together with the breast of the wave offering and the thigh of the contribution. After that the Nazirite may drink wine."
+   },
+   "reason_ko": "\"흔들어 바치는 제물의 가슴\", \"들어 바치는 제물의 넓적다리\"는 레 7:34과 맞춘다. על은 \"~에 더하여, 함께\"이다.",
+   "strongest_objection_ko": "ישׁתה는 \"마셔야 한다\"가 아니라 \"마실 수 있다\"로 보았다.",
+   "current_opinion_ko": "3절에서 금한 것이 풀리는 뜻이므로 허락으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.6.21",
+   "hebrew_sha256": "09659f4a89d80501e1c6b124660e9fbd86b114cd59cf6deeee1c064cfdf249fc",
+   "translations": {
+    "ko": "이것은 자기를 구별한 일로 여호와께 예물을 드리기로 서원한 나실인에 관한 법이다. 이것은 그의 힘이 미치는 대로 더 드리는 것과는 별도이다. 그는 자기가 한 서원에 따라, 자기를 구별하는 법대로 하여야 한다.'\"",
+    "en": "This is the law of the Nazirite who vows an offering to YHWH for the consecration, apart from whatever else the Nazirite can afford. According to the vow that was made, so the Nazirite is to do, following the law of the consecration.\""
+   },
+   "reason_ko": "\"힘이 미치다/afford\"는 레 5:11, 12:8의 말과 맞춘다. 히브리어 동사는 레 5:11과 같다. 2절에서 시작한 말씀이 여기서 끝난다.",
+   "strongest_objection_ko": "첫 문장은 \"이것은 서원하는 나실인의 법, 곧 그의 구별에 따라 여호와께 드릴 그의 예물이다\"로도 끊어 읽을 수 있다. \"더 드리는\"은 히브리어에 없는 풀이이다.",
+   "current_opinion_ko": "정해진 예물 밖에 형편껏 더 드리는 것으로 이해하여 풀었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"그의 손이 미치는 것 외에\".",
+     "en": "Hebrew \"besides what his hand can reach.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.6.22",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "23절부터 시작하는 말씀을 여는 말이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.6.23",
+   "hebrew_sha256": "70bdb48ad4cf22c895657b536f4612a6cf5c60a730488af3e3a8ee35492ba7e9",
+   "translations": {
+    "ko": "\"아론과 그의 아들들에게 이렇게 말하여라. 너희는 이스라엘 자손에게 이렇게 복을 빌어라. 그들에게 말하여라.",
+    "en": "\"Speak to Aaron and to his sons, saying: Thus you are to bless the children of Israel. Say to them:"
+   },
+   "reason_ko": "ברך는 사람이 할 때 레 9:22과 같이 \"복을 빌다/bless\"로 옮긴다. 축복의 말은 24-26절에 이어진다(이 단위의 패킷에는 들어 있지 않다).",
+   "strongest_objection_ko": "אמור는 부정사 절대형으로, \"~하고 말하면서\"로도 옮길 수 있다.",
+   "current_opinion_ko": "명령으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.6.27",
+   "hebrew_sha256": "3fb2fea932e0eb36f6c10252a9807960c7ed7390f8bf9c11a9464ac941045af0",
+   "translations": {
+    "ko": "그들은 이렇게 이스라엘 자손 위에 내 이름을 두어야 한다. 그러면 바로 내가 그들에게 복을 줄 것이다.\"",
+    "en": "So they are to put my name on the children of Israel, and I myself will bless them.\""
+   },
+   "reason_ko": "하나님이 하실 때 ברך는 출 20:24과 같이 \"복을 주다\"이다. \"내가\"(ואני)를 힘주어 말한다.",
+   "strongest_objection_ko": "\"그들에게\"는 이스라엘 자손이 아니라 제사장들일 수도 있다. \"이렇게/So\"는 접속사를 풀어 옮긴 것이다.",
+   "current_opinion_ko": "\"그들\"은 바로 앞의 이스라엘 자손으로 본다.",
+   "reconsider_if_ko": "23절의 명령과 함께 문장 방식을 다시 정할 때.",
+   "footnote_candidates": []
+  }
+ ]
+}
