@@ -1,0 +1,334 @@
+{
+ "unit_id": "num.16.19-35",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:30:57Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.16.19-35.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.16.24, 27",
+    "question_ko": "MT \"고라와 다단과 아비람의 거처\"에서 열어 본 칠십인역은 24절에 \"고라의 회중\"(τῆς συναγωγῆς Κορὲ), 27절에 \"고라의 천막\"(τῆς σκηνῆς Κορὲ)으로 읽어 다단과 아비람의 이름이 여기에 없다."
+   },
+   {
+    "verses": "Num.16.30",
+    "question_ko": "MT \"여호와께서 새로운 일을 창조하시면\"에서 열어 본 칠십인역은 \"주께서 이상한 광경으로 보이시면\"(ἐν φάσματι δείξει Κύριος)이다. 또 \"그들의 집들과 천막들\"을 더한다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:27:05.040522+00:00",
+    "excerpt": "Num.16.21 הבדלו מתוך העדה הזאת ואכלה אתם כרגע ; Num.16.24 דבר אל העדה לאמר העלו מסביב למשכן קרח דתן ואבירם ; Num.16.27 ויעלו מעל משכן קרח דתן ואבירם מסביב ודתן ואבירם יצאו נצבים פתח אהליהם ונשיהם ובניהם וטפם ; Num.16.30 ואם בריאה יברא יהוה ופצתה האדמה את פיה ובלעה אתם ואת כל אשר להם וירדו חיים שאלה וידעתם כי נאצו האנשים האלה את יהוה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 16 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM16.htm",
+    "accessed_utc": "2026-12-31T12:11:20Z",
+    "excerpt": "24 ἀναχωρήσατε κύκγῳ ἀπὸ τῆς συναγωγῆς Κορὲ. ; 27 Καὶ ἀπέστησαν ἀπὸ τῆς σκηνῆς Κορὲ κύκλῳ ; 30 Ἀλλʼ ἢ ἐν φάσματι δείξει Κύριος ; 30 καὶ τοὺς οἴκους αὐτῶν, καὶ τὰς σκηνὰς αὐτῶν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 24절의 차이는 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "16:31 노트와 ko \"땅바닥\"",
+    "16:35 레 10:2 비교",
+    "16:27 ko/en 시간 순서",
+    "16:30 칠십인역 발췌가 모자람"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "en을 고침",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "16:22 ko 시제",
+    "16:35",
+    "16:31",
+    "16:27",
+    "16:21 ko/en 이음",
+    "16:28 ko \"이것\"이 겹침",
+    "16:29 ko 모호함",
+    "16:30 발췌",
+    "16:24 발췌에 \"둘레\"가 없음"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "더함(웹 쪽의 철자 κύκγῳ를 그대로 적음)"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.16.19",
+   "hebrew_sha256": "109632bc3ebb7249e933c1237a8e3788cfbaa4121c784f4abe4d00830da7dc5e",
+   "translations": {
+    "ko": "고라가 온 회중을 회막 어귀에 모아 그들에게 맞서게 하였다. 그때 여호와의 영광이 온 회중에게 나타났다.",
+    "en": "Korah assembled the whole congregation against them at the entrance of the tent of meeting. And the glory of YHWH appeared to the whole congregation."
+   },
+   "reason_ko": "14:10과 같이 맞서는 자리에 영광이 나타난다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.20",
+   "hebrew_sha256": "940742080c8783db0a7a475a03fcfd88f28d3bd374e6e5e64dac3565c3dbf5d9",
+   "translations": {
+    "ko": "여호와께서 모세와 아론에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses and to Aaron, saying,"
+   },
+   "reason_ko": "새 말씀을 여는 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.21",
+   "hebrew_sha256": "923b43413258e754f2238fb58e54ffa7ca31e052148d59797c05fc115f0bd7ea",
+   "translations": {
+    "ko": "\"너희는 이 회중 가운데서 떨어져 나와라. 그러면 내가 그들을 한순간에 없애 버리겠다.\"",
+    "en": "\"Separate yourselves from among this congregation, so that I may consume them in a moment.\""
+   },
+   "reason_ko": "הבדלו는 9절의 \"구별하다\"와 같은 어근이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "패킷의 원본 XML에 이 절의 낱말 형태에 관한 편집 주가 있다. BHS와 같은 꼴을 지켰다는 내용이며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.16.22",
+   "hebrew_sha256": "31b1637c24219ff1f4183c253ff7d62a8b082552a74b5020b7f04291d22c6cc6",
+   "translations": {
+    "ko": "그들이 얼굴을 땅에 대고 엎드려 말하였다. \"하나님, 모든 육체의 영들의 하나님, 한 사람이 죄를 짓는다고 온 회중에게 노하시겠습니까?\"",
+    "en": "They fell on their faces and said, \"O God, God of the spirits of all flesh, shall one man sin, and will you be furious with the whole congregation?\""
+   },
+   "reason_ko": "אל אלהי의 두 부름말을 모두 옮겼다. \"모든 육체\"는 살아 있는 모든 사람을 뜻한다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.23",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 말씀을 여는 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.24",
+   "hebrew_sha256": "bcc914821e15d3bdc8cc03061e56b0898c99e485b325ce164cd023ab41528640",
+   "translations": {
+    "ko": "\"회중에게 말하여라. '고라와 다단과 아비람의 거처 둘레에서 물러나라.'\"",
+    "en": "\"Speak to the congregation, saying, 'Withdraw from around the dwelling of Korah, Dathan and Abiram.'\""
+   },
+   "reason_ko": "משׁכן은 9절의 \"성막\"과 같은 말이나 여기서는 사람의 거처이다.",
+   "strongest_objection_ko": "한 거처가 세 사람의 것이라는 점이 뜻밖이다.",
+   "current_opinion_ko": "MT를 그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"거처\"는 히브리어로 단수이며, 다른 곳에서 \"성막\"으로 옮긴 말과 같다. 열어 본 칠십인역에는 \"고라의 회중 둘레에서\"로만 되어 있다.",
+     "en": "\"Dwelling\" is singular and is the word elsewhere translated \"tabernacle.\" The Septuagint text consulted has only \"from around the congregation of Korah.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.16.25",
+   "hebrew_sha256": "c8af48c862e83525dc5db36275f78cbeaccca2148126559f436a0db7e60f0f6f",
+   "translations": {
+    "ko": "모세가 일어나 다단과 아비람에게 갔고, 이스라엘의 장로들이 그를 따라갔다.",
+    "en": "Moses rose and went to Dathan and Abiram, and the elders of Israel went after him."
+   },
+   "reason_ko": "올라오지 않겠다던(12, 14절) 이들에게 모세가 간다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.26",
+   "hebrew_sha256": "4be602ac3f97c560aec5c4e24f5d08badc57f87892fa14a84a003f6dea8258f0",
+   "translations": {
+    "ko": "그가 회중에게 말하였다. \"부디 이 악한 사람들의 천막에서 떠나십시오. 그들에게 속한 것은 아무것도 만지지 마십시오. 그러지 않으면 그들의 모든 죄 때문에 여러분도 휩쓸려 갈 것입니다.\"",
+    "en": "He spoke to the congregation, saying, \"Please turn away from the tents of these wicked men, and touch nothing that belongs to them, or you will be swept away because of all their sins.\""
+   },
+   "reason_ko": "ספה는 \"휩쓸어 가다\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.27",
+   "hebrew_sha256": "effb27268319d50e6d0eeed9add70d94c19fffc5819d413baa3ff340a7f0bc46",
+   "translations": {
+    "ko": "그들이 고라와 다단과 아비람의 거처 둘레에서 물러났다. 다단과 아비람은 나와서 아내들과 자녀들과 어린것들과 함께 자기들의 천막 어귀에 섰다.",
+    "en": "So they withdrew from around the dwelling of Korah, Dathan and Abiram. Dathan and Abiram came out and stood at the entrance of their tents with their wives and their children and their little ones."
+   },
+   "reason_ko": "24절의 명령이 이루어진다. טף는 14:3의 \"어린것들/little ones\"과 같다.",
+   "strongest_objection_ko": "고라의 가족은 여기서 말하지 않는다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "패킷의 원본 XML에 이 절의 낱말 형태에 관한 편집 주가 있다. BHS와 같은 꼴을 지켰다는 내용이며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.16.28",
+   "hebrew_sha256": "832a9f4e32ca1021ed684137c3b524d3733d0c1aa6ae97d46cae1ae5e428a5f6",
+   "translations": {
+    "ko": "모세가 말하였다. \"여러분은 이제 이 일로 알게 될 것입니다. 여호와께서 이 모든 일을 하도록 나를 보내셨고, 내 마음대로 한 것이 아닙니다.",
+    "en": "And Moses said, \"By this you will know that YHWH has sent me to do all these works, that it has not been of my own heart."
+   },
+   "reason_ko": "לא מלבי는 \"내 마음에서가 아님\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.29",
+   "hebrew_sha256": "2f414b4b85cbea6f4def8f0c2c372a766000482465c9e98121045466998cad90",
+   "translations": {
+    "ko": "이들이 여느 사람이 죽듯이 죽고, 모든 사람에게 닥치는 일이 이들에게 닥친다면, 여호와께서 나를 보내신 것이 아닙니다.",
+    "en": "If these men die as all people die, and what comes upon all people comes upon them, YHWH has not sent me."
+   },
+   "reason_ko": "פקד의 명사와 동사가 나란히 쓰였으며 \"닥치다/come upon\"으로 옮겼다.",
+   "strongest_objection_ko": "פקד는 \"점검하다, 벌하다, 찾아오다\"의 뜻이 넓은 말이다.",
+   "current_opinion_ko": "이 문맥에서는 모든 사람이 겪는 죽음을 가리킨다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.30",
+   "hebrew_sha256": "c02c999f1bf2a5f1db9dcf999bd65b0dcc202d9c556c9a956a3626f869d714b0",
+   "translations": {
+    "ko": "그러나 여호와께서 새로운 일을 창조하셔서, 땅이 입을 벌려 그들과 그들에게 속한 모든 것을 삼키고 그들이 산 채로 스올로 내려가면, 여러분은 이 사람들이 여호와를 업신여겼음을 알게 될 것입니다.\"",
+    "en": "But if YHWH creates something new, and the ground opens its mouth and swallows them and all that belongs to them, and they go down alive to Sheol, then you will know that these men have despised YHWH.\""
+   },
+   "reason_ko": "בריאה יברא는 \"창조하다\"의 어근을 겹친 말로, 전에 없던 일을 뜻한다. נאץ는 14:11과 같이 \"업신여기다/despise\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"스올\"은 죽은 이들이 가는 곳을 가리킨다.",
+     "en": "\"Sheol\" is the place of the dead."
+    }
+   ]
+  },
+  {
+   "id": "Num.16.31",
+   "hebrew_sha256": "788216eeb67424b3790656f2810c755cc91c65323b431d4277312c9276f9ea3f",
+   "translations": {
+    "ko": "그가 이 모든 말을 마치자, 그들 밑의 땅이 갈라졌다.",
+    "en": "As he finished speaking all these words, the ground beneath them split open."
+   },
+   "reason_ko": "אדמה는 30절에서와 같이 \"땅/ground\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.32",
+   "hebrew_sha256": "93f45b67c75a1c925fe821307bcad1b304faf7bd650b65911672a003d2903b71",
+   "translations": {
+    "ko": "땅이 입을 벌려 그들과 그들의 집안과, 고라에게 속한 모든 사람과 모든 재산을 삼켰다.",
+    "en": "The earth opened its mouth and swallowed them and their households, and all the people who belonged to Korah, and all their goods."
+   },
+   "reason_ko": "בתיהם은 글자대로 \"그들의 집들\"이며 집안 사람을 뜻한다.",
+   "strongest_objection_ko": "고라 자신이 여기에서 죽었는지는 분명하지 않다.",
+   "current_opinion_ko": "\"고라에게 속한 사람\"으로만 옮긴다. en의 their는 보충한 말이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.33",
+   "hebrew_sha256": "e0883ea6a440f00e6d345eb15f573fffc060cbb786298017f204928027d7e649",
+   "translations": {
+    "ko": "그들과 그들에게 속한 모든 것이 산 채로 스올로 내려갔고, 땅이 그들을 덮었다. 그들은 총회 가운데서 사라졌다.",
+    "en": "They went down alive to Sheol, they and all that belonged to them; and the earth covered them, and they perished from among the assembly."
+   },
+   "reason_ko": "30절의 말이 그대로 이루어진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.34",
+   "hebrew_sha256": "204f7a2449a25b77f0b056cfc7b649c26d72cd4be9d957a15292f3af6c347032",
+   "translations": {
+    "ko": "그들 둘레에 있던 온 이스라엘이 그들의 소리를 듣고 달아났다. \"땅이 우리도 삼킬지 모른다!\" 하고 말하였기 때문이다.",
+    "en": "All Israel who were around them fled at their cry, for they said, \"The earth may swallow us too!\""
+   },
+   "reason_ko": "לקלם은 \"그들의 소리에\"이다. פן은 두려움을 나타낸다. \"~도/too\"는 보충한 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.16.35",
+   "hebrew_sha256": "9cac2ad1afe1d9d09cf7904b575bbf8d75992c17a87fa10dd94233597b79a185",
+   "translations": {
+    "ko": "여호와에게서 불이 나와, 향을 드리던 이백오십 명을 삼켰다.",
+    "en": "And fire came out from YHWH and consumed the two hundred and fifty men who were presenting the incense."
+   },
+   "reason_ko": "레 10:2와 비슷한 표현이다(거기는 \"여호와 앞에서\", 여기는 \"여호와에게서\").",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
