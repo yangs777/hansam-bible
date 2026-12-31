@@ -1,0 +1,325 @@
+{
+ "unit_id": "num.3.35-51",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:47:48Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.3.35-51.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.3.38",
+    "question_ko": "열어 본 칠십인역은 \"가까이 오는\"(הקרב) 대신 \"만지는\"(ὁ ἁπτόμενος)으로 옮겼다."
+   },
+   {
+    "verses": "Num.3.39",
+    "question_ko": "MT의 \"그리고 아론\"에는 글자마다 점이 찍혀 있다. 열어 본 칠십인역에는 \"모세와 아론\"이 있다. 총수는 22,000으로 같다."
+   },
+   {
+    "verses": "Num.3.51",
+    "question_ko": "MT \"되찾는 돈\"에서 열어 본 칠십인역은 \"남는 이들의 되찾는 값\"(τὰ λύτρα τῶν πλεοναζόντων)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:45:24.364153+00:00",
+    "excerpt": "Num.3.38 והחנים לפני המשכן קדמה לפני אהל מועד  מזרחה משה  ואהרן ובניו שמרים משמרת המקדש למשמרת בני ישראל והזר הקרב יומת ; Num.3.39 כל פקודי הלוים אשר פקד משה ואהרן על פי יהוה למשפחתם כל זכר מבן חדש ומעלה שנים ועשרים אלף ; Num.3.51 ויתן משה את כסף הפדים לאהרן ולבניו על פי יהוה כאשר צוה יהוה את משה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 3 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM03.htm",
+    "accessed_utc": "2026-12-31T04:38:17Z",
+    "excerpt": "38 καὶ ὁ ἀλλογενὴς ὁ ἁπτόμενος, ἀποθανεῖται. ; 39 οὓς ἐπεσκέψατο Μωυσῆς καὶ Ἀαρὼν διὰ φωνῆς Κυρίου κατὰ δήμους αὐτῶν ; 39 δύο καὶ εἴκοσι χιλιάδες. ; 51 Καὶ ἔδωκε Μωυσῆς τὰ λύτρα τῶν πλεοναζόντων Ἀαρὼν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 39절의 점 찍힌 말은 본문에 두고 각주로 알린다. 총수와 세부 수의 차이는 28절과 39절에서 함께 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "3:36 en \"and\"가 빠짐"
+   ],
+   "fixed": [
+    "고침(3:31 en도 같이 고침)"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "3:49 레위 사람이 값을 치른 것처럼 읽힘",
+    "3:36 en \"and\"",
+    "3:38 동쪽을 가리키는 두 말 중 하나가 빠짐",
+    "3:38 \"제사장이 아닌 사람\""
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "3:10과 맞추어 두고 글자대로의 뜻을 적음"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.3.35",
+   "hebrew_sha256": "f05665e1856bb2743fa7d060648b0df32b06efc47266e20ee5b0d96dd08eccd5",
+   "translations": {
+    "ko": "므라리 가문들의 조상 집안의 지도자는 아비하일의 아들 수리엘이었다. 그들은 성막 북쪽 곁에 진을 쳐야 했다.",
+    "en": "The leader of the ancestral house of the clans of Merari was Zuriel son of Abihail. They were to camp on the north side of the tabernacle."
+   },
+   "reason_ko": "3:23, 29과 같이 \"~야 했다/were to\"로 옮긴다.",
+   "strongest_objection_ko": "יחנו는 \"진을 쳤다\"로도 옮길 수 있다.",
+   "current_opinion_ko": "배치를 정하는 문맥으로 본다.",
+   "reconsider_if_ko": "3장의 같은 동사를 모두 다시 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.36",
+   "hebrew_sha256": "d22f30f88b8b5c029de46b0676414e4bef0397024d0dae6a6008e44e9309ebeb",
+   "translations": {
+    "ko": "므라리 자손이 맡아 지키도록 맡겨진 것은 성막의 널판과 그 가로대와 기둥과 받침과 그 모든 기구였다. 거기에 딸린 모든 일도 그들이 맡았다.",
+    "en": "What was assigned to the sons of Merari as their charge was the boards of the tabernacle, its bars, its pillars, its bases, all its equipment, and all the service connected with it,"
+   },
+   "reason_ko": "פקדה \"맡겨진 직무\"와 משׁמרת \"맡은 일\"이 겹쳐 있어 둘을 다 살렸다. 널판, 가로대, 기둥, 받침은 출 39:33과 같다.",
+   "strongest_objection_ko": "כלי를 앞에서는 \"기구/furnishings\"로 옮겼는데 영어를 달리하였다.",
+   "current_opinion_ko": "여기서는 널판 등에 딸린 연장을 말하므로 영어는 equipment로 둔다.",
+   "reconsider_if_ko": "כלי의 영어를 통일하기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.37",
+   "hebrew_sha256": "d3444a593419cbb4f159068445b0dc0543921688d1fa62f2490bd77ab33f41ad",
+   "translations": {
+    "ko": "또 뜰 둘레의 기둥들과 그 받침과 말뚝과 줄도 맡았다.",
+    "en": "as well as the pillars around the court, their bases, their pegs, and their cords."
+   },
+   "reason_ko": "36절의 목록이 이어진다.",
+   "strongest_objection_ko": "게르손 자손도 줄을 맡는다(3:26). 여기의 줄은 뜰의 기둥에 딸린 것이다.",
+   "current_opinion_ko": "본문대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.38",
+   "hebrew_sha256": "d5034166632f3f22a4fa4325431ac8690fa0f8f32c5e2de95ca30ec21c6f3838",
+   "translations": {
+    "ko": "성막 앞 동쪽, 곧 회막 앞 해 뜨는 쪽에 진을 칠 이들은 모세와 아론과 그의 아들들로, 그들은 이스라엘 자손을 위하여 성소에 관하여 맡은 일을 지켰다. 제사장이 아닌 사람이 가까이 오면 죽임을 당해야 했다.",
+    "en": "Those who were to camp in front of the tabernacle on the east, in front of the tent of meeting toward the sunrise, were Moses and Aaron and his sons, keeping the charge of the sanctuary on behalf of the children of Israel. Any outsider who came near was to be put to death."
+   },
+   "reason_ko": "2:3과 같이 동쪽을 가리키는 두 말(קדמה, מזרחה)이 있다. 마지막 문장은 3:10과 같으며, זר는 글자대로 \"바깥사람\"이다.",
+   "strongest_objection_ko": "למשׁמרת בני ישׂראל은 \"이스라엘 자손이 맡은 일로서\"로도 옮길 수 있다.",
+   "current_opinion_ko": "그들을 대신하여 맡았다는 뜻으로 \"위하여/on behalf of\"로 옮긴다.",
+   "reconsider_if_ko": "משׁמרת의 소유 관계를 책 전체에서 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"이스라엘 자손의 맡은 일을 위하여\".",
+     "en": "Hebrew \"for the charge of the children of Israel.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.3.39",
+   "hebrew_sha256": "79415683cf4645e2787d964bea755df214cefea8eed58d95a489c162426a80eb",
+   "translations": {
+    "ko": "모세와 아론이 여호와의 말씀에 따라 가문별로 점검한 레위 사람, 곧 태어난 지 한 달 이상 된 모든 남자는 모두 이만 이천 명이었다.",
+    "en": "All those mustered of the Levites, whom Moses and Aaron mustered at the word of YHWH by their clans, every male from a month old and up, were twenty-two thousand."
+   },
+   "reason_ko": "3:16은 모세만 말하나 여기에는 아론도 있다.",
+   "strongest_objection_ko": "\"아론\" 위의 점들은 이 말을 지우라는 표시로 이해하기도 한다. 22, 28, 34절의 합은 이만 이천삼백이다.",
+   "current_opinion_ko": "점이 찍힌 말도 본문에 있으므로 옮기고, 점과 수의 문제는 각주로 알린다.",
+   "reconsider_if_ko": "점의 뜻이나 28절의 수에 관한 증거를 직접 볼 때.",
+   "hard_points_ko": "특별한 점(puncta extraordinaria)이 있는 절이다. \"그리고 아론\"(ואהרן)의 다섯 글자마다 위에 점이 찍혀 있다. Qere/Ketiv는 아니다. 점의 까닭은 본문에 적혀 있지 않다. 이 말을 의심하는 표시로 보는 견해가 있으나, 열어 본 칠십인역에도 \"아론\"이 있다. 번역에서는 이 말을 빼지 않는다.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 본문에는 \"그리고 아론\"의 글자 위에 특별한 점들이 찍혀 있다. 이 말을 의심하는 표시로 보기도 한다.",
+     "en": "In the Hebrew text the letters of \"and Aaron\" are marked with special dots, which some take as a sign that the word was in doubt."
+    },
+    {
+     "ko": "22, 28, 34절의 수를 더하면 이만 이천삼백이다. 28절의 각주를 보라.",
+     "en": "The figures in verses 22, 28, and 34 add up to 22,300; see the note at verse 28."
+    }
+   ]
+  },
+  {
+   "id": "Num.3.40",
+   "hebrew_sha256": "a3f11ee3682d1175a101df15072f43fdccc5106d6cebe8c87feecbf98a7f6adf",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"이스라엘 자손 가운데 태어난 지 한 달 이상 된 모든 맏아들을 점검하고, 그들의 이름을 세어라.",
+    "en": "YHWH said to Moses, \"Muster every firstborn male of the children of Israel from a month old and up, and take the number of their names."
+   },
+   "reason_ko": "\"이름의 수\"는 1:2과 같은 말이다.",
+   "strongest_objection_ko": "\"맏아들\"은 남자 맏이(בכר זכר)를 줄인 말이다.",
+   "current_opinion_ko": "\"맏아들\"이면 남자임이 드러난다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.41",
+   "hebrew_sha256": "f3f041bfda23befb8072f90b030056c668619fa7671fdd2452a8a6f27630b151",
+   "translations": {
+    "ko": "나는 여호와이다. 너는 이스라엘 자손 가운데 모든 맏이를 대신하여 레위 사람들을, 이스라엘 자손의 가축 가운데 모든 맏배를 대신하여 레위 사람들의 가축을 나에게 데려와라.\"",
+    "en": "You are to take the Levites for me—I am YHWH—in place of every firstborn among the children of Israel, and the livestock of the Levites in place of every firstborn among the livestock of the children of Israel.\""
+   },
+   "reason_ko": "\"나는 여호와이다\"는 문장 가운데 끼어 있다. 한국어는 앞으로 옮겼다. 짐승의 בכור는 한국어로 \"맏배\"라 한다.",
+   "strongest_objection_ko": "한국어의 자리 옮김은 강조를 조금 바꾼다.",
+   "current_opinion_ko": "문장을 끊지 않으려고 앞에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.42",
+   "hebrew_sha256": "f75018b44488303ae5459d1307e448e960a7167e655d944267d483b558a4a84b",
+   "translations": {
+    "ko": "모세는 여호와께서 명령하신 대로 이스라엘 자손 가운데 모든 맏이를 점검하였다.",
+    "en": "So Moses mustered, as YHWH had commanded him, every firstborn among the children of Israel."
+   },
+   "reason_ko": "40절의 명령을 그대로 행한다.",
+   "strongest_objection_ko": "한국어에는 \"그에게\"가 빠져 있다.",
+   "current_opinion_ko": "문맥으로 분명하여 줄인다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.43",
+   "hebrew_sha256": "33428bae5e47e5d1af65f6095f197d79920e959600fc21129a54af1844570ee2",
+   "translations": {
+    "ko": "이름을 적어 센, 태어난 지 한 달 이상 된 모든 맏아들로서 점검을 받은 이들은 이만 이천이백칠십삼 명이었다.",
+    "en": "All the firstborn males, listing the names, from a month old and up, those of them mustered, were twenty-two thousand two hundred and seventy-three."
+   },
+   "reason_ko": "1:2의 \"이름을 적어/listing the names\"와 맞춘다. 레위 사람의 총수 이만 이천보다 이백칠십삼이 많다(46절).",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.44",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "45-48절의 말씀을 여는 말이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.45",
+   "hebrew_sha256": "278396ecd61d7f71257f441ddda3599a0ddafcb53e70830398dcd68437e9b9d7",
+   "translations": {
+    "ko": "\"이스라엘 자손 가운데 모든 맏이를 대신하여 레위 사람들을, 그들의 가축을 대신하여 레위 사람들의 가축을 데려와라. 레위 사람들은 내 것이 될 것이다. 나는 여호와이다.",
+    "en": "\"Take the Levites in place of every firstborn among the children of Israel, and the livestock of the Levites in place of their livestock. The Levites are to be mine; I am YHWH."
+   },
+   "reason_ko": "3:12-13의 \"내 것이 될 것이다/are to be mine\"과 맞춘다. 41절과 달리 \"그들의 가축\"이라고만 하고 맏배를 말하지 않는다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.46",
+   "hebrew_sha256": "7e1a2806432568dd3118bd5fd2105b77ce48df16646302b901b903f5d54d60e4",
+   "translations": {
+    "ko": "이스라엘 자손의 맏이 가운데 레위 사람들의 수보다 많은 이백칠십삼 명을 되찾는 값으로,",
+    "en": "And as the redemption price for the two hundred and seventy-three of the firstborn of the children of Israel who exceed the number of the Levites,"
+   },
+   "reason_ko": "פדויים은 \"값을 치르고 되찾다\"(פדה)에서 온 말로, 되찾는 값을 뜻한다. 문장은 47절로 이어진다.",
+   "strongest_objection_ko": "\"되찾아야 할 이들\"이라는 사람의 뜻으로도 이해할 수 있다.",
+   "current_opinion_ko": "48, 51절에서 돈과 함께 쓰이므로 값으로 옮긴다.",
+   "reconsider_if_ko": "이 말의 뜻을 48-51절과 함께 다시 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.47",
+   "hebrew_sha256": "b22f414ffcc253559dd483fc5a86da80a0172c3838639974c1c4c22babef6a86",
+   "translations": {
+    "ko": "너는 한 사람에 다섯 세겔씩 받아라. 성소의 세겔로 받아라. 한 세겔은 스무 게라이다.",
+    "en": "you are to take five shekels a head; by the shekel of the sanctuary you are to take them, the shekel being twenty gerahs."
+   },
+   "reason_ko": "두 번 나오는 \"받다\"를 다 살린다. 세겔과 게라의 말은 출 30:13과 같다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.48",
+   "hebrew_sha256": "8ffd206b46f7302c353fdaf24755fc7c26a2c5952ed84de8b230743ef3e4cdc7",
+   "translations": {
+    "ko": "너는 그들 가운데 남는 이들을 되찾는 값으로 그 돈을 아론과 그의 아들들에게 주어라.\"",
+    "en": "You are to give the silver to Aaron and to his sons, the redemption price for those among them who are in excess.\""
+   },
+   "reason_ko": "כסף은 \"은\"이자 \"돈\"이다. 한국어는 돈, 영어는 silver로 옮긴다.",
+   "strongest_objection_ko": "한국어도 \"은\"으로 옮길 수 있다.",
+   "current_opinion_ko": "값을 치르는 문맥이므로 \"돈\"으로 둔다.",
+   "reconsider_if_ko": "כסף의 한국어를 통일하기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.49",
+   "hebrew_sha256": "7b08f1833e93838883628cd66d2011f8c7be6d8697ab67a6a6dffde3ad255993",
+   "translations": {
+    "ko": "모세는 레위 사람들로 대신하여 되찾은 이들 외에 남는 이들에게서 그 되찾는 돈을 받았다.",
+    "en": "So Moses took the redemption silver from those who were in excess of the ones redeemed through the Levites."
+   },
+   "reason_ko": "여기의 פדויי הלוים은 레위 사람들로써 되찾은 맏이들을 말한다.",
+   "strongest_objection_ko": "이 절에서는 같은 말이 46, 48절과 달리 사람을 가리킨다.",
+   "current_opinion_ko": "\"~보다 많은 이들\"이라는 말의 짜임에 따라 사람으로 옮긴다.",
+   "reconsider_if_ko": "46-51절에서 이 말을 한 뜻으로 옮길 길이 있을 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.50",
+   "hebrew_sha256": "03253f8baf59f6761dd15c8afe5c7cbcc7c62a5df8750faa49ddeb06b7bb45c2",
+   "translations": {
+    "ko": "그는 이스라엘 자손의 맏이들에게서 성소의 세겔로 천삼백육십오 세겔의 돈을 받았다.",
+    "en": "From the firstborn of the children of Israel he took the silver, one thousand three hundred and sixty-five, by the shekel of the sanctuary."
+   },
+   "reason_ko": "273명에 다섯 세겔을 곱한 수와 맞는다.",
+   "strongest_objection_ko": "히브리어에는 수 뒤에 \"세겔\"이 따로 없다.",
+   "current_opinion_ko": "한국어는 단위를 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.51",
+   "hebrew_sha256": "861f147cd54a71809bec309e07e7acce13e31abb5287a62f36c5269ff7567e10",
+   "translations": {
+    "ko": "모세는 여호와의 말씀에 따라 그 되찾는 돈을 아론과 그의 아들들에게 주었다. 여호와께서 모세에게 명령하신 대로였다.",
+    "en": "And Moses gave the redemption silver to Aaron and to his sons, according to the word of YHWH, as YHWH had commanded Moses."
+   },
+   "reason_ko": "\"말씀에 따라\"와 \"명령하신 대로\"를 다 살린다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
