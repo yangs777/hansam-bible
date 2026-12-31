@@ -1,0 +1,388 @@
+{
+ "unit_id": "num.21.1-18",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:40:20Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.21.1-18.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.21.3",
+    "question_ko": "열어 본 칠십인역에는 \"그의 손에\"(ὑποχείριον αὐτοῦ)가 더 있다."
+   },
+   {
+    "verses": "Num.21.6, 8",
+    "question_ko": "MT \"불뱀들\"에서 열어 본 칠십인역은 6절에 \"죽이는 뱀들\"(τοὺς ὄφεις τοὺς θανατοῦντας), 8절에 \"뱀\"(ὄφιν)으로 읽는다."
+   },
+   {
+    "verses": "Num.21.14",
+    "question_ko": "MT의 와헙과 수바에서 열어 본 칠십인역은 \"주의 전쟁이 소옵을 불살랐다\"(τὴν Ζωὸβ ἐφλόγισε)로 읽는다."
+   },
+   {
+    "verses": "Num.21.18",
+    "question_ko": "MT \"광야에서 맛다나로\"에서 열어 본 칠십인역(19절)은 \"우물에서\"(ἀπὸ φρέατος)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:39:23.038770+00:00",
+    "excerpt": "Num.21.6 וישלח יהוה בעם את הנחשים השרפים וינשכו את העם וימת עם רב מישראל ; Num.21.8 ויאמר יהוה אל משה עשה לך שרף ושים אתו על נס והיה כל הנשוך וראה אתו וחי ; Num.21.14 על כן יאמר בספר מלחמת יהוה את והב בסופה ואת הנחלים ארנון ; Num.21.18 באר חפרוה שרים כרוה נדיבי העם במחקק במשענתם וממדבר מתנה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 21 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM21.htm",
+    "accessed_utc": "2026-12-31T12:21:24Z",
+    "excerpt": "1 ὅτι ἦλθεν Ἰσραὴλ ὁδὸν Ἀθαρεὶν ; 3 καὶ παρέδωκε τὸν Χανανεὶν ὑποχείριον αὐτοῦ ; 6 τοὺς ὄφεις τοὺς θανατοῦντας ; 8 ποίησον σεαυτῷ ὄφιν ; 14 πόλεμος τοῦ Κυρίου τὴν Ζωὸβ ἐφλόγισε, καὶ τοὺς χιμάῤῥους Ἀρνῶν. ; 19 καὶ ἀπὸ φρέατος εἰς Μανθαναεὶν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 14절과 18절은 뜻이 확실하지 않아 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "21:17 ko \"두고\"/en \"to\"",
+    "21:18 ko \"그들의\"",
+    "21:18 \"갔다\"가 보충임을 밝히지 않음",
+    "21:18 각주 ko",
+    "21:15 ko 접속사",
+    "21:14 노트에 את를 말하지 않음",
+    "21:6 각주 ko/en"
+   ],
+   "fixed": [
+    "ko를 고침",
+    "더함",
+    "밝힘",
+    "고침",
+    "더함",
+    "더함",
+    "맞춤"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "21:17",
+    "21:18 두 가지",
+    "21:18 칠십인역 절 번호",
+    "21:5 ko 어색함",
+    "21:15 ko 지명",
+    "21:14 노트",
+    "21:6 각주",
+    "21:8 ko/en"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "밝힘",
+    "고침",
+    "고침",
+    "고침",
+    "맞춤",
+    "en에서 뺌"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.21.1",
+   "hebrew_sha256": "43f8a3334c8855b7853a907bbed32abbe1c46942ad7b74906db02539cf74281b",
+   "translations": {
+    "ko": "네겝에 살던 가나안 사람 아랏 왕이, 이스라엘이 아다림 길로 온다는 말을 듣고, 이스라엘과 싸워 그들 가운데서 얼마를 사로잡아 갔다.",
+    "en": "When the Canaanite, the king of Arad, who lived in the Negeb, heard that Israel was coming by the way of Atharim, he fought against Israel and took some of them captive."
+   },
+   "reason_ko": "네겝은 13장과 같이 지명으로 옮겼다.",
+   "strongest_objection_ko": "\"아다림\"은 지명이 아니라 \"정탐한 이들의 길\"로 이해하기도 한다.",
+   "current_opinion_ko": "지명으로 옮기고 뜻은 정하지 않는다. 열어 본 칠십인역도 이름(Ἀθαρεὶν)으로 읽는다.",
+   "reconsider_if_ko": "아다림의 뜻에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.2",
+   "hebrew_sha256": "b9703f294c85d865888bb816ad18f92d2e0d56ebaa786e9a8b672117909d3430",
+   "translations": {
+    "ko": "이스라엘이 여호와께 서원하며 말하였다. \"주님께서 이 백성을 참으로 제 손에 넘겨주시면, 제가 그들의 성읍들을 온전히 바치겠습니다.\"",
+    "en": "Then Israel made a vow to YHWH and said, \"If you will indeed give this people into my hand, I will devote their towns to destruction.\""
+   },
+   "reason_ko": "이스라엘이 한 사람처럼 \"저\"라고 말한다. החרים은 레 27장, 18:14의 \"온전히 바치다\"와 같은 어근이며, 여기서는 멸망시켜 바치는 것이다.",
+   "strongest_objection_ko": "ko에서는 멸망의 뜻이 본문에 드러나지 않는다.",
+   "current_opinion_ko": "ko는 각주로 뜻을 밝힌다.",
+   "reconsider_if_ko": "חרם을 책 전체에서 한 말로 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"온전히 바치다\"는 여기서 완전히 멸망시켜 여호와께 바치는 것을 뜻한다.",
+     "en": "\"Devote to destruction\" means to give over wholly to YHWH by destroying."
+    }
+   ]
+  },
+  {
+   "id": "Num.21.3",
+   "hebrew_sha256": "dab74b2eaef47c540cd4da0dcb6f97e4eed031fb477a2d1af7b959389997a1ee",
+   "translations": {
+    "ko": "여호와께서 이스라엘의 목소리를 들으시고 가나안 사람을 넘겨주셨다. 이스라엘이 그들과 그들의 성읍들을 온전히 바쳤다. 그리하여 그곳의 이름을 호르마라고 하였다.",
+    "en": "YHWH listened to the voice of Israel and gave over the Canaanites, and Israel devoted them and their towns to destruction. So the name of the place was called Hormah."
+   },
+   "reason_ko": "지명 호르마는 \"온전히 바치다\"(חרם)와 소리가 이어진다. 14:45에도 이 이름이 나온다. ko/en은 \"그가\"를 \"이스라엘\"로 밝혔다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"호르마\"는 \"온전히 바치다\"라는 말과 이어지는 이름이다.",
+     "en": "\"Hormah\" is related to the word for \"devote to destruction.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.21.4",
+   "hebrew_sha256": "04c4b77cccbba8e1ec797d7e0e9a1b88972dd111cde9c27fc19fbf6766013530",
+   "translations": {
+    "ko": "그들이 호르산에서 갈대 바다 길로 떠나 에돔 땅을 돌아서 가려고 하였다. 백성은 길에서 조급해졌다.",
+    "en": "They set out from Mount Hor by the way of the Sea of Reeds, to go around the land of Edom, and the people grew impatient on the way."
+   },
+   "reason_ko": "\"숨이 짧아지다\"(תקצר נפשׁ)는 견디지 못하고 조급해지는 것이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.5",
+   "hebrew_sha256": "253c0ea0a63cb9c24e82e01d176e3ca414085fba473465a83c02ec6c8de3055b",
+   "translations": {
+    "ko": "백성이 하나님과 모세를 비난하였다. \"당신들은 어찌하여 우리를 이집트에서 데리고 올라와 광야에서 죽게 합니까? 빵도 없고 물도 없기 때문입니다. 우리는 이 하찮은 빵이 지긋지긋합니다.\"",
+    "en": "The people spoke against God and against Moses: \"Why have you brought us up out of Egypt to die in the wilderness? For there is no bread and there is no water, and we loathe this worthless bread.\""
+   },
+   "reason_ko": "דבר ב은 12:1, 8과 같이 \"비난하다/speak against\"이다. \"당신들\"은 복수로 하나님과 모세를 함께 가리킨다.",
+   "strongest_objection_ko": "קלקל은 \"하찮은\"으로 이해하나 여기에만 나오는 말이다.",
+   "current_opinion_ko": "어근 קלל(\"가볍다\")에 따라 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"하찮은 빵\"은 만나를 가리키는 것으로 보인다. \"하찮은\"으로 옮긴 말은 여기에만 나온다.",
+     "en": "\"Worthless bread\" apparently refers to the manna. The Hebrew for \"worthless\" occurs only here."
+    }
+   ]
+  },
+  {
+   "id": "Num.21.6",
+   "hebrew_sha256": "3cdb77ed63fdb485c2a2e8f4f1fe6c2f2046b2b46b00f593db9205ecff34f88c",
+   "translations": {
+    "ko": "여호와께서 백성 가운데 불뱀들을 보내시니, 뱀들이 백성을 물어 이스라엘의 많은 백성이 죽었다.",
+    "en": "And YHWH sent fiery serpents among the people, and they bit the people, and many people of Israel died."
+   },
+   "reason_ko": "נחשׁים שׂרפים은 \"불타는 뱀들\"이다.",
+   "strongest_objection_ko": "שׂרפים이 독의 타는 듯한 아픔을 말하는지 뱀의 종류인지 분명하지 않다.",
+   "current_opinion_ko": "\"불뱀/fiery serpents\"로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "שׂרף의 뜻을 이사야서와 함께 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"불뱀\"은 물리면 불타는 듯이 아픈 독뱀을 가리키는 것으로 보인다. 열어 본 칠십인역에는 \"죽이는 뱀들\"로 되어 있다.",
+     "en": "\"Fiery\" apparently refers to venomous snakes whose bite burns. The Septuagint text consulted has \"deadly serpents.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.21.7",
+   "hebrew_sha256": "54657141a9466c3da7c49a3b7bccf370969faec6c645894b1afe8f329058d24c",
+   "translations": {
+    "ko": "백성이 모세에게 와서 말하였다. \"우리가 여호와와 당신을 비난하여 죄를 지었습니다. 여호와께 기도하여 우리에게서 뱀들을 떠나게 해 주십시오.\" 모세가 백성을 위하여 기도하였다.",
+    "en": "The people came to Moses and said, \"We have sinned, for we have spoken against YHWH and against you. Pray to YHWH, that he may take the serpents away from us.\" And Moses prayed for the people."
+   },
+   "reason_ko": "\"기도하다\"는 11:2와 같은 말이다. 히브리어의 \"뱀\"은 단수로 무리를 가리킨다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.8",
+   "hebrew_sha256": "91b4c583a05064219893d6802eff785d4c1bd7b313797e8234beb8f78e4714d6",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"불뱀을 만들어 장대 위에 달아라. 물린 사람은 누구나 그것을 보면 살 것이다.\"",
+    "en": "And YHWH said to Moses, \"Make a fiery serpent and set it on a pole. Everyone who is bitten, when he sees it, will live.\""
+   },
+   "reason_ko": "שׂרף 한 낱말을 6절과 맞추어 \"불뱀/fiery serpent\"로 옮겼다. נס은 \"깃대, 신호 기둥\"이다. לך(\"너를 위하여\")는 ko/en 모두 따로 옮기지 않았다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.9",
+   "hebrew_sha256": "562b3efccd4e8f9a9cb9f116e4b644c806289d3714163751b30932a6b49c7397",
+   "translations": {
+    "ko": "모세가 청동 뱀을 만들어 장대 위에 달았다. 뱀이 사람을 물었을 때, 그 사람이 청동 뱀을 쳐다보면 살았다.",
+    "en": "So Moses made a bronze serpent and set it on the pole; and if a serpent had bitten anyone and he looked at the bronze serpent, he lived."
+   },
+   "reason_ko": "נחשׁ נחשׁת(\"뱀, 청동\")는 히브리어에서 소리가 비슷하다. \"쳐다보다\"(הביט)는 8절의 \"보다\"와 다른 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어에서 \"뱀\"(나하쉬)과 \"청동\"(네호쉐트)은 소리가 비슷하다.",
+     "en": "In Hebrew \"serpent\" (nahash) and \"bronze\" (nehoshet) sound alike."
+    }
+   ]
+  },
+  {
+   "id": "Num.21.10",
+   "hebrew_sha256": "b12c6480397d7f85b303983b3431a553ba7931cea0ac98e15e6fa7f1dcfebbe9",
+   "translations": {
+    "ko": "이스라엘 자손이 떠나 오봇에 진을 쳤다.",
+    "en": "The children of Israel set out and camped at Oboth."
+   },
+   "reason_ko": "여정의 목록이 시작된다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.11",
+   "hebrew_sha256": "eb72664986b4b7e3163126e6cded40a3a7c177ef12456864b1c1ff7ece9e96f5",
+   "translations": {
+    "ko": "그들은 오봇에서 떠나 모압 앞쪽, 해 뜨는 쪽 광야에 있는 이예아바림에 진을 쳤다.",
+    "en": "They set out from Oboth and camped at Iye-abarim, in the wilderness that faces Moab, toward the sunrise."
+   },
+   "reason_ko": "עיי העברים은 \"아바림의 폐허들\"이라는 뜻일 수 있으나 이름으로 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.12",
+   "hebrew_sha256": "b078017d5b0e6a6c25114bc3b70683d85262c4a593559046ccd4dba8330e5214",
+   "translations": {
+    "ko": "거기서 떠나 세렛 골짜기에 진을 쳤다.",
+    "en": "From there they set out and camped in the Valley of Zered."
+   },
+   "reason_ko": "נחל은 13:23과 같이 \"골짜기/valley\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.13",
+   "hebrew_sha256": "fe7750c7a5ce2c0e2255bd4442f54bf1a1bb8c29a827422a62fab2d88ede466a",
+   "translations": {
+    "ko": "거기서 떠나, 아모리 사람의 영토에서 뻗어 나온 광야에 있는 아르논 건너편에 진을 쳤다. 아르논은 모압과 아모리 사람 사이에 있는 모압의 경계이기 때문이다.",
+    "en": "From there they set out and camped on the other side of the Arnon, which is in the wilderness that extends from the territory of the Amorites; for the Arnon is the border of Moab, between Moab and the Amorites."
+   },
+   "reason_ko": "גבול이 두 번 나오며 \"영토\"와 \"경계\"로 나누어 옮겼다.",
+   "strongest_objection_ko": "\"뻗어 나온\"이 광야를 꾸미는지 아르논을 꾸미는지 분명하지 않다.",
+   "current_opinion_ko": "광야를 꾸미는 것으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "패킷의 원본 XML에 이 절의 낱말 형태에 관한 편집 주가 있다. BHS와 같은 꼴을 지켰다는 내용이며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.21.14",
+   "hebrew_sha256": "b298a87d3f7f82a279c3ae6216bb3d9c9a2f265b843fbbb1c8ddcdb76a8d184e",
+   "translations": {
+    "ko": "그래서 여호와의 전쟁의 책에 이런 말이 있다. \"수바의 와헙과 아르논의 골짜기들,",
+    "en": "That is why it is said in the Book of the Wars of YHWH: \"Waheb in Suphah, and the valleys of the Arnon,"
+   },
+   "reason_ko": "다른 책에서 따온 짧은 시구로, 두 이름 앞에 목적어 표시(את)가 있는데 이를 받을 주절의 동사가 없어 앞뒤가 이어지지 않는다. 말을 보태지 않고 옮겼다.",
+   "strongest_objection_ko": "와헙과 수바는 알려지지 않은 이름이다. \"수바\"는 \"폭풍\"으로도 읽을 수 있다.",
+   "current_opinion_ko": "지명으로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "이 시구의 다른 전승을 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "이 시구는 뜻이 확실하지 않다. \"와헙\"과 \"수바\"는 지명으로 보인다. 열어 본 칠십인역은 \"주의 전쟁이 소옵을 불살랐다\"로 읽는다.",
+     "en": "The meaning of these lines is uncertain. \"Waheb\" and \"Suphah\" appear to be place names. The Septuagint text consulted reads \"the war of the Lord has set Zoob on fire.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.21.15",
+   "hebrew_sha256": "d0220138688f27bd6afe48dc41e3090d67dbb92f3c4c179cc9b0926693ffb44e",
+   "translations": {
+    "ko": "그리고 골짜기들의 비탈, 아르 성읍이 자리한 곳으로 뻗어 모압의 경계에 기댄 비탈.\"",
+    "en": "and the slope of the valleys that stretches to the site of Ar and leans on the border of Moab.\""
+   },
+   "reason_ko": "אשׁד는 \"비탈\"로 이해하였다. \"기대다\"의 그림을 그대로 두었다.",
+   "strongest_objection_ko": "시구가 어디서 끝나는지 본문이 밝히지 않는다.",
+   "current_opinion_ko": "15절 끝까지를 인용으로 본다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.16",
+   "hebrew_sha256": "8286d0dbb3fc9aad3baffe9a6b7c391336235eb751e2bee5887042e1e83d340a",
+   "translations": {
+    "ko": "거기서 그들은 브엘로 갔다. 그곳은 여호와께서 모세에게 \"백성을 모아라. 내가 그들에게 물을 주겠다\" 하고 말씀하신 우물이다.",
+    "en": "From there they went on to Beer; that is the well of which YHWH said to Moses, \"Gather the people, and I will give them water.\""
+   },
+   "reason_ko": "\"브엘\"은 \"우물\"이라는 뜻이며 바로 뒤의 \"우물\"과 같은 말이다. \"갔다\"는 히브리어에 없어 보충하였다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"브엘\"은 \"우물\"이라는 뜻이다.",
+     "en": "\"Beer\" means \"well.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.21.17",
+   "hebrew_sha256": "2a06bcd4f1d3f2b445f4ec5a691406f678c56db8d1bdab69d909a78ab84d5ce7",
+   "translations": {
+    "ko": "그때 이스라엘이 이 노래를 불렀다. \"우물아, 솟아라! 너희는 우물을 향하여 노래하여라.",
+    "en": "Then Israel sang this song: \"Spring up, O well! Sing to it!"
+   },
+   "reason_ko": "\"그때 … 이 노래를 불렀다\"는 출 15:1과 같은 틀이다. עלי는 \"올라오라\"이다.",
+   "strongest_objection_ko": "ענו는 \"화답하여 노래하라\"의 뜻도 있다.",
+   "current_opinion_ko": "\"노래하여라/sing\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.18",
+   "hebrew_sha256": "25a80a541f836101290e1402405bda812930becf9964d9fe16648e7ee7642f2a",
+   "translations": {
+    "ko": "지도자들이 판 우물, 백성의 귀한 이들이 규와 자기들의 지팡이로 뚫은 우물이다.\" 그들은 광야에서 맛다나로 갔다.",
+    "en": "The well that the princes dug, that the nobles of the people hollowed out, with the scepter, with their staffs.\" And from the wilderness they went on to Mattanah,"
+   },
+   "reason_ko": "שׂרים과 נדיבים의 두 말을 \"지도자들\"과 \"귀한 이들\"로 옮겼다. מחקק은 \"규\"로 이해하였다. 끝의 \"갔다\"는 히브리어에 없어 보충하였다.",
+   "strongest_objection_ko": "מחקק은 \"법을 세우는 이\"일 수도 있다. \"맛다나\"는 \"선물\"이라는 뜻이어서 노래의 한 부분으로 볼 수도 있다.",
+   "current_opinion_ko": "19절의 여정과 이어지므로 지명으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"맛다나\"는 \"선물\"이라는 뜻이다. 이 구절을 노래에 넣어 \"그리고 광야에서, 선물\"로 읽기도 한다. 열어 본 칠십인역(19절)은 \"광야에서\" 대신 \"우물에서\"로 읽는다.",
+     "en": "\"Mattanah\" means \"gift\"; some read the clause as part of the song, \"and from the wilderness, a gift.\" The Septuagint text consulted (verse 19) has \"from the well\" instead of \"from the wilderness.\""
+    }
+   ]
+  }
+ ]
+}
