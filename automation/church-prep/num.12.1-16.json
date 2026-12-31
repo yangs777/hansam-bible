@@ -1,0 +1,365 @@
+{
+ "unit_id": "num.12.1-16",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:16:34Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.12.1-16.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.12.3",
+    "question_ko": "WLC에는 적힌 글자(Ketiv) ענו와 읽는 전통(Qere) עניו가 함께 있다. 뜻은 같다."
+   },
+   {
+    "verses": "Num.12.6",
+    "question_ko": "MT נביאכם יהוה는 \"너희의 예언자가 여호와\"처럼 이어져 문장이 매끄럽지 않다. 열어 본 칠십인역은 \"너희 가운데 주께 속한 예언자가 있으면\"(προφήτης ὑμῶν Κυρίῳ)으로 읽는다."
+   },
+   {
+    "verses": "Num.12.8",
+    "question_ko": "MT \"여호와의 모습\"(תמנת)에서 열어 본 칠십인역은 \"주의 영광\"(τὴν δόξαν Κυρίου)이다. 동사도 MT는 미완료, 칠십인역은 과거이다."
+   },
+   {
+    "verses": "Num.12.12",
+    "question_ko": "MT \"모태에서 나올 때 살이 반이나 먹힌 죽은 자\"에서 열어 본 칠십인역은 \"모태에서 나오는 유산된 아이\"(ἔκτρωμα)로 밝힌다."
+   },
+   {
+    "verses": "Num.12.15",
+    "question_ko": "MT \"미리암이 다시 들어올 때까지\"에서 열어 본 칠십인역은 \"미리암이 깨끗해질 때까지\"(ἐκαθαρίσθη)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:15:20.706400+00:00",
+    "excerpt": "Num.12.1 ותדבר מרים ואהרן במשה על אדות האשה הכשית אשר לקח כי אשה כשית לקח ; Num.12.3 והאיש משה ענו מאד מכל האדם אשר על פני האדמה ; Num.12.6 ויאמר שמעו נא דברי אם יהיה נביאכם יהוה במראה אליו אתודע בחלום אדבר בו ; Num.12.8 פה אל פה אדבר בו ומראה ולא בחידת ותמנת יהוה יביט ומדוע לא יראתם לדבר בעבדי במשה ; Num.12.12 אל נא תהי כמת אשר בצאתו מרחם אמו ויאכל חצי בשרו (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 12 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM12.htm",
+    "accessed_utc": "2026-12-31T12:11:16Z",
+    "excerpt": "1 ἕνεκεν τῆς γυναικὸς τῆς Αἰθιοπίσσης ἣν ἔλαβε Μωυσῆς ; 6 ἐὰν γένηται προφήτης ὑμῶν Κυρίῳ, ἐν ὁράματι ; 8 καὶ τὴν δόξαν Κυρίου εἶδε ; 12 ὡσεὶ ἔκτρωμα ἐκπορευόμενον ἐκ μήτρας μητρὸς ; 15 ἕως ἐκαθαρίσθη Μαριάμ.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "본문은 MT를 따른다. 3절은 읽는 전통(Qere)을 따르되 뜻의 차이는 없다. 6절은 MT의 어려운 연결을 \"나 여호와\"로 이해하고 다른 이해를 각주에 둔다. 1절, 8절, 12절, 15절의 칠십인역 차이도 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "12:10 en 두 번째 말이 약함",
+    "12:14 ko 수동/명령",
+    "평가에 12절 각주가 빠짐"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침(1절도 더함)"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "12:11 ko \"내 주여\"가 하나님을 부르는 말로 읽힘",
+    "12:12 ko \"그\"가 모호함",
+    "12:12 ko가 en보다 더 풀어 옮김",
+    "12:14 ko \"그의 아버지\"",
+    "12:14 ko 어조",
+    "12:14 en 허락/ko 명령",
+    "12:8 ko 어색함",
+    "12:10 en",
+    "12:1 노트"
+   ],
+   "fixed": [
+    "고침",
+    "\"미리암\"으로 밝힘",
+    "히브리어대로 고치고 각주로 옮김",
+    "\"미리암의\"로 고침",
+    "고침",
+    "고침",
+    "고치고 각주를 더함",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.12.1",
+   "hebrew_sha256": "23f3fb75566d666c1190f50777b81ca8d48be000ac04b9ad138b3d90cac9c204",
+   "translations": {
+    "ko": "미리암과 아론이, 모세가 아내로 맞은 구스 여자 때문에 모세를 비난하였다. 모세가 구스 여자를 아내로 맞았기 때문이다.",
+    "en": "Miriam and Aaron spoke against Moses because of the Cushite woman whom he had taken as wife, for he had taken a Cushite woman."
+   },
+   "reason_ko": "동사는 여성 단수여서(ותדבר) 미리암이 앞장선 것으로 보인다. 되풀이되는 마지막 절도 그대로 옮겼다. לקח는 \"아내로 맞다\"이다.",
+   "strongest_objection_ko": "구스는 보통 이집트 남쪽 지역을 가리키지만 다른 곳을 가리킨다는 견해도 있다. 이 여자가 십보라인지도 본문은 밝히지 않는다.",
+   "current_opinion_ko": "\"구스 여자\"로만 옮기고 그 혼인의 무엇을 문제 삼았는지는 추론하지 않는다.",
+   "reconsider_if_ko": "구스의 위치나 이 여자가 누구인지를 밝힐 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"구스\"는 보통 이집트 남쪽 지역을 가리킨다. 열어 본 칠십인역에는 \"에티오피아 여자\"로 되어 있다.",
+     "en": "\"Cush\" usually refers to the region south of Egypt. The Septuagint text consulted has \"Ethiopian woman.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.12.2",
+   "hebrew_sha256": "d0afe682c1c58ffc3c47a11d0fd5ffdd064c64d54fd069bb0bc1589edeb8aae7",
+   "translations": {
+    "ko": "그들이 말하였다. \"여호와께서 모세를 통해서만 말씀하셨느냐? 우리를 통해서도 말씀하지 않으셨느냐?\" 여호와께서 그 말을 들으셨다.",
+    "en": "They said, \"Has YHWH spoken only through Moses? Has he not spoken through us as well?\" And YHWH heard it."
+   },
+   "reason_ko": "הרק אך는 \"오직\"을 겹쳐 강조한다. ב은 \"~을 통하여\"로 옮겼다. ko는 \"그 말을\"을 보충했다.",
+   "strongest_objection_ko": "דבר ב은 6절, 8절에서처럼 \"~와 말하다\"일 수도 있다. 1절과 8절 끝에서는 \"~을 비난하다\"이다.",
+   "current_opinion_ko": "여기서는 예언자의 역할이 문제이므로 \"통하여\"로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "דבר ב을 이 장에서 한 가지로 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"모세와만 … 우리와도\".",
+     "en": "Or \"only with Moses … with us as well.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.12.3",
+   "hebrew_sha256": "2cb841d5f8a5d40ec4f916e0c9ac6b3ad48affda6a654ab79d73c0fcde251e13",
+   "translations": {
+    "ko": "그 사람 모세는 매우 겸손하여, 땅 위에 있는 모든 사람보다 더하였다.",
+    "en": "Now the man Moses was very humble, more than all the people on the face of the earth."
+   },
+   "reason_ko": "이야기 가운데 끼워 넣은 설명이다. ענו는 \"겸손한, 낮추는\"이다.",
+   "strongest_objection_ko": "ענו는 \"온유한\"이나 \"괴로움을 겪는\"일 수도 있다.",
+   "current_opinion_ko": "\"겸손하다/humble\"로 옮긴다.",
+   "reconsider_if_ko": "ענו/עני의 구분을 다시 정할 때.",
+   "footnote_candidates": [],
+   "hard_points_ko": "적힌 글자(Ketiv)는 ענו, 읽는 전통(Qere)은 עָנָיו이다. 철자의 차이이며 번역은 같다."
+  },
+  {
+   "id": "Num.12.4",
+   "hebrew_sha256": "d78a95983230624cd3e499308d3168606b2ce60df5f43f1eee1534c6f5b75217",
+   "translations": {
+    "ko": "여호와께서 갑자기 모세와 아론과 미리암에게 말씀하셨다. \"너희 셋은 회막으로 나오너라.\" 그래서 그 셋이 나갔다.",
+    "en": "Suddenly YHWH said to Moses and to Aaron and to Miriam, \"Come out, you three, to the tent of meeting.\" And the three of them went out."
+   },
+   "reason_ko": "이름의 차례는 히브리어대로이다. 같은 동사 יצא를 ko에서는 \"나오다\"와 \"나가다\"로 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.12.5",
+   "hebrew_sha256": "c5bdac81f20edd9d1b78477b40f6efa84477587d1abccb0d54a6f4f144a0741f",
+   "translations": {
+    "ko": "여호와께서 구름 기둥 가운데 내려오셔서 천막 어귀에 서시고, 아론과 미리암을 부르셨다. 그 두 사람이 나아갔다.",
+    "en": "YHWH came down in a pillar of cloud and stood at the entrance of the tent, and he called Aaron and Miriam; and the two of them came forward."
+   },
+   "reason_ko": "\"구름 기둥\"과 \"천막 어귀\"는 출 33:9과 맞춘다.",
+   "strongest_objection_ko": "ויצאו는 \"나갔다\"이며, 셋이 이미 나와 있으므로 여기서는 앞으로 나아가는 것으로 보았다.",
+   "current_opinion_ko": "\"나아가다/came forward\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.12.6",
+   "hebrew_sha256": "fb9661904e8c73c568e89b2db8ff7c0b98f7884a4fbfbc39492d878ed3efdef6",
+   "translations": {
+    "ko": "여호와께서 말씀하셨다. \"내 말을 들어라. 너희 가운데 예언자가 있으면, 나 여호와는 환상으로 그에게 나를 알리고, 꿈으로 그와 말한다.",
+    "en": "He said, \"Hear my words. If there is a prophet among you, I, YHWH, make myself known to him in a vision; in a dream I speak with him."
+   },
+   "reason_ko": "예언자와 모세를 견주는 말씀의 첫 부분이다. 미완료 동사는 늘 하시는 일로 보아 현재로 옮겼다. ko는 \"그\"를 \"여호와\"로 밝혔다. נא는 부드러운 요청을 나타내지만 따로 옮기지 않았다.",
+   "strongest_objection_ko": "\"너희의 예언자\"와 \"여호와\"가 붙어 있어 문장이 매끄럽지 않다. \"너희 가운데 여호와의 예언자가 있으면\"으로 읽을 수도 있다.",
+   "current_opinion_ko": "\"여호와\"를 뒤의 1인칭 동사에 붙여 읽고, 다른 이해를 각주에 둔다.",
+   "reconsider_if_ko": "이 연결을 달리 전하는 히브리어 증거를 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 문장이 매끄럽지 않다. 또는 \"너희 가운데 여호와의 예언자가 있으면, 나는\". 열어 본 칠십인역도 예언자를 \"주께 속한\" 이로 읽는다.",
+     "en": "The Hebrew is difficult. Or \"If there is a prophet of YHWH among you, I make myself known.\" The Septuagint text consulted likewise joins \"to the Lord\" with the prophet."
+    }
+   ]
+  },
+  {
+   "id": "Num.12.7",
+   "hebrew_sha256": "d7e56bd812c3ebb36665deea97a35510ddd8cd5636100a6180b2cfe84300bfbb",
+   "translations": {
+    "ko": "그러나 내 종 모세와는 그렇지 않다. 그는 내 온 집에서 신실한 사람이다.",
+    "en": "Not so with my servant Moses. In all my house he is faithful."
+   },
+   "reason_ko": "נאמן은 \"신실한, 믿을 만한\"이다.",
+   "strongest_objection_ko": "נאמן은 \"맡은\"으로 이해하여 \"내 온 집을 맡은 사람\"으로 볼 수도 있다.",
+   "current_opinion_ko": "\"신실하다/faithful\"로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그는 내 온 집을 맡은 사람이다\".",
+     "en": "Or \"He is entrusted with all my house.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.12.8",
+   "hebrew_sha256": "1a06664ddd826d999a217e57b39485211e9f87398a795c1765c973d4fb8304d2",
+   "translations": {
+    "ko": "나는 그와 입을 마주하여, 수수께끼가 아니라 분명하게 말하고, 그는 여호와의 모습을 본다. 그런데 너희는 어찌하여 내 종 모세를 비난하기를 두려워하지 않았느냐?\"",
+    "en": "Mouth to mouth I speak with him, plainly and not in riddles, and he looks on the form of YHWH. Why then were you not afraid to speak against my servant Moses?\""
+   },
+   "reason_ko": "פה אל פה는 출 33:11의 \"얼굴을 마주하여\"와 다른 말이므로 \"입\"을 살렸다. מראה는 6절의 \"환상\"과 자음이 같으나 모음이 달라 \"보이는 모습\"으로 이해하였다. תמנה는 출 20:4의 \"형상\"과 같은 말이다.",
+   "strongest_objection_ko": "מראה와 \"수수께끼\" 사이의 연결이 매끄럽지 않다.",
+   "current_opinion_ko": "\"분명하게/plainly\"로 옮긴다.",
+   "reconsider_if_ko": "מראה의 역할을 달리 볼 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"분명하게\"로 옮긴 말은 글자대로 \"보이는 모습\"이다.",
+     "en": "Hebrew \"plainly\" is literally \"(in) appearance.\""
+    },
+    {
+     "ko": "열어 본 칠십인역에는 \"여호와의 모습\" 대신 \"주의 영광\"으로 되어 있다.",
+     "en": "The Septuagint text consulted has \"the glory of the Lord\" instead of \"the form of YHWH.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.12.9",
+   "hebrew_sha256": "a69b5087e49e4ae14327cfee3a8ff5ab484a54629a5b6014d98fa8a80456d724",
+   "translations": {
+    "ko": "여호와께서 그들에게 노하시고 떠나가셨다.",
+    "en": "The anger of YHWH burned against them, and he departed."
+   },
+   "reason_ko": "11:33과 같은 노하심의 표현이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "패킷의 원본 XML에 이 절의 낱말 형태에 관한 편집 주가 있다. BHS와 같은 꼴을 지켰다는 내용이며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.12.10",
+   "hebrew_sha256": "5f7e59c00e00804b640dba7b9d88d347a179d4677ec474279c2a3b84a2161735",
+   "translations": {
+    "ko": "구름이 천막 위에서 떠나자, 보라, 미리암이 악성 피부병에 걸려 눈처럼 되어 있었다. 아론이 미리암에게로 돌아서니, 보라, 미리암이 악성 피부병에 걸려 있었다.",
+    "en": "When the cloud had moved away from over the tent, look, Miriam was diseased with a malignant skin disease, like snow. Aaron turned toward Miriam, and look, she had a malignant skin disease."
+   },
+   "reason_ko": "출 4:6과 레 13장의 말과 맞춘다. 되풀이되는 \"보라\"를 둘 다 옮겼다.",
+   "strongest_objection_ko": "\"눈처럼\"이 빛깔을 말하는지 비늘 같은 모양을 말하는지 본문은 밝히지 않는다.",
+   "current_opinion_ko": "\"희다\"를 넣지 않고 \"눈처럼\"으로만 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "이 말은 여러 피부 증상을 가리키며 오늘날의 한센병과 같은 말이 아니다.",
+     "en": "The term covers various skin conditions and is not the same as modern leprosy (Hansen's disease)."
+    }
+   ]
+  },
+  {
+   "id": "Num.12.11",
+   "hebrew_sha256": "b3667ed6bb80b9e5260aba44ec8032a24d5f9d6799fdc2d9ec6981414bef175c",
+   "translations": {
+    "ko": "아론이 모세에게 말하였다. \"제발, 내 주인님, 우리가 어리석게 행하여 지은 죄를 우리에게 지우지 마십시오.",
+    "en": "Aaron said to Moses, \"Please, my lord, do not lay on us the sin that we have foolishly done and that we have committed."
+   },
+   "reason_ko": "בי אדני는 간청하는 말이다. \"어리석게 행하다\"와 \"죄를 짓다\"의 두 동사가 있다.",
+   "strongest_objection_ko": "ko는 두 관계절을 하나로 묶었다.",
+   "current_opinion_ko": "두 뜻이 모두 드러나므로 유지한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.12.12",
+   "hebrew_sha256": "75daf95ab7a7c389920768b8c849d9c4a764127dcd25289e345fca679b6e64c4",
+   "translations": {
+    "ko": "제발, 어머니의 태에서 나올 때 이미 살이 반이나 먹힌 죽은 자처럼 미리암이 되지 않게 해 주십시오.\"",
+    "en": "Please, do not let her be like one dead, who comes out of his mother's womb with half his flesh eaten away.\""
+   },
+   "reason_ko": "כמת는 \"죽은 자처럼\"이다. ko는 \"그\"를 \"미리암\"으로 밝혔다.",
+   "strongest_objection_ko": "태에서 나온다는 말로 보아 \"죽은 채 태어난 아이\"로 풀 수도 있다.",
+   "current_opinion_ko": "히브리어대로 두고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "죽은 채 태어난 아이를 가리키는 것으로 보인다. 열어 본 칠십인역은 \"유산된 아이처럼\"으로 읽는다.",
+     "en": "Apparently a stillborn child. The Septuagint text consulted reads \"like a miscarried child.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.12.13",
+   "hebrew_sha256": "5deeec86cc70fca27a5d0c66569932f13feb5935fd5be1243b46cb59bf307e75",
+   "translations": {
+    "ko": "모세가 여호와께 부르짖었다. \"하나님, 부디 그를 고쳐 주십시오!\"",
+    "en": "Moses cried out to YHWH, \"O God, please, heal her, please!\""
+   },
+   "reason_ko": "짧은 기도이다. 부르는 말은 אל(\"하나님\")이다. נא가 두 번 나온다.",
+   "strongest_objection_ko": "모음을 달리하면 אל을 \"아니요, 부디\"(אַל)로 읽을 수도 있다.",
+   "current_opinion_ko": "MT의 모음을 따른다. ko는 두 번의 간청을 한 번의 \"부디\"로 줄였다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.12.14",
+   "hebrew_sha256": "b4bdd9c36dff7b0047e3c05042514dfe95ed45ddd8ecc64381cead030097c5ff",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"미리암의 아버지가 미리암의 얼굴에 침을 뱉기만 하였어도, 이레 동안 수치를 당하지 않겠느냐? 그는 이레 동안 진영 밖에 격리되었다가, 그 뒤에 다시 들어오게 하여라.\"",
+    "en": "YHWH said to Moses, \"If her father had but spit in her face, would she not be disgraced for seven days? Let her be shut out of the camp for seven days, and after that let her be brought back in.\""
+   },
+   "reason_ko": "작은 일에서 큰 일로 나아가는 견줌이다. הסגיר는 레 13장의 \"격리하다\"와 같은 어근이다. ירק ירק의 강조는 \"뱉기만 하였어도/had but\"에 담았다.",
+   "strongest_objection_ko": "아버지가 침을 뱉는 일의 관습은 본문에 설명이 없다.",
+   "current_opinion_ko": "설명을 보태지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.12.15",
+   "hebrew_sha256": "bd2bb379740d33bad3f30cca0df99d437832443d0f644645fa91ff24ffe5d260",
+   "translations": {
+    "ko": "미리암은 이레 동안 진영 밖에 격리되었고, 백성은 미리암이 다시 들어올 때까지 떠나지 않았다.",
+    "en": "So Miriam was shut out of the camp for seven days, and the people did not set out until Miriam was brought back in."
+   },
+   "reason_ko": "14절의 두 동사(격리하다, 다시 들어오다)가 되풀이된다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"다시 들어올 때까지\" 대신 \"깨끗해질 때까지\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"until Miriam was cleansed.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.12.16",
+   "hebrew_sha256": "29aa5154441a6f44d53e85c1094630a80b3a24b099db1252e2d4664683951f1e",
+   "translations": {
+    "ko": "그 뒤에 백성이 하세롯에서 떠나 바란 광야에 진을 쳤다.",
+    "en": "After that the people set out from Hazeroth and camped in the wilderness of Paran."
+   },
+   "reason_ko": "11:35의 하세롯에서 이어지는 여정이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
