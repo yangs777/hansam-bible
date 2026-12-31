@@ -1,0 +1,440 @@
+{
+ "unit_id": "num.9.1-23",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T05:00:58Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.9.1-23.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.9.2",
+    "question_ko": "열어 본 칠십인역에는 첫머리에 \"말하여라\"(εἶπον)가 더 있다."
+   },
+   {
+    "verses": "Num.9.4-5",
+    "question_ko": "MT의 \"그들은 … 유월절을 지켰다\"가 열어 본 칠십인역에는 없고, 날짜와 장소가 모세의 말에 붙어 있다. \"해 질 무렵\"도 없다."
+   },
+   {
+    "verses": "Num.9.16",
+    "question_ko": "열어 본 칠십인역에는 \"낮에\"(ἡμέρας)가 더 있다."
+   },
+   {
+    "verses": "Num.9.21-22",
+    "question_ko": "MT의 \"낮과 밤을 지내다가 구름이 떠오르면 … 이틀이든\"과 22절 끝의 \"떠오르면 길을 떠났다\"가 열어 본 칠십인역에는 짧게 \"낮이나 밤에 떠난다\"로 되어 있거나 없다."
+   },
+   {
+    "verses": "Num.9.23",
+    "question_ko": "MT의 \"여호와의 말씀에 따라 진을 치고\"가 열어 본 칠십인역에는 없다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:58:30.232321+00:00",
+    "excerpt": "Num.9.2 ויעשו בני ישראל את הפסח במועדו ; Num.9.5 ויעשו את הפסח בראשון בארבעה עשר יום לחדש בין הערבים במדבר סיני ככל אשר צוה יהוה את משה כן עשו בני ישראל ; Num.9.16 כן יהיה תמיד הענן יכסנו ומראה אש לילה ; Num.9.21 ויש אשר יהיה הענן מערב עד בקר ונעלה הענן בבקר ונסעו או יומם ולילה ונעלה הענן ונסעו ; Num.9.22 או ימים או חדש או ימים בהאריך הענן על המשכן לשכן עליו יחנו בני ישראל ולא יסעו ובהעלתו יסעו (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 9 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM09.htm",
+    "accessed_utc": "2026-12-31T04:47:55Z",
+    "excerpt": "2 εἶπον, καὶ ποιείτωσαν οἱ υἱοὶ Ἰσραὴλ τὸ πάσχα ; 4 ποιῆσαι τὸ πάσχα ἐναρχομένου τῇ τεσσαρεσκαιδεκάτῃ ἡμέρᾳ τοῦ μηνὸς ἐν τῇ ἐρήμῳ τοῦ Σινᾶ. 5 καθὰ συνέταξε Κύριος τῷ Μωυσῇ, οὕτως ἐποίησαν οἱ υἱοὶ Ἰσραήλ. ; 16 ἡ νεφέλη ἐκάλυπτεν αὐτὴν ἡμέρας, καὶ εἶδος πυρὸς τὴν νύκτα. ; 21 καὶ ἀναβῇ ἡ νεφέλη τοπρωῒ, καὶ ἀπαροῦσιν ἡμέρας ἢ νυκτός. 22 Μηνὸς ἡμέρας πλεοναζούσης τῆς νεφέλης σκιαζούσης ἐπʼ αὐτῆς, παρεμβαλοῦσιν οἱ υἱοὶ Ἰσραὴλ, καὶ οὐ μὴ ἀπάρωσιν. 23 Ὅτι διὰ προστάγματος Κυρίου ἀπαροῦσι·",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 16절의 \"낮에\"는 뜻이 잘 통하나 히브리어 증거를 직접 보지 못했으므로 각주로만 알린다. 21-23절의 짧은 본문은 되풀이를 줄인 것이거나 비슷한 말에서 건너뛴 것일 수 있으나 확정하지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "9:21 ko \"또는\" 빠짐",
+    "9:20 ko \"그때에도\"",
+    "9:19 \"때에도/Even\"",
+    "9:8 ko/en 시제",
+    "9:5, 23 노트에 칠십인역 차이 없음"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "9:21 ko \"또는\"",
+    "9:14 ko/en",
+    "9:4-5 칠십인역 \"해 질 무렵\"",
+    "9:20 ko",
+    "9:21 ko \"만\"",
+    "9:10 ko \"죽은 이\"",
+    "9:8 ko 시제",
+    "9:22 ko \"더 긴 날\"",
+    "9:15 ko 띄어쓰기",
+    "9:19 \"Even\"",
+    "9:21 en 각주"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "더함",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.9.1",
+   "hebrew_sha256": "f9b17f5abb5fd8a3003466e2ce427b9f3806672782450ddfd61dc0a07dfa9cda",
+   "translations": {
+    "ko": "이집트 땅에서 나온 뒤 둘째 해 첫째 달에, 여호와께서 시내 광야에서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses in the wilderness of Sinai, in the second year after they came out of the land of Egypt, in the first month, saying,"
+   },
+   "reason_ko": "말은 1:1과 맞춘다. 1:1의 둘째 달보다 한 달 앞선 때이다.",
+   "strongest_objection_ko": "이야기 순서가 때의 순서와 다르다. \"말씀하셨던 것이다\"로 옮길 수도 있다.",
+   "current_opinion_ko": "히브리어 동사는 보통의 이야기 과거이므로 그대로 둔다.",
+   "reconsider_if_ko": "때의 순서를 번역에 드러내기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.2",
+   "hebrew_sha256": "6560633f2586a686355b42d8de4d29f5709fe2dd2510d2c3f9c90b1b66d942fa",
+   "translations": {
+    "ko": "\"이스라엘 자손은 정해진 때에 유월절을 지켜야 한다.",
+    "en": "\"The children of Israel are to keep the Passover at its appointed time."
+   },
+   "reason_ko": "\"유월절을 지키다/keep the Passover\"는 출 12:48, \"정해진 때/appointed time\"은 레 23:4과 맞춘다.",
+   "strongest_objection_ko": "히브리어는 \"그리고\"로 시작하며, 열어 본 칠십인역에는 앞에 \"말하여라\"가 있다.",
+   "current_opinion_ko": "한국어와 영어에서는 \"그리고\"를 줄인다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.3",
+   "hebrew_sha256": "bb92d6b90b713f39a6acfd5a188adc3f74ac313d4b01e68559adab3b0e6c3e5c",
+   "translations": {
+    "ko": "이 달 열나흘째 날 해 질 무렵에, 너희는 정해진 때에 그것을 지켜라. 그 모든 규례와 그 모든 법규에 따라 그것을 지켜라.\"",
+    "en": "On the fourteenth day of this month, at twilight, you are to keep it at its appointed time; according to all its statutes and all its rules you are to keep it.\""
+   },
+   "reason_ko": "\"해 질 무렵/twilight\"은 출 12:6, \"규례/statute\"와 \"법규/rule\"은 레 18:4과 맞춘다.",
+   "strongest_objection_ko": "2절의 \"이스라엘 자손\"(3인칭)에서 \"너희\"(2인칭)로 바뀐다.",
+   "current_opinion_ko": "바뀜을 고르게 하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "hard_points_ko": "패킷이 특별 표시(complex_markup)를 붙인 절이다. Qere/Ketiv는 없다. OSHB가 הערבים 바로 뒤에 주를 달아, BHS가 레닌그라드 사본의 형태를 따르며 OSHB도 그 형태를 그대로 둔다고 밝힌다. 이 절의 낱말은 5절과 11절의 같은 말과 모음 표기가 조금 다르나, 뜻은 같게 옮겼다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.4",
+   "hebrew_sha256": "e9904e83379c2cdaeb83ccba112ee51fde3381ea3918c4eba398ad1ddf16defc",
+   "translations": {
+    "ko": "모세가 이스라엘 자손에게 유월절을 지키라고 말하였다.",
+    "en": "So Moses told the children of Israel to keep the Passover."
+   },
+   "reason_ko": "명령을 전한 기록이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.5",
+   "hebrew_sha256": "c66cc16e59fdcf3794b195f8cd5ebed2af5765e1ac0c5544d3707bc462165baf",
+   "translations": {
+    "ko": "그들은 첫째 달 열나흘째 날 해 질 무렵에 시내 광야에서 유월절을 지켰다. 여호와께서 모세에게 명령하신 모든 것대로 이스라엘 자손은 그대로 하였다.",
+    "en": "They kept the Passover in the first month, on the fourteenth day of the month, at twilight, in the wilderness of Sinai. According to all that YHWH had commanded Moses, so the children of Israel did."
+   },
+   "reason_ko": "때와 장소를 모두 살렸다.",
+   "strongest_objection_ko": "열어 본 칠십인역에는 \"그들은 유월절을 지켰다\"가 없고 날짜와 장소가 4절의 모세의 말에 붙는다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.6",
+   "hebrew_sha256": "6ec17e2054780a5bda239141123c0aa3b3e50821561f6c67a645a53ec58ca2a5",
+   "translations": {
+    "ko": "그런데 죽은 사람 때문에 부정하게 되어 그날에 유월절을 지킬 수 없는 사람들이 있었다. 그들은 그날에 모세 앞과 아론 앞에 나아왔다.",
+    "en": "But there were men who were unclean because of a dead person and could not keep the Passover on that day. They came before Moses and before Aaron on that day,"
+   },
+   "reason_ko": "\"죽은 사람 때문에 부정하게 되다\"는 5:2과 맞춘다. 두 번 나오는 \"그날\"을 다 살린다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.7",
+   "hebrew_sha256": "e1220be0a70c14d6939f40651133cf939df813d39a821fb38d7dd1169c02d953",
+   "translations": {
+    "ko": "그 사람들이 모세에게 말하였다. \"우리는 죽은 사람 때문에 부정합니다. 왜 우리가 이스라엘 자손 가운데서 정해진 때에 여호와의 예물을 드리지 못하게 막혀야 합니까?\"",
+    "en": "and those men said to him, \"We are unclean because of a dead person. Why should we be kept from presenting the offering of YHWH at its appointed time among the children of Israel?\""
+   },
+   "reason_ko": "한국어는 \"그에게\"를 \"모세에게\"로 밝혔다(8절에서 모세가 대답한다). גרע는 \"덜어 내다, 빼다\"로, 몫에서 빠진다는 뜻을 품는다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.8",
+   "hebrew_sha256": "9131b4d56e47b01634857f72fc3a0c492af4e02c51247c9fbb6e4badd53e7759",
+   "translations": {
+    "ko": "모세가 그들에게 말하였다. \"기다리시오. 여호와께서 여러분에 관하여 무엇을 명령하실지 들어 보겠소.\"",
+    "en": "And Moses said to them, \"Wait, and let me hear what YHWH will command concerning you.\""
+   },
+   "reason_ko": "עמדו는 글자대로 \"서 있어라\"로, 여기서는 기다리라는 뜻이다.",
+   "strongest_objection_ko": "글자대로 \"서 있으시오\"로 옮길 수도 있다.",
+   "current_opinion_ko": "뜻에 따라 \"기다리시오/Wait\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.9",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "10-14절의 말씀을 여는 말이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.10",
+   "hebrew_sha256": "1fee0b9f326d93acb1019d4a690b1785af2e8e4257e06f12f130d1f2a5c88190",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 이렇게 말하여라. 너희나 너희 후손 가운데 누가 죽은 사람 때문에 부정하게 되었거나 먼 길을 떠나 있더라도, 그는 여호와께 유월절을 지켜야 한다.",
+    "en": "\"Speak to the children of Israel, saying: When any man among you or your generations is unclean because of a dead person or is on a distant journey, he is still to keep the Passover to YHWH."
+   },
+   "reason_ko": "7절의 물음에 대한 대답이며, 먼 길을 떠난 경우까지 넓힌다.",
+   "strongest_objection_ko": "ועשׂה는 \"지킬 수 있다\"로도 옮길 수 있다. 영어의 still은 풀이이다.",
+   "current_opinion_ko": "13절의 엄한 말과 맞추어 \"지켜야 한다\"로 옮긴다.",
+   "reconsider_if_ko": "허락으로 볼 근거가 있을 때.",
+   "hard_points_ko": "특별한 점(puncta extraordinaria)이 있는 절이다. \"먼\"(רחקה)의 마지막 글자 ה 위에 점이 찍혀 있다. Qere/Ketiv는 아니다. 점의 까닭은 본문에 적혀 있지 않다. 번역에서는 이 말을 그대로 옮긴다.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 본문에는 \"먼\"이라는 말의 마지막 글자 위에 특별한 점이 찍혀 있다.",
+     "en": "In the Hebrew text the last letter of the word \"distant\" is marked with a special dot."
+    }
+   ]
+  },
+  {
+   "id": "Num.9.11",
+   "hebrew_sha256": "40acba17e2fe8781698beb113663f4b7c7edcb70477e79dc65f813277c50d5b8",
+   "translations": {
+    "ko": "그들은 둘째 달 열나흘째 날 해 질 무렵에 그것을 지켜야 한다. 누룩 없는 빵과 쓴 나물과 함께 그것을 먹어야 한다.",
+    "en": "In the second month, on the fourteenth day, at twilight, they are to keep it. With unleavened bread and bitter herbs they are to eat it."
+   },
+   "reason_ko": "\"누룩 없는 빵\", \"쓴 나물\"은 출 12:8과 맞춘다. 한 달 늦은 날이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.12",
+   "hebrew_sha256": "e849bdea948b8c61e98da374ad9d3391ffdb5d773a5f6cdb63e32fac8237d1e1",
+   "translations": {
+    "ko": "그들은 아침까지 그것을 조금도 남기지 말고, 그 뼈를 꺾지 말아야 한다. 유월절의 모든 규례에 따라 그것을 지켜야 한다.",
+    "en": "They are not to leave any of it until morning, and they are not to break a bone of it. According to the whole statute of the Passover they are to keep it."
+   },
+   "reason_ko": "출 12:10, 12:46의 말과 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.13",
+   "hebrew_sha256": "6227e9736262a8086047d938238521d2bdc3824b6437f2490eb174d4e3836220",
+   "translations": {
+    "ko": "그러나 정결하고 길을 떠나지도 않은 사람이 유월절을 지키지 않으면, 그 사람은 자기 백성에게서 끊어질 것이다. 그가 정해진 때에 여호와의 예물을 드리지 않았기 때문이다. 그 사람은 자기 죄를 질 것이다.",
+    "en": "But the man who is clean and is not on a journey, and who fails to keep the Passover, that person is to be cut off from his people, because he did not present the offering of YHWH at its appointed time. That man is to bear his sin."
+   },
+   "reason_ko": "\"끊어지다/cut off\"는 레 7:20, \"자기 죄를 지다/bear sin\"은 레 24:15과 맞춘다.",
+   "strongest_objection_ko": "כי를 \"~면\"으로 보아 뒤 문장에 걸 수도 있다.",
+   "current_opinion_ko": "까닭을 말하는 것으로 본다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.14",
+   "hebrew_sha256": "372dbe988ad1fb11ed79457138f8ea2f733771f076ff6ac911e0a37433819aff",
+   "translations": {
+    "ko": "나그네가 너희와 함께 머물러 살면서 여호와께 유월절을 지키려고 하면, 그는 유월절의 규례와 그 법규에 따라 그대로 지켜야 한다. 나그네든 그 땅에서 난 사람이든, 너희에게는 한 가지 규례가 있어야 한다.\"",
+    "en": "And when a sojourner lives among you and would keep the Passover to YHWH, according to the statute of the Passover and according to its rule, so he is to do. There is to be one statute for you, both for the sojourner and for the native of the land.\""
+   },
+   "reason_ko": "\"나그네/sojourner\", \"그 땅에서 난 사람/native\"는 출 12:48-49과 맞춘다.",
+   "strongest_objection_ko": "ועשׂה는 \"지키려고 하면\"이 아니라 \"지켜야 한다\"로 볼 수도 있다.",
+   "current_opinion_ko": "출 12:48과 같이 조건으로 옮긴다.",
+   "reconsider_if_ko": "출 12:48의 이해가 바뀔 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.15",
+   "hebrew_sha256": "6a9d728e279fb49711deebc05e7b2a0a70b4a70c5c3474dd8fc6512ebd9a04f7",
+   "translations": {
+    "ko": "성막을 세우던 날에 구름이 성막, 곧 증언의 천막을 덮었다. 저녁에는 그것이 성막 위에 불 모양처럼 있어 아침까지 그러하였다.",
+    "en": "On the day the tabernacle was set up, the cloud covered the tabernacle, the tent of the Testimony; and in the evening it would be over the tabernacle, like the appearance of fire, until morning."
+   },
+   "reason_ko": "출 40:34-38의 내용을 다시 말한다.",
+   "strongest_objection_ko": "לאהל העדת는 \"증언의 천막 쪽을\" 또는 \"증언의 천막 위로\"로도 이해할 수 있다.",
+   "current_opinion_ko": "성막을 다시 일컫는 말로 본다.",
+   "reconsider_if_ko": "משׁכן과 אהל을 구별하는 뜻으로 볼 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.16",
+   "hebrew_sha256": "a257a916e0e30f84b8d9fc7aec3301405796c8ada6ed45fd23cb3126b7965e25",
+   "translations": {
+    "ko": "늘 그러하였다. 구름이 성막을 덮었고, 밤에는 불 모양이 있었다.",
+    "en": "So it was always: the cloud would cover it, and at night there was the appearance of fire."
+   },
+   "reason_ko": "한국어는 \"그것을\"을 \"성막을\"로 밝혔다.",
+   "strongest_objection_ko": "열어 본 칠십인역에는 \"낮에\"가 더 있어 \"낮에는 구름이\"가 된다.",
+   "current_opinion_ko": "MT에 없는 말을 채우지 않고 각주로 알린다.",
+   "reconsider_if_ko": "\"낮에\"를 담은 히브리어 증거를 직접 볼 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"낮에는 구름이 그것을 덮었고\"로 \"낮에\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"by day.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.9.17",
+   "hebrew_sha256": "90f983cc177f354a6faf1222e38298d6eba7fbea5a422ce8ccb049bb70211f3a",
+   "translations": {
+    "ko": "구름이 천막 위에서 떠오르면, 그 뒤에 이스라엘 자손은 길을 떠났다. 구름이 머무는 곳, 거기에 이스라엘 자손은 진을 쳤다.",
+    "en": "Whenever the cloud rose from above the tent, after that the children of Israel would set out; and in the place where the cloud settled, there the children of Israel would camp."
+   },
+   "reason_ko": "\"구름이 떠오르다\", \"길을 떠나다\"는 출 40:36-37과 맞춘다. 되풀이되는 일을 말한다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.18",
+   "hebrew_sha256": "7e98c97d35fa95a4b17eb79d9c87702afb1d7f848694f8185335c783a5f1d32b",
+   "translations": {
+    "ko": "여호와의 말씀에 따라 이스라엘 자손은 길을 떠났고, 여호와의 말씀에 따라 진을 쳤다. 구름이 성막 위에 머무는 모든 날 동안 그들은 진을 치고 있었다.",
+    "en": "At the word of YHWH the children of Israel would set out, and at the word of YHWH they would camp; all the days that the cloud settled over the tabernacle they would stay camped."
+   },
+   "reason_ko": "\"여호와의 말씀에 따라/at the word of YHWH\"는 3:16, 4:37과 맞춘다. 18-23절에 되풀이되는 것을 다 살린다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.19",
+   "hebrew_sha256": "bebc54a7be0a2e137f642c14ccde0c33a648f6458159e7f5c4cc2b133ed819a1",
+   "translations": {
+    "ko": "구름이 여러 날 동안 성막 위에 오래 있으면, 이스라엘 자손은 여호와께서 맡기신 일을 지켜 길을 떠나지 않았다.",
+    "en": "When the cloud stayed long over the tabernacle, many days, the children of Israel would keep the charge of YHWH and would not set out."
+   },
+   "reason_ko": "\"여호와께서 맡기신 일을 지키다/keep the charge of YHWH\"는 레 8:35과 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.20",
+   "hebrew_sha256": "eb9006c415beb9524f0dacbe69c714a4593b8e9832e446b87b3fb5011a71bb44",
+   "translations": {
+    "ko": "때로는 구름이 며칠 동안 성막 위에 있었다. 그들은 여호와의 말씀에 따라 진을 치고, 여호와의 말씀에 따라 길을 떠났다.",
+    "en": "Sometimes the cloud would be over the tabernacle for a few days; at the word of YHWH they would camp, and at the word of YHWH they would set out."
+   },
+   "reason_ko": "ימים מספר는 \"셀 수 있는 날\", 곧 적은 날이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.9.21",
+   "hebrew_sha256": "cb0996b36e1fc2fb6419b397be02cda569ba282af1300f84863fa5755b29d795",
+   "translations": {
+    "ko": "때로는 구름이 저녁부터 아침까지 있다가 아침에 떠오르면, 그들은 길을 떠났다. 또는 낮과 밤을 지내다가 구름이 떠오르면, 그들은 길을 떠났다.",
+    "en": "Sometimes the cloud would be there from evening until morning, and when the cloud rose in the morning, they would set out; or for a day and a night, and when the cloud rose, they would set out."
+   },
+   "reason_ko": "두 경우를 나란히 살렸다.",
+   "strongest_objection_ko": "יומם ולילה는 \"낮이든 밤이든 (구름이 떠오르면)\"으로도 이해할 수 있다.",
+   "current_opinion_ko": "22절의 \"이틀이든 한 달이든\"과 이어지므로 머문 동안으로 본다.",
+   "reconsider_if_ko": "이 구절을 떠나는 때로 볼 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"낮이든 밤이든 구름이 떠오르면\"으로도 이해할 수 있다.",
+     "en": "Or \"whether by day or by night, when the cloud rose, they would set out.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.9.22",
+   "hebrew_sha256": "e85583e649133176bbd700581b5b520019e8423f4c2f7c668e580c4ff3a1689a",
+   "translations": {
+    "ko": "이틀이든 한 달이든 더 오랜 기간이든, 구름이 성막 위에 오래 있어 그 위에 머물면, 이스라엘 자손은 진을 친 채 길을 떠나지 않았다. 그러다가 구름이 떠오르면 길을 떠났다.",
+    "en": "Whether it was two days or a month or a longer time, when the cloud stayed long over the tabernacle, settling over it, the children of Israel would stay camped and not set out; but when it rose, they would set out."
+   },
+   "reason_ko": "머무는 동안이 점점 길어지는 순서로 적혀 있다.",
+   "strongest_objection_ko": "ימים은 \"날들\"일 뿐이나 \"한 해\"를 뜻할 수도 있다.",
+   "current_opinion_ko": "\"더 오랜 기간/a longer time\"으로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "레 25:29의 ימים과 함께 뜻을 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"더 오랜 기간\"은 히브리어로 \"날들\"이며, \"한 해\"로도 이해할 수 있다.",
+     "en": "Hebrew \"days\"; or \"a year.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.9.23",
+   "hebrew_sha256": "87f636710b98c75f6b923b7363d2f2528a210d026788a87311b5e94425e5f470",
+   "translations": {
+    "ko": "여호와의 말씀에 따라 그들은 진을 치고, 여호와의 말씀에 따라 길을 떠났다. 그들은 모세를 통하여 내리신 여호와의 말씀에 따라, 여호와께서 맡기신 일을 지켰다.",
+    "en": "At the word of YHWH they would camp, and at the word of YHWH they would set out. They kept the charge of YHWH, at the word of YHWH through Moses."
+   },
+   "reason_ko": "18-22절을 맺는다. \"모세를 통하여/through Moses\"는 4:37과 맞춘다.",
+   "strongest_objection_ko": "열어 본 칠십인역에는 \"여호와의 말씀에 따라 진을 치고\"가 없다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
