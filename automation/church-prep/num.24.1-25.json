@@ -1,0 +1,508 @@
+{
+ "unit_id": "num.24.1-25",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:46:17Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.24.1-25.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.24.3, 15",
+    "question_ko": "MT שׁתם에서 열어 본 칠십인역은 \"참으로 보는\"(ὁ ἀληθινῶς ὁρῶν)이다."
+   },
+   {
+    "verses": "Num.24.6",
+    "question_ko": "MT \"침향나무들\"에서 열어 본 칠십인역은 \"천막들\"(σκηναὶ)이다."
+   },
+   {
+    "verses": "Num.24.7",
+    "question_ko": "MT \"그의 물통에서 물이 흘러넘치고\"에서 열어 본 칠십인역은 \"그의 씨에서 한 사람이 나올 것이다\"(Ἐξελεύσεται ἄνθρωπος)로 읽고, \"아각\" 대신 \"곡\"(Γὼγ)이다."
+   },
+   {
+    "verses": "Num.24.17",
+    "question_ko": "MT \"규\"(שׁבט)에서 열어 본 칠십인역은 \"사람\"(ἄνθρωπος)이다."
+   },
+   {
+    "verses": "Num.24.23",
+    "question_ko": "열어 본 칠십인역에는 앞에 \"옥을 보고\"(ἰδὼν τὸν Ὢγ)가 더 있다."
+   },
+   {
+    "verses": "Num.24.24",
+    "question_ko": "MT \"에벨\"에서 열어 본 칠십인역은 \"히브리 사람들\"(Ἐβραίους)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:44:42.656822+00:00",
+    "excerpt": "Num.24.3 וישא משלו ויאמר נאם בלעם בנו בער ונאם הגבר שתם העין ; Num.24.6 כנחלים נטיו כגנת עלי נהר כאהלים נטע יהוה כארזים עלי מים ; Num.24.7 יזל מים מדליו וזרעו במים רבים וירם מאגג מלכו ותנשא מלכתו ; Num.24.17 אראנו ולא עתה אשורנו ולא קרוב דרך כוכב מיעקב וקם שבט מישראל ומחץ פאתי מואב וקרקר כל בני שת ; Num.24.22 כי אם יהיה לבער קין עד מה אשור תשבך ; Num.24.23 וישא משלו ויאמר אוי מי יחיה משמו אל ; Num.24.24 וצים מיד כתים וענו אשור וענו עבר וגם הוא עדי אבד (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 24 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM24.htm",
+    "accessed_utc": "2026-12-31T12:30:42Z",
+    "excerpt": "3 φησὶν ὁ ἄνθρωπος ὁ ἀληθινῶς ὁρῶν ; 4 ὅστις ὅρασιν Θεοῦ εἶδεν ἐν ὕπνῳ ; 6 σκηναὶ, ἃς ἔπηξε Κύριος ; 7 Ἐξελεύσεται ἄνθρωπος ἐκ τοῦ σπέρματος αὐτοῦ, καὶ κυριεύσει ἐθνῶν πολλῶν· καὶ ὑψωθήσεται ἡ Γὼγ βασιλεία, καὶ αὐξηθήσεται βασιλεία αὐτοῦ. ; 17 ἀνατελεῖ ἄστρον ἐξ Ἰακὼβ, ἀναστήσεται ἄνθρωπος ἐξ Ἰσραήλ ; 23 Καὶ ἰδὼν τὸν Ὢγ ; 23 ὅταν θῇ ταῦτα ὁ Θεός; ; 24 καὶ κακώσουσιν Ἐβραίους",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 7절과 17절의 칠십인역의 다른 읽기는 뜻이 크게 달라 각주로 알린다. 22-24절은 히브리어가 분명하지 않음을 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "24:1 ko가 거꾸로 읽힐 수 있음",
+    "24:8 각주 \"그들의\"",
+    "24:17 en temples",
+    "24:20, 24 \"영원히\"",
+    "24:7 칠십인역 발췌",
+    "24:22 가인 설명"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "각주에 더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "24:7 전치사",
+    "24:7 발췌",
+    "24:8 각주",
+    "24:17 셋",
+    "24:18 en",
+    "24:20, 24",
+    "24:22",
+    "24:24 각주",
+    "24:2 ko \"그\"",
+    "24:24 en"
+   ],
+   "fixed": [
+    "고침",
+    "더함",
+    "고침",
+    "각주에 더함",
+    "고치고 각주를 더함",
+    "고침",
+    "더함",
+    "더함",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.24.1",
+   "hebrew_sha256": "8173964b59761f8d57812647270e09061898b8865af33635b17b79ea0c62cba0",
+   "translations": {
+    "ko": "발람은 이스라엘을 축복하는 것이 여호와의 눈에 좋은 줄을 알고, 전에 하던 것과 달리 징조를 찾아 나서지 않고 광야 쪽으로 얼굴을 돌렸다.",
+    "en": "When Balaam saw that it was good in the eyes of YHWH to bless Israel, he did not go, as at other times, to seek omens, but set his face toward the wilderness."
+   },
+   "reason_ko": "נחשׁים은 23:23의 \"징조/omen\"과 같은 말이다. 이 말로 23장의 두 만남을 되돌아본다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.2",
+   "hebrew_sha256": "f5ea52a5efb1e95af952a649b6c6a4224c2fd9cbbb6e7f07e89b5b333f0f4aeb",
+   "translations": {
+    "ko": "발람이 눈을 들어, 이스라엘이 지파대로 자리 잡은 것을 보았다. 하나님의 영이 발람 위에 임하였다.",
+    "en": "Balaam lifted up his eyes and saw Israel dwelling tribe by tribe, and the spirit of God came upon him."
+   },
+   "reason_ko": "רוח אלהים은 \"하나님의 영\"이다. שׁבט는 \"지파\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.3",
+   "hebrew_sha256": "4abf10176f3460a22fd5465cae87887d6d35e91c5c25a2bc286576dd5bb9503f",
+   "translations": {
+    "ko": "그가 자기 노래를 읊었다. \"브올의 아들 발람의 말이다. 눈이 열린 사람의 말이다.",
+    "en": "And he took up his poem and said: \"The declaration of Balaam son of Beor, the declaration of the man whose eye is opened,"
+   },
+   "reason_ko": "נאם은 14:28에서 \"여호와의 말\"에 쓴 낱말이다.",
+   "strongest_objection_ko": "שׁתם은 드문 말로 \"열린\" 또는 \"감긴\"으로 이해된다. 열어 본 칠십인역은 \"참으로 보는\"(ὁ ἀληθινῶς ὁρῶν)이다.",
+   "current_opinion_ko": "\"열린/opened\"으로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "שׁתם의 뜻에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"열린\"으로 옮긴 히브리어의 뜻은 확실하지 않다. \"감긴\"으로 이해하기도 한다. 15절도 같다.",
+     "en": "The meaning of the Hebrew for \"opened\" is uncertain; it is also understood as \"closed.\" So too in verse 15."
+    }
+   ]
+  },
+  {
+   "id": "Num.24.4",
+   "hebrew_sha256": "8f16affd69aab2b56dd6f536d604e06457e4dbbc3839ca6055cbbe29147de85f",
+   "translations": {
+    "ko": "하나님의 말씀을 듣는 이, 전능하신 분의 환상을 보는 이, 엎드러지나 눈이 벗겨진 이의 말이다.",
+    "en": "the declaration of one who hears the words of God, who sees the vision of the Almighty, falling down, but with eyes uncovered."
+   },
+   "reason_ko": "\"벗겨지다\"는 22:31에서 발람의 눈을 여신 말과 같다. שׁדי는 \"전능하신 분/the Almighty\"이다.",
+   "strongest_objection_ko": "\"엎드러지다\"가 경배인지 황홀한 상태인지 본문이 밝히지 않는다. 열어 본 칠십인역은 \"잠결에\"(ἐν ὕπνῳ)이다.",
+   "current_opinion_ko": "뜻을 정하지 않고 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"전능하신 분\"은 히브리어 \"샷다이\"이다. 16절도 같다.",
+     "en": "Hebrew Shaddai; so too in verse 16."
+    }
+   ]
+  },
+  {
+   "id": "Num.24.5",
+   "hebrew_sha256": "7df3a787c2b87b6f9d996ed3ea72b69a7e78ff06dcb4926247b5fa084e188dda",
+   "translations": {
+    "ko": "야곱아, 네 천막들이 얼마나 좋은가! 이스라엘아, 네 거처들이 얼마나 좋은가!",
+    "en": "How good are your tents, O Jacob, your dwellings, O Israel!"
+   },
+   "reason_ko": "משׁכן은 16:24의 \"거처\"와 같은 말이다. ko는 둘째 줄에 \"얼마나 좋은가\"를 되풀이하였다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.6",
+   "hebrew_sha256": "e894c8d97bbc6348bf49d9aba5cf53bccfd28511936f32fe3e3ceb98b13c7e40",
+   "translations": {
+    "ko": "골짜기들처럼 뻗어 있고, 강가의 동산들 같으며, 여호와께서 심으신 침향나무들 같고, 물가의 백향목들 같구나.",
+    "en": "Like valleys they stretch out, like gardens beside a river, like aloes that YHWH has planted, like cedars beside the waters."
+   },
+   "reason_ko": "네 가지 비유를 모두 옮겼다.",
+   "strongest_objection_ko": "אהלים은 모음이 다르면 \"천막들\"이며, 열어 본 칠십인역이 그렇게 읽는다(σκηναὶ). נחלים은 \"야자나무\"로 이해하기도 한다.",
+   "current_opinion_ko": "MT의 모음을 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"침향나무들\" 대신 \"천막들\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"tents\" instead of \"aloes.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.24.7",
+   "hebrew_sha256": "784e02a51a35641cd6ef7fcdb0477427074f9f43e4f83c55c9e12c421221baa7",
+   "translations": {
+    "ko": "그의 물통에서 물이 흘러넘치고, 그의 씨는 많은 물 속에 있을 것이다. 그의 왕은 아각보다 높아지고, 그의 나라는 드높아질 것이다.",
+    "en": "Water will flow from his buckets, and his seed will be in many waters. His king will be higher than Agag, and his kingdom will be exalted."
+   },
+   "reason_ko": "\"씨\"는 뿌린 씨와 자손을 함께 떠올리게 한다. 아각은 이름으로 나온다.",
+   "strongest_objection_ko": "첫 두 줄의 그림이 분명하지 않다. 열어 본 칠십인역은 \"그의 씨에서 한 사람이 나와 많은 민족을 다스릴 것이다\"로 읽고, 아각 대신 \"곡\"(Γὼγ)이다.",
+   "current_opinion_ko": "MT를 따르고 각주로 알린다.",
+   "reconsider_if_ko": "이 절의 다른 옛 증거를 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그의 씨에서 한 사람이 나와 많은 민족을 다스릴 것이며, 곡의 나라가 높아지고 그의 나라가 커질 것이다\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"A man will come out of his seed, and he will rule over many nations; and the kingdom of Gog will be exalted, and his kingdom will be increased.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.24.8",
+   "hebrew_sha256": "3a83141b7de180e1f8e208e9b1e9d650a3c09bc5a3e261a63a2610e2b036112e",
+   "translations": {
+    "ko": "그를 이집트에서 이끌어 내신 하나님은 그에게 들소의 뿔과 같으시다. 그는 자기를 대적하는 민족들을 삼키고, 그들의 뼈를 부수며, 자기 화살로 꿰뚫을 것이다.",
+    "en": "God, who brought him out of Egypt, is for him like the horns of the wild ox. He will devour the nations that are his foes and crush their bones, and pierce them with his arrows."
+   },
+   "reason_ko": "첫 줄은 23:22과 거의 같으며 \"그들을\"이 \"그를\"로 바뀐다.",
+   "strongest_objection_ko": "끝말 וחציו ימחץ는 \"그의 화살들을 꺾다\"로도 읽을 수 있다. 뒤 세 줄의 주어는 이스라엘로 이해하였다.",
+   "current_opinion_ko": "\"화살로\"를 보충하여 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그의 화살들을 꺾을 것이다\"(이때 \"그\"는 적이다).",
+     "en": "Or \"and shatter his arrows\" (that is, the foe's)."
+    }
+   ]
+  },
+  {
+   "id": "Num.24.9",
+   "hebrew_sha256": "4b07c18139b6bd05d8e7bb6b734f478fdf2394417eb0397a35b6f895378e05c5",
+   "translations": {
+    "ko": "그가 사자처럼, 암사자처럼 웅크리고 누웠으니, 누가 그를 일으키겠는가? 너를 축복하는 이는 복을 받고, 너를 저주하는 이는 저주를 받을 것이다.\"",
+    "en": "He crouches, he lies down like a lion, and like a lioness; who will rouse him? Blessed is everyone who blesses you, and cursed is everyone who curses you.\""
+   },
+   "reason_ko": "앞은 창 49:9와, 뒤는 창 27:29와 거의 같은 말이다. 22:6에서 발락이 한 말이 이스라엘에게 옮겨진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.10",
+   "hebrew_sha256": "ad586332ea84feb23e83f1f5d1fa9839e22c5b8609a61f11c0da6c1c3850dd7c",
+   "translations": {
+    "ko": "발락이 발람에게 노하여 손바닥을 마주쳤다. 발락이 발람에게 말하였다. \"제 원수들을 저주하라고 당신을 불렀는데, 보십시오, 당신은 이렇게 세 번이나 축복하기만 하였습니다.",
+    "en": "The anger of Balak burned against Balaam, and he struck his hands together. And Balak said to Balaam, \"I called you to curse my enemies, and look, you have done nothing but bless them these three times."
+   },
+   "reason_ko": "\"세 번\"은 암나귀를 세 번 때린 일(22:28)을 떠올리게 한다.",
+   "strongest_objection_ko": "손바닥을 치는 몸짓의 뜻은 본문이 밝히지 않으나 노함과 함께 나온다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.11",
+   "hebrew_sha256": "3c39efd2b6938f856499649e04c323d79aab9b7e580ba43eb8cb065d809c4fd6",
+   "translations": {
+    "ko": "이제 당신이 있던 곳으로 달아나십시오. 제가 당신을 참으로 존귀하게 하겠다고 말하였으나, 보십시오, 여호와께서 당신이 존귀하게 되는 것을 막으셨습니다.\"",
+    "en": "So now, flee to your own place. I said that I would surely honor you, but look, YHWH has kept you back from honor.\""
+   },
+   "reason_ko": "22:17의 약속을 거둔다. מנע는 22:16의 \"막히다/keep\"와 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.12",
+   "hebrew_sha256": "f7333471bbbb95b83e044daf1570b50b388083eb6d32b28330f5b1fe803239f2",
+   "translations": {
+    "ko": "발람이 발락에게 말하였다. \"당신이 저에게 보내신 사자들에게도 제가 말하지 않았습니까?",
+    "en": "And Balaam said to Balak, \"Did I not also speak to your messengers whom you sent to me, saying,"
+   },
+   "reason_ko": "13절의 말을 이끈다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.13",
+   "hebrew_sha256": "624f0cd0c5f2100460721026200b226042acb5df1bb032a5134a848a091bbcee",
+   "translations": {
+    "ko": "'발락이 은과 금으로 가득한 자기 집을 저에게 준다 하더라도, 저는 여호와의 명령을 어기고 제 마음대로 좋은 일이든 나쁜 일이든 할 수 없습니다. 여호와께서 말씀하시는 것, 그것을 저는 말하겠습니다' 하고 말하였습니다.",
+    "en": "'Even if Balak were to give me his house full of silver and gold, I could not go beyond the command of YHWH, to do good or evil of my own heart; what YHWH speaks, that I will speak'?"
+   },
+   "reason_ko": "22:18을 조금 바꾸어 되풀이한다. מלבי는 16:28의 \"내 마음에서\"와 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.14",
+   "hebrew_sha256": "af83743a3cdf7b25645b59c63c8101d8df9c85e80003e489255c9bb16e75f476",
+   "translations": {
+    "ko": "이제 보십시오, 저는 제 백성에게로 갑니다. 오십시오, 이 백성이 훗날 당신의 백성에게 할 일을 제가 알려 드리겠습니다.\"",
+    "en": "And now, look, I am going to my people. Come, let me advise you of what this people will do to your people in days to come.\""
+   },
+   "reason_ko": "איעצך는 \"조언하다\"이며 뒤의 내용으로 보아 알려 주는 것이다.",
+   "strongest_objection_ko": "אחרית הימים은 \"마지막 날들\"로도 옮길 수 있다.",
+   "current_opinion_ko": "\"훗날/in days to come\"로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "이 표현을 책 전체에서 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"마지막 날에\".",
+     "en": "Or \"in the latter days.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.24.15",
+   "hebrew_sha256": "4abf10176f3460a22fd5465cae87887d6d35e91c5c25a2bc286576dd5bb9503f",
+   "translations": {
+    "ko": "그가 자기 노래를 읊었다. \"브올의 아들 발람의 말이다. 눈이 열린 사람의 말이다.",
+    "en": "And he took up his poem and said: \"The declaration of Balaam son of Beor, the declaration of the man whose eye is opened,"
+   },
+   "reason_ko": "3절과 글자까지 같다.",
+   "strongest_objection_ko": "\"열린\"의 뜻은 확실하지 않다(3절 각주).",
+   "current_opinion_ko": "3절과 같게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.16",
+   "hebrew_sha256": "b534194501d90355d18e922471b4bbb119209bd854ef31d50a0a49eb6b4c84e7",
+   "translations": {
+    "ko": "하나님의 말씀을 듣는 이, 가장 높으신 분의 지식을 아는 이, 전능하신 분의 환상을 보는 이, 엎드러지나 눈이 벗겨진 이의 말이다.",
+    "en": "the declaration of one who hears the words of God and knows the knowledge of the Most High, who sees the vision of the Almighty, falling down, but with eyes uncovered."
+   },
+   "reason_ko": "4절에 \"가장 높으신 분의 지식을 아는 이\"가 더해진다. עליון은 \"가장 높으신 분/the Most High\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "4절과 같게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.17",
+   "hebrew_sha256": "4b32249141908e5fe00c619515cfc1e4c81226e52ef2a68d529d8fc709ee764d",
+   "translations": {
+    "ko": "나는 그를 보나 지금은 아니다. 나는 그를 바라보나 가깝지 않다. 한 별이 야곱에게서 나오고, 한 규가 이스라엘에게서 일어나, 모압의 관자놀이를 부수고 셋의 모든 자손을 무너뜨릴 것이다.",
+    "en": "I see him, but not now; I behold him, but not near. A star will step forth from Jacob, and a scepter will rise from Israel; it will crush the brow of Moab and tear down all the sons of Sheth."
+   },
+   "reason_ko": "동사들은 앞날의 일로 옮겼다. \"별\"과 \"규\"가 누구인지 본문은 밝히지 않는다. דרך는 \"걷다, 나아가다\"이다.",
+   "strongest_objection_ko": "קרקר는 드문 말이며, \"정수리\"(קדקד)로 고쳐 읽는 견해가 있다. 열어 본 칠십인역은 \"별이 떠오르고 … 한 사람이 일어날 것이다\"이다. \"셋\"이 누구인지도 분명하지 않다. פאתי는 \"가장자리, 변두리\"로도 읽을 수 있다.",
+   "current_opinion_ko": "MT 글자를 따르고 해석을 본문에 넣지 않는다.",
+   "reconsider_if_ko": "קרקר에 관한 다른 옛 증거를 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"규\" 대신 \"사람\"으로 되어 있다. \"무너뜨릴\"로 옮긴 히브리어의 뜻은 확실하지 않다. \"셋\"은 이름이며 누구를 가리키는지 분명하지 않다. \"관자놀이\"는 또는 \"변두리\"이다.",
+     "en": "The Septuagint text consulted has \"a man\" instead of \"a scepter.\" The meaning of the Hebrew for \"tear down\" is uncertain, as is the reference of the name Sheth. \"Brow\" may also be read \"borders.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.24.18",
+   "hebrew_sha256": "9dfff55affbffa741a7a6e71282837affdd9649149b46d2f1ac05567a38abfad",
+   "translations": {
+    "ko": "에돔은 남의 차지가 되고, 그의 원수 세일도 남의 차지가 될 것이다. 그러나 이스라엘은 힘을 떨칠 것이다.",
+    "en": "Edom will become a possession, and Seir, his enemy, will become a possession, while Israel does mightily."
+   },
+   "reason_ko": "ירשׁה는 \"차지한 것\"이다. \"그의 원수\"(איביו)는 복수이다.",
+   "strongest_objection_ko": "איביו가 문장에서 어디에 걸리는지 분명하지 않다.",
+   "current_opinion_ko": "세일을 받는 말로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"원수\"는 히브리어로 복수이다.",
+     "en": "Hebrew \"his enemies.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.24.19",
+   "hebrew_sha256": "35f9875cb6ecebbfe801af6edb21d6c0057b072b86f52fba3d4420087f030cb4",
+   "translations": {
+    "ko": "야곱에게서 다스리는 이가 나와, 성읍에서 살아남은 이들을 없앨 것이다.\"",
+    "en": "One from Jacob will rule, and he will destroy the survivors from the city.\""
+   },
+   "reason_ko": "ירד는 \"다스리다\"(רדה)로 읽었다. 주어는 \"야곱에게서\"만으로 나타난다.",
+   "strongest_objection_ko": "\"성읍\"이 어느 곳인지 밝혀지지 않는다. עיר를 지명으로 보는 견해도 가능하다.",
+   "current_opinion_ko": "\"성읍/the city\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.20",
+   "hebrew_sha256": "2da1d11b2a6f2c88af8c9606f4a71cfc406d88b2f2241a92f78f01c3e141fcd0",
+   "translations": {
+    "ko": "그가 아말렉을 보고 자기 노래를 읊었다. \"아말렉은 민족들의 으뜸이나, 그의 끝은 망하기에 이를 것이다.\"",
+    "en": "Then he looked at Amalek, and took up his poem and said: \"First of the nations is Amalek, but his end will come to destruction.\""
+   },
+   "reason_ko": "\"으뜸\"(ראשׁית)과 \"끝\"(אחרית)이 맞선다.",
+   "strongest_objection_ko": "ראשׁית는 \"가장 먼저 된 이\"일 수도 있다. עדי אבד는 \"망하기까지\"이다.",
+   "current_opinion_ko": "글자에 가깝게 \"망하기에 이르다/come to destruction\"로 옮긴다. 24절도 같다.",
+   "reconsider_if_ko": "עדי אבד의 뜻을 달리 볼 근거가 있을 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.24.21",
+   "hebrew_sha256": "e3387f5d181e9d7c6798f94585b6cb0ba3268247a5c02dac49f85997b9eff1cb",
+   "translations": {
+    "ko": "그가 겐 사람을 보고 자기 노래를 읊었다. \"네 거처는 든든하고, 네 둥지는 바위에 놓여 있다.",
+    "en": "Then he looked at the Kenites, and took up his poem and said: \"Enduring is your dwelling place, and your nest is set in the rock."
+   },
+   "reason_ko": "\"둥지\"(קן)는 \"겐 사람\"(קיני)과 소리가 비슷하다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어에서 \"둥지\"(켄)는 \"겐 사람\"과 소리가 비슷하다.",
+     "en": "The Hebrew for \"nest\" (qen) sounds like \"Kenite.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.24.22",
+   "hebrew_sha256": "f639f2da8c92c9c16129ac8126ee41afc6126b26d1b49bad6b7991aace5655ae",
+   "translations": {
+    "ko": "그러나 가인은 불살라질 것이다. 언제까지인가? 앗수르가 너를 사로잡아 갈 것이다.\"",
+    "en": "Yet Kain will be burned. How long? Asshur will take you captive.\""
+   },
+   "reason_ko": "\"가인\"은 여기서 겐 사람을 가리키는 이름이다. בער는 11:1의 \"타오르다\"와 같은 말이나 \"황폐하게 하다\"일 수도 있다.",
+   "strongest_objection_ko": "עד מה는 \"어느 때까지\"로 뒤에 이어 \"앗수르가 너를 사로잡아 갈 때까지\"로도 읽을 수 있다.",
+   "current_opinion_ko": "물음으로 끊어 옮기고 각주를 단다.",
+   "reconsider_if_ko": "이 절의 구문을 달리 볼 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"앗수르가 너를 사로잡아 갈 때까지 가인은 황폐하게 될 것이다\". 히브리어 문장이 분명하지 않다. \"가인\"은 여기서 겐 사람을 가리키는 이름이다.",
+     "en": "Or \"Kain will be laid waste until Asshur takes you captive.\" The Hebrew is unclear. Kain here stands for the Kenites."
+    }
+   ]
+  },
+  {
+   "id": "Num.24.23",
+   "hebrew_sha256": "eadd87ffe4ca46eff75ffeaef7982b3568d94dff188d416ae5b4f6428db82da4",
+   "translations": {
+    "ko": "그가 자기 노래를 읊었다. \"아, 하나님께서 이 일을 하실 때에 누가 살아남겠는가!",
+    "en": "And he took up his poem and said: \"Alas, who will live when God does this?"
+   },
+   "reason_ko": "משׂמו אל은 \"하나님께서 그것을 두실 때\"로 이해하였다.",
+   "strongest_objection_ko": "히브리어가 분명하지 않다. 열어 본 칠십인역에는 앞에 \"옥을 보고\"가 더 있다.",
+   "current_opinion_ko": "열어 본 칠십인역의 \"하나님이 이 일들을 두실 때\"(ὅταν θῇ ταῦτα ὁ Θεός)와 맞게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어의 뜻이 분명하지 않다.",
+     "en": "The Hebrew is unclear."
+    }
+   ]
+  },
+  {
+   "id": "Num.24.24",
+   "hebrew_sha256": "2d626bc8e37b45bdd2bfc40a8c72962a1bffa3a18f6bff781abde52fba5fee25",
+   "translations": {
+    "ko": "배들이 깃딤 쪽에서 와서 앗수르를 괴롭히고 에벨을 괴롭힐 것이나, 그도 망하기에 이를 것이다.\"",
+    "en": "Ships will come from the direction of Kittim, and they will afflict Asshur and afflict Eber; and he too will come to destruction.\""
+   },
+   "reason_ko": "\"오다\"는 히브리어에 없어 보충하였다. 깃딤은 키프로스나 지중해 바닷가를 가리키는 것으로 이해된다.",
+   "strongest_objection_ko": "\"그도\"가 누구인지 밝혀지지 않는다. 열어 본 칠십인역은 \"에벨\" 대신 \"히브리 사람들\"(Ἐβραίους)이다.",
+   "current_opinion_ko": "누구인지 정하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"깃딤\"은 키프로스 또는 지중해의 바닷가 지역을 가리키는 것으로 보인다. 열어 본 칠십인역에는 \"에벨\" 대신 \"히브리 사람들\"로 되어 있다. 이 절의 히브리어는 뜻이 분명하지 않다.",
+     "en": "\"Kittim\" apparently refers to Cyprus or the Mediterranean coastlands. The Septuagint text consulted has \"Hebrews\" instead of \"Eber.\" The Hebrew of this verse is unclear."
+    }
+   ]
+  },
+  {
+   "id": "Num.24.25",
+   "hebrew_sha256": "2b9be737bb873c68e9dd29a594bd4226abf8199bad3af5b87dbdb29667b2cd50",
+   "translations": {
+    "ko": "발람이 일어나 떠나 자기가 있던 곳으로 돌아갔고, 발락도 자기 길로 갔다.",
+    "en": "Then Balaam rose and went and returned to his place, and Balak also went his way."
+   },
+   "reason_ko": "\"자기가 있던 곳\"은 11절에서 발락이 한 말과 같다.",
+   "strongest_objection_ko": "31:8에서 발람은 미디안 사람들과 함께 있다.",
+   "current_opinion_ko": "두 본문을 맞추려고 고치지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
