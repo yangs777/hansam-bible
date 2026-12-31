@@ -1,0 +1,332 @@
+{
+ "unit_id": "num.23.1-15",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:43:48Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.23.1-15.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.23.3",
+    "question_ko": "MT שׁפי에서 열어 본 칠십인역은 \"곧장\"(εὐθεῖαν)이고, 앞에 \"발락이 자기 제물 곁에 섰다\"(παρέστη Βαλὰκ ἐπὶ τῆς θυσίας αὐτοῦ)가 더 있다."
+   },
+   {
+    "verses": "Num.23.6",
+    "question_ko": "열어 본 칠십인역에는 \"하나님의 영이 그에게 임하였다\"(ἐγενήθη πνεῦμα Θεοῦ ἐπʼ αὐτῷ)가 더 있다."
+   },
+   {
+    "verses": "Num.23.10",
+    "question_ko": "MT \"사분의 일\"(רבע)에서 열어 본 칠십인역은 \"가문들\"(δήμους)이다."
+   },
+   {
+    "verses": "Num.23.13",
+    "question_ko": "WLC에는 적힌 글자(Ketiv) לך와 읽는 전통(Qere) לכה가 함께 있다. 뜻은 같다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:42:53.937799+00:00",
+    "excerpt": "Num.23.3 ויאמר בלעם לבלק התיצב על עלתך ואלכה אולי יקרה יהוה לקראתי ודבר מה יראני והגדתי לך וילך שפי ; Num.23.10 מי מנה עפר יעקב ומספר את רבע ישראל תמת נפשי מות ישרים ותהי אחריתי כמהו ; Num.23.13 ויאמר אליו בלק לך נא אתי אל מקום אחר אשר תראנו משם אפס קצהו תראה וכלו לא תראה וקבנו לי משם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 23 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM23.htm",
+    "accessed_utc": "2026-12-31T12:30:41Z",
+    "excerpt": "3 καὶ παρέστη Βαλὰκ ἐπὶ τῆς θυσίας αὐτοῦ. ; 4 καὶ ἐπορεύθη εὐθεῖαν ; 4 καὶ εἶπε πρὸς αὐτὸν Βαλαάμ ; 6 καὶ ἐγενήθη πνεῦμα Θεοῦ ἐπʼ αὐτῷ. ; 10 καὶ τίς ἐξαριθμήσεται δήμους Ἰσραήλ;",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "본문은 MT를 따른다. 3절과 10절의 드문 말과 6절의 긴 읽기는 각주로 알린다. 13절의 적힌 글자와 읽는 전통은 뜻이 같다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "23:15 ko가 발락을 만난다는 말로 읽힘",
+    "23:4 ko \"그\"",
+    "23:9 ko כי",
+    "23:10 칠십인역 낱말 풀이",
+    "23:7 각주 ko/en",
+    "23:7-8 ko \"꾸짖다\"",
+    "23:3 칠십인역의 긴 읽기"
+   ],
+   "fixed": [
+    "고침",
+    "더함",
+    "고침",
+    "맞춤",
+    "맞춤",
+    "고침",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "23:15 ko/en과 각주",
+    "23:4",
+    "23:14 ko",
+    "23:12 ko 모호함",
+    "23:7-8",
+    "23:10 풀이와 명사 꼴",
+    "23:3 칠십인역"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.23.1",
+   "hebrew_sha256": "92d657652c52b8a95d9526a427e03f858bc9eb333cdebec74b6d24660e69b212",
+   "translations": {
+    "ko": "발람이 발락에게 말하였다. \"저를 위하여 여기에 제단 일곱을 쌓고, 여기에 황소 일곱 마리와 숫양 일곱 마리를 준비해 주십시오.\"",
+    "en": "Balaam said to Balak, \"Build me seven altars here, and prepare for me here seven bulls and seven rams.\""
+   },
+   "reason_ko": "\"여기에\"가 두 번, \"일곱\"이 세 번 나온다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.2",
+   "hebrew_sha256": "7539dbe873fcd9b94d8cfbd1eee0fd55e21c591f7be4c1c6293ef218aebb394a",
+   "translations": {
+    "ko": "발락이 발람이 말한 대로 하였다. 발락과 발람이 제단마다 황소 한 마리와 숫양 한 마리를 드렸다.",
+    "en": "Balak did as Balaam had said, and Balak and Balaam offered up a bull and a ram on each altar."
+   },
+   "reason_ko": "במזבח는 \"그 제단에\"이며 일곱 제단 하나하나를 가리키는 것으로 이해하였다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.3",
+   "hebrew_sha256": "c78270c1e0a06ab91f3f3fffefeb90ffb8a8add781f8cc87f96f376485f74f06",
+   "translations": {
+    "ko": "발람이 발락에게 말하였다. \"당신의 번제물 곁에 서 계십시오. 저는 가 보겠습니다. 어쩌면 여호와께서 저를 만나러 오실지도 모릅니다. 저에게 무엇을 보여 주시든 당신에게 알려 드리겠습니다.\" 그리고 그는 벌거숭이 언덕으로 갔다.",
+    "en": "Then Balaam said to Balak, \"Stand beside your burnt offering, and I will go; perhaps YHWH will come to meet me, and whatever he shows me I will tell you.\" And he went to a bare height."
+   },
+   "reason_ko": "שׁפי는 \"벌거벗은 높은 곳\"으로 이해하였다.",
+   "strongest_objection_ko": "שׁפי의 뜻은 확실하지 않다. 열어 본 칠십인역은 \"곧장\"(εὐθεῖαν)이다.",
+   "current_opinion_ko": "\"벌거숭이 언덕/bare height\"로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "שׁפי의 뜻에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"벌거숭이 언덕\"으로 옮긴 히브리어의 뜻은 확실하지 않다. 열어 본 칠십인역에는 \"곧장 갔다\"로 되어 있다.",
+     "en": "The meaning of the Hebrew for \"bare height\" is uncertain. The Septuagint text consulted has \"he went straight.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.23.4",
+   "hebrew_sha256": "b1c1dc7fce4d72934ab11781224565cd74ac81a7f83532abe4df656053bc50e3",
+   "translations": {
+    "ko": "하나님께서 발람을 만나 주셨다. 발람이 하나님께 말하였다. \"제가 그 일곱 제단을 차려 놓고, 제단마다 황소 한 마리와 숫양 한 마리를 드렸습니다.\"",
+    "en": "And God met Balaam, and Balaam said to him, \"I have set up the seven altars, and I have offered up a bull and a ram on each altar.\""
+   },
+   "reason_ko": "ko/en은 \"그가 그에게\"를 발람이 하나님께 말한 것으로 밝혔다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "내용으로 보아 발람의 말이다. 열어 본 칠십인역도 그러하다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.5",
+   "hebrew_sha256": "e3444c271c7d3103664f57d809098100a876fc09dd663a796a36c40fb6e5146d",
+   "translations": {
+    "ko": "여호와께서 발람의 입에 말씀을 넣어 주시고 말씀하셨다. \"발락에게 돌아가 이렇게 말하여라.\"",
+    "en": "And YHWH put a word in the mouth of Balaam and said, \"Go back to Balak, and thus you are to speak.\""
+   },
+   "reason_ko": "22:38의 \"입에 넣어 주시는 말\"이 이루어진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.6",
+   "hebrew_sha256": "683f27b15abb78f716e4ba124873cacb438184774d98420f2e26bb2421e9ea4e",
+   "translations": {
+    "ko": "그가 발락에게 돌아가니, 보라, 발락이 모압의 모든 지도자와 함께 자기 번제물 곁에 서 있었다.",
+    "en": "So he went back to him, and look, he was standing beside his burnt offering, he and all the princes of Moab."
+   },
+   "reason_ko": "ko는 대명사를 \"발락\"으로 밝혔다.",
+   "strongest_objection_ko": "열어 본 칠십인역에는 끝에 \"하나님의 영이 그에게 임하였다\"가 더 있다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"하나님의 영이 그에게 임하였다\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"and the Spirit of God came upon him.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.23.7",
+   "hebrew_sha256": "f791e069e77d3008f6f5e7d045471d66e1a2538ef92b7bd12a71fa91e9a6ed1e",
+   "translations": {
+    "ko": "발람이 자기 노래를 읊었다. \"발락이 아람에서, 모압 왕이 동쪽 산들에서 나를 데려왔다. '와서, 나를 위하여 야곱을 저주하여라. 와서 이스라엘을 규탄하여라.'",
+    "en": "And he took up his poem and said: \"From Aram Balak has brought me, the king of Moab from the mountains of the east: 'Come, curse Jacob for me, and come, denounce Israel!'"
+   },
+   "reason_ko": "משׁל은 \"비유, 노래, 읊은 말\"로 넓게 쓰이며 21:27의 \"시인들\"과 같은 어근이다. 나란한 두 줄을 살렸다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "\"노래/poem\"로 옮긴다.",
+   "reconsider_if_ko": "משׁל을 책 전체에서 한 말로 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"노래\"로 옮긴 히브리어 \"마샬\"은 시, 격언, 읊은 말을 모두 가리킨다. 23-24장의 다른 곳도 같다.",
+     "en": "Hebrew mashal, a word that covers poem, proverb and oracle; so also elsewhere in chapters 23-24."
+    }
+   ]
+  },
+  {
+   "id": "Num.23.8",
+   "hebrew_sha256": "a0049d0d68ae808ce841e40d8b1800646d24b8ec0bd33f8cd16a385958d9e101",
+   "translations": {
+    "ko": "하나님께서 저주하지 않으신 이를 내가 어떻게 저주하겠는가? 여호와께서 규탄하지 않으신 이를 내가 어떻게 규탄하겠는가?",
+    "en": "How can I curse whom God has not cursed? How can I denounce whom YHWH has not denounced?"
+   },
+   "reason_ko": "\"하나님\"은 여기서 אל이다. \"저주하다\"는 קבב로 7절의 ארר와 다르다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.9",
+   "hebrew_sha256": "bedebe8c1cc675cf6770ee4cb8fcc47fcd9f8fa820b1c605e84a209ab328ba8b",
+   "translations": {
+    "ko": "참으로 바위들의 꼭대기에서 내가 그들을 보고, 언덕들에서 내가 그들을 바라본다. 보라, 홀로 사는 백성, 자기를 민족들 가운데 하나로 여기지 않는 백성이다.",
+    "en": "For from the top of the rocks I see them, and from the hills I behold them. Look, a people that dwells alone and does not count itself among the nations."
+   },
+   "reason_ko": "히브리어의 \"그\"는 이스라엘을 받는 단수이다. כי를 ko는 \"참으로\", en은 For로 옮겼다.",
+   "strongest_objection_ko": "יתחשׁב는 \"여겨지지 않는다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "스스로 여기는 것으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.10",
+   "hebrew_sha256": "1868045de4de17d1f4865823cf2cc74d78c064a24e3469ee00e6ed8fcb2bc427",
+   "translations": {
+    "ko": "누가 야곱의 티끌을 셀 수 있으며, 이스라엘의 사분의 일이라도 셀 수 있겠는가? 내가 올곧은 이들의 죽음을 죽고, 내 끝이 그들과 같게 되기를!\"",
+    "en": "Who can count the dust of Jacob, or number even a quarter of Israel? Let me die the death of the upright, and let my end be like theirs!\""
+   },
+   "reason_ko": "티끌은 많음을 나타내는 그림이다. נפשׁי는 \"내 목숨\"으로 \"나\"를 뜻한다. 끝말은 히브리어로 \"그와 같게\"이다.",
+   "strongest_objection_ko": "ומספר את רבע는 문장이 매끄럽지 않으며 \"먼지 구름\"으로 이해하는 견해도 가능하다. 열어 본 칠십인역은 \"누가 이스라엘의 가문들을 세겠는가\"(ἐξαριθμήσεται δήμους Ἰσραήλ)이다. MT의 מספר는 \"수\"라는 명사 꼴인데 ko/en은 동사처럼 옮겼다.",
+   "current_opinion_ko": "\"사분의 일\"로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "רבע의 뜻에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"사분의 일\"로 옮긴 히브리어의 뜻은 확실하지 않다. 열어 본 칠십인역에는 \"이스라엘의 가문들을\"로 되어 있다.",
+     "en": "The meaning of the Hebrew for \"a quarter\" is uncertain. The Septuagint text consulted has \"the clans of Israel.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.23.11",
+   "hebrew_sha256": "cc58bd3e0936230829403ae465b94cf4c15d4c94774c6186dd31565e42ff2892",
+   "translations": {
+    "ko": "발락이 발람에게 말하였다. \"당신이 저에게 무슨 일을 하신 것입니까? 제 원수들을 저주하라고 당신을 데려왔는데, 보십시오, 당신은 그들을 축복하기만 하였습니다.\"",
+    "en": "And Balak said to Balaam, \"What have you done to me? I brought you to curse my enemies, and look, you have done nothing but bless them!\""
+   },
+   "reason_ko": "ברכת ברך의 강조를 \"~하기만/nothing but\"에 담았다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.12",
+   "hebrew_sha256": "270900837d7bc136164e3882dbed4855c07fd48eac5087b208e5f96a7eb6e149",
+   "translations": {
+    "ko": "그가 대답하였다. \"여호와께서 제 입에 넣어 주시는 말씀, 그것을 제가 어김없이 말해야 하지 않겠습니까?\"",
+    "en": "He answered and said, \"Must I not take care to speak what YHWH puts in my mouth?\""
+   },
+   "reason_ko": "שׁמר לדבר는 \"조심하여 말하다\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.13",
+   "hebrew_sha256": "fa29642066ae02beba136e450bf8179c450009c48491ecfa6b4e1a5329ed4c25",
+   "translations": {
+    "ko": "발락이 그에게 말하였다. \"부디 저와 함께 그들을 볼 수 있는 다른 곳으로 가십시다. 당신은 그들의 끝자락만 보고 전부는 보지 못할 것입니다. 거기서 저를 위하여 그들을 저주해 주십시오.\"",
+    "en": "Balak said to him, \"Please come with me to another place, from which you can see them; you will see only the edge of them, and you will not see them all. And curse them for me from there.\""
+   },
+   "reason_ko": "\"끝자락\"은 22:41과 같은 말이다.",
+   "strongest_objection_ko": "\"볼 수 있는\"과 \"전부는 보지 못할\"이 부딪쳐 보인다.",
+   "current_opinion_ko": "\"다만\"(אפס)이 둘을 잇는 것으로 이해한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "적힌 글자(Ketiv)는 לך, 읽는 전통(Qere)은 לְכָה이다. 둘 다 \"가자, 오라\"의 명령이며 번역은 같다."
+  },
+  {
+   "id": "Num.23.14",
+   "hebrew_sha256": "a847bc0532ffbe6c4fc1e09545c9a174d92c71aa0e7e1cfd71bbf9e685c84cd9",
+   "translations": {
+    "ko": "그가 발람을 소빔 들로, 비스가 꼭대기로 데려갔다. 거기서 제단 일곱을 쌓고, 제단마다 황소 한 마리와 숫양 한 마리를 드렸다.",
+    "en": "So he took him to the field of Zophim, to the top of Pisgah, and built seven altars and offered up a bull and a ram on each altar."
+   },
+   "reason_ko": "צפים은 \"파수꾼들\"이라는 뜻일 수 있다. 비스가는 21:20에도 나온다.",
+   "strongest_objection_ko": "\"파수꾼들의 들\"로 옮길 수도 있다.",
+   "current_opinion_ko": "지명으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.23.15",
+   "hebrew_sha256": "96aa8fc7723b44458fc3aee7460c6d93302ae427e91976f9b08c293208b124e6",
+   "translations": {
+    "ko": "발람이 발락에게 말하였다. \"여기 당신의 번제물 곁에 서 계십시오. 저는 저쪽에서 만남을 구하겠습니다.\"",
+    "en": "And Balaam said to Balak, \"Stand here beside your burnt offering, while I seek a meeting over there.\""
+   },
+   "reason_ko": "כה가 두 번 나와 \"여기\"와 \"저기\"로 옮겼다. 발람은 누구를 만나는지 말하지 않는다.",
+   "strongest_objection_ko": "\"만나다\"(אקרה)의 목적어가 히브리어에 없다.",
+   "current_opinion_ko": "ko/en 모두 목적어를 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "누구를 만나는지 본문이 밝히지 않으나, 16절에서 여호와께서 발람을 만나 주신다.",
+     "en": "The text does not say whom he will meet; in verse 16 it is YHWH who meets him."
+    }
+   ]
+  }
+ ]
+}
