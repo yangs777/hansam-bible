@@ -1,0 +1,342 @@
+{
+ "unit_id": "num.5.17-31",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:52:24Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.5.17-31.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.5.17",
+    "question_ko": "MT \"거룩한 물\"(מים קדשׁים)에서 열어 본 칠십인역은 \"깨끗한 샘물\"(ὕδωρ καθαρὸν ζῶν)이다."
+   },
+   {
+    "verses": "Num.5.18",
+    "question_ko": "MT \"쓴 물\"(מי המרים)에서 열어 본 칠십인역은 \"가려내는(책망하는) 물\"(ὕδωρ τοῦ ἐλεγμοῦ)이다."
+   },
+   {
+    "verses": "Num.5.27",
+    "question_ko": "열어 본 칠십인역에는 첫머리의 \"그가 그 여자에게 물을 마시게 하였을 때\"가 없다. \"남편에게 신실하지 못한 일을 저질렀으면\"은 \"남편 몰래 숨겼으면\"(λήθῃ λάθῃ τὸν ἄνδρα αὐτῆς)으로 되어 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:50:14.068636+00:00",
+    "excerpt": "Num.5.17 ולקח הכהן מים קדשים בכלי חרש ומן העפר אשר יהיה בקרקע המשכן יקח הכהן ונתן אל המים ; Num.5.18 והעמיד הכהן את האשה לפני יהוה ופרע את ראש האשה ונתן על כפיה את מנחת הזכרון מנחת קנאת הוא וביד הכהן יהיו מי המרים המאררים ; Num.5.21 והשביע הכהן את האשה בשבעת האלה ואמר הכהן לאשה יתן יהוה אותך לאלה ולשבעה בתוך עמך בתת יהוה את ירכך נפלת ואת בטנך צבה ; Num.5.27 והשקה את המים והיתה אם נטמאה ותמעל מעל באישה ובאו בה המים המאררים למרים וצבתה בטנה ונפלה ירכה והיתה האשה לאלה בקרב עמה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 5 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM05.htm",
+    "accessed_utc": "2026-12-31T04:42:42Z",
+    "excerpt": "17 Καὶ λήψεται ὁ ἱερεὺς ὕδωρ καθαρὸν ζῶν ἐν ἀγγείῳ ὀστρακίνῳ ; 18 καὶ ἀποκαλύψει τὴν κεφαλὴν τῆς γυναικὸς ; 18 ἐν δὲ τῇ χειρὶ τοῦ ἱερέως ἔσται τὸ ὕδωρ τοῦ ἐλεγμοῦ τοῦ ἐπικαταρωμένου τούτου. ; 27 Καὶ ἔσται ἐὰν ᾖ μεμιασμένη καὶ λήθῃ λάθῃ τὸν ἄνδρα αὐτῆς",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 17절과 18절의 차이는 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "5:21 ko \"본보기\"",
+    "5:31 ko \"그 남편\"",
+    "5:19 각주 ko/en",
+    "5:19 ko \"다른 남자\"",
+    "5:18 ko 주어",
+    "5:18-24 이문 범위",
+    "5:19-22 en 따옴표",
+    "5:20-29 en unclean"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "줄임",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "5:23 ko가 모호함",
+    "5:24, 27 ko/en이 다름",
+    "5:21 ko \"본보기\"",
+    "5:19 ko \"해를 받지 마라\"",
+    "5:27 칠십인역 차이 빠짐",
+    "5:18-24 이문 범위",
+    "5:19-22 en 따옴표",
+    "5:30 en \"for her\"",
+    "5:28 ko \"그는\""
+   ],
+   "fixed": [
+    "고침",
+    "고치고 각주를 더함",
+    "고침",
+    "고침",
+    "더함",
+    "줄임",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.5.17",
+   "hebrew_sha256": "9230a4bc59764625d1dc6c5f504412f62d2a75b18a0dff289c6d91f85bf8daa1",
+   "translations": {
+    "ko": "제사장은 거룩한 물을 질그릇에 담고, 성막 바닥에 있는 흙을 얼마쯤 가져다가 그 물에 넣어야 한다.",
+    "en": "The priest is to take holy water in an earthenware vessel, and some of the dust that is on the floor of the tabernacle the priest is to take and put into the water."
+   },
+   "reason_ko": "\"질그릇/earthenware vessel\"은 레 14:5과 같다.",
+   "strongest_objection_ko": "\"거룩한 물\"이 어떤 물인지 본문은 밝히지 않는다. 열어 본 칠십인역은 \"깨끗한 샘물\"(ὕδωρ καθαρὸν ζῶν)이다.",
+   "current_opinion_ko": "MT의 \"거룩한 물\"을 두고 다른 읽기는 각주로 알린다.",
+   "reconsider_if_ko": "이 물에 관한 다른 증거를 직접 볼 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"거룩한 물\"이 \"깨끗한 샘물\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"pure living water\" instead of \"holy water.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.5.18",
+   "hebrew_sha256": "c2b7b4a599fc3bfd45e6064eb252049a207e8d7e281bb061fc5dd8229d9b5235",
+   "translations": {
+    "ko": "제사장은 그 여자를 여호와 앞에 세우고, 여자의 머리를 풀어 내리고, 기념의 곡식 제물, 곧 질투의 곡식 제물을 그 여자의 두 손바닥에 얹어야 한다. 제사장의 손에는 저주를 내리는 쓴 물이 있어야 한다.",
+    "en": "The priest is to have the woman stand before YHWH, let the hair of the woman's head hang loose, and put in her hands the grain offering of remembrance, which is the grain offering of jealousy; and in the priest's hand is to be the water of bitterness that brings the curse."
+   },
+   "reason_ko": "\"머리를 풀다/hang loose\"는 레 10:6, 13:45과 맞춘다. \"저주를 내리는 쓴 물/water of bitterness that brings the curse\"을 18-24절에서 한 말로 통일한다(22절에는 \"쓴\"이 없다).",
+   "strongest_objection_ko": "פרע ראשׁ는 \"머리에 쓴 것을 벗기다\"로도 이해할 수 있다. 열어 본 칠십인역은 \"머리를 드러내다\"(ἀποκαλύψει)이다.",
+   "current_opinion_ko": "레위기와 같이 \"풀다\"로 옮긴다.",
+   "reconsider_if_ko": "פרע의 용례를 다시 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"머리를 풀어 내리고\"는 \"머리에 쓴 것을 벗기고\"로도 이해할 수 있다.",
+     "en": "Or \"uncover the woman's head.\""
+    },
+    {
+     "ko": "\"쓴 물\"의 뜻은 분명하지 않다. 열어 본 칠십인역은 \"가려내는 물\"이다.",
+     "en": "The meaning of \"bitterness\" here is uncertain. The Septuagint text consulted has \"water of proof.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.5.19",
+   "hebrew_sha256": "a821f58c1524d10cb23526c3a85d3b9f311af051187a4b044845abf30adafaad",
+   "translations": {
+    "ko": "제사장은 그 여자에게 맹세하게 하고 여자에게 말하여야 한다. \"어떤 남자도 너와 함께 눕지 않았고, 네가 남편에게 매인 몸으로서 빗나가 부정하게 되지 않았으면, 저주를 내리는 이 쓴 물로 해를 받지 않기를 바란다.",
+    "en": "The priest is to have her swear, and say to the woman, 'If no man has lain with you, and if you have not gone astray into uncleanness while under your husband, be free from this water of bitterness that brings the curse."
+   },
+   "reason_ko": "תחת אישׁך는 글자대로 \"네 남편 아래에서\"이며, 혼인 관계에 있음을 말한다. \"빗나가다\"는 12절과 같다.",
+   "strongest_objection_ko": "תחת을 \"남편 대신에\"로도 이해할 수 있다.",
+   "current_opinion_ko": "20, 29절과 함께 \"남편에게 매인 몸으로서/under your husband\"로 통일한다.",
+   "reconsider_if_ko": "תחת의 뜻을 20, 29절과 함께 다시 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"네 남편 아래에서\". \"네 남편 대신에\"로도 이해할 수 있다. 20절과 29절도 같다.",
+     "en": "Or \"instead of your husband\"; so also in verses 20 and 29."
+    }
+   ]
+  },
+  {
+   "id": "Num.5.20",
+   "hebrew_sha256": "800d56907aef14a94b9ab3909e240c39029d2fc44c33afbcf9b267bd6efd2c1c",
+   "translations": {
+    "ko": "그러나 네가 남편에게 매인 몸으로서 빗나가 부정하게 되었고, 네 남편이 아닌 다른 남자가 너와 함께 누웠으면―\"",
+    "en": "But you, if you have gone astray while under your husband, and if you have become unclean, and a man other than your husband has lain with you—'"
+   },
+   "reason_ko": "제사장의 말이 끊기고 21절의 설명 뒤에 이어진다. 끊긴 것을 줄표로 드러낸다.",
+   "strongest_objection_ko": "히브리어는 \"어떤 남자가 네 안에 자기의 누움(정액)을 주었으면\"이다.",
+   "current_opinion_ko": "레위기의 \"함께 눕다\"에 맞추어 옮기고 글자대로의 뜻은 여기에 적는다.",
+   "reconsider_if_ko": "이 표현을 레 18:20과 함께 다시 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.5.21",
+   "hebrew_sha256": "84d2c2d997387b5cb0addbc67cb4dca1ceb0cf1346d6d866ff3bbf5dbfcdf64b",
+   "translations": {
+    "ko": "제사장은 그 여자에게 저주의 맹세를 하게 하고, 제사장은 여자에게 말하여야 한다. \"여호와께서 네 넓적다리를 떨어지게 하시고 네 배를 부어오르게 하셔서, 여호와께서 너를 네 백성 가운데서 저줏거리와 맹셋거리가 되게 하시기를 바란다.",
+    "en": "the priest is to have the woman swear the oath of the curse, and the priest is to say to the woman, 'May YHWH make you a curse and an oath among your people, when YHWH makes your thigh fall away and your belly swell."
+   },
+   "reason_ko": "여호와의 이름이 두 번 나오는 것을 다 살린다. \"제사장\"도 두 번 나온다.",
+   "strongest_objection_ko": "\"넓적다리가 떨어지다\"와 \"배가 부어오르다\"가 어떤 상태를 말하는지 본문은 설명하지 않는다.",
+   "current_opinion_ko": "풀지 않고 글자대로 옮기며 각주로 알린다.",
+   "reconsider_if_ko": "이 표현의 뜻을 정할 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "이 표현이 가리키는 몸의 상태는 분명하지 않다. 아이를 가지지 못하게 되는 것으로 이해하기도 한다(28절과 견주어).",
+     "en": "What physical condition is meant is uncertain; some take it to mean the loss of the ability to bear children (compare verse 28)."
+    }
+   ]
+  },
+  {
+   "id": "Num.5.22",
+   "hebrew_sha256": "2a0291857ce62ee5e4d3f9a54f282cf029e477879320f83d3f6a3c99891b6b55",
+   "translations": {
+    "ko": "저주를 내리는 이 물이 네 배 속에 들어가서, 배를 부어오르게 하고 넓적다리를 떨어지게 하기를 바란다.\" 그러면 그 여자는 \"아멘, 아멘\" 하고 말하여야 한다.",
+    "en": "And may this water that brings the curse go into your inward parts, to make the belly swell and the thigh fall away.' And the woman is to say, 'Amen, amen.'"
+   },
+   "reason_ko": "여기서는 \"쓴\"이라는 말 없이 \"저주를 내리는 물\"만 나온다. 채워 넣지 않는다.",
+   "strongest_objection_ko": "ובאו는 \"들어갈 것이다\"로도 옮길 수 있다.",
+   "current_opinion_ko": "앞 절의 바람이 이어지는 것으로 본다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.5.23",
+   "hebrew_sha256": "3bea35c3d4eadae99abaff6f839cd06012f6010302522cd02c06e8f5f7da5362",
+   "translations": {
+    "ko": "제사장은 이 저주들을 두루마리에 적고, 그 글씨를 씻어 내려 쓴 물에 풀어야 한다.",
+    "en": "The priest is to write these curses in a scroll and wash them off into the water of bitterness."
+   },
+   "reason_ko": "מחה는 글씨를 지워 없애는 것이다. 쓴 글씨가 물에 풀려 들어간다는 뜻이다.",
+   "strongest_objection_ko": "ספר는 꼭 두루마리가 아니라 글을 적는 것 전체를 말할 수 있다.",
+   "current_opinion_ko": "\"두루마리/scroll\"로 옮긴다.",
+   "reconsider_if_ko": "ספר를 책 전체에서 한 말로 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.5.24",
+   "hebrew_sha256": "fa936a9cbba09769c52f09793bd671a71ad1dcaa5af596946a5b0319280eb1ba",
+   "translations": {
+    "ko": "그는 저주를 내리는 쓴 물을 그 여자에게 마시게 하여야 한다. 그러면 저주를 내리는 물이 그 여자 안에 들어가 쓰라린 고통을 일으킬 것이다.",
+    "en": "He is to have the woman drink the water of bitterness that brings the curse, and the water that brings the curse will go into her and cause bitter pain."
+   },
+   "reason_ko": "מרים이 두 번 나온다. 앞은 물을 꾸미고 뒤는 물이 일으키는 결과를 말한다.",
+   "strongest_objection_ko": "마시게 하는 때가 26절과 겹친다. 26절은 곡식 제물을 사른 뒤에 마시게 한다고 한다.",
+   "current_opinion_ko": "순서를 고치지 않고 본문대로 둔다.",
+   "reconsider_if_ko": "24절과 26-27절의 순서를 각주로 풀기로 할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"쓴 것으로 들어갈 것이다\".",
+     "en": "Hebrew \"will go into her for bitterness.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.5.25",
+   "hebrew_sha256": "87838b7e103f83fbe08a55dc3d100d4545480fad5f649a663c92473c57a7e186",
+   "translations": {
+    "ko": "제사장은 그 여자의 손에서 질투의 곡식 제물을 받아, 그 곡식 제물을 여호와 앞에 흔들어 바치고 제단으로 가져가야 한다.",
+    "en": "The priest is to take the grain offering of jealousy from the woman's hand, wave the grain offering before YHWH, and bring it near to the altar."
+   },
+   "reason_ko": "\"흔들어 바치다/wave\"는 앞의 말과 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.5.26",
+   "hebrew_sha256": "2b2efb757490d4f15472099514eb1f2bbf9be7b2aa99a1038a88c4ae144b3d7e",
+   "translations": {
+    "ko": "제사장은 그 곡식 제물에서 기념물로 한 줌을 덜어 내어 제단에서 살라 연기로 올려야 한다. 그런 다음 그 여자에게 그 물을 마시게 하여야 한다.",
+    "en": "The priest is to scoop from the grain offering a handful, its memorial portion, and turn it into smoke on the altar; and afterward he is to have the woman drink the water."
+   },
+   "reason_ko": "\"기념물/memorial portion\", \"살라 연기로 올리다/turn into smoke\"는 레 2:2, 5:12과 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.5.27",
+   "hebrew_sha256": "c0967bb34e94bde100128261f2d027e0947374b8d8275898d6764421bc4147f7",
+   "translations": {
+    "ko": "그가 그 여자에게 물을 마시게 하였을 때, 그 여자가 부정하게 되어 남편에게 신실하지 못한 일을 저질렀으면, 저주를 내리는 물이 그 여자 안에 들어가 쓰라린 고통을 일으켜, 그 배가 부어오르고 넓적다리가 떨어질 것이다. 그 여자는 자기 백성 가운데서 저줏거리가 될 것이다.",
+    "en": "When he has had her drink the water, then, if she has become unclean and has committed a breach of faith against her husband, the water that brings the curse will go into her and cause bitter pain, and her belly will swell and her thigh will fall away, and the woman will become a curse among her people."
+   },
+   "reason_ko": "12절의 \"신실하지 못한 일을 저지르다\", 21절의 배와 넓적다리의 말을 되풀이한다. 순서는 22절처럼 배가 먼저이다.",
+   "strongest_objection_ko": "열어 본 칠십인역에는 첫머리의 \"그가 물을 마시게 하였을 때\"가 없다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.5.28",
+   "hebrew_sha256": "7d8eceeab492ee548aa915ec7bee0502e202046735697629f3a38b0a9b3b3f3e",
+   "translations": {
+    "ko": "그러나 그 여자가 부정하게 되지 않고 정결하면, 그 여자는 해를 받지 않고 아이를 가질 수 있을 것이다.",
+    "en": "But if the woman has not become unclean and is clean, she will be free and will be able to conceive children."
+   },
+   "reason_ko": "נקה는 19절의 \"해를 받지 않다/be free\"와 맞춘다. נזרעה זרע는 글자대로 \"씨가 심기다\"로, 아이를 갖는다는 뜻이다.",
+   "strongest_objection_ko": "\"가질 수 있을 것이다\"의 \"수 있다\"는 풀이이다.",
+   "current_opinion_ko": "약속이 아니라 결과를 말하는 것으로 보아 이렇게 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"씨가 심길 것이다\".",
+     "en": "Hebrew \"she will be sown with seed.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.5.29",
+   "hebrew_sha256": "124764e6bd2c80ccac5332edff12bf6aefe448297631a0f874bd964ef059ff44",
+   "translations": {
+    "ko": "이것은 질투에 관한 법이다. 아내가 남편에게 매인 몸으로서 빗나가 부정하게 된 경우,",
+    "en": "This is the law of jealousy, when a wife goes astray while under her husband and becomes unclean,"
+   },
+   "reason_ko": "\"~에 관한 법이다/This is the law of\"는 레위기의 맺는 말과 같다. 문장은 30절로 이어진다.",
+   "strongest_objection_ko": "\"질투\"는 히브리어에서 복수이다.",
+   "current_opinion_ko": "뜻의 차이가 없어 한국어와 영어는 단수로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.5.30",
+   "hebrew_sha256": "fe5a652a95f26d4b96533fd2ff3bb7040b3ede10c3984522e2be4f095e3b8952",
+   "translations": {
+    "ko": "또는 질투의 영이 어떤 남자에게 닥쳐 그가 자기 아내를 의심하게 된 경우의 법이다. 그는 그 여자를 여호와 앞에 세우고, 제사장은 이 모든 법을 그 여자에게 행하여야 한다.",
+    "en": "or when a spirit of jealousy comes over a man and he is jealous of his wife. He is to have the woman stand before YHWH, and the priest is to apply all this law to her."
+   },
+   "reason_ko": "14절의 말을 되풀이한다. \"여호와 앞에 세우다\"의 주어는 여기서 남편으로 읽힌다.",
+   "strongest_objection_ko": "18절에서는 제사장이 그 여자를 세운다. 여기의 주어도 제사장일 수 있다.",
+   "current_opinion_ko": "문장의 흐름에 따라 \"그\"를 남편으로 둔다.",
+   "reconsider_if_ko": "18절과 주어를 맞추기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.5.31",
+   "hebrew_sha256": "1290d9cc9e4c226c964bfeb535d17ea43139d40286e03fa9e9a24a7b6183490c",
+   "translations": {
+    "ko": "그 남자는 죄악에서 벗어날 것이나, 그 여자는 자기 죄벌을 질 것이다.'\"",
+    "en": "The man will be free from iniquity, but that woman is to bear her iniquity.\""
+   },
+   "reason_ko": "\"자기 죄벌을 지다/bear iniquity\"는 레 5:1과 맞춘다. 12절에서 시작한 말씀이 여기서 끝난다.",
+   "strongest_objection_ko": "נקה를 19, 28절과 같이 \"해를 받지 않다\"로 옮길 수도 있다. 두 번 나오는 עון이 한국어에서 \"죄악\"과 \"죄벌\"로 갈린다.",
+   "current_opinion_ko": "앞은 죄, 뒤는 죄의 벌을 말하므로 나누어 옮긴다.",
+   "reconsider_if_ko": "עון을 한 절 안에서 한 말로 옮기기로 할 때.",
+   "footnote_candidates": []
+  }
+ ]
+}
