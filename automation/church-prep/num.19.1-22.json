@@ -1,0 +1,420 @@
+{
+ "unit_id": "num.19.1-22",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:37:40Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.19.1-22.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.19.3",
+    "question_ko": "열어 본 칠십인역은 \"진영 밖\" 다음에 \"정결한 곳으로\"(εἰς τόπον καθαρὸν)를 더한다."
+   },
+   {
+    "verses": "Num.19.9",
+    "question_ko": "MT \"부정의 물\"에서 열어 본 칠십인역은 \"뿌리는 물\"(ὕδωρ ῥαντισμοῦ)이고, MT חטאת는 \"정결하게 하는 것\"(ἅγνισμά)으로 옮긴다."
+   },
+   {
+    "verses": "Num.19.12",
+    "question_ko": "자음만으로는 \"일곱째 날에 정결하게 된다\"로 끊을 수도 있다. MT의 악센트는 두 날을 묶고 \"정결하게 된다\" 앞에서 끊으며, 열어 본 칠십인역도 두 날 모두 정결하게 하는 날로 읽는다."
+   },
+   {
+    "verses": "Num.19.19",
+    "question_ko": "MT \"저녁에 정결하게 된다\"에서 열어 본 칠십인역은 \"저녁까지 부정하다\"(ἀκάθαρτος ἔσται ἕως ἑσπέρας)이다."
+   },
+   {
+    "verses": "Num.19.21",
+    "question_ko": "MT \"그들에게\"에서 열어 본 칠십인역은 \"너희에게\"(ὑμῖν)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:36:48.090098+00:00",
+    "excerpt": "Num.19.2 זאת חקת התורה אשר צוה יהוה לאמר דבר אל בני ישראל ויקחו אליך פרה אדמה תמימה אשר אין בה מום אשר לא עלה עליה על ; Num.19.9 ואסף איש טהור את אפר הפרה והניח מחוץ למחנה במקום טהור והיתה לעדת בני ישראל למשמרת למי נדה חטאת הוא ; Num.19.12 הוא יתחטא בו ביום השלישי וביום השביעי יטהר ואם לא יתחטא ביום השלישי וביום השביעי לא יטהר ; Num.19.17 ולקחו לטמא מעפר שרפת החטאת ונתן עליו מים חיים אל כלי ; Num.19.19 והזה הטהר על הטמא ביום השלישי וביום השביעי וחטאו ביום השביעי וכבס בגדיו ורחץ במים וטהר בערב (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 19 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM19.htm",
+    "accessed_utc": "2026-12-31T12:21:22Z",
+    "excerpt": "3 εἰς τόπον καθαρὸν ; 9 ὕδωρ ῥαντισμοῦ ἅγνισμά ἐστι. ; 12 Οὗτος ἁγνισθήσεται τῇ ἡμέρᾳ τῇ τρίτῃ καὶ τῇ ἡμέρᾳ τῇ ἑβδόμῃ, καὶ καθαρὸς ἔσται ; 19 καὶ ἀκάθαρτος ἔσται ἕως ἑσπέρας. ; 21 Καὶ ἔσται ὑμῖν νόμιμον αἰώνιον",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "본문의 글자는 모든 절에서 MT를 따른다. 12절은 MT의 악센트와 19절, 열어 본 칠십인역에 맞게 두 날을 함께 읽고, 달리 끊는 이해를 각주에 둔다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "19:12 악센트에 관한 설명이 거꾸로임",
+    "19:9 각주 ko/en",
+    "19:19 ko 조건"
+   ],
+   "fixed": [
+    "패킷의 악센트를 확인하고 모두 고침",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "19:12 악센트",
+    "19:20 ko에 까닭을 더함",
+    "19:19 ko",
+    "19:18 ko \"칼에\"",
+    "19:17 ko \"담고\"",
+    "19:13 ko와 노트",
+    "19:16 ko",
+    "19:9 각주"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.19.1",
+   "hebrew_sha256": "940742080c8783db0a7a475a03fcfd88f28d3bd374e6e5e64dac3565c3dbf5d9",
+   "translations": {
+    "ko": "여호와께서 모세와 아론에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses and to Aaron, saying,"
+   },
+   "reason_ko": "새 단락을 여는 말씀 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.2",
+   "hebrew_sha256": "bf5613ae90d0c73125ae832d01bcd2e3b27e047488bf33ba6b0c9f37a34b4a53",
+   "translations": {
+    "ko": "\"이것은 여호와께서 명령하신 율법의 규례이다. 이스라엘 자손에게 말하여, 온전하여 흠이 없고 멍에를 멘 적이 없는 붉은 암소를 너에게 끌어오게 하여라.",
+    "en": "\"This is the statute of the law that YHWH has commanded: Tell the children of Israel to bring you a red cow without blemish, in which there is no defect and on which no yoke has come."
+   },
+   "reason_ko": "חקת התורה는 \"율법의 규례\"이다. 암소의 네 조건(붉음, 온전함, 흠 없음, 멍에를 메지 않음)을 모두 옮겼다.",
+   "strongest_objection_ko": "פרה의 나이는 본문에 없다. אדמה는 붉은 갈색을 가리킬 수 있다.",
+   "current_opinion_ko": "\"암소/cow\", \"붉은/red\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.3",
+   "hebrew_sha256": "fe5865c7c4fd5c215ae2b131391d183f4fc4896f1cdfba9897b5cd3caba39113",
+   "translations": {
+    "ko": "너희는 그것을 제사장 엘르아살에게 주어라. 그것을 진영 밖으로 끌어내어, 그의 앞에서 잡아야 한다.",
+    "en": "You are to give it to Eleazar the priest, and it is to be brought outside the camp and slaughtered before him."
+   },
+   "reason_ko": "\"끌어내다\"와 \"잡다\"는 히브리어에서 단수 능동이나 주어가 밝혀지지 않아, 주어를 드러내지 않고 옮겼다.",
+   "strongest_objection_ko": "\"그가 끌어내다\"의 주어가 엘르아살일 수 있다.",
+   "current_opinion_ko": "\"그의 앞에서\" 잡으므로 잡는 이는 다른 사람으로 이해한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.4",
+   "hebrew_sha256": "7a50569a4485408082c8455de2ca868fd107500c911a6e52d0d77452456dc2db",
+   "translations": {
+    "ko": "제사장 엘르아살은 손가락에 그 피를 얼마쯤 찍어, 회막 앞쪽을 향하여 그 피를 일곱 번 뿌려야 한다.",
+    "en": "Eleazar the priest is to take some of its blood with his finger and sprinkle some of its blood seven times toward the front of the tent of meeting."
+   },
+   "reason_ko": "הזה는 레 4:6의 \"뿌리다/sprinkle\"와 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.5",
+   "hebrew_sha256": "f181f7adb40a458a142f3b160d95113d8f2ecb53216a870f523aa958d60d2cb2",
+   "translations": {
+    "ko": "그가 보는 앞에서 그 암소를 태워야 한다. 그 가죽과 고기와 피를 똥과 함께 태워야 한다.",
+    "en": "The cow is to be burned in his sight; its hide, its flesh and its blood, together with its dung, are to be burned."
+   },
+   "reason_ko": "שׂרף는 \"태우다/burn\"로, 제단에서 \"살라 연기로 올리다\"와 다른 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.6",
+   "hebrew_sha256": "06184790a0c6e48b2ed5754222bafe6d97c9b24719277788c48b8208f60c42cf",
+   "translations": {
+    "ko": "제사장은 백향목과 우슬초와 진홍색 실을 가져다가, 암소를 태우는 불 가운데 던져야 한다.",
+    "en": "The priest is to take cedar wood, hyssop and scarlet yarn and throw them into the midst of the burning of the cow."
+   },
+   "reason_ko": "세 가지 재료는 레 14:4, 6과 같다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.7",
+   "hebrew_sha256": "137ad10a413e5971d0f922b13e6108724fed53528f54950314c2192ed8100310",
+   "translations": {
+    "ko": "제사장은 자기 옷을 빨고 물로 몸을 씻어야 한다. 그런 뒤에 진영에 들어갈 수 있으나, 제사장은 저녁까지 부정하다.",
+    "en": "Then the priest is to wash his clothes and bathe his body in water, and after that he may come into the camp; but the priest will be unclean until evening."
+   },
+   "reason_ko": "정결 절차의 말은 레위기와 맞춘다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.8",
+   "hebrew_sha256": "b0567413ee57f8f9a0adf12c53f22efdbbf4de4c7f6cc6c6accbd870f1a69c11",
+   "translations": {
+    "ko": "암소를 태운 사람도 물로 자기 옷을 빨고 물로 몸을 씻어야 하며, 저녁까지 부정하다.",
+    "en": "The one who burned it is also to wash his clothes in water and bathe his body in water, and he will be unclean until evening."
+   },
+   "reason_ko": "\"물로\"가 두 번 나오는 것을 살렸다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.9",
+   "hebrew_sha256": "911a5fa3e22724568f6898abebed1e4f40c6713e4a4dbe4ced8d8c6ab7cba5f6",
+   "translations": {
+    "ko": "정결한 사람이 그 암소의 재를 모아 진영 밖 정결한 곳에 놓아두어야 한다. 그것은 이스라엘 자손의 회중을 위하여, 부정을 씻는 물에 쓰도록 간직될 것이다. 그것은 속죄제물이다.",
+    "en": "A man who is clean is to gather the ashes of the cow and place them outside the camp in a clean place, and they are to be kept for the congregation of the children of Israel for the water for impurity. It is a sin offering."
+   },
+   "reason_ko": "מי נדה는 글자대로 \"부정의 물\"로, 부정을 없애는 데 쓰는 물이다. חטאת는 앞의 번역과 같이 \"속죄제물/sin offering\"이다.",
+   "strongest_objection_ko": "חטאת는 여기서 \"정결하게 하는 것\"이라는 뜻이 더 알맞을 수 있다.",
+   "current_opinion_ko": "용어를 맞추고 각주로 알린다.",
+   "reconsider_if_ko": "חטאת를 책 전체에서 다시 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"정결하게 하는 제물\". 17절도 같다.",
+     "en": "Or \"purification offering\"; so too in verse 17."
+    },
+    {
+     "ko": "\"부정을 씻는 물\"은 히브리어로 \"부정의 물\"이다. 13, 20, 21절도 같다.",
+     "en": "Hebrew \"water of impurity,\" that is, water used to remove impurity; so too in verses 13, 20 and 21."
+    }
+   ]
+  },
+  {
+   "id": "Num.19.10",
+   "hebrew_sha256": "9b7d598d0d02a434bdeb06012a5733d980cf91007650c7c38eac7e5e7435b9bc",
+   "translations": {
+    "ko": "암소의 재를 모은 사람은 자기 옷을 빨아야 하며, 저녁까지 부정하다. 이것은 이스라엘 자손과 그들 가운데 머물러 사는 나그네에게 영원한 규례가 될 것이다.",
+    "en": "The one who gathered the ashes of the cow is to wash his clothes, and he will be unclean until evening. It will be a perpetual statute for the children of Israel and for the sojourner who sojourns among them."
+   },
+   "reason_ko": "정결하게 하는 재를 다룬 사람이 부정하게 되는 것을 그대로 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.11",
+   "hebrew_sha256": "f72630776209a9419c60b17a3e9acd7d6762b0e71fb84fcf7feeb3855dea6858",
+   "translations": {
+    "ko": "죽은 사람, 곧 어떤 사람의 주검이든 만지는 사람은 이레 동안 부정하다.",
+    "en": "Whoever touches a dead person, the corpse of any human being, will be unclean for seven days."
+   },
+   "reason_ko": "נפשׁ אדם은 여기서 \"사람의 주검\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.12",
+   "hebrew_sha256": "631e0cbe6870832e56d598d3c4b4847a582750019e824000cfcc46634640a134",
+   "translations": {
+    "ko": "그는 셋째 날과 일곱째 날에 그것으로 자기를 정결하게 하여야 정결하게 된다. 셋째 날과 일곱째 날에 자기를 정결하게 하지 않으면, 정결하게 되지 않는다.",
+    "en": "He is to purify himself with it on the third day and on the seventh day, and he will be clean. But if he does not purify himself on the third day and on the seventh day, he will not be clean."
+   },
+   "reason_ko": "התחטא는 חטאת와 같은 어근으로 \"자기를 정결하게 하다/purify himself\"이다. בו(\"그것으로\")는 9절의 재와 물을 가리킨다.",
+   "strongest_objection_ko": "앞부분을 달리 끊어 \"셋째 날에 정결하게 하면 일곱째 날에 정결하게 된다\"로 읽을 수도 있다.",
+   "current_opinion_ko": "MT의 악센트와 19절에 맞추어 두 날 모두 정결하게 하는 날로 읽는다. 열어 본 칠십인역도 그러하다.",
+   "reconsider_if_ko": "달리 끊는 이해를 뒷받침할 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"셋째 날에 자기를 정결하게 하면 일곱째 날에 정결하게 된다. 셋째 날에 … 하지 않으면 일곱째 날에 정결하게 되지 않는다\".",
+     "en": "Or \"If he purifies himself on the third day, he will be clean on the seventh day; but if he does not purify himself on the third day, he will not be clean on the seventh day.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.19.13",
+   "hebrew_sha256": "d8c3c26ab291101e74ea6d48764879e14cb14cab7ef66edc02d905bbb7efd0c1",
+   "translations": {
+    "ko": "죽은 사람, 곧 죽은 어떤 사람의 주검이든 만지고도 자기를 정결하게 하지 않는 사람은 누구든지 여호와의 성막을 부정하게 하는 것이다. 그 사람은 이스라엘에서 끊어질 것이다. 부정을 씻는 물이 그에게 뿌려지지 않았으므로 그는 부정하며, 그의 부정이 아직 그에게 있다.",
+    "en": "Whoever touches a dead person, the corpse of a human being who has died, and does not purify himself, has defiled the tabernacle of YHWH. That person will be cut off from Israel. Because the water for impurity was not splashed on him, he will be unclean; his uncleanness is still on him."
+   },
+   "reason_ko": "זרק는 앞의 \"뿌리다/splash\"이며, 4절의 הזה와 다른 말이다. 이 구별은 en에만 드러나고 ko는 둘 다 \"뿌리다\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.14",
+   "hebrew_sha256": "0df55d878305f9e47d5a68ea4cbadecd730156094cb374a92e1738b913c99631",
+   "translations": {
+    "ko": "율법은 이러하다. 사람이 천막 안에서 죽으면, 그 천막에 들어가는 사람과 천막 안에 있는 사람은 모두 이레 동안 부정하다.",
+    "en": "This is the law: when a person dies in a tent, everyone who comes into the tent and everyone who is in the tent will be unclean for seven days."
+   },
+   "reason_ko": "천막 안의 죽음에 관한 규정이다.",
+   "strongest_objection_ko": "כל אשׁר באהל은 천막 안의 물건까지 가리킬 수 있다.",
+   "current_opinion_ko": "이레 동안의 부정이 사람에게 해당하는 것으로 읽는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"천막 안에 있는 모든 것은\".",
+     "en": "Or \"everything that is in the tent.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.19.15",
+   "hebrew_sha256": "0b3b3da6c2555c92353b740b570a81ae113624d263d25cdb34e9a501dedba3ad",
+   "translations": {
+    "ko": "뚜껑을 덮어 잡아매지 않은 열린 그릇은 모두 부정하다.",
+    "en": "And every open vessel, which has no cover fastened on it, is unclean."
+   },
+   "reason_ko": "צמיד פתיל은 \"덮어 잡아맨 덮개\"로 이해하였다.",
+   "strongest_objection_ko": "두 낱말의 관계가 뚜렷하지 않다.",
+   "current_opinion_ko": "\"덮어 잡아매다/cover fastened\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.16",
+   "hebrew_sha256": "f3f4caf46e085287c54e19490eb4dd541a753a140751cc304bd080fc1d8f89f7",
+   "translations": {
+    "ko": "들판에서 칼에 죽은 사람이나 다른 죽은 사람이나 사람의 뼈나 무덤을 만지는 사람은 누구든지 이레 동안 부정하다.",
+    "en": "And whoever in the open field touches one slain by the sword, or one who has died, or a human bone, or a grave, will be unclean for seven days."
+   },
+   "reason_ko": "만지는 대상 네 가지를 모두 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.17",
+   "hebrew_sha256": "e632850f82fdae580732680f9e4e0677bd241235a3cfd2f6790b6d30c7d89b22",
+   "translations": {
+    "ko": "그 부정한 사람을 위하여, 태운 속죄제물의 재를 얼마쯤 가져다가, 그릇에서 그 위에 샘물을 부어야 한다.",
+    "en": "For the unclean person they are to take some of the ashes of the burnt sin offering, and fresh water is to be put on them in a vessel."
+   },
+   "reason_ko": "מים חיים은 레 14:6과 같이 \"샘물/fresh water\"이다. 여기서 재는 עפר(\"흙, 먼지\")로, 9절의 אפר와 다른 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"샘물\"은 히브리어로 \"살아 있는 물\", 곧 흐르는 물이다.",
+     "en": "Hebrew \"living water,\" that is, running water."
+    }
+   ]
+  },
+  {
+   "id": "Num.19.18",
+   "hebrew_sha256": "b26409afb973ad7c6090a662e8df9bb3dccba3fe2f8e377b19da716beb3301f4",
+   "translations": {
+    "ko": "정결한 사람이 우슬초를 가져다가 그 물에 담갔다가, 천막과 모든 그릇과 거기 있던 사람들에게 뿌리고, 뼈나 죽임당한 사람이나 다른 죽은 사람이나 무덤을 만진 사람에게 뿌려야 한다.",
+    "en": "A man who is clean is to take hyssop and dip it in the water, and sprinkle it on the tent and on all the vessels and on the persons who were there, and on the one who touched the bone or the slain or the dead or the grave."
+   },
+   "reason_ko": "14절과 16절의 경우를 함께 다룬다. חלל은 16절에서 \"칼에 죽은 사람\"이며 여기서는 \"칼에\"가 없어 \"죽임당한 사람\"으로 옮겼다.",
+   "strongest_objection_ko": "ko의 \"다른\"은 보충한 말이다.",
+   "current_opinion_ko": "앞의 죽임당한 사람과 구별하려고 넣는다. 16절도 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.19",
+   "hebrew_sha256": "fea8970dfd3ca80567cca6c30d017942c12145cbdc2d076a953c683539a279db",
+   "translations": {
+    "ko": "정결한 사람이 셋째 날과 일곱째 날에 부정한 사람에게 뿌려야 한다. 이렇게 일곱째 날에 그를 정결하게 하여야 한다. 그 사람은 자기 옷을 빨고 물로 씻어야 하며, 저녁에 정결하게 된다.",
+    "en": "The clean person is to sprinkle the unclean person on the third day and on the seventh day. So he is to purify him on the seventh day, and that person is to wash his clothes and bathe in water, and he will be clean in the evening."
+   },
+   "reason_ko": "חטאו는 \"그를 정결하게 하다\"로 12절과 같은 어근이다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 끝을 \"저녁까지 부정하다\"(ἀκάθαρτος ἔσται ἕως ἑσπέρας)로 읽는다. 옷을 빠는 이가 뿌린 사람일 수도 있다.",
+   "current_opinion_ko": "부정하던 사람이 씻는 것으로 읽고 MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.20",
+   "hebrew_sha256": "21cec354cae3a96e7f905b31d93fe3878164f123f2299d4bec338e3aedabbc61",
+   "translations": {
+    "ko": "그러나 부정하게 되고도 자기를 정결하게 하지 않는 사람은 총회 가운데서 끊어질 것이다. 그가 여호와의 성소를 부정하게 하였기 때문이다. 부정을 씻는 물이 그에게 뿌려지지 않았다. 그는 부정하다.",
+    "en": "But a man who becomes unclean and does not purify himself, that person will be cut off from among the assembly, for he has defiled the sanctuary of YHWH. The water for impurity has not been splashed on him; he is unclean."
+   },
+   "reason_ko": "13절과 짝을 이루며 \"성막\" 대신 \"성소\", \"이스라엘\" 대신 \"총회\"를 쓴다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.19.21",
+   "hebrew_sha256": "91b08af8439bc3093ff7d3bc6aa5f4d37d3111863906241d8635901d0fbec542",
+   "translations": {
+    "ko": "이것은 그들에게 영원한 규례가 될 것이다. 부정을 씻는 물을 뿌린 사람은 자기 옷을 빨아야 하고, 부정을 씻는 물을 만진 사람은 저녁까지 부정하다.",
+    "en": "It will be a perpetual statute for them. The one who sprinkles the water for impurity is to wash his clothes, and the one who touches the water for impurity will be unclean until evening."
+   },
+   "reason_ko": "10절과 같은 \"영원한 규례\"로 마무리한다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"너희에게\"(ὑμῖν)이다.",
+   "current_opinion_ko": "MT의 \"그들에게\"를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "패킷의 원본 XML에 이 절의 낱말 형태에 관한 편집 주가 있다. BHS와 같은 꼴을 지켰다는 내용이며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.19.22",
+   "hebrew_sha256": "d6c17585a22a399eebdadd4626e8c6f3b15468c832c5c0524f9251667c6770dd",
+   "translations": {
+    "ko": "부정한 사람이 만지는 것은 무엇이든 부정하게 되고, 그것을 만지는 사람도 저녁까지 부정하게 된다.\"",
+    "en": "Whatever the unclean person touches will become unclean, and the person who touches it will become unclean until evening.\""
+   },
+   "reason_ko": "부정이 옮는 두 단계를 말한다.",
+   "strongest_objection_ko": "\"만지는 사람\"의 목적어가 히브리어에 없어, 부정한 사람을 만지는 것일 수도 있다.",
+   "current_opinion_ko": "\"그것을/it\"을 보충한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
