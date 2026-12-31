@@ -1,0 +1,415 @@
+{
+ "unit_id": "num.15.1-21",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:24:38Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.15.1-21.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.15.4",
+    "question_ko": "열어 본 칠십인역에는 \"에바의\"(τοῦ οἰφί)가 더 있다."
+   },
+   {
+    "verses": "Num.15.5-6",
+    "question_ko": "열어 본 칠십인역은 5절 끝에 \"주께 향기로운 냄새인 제물\"을, 6절에 \"번제물이나 제물로 드릴 때\"를 더한다."
+   },
+   {
+    "verses": "Num.15.14-15",
+    "question_ko": "MT \"총회\"(הקהל)는 15절의 첫말이나, 열어 본 칠십인역은 14절 끝에 \"회중이 주께 그렇게 할 것이다\"(ἡ συναγωγὴ)로 읽는다."
+   },
+   {
+    "verses": "Num.15.20-21",
+    "question_ko": "MT ערסתכם의 뜻은 확실하지 않다. 열어 본 칠십인역은 \"반죽\"(φυράματος)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:22:57.004779+00:00",
+    "excerpt": "Num.15.4 והקריב המקריב קרבנו ליהוה מנחה סלת עשרון בלול ברבעית ההין שמן ; Num.15.14 וכי יגור אתכם גר או אשר בתוככם לדרתיכם ועשה אשה ריח ניחח ליהוה כאשר תעשו כן יעשה ; Num.15.15 הקהל חקה אחת לכם ולגר הגר חקת עולם לדרתיכם ככם כגר יהיה לפני יהוה ; Num.15.20 ראשית ערסתכם חלה תרימו תרומה כתרומת גרן כן תרימו אתה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 15 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM15.htm",
+    "accessed_utc": "2026-12-31T12:11:18Z",
+    "excerpt": "4 θυσίαν σεμιδάλεως δέκατον τοῦ οἰφί ; 5 κάρπωμα ὀσμὴν εὐωδίας τῷ Κυρίῳ. ; 6 ὅταν ποιῆτε αὐτὸν εἰς ὁλοκαύτωμα ἢ εἰς θυσίαν ; 14 οὕτω ποιήσει ἡ συναγωγὴ Κυρίῳ. ; 20 Ἄρτον ἀφοριεῖτε ἀφαίρεμα αὐτό ; 21 ἀπαρχὴν φυράματος ὑμῶν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 15절의 절 나눔 차이와 20절의 드문 말은 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "15:20 en 부분 표현",
+    "15:21 각주가 20절에만 있음",
+    "15:6, 9 에바 보충 표시",
+    "15:14 노트 \"잠시\"",
+    "15:3 ko 조건이 겹침"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "4절 각주에 더함",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "15:20 en",
+    "15:20 \"둥근\"의 근거",
+    "15:20 칠십인역 절 표시",
+    "15:4/19 \"예물\"이 두 낱말을 옮김",
+    "15:14 노트와 다른 이해",
+    "15:3 ko",
+    "15:11 en \"young goats\"",
+    "15:15 en \"with you\"",
+    "15:16 ko \"같은\"",
+    "15:3 반론이 반론이 아님"
+   ],
+   "fixed": [
+    "고침",
+    "빼고 노트를 고침",
+    "고침",
+    "각주로 구별함",
+    "고침",
+    "고침",
+    "고침",
+    "뺌",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.15.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락을 여는 말씀 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.2",
+   "hebrew_sha256": "d55c1136f6185e854d1508812a530944362db1414ff2eaa0b1d9107cb6e641a4",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 이렇게 말하여라. '내가 너희에게 주는 땅, 너희가 살 땅에 너희가 들어가서,",
+    "en": "\"Speak to the children of Israel and say to them: When you come into the land where you are to live, which I am giving you,"
+   },
+   "reason_ko": "14장의 심판 바로 뒤에 땅에 들어갈 때의 규정이 나온다. 3절까지 한 문장이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.3",
+   "hebrew_sha256": "95d28ee3a0202c3786c07e81bfb9a56260485b450e8305f0ca7558227885035e",
+   "translations": {
+    "ko": "여호와께 향기로운 냄새가 되도록 소 떼나 양 떼 가운데서 살라 바치는 제물을, 곧 서원을 채우려고 하거나 스스로 원하여 드리거나 너희의 정해진 절기에 드리는 번제물이나 다른 제물을 여호와께 드리려고 하면,",
+    "en": "and you make an offering by fire to YHWH, a burnt offering or a sacrifice, to fulfill a vow or as a freewill offering or at your appointed times, to make a pleasing aroma to YHWH, from the herd or from the flock,"
+   },
+   "reason_ko": "제사 용어는 레위기의 번역과 맞춘다. 제물의 두 종류, 드리는 세 경우, 가축의 두 종류를 모두 옮겼다.",
+   "strongest_objection_ko": "זבח는 그냥 \"제물\"이며, ko의 \"다른\"은 번제물과 구별하려고 더한 말이다.",
+   "current_opinion_ko": "레 17:8과 같이 \"다른 제물/sacrifice\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"살라 바치는 제물\"로 옮긴 히브리어는 불과 상관없이 \"선물\"을 뜻할 수도 있다. 이 장의 다른 곳도 같다.",
+     "en": "The Hebrew for \"offering by fire\" may simply mean \"gift\"; so also elsewhere in this chapter."
+    },
+    {
+     "ko": "\"서원을 채우려고\"는 또는 \"특별한 서원을 하여\". 8절도 같다.",
+     "en": "Or \"to make a special vow\"; so too in verse 8."
+    }
+   ]
+  },
+  {
+   "id": "Num.15.4",
+   "hebrew_sha256": "a831fe64d57518c69decc674b9d75fa4ef46e0cd894946450fcba8e7de2ff416",
+   "translations": {
+    "ko": "예물을 드리는 사람은 여호와께, 기름 사분의 일 힌을 섞은 고운 가루 십분의 일 에바를 곡식 제물로 드려야 한다.",
+    "en": "the one who presents his offering is to present to YHWH a grain offering of a tenth of an ephah of fine flour mixed with a quarter of a hin of oil."
+   },
+   "reason_ko": "어린 양 한 마리에 따르는 곡식 제물이다. 출 29:40과 양이 같다.",
+   "strongest_objection_ko": "\"에바\"는 히브리어에 없다.",
+   "current_opinion_ko": "출 29:40과 같이 에바를 보충한다. 열어 본 칠십인역에도 \"에바의\"(τοῦ οἰφί)가 있다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 \"십분의 일\". 에바의 십분의 일로 본다. 6절과 9절도 같다.",
+     "en": "Hebrew \"a tenth,\" understood as a tenth of an ephah; so too in verses 6 and 9."
+    }
+   ]
+  },
+  {
+   "id": "Num.15.5",
+   "hebrew_sha256": "a40e6fd46810b04ca82c7574106e6853fa744fc26316e433778507f2b6ff8f2f",
+   "translations": {
+    "ko": "또 부어 드리는 제물로 포도주 사분의 일 힌을, 번제물이나 다른 제물에 곁들여, 어린 양 한 마리마다 마련하여라.",
+    "en": "And you are to prepare wine for the drink offering, a quarter of a hin, with the burnt offering or for the sacrifice, for each lamb."
+   },
+   "reason_ko": "동사가 2인칭 단수로 바뀐다. 가축이 커질수록 양이 늘어나는 목록의 첫 단계이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.6",
+   "hebrew_sha256": "74f8253483913b9918e84deda1cd7593a511117854106cb099d1515c6a623fb8",
+   "translations": {
+    "ko": "숫양의 경우에는, 기름 삼분의 일 힌을 섞은 고운 가루 십분의 이 에바를 곡식 제물로 마련하여라.",
+    "en": "Or for a ram, you are to prepare a grain offering of two-tenths of an ephah of fine flour mixed with a third of a hin of oil."
+   },
+   "reason_ko": "목록의 둘째 단계이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.7",
+   "hebrew_sha256": "d4cf14069e05662a99c29af69f37cf5e821c317ff302a3f46863476604ea5138",
+   "translations": {
+    "ko": "부어 드리는 제물로는 포도주 삼분의 일 힌을 드려라. 여호와께 향기로운 냄새이다.",
+    "en": "And for the drink offering you are to present a third of a hin of wine, a pleasing aroma to YHWH."
+   },
+   "reason_ko": "끝말은 3절의 향기로운 냄새를 되풀이한다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.8",
+   "hebrew_sha256": "35e8c5ab4a6f5cbc5fc94f297aa39ff28ad43a32ad2c64a4c6820584d0303cc9",
+   "translations": {
+    "ko": "네가 서원을 채우려고 하거나 화목제물로, 수송아지를 번제물이나 다른 제물로 여호와께 드리려고 하면,",
+    "en": "And when you prepare a young bull as a burnt offering or a sacrifice, to fulfill a vow or as peace offerings to YHWH,"
+   },
+   "reason_ko": "목록의 셋째 단계이다. בן בקר는 \"소 떼의 새끼\"로 레 1:5와 같이 어린 수소를 가리킨다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.9",
+   "hebrew_sha256": "6a1595660144e7ee7cd2ab564c259207ed685a25c50bbbf2e83dce8e88bc1fc0",
+   "translations": {
+    "ko": "그 수송아지에 곁들여, 기름 반 힌을 섞은 고운 가루 십분의 삼 에바를 곡식 제물로 드려야 한다.",
+    "en": "there is to be presented with the young bull a grain offering of three-tenths of an ephah of fine flour mixed with half a hin of oil."
+   },
+   "reason_ko": "동사는 3인칭 단수(והקריב)로 바뀌며, 주어가 밝혀지지 않아 en은 수동으로 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.10",
+   "hebrew_sha256": "69c3739bc42154ad56a533939720b7b7c02d93140837504b255f404c0e5de461",
+   "translations": {
+    "ko": "부어 드리는 제물로는 포도주 반 힌을 드려라. 이것은 살라 바치는 제물이며, 여호와께 향기로운 냄새이다.",
+    "en": "And for the drink offering you are to present half a hin of wine, an offering by fire, a pleasing aroma to YHWH."
+   },
+   "reason_ko": "7절과 같은 틀에 \"살라 바치는 제물\"이 더해진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.11",
+   "hebrew_sha256": "c6f8c224d49315872605a198c077c43e97141cd34ae90e028ca77aec6c2594fb",
+   "translations": {
+    "ko": "소 한 마리마다, 숫양 한 마리마다, 양이나 염소 한 마리마다 이렇게 하여야 한다.",
+    "en": "So it is to be done for each bull, or for each ram, or for each one of the flock, sheep or goat."
+   },
+   "reason_ko": "4-10절을 묶는 말이다. שׂה는 양이나 염소 한 마리를 가리킨다.",
+   "strongest_objection_ko": "שׂה는 5절의 어린 양과 이어지므로 \"새끼\"로 볼 수도 있다.",
+   "current_opinion_ko": "나이를 정하지 않고 \"한 마리\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.12",
+   "hebrew_sha256": "68c02d021b8ac5268f1a7e9c6638dfb29ae022fb480fcb37dc5e1ca4b6895ff6",
+   "translations": {
+    "ko": "너희가 마련하는 수가 얼마이든, 그 수에 따라 한 마리마다 이렇게 하여라.",
+    "en": "According to the number that you prepare, so you are to do for each one, according to their number."
+   },
+   "reason_ko": "\"수에 따라\"가 두 번 나오며 ko는 \"수가 얼마이든, 그 수에 따라\"에 담았다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.13",
+   "hebrew_sha256": "5683c6e085066386513ddcd98c00b4a4e3c7461e9f963c909791e3e055573e3a",
+   "translations": {
+    "ko": "그 땅에서 난 사람은 누구나, 여호와께 향기로운 냄새인 살라 바치는 제물을 드릴 때에 이것들을 이렇게 하여야 한다.",
+    "en": "Everyone who is native is to do these things in this way, in presenting an offering by fire, a pleasing aroma to YHWH."
+   },
+   "reason_ko": "אזרח는 \"그 땅에서 난 사람/native\"으로 앞의 번역과 맞춘다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.14",
+   "hebrew_sha256": "c43dc960559c1b075c73260fde8779da2fee60b7a18c979891b01cd8349c566f",
+   "translations": {
+    "ko": "너희와 함께 머물러 사는 나그네나 대대로 너희 가운데 있는 사람이 여호와께 향기로운 냄새인 살라 바치는 제물을 드리려고 하면, 너희가 하는 대로 그도 하여야 한다.",
+    "en": "And if a sojourner sojourns with you, or anyone who is among you throughout your generations, and he makes an offering by fire, a pleasing aroma to YHWH, just as you do, so he is to do."
+   },
+   "reason_ko": "머물러 사는 나그네와 여러 대에 걸쳐 함께 사는 사람을 모두 말한다.",
+   "strongest_objection_ko": "\"대대로\"는 그 사람이 산 기간이 아니라 이 규정이 이어지는 기간을 가리킬 수도 있다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.15",
+   "hebrew_sha256": "502018cf49e045a0bfde02d25633353bf77b6d2e1515e77a39991085db936bff",
+   "translations": {
+    "ko": "총회에는, 너희에게나 머물러 사는 나그네에게나 한 가지 규례가 있다. 이것은 너희가 대대로 지킬 영원한 규례이다. 여호와 앞에서는 나그네도 너희와 같을 것이다.",
+    "en": "As for the assembly, there is one statute for you and for the sojourner who sojourns, a perpetual statute throughout your generations. You and the sojourner will be alike before YHWH."
+   },
+   "reason_ko": "הקהל은 문장 앞에 따로 놓인 말이다. \"너희처럼 나그네도\"는 둘이 같다는 뜻이다.",
+   "strongest_objection_ko": "הקהל을 14절 끝에 붙일 수도 있으며, 열어 본 칠십인역이 그러하다(ἡ συναγωγὴ).",
+   "current_opinion_ko": "MT의 절 나눔을 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에서는 \"총회\"가 14절의 끝에 붙어 있다.",
+     "en": "In the Septuagint text consulted, \"the assembly\" belongs to the end of verse 14."
+    }
+   ]
+  },
+  {
+   "id": "Num.15.16",
+   "hebrew_sha256": "46f2b9f75a4b612e2e9999cf77da77bf00a5621d502eaebc35875024bcf0e517",
+   "translations": {
+    "ko": "너희에게나 너희와 함께 머물러 사는 나그네에게나 한 가지 법과 한 가지 법규가 있을 것이다.'\"",
+    "en": "One law and one rule there will be for you and for the sojourner who sojourns with you.\""
+   },
+   "reason_ko": "תורה는 \"법/law\", משׁפט는 9:14과 같이 \"법규/rule\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.17",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 말씀 단락이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.18",
+   "hebrew_sha256": "81f87004a6aae54e00275566f4c5735ec0f12e61d2a88cc596e7d8f86ef845f6",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 이렇게 말하여라. '내가 너희를 데려가는 땅에 너희가 들어가서,",
+    "en": "\"Speak to the children of Israel and say to them: When you come into the land to which I am bringing you,"
+   },
+   "reason_ko": "2절과 같은 틀이며 19절로 이어진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.19",
+   "hebrew_sha256": "b8f3d463ac4915364bee55587610eb8f6f10f88a9ca9aa751c495c558cd49b66",
+   "translations": {
+    "ko": "그 땅의 양식을 먹을 때에, 여호와께 예물을 떼어 올려라.",
+    "en": "and you eat of the bread of the land, you are to lift out a contribution to YHWH."
+   },
+   "reason_ko": "תרומה는 앞의 번역과 같이 \"예물/contribution\"이다. 같은 어근의 동사 הרים은 \"떼어 올리다/lift out\"으로 옮겼다.",
+   "strongest_objection_ko": "\"빵\"과 \"양식\"은 같은 히브리어이다.",
+   "current_opinion_ko": "ko는 \"양식\", en은 bread로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"예물\"로 옮긴 말(트루마)은 떼어 올려 바치는 몫이며, 4절의 \"예물\"(코르반)과 다른 말이다.",
+     "en": "Hebrew terumah, a portion lifted out and given; it is not the word for \"offering\" in verse 4."
+    }
+   ]
+  },
+  {
+   "id": "Num.15.20",
+   "hebrew_sha256": "26db16d6f148dfbc8977d5d76fb6998342a20d78b57eed45706d30c4532d8985",
+   "translations": {
+    "ko": "너희 반죽의 첫 몫으로 빵 한 덩이를 예물로 떼어 올려라. 타작마당의 예물처럼 그것을 떼어 올려라.",
+    "en": "As the first of your dough you are to lift out a loaf as a contribution; like the contribution from the threshing floor, so you are to lift it out."
+   },
+   "reason_ko": "חלה는 제물로 쓰는 빵 덩이이다. 21절과 함께 \"첫 몫\"이 되풀이된다.",
+   "strongest_objection_ko": "ערסה의 뜻은 확실하지 않으며 \"굵게 빻은 가루\"로 보기도 한다.",
+   "current_opinion_ko": "열어 본 칠십인역(21절 φυράματος)과 맞게 \"반죽\"으로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "ערסה의 뜻에 관한 더 나은 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"반죽\"으로 옮긴 히브리어의 뜻은 확실하지 않다. \"굵게 빻은 가루\"로 이해하기도 한다. 21절도 같다.",
+     "en": "The meaning of the Hebrew for \"dough\" is uncertain; it is also understood as \"coarse meal.\" So too in verse 21."
+    }
+   ]
+  },
+  {
+   "id": "Num.15.21",
+   "hebrew_sha256": "acc1da9d819b84e7070d2fa39b0b98685e20a36153bf1a584be35662b84173b0",
+   "translations": {
+    "ko": "너희 반죽의 첫 몫에서 예물을 떼어 대대로 여호와께 드려라.",
+    "en": "From the first of your dough you are to give a contribution to YHWH throughout your generations."
+   },
+   "reason_ko": "20절을 마무리하는 되풀이이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
