@@ -1,0 +1,339 @@
+{
+ "unit_id": "num.3.18-34",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:46:36Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.3.18-34.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.3.24",
+    "question_ko": "MT \"라엘\"에서 열어 본 칠십인역은 \"다엘\"(Δαήλ)이다."
+   },
+   {
+    "verses": "Num.3.26",
+    "question_ko": "MT \"성막과 제단을 둘러싼\"에서 열어 본 칠십인역은 \"성막에 있는\"(τῆς οὔσης ἐπὶ τῆς σκηνῆς)이고, \"그 줄들\" 자리에 \"그 모든 일의 나머지\"(τὰ κατάλοιπα)가 있다."
+   },
+   {
+    "verses": "Num.3.28",
+    "question_ko": "22, 28, 34절의 합 22,300이 39절의 총수 22,000과 맞지 않는다. 28절의 \"육백\"이 본디 \"삼백\"이었는지가 문제이다. 열어 본 칠십인역은 MT와 같이 8,600이다. 칠십인역의 다른 사본에 \"삼백\"이 있는지는 확인하지 않았다."
+   },
+   {
+    "verses": "Num.3.34",
+    "question_ko": "MT 6,200에서 열어 본 칠십인역은 6,050이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:44:18.379164+00:00",
+    "excerpt": "Num.3.24 ונשיא בית אב לגרשני אליסף בן לאל ; Num.3.26 וקלעי החצר ואת מסך פתח החצר אשר על המשכן ועל המזבח סביב ואת מיתריו לכל עבדתו ; Num.3.28 במספר כל זכר מבן חדש ומעלה שמנת אלפים ושש מאות שמרי משמרת הקדש ; Num.3.34 ופקדיהם במספר כל זכר מבן חדש ומעלה ששת אלפים ומאתים (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 3 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM03.htm",
+    "accessed_utc": "2026-12-31T04:38:17Z",
+    "excerpt": "22 Ἡ ἐπίσκεψις αὐτῶν κατὰ ἀριθμὸν παντὸς ἀρσενικοῦ ἀπὸ μηνιαίου καὶ ἐπάνω, ἡ ἐπίσκεψις αὐτῶν, ἑπτακισχίλιοι καὶ πεντακόσιοι. ; 24 Ἑλισὰφ υἱὸς Δαήλ. ; 26 τῆς οὔσης ἐπὶ τῆς σκηνῆς, καὶ τὰ κατάλοιπα πάντων τῶν ἔργων αὐτοῦ. ; 28 ὀκτακισχίλιοι καὶ ἑξακόσιοι ; 34 ἑξακισχίλιοι καὶ πεντήκοντα.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 28절의 수는 합계가 맞지 않아 옮겨 쓰다 생긴 잘못일 수 있으나, 고친 읽기를 담은 증거를 직접 보지 못했으므로 본문을 고치지 않고 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "3:31 ko \"성소에서 섬길 때\"",
+    "3:28 칠십인역 다른 사본은 확인하지 않음"
+   ],
+   "fixed": [
+    "고침",
+    "이문 항목에 적음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "3:31 ko",
+    "3:21, 27, 33 ko/en 시제",
+    "3:22 칠십인역 발췌 없음",
+    "3:30 설명의 주어가 모호함",
+    "3:29 ko \"남쪽 옆에\""
+   ],
+   "fixed": [
+    "고침",
+    "en을 고침",
+    "더함",
+    "고침",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.3.18",
+   "hebrew_sha256": "56f9d7eb681636b1991d6166ce5bd48f851a8b81a92f409eed8b9ae5976c1a48",
+   "translations": {
+    "ko": "게르손의 아들들의 이름은 그 가문대로 립니와 시므이이다.",
+    "en": "These are the names of the sons of Gershon by their clans: Libni and Shimei."
+   },
+   "reason_ko": "이름 표기는 출 6:17과 같다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.19",
+   "hebrew_sha256": "5466a2124d9cc7f4042ce247d69fababcdbed247aec2fc5c7e7a7a3f4e0e58e1",
+   "translations": {
+    "ko": "고핫의 아들들은 그 가문대로 아므람과 이스할과 헤브론과 웃시엘이다.",
+    "en": "The sons of Kohath by their clans: Amram and Izhar, Hebron and Uzziel."
+   },
+   "reason_ko": "이름 표기는 출 6:18과 같다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.20",
+   "hebrew_sha256": "dcd5c9c3a4a0a47f0322fd69e6bf8a2de900ec3eb582b20cad36ff6247c7b8f7",
+   "translations": {
+    "ko": "므라리의 아들들은 그 가문대로 말리와 무시이다. 이들이 조상의 집안에 따른 레위 사람의 가문들이다.",
+    "en": "The sons of Merari by their clans: Mahli and Mushi. These are the clans of the Levites by their ancestral houses."
+   },
+   "reason_ko": "이름 표기는 출 6:19과 같다. 뒤 문장은 18-20절 전체를 맺는다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.21",
+   "hebrew_sha256": "5ea174c96c7c0c59250a684e6ee6f271e29737c51e888b0f4d89c935a2eb3909",
+   "translations": {
+    "ko": "게르손에게는 립니 가문과 시므이 가문이 딸려 있다. 이들이 게르손 사람의 가문들이다.",
+    "en": "To Gershon belong the clan of the Libnites and the clan of the Shimeites; these are the clans of the Gershonites."
+   },
+   "reason_ko": "전치사 ל을 \"~에게 딸려 있다/belong\"로 풀었다.",
+   "strongest_objection_ko": "히브리어에는 동사가 없다.",
+   "current_opinion_ko": "한국어와 영어 문장을 이루려고 동사를 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.22",
+   "hebrew_sha256": "2baeb64536cfe094092991ff9da064a3573cf659fbc12123e26f51f64c2279a4",
+   "translations": {
+    "ko": "그들 가운데 점검을 받은 이들, 곧 태어난 지 한 달 이상 된 모든 남자를 센 수로 점검을 받은 이들은 칠천오백 명이었다.",
+    "en": "Those of them mustered, by the number of every male from a month old and up, those of them mustered were seven thousand five hundred."
+   },
+   "reason_ko": "두 번 나오는 פקדיהם \"점검받은 이들\"을 다 살린다.",
+   "strongest_objection_ko": "되풀이가 번역문에서 무겁다.",
+   "current_opinion_ko": "MT에 두 번 있으므로 그대로 둔다. 열어 본 칠십인역에도 두 번 있다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.23",
+   "hebrew_sha256": "40c5190ecf7b523be77dadd6855f4754e41cee3416ce00fc44aec4505e6140bb",
+   "translations": {
+    "ko": "게르손 사람의 가문들은 성막 뒤, 서쪽에 진을 쳐야 했다.",
+    "en": "The clans of the Gershonites were to camp behind the tabernacle, to the west."
+   },
+   "reason_ko": "성막의 앞은 동쪽이다(3:38). 그래서 뒤는 서쪽이다.",
+   "strongest_objection_ko": "יחנו는 \"진을 쳤다, 진을 치곤 하였다\"로도 옮길 수 있다.",
+   "current_opinion_ko": "배치를 정하는 문맥이므로 \"~야 했다/were to\"로 옮긴다.",
+   "reconsider_if_ko": "3장의 같은 동사를 모두 다시 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.24",
+   "hebrew_sha256": "4de845fac6e322fa39896d8feaf1f0437b7f4e25fba73931e9045e72e55b40d7",
+   "translations": {
+    "ko": "게르손 사람들의 조상 집안의 지도자는 라엘의 아들 엘리아삽이었다.",
+    "en": "The leader of the ancestral house of the Gershonites was Eliasaph son of Lael."
+   },
+   "reason_ko": "갓 지파의 엘리아삽(1:14)과 이름은 같으나 아버지가 다르다.",
+   "strongest_objection_ko": "열어 본 칠십인역의 아버지 이름은 \"다엘\"(Δαήλ)이다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.25",
+   "hebrew_sha256": "f29675e1a1ab3e1d44eb40d7a7ae18145d3911a4397c912f20de8747a08b7bf4",
+   "translations": {
+    "ko": "회막에서 게르손 자손이 맡은 것은 성막과 천막과 그 덮개와 회막 어귀의 가림막과,",
+    "en": "The charge of the sons of Gershon in the tent of meeting was the tabernacle and the tent, its covering, and the screen for the entrance of the tent of meeting,"
+   },
+   "reason_ko": "성막(משׁכן), 천막(אהל), 덮개(מכסה), 가림막(מסך)은 출애굽기의 말과 맞춘다.",
+   "strongest_objection_ko": "여기의 성막은 널판이 아니라 천을 말하는 것으로 보인다. 널판은 므라리 자손이 맡는다(3:36).",
+   "current_opinion_ko": "본문의 말을 풀지 않고 그대로 둔다.",
+   "reconsider_if_ko": "4:25의 자세한 목록과 맞추어 풀기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.26",
+   "hebrew_sha256": "84936af7449e5a87b53b61e0d95709adf3978d90cc71eeb6dffc58e36ca21b6d",
+   "translations": {
+    "ko": "뜰의 포장과, 성막과 제단을 둘러싼 뜰 어귀의 가림막과, 그 줄들이었다. 거기에 딸린 모든 일도 그들이 맡았다.",
+    "en": "the hangings of the court, the screen for the entrance of the court that surrounds the tabernacle and the altar, and its cords—all the service connected with it."
+   },
+   "reason_ko": "\"둘러싼\"은 가림막이 아니라 뜰에 걸리는 것으로 보았다. 포장, 가림막, 줄은 출 27:9, 27:16, 35:18의 말과 맞춘다.",
+   "strongest_objection_ko": "לכל עבדתו는 \"그 모든 일에 쓰는 (줄)\"로, 줄에만 걸리는 말로도 볼 수 있다.",
+   "current_opinion_ko": "맡은 일 전체를 묶는 말로 본다.",
+   "reconsider_if_ko": "3:31, 36의 같은 표현과 함께 다시 정할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "마지막 말은 \"그 모든 일에 쓰는 줄들\"로도 이해할 수 있다.",
+     "en": "Or \"and its cords, for all its service.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.3.27",
+   "hebrew_sha256": "2801cf0f74000421d51e38f85e7c26f702378fe6f37ba94c6d671e0e692dbe97",
+   "translations": {
+    "ko": "고핫에게는 아므람 가문과 이스할 가문과 헤브론 가문과 웃시엘 가문이 딸려 있다. 이들이 고핫 사람의 가문들이다.",
+    "en": "To Kohath belong the clan of the Amramites, the clan of the Izharites, the clan of the Hebronites, and the clan of the Uzzielites; these are the clans of the Kohathites."
+   },
+   "reason_ko": "21절과 같은 틀이다.",
+   "strongest_objection_ko": "히브리어에는 동사가 없다.",
+   "current_opinion_ko": "한국어와 영어 문장을 이루려고 동사를 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.28",
+   "hebrew_sha256": "c81b7aee8652cebfb8dfbcbdfb6d75519844fed03fa70a2aa394888814665b91",
+   "translations": {
+    "ko": "태어난 지 한 달 이상 된 모든 남자를 센 수는 팔천육백 명이었다. 그들은 성소에 관하여 맡은 일을 지켰다.",
+    "en": "By the number of every male from a month old and up, there were eight thousand six hundred, keeping the charge of the sanctuary."
+   },
+   "reason_ko": "이 절에는 \"점검을 받은 이들\"이라는 말이 없다. 채워 넣지 않는다.",
+   "strongest_objection_ko": "22, 28, 34절의 세 수를 더하면 이만 이천삼백이어서 39절의 총수 이만 이천과 다르다. שׁשׁ(육)가 본디 שׁלשׁ(삼)였다고 보면 맞는다.",
+   "current_opinion_ko": "이 수를 고친 증거를 직접 보지 못했으므로 MT의 팔천육백을 두고 각주로 알린다. 열어 본 칠십인역도 팔천육백이다.",
+   "reconsider_if_ko": "\"팔천삼백\"으로 읽는 옛 증거를 직접 볼 때.",
+   "footnote_candidates": [
+    {
+     "ko": "22, 28, 34절의 수를 더하면 이만 이천삼백으로, 39절의 총수보다 삼백이 많다. 히브리어에서 \"육\"(shesh)과 \"삼\"(shalosh)은 글자 하나 차이여서, 본디 \"팔천삼백\"이었다고 추정하기도 한다.",
+     "en": "The figures in verses 22, 28, and 34 add up to 22,300, three hundred more than the total in verse 39. In Hebrew \"six\" (shesh) and \"three\" (shalosh) differ by one letter, so an original \"eight thousand three hundred\" has been conjectured."
+    }
+   ]
+  },
+  {
+   "id": "Num.3.29",
+   "hebrew_sha256": "a6f770a50cf989bfa3d1fe3b9d07a815da16c4e27f6f7777478143af69f343f6",
+   "translations": {
+    "ko": "고핫 자손의 가문들은 성막 남쪽 곁에 진을 쳐야 했다.",
+    "en": "The clans of the sons of Kohath were to camp on the south side of the tabernacle."
+   },
+   "reason_ko": "ירך는 \"옆쪽\"이다.",
+   "strongest_objection_ko": "יחנו는 \"진을 쳤다\"로도 옮길 수 있다.",
+   "current_opinion_ko": "23절과 같이 \"~야 했다/were to\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.30",
+   "hebrew_sha256": "73205f2d6b4c3e6c6043556038663124facf276b66fd4e4b080a10fe55be5155",
+   "translations": {
+    "ko": "고핫 사람 가문들의 조상 집안의 지도자는 웃시엘의 아들 엘리사반이었다.",
+    "en": "The leader of the ancestral house of the clans of the Kohathites was Elizaphan son of Uzziel."
+   },
+   "reason_ko": "출 6:22, 레 10:4에는 같은 사람으로 보이는 이름이 \"엘사반\"(אלצפן)으로 적혀 있다.",
+   "strongest_objection_ko": "두 표기를 하나로 맞출 수도 있다.",
+   "current_opinion_ko": "여기에는 אליצפן으로 적혔으므로 \"엘리사반\"으로 옮긴다.",
+   "reconsider_if_ko": "두 표기를 통일하기로 할 때.",
+   "hard_points_ko": "패킷이 특별 표시(complex_markup)를 붙인 절이다. Qere/Ketiv는 없다. OSHB는 이름 אליצפן 바로 뒤에 주를 달아, BHS가 레닌그라드 사본의 형태를 따르며 OSHB도 그 형태를 그대로 둔다고 밝힌다. 자음과 뜻은 달라지지 않는다고 보고 적힌 대로 옮겼다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.31",
+   "hebrew_sha256": "1a100d9d6d43f77a5a7616b4e9249a1ef121567e3253433e3a03ede5b6d2e90a",
+   "translations": {
+    "ko": "그들이 맡은 것은 궤와 상과 등잔대와 제단들과, 그들이 섬길 때 쓰는 성소의 기구들과, 가림막이었다. 거기에 딸린 모든 일도 그들이 맡았다.",
+    "en": "Their charge was the ark, the table, the lampstand, the altars, the utensils of the sanctuary with which they minister, and the screen—all the service connected with it."
+   },
+   "reason_ko": "\"제단들\"은 복수로, 번제단과 향단을 가리키는 것으로 보인다. 가림막은 여기서 지성소의 휘장일 수 있다(4:5, 출 35:12 \"가림막 휘장\").",
+   "strongest_objection_ko": "\"섬기는\" 이들은 고핫 자손이 아니라 제사장일 수 있다.",
+   "current_opinion_ko": "본문의 \"그들이\"를 한국어와 영어에 그대로 두고 풀지 않는다.",
+   "reconsider_if_ko": "가림막이 휘장임을 본문에 드러내기로 할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "여기의 \"가림막\"은 성소와 지성소를 나누는 휘장을 가리키는 것으로 보인다(4:5).",
+     "en": "The screen here is probably the veil that separates the Holy Place from the Most Holy Place (4:5)."
+    }
+   ]
+  },
+  {
+   "id": "Num.3.32",
+   "hebrew_sha256": "06ced1d622b25f8df8cea57124b0bf0cfc307137caf0460dda52d130cf1e51c3",
+   "translations": {
+    "ko": "레위 사람의 지도자들을 이끄는 지도자는 제사장 아론의 아들 엘르아살로, 성소에 관하여 맡은 일을 지키는 이들을 감독하였다.",
+    "en": "The leader over the leaders of the Levites was Eleazar son of Aaron the priest, who had oversight of those who kept the charge of the sanctuary."
+   },
+   "reason_ko": "\"지도자들의 지도자\"는 가장 높은 지도자라는 말이다. פקדה는 \"감독, 맡은 직무\"이다.",
+   "strongest_objection_ko": "הכהן \"제사장\"은 엘르아살에게 걸릴 수도 있다.",
+   "current_opinion_ko": "이름 바로 뒤에 붙은 대로 아론에게 건다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.33",
+   "hebrew_sha256": "f9aba58b0a430f557defcee7dfe959f218ff4cdcaabbfd02b7287554fa04d39f",
+   "translations": {
+    "ko": "므라리에게는 말리 가문과 무시 가문이 딸려 있다. 이들이 므라리의 가문들이다.",
+    "en": "To Merari belong the clan of the Mahlites and the clan of the Mushites; these are the clans of Merari."
+   },
+   "reason_ko": "21, 27절과 같은 틀이다.",
+   "strongest_objection_ko": "히브리어에는 동사가 없다.",
+   "current_opinion_ko": "한국어와 영어 문장을 이루려고 동사를 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.3.34",
+   "hebrew_sha256": "c1d33d8e6652de56b1cc16fd2462037ab8c53bc33a014668340c3b816cd5a6c7",
+   "translations": {
+    "ko": "그들 가운데 태어난 지 한 달 이상 된 모든 남자를 센 수로 점검을 받은 이들은 육천이백 명이었다.",
+    "en": "Those of them mustered, by the number of every male from a month old and up, were six thousand two hundred."
+   },
+   "reason_ko": "22절과 같은 틀이나 \"점검받은 이들\"이 한 번만 나온다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 육천오십이다. 그 수로도 39절의 총수와 맞지 않는다.",
+   "current_opinion_ko": "MT를 따르고 다른 수는 각주로 알린다.",
+   "reconsider_if_ko": "이 수에 관한 다른 증거를 직접 볼 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"육천오십\"으로 되어 있다.",
+     "en": "The Septuagint text consulted has \"six thousand and fifty.\""
+    }
+   ]
+  }
+ ]
+}
