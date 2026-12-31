@@ -1,0 +1,369 @@
+{
+ "unit_id": "num.21.19-35",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:41:09Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.21.19-35.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.21.21",
+    "question_ko": "MT \"이스라엘이 … 보냈다\"에서 열어 본 칠십인역(그 책에서는 20절로 적혀 있음)은 \"모세가 보냈다\"(ἀπέστειλε Μωυσῆς)이다."
+   },
+   {
+    "verses": "Num.21.24",
+    "question_ko": "MT \"견고하였다\"(עז)에서 열어 본 칠십인역은 \"야셀\"(Ἰαζὴρ)로 읽는다."
+   },
+   {
+    "verses": "Num.21.28",
+    "question_ko": "MT \"주인들\"(בעלי)에서 열어 본 칠십인역은 \"삼켰다\"(κατέπιε)로 읽는다."
+   },
+   {
+    "verses": "Num.21.30",
+    "question_ko": "MT와 열어 본 칠십인역이 크게 다르다. MT의 אשׁר에는 특별한 점이 찍혀 있다."
+   },
+   {
+    "verses": "Num.21.32",
+    "question_ko": "WLC에는 적힌 글자(Ketiv) ויירשׁ와 읽는 전통(Qere) ויורשׁ가 함께 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:40:22.061907+00:00",
+    "excerpt": "Num.21.24 ויכהו ישראל לפי חרב ויירש את ארצו מארנן עד יבק עד בני עמון כי עז גבול בני עמון ; Num.21.28 כי אש יצאה מחשבון להבה מקרית סיחן אכלה ער מואב בעלי במות ארנן ; Num.21.30 ונירם אבד חשבון עד דיבון ונשים עד נפח אשר עד מידבא ; Num.21.32 וישלח משה לרגל את יעזר וילכדו בנתיה ויירש את האמרי אשר שם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 21 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM21.htm",
+    "accessed_utc": "2026-12-31T12:21:24Z",
+    "excerpt": "20 Καὶ ἀπέστειλε Μωυσῆς ; 24 ὅτι Ἰαζὴρ ὅρια υἱῶν Ἀμμάν ἐστι. ; 28 καὶ κατέπιε στήλας Ἀρνῶν. ; 30 καὶ τὸ σπέρμα αὐτῶν ἀπολεῖται, Ἑσεβὼν ἕως Δαιβών· καὶ αἱ γυναῖκες ἔτι προσεξέκαυσαν πῦρ ἐπὶ Μωάβ.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "본문은 MT를 따르고 32절은 읽는 전통(Qere)을 따른다. 30절은 히브리어가 매우 어려워 MT를 옮기되 확실하지 않음을 각주로 알린다. 24절과 28절의 차이도 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "21:27 ko \"다시\"와 문장",
+    "21:28 ko \"와\"",
+    "21:30 점에 관한 설명",
+    "21:32 ko \"살피다\"",
+    "21:32 Ketiv 각주 없음"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "21:30 점 설명과 각주",
+    "21:27",
+    "21:32",
+    "21:28",
+    "21:23 en 방향",
+    "21:33 ko 에드레이",
+    "21:21 칠십인역 절 번호"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "받아 둔 쪽에서 20절임을 확인하고 밝힘"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.21.19",
+   "hebrew_sha256": "0dc4a30cb1ae24f7ddf916fd163f461b50ebe418bd21a637fe7f8e5ad1d8d40f",
+   "translations": {
+    "ko": "맛다나에서 나할리엘로, 나할리엘에서 바못으로,",
+    "en": "and from Mattanah to Nahaliel, and from Nahaliel to Bamoth,"
+   },
+   "reason_ko": "세 지명이 이어진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.20",
+   "hebrew_sha256": "3225b152b3655cf99a7cf94da6a771b634046def47f748c1996b0342e2c573e0",
+   "translations": {
+    "ko": "바못에서 모압 들에 있는 골짜기로, 곧 황야를 내려다보는 비스가 꼭대기로 갔다.",
+    "en": "and from Bamoth to the valley that is in the open country of Moab, to the top of Pisgah, which looks down over the wasteland."
+   },
+   "reason_ko": "שׂדה מואב는 창 36:35와 같이 \"모압 들/open country of Moab\"이다.",
+   "strongest_objection_ko": "ישׁימן은 지명 \"여시몬\"일 수도 있다. 골짜기와 비스가 꼭대기의 관계도 매끄럽지 않다.",
+   "current_opinion_ko": "\"황야/wasteland\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"여시몬을 내려다보는\".",
+     "en": "Or \"over Jeshimon.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.21.21",
+   "hebrew_sha256": "c4ad428e805b428112198095dc3094b387216aaffcbf9748908f9472f3da0fda",
+   "translations": {
+    "ko": "이스라엘이 아모리 사람의 왕 시혼에게 사자들을 보내어 말하였다.",
+    "en": "Then Israel sent messengers to Sihon king of the Amorites, saying,"
+   },
+   "reason_ko": "20:14의 에돔에게 보낸 일과 같은 틀이다. 여기서는 모세가 아니라 이스라엘이 보낸다.",
+   "strongest_objection_ko": "열어 본 칠십인역에는 \"모세가\" 보냈다고 되어 있다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.22",
+   "hebrew_sha256": "263837d864c60e80fc8d40410bdab57d9af7cead707ef07b036ac896fe22fb0a",
+   "translations": {
+    "ko": "\"제가 당신의 땅을 지나가게 해 주십시오. 우리는 밭이나 포도원으로 벗어나지 않고, 우물물도 마시지 않겠습니다. 당신의 영토를 다 지나갈 때까지 왕의 길로 가겠습니다.\"",
+    "en": "\"Let me pass through your land. We will not turn aside into field or vineyard; we will not drink water from a well. We will go by the King's Highway until we have passed through your territory.\""
+   },
+   "reason_ko": "20:17과 거의 같은 말이다. \"저\"에서 \"우리\"로 바뀌는 것을 살렸다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.23",
+   "hebrew_sha256": "797d0ad40076b46326afae999a498c1010d82a820e7354d35bb6d578485b197b",
+   "translations": {
+    "ko": "그러나 시혼은 이스라엘이 자기 영토를 지나가는 것을 허락하지 않았다. 시혼은 자기의 온 백성을 모아 이스라엘에 맞서 광야로 나와, 야하스에 이르러 이스라엘과 싸웠다.",
+    "en": "But Sihon would not let Israel pass through his territory. Sihon gathered all his people and went out into the wilderness to meet Israel, and he came to Jahaz and fought against Israel."
+   },
+   "reason_ko": "לקראת는 20:18, 20의 \"맞으러\"와 같은 말이며, 싸우러 나온 것이므로 ko는 \"맞서\"로 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.24",
+   "hebrew_sha256": "d465ae960da2819a352b5472417c3122252775139adf4d910069d34f4f22eee2",
+   "translations": {
+    "ko": "이스라엘이 칼날로 그를 치고, 아르논에서 얍복까지, 곧 암몬 자손에게 이르기까지 그의 땅을 차지하였다. 암몬 자손의 경계는 견고하였기 때문이다.",
+    "en": "Israel struck him with the edge of the sword and took possession of his land from the Arnon to the Jabbok, as far as the sons of Ammon, for the border of the sons of Ammon was strong."
+   },
+   "reason_ko": "끝 절은 이스라엘이 암몬 앞에서 멈춘 까닭을 말하는 것으로 보인다.",
+   "strongest_objection_ko": "열어 본 칠십인역은 \"견고하였다\"(עז) 대신 \"야셀이 … 경계였다\"(Ἰαζὴρ)로 읽는다.",
+   "current_opinion_ko": "MT를 따르고 각주로 알린다.",
+   "reconsider_if_ko": "32절의 야셀과 함께 이 읽기를 다시 살필 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"야셀이 암몬 자손의 경계이기 때문이다\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"for Jazer is the border of the sons of Ammon.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.21.25",
+   "hebrew_sha256": "17d37ef3b8489ba70baf0ffcbe34a01ce550159cfda81c000acba9c37159d86b",
+   "translations": {
+    "ko": "이스라엘이 이 모든 성읍을 빼앗았다. 이스라엘은 아모리 사람의 모든 성읍, 곧 헤스본과 거기에 딸린 모든 마을에 살았다.",
+    "en": "Israel took all these towns, and Israel settled in all the towns of the Amorites, in Heshbon and in all its villages."
+   },
+   "reason_ko": "\"딸린 마을\"은 히브리어로 \"딸들\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"딸린 마을\"은 히브리어로 \"딸들\"이다. 32절도 같다.",
+     "en": "Hebrew \"daughters\"; so too in verse 32."
+    }
+   ]
+  },
+  {
+   "id": "Num.21.26",
+   "hebrew_sha256": "3c7639c3ea33a571a6a69098ae38524850fd8d39c35212415b92010e0b41c6d1",
+   "translations": {
+    "ko": "헤스본은 아모리 사람의 왕 시혼의 성읍이었기 때문이다. 시혼은 모압의 이전 왕과 싸워, 아르논까지 이르는 그의 온 땅을 그의 손에서 빼앗았다.",
+    "en": "For Heshbon was the town of Sihon king of the Amorites, who had fought against the former king of Moab and taken all his land out of his hand, as far as the Arnon."
+   },
+   "reason_ko": "이 땅이 본디 모압의 것이었다가 시혼에게 넘어갔음을 설명한다.",
+   "strongest_objection_ko": "הראשׁון은 \"첫 번째 왕\"일 수도 있다.",
+   "current_opinion_ko": "\"이전/former\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.27",
+   "hebrew_sha256": "cc43aa4a290c5682186840e6a6e379fb1c27bcf2d6a6e12dea44e205b717272d",
+   "translations": {
+    "ko": "그래서 시인들이 말한다. \"헤스본으로 오너라. 그것이 지어지고, 시혼의 성읍이 굳게 서게 하여라.",
+    "en": "That is why the poets say: \"Come to Heshbon! Let it be built; let the town of Sihon be established."
+   },
+   "reason_ko": "משׁלים은 משׁל(\"비유, 노래\")을 읊는 이들이다.",
+   "strongest_objection_ko": "무너진 성읍을 다시 짓자는 말일 수도 있다.",
+   "current_opinion_ko": "\"다시\"를 넣지 않고 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.28",
+   "hebrew_sha256": "04a1ef222a1e4c0f5dd7345407abaa2ac0967e191a9820fef4b3f5522adcc8ea",
+   "translations": {
+    "ko": "불이 헤스본에서 나오고, 불꽃이 시혼의 고을에서 나와, 모압의 아르를, 아르논 높은 곳의 주인들을 삼켰기 때문이다.",
+    "en": "For fire went out from Heshbon, a flame from the city of Sihon; it devoured Ar of Moab, the lords of the heights of the Arnon."
+   },
+   "reason_ko": "시혼이 모압을 이긴 일을 불에 빗댄 노래이다. קריה는 27절의 עיר와 다른 말이다.",
+   "strongest_objection_ko": "במות는 지명 \"바못\"일 수도, \"산당\"일 수도 있다. 열어 본 칠십인역은 \"주인들\" 대신 \"삼켰다\"(κατέπιε)로 읽는다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"아르논의 기둥들을 삼켰다\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"and swallowed up the pillars of the Arnon.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.21.29",
+   "hebrew_sha256": "3ae0c51cea11a00a38ade84c693e06b3f2109140185a4f4c910e63789e01953b",
+   "translations": {
+    "ko": "모압아, 네게 화가 있다! 그모스의 백성아, 너는 망하였다. 그모스가 자기 아들들을 도망자로, 자기 딸들을 포로로 아모리 사람의 왕 시혼에게 내주었다.",
+    "en": "Woe to you, Moab! You are lost, people of Chemosh. He has given his sons up as fugitives and his daughters into captivity, to Sihon king of the Amorites."
+   },
+   "reason_ko": "\"내주었다\"의 주어는 히브리어에서 \"그\"이며 그모스로 이해하였다. ko는 이를 밝혔다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그모스\"는 모압 사람들이 섬기던 신이다.",
+     "en": "Chemosh was the god of the Moabites."
+    }
+   ]
+  },
+  {
+   "id": "Num.21.30",
+   "hebrew_sha256": "5a5ee882fd12e5c31261e80d37149d2ea4b2a7dc6434437f51d37991728d16e3",
+   "translations": {
+    "ko": "우리가 그들을 쏘았다. 헤스본이 디본까지 망하였다. 우리가 노바까지 황폐하게 하였으니, 곧 메드바에 이르는 곳이다.\"",
+    "en": "We shot them down; Heshbon is lost, as far as Dibon. We laid waste as far as Nophah, which reaches to Medeba.\""
+   },
+   "reason_ko": "ונירם은 \"우리가 그들을 쏘았다\"로, נשׁים은 \"우리가 황폐하게 하였다\"로 읽었다. \"망하다\"는 29절과 같은 말이다.",
+   "strongest_objection_ko": "이 절의 히브리어는 매우 어렵다. 열어 본 칠십인역은 \"그들의 씨가 망할 것이다 … 여자들이 모압에 불을 더 지폈다\"로 전혀 다르게 읽는다.",
+   "current_opinion_ko": "점 찍힌 글자를 지우지 않고 MT를 따른다.",
+   "reconsider_if_ko": "이 절의 다른 옛 증거를 직접 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "이 절의 히브리어는 뜻이 확실하지 않으며, 한 글자에는 특별한 점이 찍혀 있다. 열어 본 칠십인역에는 \"그들의 씨가 헤스본에서 디본까지 망할 것이며, 여자들이 모압에 불을 더 지폈다\"로 되어 있다.",
+     "en": "The Hebrew of this verse is uncertain, and one letter is marked with a special dot. The Septuagint text consulted has \"and their offspring shall perish from Heshbon to Dibon; and the women have yet further kindled a fire against Moab.\""
+    }
+   ],
+   "hard_points_ko": "MT에서 אשׁר의 ר 위에 특별한 점이 찍혀 있다. 그 글자를 의심한 표시로 보이나 까닭은 본문에 없다. 점 찍힌 ר를 빼고 אשׁ(\"불\")로 읽을 수도 있으며, 열어 본 칠십인역의 \"불\"(πῦρ)과 맞는다. 여기서는 점이 있다는 것만 알리고 MT 글자를 옮겼다."
+  },
+  {
+   "id": "Num.21.31",
+   "hebrew_sha256": "9214aaf3773208e5cae6532f141b40858b5ebac09a4c31f843d965185887f95a",
+   "translations": {
+    "ko": "이렇게 하여 이스라엘이 아모리 사람의 땅에 살게 되었다.",
+    "en": "So Israel settled in the land of the Amorites."
+   },
+   "reason_ko": "25절을 되풀이하여 노래 뒤에 이야기를 잇는다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.32",
+   "hebrew_sha256": "d36b5e912cffefd1b78b8b2317c11d399cdf65676e20e7b80b332798ca5ce107",
+   "translations": {
+    "ko": "모세가 사람을 보내어 야셀을 정탐하게 하였다. 그들은 거기에 딸린 마을들을 점령하고, 거기 있던 아모리 사람들을 쫓아냈다.",
+    "en": "And Moses sent men to spy out Jazer, and they captured its villages and drove out the Amorites who were there."
+   },
+   "reason_ko": "רגל은 13장의 תור와 다른 말로 \"정탐하다\"의 뜻이 뚜렷하다.",
+   "strongest_objection_ko": "\"쫓아냈다\"는 읽는 전통(Qere)을 따른 것이다.",
+   "current_opinion_ko": "Qere의 사역형이 문맥에 맞는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "적힌 글자(Ketiv)는 \"차지하였다\"로 읽을 수 있다.",
+     "en": "The written text (Ketiv) may be read \"took possession of.\""
+    }
+   ],
+   "hard_points_ko": "적힌 글자(Ketiv)는 ויירשׁ(\"그가 차지하였다\"로 읽을 수 있음), 읽는 전통(Qere)은 וַיּוֹרֶשׁ(\"그가 쫓아냈다\")이다. Qere를 따르고, 앞의 복수 동사에 맞추어 복수로 옮겼다."
+  },
+  {
+   "id": "Num.21.33",
+   "hebrew_sha256": "736450f9a37ffa299b76832492b4dac8303022ff58d51158f100a1f0b5c6e3ea",
+   "translations": {
+    "ko": "그들은 방향을 돌려 바산 길로 올라갔다. 바산 왕 옥이 자기의 온 백성과 함께 에드레이에서 싸우려고 그들에게 맞서 나왔다.",
+    "en": "Then they turned and went up by the way of Bashan, and Og king of Bashan came out to meet them, he and all his people, to battle at Edrei."
+   },
+   "reason_ko": "23절의 시혼과 같은 틀로 이야기한다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.34",
+   "hebrew_sha256": "06d556b54194110077eec1149d9b5e915daffaa783a0176c103ab4855c66899b",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"그를 두려워하지 마라. 내가 그와 그의 온 백성과 그의 땅을 네 손에 넘겨주었기 때문이다. 너는 헤스본에 살던 아모리 사람의 왕 시혼에게 한 것처럼 그에게도 하여라.\"",
+    "en": "And YHWH said to Moses, \"Do not fear him, for I have given him into your hand, and all his people and his land. You are to do to him as you did to Sihon king of the Amorites, who lived in Heshbon.\""
+   },
+   "reason_ko": "\"넘겨주다\"는 2-3절과 같은 말이다. 완료형은 이미 정해진 일처럼 말한다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.21.35",
+   "hebrew_sha256": "2dd9d4cba4f3b57d116eefdefae2431e48de5abd98bb558fd042af317b92df67",
+   "translations": {
+    "ko": "그들은 옥과 그의 아들들과 그의 온 백성을 쳐서, 살아남은 사람을 하나도 남기지 않고 그의 땅을 차지하였다.",
+    "en": "So they struck him and his sons and all his people, until no survivor was left to him, and they took possession of his land."
+   },
+   "reason_ko": "24절의 \"차지하다\"와 같은 말로 끝난다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
