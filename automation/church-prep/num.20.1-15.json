@@ -1,0 +1,311 @@
+{
+ "unit_id": "num.20.1-15",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:38:35Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.20.1-15.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.20.8",
+    "question_ko": "MT \"지팡이\"에서 열어 본 칠십인역은 \"네 지팡이\"(τὴν ῥάβδον σου)이다."
+   },
+   {
+    "verses": "Num.20.10",
+    "question_ko": "MT \"들으시오\"에서 열어 본 칠십인역은 \"내 말을 들으시오\"(ἀκούσατέ μου)이다."
+   },
+   {
+    "verses": "Num.20.13",
+    "question_ko": "MT 지명 \"므리바\"를 열어 본 칠십인역은 뜻으로 옮겨 \"다툼\"(Ἀντιλογίας)이라고 한다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:37:41.719178+00:00",
+    "excerpt": "Num.20.8 קח את המטה והקהל את העדה אתה ואהרן אחיך ודברתם אל הסלע לעיניהם ונתן מימיו והוצאת להם מים מן הסלע והשקית את העדה ואת בעירם ; Num.20.10 ויקהלו משה ואהרן את הקהל אל פני הסלע ויאמר להם שמעו נא המרים המן הסלע הזה נוציא לכם מים ; Num.20.12 ויאמר יהוה אל משה ואל אהרן יען לא האמנתם בי להקדישני לעיני בני ישראל לכן לא תביאו את הקהל הזה אל הארץ אשר נתתי להם ; Num.20.13 המה מי מריבה אשר רבו בני ישראל את יהוה ויקדש בם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 20 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM20.htm",
+    "accessed_utc": "2026-12-31T12:21:23Z",
+    "excerpt": "3 ὄφελον ἀπεθάνομεν ἐν τῇ ἀπωλείᾳ τῶν ἀδελφῶν ἡμῶν ; 8 λάβε τὴν ῥάβδον σου ; 10 ἀκούσατέ μου οἱ ἀπειθεῖς ; 13 Τοῦτο τὸ ὕδωρ Ἀντιλογίας",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 8절의 지팡이가 누구의 것인지는 정하지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "20:12 ko \"드러내지\"와 en, 노트가 다름",
+    "20:12 ko \"못할\"",
+    "20:10 ko 물음의 어조",
+    "20:10 ko \"이제\"",
+    "20:9 ko 모호함",
+    "20:8 ko \"제 물\""
+   ],
+   "fixed": [
+    "고침",
+    "노트에 밝힘",
+    "고침",
+    "더함",
+    "고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "20:12",
+    "20:10",
+    "20:9",
+    "20:8 두 가지",
+    "20:13 ko 이음과 노트",
+    "20:4 첫 접속사",
+    "20:10 칠십인역 차이"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "더함"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.20.1",
+   "hebrew_sha256": "8d0a733fa9f0c65a936188558ac07d622e7228d6ebef580dfc6a6a5f07b7980b",
+   "translations": {
+    "ko": "첫째 달에 이스라엘 자손, 곧 온 회중이 신 광야에 이르렀고, 백성은 가데스에 머물렀다. 미리암이 거기서 죽어 거기에 묻혔다.",
+    "en": "The children of Israel, the whole congregation, came to the wilderness of Zin in the first month, and the people stayed in Kadesh. Miriam died there and was buried there."
+   },
+   "reason_ko": "\"신\" 광야(צן)는 13:21과 같은 곳이다. 본문은 몇째 해인지 밝히지 않는다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "해를 보태지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "본문에는 \"첫째 달\"만 있고 해는 적혀 있지 않다.",
+     "en": "The text gives the month but not the year."
+    }
+   ]
+  },
+  {
+   "id": "Num.20.2",
+   "hebrew_sha256": "02be191d4464dcce7d3c7a983d5621cfd9640664f63819169da0bee4d09b056f",
+   "translations": {
+    "ko": "회중에게 물이 없었다. 그들이 모세와 아론에게 맞서 모였다.",
+    "en": "There was no water for the congregation, and they assembled against Moses and against Aaron."
+   },
+   "reason_ko": "נקהל על은 16:3과 같이 \"맞서 모이다/assemble against\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.3",
+   "hebrew_sha256": "e6d4a8e468e24b80bcd1989929a5f7ce0175af1995f04f015285c93bafcf9813",
+   "translations": {
+    "ko": "백성이 모세와 다투며 말하였다. \"우리 형제들이 여호와 앞에서 숨이 끊어질 때에 우리도 숨이 끊어졌더라면!",
+    "en": "The people quarreled with Moses and said, \"If only we had died when our brothers died before YHWH!"
+   },
+   "reason_ko": "ריב(\"다투다\")는 13절의 지명 므리바와 이어지며 출 17:2와 같은 말이다. גוע가 두 번 나온다(17:27-28).",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.4",
+   "hebrew_sha256": "afc60724f73654f75f45540293f9c67c15c825012260b6c8afb2f1c7467decb7",
+   "translations": {
+    "ko": "그런데 당신들은 어찌하여 여호와의 총회를 이 광야로 데려와, 우리와 우리 가축이 거기서 죽게 합니까?",
+    "en": "And why have you brought the assembly of YHWH into this wilderness, for us and our livestock to die there?"
+   },
+   "reason_ko": "\"당신들\"은 복수로 모세와 아론이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.5",
+   "hebrew_sha256": "0891be8e9f96c1d284f5655a28fb688b4a75d540789c00a6bcca131faa805005",
+   "translations": {
+    "ko": "당신들은 어찌하여 우리를 이집트에서 데리고 올라와 이 나쁜 곳으로 데려왔습니까? 여기는 씨 뿌릴 곳도 아니고, 무화과도 포도나무도 석류도 없으며, 마실 물도 없습니다.\"",
+    "en": "And why have you brought us up out of Egypt, to bring us to this evil place? It is no place for seed or figs or vines or pomegranates, and there is no water to drink.\""
+   },
+   "reason_ko": "무화과와 포도와 석류는 13:23에서 정탐한 이들이 가져온 열매와 같다.",
+   "strongest_objection_ko": "ko는 \"아니고 … 없으며\"로 풀어 옮겼다.",
+   "current_opinion_ko": "뜻은 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.6",
+   "hebrew_sha256": "ab1eeb8e810db4184b3d6b705dc948ce8846fcf94bbb3c6f8818138696471320",
+   "translations": {
+    "ko": "모세와 아론이 총회 앞을 떠나 회막 어귀로 가서 얼굴을 땅에 대고 엎드리니, 여호와의 영광이 그들에게 나타났다.",
+    "en": "Moses and Aaron went from the presence of the assembly to the entrance of the tent of meeting and fell on their faces, and the glory of YHWH appeared to them."
+   },
+   "reason_ko": "14:5, 10과 16:19의 표현이 되풀이된다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.7",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 말씀을 여는 표지이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.8",
+   "hebrew_sha256": "5964b71fef6f5aa1c70f8c053310386975132cbd6d747c2c0c4a92f24ba602ed",
+   "translations": {
+    "ko": "\"지팡이를 잡아라. 너와 네 형 아론은 회중을 모으고, 그들의 눈앞에서 저 바위에게 말하여라. 그러면 바위가 제 물을 낼 것이다. 너는 그들을 위하여 바위에서 물을 내어, 회중과 그들의 가축에게 마시게 할 것이다.\"",
+    "en": "\"Take the staff, and assemble the congregation, you and Aaron your brother, and speak to the rock before their eyes, and it will give its water. You will bring water out of the rock for them, and give drink to the congregation and their livestock.\""
+   },
+   "reason_ko": "\"말하여라\"는 복수로 두 사람에게 하시는 명령이다. סלע는 \"바위/rock\"이며 출 17:6의 צור와 다른 말이다.",
+   "strongest_objection_ko": "אחיך는 \"형제\"이나 아론은 형이므로 ko는 \"형\"으로 옮겼다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "패킷의 원본 XML에는 이 절의 악센트를 BHS와 다르게 읽었다는 편집 주가 있다. 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.20.9",
+   "hebrew_sha256": "185fa81fd4b1e965ca53fcfc5a2a677efdf59586a12ecb932eb14f67bd932026",
+   "translations": {
+    "ko": "모세는 여호와께서 자기에게 명령하신 대로 여호와 앞에 있던 지팡이를 집어 들었다.",
+    "en": "So Moses took the staff from before YHWH, as he had commanded him."
+   },
+   "reason_ko": "\"여호와 앞에서\"는 지팡이가 있던 자리를 말한다. ko는 \"그가\"를 \"여호와께서\"로 밝혔다.",
+   "strongest_objection_ko": "이 지팡이가 아론의 지팡이(17:25)인지 모세의 지팡이인지 본문이 밝히지 않는다. 11절에는 \"그의 지팡이\"로 나온다.",
+   "current_opinion_ko": "어느 지팡이인지 정하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.10",
+   "hebrew_sha256": "87a1c6e03f962c2928f8701cb3f47a51ab8d12e296064a343600b696c2516b87",
+   "translations": {
+    "ko": "모세와 아론이 총회를 바위 앞에 모았다. 모세가 그들에게 말하였다. \"자, 들으시오, 거역하는 자들이여. 우리가 이 바위에서 여러분에게 물을 내어 줄까요?\"",
+    "en": "Moses and Aaron assembled the assembly before the rock, and he said to them, \"Listen now, you rebels! Shall we bring water out of this rock for you?\""
+   },
+   "reason_ko": "מרים(\"거역하는 자들\")은 24절의 \"거역하다\"와 같은 어근이다. \"우리가\"는 히브리어 동사에 들어 있다. ko는 \"그가\"를 \"모세가\"로 밝혔다.",
+   "strongest_objection_ko": "물음이 못마땅함인지 의심인지 본문이 밝히지 않는다.",
+   "current_opinion_ko": "물음의 뜻을 정하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.11",
+   "hebrew_sha256": "d0bc753d41b705411eb382ac5b570f59aab5ce3667cde20fdd5776c7c85438e7",
+   "translations": {
+    "ko": "모세가 손을 들어 자기 지팡이로 바위를 두 번 쳤다. 많은 물이 나와 회중과 그들의 가축이 마셨다.",
+    "en": "And Moses raised his hand and struck the rock with his staff twice, and abundant water came out, and the congregation drank, and their livestock."
+   },
+   "reason_ko": "8절의 \"말하여라\"와 달리 모세는 바위를 친다. 본문은 이 차이를 여기서 설명하지 않는다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "설명을 보태지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.12",
+   "hebrew_sha256": "ae4df47ef8dca443c4c605f76a542743d9a69b7cbed6dbeb08c874713b855ff0",
+   "translations": {
+    "ko": "여호와께서 모세와 아론에게 말씀하셨다. \"너희가 나를 믿지 않아 이스라엘 자손의 눈앞에서 나를 거룩하게 대하지 않았으므로, 너희는 이 총회를 내가 그들에게 준 땅으로 데리고 들어가지 못할 것이다.\"",
+    "en": "But YHWH said to Moses and to Aaron, \"Because you did not believe in me, to treat me as holy before the eyes of the children of Israel, therefore you will not bring this assembly into the land that I have given them.\""
+   },
+   "reason_ko": "האמין ב은 14:11의 \"믿다/believe in\"과 같다. הקדישׁ(\"거룩하게 대하다\")는 13절의 \"거룩함을 드러내다\"와 가데스라는 이름에 이어진다.",
+   "strongest_objection_ko": "ko \"들어가지 못할 것이다\"는 글자대로 \"들어가지 않을 것이다\"이다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.13",
+   "hebrew_sha256": "3930374c9e9f1cc928b413fd4a94a7508fff4a633e7467e239cb134f80ddee6e",
+   "translations": {
+    "ko": "이것이 이스라엘 자손이 여호와와 다투었던 므리바 물이다. 여호와께서 그들 가운데서 자기의 거룩함을 드러내셨다.",
+    "en": "These are the waters of Meribah, where the children of Israel quarreled with YHWH, and he showed himself holy among them."
+   },
+   "reason_ko": "רבו(\"다투었다\")가 므리바의 뜻을 풀어 준다. ko는 \"그가\"를 \"여호와께서\"로 밝혔다.",
+   "strongest_objection_ko": "בם은 \"그들을 통하여\"나 \"그것들(물)로\"일 수도 있다.",
+   "current_opinion_ko": "\"그들 가운데서/among them\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"므리바\"는 \"다툼\"이라는 뜻이다.",
+     "en": "\"Meribah\" means \"quarrel.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.20.14",
+   "hebrew_sha256": "c438cfac53a660a887654d405884cbdf352ec62342c32c1dec7890548bb015cc",
+   "translations": {
+    "ko": "모세가 가데스에서 에돔 왕에게 사자들을 보냈다. \"당신의 형제 이스라엘이 이렇게 말합니다. 우리에게 닥친 모든 고난을 당신은 아십니다.",
+    "en": "Moses sent messengers from Kadesh to the king of Edom: \"Thus says your brother Israel: You know all the hardship that has come upon us,"
+   },
+   "reason_ko": "\"형제\"는 에서와 야곱의 관계를 떠올리게 한다. תלאה는 출 18:8의 \"고난\"과 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.20.15",
+   "hebrew_sha256": "013e08d0ed4e4dc4f3a81732f4a1188d9d38d6002788ebfca424f3f7bcb78c74",
+   "translations": {
+    "ko": "우리 조상들이 이집트로 내려가, 우리가 이집트에서 오랫동안 살았습니다. 이집트 사람들이 우리와 우리 조상들에게 나쁘게 하였습니다.",
+    "en": "how our fathers went down to Egypt, and we lived in Egypt a long time, and the Egyptians dealt badly with us and with our fathers."
+   },
+   "reason_ko": "הרע ל은 11:11과 같이 \"나쁘게 하다/deal badly\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
