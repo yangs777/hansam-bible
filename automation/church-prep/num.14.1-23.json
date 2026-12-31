@@ -1,0 +1,461 @@
+{
+ "unit_id": "num.14.1-23",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:21:42Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.14.1-23.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.14.9",
+    "question_ko": "MT \"그늘\"(צלם)에서 열어 본 칠십인역은 \"때\"(ὁ καιρὸς)이다."
+   },
+   {
+    "verses": "Num.14.10",
+    "question_ko": "열어 본 칠십인역은 영광이 \"구름 가운데 증언의 천막 위에\"(ἐν τῇ νεφέλῃ ἐπὶ τῆς σκηνῆς τοῦ μαρτυρίου) 나타났다고 한다."
+   },
+   {
+    "verses": "Num.14.12",
+    "question_ko": "열어 본 칠십인역은 \"멸하겠다\"(ἀπολῶ)로 읽고, \"너\"에 \"네 아버지의 집\"(τὸν οἶκον τοῦ πατρός σου)을 더한다."
+   },
+   {
+    "verses": "Num.14.14",
+    "question_ko": "MT \"이 땅의 주민에게 말할 것이다\"에서 열어 본 칠십인역은 \"이 땅에 사는 모든 이도 들었다\"(ἀκηκόασιν)이다."
+   },
+   {
+    "verses": "Num.14.18",
+    "question_ko": "열어 본 칠십인역에는 \"진실하며\"(ἀληθινὸς)와 \"죄\"(ἁμαρτίας)가 더 있어 출 34:6-7에 더 가깝다."
+   },
+   {
+    "verses": "Num.14.23",
+    "question_ko": "열어 본 칠십인역에는 선악을 모르는 어린 자녀들에게 땅을 주겠다는 긴 말이 더 있다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:19:55.944340+00:00",
+    "excerpt": "Num.14.4 ויאמרו איש אל אחיו נתנה ראש ונשובה מצרימה ; Num.14.9 אך ביהוה אל תמרדו ואתם אל תיראו את עם הארץ כי לחמנו הם סר צלם מעליהם ויהוה אתנו אל תיראם ; Num.14.13 ויאמר משה אל יהוה ושמעו מצרים כי העלית בכחך את העם הזה מקרבו ; Num.14.14 ואמרו אל יושב הארץ הזאת שמעו כי אתה יהוה בקרב העם הזה אשר עין בעין נראה אתה יהוה ועננך עמד עלהם ובעמד ענן אתה הלך לפניהם יומם ובעמוד אש לילה ; Num.14.18 יהוה ארך אפים ורב חסד נשא עון ופשע ונקה לא ינקה פקד עון אבות על בנים על שלשים ועל רבעים (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 14 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM14.htm",
+    "accessed_utc": "2026-12-31T12:11:17Z",
+    "excerpt": "4 δῶμεν ἀρχηγὸν, καὶ ἀποστρέψωμεν εἰς Αἴγυπτον. ; 9 ἀφέστηκε γὰρ ὁ καιρὸς ἀπʼ αὐτῶν ; 10 ὤφθη ἐν τῇ νεφέλῃ ἐπὶ τῆς σκηνῆς τοῦ μαρτυρίου ; 12 καὶ ἀπολῶ αὐτούς· καὶ ποιήσω σε καὶ τὸν οἶκον τοῦ πατρός σου εἰς ἔθνος μέγα ; 14 Ἀλλὰ καὶ πάντες οἱ κατοικοῦντες ἐπὶ τῆς γῆς ταύτης ἀκηκόασιν ; 18 καὶ ἀληθινὸς, ἀφαιρῶν ἀνομίας καὶ ἀδικίας καὶ ἁμαρτίας ; 23 ἀλλʼ ἢ τὰ τέκνα αὐτῶν ἅ ἐστι μετʼ ἐμοῦ ὧδε, ὅσοι οὐκ οἴδασιν ἀγαθὸν οὐδὲ κακὸν, πᾶς νεώτερος ἄπειρος, τούτοις δώσω τὴν γῆν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 13-14절은 히브리어 문장이 매끄럽지 않아 다른 이해를 각주에 둔다. 18절과 23절의 칠십인역의 긴 읽기는 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "14:14 ko/en에서 들은 내용의 범위가 다름",
+    "14:14 en 주어가 모호함",
+    "14:14 각주에 다른 이해가 빠짐",
+    "14:12 다른 단위의 번역을 인용함"
+   ],
+   "fixed": [
+    "둘을 맞춤",
+    "고침",
+    "더함",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "14:14 ko/en, 주어, 각주",
+    "14:19 ko \"여기에\"/en \"now\"",
+    "14:10 각주의 천막 이름",
+    "14:12 노트",
+    "14:22 ko \"이\"",
+    "14:2 ko \"라도\"",
+    "14:17 ko에서 아도나이가 드러나지 않음"
+   ],
+   "fixed": [
+    "고침",
+    "ko를 고침",
+    "고침",
+    "고침",
+    "뺌",
+    "고침",
+    "각주를 더함"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.14.1",
+   "hebrew_sha256": "27d8e8d12a45b9c8889107a381986cab715220a93f63c0aa29e64b7c913a7127",
+   "translations": {
+    "ko": "온 회중이 소리를 높여 부르짖고, 백성은 그날 밤 울었다.",
+    "en": "Then the whole congregation raised their voices and cried out, and the people wept that night."
+   },
+   "reason_ko": "תשׂא와 ויתנו את קולם의 두 동사를 \"소리를 높여 부르짖다\"로 묶어 옮겼다.",
+   "strongest_objection_ko": "두 동사의 주어가 단수에서 복수로 바뀐다.",
+   "current_opinion_ko": "뜻이 같으므로 하나로 잇는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.2",
+   "hebrew_sha256": "becbe981743b46495b160777f4eb5e0cb9affd49e16da42068c6599b53abb124",
+   "translations": {
+    "ko": "이스라엘 자손이 모두 모세와 아론에게 불평하였다. 온 회중이 그들에게 말하였다. \"우리가 이집트 땅에서 죽었더라면! 아니면 이 광야에서 죽었더라면!",
+    "en": "All the children of Israel grumbled against Moses and Aaron, and the whole congregation said to them, \"If only we had died in the land of Egypt! Or if only we had died in this wilderness!"
+   },
+   "reason_ko": "לו מתנו가 두 번 나오는 것을 살렸다. 28절에서 이 말이 그들에게 되돌아온다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.3",
+   "hebrew_sha256": "9f9429be7ad38da8e6ec51b4fe992f73be23155cfa34a92c0ecd0009769a3d43",
+   "translations": {
+    "ko": "어찌하여 여호와께서는 우리를 이 땅으로 데려와 칼에 쓰러지게 하시는가? 우리 아내들과 어린것들은 약탈물이 될 것이다. 이집트로 돌아가는 것이 우리에게 더 낫지 않겠는가?\"",
+    "en": "Why is YHWH bringing us to this land to fall by the sword? Our wives and our little ones will become plunder. Would it not be better for us to go back to Egypt?\""
+   },
+   "reason_ko": "טף는 \"어린것들/little ones\"이다. 이 말은 31절에서 되풀이된다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.4",
+   "hebrew_sha256": "6acd7db4712fed61afd55d59fe5e74861f1984d0f419dba757d933a9f75e2bec",
+   "translations": {
+    "ko": "그들이 서로 말하였다. \"우리가 우두머리를 한 사람 세우고 이집트로 돌아가자.\"",
+    "en": "And they said to one another, \"Let us appoint a leader and go back to Egypt.\""
+   },
+   "reason_ko": "נתנה ראשׁ는 글자대로 \"우리가 머리를 주자\"이다.",
+   "strongest_objection_ko": "\"마음을 정하자\"로 이해하는 견해도 가능하다.",
+   "current_opinion_ko": "\"우두머리를 세우다\"로 옮긴다. 열어 본 칠십인역의 \"우두머리를 세우자\"(δῶμεν ἀρχηγὸν)와도 맞는다.",
+   "reconsider_if_ko": "이 관용구의 용례 조사가 다른 쪽을 뒷받침할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.5",
+   "hebrew_sha256": "44eea1f1f041469689b96dda2401e4c434b91ff2a97c1776cbcbc51de03bb155",
+   "translations": {
+    "ko": "모세와 아론이 이스라엘 자손의 온 회중이 모인 앞에서 얼굴을 땅에 대고 엎드렸다.",
+    "en": "Then Moses and Aaron fell on their faces before the whole assembly of the congregation of the children of Israel."
+   },
+   "reason_ko": "קהל עדת는 \"회중의 모임\"으로, 두 말을 \"온 회중이 모인\"에 담았다.",
+   "strongest_objection_ko": "ko의 \"땅에 대고\"는 히브리어에 없으나 \"얼굴을 대고 엎드리다\"의 뜻이다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.6",
+   "hebrew_sha256": "047d02b942a49f47e6330da325022069e2d2a1490a6fe42d68d1c4874002bf16",
+   "translations": {
+    "ko": "그 땅을 살펴본 이들 가운데 있던 눈의 아들 여호수아와 여분네의 아들 갈렙이 자기들의 옷을 찢었다.",
+    "en": "Joshua son of Nun and Caleb son of Jephunneh, who were among those who had explored the land, tore their clothes."
+   },
+   "reason_ko": "옷을 찢는 것은 큰 슬픔의 표시이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.7",
+   "hebrew_sha256": "2c7f89868d01b53df70d0152159a3a06051f2fb6d7fe01c19f9f1edb0e71b84f",
+   "translations": {
+    "ko": "그들이 이스라엘 자손의 온 회중에게 말하였다. \"우리가 두루 다니며 살펴본 땅은 매우, 매우 좋은 땅입니다.",
+    "en": "They said to the whole congregation of the children of Israel, \"The land through which we passed to explore it is a very, very good land."
+   },
+   "reason_ko": "\"두루 다니며 살펴본 땅\"은 13:32의 나쁜 소문과 같은 말로 시작하여 그것을 뒤집는다. מאד מאד를 둘 다 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.8",
+   "hebrew_sha256": "a20560fc02344abb88209caf09e262120b1b20422d3609f8f4c93a3cf42991e4",
+   "translations": {
+    "ko": "여호와께서 우리를 기뻐하시면, 우리를 이 땅으로 데려가셔서 그 땅을 우리에게 주실 것입니다. 그곳은 젖과 꿀이 흐르는 땅입니다.",
+    "en": "If YHWH delights in us, he will bring us into this land and give it to us, a land that flows with milk and honey."
+   },
+   "reason_ko": "חפץ ב은 \"~를 기뻐하다\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.9",
+   "hebrew_sha256": "478a4e48aebf6c9580458fa509bb5b44c96c0610499afbaaf1a6102282913fa8",
+   "translations": {
+    "ko": "다만 여호와를 거역하지 마십시오. 여러분은 그 땅의 백성을 두려워하지 마십시오. 그들은 우리의 밥이기 때문입니다. 그들을 덮던 그늘은 떠났고, 여호와께서는 우리와 함께하십니다. 그들을 두려워하지 마십시오.\"",
+    "en": "Only do not rebel against YHWH. And you, do not fear the people of the land, for they are bread for us. Their shade has departed from over them, and YHWH is with us. Do not fear them.\""
+   },
+   "reason_ko": "\"밥/bread\"과 \"그늘/shade\"의 그림을 그대로 두었다. \"두려워하지 마라\"가 두 번 나온다. ko의 \"밥\"은 히브리어 \"빵, 양식\"이다.",
+   "strongest_objection_ko": "\"그늘\"은 보호를 뜻하므로 \"보호\"로 풀 수도 있다.",
+   "current_opinion_ko": "그림을 본문에 두고 뜻은 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그늘\"은 보호를 뜻하는 것으로 보인다. 열어 본 칠십인역에는 \"때\"로 되어 있다.",
+     "en": "\"Shade\" apparently means protection. The Septuagint text consulted has \"the time.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.14.10",
+   "hebrew_sha256": "452f696823c18df0957182831962c34d42ebb35cc20b700a329b2ba6fc640ee2",
+   "translations": {
+    "ko": "온 회중이 그들을 돌로 치자고 하였다. 그때 여호와의 영광이 회막에서 이스라엘의 모든 자손에게 나타났다.",
+    "en": "The whole congregation said to stone them with stones. But the glory of YHWH appeared at the tent of meeting to all the children of Israel."
+   },
+   "reason_ko": "אמר ל은 \"~하겠다고 말하다\"이다. \"영광\"은 21-22절과 이어진다. ko는 \"돌로 치다\"에 \"돌\"을 한 번만 적었다.",
+   "strongest_objection_ko": "\"그들\"은 여호수아와 갈렙이거나 모세와 아론까지일 수 있다.",
+   "current_opinion_ko": "대명사로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"구름 가운데 증언의 천막 위에\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"in the cloud upon the tent of testimony.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.14.11",
+   "hebrew_sha256": "f2229531139993febe4248a12aaeb9d3b7f682cd2cab608e199c9311e4476b2e",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"이 백성이 언제까지 나를 업신여기겠느냐? 내가 그들 가운데서 행한 그 모든 표징을 보고도, 언제까지 나를 믿지 않겠느냐?",
+    "en": "YHWH said to Moses, \"How long will this people despise me? And how long will they not believe in me, despite all the signs that I have done among them?"
+   },
+   "reason_ko": "נאץ는 23절에도 나오며 \"업신여기다/despise\"이다. \"표징\"은 출애굽기의 표징과 같은 말이다.",
+   "strongest_objection_ko": "ko의 \"보고도\"는 히브리어에 없다.",
+   "current_opinion_ko": "ב의 뜻을 살리려고 넣었다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.12",
+   "hebrew_sha256": "e61af051fc9adb91c7e8c7fbbb05349868559af903af10536036a107112d82f6",
+   "translations": {
+    "ko": "내가 그들을 전염병으로 치고 그들을 쫓아내겠다. 그리고 너를 그들보다 크고 강한 민족이 되게 하겠다.\"",
+    "en": "I will strike them with pestilence and dispossess them, and I will make you into a nation greater and mightier than they.\""
+   },
+   "reason_ko": "דבר는 출애굽기의 \"전염병/pestilence\"이다. הורישׁ는 \"쫓아내다, 차지한 것을 빼앗다\"로, 24절에도 나오며 거기서는 \"차지하다\"의 뜻이다.",
+   "strongest_objection_ko": "הורישׁ는 \"없애다\"로 이해할 수도 있으며, 열어 본 칠십인역은 \"멸하겠다\"(ἀπολῶ)이다.",
+   "current_opinion_ko": "어근의 뜻을 살려 옮긴다.",
+   "reconsider_if_ko": "이 문맥에서 \"없애다\"가 더 알맞다는 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그들을 없애겠다\".",
+     "en": "Or \"destroy them.\""
+    },
+    {
+     "ko": "열어 본 칠십인역에는 \"너와 네 아버지의 집을\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"you and your father's house.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.14.13",
+   "hebrew_sha256": "17bf157d22121f35d1aa6b8171e7a9b0664a97dd0a2d2a717f28f0b4e7c9047c",
+   "translations": {
+    "ko": "모세가 여호와께 말하였다. \"이집트 사람들이 들을 것입니다. 주님께서 주님의 힘으로 이 백성을 그들 가운데서 이끌어 올리셨기 때문입니다.",
+    "en": "But Moses said to YHWH, \"The Egyptians will hear of it, for by your power you brought this people up from among them,"
+   },
+   "reason_ko": "히브리어는 \"들을 것이다\"의 목적어를 밝히지 않는다. en은 it을 보충했다.",
+   "strongest_objection_ko": "\"주님께서 이끌어 올리신 것을 이집트 사람들이 들었다\"로 읽을 수도 있다.",
+   "current_opinion_ko": "כי를 까닭으로 읽고 다른 이해를 각주에 둔다.",
+   "reconsider_if_ko": "13-14절의 문장 구조를 달리 볼 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"이집트 사람들은 주님께서 … 이끌어 올리신 것을 들었습니다\".",
+     "en": "Or \"The Egyptians have heard that by your power you brought this people up from among them.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.14.14",
+   "hebrew_sha256": "86a16ed65d69d8ff85e3abdff47c9f4af97c421ba78eecc480d62c7e59b96b0d",
+   "translations": {
+    "ko": "그리고 그들은 이 땅의 주민에게 말할 것입니다. 이 주민은 주님 곧 여호와께서 이 백성 가운데 계신다는 것을 들었습니다. 여호와여, 주님께서는 눈과 눈을 마주하여 나타나시고, 주님의 구름이 그들 위에 서 있으며, 낮에는 구름 기둥 가운데, 밤에는 불기둥 가운데 그들 앞에서 가십니다.",
+    "en": "and they will tell it to the inhabitants of this land. These inhabitants have heard that you, YHWH, are in the midst of this people. You, YHWH, appear eye to eye; your cloud stands over them; and you go before them in a pillar of cloud by day and in a pillar of fire by night."
+   },
+   "reason_ko": "문장이 매끄럽지 않다. \"들었다\"의 주어를 이 땅의 주민으로 보고 새 문장으로 나누었다. \"눈과 눈을 마주하여\"의 그림을 그대로 두었다. ko/en 모두 들은 내용을 \"이 백성 가운데 계신다\"까지로 보고, 그 뒤는 모세가 여호와께 직접 하는 말로 옮겼다.",
+   "strongest_objection_ko": "\"들었다\"의 주어가 이집트 사람들일 수도 있다. 열어 본 칠십인역은 \"이 땅에 사는 모든 이도 들었다\"(ἀκηκόασιν)로 읽는다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "13-14절의 문장 구조를 달리 볼 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어 문장이 매끄럽지 않다. 들은 이들을 이집트 사람들로 볼 수도 있고, 들은 내용이 절 끝까지 이어지는 것으로 볼 수도 있다. 열어 본 칠십인역에는 \"이 땅에 사는 모든 이도 … 들었습니다\"로 되어 있다.",
+     "en": "The Hebrew sentence is difficult. It may be the Egyptians who \"have heard,\" and what they heard may extend to the end of the verse. The Septuagint text consulted has \"but all who live on this land have also heard.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.14.15",
+   "hebrew_sha256": "4fc4f04d5002396c6d2ca25fd96567ee563138ce843333cfff3ad854bd1f8163",
+   "translations": {
+    "ko": "주님께서 이 백성을 한 사람을 치듯이 죽이시면, 주님의 소문을 들은 민족들이 이렇게 말할 것입니다.",
+    "en": "If you put this people to death as one man, the nations that have heard the report of you will say,"
+   },
+   "reason_ko": "כאישׁ אחד는 \"한 사람처럼\", 곧 한꺼번에이다. 히브리어에는 \"~면\"이 없으나 이어지는 문맥이 조건이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.16",
+   "hebrew_sha256": "ca3286699a1cf6aa2469dda6283d3fb51e6c49deafa340b316598b3ae42f1552",
+   "translations": {
+    "ko": "'여호와가 이 백성을 그들에게 맹세한 땅으로 데려갈 힘이 없어서, 그들을 광야에서 도륙하였다.'",
+    "en": "'Because YHWH was not able to bring this people into the land that he swore to them, he slaughtered them in the wilderness.'"
+   },
+   "reason_ko": "민족들의 말이므로 ko에서는 높임을 쓰지 않았다. שׁחט는 짐승을 잡는 데 쓰는 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.17",
+   "hebrew_sha256": "e3e52ce65eb71e7fd3195b39c1e126d11f3f8625bdf45ec5448ee93d3fe2e224",
+   "translations": {
+    "ko": "그러니 이제 부디 주님의 힘을 크게 나타내 주십시오. 주님께서 이렇게 말씀하신 대로입니다.",
+    "en": "So now, please, let the power of the Lord be great, just as you have spoken, saying,"
+   },
+   "reason_ko": "\"주님\"은 히브리어 אדני이며 en은 the Lord로 옮겼다. \"힘\"은 13절과 같은 말이다.",
+   "strongest_objection_ko": "ko는 3인칭의 \"주님의 힘이 크게 되기를\"을 간청으로 바꾸었다.",
+   "current_opinion_ko": "뜻은 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"주님의 힘\"의 \"주님\"은 히브리어 \"아도나이\"이다.",
+     "en": "\"The Lord\" is Hebrew Adonai."
+    }
+   ]
+  },
+  {
+   "id": "Num.14.18",
+   "hebrew_sha256": "12f8381e37c171146edbdf0f99f968b5155a383399da9291c249a47516c7cc0c",
+   "translations": {
+    "ko": "'여호와는 노하기를 더디 하고 인애가 풍성하며, 죄악과 거역을 용서한다. 그러나 결코 벌하지 않은 채 두지는 않으며, 아버지들의 죄악을 자손들에게, 삼 대와 사 대에 이르기까지 묻는다.'",
+    "en": "'YHWH is slow to anger and abounding in steadfast love, bearing away guilt and rebellion; yet he by no means leaves unpunished, but calls children to account for the guilt of the fathers, to the third and the fourth generation.'"
+   },
+   "reason_ko": "출 34:6-7의 말씀을 줄여 되풀이하므로 그 번역과 맞춘다.",
+   "strongest_objection_ko": "נשׂא는 글자대로 \"지다, 들어 올리다\"이다.",
+   "current_opinion_ko": "ko는 \"용서하다\", en은 \"bear away\"로 출애굽기와 맞춘다.",
+   "reconsider_if_ko": "출 34:7의 옮김말이 바뀔 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 출 34:6-7처럼 \"진실하며\"와 \"죄\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"true\" and \"sins,\" as in Exodus 34:6-7."
+    }
+   ]
+  },
+  {
+   "id": "Num.14.19",
+   "hebrew_sha256": "1881c08e3e2aa309f56c73c0c23a37a434df2948468871d1f7436b6ce150410e",
+   "translations": {
+    "ko": "부디 주님의 크신 인애를 따라, 이집트에서부터 지금까지 이 백성을 용서해 오신 것처럼, 이 백성의 죄악을 용서해 주십시오.\"",
+    "en": "Please forgive the guilt of this people according to the greatness of your steadfast love, just as you have borne with this people from Egypt until now.\""
+   },
+   "reason_ko": "סלח과 נשׂא의 두 동사가 나온다.",
+   "strongest_objection_ko": "ko는 두 동사를 모두 \"용서하다\"로 옮겼고 en은 forgive와 bear로 나누었다.",
+   "current_opinion_ko": "נשׂא ל은 \"용서하다\"와 \"참아 주다\"를 다 담을 수 있다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.20",
+   "hebrew_sha256": "12973a0c9f8ba83b55eac73da6ec0788e6ee3fcf18b37a7fffcc6d168eab739c",
+   "translations": {
+    "ko": "여호와께서 말씀하셨다. \"네 말대로 내가 용서하였다.",
+    "en": "YHWH said, \"I have forgiven, according to your word."
+   },
+   "reason_ko": "용서의 선언이며 21절의 \"그러나\"와 이어진다. ko/en 모두 완료로 옮겼다.",
+   "strongest_objection_ko": "\"용서한다\"로 옮길 수도 있다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.21",
+   "hebrew_sha256": "0f2e1aa19fb67b3c70d8d6fce6b7db4727ef020cdefa2ec6c57cc0f592e75cb5",
+   "translations": {
+    "ko": "그러나 내가 살아 있음을 두고, 또 여호와의 영광이 온 땅에 가득함을 두고 맹세한다.",
+    "en": "But as surely as I live, and as the glory of YHWH fills all the earth,"
+   },
+   "reason_ko": "חי אני는 맹세의 말이다. 맹세의 내용은 22-23절에 나온다. ko는 \"맹세한다\"를 보충했다.",
+   "strongest_objection_ko": "ימלא는 \"가득하게 될 것이다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "맹세의 한 부분으로 읽고 다른 이해를 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"여호와의 영광이 온 땅에 가득하게 될 것이다\".",
+     "en": "Or \"and the glory of YHWH will fill all the earth.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.14.22",
+   "hebrew_sha256": "97413acdecb93b461cd47582e41f4fec312934bfda92c0dfb9c9ff64949fbdd6",
+   "translations": {
+    "ko": "내 영광을 보고, 내가 이집트와 광야에서 행한 표징을 보고도, 이렇게 열 번이나 나를 시험하고 내 목소리를 듣지 않은 사람은 모두,",
+    "en": "none of the men who have seen my glory and my signs that I did in Egypt and in the wilderness, and yet have put me to the test these ten times and have not listened to my voice,"
+   },
+   "reason_ko": "23절까지 한 문장이다. \"열 번\"은 여러 번을 뜻하는 말일 수 있다. en의 none은 23절의 맹세의 부정을 앞당긴 것이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.14.23",
+   "hebrew_sha256": "a0a4aac56cc39074942e0c33961ddc4642328b76b546619a421ee464fdcdf6eb",
+   "translations": {
+    "ko": "내가 그들의 조상들에게 맹세한 땅을 결코 보지 못할 것이다. 나를 업신여긴 자는 아무도 그 땅을 보지 못할 것이다.",
+    "en": "will see the land that I swore to their fathers. None of those who despised me will see it."
+   },
+   "reason_ko": "맹세의 אם은 강한 부정이다. \"업신여기다\"는 11절과 같은 말이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 여기에, 선악을 모르는 어린 자녀들에게 그 땅을 주겠다는 말이 더 있다.",
+     "en": "The Septuagint text consulted adds here that the land will be given to their young children, who do not know good or evil."
+    }
+   ]
+  }
+ ]
+}
