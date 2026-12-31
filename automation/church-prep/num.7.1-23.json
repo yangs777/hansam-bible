@@ -1,0 +1,410 @@
+{
+ "unit_id": "num.7.1-23",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T04:55:24Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.7.1-23.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.7.2",
+    "question_ko": "MT \"조상 집안의 우두머리들\" 자리에서 열어 본 칠십인역은 \"조상 집안의 열두 지도자\"(δώδεκα ἄρχοντες)로, \"열두\"가 더 있고 \"우두머리\"에도 앞의 \"지도자\"와 같은 말을 쓴다."
+   },
+   {
+    "verses": "Num.7.12",
+    "question_ko": "열어 본 칠십인역에는 \"유다 지파의 지도자\"(ἄρχων τῆς φυλῆς Ἰούδα)로 \"지도자\"가 더 있다."
+   },
+   {
+    "verses": "Num.7.17, 7.23",
+    "question_ko": "MT \"일 년 된 어린 숫양\"에서 열어 본 칠십인역은 \"일 년 된 어린 암양\"(ἀμνάδας)이다. \"소 두 마리\"는 \"암송아지 두 마리\"(δαμάλεις δύο)이다. 수는 같다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T04:53:24.952758+00:00",
+    "excerpt": "Num.7.2 ויקריבו נשיאי ישראל ראשי בית אבתם הם נשיאי המטת הם העמדים על הפקדים ; Num.7.12 ויהי המקריב ביום הראשון את קרבנו נחשון בן עמינדב למטה יהודה ; Num.7.17 ולזבח השלמים בקר שנים אילם חמשה עתודים חמשה כבשים בני שנה חמשה זה קרבן נחשון בן עמינדב (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 7 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM07.htm",
+    "accessed_utc": "2026-12-31T04:42:42Z",
+    "excerpt": "23 Καὶ εἰς θυσίαν σωτηρίου δαμάλεις δύο ; 2 δώδεκα ἄρχοντες οἴκων πατριῶν αὐτῶν· ; 3 ἓξ ἁμάξας λαμπηνίκας, καὶ δώδεκα βόας· ; 12 Ναασσὼν υἱὸς Ἀμιναδὰβ, ἄρχων τῆς φυλῆς Ἰούδα. ; 17 δαμάλεις δύο, κριοὺς πέντε, τράγους πέντε, ἀμνάδας ἐνιαυσίας πέντε· τοῦτο δῶρον Ναασσὼν υἱοῦ Ἀμιναδάβ. ; 23 ἀμνάδας ἐνιαυσίας πέντε· τοῦτο τὸ δῶρον Ναθαναὴλ υἱοῦ Σωγάρ.",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 열어 본 칠십인역의 차이는 각주로 올릴 만큼 크지 않다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "7:2 칠십인역 설명",
+    "7:17 \"숫염소\" 각주 없음",
+    "7:1 ko 범위가 en과 다름",
+    "7:17, 23 칠십인역 암송아지 빠짐"
+   ],
+   "fixed": [
+    "고침",
+    "17절에 각주를 더함",
+    "고침",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "7:1 ko/en",
+    "7:14, 20 ko가 예물 항목으로 읽히지 않음",
+    "7:12 ko 수식",
+    "7:17 칠십인역 암송아지",
+    "7:18 ko 목적어 없음",
+    "7:15-17, 21-23 ko 조사",
+    "7:17 노트와 각주"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "고침",
+    "고침",
+    "각주를 더함"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.7.1",
+   "hebrew_sha256": "0d0d9e0bc29e478ebefd3f059e86d626be8ba86a10c533487293a79ea89d5da5",
+   "translations": {
+    "ko": "모세가 성막 세우기를 마친 날에, 그는 성막에 기름을 발라 성막과 그 모든 기구를, 또 제단과 그 모든 기구를 거룩하게 구별하였다. 그는 그것들에 기름을 발라 거룩하게 구별하였다.",
+    "en": "On the day when Moses finished setting up the tabernacle, he anointed it and consecrated it with all its furnishings, and also the altar with all its utensils; he anointed them and consecrated them."
+   },
+   "reason_ko": "출 40:9-10의 명령을 행한 때를 말한다. 기름을 바르다, 거룩하게 구별하다의 말은 그곳과 맞춘다. 두 번 나오는 두 동사를 다 살린다.",
+   "strongest_objection_ko": "ביום은 꼭 그 하루가 아니라 \"~한 때\"를 말할 수 있다.",
+   "current_opinion_ko": "10절과 맞추어 \"날\"로 옮긴다.",
+   "reconsider_if_ko": "출 40장과의 날짜 관계를 각주로 풀기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.2",
+   "hebrew_sha256": "96ccd5b9ea3ce84ea52de162e0011a9c2b1600b96f41ed01f7494673636bdcc7",
+   "translations": {
+    "ko": "그때 이스라엘의 지도자들, 곧 조상 집안의 우두머리들이 예물을 드렸다. 그들은 지파의 지도자들로, 점검을 받은 이들을 맡은 사람들이었다.",
+    "en": "Then the leaders of Israel, the heads of their ancestral houses, made an offering. They were the leaders of the tribes, the ones in charge of those who had been mustered."
+   },
+   "reason_ko": "지도자, 조상의 집안, 점검의 말은 1장과 맞춘다.",
+   "strongest_objection_ko": "העמדים על은 글자대로 \"~ 위에 서 있는 이들\"이다. 점검하는 일을 도운 사람들로도 이해할 수 있다(1:5).",
+   "current_opinion_ko": "\"맡은 사람들/in charge of\"로 옮긴다.",
+   "reconsider_if_ko": "1:5의 \"함께 설 사람들\"과 말을 맞추기로 할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.3",
+   "hebrew_sha256": "e036102e89e5f0d642d010e063fa509fdcd203ef30e59e0bd3ff28f18c863841",
+   "translations": {
+    "ko": "그들은 자기들의 예물을 여호와 앞에 가져왔다. 덮개 있는 수레 여섯 대와 소 열두 마리로, 지도자 두 사람에 수레 한 대씩, 한 사람에 소 한 마리씩이었다. 그들은 그것들을 성막 앞에 드렸다.",
+    "en": "They brought their offering before YHWH: six covered wagons and twelve oxen, a wagon for every two leaders and an ox for each one. They presented them in front of the tabernacle."
+   },
+   "reason_ko": "수레와 소의 수가 열두 지도자의 수와 맞는다.",
+   "strongest_objection_ko": "צב의 뜻은 확실하지 않다. 열어 본 칠십인역도 덮개 있는 수레를 뜻하는 말로 보이는 λαμπηνίκας로 옮겼다.",
+   "current_opinion_ko": "\"덮개 있는\"으로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "צב의 뜻을 정할 근거가 있을 때.",
+   "footnote_candidates": [
+    {
+     "ko": "\"덮개 있는\"으로 옮긴 히브리어의 뜻은 확실하지 않다.",
+     "en": "The meaning of the Hebrew word translated \"covered\" is uncertain."
+    }
+   ]
+  },
+  {
+   "id": "Num.7.4",
+   "hebrew_sha256": "9c7597538135c389f25b603b85f3c5d40957716e1090fe989208b500af30570e",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH said to Moses,"
+   },
+   "reason_ko": "다음 절의 말씀을 여는 말이다. 여기의 동사는 \"말하다\"(אמר)로, 1:1 등의 דבר와 다르다. 영어에서 said로 구별한다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.5",
+   "hebrew_sha256": "e564d0ee98c4acdf227804079b6ad8aed16fbf07ddefbf96d3324fce5b8dcf0d",
+   "translations": {
+    "ko": "\"그들에게서 그것들을 받아 회막의 일을 하는 데 쓰게 하여라. 너는 그것들을 레위 사람들에게 저마다 하는 일에 따라 주어라.\"",
+    "en": "\"Accept them from them, and let them be used for doing the service of the tent of meeting. You are to give them to the Levites, to each man according to his service.\""
+   },
+   "reason_ko": "\"일/service\"은 4장의 עבדה와 맞춘다.",
+   "strongest_objection_ko": "\"그것들\"은 히브리어 앞부분에 없으며 문맥에서 넣었다.",
+   "current_opinion_ko": "수레와 소를 가리킴이 분명하다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.6",
+   "hebrew_sha256": "524121218e963951dcb620f54d4b1b6eccb5471a00c944f100ea23779217dc84",
+   "translations": {
+    "ko": "모세는 수레와 소를 받아 레위 사람들에게 주었다.",
+    "en": "So Moses took the wagons and the oxen and gave them to the Levites."
+   },
+   "reason_ko": "명령대로 행한 기록이다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.7",
+   "hebrew_sha256": "ee1d9dfdbfcdcbf6d78290a3b1492978e0bdac14b5dec1577425ff5992f07776",
+   "translations": {
+    "ko": "게르손 자손에게는 그들이 하는 일에 따라 수레 두 대와 소 네 마리를 주었다.",
+    "en": "Two wagons and four oxen he gave to the sons of Gershon, according to their service."
+   },
+   "reason_ko": "게르손 자손은 천과 가림막을 나른다(4:25-26).",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.8",
+   "hebrew_sha256": "7800ee227c88bc029010431fed25b04b3c8b9d5068c8a4bec719f71558e8db67",
+   "translations": {
+    "ko": "므라리 자손에게는 그들이 하는 일에 따라 수레 네 대와 소 여덟 마리를 주었다. 그 일은 제사장 아론의 아들 이다말의 손 아래에 있었다.",
+    "en": "And four wagons and eight oxen he gave to the sons of Merari, according to their service, under the hand of Ithamar son of Aaron the priest."
+   },
+   "reason_ko": "므라리 자손은 널판과 기둥과 받침을 나른다(4:31-32). \"손 아래/under the hand\"는 4:28, 33과 맞춘다.",
+   "strongest_objection_ko": "\"이다말의 손 아래에\"는 므라리에게만 걸릴 수도, 7절의 게르손까지 걸릴 수도 있다.",
+   "current_opinion_ko": "문장에 붙은 자리대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.9",
+   "hebrew_sha256": "3e6ce684c3416549533fd6c8582465ae8b96f412beb9c2e9c58d9d50669d4387",
+   "translations": {
+    "ko": "그러나 고핫 자손에게는 주지 않았다. 거룩한 것들에 관한 일이 그들에게 맡겨져 어깨에 메고 날라야 했기 때문이다.",
+    "en": "But to the sons of Kohath he gave none, because the service of the holy things was theirs, and they were to carry on the shoulder."
+   },
+   "reason_ko": "수레를 주지 않은 까닭을 말한다. הקדשׁ는 4:15과 같이 \"거룩한 것들/holy things\"로 옮긴다.",
+   "strongest_objection_ko": "\"성소의 일\"로도 옮길 수 있다.",
+   "current_opinion_ko": "메고 나르는 대상을 말하므로 물건으로 본다.",
+   "reconsider_if_ko": "4:15의 הקדשׁ와 함께 다시 정할 때.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.10",
+   "hebrew_sha256": "d2688eda94513d0d732f2827e578e45a5a2e576eb58d55e246bbe6ef1e2d0c43",
+   "translations": {
+    "ko": "제단에 기름을 바르던 날에 지도자들은 제단의 봉헌을 위한 예물을 드렸다. 지도자들은 자기들의 예물을 제단 앞에 드렸다.",
+    "en": "The leaders presented offerings for the dedication of the altar on the day it was anointed; the leaders presented their offering before the altar."
+   },
+   "reason_ko": "\"봉헌/dedication\"은 חנכה를 옮긴 말이다. 두 번 나오는 주어와 동사를 다 살린다.",
+   "strongest_objection_ko": "첫 구절은 글자대로 \"제단의 봉헌을 드렸다\"로 \"예물\"이 없다.",
+   "current_opinion_ko": "11절의 \"봉헌을 위한 예물\"에 따라 풀어 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.11",
+   "hebrew_sha256": "33fbe7d579018f943c6980f75e57a2339cf094c558695f9ccbd6365723dbfff1",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"지도자들은 하루에 한 사람씩, 제단의 봉헌을 위한 자기들의 예물을 드려야 한다.\"",
+    "en": "And YHWH said to Moses, \"One leader each day, one leader each day, they are to present their offering for the dedication of the altar.\""
+   },
+   "reason_ko": "히브리어는 \"하루에 지도자 한 사람, 하루에 지도자 한 사람\"을 되풀이하여 배분을 나타낸다.",
+   "strongest_objection_ko": "한국어는 되풀이를 \"한 사람씩\"으로 줄였다.",
+   "current_opinion_ko": "한국어의 \"씩\"이 배분의 뜻을 다 담는다. 영어는 되풀이를 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.12",
+   "hebrew_sha256": "98a010bca5a4ced189f9b4d7a075725a883346165f98a5fbfd0c413b596eeb86",
+   "translations": {
+    "ko": "첫째 날에 예물을 드린 사람은 유다 지파 사람, 암미나답의 아들 나손이었다.",
+    "en": "The one who presented his offering on the first day was Nahshon son of Amminadab, of the tribe of Judah."
+   },
+   "reason_ko": "이름과 순서는 2:3의 진영 순서와 맞는다. 다른 지도자들과 달리 나손에게는 \"지도자\"라는 말이 붙지 않는다.",
+   "strongest_objection_ko": "열어 본 칠십인역에는 \"유다 지파의 지도자\"로 \"지도자\"가 있다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.13",
+   "hebrew_sha256": "8092551748538531282e7ec3bcb5ef58010c44c0786a710523da10ad212967f9",
+   "translations": {
+    "ko": "그의 예물은 무게가 백삼십 세겔인 은접시 하나와 성소의 세겔로 칠십 세겔인 은대접 하나였다. 두 그릇에는 곡식 제물로 쓸, 기름을 섞은 고운 가루가 가득 담겨 있었다.",
+    "en": "His offering was one silver plate weighing a hundred and thirty shekels and one silver bowl of seventy shekels by the shekel of the sanctuary, both full of fine flour mixed with oil for a grain offering;"
+   },
+   "reason_ko": "\"접시/plate\"는 출 25:29, \"대접/bowl\"은 출 27:3과 맞춘다.",
+   "strongest_objection_ko": "\"무게가 백삼십\" 뒤에는 히브리어에 \"세겔\"이 없다.",
+   "current_opinion_ko": "바로 뒤의 \"칠십 세겔\"과 85절에 따라 단위를 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.14",
+   "hebrew_sha256": "bbd4711e9b57ce512ac0d91a4b223743ca16c4235040f1b16a800b55e0ec4b56",
+   "translations": {
+    "ko": "또 금 열 세겔로 만든 향 그릇 하나가 있었는데, 향이 가득 담겨 있었다.",
+    "en": "one gold incense dish of ten shekels, full of incense;"
+   },
+   "reason_ko": "\"향 그릇/incense dish\"는 출 25:29과 맞춘다.",
+   "strongest_objection_ko": "히브리어는 \"금 열\"이라고만 하고 단위를 적지 않는다.",
+   "current_opinion_ko": "86절에 따라 \"세겔\"을 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.15",
+   "hebrew_sha256": "e2cd064f252a56299e8d36adb3fa6c8869da2f0a5b7014f6df8aeaf3948cc76f",
+   "translations": {
+    "ko": "번제물은 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리였다.",
+    "en": "one young bull, one ram, and one male lamb a year old, for a burnt offering;"
+   },
+   "reason_ko": "제물 목록이 번제물, 속죄제물, 화목제물의 순서로 이어진다.",
+   "strongest_objection_ko": "\"수송아지/young bull\"은 \"소 떼의 새끼인 황소\"를 줄인 말이다.",
+   "current_opinion_ko": "레 4:3, 23:18과 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.16",
+   "hebrew_sha256": "88feae13c019920bd50606d8bc674e7f149c30b9b23a8e7e51e8b151ef413e28",
+   "translations": {
+    "ko": "속죄제물은 숫염소 한 마리였다.",
+    "en": "one male goat for a sin offering;"
+   },
+   "reason_ko": "שׂעיר עזים은 레 4:23, 9:3의 \"숫염소/male goat\"와 맞춘다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.17",
+   "hebrew_sha256": "31c20831f9f35c7f59a5caad7b2027949f5b65d4ef7d1506545515085ef65c87",
+   "translations": {
+    "ko": "화목제물은 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리였다. 이것이 암미나답의 아들 나손의 예물이었다.",
+    "en": "and for the sacrifice of the peace offerings, two oxen, five rams, five he-goats, and five male lambs a year old. This was the offering of Nahshon son of Amminadab."
+   },
+   "reason_ko": "짐승의 수를 모두 적힌 대로 옮긴다.",
+   "strongest_objection_ko": "עתודים은 앞 절의 שׂעיר עזים과 다른 말이나 한국어로는 둘 다 \"숫염소\"이다.",
+   "current_opinion_ko": "영어는 he-goats와 male goat로 구별하고, 한국어는 17절의 각주로 알린다.",
+   "reconsider_if_ko": "두 말을 한국어에서도 구별하기로 할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "여기의 \"숫염소\"는 앞 절의 속죄제물로 쓴 \"숫염소\"와 다른 히브리어이다.",
+     "en": "The Hebrew word for \"he-goats\" here differs from the word for \"male goat\" in the sin offering."
+    }
+   ]
+  },
+  {
+   "id": "Num.7.18",
+   "hebrew_sha256": "b8e378a28329cb646745f9956228c188ebdb95826aba8d220847095fb42f42ba",
+   "translations": {
+    "ko": "둘째 날에는 잇사갈의 지도자, 수알의 아들 느다넬이 예물을 드렸다.",
+    "en": "On the second day Nethanel son of Zuar, the leader of Issachar, made his offering."
+   },
+   "reason_ko": "이름은 1:8과 같다. 24절부터의 다른 날과 달리 \"드렸다\"는 동사가 있다.",
+   "strongest_objection_ko": "무엇을 드렸는지는 다음 절에 나온다.",
+   "current_opinion_ko": "2절의 같은 동사와 맞추어 \"예물\"을 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.19",
+   "hebrew_sha256": "55d5b83dd8d44af3e95cbdfb550ed6a844e717bac21eb1ba9c5c1774a4bb5a5c",
+   "translations": {
+    "ko": "그가 드린 예물은 무게가 백삼십 세겔인 은접시 하나와 성소의 세겔로 칠십 세겔인 은대접 하나였다. 두 그릇에는 곡식 제물로 쓸, 기름을 섞은 고운 가루가 가득 담겨 있었다.",
+    "en": "He presented as his offering one silver plate weighing a hundred and thirty shekels and one silver bowl of seventy shekels by the shekel of the sanctuary, both full of fine flour mixed with oil for a grain offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다. 이 절에만 \"드렸다\"는 동사가 더 있다.",
+   "strongest_objection_ko": "\"무게가 백삼십\" 뒤에는 히브리어에 \"세겔\"이 없다.",
+   "current_opinion_ko": "바로 뒤의 \"칠십 세겔\"과 85절에 따라 단위를 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.20",
+   "hebrew_sha256": "bbd4711e9b57ce512ac0d91a4b223743ca16c4235040f1b16a800b55e0ec4b56",
+   "translations": {
+    "ko": "또 금 열 세겔로 만든 향 그릇 하나가 있었는데, 향이 가득 담겨 있었다.",
+    "en": "one gold incense dish of ten shekels, full of incense;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "히브리어는 \"금 열\"이라고만 하고 단위를 적지 않는다.",
+   "current_opinion_ko": "86절에 따라 \"세겔\"을 넣는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.21",
+   "hebrew_sha256": "e2cd064f252a56299e8d36adb3fa6c8869da2f0a5b7014f6df8aeaf3948cc76f",
+   "translations": {
+    "ko": "번제물은 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리였다.",
+    "en": "one young bull, one ram, and one male lamb a year old, for a burnt offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "\"수송아지/young bull\"은 \"소 떼의 새끼인 황소\"를 줄인 말이다.",
+   "current_opinion_ko": "레 4:3, 23:18과 맞춘다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.22",
+   "hebrew_sha256": "88feae13c019920bd50606d8bc674e7f149c30b9b23a8e7e51e8b151ef413e28",
+   "translations": {
+    "ko": "속죄제물은 숫염소 한 마리였다.",
+    "en": "one male goat for a sin offering;"
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "히브리어 본문은 분명하다.",
+   "current_opinion_ko": "적힌 대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.7.23",
+   "hebrew_sha256": "6a61f5471f3d50bb8e9fb9d0ede64871774a518c158dce54bb118e42101e8bcf",
+   "translations": {
+    "ko": "화목제물은 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리였다. 이것이 수알의 아들 느다넬의 예물이었다.",
+    "en": "and for the sacrifice of the peace offerings, two oxen, five rams, five he-goats, and five male lambs a year old. This was the offering of Nethanel son of Zuar."
+   },
+   "reason_ko": "13-17절과 같은 틀이다. 되풀이되는 목록을 줄이지 않고 같은 말로 옮긴다.",
+   "strongest_objection_ko": "עתודים은 앞 절의 שׂעיר עזים과 다른 말이나 한국어로는 둘 다 \"숫염소\"이다.",
+   "current_opinion_ko": "영어는 he-goats와 male goat로 구별하고, 한국어는 17절의 각주로 알린다.",
+   "reconsider_if_ko": "두 말을 한국어에서도 구별하기로 할 때.",
+   "footnote_candidates": []
+  }
+ ]
+}
