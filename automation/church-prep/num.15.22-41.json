@@ -1,0 +1,392 @@
+{
+ "unit_id": "num.15.22-41",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:25:49Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.15.22-41.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.15.24",
+    "question_ko": "열어 본 칠십인역은 수송아지에 \"흠 없는\"(ἄμωμον)을 더한다."
+   },
+   {
+    "verses": "Num.15.30",
+    "question_ko": "MT \"여호와를 모독한다\"에서 열어 본 칠십인역은 \"하나님을 노엽게 한다\"(τὸν Θεὸν οὗτος παροξυνεῖ)이다."
+   },
+   {
+    "verses": "Num.15.33",
+    "question_ko": "열어 본 칠십인역은 \"안식일에\"(τῇ ἡμέρᾳ τῶν σαββάτων)를 여기서도 되풀이한다."
+   },
+   {
+    "verses": "Num.15.36",
+    "question_ko": "열어 본 칠십인역은 \"진영 밖에서\"(ἔξω τῆς παρεμβολῆς)를 돌로 치는 말에도 붙인다."
+   },
+   {
+    "verses": "Num.15.39",
+    "question_ko": "MT \"따라 돌아다니다\"(תתרו)에서 열어 본 칠십인역은 \"빗나가다\"(διαστραφήσεσθε)이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:24:40.168569+00:00",
+    "excerpt": "Num.15.24 והיה אם מעיני העדה נעשתה לשגגה ועשו כל העדה פר בן בקר אחד לעלה לריח ניחח ליהוה ומנחתו ונסכו כמשפט ושעיר עזים אחד לחטת ; Num.15.30 והנפש אשר תעשה ביד רמה מן האזרח ומן הגר את יהוה הוא מגדף ונכרתה הנפש ההוא מקרב עמה ; Num.15.36 ויציאו אתו כל העדה אל מחוץ למחנה וירגמו אתו באבנים וימת כאשר צוה יהוה את משה ; Num.15.39 והיה לכם לציצת וראיתם אתו וזכרתם את כל מצות יהוה ועשיתם אתם ולא תתרו אחרי לבבכם ואחרי עיניכם אשר אתם זנים אחריהם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 15 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM15.htm",
+    "accessed_utc": "2026-12-31T12:11:18Z",
+    "excerpt": "24 μόσχον ἕνα ἐκ βοῶν ἄμωμον ; 30 τὸν Θεὸν οὗτος παροξυνεῖ ; 33 συλλέγοντα ξύλα τῇ ἡμέρᾳ τῶν σαββάτων ; 36 καὶ ἐλιθοβόλησεν αὐτὸν πᾶσα ἡ συναγωγὴ λίθοις ἔξω τῆς παρεμβολῆς ; 39 καὶ οὐ διαστραφήσεσθε ὀπίσω τῶν διανοιῶν ὑμῶν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 칠십인역의 차이는 짧은 보충이나 풀이로 보이며 본문의 뜻을 크게 바꾸지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "15:40 en이 목적을 드러내지 못함",
+    "15:31 ko/en에서 까닭이 걸리는 곳이 다름",
+    "15:31 따옴표 ko/en",
+    "15:38 ko에서 두 동사와 \"자기들을 위하여\"가 빠짐",
+    "15:23 ko 모호함",
+    "15:25 ko",
+    "15:36 칠십인역 차이"
+   ],
+   "fixed": [
+    "고침",
+    "맞추고 노트를 더함",
+    "en은 15:2, 18에서 안쪽 따옴표 없이 콜론으로 열었으므로 그대로 둠",
+    "고침",
+    "고침",
+    "고침",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "15:29 ko 어색함",
+    "15:31",
+    "15:31 따옴표",
+    "15:40 en",
+    "15:30 각주 ko/en",
+    "15:28 ko",
+    "15:36 ko",
+    "15:36 칠십인역"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "확인함. 그대로 둠",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.15.22",
+   "hebrew_sha256": "78e2504b6dc7a3fab7bc61765fb177ddca8c4ab20c26e590d3a3447f040f7cf7",
+   "translations": {
+    "ko": "너희가 실수하여, 여호와께서 모세에게 말씀하신 이 모든 명령을 지키지 못하였으면,",
+    "en": "And when you err and do not carry out all these commandments that YHWH has spoken to Moses,"
+   },
+   "reason_ko": "שׁגה는 레 4:13의 \"실수하다/err\"와 같은 말이다. 24절까지 한 문장이다.",
+   "strongest_objection_ko": "לא תעשׂו는 \"행하지 않다\"이다.",
+   "current_opinion_ko": "ko는 \"지키지 못하다\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.23",
+   "hebrew_sha256": "6e2bd9e786c17496bd67645530fbd3c867a5206ef47592e8be349f79f881bb82",
+   "translations": {
+    "ko": "곧 여호와께서 모세를 통하여 너희에게 명령하신 모든 것, 여호와께서 명령하신 날부터 그 뒤로 대대로 명령하신 모든 것을 지키지 못하였으면,",
+    "en": "all that YHWH has commanded you by the hand of Moses, from the day that YHWH gave commandment and onward throughout your generations,"
+   },
+   "reason_ko": "22절의 \"이 모든 명령\"을 풀어 말한다. ביד משׁה는 \"모세를 통하여\"이다. ko는 앞 절의 동사를 되풀이하였다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.24",
+   "hebrew_sha256": "c22ba277696510b88ead0cf0af20d9fb7970f594003a6e38e59735621a16ff48",
+   "translations": {
+    "ko": "그 일이 회중의 눈에 띄지 않은 채 실수로 저질러졌으면, 온 회중은 수송아지 한 마리를 여호와께 향기로운 냄새가 되는 번제물로 드리고, 법규에 따라 그 곡식 제물과 부어 드리는 제물을 함께 드리며, 숫염소 한 마리를 속죄제물로 드려야 한다.",
+    "en": "then, if it was done unintentionally, away from the eyes of the congregation, the whole congregation is to offer one young bull as a burnt offering, a pleasing aroma to YHWH, with its grain offering and its drink offering according to the rule, and one male goat as a sin offering."
+   },
+   "reason_ko": "제물 네 가지를 모두 옮겼다. 레 4:13-14와는 제물이 다르다. \"법규\"는 16절과 같은 말이다.",
+   "strongest_objection_ko": "\"눈에서 멀어져\"는 회중이 알지 못하였다는 뜻으로 이해하였다.",
+   "current_opinion_ko": "레 4:13과의 차이를 맞추어 고치지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"속죄제물\"은 또는 \"정결하게 하는 제물\"(25절, 27절도 같다).",
+     "en": "Or \"purification offering\" (also in verses 25 and 27)."
+    }
+   ]
+  },
+  {
+   "id": "Num.15.25",
+   "hebrew_sha256": "af13300a581c77a691243a4e761777581b54ac57080b7cf9dcceca4bc5ffc47b",
+   "translations": {
+    "ko": "제사장이 이스라엘 자손의 온 회중을 위하여 속죄하면 그들은 용서받을 것이다. 그것은 실수였고, 그들이 자기들의 실수 때문에 예물, 곧 여호와께 살라 바치는 제물을 가져오고, 속죄제물도 여호와 앞에 가져왔기 때문이다.",
+    "en": "The priest is to make atonement for the whole congregation of the children of Israel, and they will be forgiven, for it was an error, and they have brought their offering, an offering by fire to YHWH, and their sin offering before YHWH for their error."
+   },
+   "reason_ko": "용서의 선언은 레 4:20과 같은 틀이다. 히브리어에서 \"예물, 살라 바치는 제물\"이 나란하고 속죄제물이 더해진다.",
+   "strongest_objection_ko": "속죄제물도 \"예물\"에 드는 것으로 읽을 수 있다.",
+   "current_opinion_ko": "히브리어의 차례대로 둘을 나란히 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.26",
+   "hebrew_sha256": "5a1b3c2dab560cec30fe79aa81b7139f05a4a2014fda62f96a453f82e5b9e967",
+   "translations": {
+    "ko": "이스라엘 자손의 온 회중과 그들 가운데 머물러 사는 나그네가 용서받을 것이다. 온 백성이 실수에 관련되었기 때문이다.",
+    "en": "The whole congregation of the children of Israel will be forgiven, and the sojourner who sojourns among them, for the whole people was involved in the error."
+   },
+   "reason_ko": "끝부분은 글자대로 \"온 백성에게 실수로\"이다. \"관련되다\"를 보충했다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.27",
+   "hebrew_sha256": "b470fc5ab2e54815b09fde97d4a6dfd08c34445b52d5f1b35f3d58521e3f3034",
+   "translations": {
+    "ko": "한 사람이 실수로 죄를 지으면, 그는 일 년 된 암염소 한 마리를 속죄제물로 드려야 한다.",
+    "en": "And if one person sins unintentionally, that person is to present a year-old female goat as a sin offering."
+   },
+   "reason_ko": "נפשׁ는 여기서 \"사람\"이다. 회중(24절)에서 개인으로 넘어간다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.28",
+   "hebrew_sha256": "e6e064a240d69a0c15c67055009af541d8c33144ed3520bbf321a5ab162686b2",
+   "translations": {
+    "ko": "제사장은 실수한 사람, 곧 실수로 죄를 지은 그 사람을 위하여 여호와 앞에서 속죄하여야 한다. 그를 위하여 속죄하면 그는 용서받을 것이다.",
+    "en": "The priest is to make atonement before YHWH for the person who erred by sinning unintentionally, to make atonement for him, and he will be forgiven."
+   },
+   "reason_ko": "\"속죄하다\"가 두 번, \"실수\"의 어근이 두 번 나온다.",
+   "strongest_objection_ko": "\"여호와 앞에서\"가 죄에 걸리는지 속죄에 걸리는지 모호하다.",
+   "current_opinion_ko": "속죄에 걸리는 것으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.29",
+   "hebrew_sha256": "eb470e80977a6da27b3e693fe1dca0c5d8998d7921deb24a981df3a5155433d6",
+   "translations": {
+    "ko": "이스라엘 자손 가운데 그 땅에서 난 사람이든 그들 가운데 머물러 사는 나그네이든, 실수로 죄를 저지른 사람에 대하여 너희에게는 한 가지 법이 있을 것이다.",
+    "en": "For the native among the children of Israel and for the sojourner who sojourns among them, there will be one law for you, for anyone who acts unintentionally."
+   },
+   "reason_ko": "16절과 같은 \"한 가지 법\"이다. 히브리어에서 \"그들\"과 \"너희\"가 섞여 있다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.30",
+   "hebrew_sha256": "a9cc3c2f77bd3a28b5f6f4a66233d2b456f8a49b3f8c82ff59467bbead9a9804",
+   "translations": {
+    "ko": "그러나 그 땅에서 난 사람이든 나그네이든, 손을 높이 들고 행하는 사람은 여호와를 모독하는 것이다. 그 사람은 자기 백성 가운데서 끊어질 것이다.",
+    "en": "But the person who acts with a high hand, whether native or sojourner, that one reviles YHWH, and that person will be cut off from among his people."
+   },
+   "reason_ko": "\"높은 손으로\"는 드러내 놓고 거스르는 태도이다. 그림을 그대로 두고 뜻은 각주로 알린다. \"끊어지다/cut off\"는 앞의 번역과 같다.",
+   "strongest_objection_ko": "\"일부러\"로 풀 수도 있다. 출 14:8에서는 같은 말이 다른 뜻으로 쓰인다.",
+   "current_opinion_ko": "그림을 살려 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"손을 높이 들고\"는 드러내 놓고 일부러 거스르는 것을 뜻한다.",
+     "en": "\"With a high hand\" means openly and deliberately, in defiance."
+    }
+   ]
+  },
+  {
+   "id": "Num.15.31",
+   "hebrew_sha256": "0de625ba0219ba6a2b6f034500182db49a5e19db2ee3968c56d25426fff6b969",
+   "translations": {
+    "ko": "그가 여호와의 말씀을 업신여기고 그의 명령을 깨뜨렸으므로, 그 사람은 반드시 끊어질 것이다. 그의 죄벌이 그에게 있다.'\"",
+    "en": "Because he has despised the word of YHWH and has broken his commandment, that person will surely be cut off; his iniquity is on him.\""
+   },
+   "reason_ko": "הכרת תכרת의 강조를 \"반드시/surely\"로 옮겼다. עון은 레 5:1과 같이 \"죄벌/iniquity\"이다.",
+   "strongest_objection_ko": "첫 절(כי)은 30절의 까닭으로도 읽을 수 있다.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.32",
+   "hebrew_sha256": "46b3c38563e116fbc9ee560a5bc973e71c2a6f91c47bad3b661ffb7d02327b57",
+   "translations": {
+    "ko": "이스라엘 자손이 광야에 있을 때, 그들은 안식일에 나무를 모으는 한 사람을 발견하였다.",
+    "en": "While the children of Israel were in the wilderness, they found a man gathering wood on the Sabbath day."
+   },
+   "reason_ko": "앞의 \"손을 높이 들고\" 행하는 경우 바로 뒤에 놓인 이야기이나, 본문은 둘의 관계를 말하지 않는다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "관계를 추론하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.33",
+   "hebrew_sha256": "ca1f6f20c81c187067b91c62098194a99f973339a69836fbd42dc6c923af0b93",
+   "translations": {
+    "ko": "나무를 모으는 그를 발견한 이들이 그를 모세와 아론과 온 회중에게 데려왔다.",
+    "en": "Those who found him gathering wood brought him to Moses and to Aaron and to the whole congregation."
+   },
+   "reason_ko": "히브리어의 되풀이를 그대로 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.34",
+   "hebrew_sha256": "62bb8a8f954f9051db3b2abb4c35cfc26263105b2596338c92d250c30c131e97",
+   "translations": {
+    "ko": "그에게 어떻게 해야 할지 분명히 밝혀지지 않았으므로, 그들은 그를 가두어 두었다.",
+    "en": "They put him in custody, because it had not been made clear what should be done to him."
+   },
+   "reason_ko": "레 24:12과 같은 낱말(משׁמר, פרשׁ)이므로 그 번역과 맞춘다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.35",
+   "hebrew_sha256": "f51b3b0f6ef82f960f2815f92b2dec23941f2ca490cbece66b606d5215fe520c",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"그 사람은 반드시 죽임을 당해야 한다. 온 회중이 진영 밖에서 그를 돌로 쳐야 한다.\"",
+    "en": "YHWH said to Moses, \"The man must be put to death. The whole congregation is to stone him with stones outside the camp.\""
+   },
+   "reason_ko": "מות יומת는 앞의 번역과 같이 \"반드시 죽임을 당해야 한다\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.36",
+   "hebrew_sha256": "4ee06cfec6c76d4301a5e412dcee271bf83191ce6456abc0d393985689fe0bab",
+   "translations": {
+    "ko": "온 회중이 그를 진영 밖으로 끌어내어 돌로 치니, 그가 죽었다. 여호와께서 모세에게 명령하신 대로였다.",
+    "en": "So the whole congregation brought him outside the camp and stoned him with stones, and he died, just as YHWH had commanded Moses."
+   },
+   "reason_ko": "35절의 명령이 그대로 이루어진다. הוציא는 \"데리고 나가다\"이다.",
+   "strongest_objection_ko": "ko의 \"끌어내다\"는 조금 강하다.",
+   "current_opinion_ko": "형을 집행하는 문맥에 맞는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.37",
+   "hebrew_sha256": "9c7597538135c389f25b603b85f3c5d40957716e1090fe989208b500af30570e",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "YHWH said to Moses,"
+   },
+   "reason_ko": "ויאמר로 여는 새 말씀 단락이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "앞 장들과 같은 틀을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.38",
+   "hebrew_sha256": "f6fef8661db5f88992d9840c1bc944e4f6a15d9bed1209b28ae7272c03dcd9b5",
+   "translations": {
+    "ko": "\"이스라엘 자손에게 말하여, 그들에게 일러라. 그들은 대대로 자기들을 위하여 옷자락에 술을 만들고, 그 옷자락의 술에 청색 끈을 달아야 한다.",
+    "en": "\"Speak to the children of Israel and tell them to make for themselves tassels on the corners of their garments throughout their generations, and to put on the tassel of each corner a cord of blue."
+   },
+   "reason_ko": "פתיל תכלת는 출 28:28의 \"청색 끈/cord of blue\"과 같은 말이다. ציצת는 \"술\"이다.",
+   "strongest_objection_ko": "כנף는 옷의 \"끝\" 또는 \"모서리\"이다.",
+   "current_opinion_ko": "ko는 \"옷자락\", en은 corner로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.39",
+   "hebrew_sha256": "63411b93601097249b04b229ad781ea7d63e4252406a3b91c3adbad8853a2d00",
+   "translations": {
+    "ko": "그것은 너희에게 술이 될 것이니, 너희는 그것을 보고 여호와의 모든 명령을 기억하여 지켜라. 너희가 따라가 음행하곤 하는 너희 마음과 너희 눈을 따라 돌아다니지 마라.",
+    "en": "It will be a tassel for you, and you are to look at it and remember all the commandments of YHWH and do them, and not go exploring after your heart and after your eyes, which you go whoring after,"
+   },
+   "reason_ko": "תתרו는 13-14장에서 \"살펴보다/explore\"로 옮긴 말과 같은 동사이다. en은 이어짐을 살렸고 ko는 \"돌아다니다\"로 옮겼다. \"음행\"은 14:33과 같은 어근이다.",
+   "strongest_objection_ko": "ko에서는 13-14장과의 이어짐이 덜 드러난다.",
+   "current_opinion_ko": "이어짐은 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"돌아다니다\"는 13-14장에서 \"살펴보다\"로 옮긴 말과 같은 히브리어이다. \"음행하다\"는 여호와를 저버리는 것을 가리키는 비유이다.",
+     "en": "\"Go exploring\" is the same Hebrew verb used of the men who explored the land in chapters 13-14. \"Whoring\" is a figure for unfaithfulness to YHWH."
+    }
+   ]
+  },
+  {
+   "id": "Num.15.40",
+   "hebrew_sha256": "2e464d7443cd950e79c4fab932f7976334b3fcec500f997b972d8627c22d930f",
+   "translations": {
+    "ko": "이는 너희가 내 모든 명령을 기억하여 지키고, 너희 하나님께 거룩하게 되게 하려는 것이다.",
+    "en": "so that you may remember and do all my commandments and be holy to your God."
+   },
+   "reason_ko": "למען은 목적을 나타낸다. 39절의 \"기억하다\"와 \"지키다\"가 되풀이된다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.15.41",
+   "hebrew_sha256": "56c8e5a7ac7dc5654892956993439fcd3b62c7bc26b7f2d0a775b3f01855f877",
+   "translations": {
+    "ko": "나는 너희의 하나님이 되려고 너희를 이집트 땅에서 이끌어 낸 너희 하나님 여호와이다. 나는 너희 하나님 여호와이다.\"",
+    "en": "I am YHWH your God, who brought you out of the land of Egypt to be your God. I am YHWH your God.\""
+   },
+   "reason_ko": "\"나는 너희 하나님 여호와이다\"가 처음과 끝에 나온다. 둘 다 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ]
+}
