@@ -1,0 +1,351 @@
+{
+ "unit_id": "num.13.18-33",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "executed_at_utc": "2026-12-31T12:19:54Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.13.18-33.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 다른 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.13.20",
+    "question_ko": "MT \"첫 포도가 익을 무렵\"에서 열어 본 칠십인역은 \"봄날, 포도의 첫 조짐\"(ἡμέραι ἔαρος, πρόδρομοι σταφυλῆς)이다."
+   },
+   {
+    "verses": "Num.13.22",
+    "question_ko": "MT \"이르렀다\"는 단수(ויבא)이고, 열어 본 칠십인역은 복수(ἀπῆλθον)이다."
+   },
+   {
+    "verses": "Num.13.29",
+    "question_ko": "열어 본 칠십인역에는 \"히위 사람\"(ὁ Εὐαῖος)이 더 있다."
+   },
+   {
+    "verses": "Num.13.33",
+    "question_ko": "열어 본 칠십인역은 \"거인들\"(τοὺς γίγαντας)로 옮기고, \"아낙의 자손은 네피림에게서 나왔다\"에 해당하는 말이 없다. 또 \"우리 눈에\"가 아니라 \"그들 앞에서\"(ἐνώπιον αὐτῶν) 메뚜기 같았다고 한다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2026-12-31T12:18:27.803781+00:00",
+    "excerpt": "Num.13.21 ויעלו ויתרו את הארץ ממדבר צן עד רחב לבא חמת ; Num.13.22 ויעלו בנגב ויבא עד חברון ושם אחימן ששי ותלמי ילידי הענק וחברון שבע שנים נבנתה לפני צען מצרים ; Num.13.29 עמלק יושב בארץ הנגב והחתי והיבוסי והאמרי יושב בהר והכנעני ישב על הים ועל יד הירדן ; Num.13.33 ושם ראינו את הנפילים בני ענק מן הנפלים ונהי בעינינו כחגבים וכן היינו בעיניהם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 13 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM13.htm",
+    "accessed_utc": "2026-12-31T12:11:16Z",
+    "excerpt": "20 καὶ αἱ ἡμέραι, ἡμέραι ἔαρος, πρόδρομοι σταφυλῆς. ; 22 καὶ ἀπῆλθον ἕως Χεβρὼν ; 29 καὶ ὁ Χετταῖος, καὶ ὁ Εὐαῖος, καὶ ὁ Ἰεβουσαῖος ; 33 Καὶ ἐκεῖ ἑωράκαμεν τοὺς γίγαντας, καὶ ἦμεν ἐνώπιον αὐτῶν ὡσεὶ ἀκρίδες",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 33절의 아낙 자손에 관한 말은 MT대로 본문에 두고 각주로 알린다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "13:30-31 ko에서 까닭(כי)이 빠짐",
+    "13:31 ko가 단순히 \"가다\"로 읽힘",
+    "13:33 칠십인역 \"그들 앞에서\"를 말하지 않음",
+    "13:28 ko \"요새이며\"",
+    "13:32 דבה 설명",
+    "13:20 칠십인역 차이를 말하지 않음"
+   ],
+   "fixed": [
+    "고침",
+    "\"맞서\"를 더함",
+    "더함",
+    "고침",
+    "고침",
+    "더함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "13:30-31 ko",
+    "13:33 칠십인역",
+    "13:20 칠십인역",
+    "13:25 ko 시간 표현",
+    "13:23 ko 어색함과 en과의 차이",
+    "13:33 ko \"도\"",
+    "13:28 ko"
+   ],
+   "fixed": [
+    "고침",
+    "더함",
+    "더함",
+    "고침",
+    "고침",
+    "뺌",
+    "고침"
+   ]
+  }
+ ],
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "verses": [
+  {
+   "id": "Num.13.18",
+   "hebrew_sha256": "07ab715dd30664fec52902e89ed03f94d9d87980655eb871ddecb8b1e0622c52",
+   "translations": {
+    "ko": "그 땅이 어떠한지, 거기에 사는 백성이 강한지 약한지, 적은지 많은지 보시오.",
+    "en": "See what the land is like, and whether the people who live in it are strong or weak, few or many;"
+   },
+   "reason_ko": "두 짝의 물음을 모두 옮겼다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.19",
+   "hebrew_sha256": "74f19e2d0bad59c4ee51938c2bae3b60fff09bd77d44c229d7f0ffbac8abd71f",
+   "translations": {
+    "ko": "그들이 사는 땅이 좋은지 나쁜지, 그들이 사는 성읍들이 진영인지 요새인지,",
+    "en": "and whether the land in which they live is good or bad, and whether the towns in which they live are camps or strongholds,"
+   },
+   "reason_ko": "18절의 \"보시오\"에 이어지고 20절에서 끝난다. מחנים은 \"진영들\"로, 성벽이 없는 거처를 가리키는 것으로 보인다.",
+   "strongest_objection_ko": "\"성벽이 없는\"으로 풀 수도 있다.",
+   "current_opinion_ko": "히브리어대로 \"진영\"으로 옮기고 각주를 단다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"진영\"은 성벽 없이 천막이나 마을로 이루어진 거처를 가리키는 것으로 보인다.",
+     "en": "\"Camps\" apparently means unwalled settlements."
+    }
+   ]
+  },
+  {
+   "id": "Num.13.20",
+   "hebrew_sha256": "521c88822f0addc34474062c6c5655064015b9a38fd4834f754dfadf8831b49e",
+   "translations": {
+    "ko": "땅이 기름진지 메마른지, 거기에 나무가 있는지 없는지 보시오. 담대하게 행하고, 그 땅의 열매를 가져오시오.\" 그때는 첫 포도가 익을 무렵이었다.",
+    "en": "and whether the land is rich or poor, and whether there are trees in it or not. Be bold, and take some of the fruit of the land.\" Now it was the season of the first ripe grapes."
+   },
+   "reason_ko": "שׁמנה와 רזה는 글자대로 \"기름진\"과 \"여윈\"이다. בכורי ענבים은 처음 익은 포도이다.",
+   "strongest_objection_ko": "עץ는 단수로 나무 전체를 가리킨다.",
+   "current_opinion_ko": "ko는 \"보시오\"를 되풀이하여 긴 문장을 마무리하였다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.21",
+   "hebrew_sha256": "4e4dd55fdef15140737eeca4395c7b91ce33e1f97c856e25ef5906948382b56d",
+   "translations": {
+    "ko": "그들은 올라가서, 신 광야에서 르보하맛 가까이 있는 르홉까지 그 땅을 살펴보았다.",
+    "en": "So they went up and explored the land from the wilderness of Zin to Rehob, near Lebo-hamath."
+   },
+   "reason_ko": "צן 광야는 출 16:1의 סין 광야와 다른 곳이다. 한글로는 둘 다 \"신\"으로 적힌다.",
+   "strongest_objection_ko": "לבא חמת는 지명이 아니라 \"하맛으로 들어가는 곳\"으로 읽을 수 있다.",
+   "current_opinion_ko": "지명으로 옮기고 각주를 단다. \"가까이/near\"는 보충한 말이다.",
+   "reconsider_if_ko": "지리 연구가 지명 여부를 밝힐 때.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"하맛 어귀에 있는 르홉까지\".",
+     "en": "Or \"to Rehob, at the entrance of Hamath.\""
+    },
+    {
+     "ko": "이 \"신\"(히브리어 \"친\")은 출 16:1의 \"신\"과 다른 곳이다.",
+     "en": "This Zin is a different place from the wilderness of Sin in Exodus 16:1."
+    }
+   ]
+  },
+  {
+   "id": "Num.13.22",
+   "hebrew_sha256": "166ecda06411c5746e11f57c9e5d842215c75754b731147a73e998c7a27de965",
+   "translations": {
+    "ko": "그들은 네겝으로 올라가 헤브론에 이르렀다. 거기에는 아낙의 자손인 아히만과 세새와 달매가 있었다. 헤브론은 이집트의 소안보다 일곱 해 앞서 세워진 성읍이다.",
+    "en": "They went up into the Negeb and came to Hebron, where Ahiman, Sheshai and Talmai, the descendants of Anak, were. Now Hebron had been built seven years before Zoan in Egypt."
+   },
+   "reason_ko": "MT의 ויבא(\"이르렀다\")는 단수이나 앞의 복수 동사와 이어지므로 복수로 이해하였다. ילידי는 \"태어난 이들, 자손\"이다.",
+   "strongest_objection_ko": "단수 동사를 살려 한 사람(예를 들면 갈렙)이 헤브론에 갔다고 볼 수도 있다.",
+   "current_opinion_ko": "문맥에 따라 \"그들\"로 옮긴다. 열어 본 칠십인역도 복수(ἀπῆλθον)이다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"이르렀다\"는 히브리어에서 단수이다.",
+     "en": "The Hebrew verb \"came\" is singular."
+    }
+   ]
+  },
+  {
+   "id": "Num.13.23",
+   "hebrew_sha256": "2381cdf0a74d66a4f5bc8a735e0bb8f6f5143c0da18bbaee87abdfe6509d1490",
+   "translations": {
+    "ko": "그들은 에스골 골짜기에 이르러, 거기서 포도 한 송이가 달린 가지를 잘라, 막대에 매달아 둘이서 메었다. 석류와 무화과도 얼마쯤 땄다.",
+    "en": "They came to the Valley of Eshcol, and there they cut down a branch with one cluster of grapes, and two of them carried it on a pole. They also took some pomegranates and figs."
+   },
+   "reason_ko": "히브리어는 \"가지와 포도 한 송이를 잘랐다\"이며, 가지에 달린 송이로 이해하였다. מוט는 4:10에서 \"들것\"으로 옮긴 말이다.",
+   "strongest_objection_ko": "נחל은 물이 흐르는 골짜기나 시내이다.",
+   "current_opinion_ko": "\"골짜기/valley\"로 옮긴다. \"석류와 무화과\"에는 히브리어에 따로 동사가 없어 보충하였다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.24",
+   "hebrew_sha256": "35ec08c7a4c074401efb5f7dbdaebfc4681182d828058c37ebb3438e0a6084af",
+   "translations": {
+    "ko": "이스라엘 자손이 거기서 자른 포도송이 때문에, 그곳을 에스골 골짜기라고 불렀다.",
+    "en": "That place was called the Valley of Eshcol because of the cluster that the children of Israel cut down there."
+   },
+   "reason_ko": "지명을 설명하는 절이다. קרא는 주어가 드러나지 않은 \"불렀다\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "주어를 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"에스골\"은 \"송이\"라는 뜻이다.",
+     "en": "\"Eshcol\" means \"cluster.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.13.25",
+   "hebrew_sha256": "c6793dc9802393d8d5d2ed2b46a11899a06bcdbb3fac9fdda14adef05ade0d49",
+   "translations": {
+    "ko": "그들은 사십 일 만에 그 땅을 살펴보는 일을 마치고 돌아왔다.",
+    "en": "They returned from exploring the land at the end of forty days."
+   },
+   "reason_ko": "40일은 14:34의 40년과 이어진다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.26",
+   "hebrew_sha256": "1462d0367becfc88a78b055854ebc7f7e43aa0cc2920fd9c4ce9918395d352de",
+   "translations": {
+    "ko": "그들은 바란 광야 가데스에 있는 모세와 아론과 이스라엘 자손의 온 회중에게 왔다. 그들은 모세와 아론과 온 회중에게 보고하고, 그 땅의 열매를 보여 주었다.",
+    "en": "They came to Moses and to Aaron and to the whole congregation of the children of Israel, to the wilderness of Paran, at Kadesh. They brought back word to them and to the whole congregation, and showed them the fruit of the land."
+   },
+   "reason_ko": "וילכו ויבאו는 \"가서 이르렀다\"로, 한 동사로 묶어 옮겼다. ko는 \"그들에게\"를 \"모세와 아론\"으로 밝혔다.",
+   "strongest_objection_ko": "두 동사를 따로 옮길 수도 있다.",
+   "current_opinion_ko": "뜻이 줄지 않으므로 한 동사로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.27",
+   "hebrew_sha256": "acc267ce091c5cb4bb86705ff06da9a3338ee99c54a8da39bcc9a392a443e046",
+   "translations": {
+    "ko": "그들이 모세에게 말하였다. \"당신이 우리를 보내신 땅에 우리가 갔습니다. 그곳은 참으로 젖과 꿀이 흐르는 땅이며, 이것이 그 땅의 열매입니다.",
+    "en": "They told him, \"We came to the land to which you sent us. It does indeed flow with milk and honey, and this is its fruit."
+   },
+   "reason_ko": "\"젖과 꿀이 흐르는\"은 출 3:8과 맞춘다. ויספרו ויאמרו의 두 동사는 하나로 묶었다. ko는 \"그에게\"를 \"모세에게\"로 밝혔다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.28",
+   "hebrew_sha256": "8cdd6a4fa05e7618e8bf3d5a7671e3b98c081e54f5721fa29e2abb38591aab25",
+   "translations": {
+    "ko": "그러나 그 땅에 사는 백성은 강하고, 성읍들은 견고하고 매우 큽니다. 게다가 우리는 거기서 아낙의 자손도 보았습니다.",
+    "en": "But the people who live in the land are strong, and the towns are fortified and very large; and we also saw the descendants of Anak there."
+   },
+   "reason_ko": "אפס כי는 앞의 좋은 보고를 뒤집는 \"그러나\"이다.",
+   "strongest_objection_ko": "없음.",
+   "current_opinion_ko": "히브리어를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.29",
+   "hebrew_sha256": "ce994e73d3a21e619e085528fd1f114e469bd0ad68440e56a09fde6aa683d579",
+   "translations": {
+    "ko": "아말렉은 네겝 땅에 살고, 헷 사람과 여부스 사람과 아모리 사람은 산지에 살며, 가나안 사람은 바닷가와 요단 곁에 삽니다.\"",
+    "en": "Amalek lives in the land of the Negeb; the Hittites, the Jebusites and the Amorites live in the hill country; and the Canaanites live by the sea and along the Jordan.\""
+   },
+   "reason_ko": "네 지역에 사는 족속을 차례대로 옮겼다. 히브리어의 단수 이름은 백성 전체를 가리킨다.",
+   "strongest_objection_ko": "열어 본 칠십인역에는 \"히위 사람\"(ὁ Εὐαῖος)이 더 있다.",
+   "current_opinion_ko": "MT를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"헷 사람\" 다음에 \"히위 사람\"이 더 있다.",
+     "en": "The Septuagint text consulted adds \"the Hivites\" after \"the Hittites.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.13.30",
+   "hebrew_sha256": "f18a3c7ea725cf3b45f618c0f9941486dc715fd037d4ec74e8e24b4de6d8698d",
+   "translations": {
+    "ko": "갈렙이 모세 앞에서 백성을 조용하게 하고 말하였다. \"우리가 꼭 올라가서 그 땅을 차지합시다. 우리는 반드시 해낼 수 있기 때문입니다.\"",
+    "en": "But Caleb quieted the people before Moses and said, \"Let us by all means go up and take possession of it, for we are surely able to do it.\""
+   },
+   "reason_ko": "동사를 겹친 두 강조(עלה נעלה, יכול נוכל)를 \"꼭/by all means\"와 \"반드시/surely\"로 옮겼다. ירשׁ는 \"차지하다\"이다.",
+   "strongest_objection_ko": "אל משׁה는 \"모세를 향하여\", 곧 모세를 거스르던 백성을 조용하게 한 것일 수 있다.",
+   "current_opinion_ko": "\"모세 앞에서\"로 옮긴다. ko는 \"그것\"을 \"그 땅\"으로 밝혔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.31",
+   "hebrew_sha256": "b8f0ff377b9b7c2108115215e9546f9b0830dccf7eb2340c68d0ffa6008cdfcb",
+   "translations": {
+    "ko": "그러나 그와 함께 올라갔던 사람들은 말하였다. \"우리는 그 백성에게 맞서 올라갈 수 없습니다. 그들이 우리보다 강하기 때문입니다.\"",
+    "en": "But the men who had gone up with him said, \"We are not able to go up against the people, for they are stronger than we are.\""
+   },
+   "reason_ko": "30절의 \"할 수 있다\"(יכל)를 그대로 뒤집은 말이다.",
+   "strongest_objection_ko": "אל은 \"~에게\"이며, 여기서는 맞서 올라가는 것이다. ממנו는 \"그보다\"로도 읽을 수 있는 꼴이다.",
+   "current_opinion_ko": "\"우리보다\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.32",
+   "hebrew_sha256": "2728db2109c52be3929d5c335f8dd301e0eddc82984eea1e2172f2792639723c",
+   "translations": {
+    "ko": "그들은 자기들이 살펴본 땅을 두고 이스라엘 자손에게 나쁜 소문을 퍼뜨렸다. \"우리가 두루 다니며 살펴본 땅은 그 주민을 삼키는 땅입니다. 거기서 우리가 본 백성은 모두 몸집이 큰 사람들입니다.",
+    "en": "And they spread among the children of Israel a bad report of the land that they had explored, saying, \"The land through which we passed to explore it is a land that devours its inhabitants, and all the people whom we saw in it are men of great size."
+   },
+   "reason_ko": "דבה는 여기서 헐뜯는 소문을 뜻한다. \"주민을 삼키는 땅\"의 그림을 그대로 두었다. אנשׁי מדות는 \"크기의 사람들\"이다.",
+   "strongest_objection_ko": "דבה 자체는 \"소문\"이며 \"나쁜\"은 문맥에서 온다.",
+   "current_opinion_ko": "\"나쁜 소문/bad report\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.13.33",
+   "hebrew_sha256": "f14ee21e28f84caed118a80ae5d31d694034ab169428724ed9d09ab61ea16c18",
+   "translations": {
+    "ko": "거기서 우리는 네피림을 보았습니다. 아낙의 자손은 네피림에게서 나온 이들입니다. 우리는 우리 눈에 메뚜기 같았고, 그들의 눈에도 그러하였습니다.\"",
+    "en": "There we saw the Nephilim (the sons of Anak come from the Nephilim), and we were like grasshoppers in our own eyes, and so we were in their eyes.\""
+   },
+   "reason_ko": "네피림은 창 6:4에 나오는 이름이다. 아낙 자손을 네피림과 잇는 말은 정탐한 이들의 말 안에 있다.",
+   "strongest_objection_ko": "\"아낙의 자손은 네피림에게서 나왔다\"는 이야기꾼의 설명일 수 있으며, 열어 본 칠십인역에는 이 말이 없다.",
+   "current_opinion_ko": "MT를 따르고 각주로 알린다.",
+   "reconsider_if_ko": "이 구절의 전승을 다른 옛 증거로 확인할 때.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"네피림\" 대신 \"거인들\"로 되어 있고, 아낙의 자손에 관한 말이 없으며, \"우리 눈에\" 대신 \"그들 앞에서\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"the giants\" instead of \"the Nephilim\" and lacks the words about the sons of Anak; it also has \"before them\" instead of \"in our own eyes.\""
+    }
+   ]
+  }
+ ]
+}
