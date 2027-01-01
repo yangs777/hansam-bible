@@ -1,0 +1,394 @@
+{
+ "unit_id": "num.31.1-18",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 같은 작업의 앞선 준비 자료(창 25장, 출 15·18장, 레 5·26장, 민 1·5·10·14·20·25·26·27장)에서 낱말과 이름 표기를 맞추었다. 그 밖의 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "executed_at_utc": "2027-01-01T13:29:26Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.31.1-18.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.31.3",
+    "question_ko": "MT \"군대로 … 미디안을 치러 가서\", 열어 본 칠십인역 παρατάξασθε ἔναντι Κυρίου ἐπὶ Μαδιὰν."
+   },
+   {
+    "verses": "Num.31.5",
+    "question_ko": "MT וימסרו, 열어 본 칠십인역 ἐξηρίθμησαν."
+   },
+   {
+    "verses": "Num.31.6",
+    "question_ko": "열어 본 칠십인역에는 \"아론의 (아들)\"이 더 있고 \"그들의 손에\"로 되어 있다."
+   },
+   {
+    "verses": "Num.31.8",
+    "question_ko": "열어 본 칠십인역에는 발람에 대해서도 \"그들의 죽임당한 사람들과 함께\"가 더 있다."
+   },
+   {
+    "verses": "Num.31.9",
+    "question_ko": "MT חילם, 열어 본 칠십인역 δύναμιν."
+   },
+   {
+    "verses": "Num.31.15",
+    "question_ko": "MT \"살려 두었느냐\", 열어 본 칠십인역 ἱνατί(\"어찌하여\")가 더 있다."
+   },
+   {
+    "verses": "Num.31.16",
+    "question_ko": "MT למסר מעל ביהוה, 열어 본 칠십인역 τοῦ ἀποστῆσαι καὶ ὑπεριδεῖν τὸ ῥῆμα Κυρίου."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2027-01-01T13:27:26.751824+00:00",
+    "excerpt": "Num.31.3 וידבר משה אל העם לאמר החלצו מאתכם אנשים לצבא ויהיו על מדין לתת נקמת יהוה במדין ; Num.31.5 וימסרו מאלפי ישראל אלף למטה שנים עשר אלף חלוצי צבא ; Num.31.16 הן הנה היו לבני ישראל בדבר בלעם למסר מעל ביהוה על דבר פעור ותהי המגפה בעדת יהוה ; Num.31.18 וכל הטף בנשים אשר לא ידעו משכב זכר החיו לכם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 31 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM31.htm",
+    "accessed_utc": "2027-01-01T13:26:36Z",
+    "excerpt": "3 παρατάξασθε ἔναντι Κυρίου ἐπὶ Μαδιὰν ; 5 Καὶ ἐξηρίθμησαν ἐκ τῶν χιλιάδων Ἰσραὴλ ; 6 Φινεὲς υἱὸν Ἐλεάζαρ υἱοῦ Ἀαρὼν τοῦ ἱερέως … ἐν ταῖς χερσὶν αὐτῶν ; 8 καὶ τὸν Βαλαὰμ υἱὸν Βεὼρ ἀπέκτειναν ἐν ῥομφαίᾳ σὺν τοῖς τραυματίαις αὐτῶν ; 9 τὴν δύναμιν αὐτῶν ἐπρονόμευσαν ; 15 ἱνατί ἐζωγρήσατε πᾶν θῆλυ ; 16 τοῦ ἀποστῆσαι καὶ ὑπεριδεῖν τὸ ῥῆμα Κυρίου",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 5절과 16절의 드문 동사 מסר는 뜻이 확실하지 않아 각주로 알린다. 6절의 \"아론의 (아들)\"과 8절의 차이는 이문 목록에만 적는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "verses": [
+  {
+   "id": "Num.31.1",
+   "hebrew_sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "And YHWH spoke to Moses, saying,"
+   },
+   "reason_ko": "새 단락을 여는 굳은 표현이다. לאמר는 한국어에서 따로 옮기지 않았다.",
+   "strongest_objection_ko": "한국어는 וידבר와 ויאמר의 차이를 드러내지 않는다.",
+   "current_opinion_ko": "앞의 번역과 같은 방식으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.2",
+   "hebrew_sha256": "c492fc45e2d35c8c6a171f81ecfb5f7cebab00bfc3e97254ae6b54ee346adf58",
+   "translations": {
+    "ko": "\"미디안 사람들에게 이스라엘 자손의 원수를 갚아라. 그런 뒤에 너는 네 백성에게로 거두어질 것이다.\"",
+    "en": "\"Take vengeance for the children of Israel on the Midianites; afterward you will be gathered to your people.\""
+   },
+   "reason_ko": "נקם נקמה는 \"원수를 갚다/take vengeance\"이다. 25:17-18의 명령과 이어진다. נאסף אל עם은 20:24, 27:13과 같은 말로 옮겼다.",
+   "strongest_objection_ko": "נקמה는 마땅한 보응이라는 뜻에 가까워, \"원수를 갚다\"가 사사로운 복수처럼 들릴 수 있다.",
+   "current_opinion_ko": "낱말의 뜻을 누그러뜨리지 않고 옮긴다.",
+   "reconsider_if_ko": "레 26:25의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.3",
+   "hebrew_sha256": "e8c01e0dbc57c32b816c3fb31c3e5c1b12dfc9b30a52d59a85df85bca93895fa",
+   "translations": {
+    "ko": "모세가 백성에게 말하였다. \"너희 가운데서 사람들을 무장시켜 군대로 나가게 하여라. 그들이 미디안을 치러 가서 미디안에 여호와의 원수를 갚게 하여라.",
+    "en": "And Moses spoke to the people, saying, \"Arm men from among you for the army, and let them go against Midian, to carry out the vengeance of YHWH on Midian."
+   },
+   "reason_ko": "2절의 \"이스라엘 자손의 원수\"가 여기서는 \"여호와의 원수 갚음\"(נקמת יהוה)이다.",
+   "strongest_objection_ko": "החלצו는 수동형이라 \"너희 가운데서 사람들이 무장하게 하라\"로도 읽힌다. ויהיו על מדין은 글자대로 \"그들이 미디안 위에 있게 하라\"이다.",
+   "current_opinion_ko": "뜻이 통하도록 능동으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"주 앞에서 미디안에 맞서 진을 벌여라\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"draw up in battle line before the Lord against Midian.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.31.4",
+   "hebrew_sha256": "838327efc07460ca592abc7e90c70ae0431314b9eaf08314727cbce87213aaa6",
+   "translations": {
+    "ko": "이스라엘의 모든 지파에서, 지파마다 천 명씩 군대로 보내어라.\"",
+    "en": "A thousand from each tribe, from all the tribes of Israel, you shall send to the army.\""
+   },
+   "reason_ko": "אלף למטה의 되풀이는 \"지파마다 천 명씩\"이라는 나눔의 뜻이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아닌 부대 단위로 보는 견해가 있다.",
+   "current_opinion_ko": "1장과 같이 \"천\"으로 옮긴다. 5절의 만 이천과 맞는다.",
+   "reconsider_if_ko": "1장의 אלף 처리 방침이 바뀌면 함께 바꾼다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.5",
+   "hebrew_sha256": "ede20e19d8da8032ef789f6915462beb892f5bbbbe5256b06be481523dd69a4c",
+   "translations": {
+    "ko": "이스라엘의 천 명씩의 무리들에서 지파마다 천 명씩, 모두 만 이천 명이 군대로 나가도록 무장하고 넘겨졌다.",
+    "en": "So there were handed over, out of the thousands of Israel, a thousand from each tribe, twelve thousand armed for the army."
+   },
+   "reason_ko": "וימסרו는 드문 동사(מסר)로 \"넘겨지다, 내어지다\"의 뜻으로 보았다. 16절의 למסר와 같은 어근이다.",
+   "strongest_objection_ko": "뜻이 확실하지 않다. \"뽑혔다\"나 \"세어졌다\"로 보는 이들이 있다.",
+   "current_opinion_ko": "\"넘겨졌다/were handed over\"로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "מסר의 뜻을 밝히는 증거를 확인하면 다시 본다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"넘겨졌다\"로 옮긴 히브리어 동사는 드물어 뜻이 확실하지 않다. 열어 본 칠십인역에는 \"세었다\"로 되어 있다.",
+     "en": "The Hebrew verb rendered \"were handed over\" is rare and uncertain; the Septuagint text consulted has \"they counted.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.31.6",
+   "hebrew_sha256": "44b91c36856a6de419d0f0ebc8ce7d36fd86bfdb6abdf1a5e84db14696782b68",
+   "translations": {
+    "ko": "모세가 지파마다 천 명씩 그들을 군대로 보내되, 그들과 함께 제사장 엘르아살의 아들 비느하스를 군대로 보냈다. 거룩한 기구들과 크게 울려 불 나팔들이 그의 손에 있었다.",
+    "en": "And Moses sent them, a thousand from each tribe, to the army, them and Phinehas son of Eleazar the priest, to the army, with the holy vessels and the trumpets for the loud blast in his hand."
+   },
+   "reason_ko": "10:9의 \"나팔을 크게 울리다/loud blast\"와 이어진다. כלי הקדש는 \"거룩한 기구들\"이다.",
+   "strongest_objection_ko": "거룩한 기구들이 무엇인지 밝히지 않는다. 나팔이 곧 그 기구라고 보아 \"거룩한 기구들, 곧 나팔들\"로 읽는 이들도 있다.",
+   "current_opinion_ko": "둘을 나란히 두고 설명을 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그들의 손에\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"in their hands.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.31.7",
+   "hebrew_sha256": "762df383756930a12330ef846780491e4af4d0f0985e35b4254f18ba708770a4",
+   "translations": {
+    "ko": "그들은 여호와께서 모세에게 명령하신 대로 미디안을 치러 나가 모든 남자를 죽였다.",
+    "en": "They went to war against Midian, as YHWH had commanded Moses, and they killed every male."
+   },
+   "reason_ko": "צבא는 명사 \"군대\"와 같은 어근의 동사로 \"싸우러 나가다\"이다. זכר는 17절, 18절과 함께 \"남자/male\"로 옮겼다.",
+   "strongest_objection_ko": "\"모든 남자\"는 17절의 어린 남자들이 아직 살아 있으므로 싸움에 나온 어른 남자를 가리키는 듯하다.",
+   "current_opinion_ko": "본문의 \"모든 남자\"를 좁히지 않고 그대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.8",
+   "hebrew_sha256": "eb4267f09b97ac8f5c43d389ce9f719658f9519ecc4307eb6a8bc0227cd2e8f5",
+   "translations": {
+    "ko": "그들은 그들의 죽임당한 사람들 외에 미디안의 왕들, 곧 에위와 레겜과 수르와 훌과 레바, 이 미디안의 다섯 왕을 죽였다. 브올의 아들 발람도 칼로 죽였다.",
+    "en": "And they killed the kings of Midian besides their slain: Evi and Rekem and Zur and Hur and Reba, the five kings of Midian. They also killed Balaam son of Beor with the sword."
+   },
+   "reason_ko": "על חלליהם의 על은 \"~ 외에, ~에 더하여\"로 보았다. 수르는 25:15의 고스비의 아버지와 이름이 같다.",
+   "strongest_objection_ko": "על을 \"~와 함께\"로 읽을 수도 있다. 발람이 24:25에서 자기 곳으로 돌아갔다는 말과 어떻게 이어지는지 본문이 설명하지 않는다.",
+   "current_opinion_ko": "설명을 넣지 않고 그대로 옮긴다.",
+   "reconsider_if_ko": "수 13:21-22의 번역과 이름을 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.9",
+   "hebrew_sha256": "38b25c01c17e5ae60b588468ec7db18c095a8db8aab4e96561d5919f1190964e",
+   "translations": {
+    "ko": "이스라엘 자손은 미디안의 여자들과 그들의 어린것들을 사로잡고, 그들의 모든 짐승과 모든 가축 떼와 모든 재물을 약탈하였다.",
+    "en": "And the children of Israel took captive the women of Midian and their little ones, and they plundered all their animals and all their flocks and herds and all their wealth."
+   },
+   "reason_ko": "שבה=사로잡다/take captive, טף=어린것들/little ones, בזז=약탈하다/plunder로 앞과 같이 옮겼다.",
+   "strongest_objection_ko": "נשי מדין은 \"미디안의 아내들\"로도 옮길 수 있다.",
+   "current_opinion_ko": "15절과 이어지므로 \"여자들\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"재물\" 대신 \"힘\"(또는 군대, δύναμιν)으로 되어 있다.",
+     "en": "The Septuagint text consulted has \"power\" or \"army\" (dynamis) instead of \"wealth.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.31.10",
+   "hebrew_sha256": "7eec1912de3d6f42665ee1f7abee8cbc874c54850d6674ae989322483e7192b8",
+   "translations": {
+    "ko": "그들이 살던 곳에 있는 그들의 모든 성읍과 그들의 모든 진영은 불로 태웠다.",
+    "en": "And all their towns in the places where they lived, and all their encampments, they burned with fire."
+   },
+   "reason_ko": "טירה는 창 25:16과 같이 \"진영/encampment\"로 옮겼다. שרף=태우다/burn.",
+   "strongest_objection_ko": "טירה는 천막을 친 마을이나 돌로 두른 거처를 뜻할 수도 있다.",
+   "current_opinion_ko": "앞의 번역을 따른다.",
+   "reconsider_if_ko": "창 25:16의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.11",
+   "hebrew_sha256": "ad876925214fdce71c1afaadbe2237ffae119095efd1efc7d792246d2c470a20",
+   "translations": {
+    "ko": "그들은 사람과 짐승을 포함하여 모든 노획물과 모든 빼앗은 것을 가져갔다.",
+    "en": "And they took all the spoil and all the booty, of people and of animals."
+   },
+   "reason_ko": "שלל=노획물/spoil, מלקוח=빼앗은 것/booty로 이 장 내내 나누어 옮긴다. מלקוח는 사람과 짐승을 아우른다.",
+   "strongest_objection_ko": "두 말의 차이가 늘 뚜렷하지는 않다.",
+   "current_opinion_ko": "12절, 26-27절, 32절에서도 같은 말로 옮겨 구별을 살린다.",
+   "reconsider_if_ko": "이 장의 용어를 바꾸면 모든 절을 함께 바꾼다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.12",
+   "hebrew_sha256": "0b4c03ce75405354673019840901d6bb2a650a1f078befb2d7bd7aa2c9d65b97",
+   "translations": {
+    "ko": "그들은 사로잡은 사람들과 빼앗은 것과 노획물을 진영으로, 곧 여리고 부근 요단 강가 모압 평지로, 모세와 제사장 엘르아살과 이스라엘 자손의 회중에게 가져왔다.",
+    "en": "And they brought the captives and the booty and the spoil to Moses and to Eleazar the priest and to the congregation of the children of Israel, to the camp, in the plains of Moab, which are by the Jordan at Jericho."
+   },
+   "reason_ko": "שבי=사로잡은 사람들/captives. 지명은 26:3, 63과 같은 말로 옮겼다.",
+   "strongest_objection_ko": "שבי가 사람이므로 \"가져왔다\"보다 \"끌어왔다\"가 맞을 수도 있다.",
+   "current_opinion_ko": "세 목적어에 동사가 하나이므로 한 말로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.13",
+   "hebrew_sha256": "591044e06570cdc51535c9af2fac76e8cc5f36894bbc982bf0d121d6363bdcb4",
+   "translations": {
+    "ko": "모세와 제사장 엘르아살과 회중의 모든 지도자가 진영 밖으로 나가 그들을 맞았다.",
+    "en": "And Moses and Eleazar the priest and all the leaders of the congregation went out to meet them outside the camp."
+   },
+   "reason_ko": "נשיא=지도자/leader, עדה=회중/congregation이다.",
+   "strongest_objection_ko": "왜 진영 밖에서 맞았는지 이 절은 말하지 않는다(19절 참조).",
+   "current_opinion_ko": "설명을 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.14",
+   "hebrew_sha256": "32c1b8c273b9bd17d64f45bb2a742b9eb83ed14492d2002620de2e15a2d2d20f",
+   "translations": {
+    "ko": "모세가 싸움에 나갔다가 돌아오는 군대의 지휘관들, 곧 천 명을 거느린 지휘관들과 백 명을 거느린 지휘관들에게 노하였다.",
+    "en": "And Moses was angry with the officers of the force, the commanders of thousands and the commanders of hundreds, who were coming from service in the war."
+   },
+   "reason_ko": "פקודי החיל은 직무를 맡은 이들, 곧 지휘관들이다. 영어는 פקודים을 \"officers\", שרים을 \"commanders\"로 구별하였다.",
+   "strongest_objection_ko": "한국어는 두 말을 모두 \"지휘관\"으로 옮겨 차이가 드러나지 않는다.",
+   "current_opinion_ko": "\"곧\"으로 이어진 같은 사람들이므로 한 말을 쓴다.",
+   "reconsider_if_ko": "출 18:21의 채택 번역(지도자/chiefs)과 맞출지 정한다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.15",
+   "hebrew_sha256": "4e8e534c07e9b1bc9b637d3e2cceddf3b09b210fcdb045f2b65f5098ff4ef704",
+   "translations": {
+    "ko": "모세가 그들에게 말하였다. \"너희가 여자를 모두 살려 두었느냐?",
+    "en": "And Moses said to them, \"Have you let every female live?"
+   },
+   "reason_ko": "נקבה는 \"여자/female\"이며 7절의 זכר(\"남자/male\")와 짝이다.",
+   "strongest_objection_ko": "꾸짖는 말이 물음으로 되어 있다.",
+   "current_opinion_ko": "물음을 그대로 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"어찌하여 여자를 모두 살려 두었느냐?\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"Why have you let every female live?\""
+    }
+   ]
+  },
+  {
+   "id": "Num.31.16",
+   "hebrew_sha256": "5ffa22ab41fc9d3792bc15c72c7127607af81ce7a00e09d520b384c56a100741",
+   "translations": {
+    "ko": "보아라, 이 여자들이 발람의 말에 따라, 브올의 일에서 이스라엘 자손이 여호와께 신실하지 못한 일을 저지르게 하였고, 그래서 여호와의 회중에 재앙이 내렸다.",
+    "en": "Look, these are the ones who, at the word of Balaam, led the children of Israel to commit a breach of faith against YHWH in the matter of Peor, so that the plague came on the congregation of YHWH."
+   },
+   "reason_ko": "מעל은 레 5:15, 민 5:6과 같이 \"신실하지 못한 일/breach of faith\"이다. 25장의 일을 가리키며, 발람의 말이 거기에 얽혔다는 것은 여기서 처음 나온다.",
+   "strongest_objection_ko": "למסר מעל은 드문 표현으로 뜻이 확실하지 않다. מסר를 \"넘겨주다\"로 보면 \"배신에 넘겨주다\"에 가깝다.",
+   "current_opinion_ko": "문맥에 따라 \"저지르게 하였다\"로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "למסר를 달리 읽는 히브리어 증거를 확인하면 다시 본다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"저지르게 하다\"로 옮긴 히브리어 표현은 드물어 뜻이 확실하지 않다. 열어 본 칠십인역에는 \"주의 말씀을 떠나고 업신여기게\"로 되어 있다.",
+     "en": "The Hebrew expression rendered \"led … to commit\" is rare and uncertain; the Septuagint text consulted has \"to turn away from and disregard the word of the Lord.\""
+    }
+   ],
+   "hard_points_ko": "히브리어는 \"이들이 이스라엘 자손에게 … 여호와께 배신을 (넘겨주게) 되었다\"처럼 짜여 있어 매끄럽지 않다. 뜻을 풀어 옮겼다."
+  },
+  {
+   "id": "Num.31.17",
+   "hebrew_sha256": "6832b365eb29c54f42696702ee2408e6275761cc8b8b9d02b7ff80129d486bc7",
+   "translations": {
+    "ko": "그러니 이제 어린것들 가운데 남자를 모두 죽이고, 남자와 누워 남자를 안 여자도 모두 죽여라.",
+    "en": "Now therefore kill every male among the little ones, and kill every woman who has known a man by lying with a male."
+   },
+   "reason_ko": "히브리어의 두 명령 \"죽여라\"를 모두 살렸다. ידע איש למשכב זכר는 성관계를 뜻하는 말이다.",
+   "strongest_objection_ko": "읽기 힘든 내용이라 누그러뜨리고 싶을 수 있다. 한국어는 איש와 זכר를 모두 \"남자\"로 옮겨 영어의 man/male 구별이 드러나지 않는다.",
+   "current_opinion_ko": "본문이 말하는 대로 옮기고, 더하거나 누그러뜨리지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.18",
+   "hebrew_sha256": "203160a67b7afe4510090f1b15ae380126d3a42d31c1f4ffb1926859d56d0dec",
+   "translations": {
+    "ko": "그러나 여자들 가운데 남자와 누운 일을 알지 못하는 어린것들은 모두 너희를 위하여 살려 두어라.",
+    "en": "But all the little ones among the women, those who have not known lying with a male, let live for yourselves."
+   },
+   "reason_ko": "טף בנשים은 \"여자들 가운데 어린것들\"이다. החיו는 15절의 \"살려 두다/let live\"와 같은 동사이다.",
+   "strongest_objection_ko": "לכם(\"너희를 위하여\")이 무엇을 뜻하는지(종으로 삼는지, 아내로 삼는지, 집안에 들이는지) 본문은 말하지 않는다.",
+   "current_opinion_ko": "뜻을 정하는 말을 넣지 않고 그대로 옮긴다. 35절의 숫자와 이어진다.",
+   "reconsider_if_ko": "신 21:10-14의 번역과 함께 살핀다.",
+   "footnote_candidates": []
+  }
+ ],
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "31:18 en에서 who가 여자들에 걸려 읽힘",
+    "31:8 \"그들의\"가 빠지고 en에 없는 말이 있음",
+    "31:5 ko/en 동사",
+    "31:11 ko \"가리지 않고\"가 더해짐",
+    "31:14 ko \"군대로 나감\"이 빠짐",
+    "31:3 각주 여호와/주",
+    "참고한 장 목록에 민 1장이 없음",
+    "31:3 칠십인역 동사 꼴 확인 요청"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "맞춤",
+    "고침",
+    "고침",
+    "고침",
+    "더함. 앞 단원에서 민 1장 자료를 열어 보았음",
+    "내려받은 본문에서 παρατάξασθε임을 확인함"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "31:3 ko가 예고로 읽힘",
+    "31:14 ko",
+    "31:18 en",
+    "31:8 ko",
+    "31:10 ko \"그들의\"",
+    "31:9 각주 ko/en",
+    "31:17 man/male 구별 설명",
+    "31:3 이문 목록의 인용",
+    "assessment에 6절이 빠짐"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "더함",
+    "고침",
+    "더함"
+   ]
+  }
+ ]
+}
