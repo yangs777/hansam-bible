@@ -1,0 +1,365 @@
+{
+ "unit_id": "num.30.1-17",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 같은 작업의 앞선 준비 자료(레 5·16·21·22장, 민 29장)에서 낱말과 이름 표기를 맞추었다. 그 밖의 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "executed_at_utc": "2027-01-01T13:27:25Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.30.1-17.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.30.9",
+    "question_ko": "열어 본 칠십인역은 \"무효로 하다\"와 \"입술로 함부로 말한 것\" 대신 \"그 여자의 모든 서원과 서약이 남지 못한다, 남편이 막았기 때문이다\"라고 한다."
+   },
+   {
+    "verses": "Num.30.7",
+    "question_ko": "MT מבטא(\"함부로 말한 것\"), 열어 본 칠십인역 κατὰ τὴν διαστολὴν τῶν χειλέων(\"입술로 분명히 말한 대로\")."
+   },
+   {
+    "verses": "Num.30.15",
+    "question_ko": "MT \"서원이나 서약\", 열어 본 칠십인역은 \"서원과 서약\"(καὶ)."
+   },
+   {
+    "verses": "Num.30.16",
+    "question_ko": "MT \"들은 뒤에 … 그 여자의 죄벌\"(עונה), 열어 본 칠십인역 μετὰ τὴν ἡμέραν ἣν ἤκουσε … τὴν ἁμαρτίαν αὐτοῦ."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2027-01-01T13:25:43.470671+00:00",
+    "excerpt": "Num.30.3 איש כי ידר נדר ליהוה או השבע שבעה לאסר אסר על נפשו לא יחל דברו ככל היצא מפיו יעשה ; Num.30.7 ואם היו תהיה לאיש ונדריה עליה או מבטא שפתיה אשר אסרה על נפשה ; Num.30.14 כל נדר וכל שבעת אסר לענת נפש אישה יקימנו ואישה יפרנו ; Num.30.16 ואם הפר יפר אתם אחרי שמעו ונשא את עונה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 30 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM30.htm",
+    "accessed_utc": "2027-01-01T13:24:18Z",
+    "excerpt": "7 κατὰ τὴν διαστολὴν τῶν χειλέων αὐτῆς ; 9 πᾶσαι αἱ εὐχαὶ αὐτῆς, καὶ οἱ ὁρισμοὶ αὐτῆς οὓς ὡρίσατο κατὰ τῆς ψυχῆς αὐτῆς, οὐ μενοῦσιν, ὅτι ὁ ἀνὴρ ἀνένευσεν ἀπʼ αὐτῆς ; 15 πάσας τὰς εὐχὰς αὐτῆς, καὶ τοὺς ὁρισμοὺς ; 16 Ἐὰν δὲ περιελὼν περιέλῃ ὁ ἀνὴρ αὐτῆς μετὰ τὴν ἡμέραν ἣν ἤκουσε, καὶ λήψεται τὴν ἁμαρτίαν αὐτοῦ",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 16절의 차이는 누가 책임을 지느냐에 관한 말이므로 각주에 두고, 나머지는 이문 목록에만 적는다. 이 단원에 열어 본 칠십인역의 절 번호는 히브리어와 같다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "verses": [
+  {
+   "id": "Num.30.1",
+   "hebrew_sha256": "bb10256c64100683c7ac058e81dc7394ec6dbe56ad22bfaa3beed99016d59888",
+   "translations": {
+    "ko": "모세는 여호와께서 모세에게 명령하신 모든 것을 그대로 이스라엘 자손에게 말하였다.",
+    "en": "And Moses told the children of Israel everything, just as YHWH had commanded Moses."
+   },
+   "reason_ko": "28-29장의 말씀을 맺는 절이다. 히브리어는 \"모세\"를 두 번 쓴다.",
+   "strongest_objection_ko": "30장의 서원 규례를 여는 절로 볼 수도 있다.",
+   "current_opinion_ko": "단락 표시(פ)가 이 절 뒤에 있으므로 앞을 맺는 말로 본다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.29.40에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.2",
+   "hebrew_sha256": "19204dd0ccee7ef39605cbafdfc7801f2e22ee244aaaf7d9f6ae3f2933ca58ad",
+   "translations": {
+    "ko": "모세가 이스라엘 자손의 지파 우두머리들에게 말하였다. \"이것이 여호와께서 명령하신 일이다.",
+    "en": "And Moses spoke to the heads of the tribes of the children of Israel, saying, \"This is the thing that YHWH has commanded."
+   },
+   "reason_ko": "ראשי המטות=지파 우두머리들, הדבר=일/thing으로 옮겼다.",
+   "strongest_objection_ko": "הדבר는 \"말씀\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "명령의 내용을 가리키므로 \"일\"로 옮긴다. 3절의 דבר(\"말\")와 낱말이 같다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.1에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.3",
+   "hebrew_sha256": "e9a26e49d8d4a1355bdb3bedbf937b6d8ed52eed19a6370cdce1d852016ba643",
+   "translations": {
+    "ko": "남자가 여호와께 서원을 하거나, 맹세를 하여 스스로를 얽매는 서약을 하면, 그는 자기 말을 깨뜨리지 말아야 한다. 자기 입에서 나온 모든 것을 그대로 하여야 한다.",
+    "en": "When a man makes a vow to YHWH, or swears an oath to bind himself by a pledge, he shall not break his word; he shall do according to all that comes out of his mouth."
+   },
+   "reason_ko": "נדר=서원/vow, אסר=서약/pledge(스스로를 얽매는 약속), אסר על נפשו=스스로를 얽매다/bind oneself로 이 장 내내 같게 옮긴다. 4절의 \"여자\"와 짝을 이루어 איש를 \"남자\"로 옮겼다.",
+   "strongest_objection_ko": "איש는 \"누구든지\"로 볼 수도 있다. יחל은 글자대로 \"더럽히다\"이다.",
+   "current_opinion_ko": "4절부터 여자의 경우가 나오므로 \"남자/man\"로 둔다.",
+   "reconsider_if_ko": "이 장의 용어를 바꾸면 모든 절을 함께 바꾼다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"깨뜨리다\"는 글자대로는 \"더럽히다\"이다.",
+     "en": "\"Break\" is literally \"profane.\""
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.2에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.4",
+   "hebrew_sha256": "f0864596c99d980c7dd00a6e5b49d689e65e390dae2a26445b69048816552cf6",
+   "translations": {
+    "ko": "여자가 젊어서 아버지의 집에 있을 때에 여호와께 서원을 하고 스스로를 얽매는 서약을 하였는데,",
+    "en": "And when a woman makes a vow to YHWH and binds herself by a pledge, while in her father's house in her youth,"
+   },
+   "reason_ko": "נערים은 레 22:13과 같이 \"젊을 때/youth\"이다. 아직 혼인하지 않은 때를 가리킨다.",
+   "strongest_objection_ko": "몇 살까지인지 본문은 밝히지 않는다.",
+   "current_opinion_ko": "나이를 넣지 않는다. \"혼인하지 않은\"이라는 말도 보충하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.3에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.5",
+   "hebrew_sha256": "9664ed4360bbe84d5e3c0811eef7f6e2762b8d24ec92638b1e91bd1c5e7cf524",
+   "translations": {
+    "ko": "그의 아버지가 그 여자의 서원과 그 여자가 스스로를 얽맨 서약을 듣고도 그 여자에게 아무 말도 하지 않으면, 그 여자의 모든 서원은 그대로 서고, 스스로를 얽맨 모든 서약도 그대로 선다.",
+    "en": "and her father hears of her vow and of her pledge by which she has bound herself, and says nothing to her, then all her vows shall stand, and every pledge by which she has bound herself shall stand."
+   },
+   "reason_ko": "קום은 효력을 지닌다는 뜻이며 \"그대로 서다/stand\"로 이 장 내내 같게 옮긴다. החריש=아무 말도 하지 않다/say nothing.",
+   "strongest_objection_ko": "\"효력이 있다\"로 풀면 더 알기 쉽다.",
+   "current_opinion_ko": "짝말인 \"세우다\"(14-15절)와 이어지도록 \"서다\"로 옮긴다.",
+   "reconsider_if_ko": "이 장의 용어를 바꾸면 모든 절을 함께 바꾼다.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.4에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.6",
+   "hebrew_sha256": "9e84779eb521971a0a3b1e7bc5b3346ab27d170a12715588895bf525a3938fc4",
+   "translations": {
+    "ko": "그러나 그의 아버지가 그것을 듣는 날에 그 여자를 막으면, 그 여자의 모든 서원과 스스로를 얽맨 서약은 하나도 서지 못한다. 아버지가 그 여자를 막았으므로 여호와께서 그 여자를 용서하실 것이다.",
+    "en": "But if her father forbids her on the day he hears of it, none of her vows or of her pledges by which she has bound herself shall stand; and YHWH will forgive her, because her father forbade her."
+   },
+   "reason_ko": "הניא는 \"막다, 못 하게 하다\"로 9절, 12절에도 같게 옮긴다. סלח=용서하다.",
+   "strongest_objection_ko": "\"용서하다\"는 여자에게 잘못이 있다는 말로 들릴 수 있다. 서원을 지키지 않은 책임을 묻지 않는다는 뜻으로 보는 이들이 있다.",
+   "current_opinion_ko": "낱말대로 \"용서하다/forgive\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.5에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.7",
+   "hebrew_sha256": "698ea7a29ad6956e92cef47a12f6bed0f7de692f6d168e24248a9cec64b77d54",
+   "translations": {
+    "ko": "그 여자가 서원한 것이나 스스로를 얽매어 입술로 함부로 말한 것이 자기에게 있는 채로 남편을 맞게 되었는데,",
+    "en": "And if she comes to belong to a husband while her vows are upon her, or the rash utterance of her lips by which she has bound herself,"
+   },
+   "reason_ko": "היו תהיה לאיש는 글자대로 \"한 남자의 것이 되다\"로 혼인을 뜻한다. היו תהיה의 힘줌은 옮길 알맞은 말이 없어 드러내지 않았다. מבטא는 레 5:4의 בטא(\"함부로 말하다\")와 같은 어근이다.",
+   "strongest_objection_ko": "מבטא를 나무라는 뜻 없이 \"입술로 한 말\"로만 볼 수도 있다.",
+   "current_opinion_ko": "레 5:4와 이어지도록 \"함부로\"를 살리고 다른 읽기를 각주에 둔다.",
+   "reconsider_if_ko": "레 5:4의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"입술로 한 말\".",
+     "en": "Or simply \"the utterance of her lips.\""
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.6에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.8",
+   "hebrew_sha256": "c8ebb27f8238eeb42406764c7f2df76be3d136181a132a817472799d3ce44c80",
+   "translations": {
+    "ko": "그의 남편이 듣고도, 듣는 날에 그 여자에게 아무 말도 하지 않으면, 그 여자의 서원은 그대로 서고, 스스로를 얽맨 서약도 그대로 선다.",
+    "en": "and her husband hears of it, and on the day he hears says nothing to her, then her vows shall stand, and her pledges by which she has bound herself shall stand."
+   },
+   "reason_ko": "5절과 같은 말로 옮겼다.",
+   "strongest_objection_ko": "\"듣는 날에\"는 \"듣고\"에 붙일 수도 \"아무 말도 하지 않으면\"에 붙일 수도 있다.",
+   "current_opinion_ko": "말할 기한을 가리키는 것으로 보아 뒤에 붙인다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.7에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.9",
+   "hebrew_sha256": "eac9b8fc1f4f5c634d45cbb4e6cc01ff40061d8c3524a4d916b424a37bc095ca",
+   "translations": {
+    "ko": "그러나 그의 남편이 듣는 날에 그 여자를 막으면, 그는 그 여자에게 있는 서원과 스스로를 얽매어 입술로 함부로 말한 것을 무효로 하는 것이다. 여호와께서 그 여자를 용서하실 것이다.",
+    "en": "But if on the day her husband hears of it he forbids her, he annuls her vow that is upon her and the rash utterance of her lips by which she has bound herself; and YHWH will forgive her."
+   },
+   "reason_ko": "הפר=무효로 하다/annul로 13, 14, 16절에도 같게 옮긴다.",
+   "strongest_objection_ko": "והפר를 조건의 일부(\"막고 무효로 하면\")로 읽을 수도 있다.",
+   "current_opinion_ko": "막는 일의 결과로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.8에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.10",
+   "hebrew_sha256": "276d654a30e539acf11d991cf5756f4ea99d278b51025318fb2f11a74b63d806",
+   "translations": {
+    "ko": "과부나 쫓겨난 여자의 서원, 곧 그 여자가 스스로를 얽맨 모든 것은 그 여자에게 그대로 선다.",
+    "en": "But the vow of a widow or of a divorced woman, everything by which she has bound herself, shall stand upon her."
+   },
+   "reason_ko": "גרושה는 레 21:7, 22:13과 같이 ko \"쫓겨난\", en \"divorced\"로 옮겼다.",
+   "strongest_objection_ko": "한국어 \"쫓겨난\"은 \"이혼한\"보다 강하게 들린다.",
+   "current_opinion_ko": "앞의 준비 자료와 같은 말을 쓴다.",
+   "reconsider_if_ko": "레 21:7의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.9에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.11",
+   "hebrew_sha256": "9cc3536182ba84b71e55a4e3523b06975ea03e74035318055cb7a33085a37623",
+   "translations": {
+    "ko": "그 여자가 남편의 집에서 서원을 하거나 맹세로 스스로를 얽매는 서약을 하였는데,",
+    "en": "And if she made a vow in her husband's house, or bound herself by a pledge with an oath,"
+   },
+   "reason_ko": "혼인한 뒤에 한 서원을 다룬다. 주어는 히브리어에서 \"그 여자\"이다.",
+   "strongest_objection_ko": "바로 앞 절의 과부나 쫓겨난 여자가 혼인 중에 한 서원을 가리킨다고 보는 이도 있다.",
+   "current_opinion_ko": "혼인한 여자 일반의 경우로 옮긴다. \"그 여자/she\"로 두어 다른 읽기를 막지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.10에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.12",
+   "hebrew_sha256": "66c380b114b6e913bbbd1a1b1fb0af7970634cabf378354d53660e63e18c1db0",
+   "translations": {
+    "ko": "그의 남편이 듣고도 그 여자에게 아무 말도 하지 않고 그 여자를 막지 않으면, 그 여자의 모든 서원은 그대로 서고, 스스로를 얽맨 모든 서약도 그대로 선다.",
+    "en": "and her husband heard of it and said nothing to her and did not forbid her, then all her vows shall stand, and every pledge by which she has bound herself shall stand."
+   },
+   "reason_ko": "5절, 8절과 같은 말로 옮겼다.",
+   "strongest_objection_ko": "\"듣는 날에\"라는 말이 여기에는 없다.",
+   "current_opinion_ko": "채우지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.11에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.13",
+   "hebrew_sha256": "e78b0994fdb4cfd4396ef1bd258e3a984216b2f96b02f9faa6d861030ebafe13",
+   "translations": {
+    "ko": "그러나 그의 남편이 듣는 날에 그것들을 분명히 무효로 하면, 그 여자의 서원이나 스스로를 얽맨 서약에 관하여 그 입술에서 나온 것은 하나도 서지 못한다. 그의 남편이 그것들을 무효로 하였으니, 여호와께서 그 여자를 용서하실 것이다.",
+    "en": "But if her husband indeed annuls them on the day he hears of them, nothing that came out of her lips concerning her vows or the pledge that binds her shall stand. Her husband has annulled them, and YHWH will forgive her."
+   },
+   "reason_ko": "הפר יפר의 힘줌을 \"분명히/indeed\"로 살렸다. אסר נפשה는 \"자기를 얽맨 서약\"이다.",
+   "strongest_objection_ko": "힘줌을 옮기지 않아도 뜻은 같다.",
+   "current_opinion_ko": "16절의 같은 표현과 함께 힘줌을 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.12에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.14",
+   "hebrew_sha256": "f94b753d6ea0a91844221dedea0a7abfb906e391ab4c896e4e8cc4e94d0cd0a4",
+   "translations": {
+    "ko": "모든 서원과, 스스로를 괴롭게 하려고 얽매는 모든 맹세는, 그의 남편이 그것을 세울 수도 있고 그의 남편이 그것을 무효로 할 수도 있다.",
+    "en": "Every vow and every binding oath to afflict oneself, her husband may confirm it, or her husband may annul it."
+   },
+   "reason_ko": "ענה נפש는 29:7과 같이 \"스스로를 괴롭게 하다\"이다. הקים은 \"서다\"의 짝말인 \"세우다/confirm\"로 옮겼다.",
+   "strongest_objection_ko": "\"괴롭게 하려고\"가 \"서원\"까지 꾸미는지, 곧 남편이 다룰 수 있는 것이 그런 서원뿐인지 논의가 있다.",
+   "current_opinion_ko": "히브리어 어순대로 맹세에 붙여 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.13에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.15",
+   "hebrew_sha256": "a55ac6c01171f630f0f88daede0048c9304905aeb49f2aa295af58d49a0f5908",
+   "translations": {
+    "ko": "그러나 그의 남편이 날이 가도록 그 여자에게 끝내 아무 말도 하지 않으면, 그는 그 여자의 모든 서원이나 그 여자에게 있는 모든 서약을 세운 것이다. 듣는 날에 그 여자에게 아무 말도 하지 않았으므로 그것들을 세운 것이다.",
+    "en": "But if her husband says nothing at all to her from day to day, he confirms all her vows or all her pledges that are upon her; he has confirmed them, because he said nothing to her on the day he heard of them."
+   },
+   "reason_ko": "החרש יחריש의 힘줌을 \"끝내/at all\"로 살렸다. מיום אל יום은 글자대로 \"날에서 날로\"이다.",
+   "strongest_objection_ko": "מיום אל יום은 \"그날이 다 지날 때까지\"라는 뜻일 수도 있다.",
+   "current_opinion_ko": "글자에 가깝게 \"날이 가도록/from day to day\"로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"그날이 다음 날로 넘어가도록\".",
+     "en": "Or \"from one day to the next,\" that is, until that day has passed."
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.14에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.16",
+   "hebrew_sha256": "45ea2bf7a66698a4c0e5de2670ff79c9aa4199f837a1ecb8bd817551502f3604",
+   "translations": {
+    "ko": "그러나 그가 들은 뒤에 그것들을 분명히 무효로 하면, 그가 그 여자의 죄벌을 져야 한다.\"",
+    "en": "But if he indeed annuls them after he has heard of them, he shall bear her iniquity.\""
+   },
+   "reason_ko": "נשא עון은 레 5:1과 같이 ko \"죄벌을 지다\", en \"bear iniquity\"로 옮겼다. \"들은 뒤에\"는 들은 날이 지난 뒤를 뜻하는 것으로 보인다.",
+   "strongest_objection_ko": "\"들은 뒤에\"만으로는 6절, 9절, 13절의 \"듣는 날에\"와 어떻게 다른지 분명하지 않다.",
+   "current_opinion_ko": "\"날이 지난\"을 채우지 않고 글자대로 옮긴다.",
+   "reconsider_if_ko": "\"그의 죄벌\"로 읽는 히브리어 증거를 확인하면 다시 본다.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"들은 날 뒤에\"로, 그리고 \"그 여자의 죄벌\" 대신 \"그의 죄\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"after the day on which he heard\" and \"his sin\" instead of \"her iniquity.\""
+    }
+   ],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.15에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  },
+  {
+   "id": "Num.30.17",
+   "hebrew_sha256": "ea0a22955d764fbc91d3c38b6ea5d3a36b505d88d3f7300c489ab163b13f55a0",
+   "translations": {
+    "ko": "이것들은 남편과 아내 사이, 그리고 아버지와 젊어서 아버지의 집에 있는 딸 사이의 일에 관하여 여호와께서 모세에게 명령하신 규례이다.",
+    "en": "These are the statutes that YHWH commanded Moses, between a man and his wife, and between a father and his daughter in her youth, in her father's house."
+   },
+   "reason_ko": "חקים=규례/statutes로 옮겼다. 모세의 말은 16절에서 끝난 것으로 보고 이 절은 해설로 두었다.",
+   "strongest_objection_ko": "이 절까지 모세의 말로 볼 수도 있다.",
+   "current_opinion_ko": "모세를 삼인칭으로 부르므로 해설로 본다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML은 이 절을 KJV의 Num.30.16에 해당한다고 적는다. 히브리어 절 번호를 따른다."
+  }
+ ],
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "이문 목록 5-9절이 막연하고 발췌 근거가 9절뿐임",
+    "30:9 15절에는 הפר가 없음",
+    "30:17 ko 비문",
+    "30:11 ko가 다른 읽기를 막음",
+    "30:16 각주가 강함"
+   ],
+   "fixed": [
+    "9절로 줄임",
+    "고침",
+    "고침",
+    "\"그 여자가\"로 고침",
+    "고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "30:9 범위",
+    "30:15 노트의 풀이가 번역과 맞지 않음",
+    "30:11 ko/en",
+    "30:17 ko 비문",
+    "이문 목록 5-9절",
+    "30:7 힘줌이 빠진 까닭",
+    "30:16 각주"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "9절로 줄임",
+    "밝힘",
+    "고침"
+   ]
+  }
+ ]
+}
