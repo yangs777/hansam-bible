@@ -1,0 +1,489 @@
+{
+ "unit_id": "num.27.1-23",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 같은 작업의 앞선 준비 자료(출 18·28장, 레 25장, 민 11·14·16·20·21장, 민 26장)에서 낱말과 이름 표기를 맞추었다. 그 밖의 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "executed_at_utc": "2027-01-01T13:19:04Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.27.1-23.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.27.4",
+    "question_ko": "MT는 질문(\"어찌 없어져야 합니까\"), 열어 본 칠십인역은 청(μὴ ἐξαλειφθήτω)이다."
+   },
+   {
+    "verses": "Num.27.9",
+    "question_ko": "MT \"형제들에게\", 열어 본 칠십인역 τῷ ἀδελφῷ(단수). 10절의 \"아버지의 형제들에게\"도 단수이다."
+   },
+   {
+    "verses": "Num.27.12",
+    "question_ko": "열어 본 칠십인역에는 \"요단 건너편\", \"느보 산\", \"가나안\", \"소유로\"가 더 있다."
+   },
+   {
+    "verses": "Num.27.13",
+    "question_ko": "열어 본 칠십인역에는 \"호르 산에서\"가 더 있다."
+   },
+   {
+    "verses": "Num.27.14",
+    "question_ko": "MT \"그 물에서 … 나를 거룩하게 하라는\"에서 열어 본 칠십인역은 οὐχ ἡγιάσατέ με(\"너희가 나를 거룩하게 하지 않았다\")라는 절을 따로 둔다."
+   },
+   {
+    "verses": "Num.27.16",
+    "question_ko": "MT \"모든 육체의 영들의 하나님\"에서 열어 본 칠십인역은 \"영들과 모든 육체의 하나님\"(τῶν πνευμάτων καὶ πάσης σαρκὸς)이다."
+   },
+   {
+    "verses": "Num.27.18",
+    "question_ko": "MT 단수 \"네 손\", 열어 본 칠십인역 복수 τὰς χεῖράς σου."
+   },
+   {
+    "verses": "Num.27.20",
+    "question_ko": "열어 본 칠십인역에는 \"그의 말을\"(αὐτοῦ)이 있고 \"온 회중\"이 없다."
+   },
+   {
+    "verses": "Num.27.21",
+    "question_ko": "MT \"우림\"에서 열어 본 칠십인역은 τῶν δήλων이며, \"물을 것이다\"가 복수(ἐπερωτήσουσιν)이다."
+   },
+   {
+    "verses": "Num.27.23",
+    "question_ko": "MT \"모세를 통하여 말씀하신 대로\", 열어 본 칠십인역 συνέταξε Κύριος τῷ Μωυσῇ."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2027-01-01T13:16:55.613846+00:00",
+    "excerpt": "Num.27.5 ויקרב משה את משפטן לפני יהוה ; Num.27.14 כאשר מריתם פי במדבר צן במריבת העדה להקדישני במים לעיניהם הם מי מריבת קדש מדבר צן ; Num.27.18 ויאמר יהוה אל משה קח לך את יהושע בן נון איש אשר רוח בו וסמכת את ידך עליו ; Num.27.21 ולפני אלעזר הכהן יעמד ושאל לו במשפט האורים לפני יהוה על פיו יצאו ועל פיו יבאו הוא וכל בני ישראל אתו וכל העדה ; Num.27.23 ויסמך את ידיו עליו ויצוהו כאשר דבר יהוה ביד משה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 27 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM27.htm",
+    "accessed_utc": "2027-01-01T13:16:00Z",
+    "excerpt": "4 μὴ ἐξαλειφθήτω τὸ ὄνομα τοῦ πατρὸς ἡμῶν ; 9 δώσετε τὴν κληρονομίαν τῷ ἀδελφῷ αὐτοῦ ; 10 τῷ ἀδελφῷ τοῦ πατρὸς αὐτοῦ ; 12 ἀνάβηθι εἰς τὸ ὄρος τὸ ἐν τῷ πέραν τοῦ Ἰορδάνου, τοῦτο τὸ ὄρος Ναβαὺ, καὶ ἴδε τὴν γῆν Χαναὰν … ἐν κατασχέσει ; 13 ἐν Ὢρ τῷ ὄρει ; 14 ἐν τῷ ἀντιπίπτειν τὴν συναγωγὴν ἁγιάσαι με, οὐχ ἡγιάσατέ με ἐπὶ τῷ ὕδατι ; 16 ὁ Θεὸς τῶν πνευμάτων καὶ πάσης σαρκὸς ; 18 ἐπιθήσεις τὰς χεῖράς σου ; 20 ὅπως ἂν εἰσακούσωσιν αὐτοῦ οἱ υἱοὶ Ἰσραήλ ; 21 ἐπερωτήσουσιν αὐτὸν τὴν κρίσιν τῶν δήλων ἔναντι Κυρίου ; 23 καθάπερ συνέταξε Κύριος τῷ Μωυσῇ",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 칠십인역의 긴 읽기(12-13절)는 설명을 더한 것으로 보아 각주에만 둔다. 10절, 14절, 16절, 21절의 차이는 이문 목록에만 적는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "verses": [
+  {
+   "id": "Num.27.1",
+   "hebrew_sha256": "3965e014e17da606dc7cd010f853275cbca9c966845ba40b8a3c1b915ca71120",
+   "translations": {
+    "ko": "슬로브핫의 딸들이 가까이 나아왔다. 슬로브핫은 요셉의 아들 므낫세의 가문들에 속한 사람으로, 므낫세의 현손이요 마길의 증손이요 길르앗의 손자요 헤벨의 아들이었다. 그 딸들의 이름은 말라와 노아와 호글라와 밀가와 디르사였다.",
+    "en": "Then the daughters of Zelophehad came near. He was the son of Hepher, son of Gilead, son of Machir, son of Manasseh, of the clans of Manasseh son of Joseph. And these were the names of his daughters: Mahlah, Noah, Hoglah, Milcah and Tirzah."
+   },
+   "reason_ko": "이름은 26:33과 같게 적었다. 한국어는 16:1처럼 거슬러 올라가는 계보를 \"현손, 증손, 손자\"로 풀었다.",
+   "strongest_objection_ko": "בן은 바로 윗대만이 아니라 후손을 뜻할 수도 있어 \"현손, 증손\"은 본문보다 분명한 말이다.",
+   "current_opinion_ko": "문장이 길어 나누었으며 이름의 순서와 관계는 모두 살렸다.",
+   "reconsider_if_ko": "16:1의 계보 옮기는 방식이 바뀌면 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.2",
+   "hebrew_sha256": "32c4774a14e0289f51807ab8c8000cdbd68db7302a72462ea5269cd2bfe321cc",
+   "translations": {
+    "ko": "그들이 회막 어귀에서 모세와 제사장 엘르아살과 지도자들과 온 회중 앞에 서서 말하였다.",
+    "en": "They stood before Moses and before Eleazar the priest and before the leaders and the whole congregation, at the entrance of the tent of meeting, saying,"
+   },
+   "reason_ko": "נשיא=지도자, עדה=회중, פתח אהל מועד=회막 어귀로 앞과 같이 옮겼다.",
+   "strongest_objection_ko": "히브리어는 \"앞에\"(לפני)를 세 번 되풀이한다.",
+   "current_opinion_ko": "한국어는 한 번으로 묶고 영어는 되풀이를 살렸다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.3",
+   "hebrew_sha256": "fcb6f77824877079b864c5c89c6f987a6cc56f715ba9e2683c62bdeff64c8726",
+   "translations": {
+    "ko": "\"저희 아버지는 광야에서 죽었습니다. 그는 여호와를 거슬러 모인 무리, 곧 고라의 무리 가운데 있지 않았고, 다만 자기 죄 때문에 죽었습니다. 그에게는 아들이 없었습니다.",
+    "en": "\"Our father died in the wilderness. He was not among the company of those who gathered against YHWH in the company of Korah, but he died for his own sin; and he had no sons."
+   },
+   "reason_ko": "고라에게 쓰인 עדה는 \"무리/company\"로 옮긴다는 앞의 원칙을 따랐다. הנועדים על은 14:35, 16:11의 \"거슬러 모인\"과 같다.",
+   "strongest_objection_ko": "\"자기 죄\"가 무엇인지 밝히지 않는다. כי는 \"참으로\"나 \"왜냐하면\"으로도 볼 수 있다.",
+   "current_opinion_ko": "고라의 일과 맞세우는 말로 보아 \"다만/but\"으로 옮겼다. 어떤 죄인지 설명을 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.4",
+   "hebrew_sha256": "8bd43b7d59f896d470e796de24227dcf869d2f513246d3e1b74c41d4e8dabd1c",
+   "translations": {
+    "ko": "아들이 없다고 하여 어찌 저희 아버지의 이름이 그의 가문에서 없어져야 합니까? 저희 아버지의 형제들 가운데서 저희에게 소유지를 주십시오.\"",
+    "en": "Why should the name of our father be taken away from his clan because he had no son? Give us a holding among the brothers of our father.\""
+   },
+   "reason_ko": "גרע는 \"덜어 내다, 없애다\"이다. אחזה는 레위기와 같이 \"소유지/holding\"로 옮겼다.",
+   "strongest_objection_ko": "\"주십시오\"(תנה)는 단수 명령형이라 모세 한 사람에게 하는 말이다.",
+   "current_opinion_ko": "2절의 청중과 달리 단수임을 여기에 밝히고 번역은 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 질문이 아니라 \"저희 아버지의 이름이 지워지지 않게 해 주십시오\"라는 청으로 되어 있다.",
+     "en": "The Septuagint text consulted has a request instead of a question: \"Let not the name of our father be wiped out.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.27.5",
+   "hebrew_sha256": "9b4ee0f6c1d7d882876932e3398d2e2be815fcd33ecd2382ae0b53a41b299185",
+   "translations": {
+    "ko": "모세가 그들의 사정을 여호와 앞에 가져갔다.",
+    "en": "And Moses brought their case before YHWH."
+   },
+   "reason_ko": "משפט는 여기서 판단을 받아야 할 일을 뜻하여 \"사정/case\"로 옮겼다. 출 18장에서 어려운 일을 가져가는 것과 비슷하다.",
+   "strongest_objection_ko": "\"재판 일\"이나 \"권리 주장\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "11절의 משפט(\"판결\")와 낱말이 같으나 문맥에 맞게 달리 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "\"그들의 사정\"(משפטן)의 끝 글자 눈(ן)이 큰 글자로 적혀 있다. 원본 XML의 편집 주도 이를 밝힌다. 여성 복수 \"그들의\"를 나타내는 글자이며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.27.6",
+   "hebrew_sha256": "9c7597538135c389f25b603b85f3c5d40957716e1090fe989208b500af30570e",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "And YHWH said to Moses,"
+   },
+   "reason_ko": "굳은 표현이다. לאמר는 따로 옮기지 않았다.",
+   "strongest_objection_ko": "없음에 가깝다. 영어도 \"saying\"을 생략하였다.",
+   "current_opinion_ko": "앞의 번역과 같은 방식으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.7",
+   "hebrew_sha256": "dacd262e5846d3cc95c806bcef38c11eaad79ac18540910c893bf9991fcaef3d",
+   "translations": {
+    "ko": "\"슬로브핫의 딸들이 옳게 말한다. 너는 그들의 아버지의 형제들 가운데서 그들에게 상속 재산으로 소유지를 반드시 주어라. 그들의 아버지의 상속 재산을 그들에게 넘겨주어라.",
+    "en": "\"The daughters of Zelophehad speak rightly. You shall surely give them a holding as an inheritance among the brothers of their father, and you shall pass the inheritance of their father on to them."
+   },
+   "reason_ko": "נתן תתן의 힘줌을 \"반드시/surely\"로 살렸다. אחזת נחלה는 \"상속 재산인 소유지\"이다. 8절의 העביר와 같은 말로 \"넘겨주다/pass on\"를 썼다.",
+   "strongest_objection_ko": "히브리어는 딸들을 가리키는 말이 앞에서는 남성형(להם, אביהם), 뒤에서는 여성형(אביהן, להן)이다.",
+   "current_opinion_ko": "모두 딸들을 가리키므로 번역에서 나누지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.8",
+   "hebrew_sha256": "7ae8a604868f0350dec05264996ef68630527c2d51695ece5264cf9dfa7fec00",
+   "translations": {
+    "ko": "또 이스라엘 자손에게 이렇게 말하여라. '어떤 사람이 죽었는데 그에게 아들이 없으면, 너희는 그의 상속 재산을 그의 딸에게 넘겨주어라.",
+    "en": "And you shall speak to the children of Israel, saying, 'If a man dies and has no son, you shall pass his inheritance on to his daughter."
+   },
+   "reason_ko": "여기서부터 \"너희\"로 바뀌어 모든 이에게 주는 규례가 된다.",
+   "strongest_objection_ko": "העביר는 9-11절의 נתן(\"주다\")과 다른 동사인데, 딸을 거쳐 다른 집안으로 넘어감을 뜻한다는 견해가 있다.",
+   "current_opinion_ko": "7절과 같이 \"넘겨주다\"로 옮겨 \"주다\"와 구별한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.9",
+   "hebrew_sha256": "8a2aa591b36208b6e710dd08091ca6ca433b6a52cba36a7798df45648c4b15d1",
+   "translations": {
+    "ko": "그에게 딸이 없으면, 그의 상속 재산을 그의 형제들에게 주어라.",
+    "en": "If he has no daughter, you shall give his inheritance to his brothers."
+   },
+   "reason_ko": "נתן은 \"주다\"로 옮겨 8절의 \"넘겨주다\"와 구별하였다.",
+   "strongest_objection_ko": "אחים은 더 넓게 친족을 뜻할 수도 있다.",
+   "current_opinion_ko": "10-11절에서 차례로 넓어지므로 \"형제들\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그의 형제에게\"(단수)로 되어 있다.",
+     "en": "The Septuagint text consulted has \"to his brother\" (singular)."
+    }
+   ],
+   "hard_points_ko": "원본 XML에 낱말 형태에 관한 편집 주가 있다. BHS와 같은 꼴을 지켰다는 내용이며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.27.10",
+   "hebrew_sha256": "79ae00782937cf1d0eeb739d72cdbb2b6f81a2ad212ab3c11aad10bc15e2df91",
+   "translations": {
+    "ko": "그에게 형제가 없으면, 그의 상속 재산을 그의 아버지의 형제들에게 주어라.",
+    "en": "If he has no brothers, you shall give his inheritance to his father's brothers."
+   },
+   "reason_ko": "9절과 같은 틀이다.",
+   "strongest_objection_ko": "\"삼촌들\"로 줄일 수도 있다.",
+   "current_opinion_ko": "\"아버지의 형제들\"이 4절, 7절과 이어지므로 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.11",
+   "hebrew_sha256": "2e86b2d4b0b102597de51ef4095b3a1d20ed19f61c0f8d933ea0dec08311cdc4",
+   "translations": {
+    "ko": "그의 아버지에게 형제가 없으면, 그의 상속 재산을 그의 가문에서 그에게 가장 가까운 살붙이에게 주어 그가 그것을 물려받게 하여라.' 이것은 여호와가 모세에게 명령한 대로 이스라엘 자손에게 판결의 규례가 되어야 한다.\"",
+    "en": "If his father has no brothers, you shall give his inheritance to his nearest flesh and blood from his clan, and he shall take possession of it.' And this shall be a statute of judgment for the children of Israel, as YHWH commanded Moses.\""
+   },
+   "reason_ko": "שאר는 레 25:49와 같이 \"살붙이/flesh and blood\"로 옮겼다. חקת משפט은 \"판결의 규례\"이다.",
+   "strongest_objection_ko": "\"여호와가 모세에게 명령한 대로\"는 말씀 속의 말일 수도, 해설자의 말일 수도 있다. \"규례가 되어야 한다\"부터 해설로 보는 이도 있다.",
+   "current_opinion_ko": "말씀이 이어지는 것으로 보아 따옴표 안에 둔다.",
+   "reconsider_if_ko": "35:29의 번역과 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.12",
+   "hebrew_sha256": "1b03929e04f42374122f210346bfdc6efffa2ac39d12de8884ee2bec2fb73b1a",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"이 아바림 산에 올라가, 내가 이스라엘 자손에게 준 땅을 보아라.",
+    "en": "And YHWH said to Moses, \"Go up into this mountain of Abarim, and see the land that I have given to the children of Israel."
+   },
+   "reason_ko": "נתתי는 20:12, 24와 같이 \"준\"으로 옮겼다. 아바림은 21:11의 이예아바림에 들어 있는 이름이다.",
+   "strongest_objection_ko": "הר העברים은 산 하나가 아니라 산줄기일 수 있다.",
+   "current_opinion_ko": "히브리어 단수대로 \"산\"으로 옮긴다.",
+   "reconsider_if_ko": "33:47의 번역과 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"요단 건너편에 있는 산, 이 느보 산\"이라 하고 땅을 \"가나안 땅\"이라고 한다.",
+     "en": "The Septuagint text consulted has \"the mountain that is beyond the Jordan, this Mount Nebo,\" and \"the land of Canaan.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.27.13",
+   "hebrew_sha256": "ce5162d83edfe2080dcf23569cbb3cb2a70e8be1565f4b250c77e949c402aa38",
+   "translations": {
+    "ko": "그 땅을 본 뒤에, 너도 네 형 아론이 거두어진 것처럼 네 백성에게로 거두어질 것이다.",
+    "en": "When you have seen it, you too will be gathered to your people, as Aaron your brother was gathered."
+   },
+   "reason_ko": "נאסף אל עם은 20:24와 같이 \"자기 백성에게로 거두어지다\"로 옮겼다. 죽음을 가리키는 말이다.",
+   "strongest_objection_ko": "히브리어 אח는 형인지 아우인지 말하지 않는다. \"형\"은 출 7:7의 나이에 따른 것이다.",
+   "current_opinion_ko": "한국어는 \"형\"으로 밝히고 영어는 \"brother\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 끝에 \"호르 산에서\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"on Mount Hor.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.27.14",
+   "hebrew_sha256": "df882f15f5aa5ae6d22305e5932e245f8e189edb3fc0ce99f2ef06dc011c67a8",
+   "translations": {
+    "ko": "신 광야에서 회중이 다투었을 때, 너희가 그 물에서 그들의 눈앞에 나를 거룩하게 대하라는 내 명령을 거역하였기 때문이다.\" 이것은 신 광야에 있는 가데스의 므리바 물이다.",
+    "en": "For in the wilderness of Zin, when the congregation quarreled, you rebelled against my command to treat me as holy at the waters before their eyes.\" (These are the waters of Meribah of Kadesh in the wilderness of Zin.)"
+   },
+   "reason_ko": "מרה פה는 20:24와 같이 \"명령을 거역하다\"로 옮겼다. להקדישני는 거역한 명령의 내용으로 보았다.",
+   "strongest_objection_ko": "להקדישני를 \"나를 거룩하게 대하지 않고\"라는 결과로도 읽을 수 있다. 한국어 \"신 광야\"는 צן이며 סין(출 16:1)과 다르다. 마지막 문장은 말씀의 일부일 수도 있다.",
+   "current_opinion_ko": "문장의 흐름이 짧게 끊겨 있으나 글자를 바꾸지 않고, 마지막 문장은 해설로 보아 따옴표 밖에 둔다.",
+   "reconsider_if_ko": "20:12-13의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"므리바\"는 \"다툼\"이라는 뜻이다.",
+     "en": "\"Meribah\" means \"quarreling.\""
+    }
+   ],
+   "hard_points_ko": "히브리어는 \"너희가 신 광야에서 내 명령을 거역한 대로(כאשר), 회중이 다툴 때에, 그 물에서 그들의 눈앞에 나를 거룩하게 하라는\"의 순서이다. כאשר는 여기서 까닭을 나타내는 말로 보아 \"때문이다/For\"로 옮겼고, 한국어와 영어 모두 어순을 바꾸었다."
+  },
+  {
+   "id": "Num.27.15",
+   "hebrew_sha256": "b4d27ac77a638f6a3506c9d8ea2c8843311301653e85f580253310f610f0bc33",
+   "translations": {
+    "ko": "모세가 여호와께 말하였다.",
+    "en": "And Moses spoke to YHWH, saying,"
+   },
+   "reason_ko": "늘 쓰이는 \"여호와께서 모세에게 말씀하셨다\"가 여기서는 거꾸로 되어 있다.",
+   "strongest_objection_ko": "한국어 \"말하였다\"가 청을 드리는 말로는 밋밋할 수 있다.",
+   "current_opinion_ko": "본문의 평범한 동사(דבר)를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.16",
+   "hebrew_sha256": "9ed13de1254ce3c7a075c3cba750a0b3541e66d2e5a72a1bd60cc05f267c490e",
+   "translations": {
+    "ko": "\"여호와, 모든 육체의 영들의 하나님께서 회중 위에 한 사람을 세워 주시기를 바랍니다.",
+    "en": "\"Let YHWH, the God of the spirits of all flesh, appoint a man over the congregation,"
+   },
+   "reason_ko": "פקד는 여기서 직무에 세운다는 뜻이며 앞의 원칙대로 \"세우다/appoint\"로 옮겼다. \"모든 육체의 영들의 하나님\"이라는 표현은 16:22와 같다.",
+   "strongest_objection_ko": "모세가 여호와를 삼인칭으로 부르며 청하는 점이 한국어에서 어색할 수 있다.",
+   "current_opinion_ko": "삼인칭을 그대로 둔다.",
+   "reconsider_if_ko": "16:22의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.17",
+   "hebrew_sha256": "ce7a99eafbfbb52f5cd96a2e25014ebc9cb4c0dfbb2d4777a83f302f22f99131",
+   "translations": {
+    "ko": "그가 그들 앞에서 나가고 그들 앞에서 들어오며, 그들을 데리고 나가고 데리고 들어와서, 여호와의 회중이 목자 없는 양 떼처럼 되지 않게 해 주시기를 바랍니다.\"",
+    "en": "who will go out before them and come in before them, and who will lead them out and bring them in, so that the congregation of YHWH will not be like sheep that have no shepherd.\""
+   },
+   "reason_ko": "\"나가고 들어오다\"는 이끄는 일을 가리키며 싸움에 나가는 일에도 쓰인다. 네 동사를 모두 살렸다.",
+   "strongest_objection_ko": "뜻만 풀어 \"이끌다\"로 줄일 수 있다.",
+   "current_opinion_ko": "되풀이를 살려 21절의 \"나가고 들어오다\"와 이어지게 한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.18",
+   "hebrew_sha256": "3800decf032d39eda4425261fe9a7653a4df9e5c38862d1a6c0acc673fd81943",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다. \"눈의 아들 여호수아, 그 안에 영이 있는 사람을 데려다가 그에게 네 손을 얹어라.",
+    "en": "And YHWH said to Moses, \"Take Joshua son of Nun, a man in whom is spirit, and lay your hand on him."
+   },
+   "reason_ko": "רוח에는 관사가 없다. 11:17의 \"영/spirit\"과 같은 말로 옮겼다. \"손\"은 단수이다.",
+   "strongest_objection_ko": "רוח는 하나님의 영, 사람의 기백이나 능력 어느 쪽으로도 볼 수 있다.",
+   "current_opinion_ko": "어느 쪽인지 정하지 않고 \"영/spirit\"으로 둔다.",
+   "reconsider_if_ko": "11:17, 25의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"기백이 있는 사람\". 히브리어에는 어떤 영인지 밝히는 말이 없다.",
+     "en": "Or \"a man of spirit.\" The Hebrew does not say which spirit is meant."
+    },
+    {
+     "ko": "열어 본 칠십인역에는 \"손\"이 복수로 되어 있다.",
+     "en": "The Septuagint text consulted has the plural \"your hands.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.27.19",
+   "hebrew_sha256": "edda094687e93a69f512cdb82b7df24d00eeed38d6bea5bfcbfc1efc7bd43b3d",
+   "translations": {
+    "ko": "그를 제사장 엘르아살과 온 회중 앞에 세우고, 그들의 눈앞에서 그에게 직무를 맡겨라.",
+    "en": "Have him stand before Eleazar the priest and before the whole congregation, and commission him before their eyes."
+   },
+   "reason_ko": "צוה는 본래 \"명령하다\"이나 사람을 목적어로 하여 직무를 맡기는 말로 쓰였다.",
+   "strongest_objection_ko": "\"그에게 명령을 내려라\"로 옮기면 더 글자에 가깝다.",
+   "current_opinion_ko": "23절과 같은 말로 \"직무를 맡기다/commission\"를 쓴다.",
+   "reconsider_if_ko": "신 31:14, 23의 번역과 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "글자대로는 \"그에게 명령하여라\".",
+     "en": "Literally \"command him.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.27.20",
+   "hebrew_sha256": "eeefd52c9ad88409273758af3b79c119e80ffe12d07bfb080258fb9d3902e22b",
+   "translations": {
+    "ko": "네 위엄에서 얼마를 그에게 주어, 이스라엘 자손의 온 회중이 듣고 따르게 하여라.",
+    "en": "Put some of your majesty on him, so that the whole congregation of the children of Israel may obey."
+   },
+   "reason_ko": "מהודך의 מן을 \"얼마를/some of\"로 옮겼다. 11:17과 비슷한 표현이다.",
+   "strongest_objection_ko": "הוד는 \"권위\"나 \"영예\"로도 옮길 수 있다. \"듣다\" 뒤에 누구의 말인지 히브리어는 밝히지 않는다.",
+   "current_opinion_ko": "눈에 보이는 위엄이라는 뜻을 살리고, \"그의 말\"은 보충하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그의 말을 듣게\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"may listen to him.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.27.21",
+   "hebrew_sha256": "993751b1eb81aa225990cdeaad8a33a4118d7e17fa5dd2f7cccc785716382d48",
+   "translations": {
+    "ko": "그는 제사장 엘르아살 앞에 서야 하고, 엘르아살은 여호와 앞에서 우림의 판결로 그를 위하여 물어야 한다. 그와, 그와 함께한 모든 이스라엘 자손과 온 회중은 엘르아살의 말에 따라 나가고 그의 말에 따라 들어와야 한다.\"",
+    "en": "He shall stand before Eleazar the priest, who shall inquire for him by the judgment of the Urim before YHWH. At his word they shall go out, and at his word they shall come in, he and all the children of Israel with him, and the whole congregation.\""
+   },
+   "reason_ko": "우림은 출 28:30과 같게 적었다. \"나가고 들어오다\"는 17절과 같은 말이다.",
+   "strongest_objection_ko": "\"그의 입에 따라\"의 \"그\"는 엘르아살로도 여호와로도 읽을 수 있으며, 여호수아로 보는 이도 있다.",
+   "current_opinion_ko": "판결을 전하는 엘르아살로 보아 한국어는 이름을 밝혔고, 영어는 \"his\"로 두었다. 다른 읽기는 각주에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "히브리어는 \"그의 말에 따라\"이며, \"그\"는 여호와나 여호수아를 가리킬 수도 있다.",
+     "en": "The Hebrew has \"at his word\"; \"his\" may refer to Eleazar, to YHWH or to Joshua."
+    }
+   ]
+  },
+  {
+   "id": "Num.27.22",
+   "hebrew_sha256": "50b05309db8cfd93592ba36581b9ded6565651102c3b0913970f56bea5169a76",
+   "translations": {
+    "ko": "모세가 여호와께서 자기에게 명령하신 대로 하였다. 그는 여호수아를 데려다가 제사장 엘르아살과 온 회중 앞에 세우고,",
+    "en": "And Moses did as YHWH had commanded him. He took Joshua and had him stand before Eleazar the priest and before the whole congregation,"
+   },
+   "reason_ko": "18-19절의 명령과 같은 말로 옮겼다.",
+   "strongest_objection_ko": "첫 문장과 뒤 문장을 한 문장으로 이을 수도 있다.",
+   "current_opinion_ko": "명령을 따랐다는 말을 먼저 끊어 준다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.27.23",
+   "hebrew_sha256": "df64d9416a4f5ae68e0f14356efeef5b71780f72fd7e2257e70cf04d4207d587",
+   "translations": {
+    "ko": "그에게 두 손을 얹고 직무를 맡겼으니, 여호와께서 모세를 통하여 말씀하신 대로였다.",
+    "en": "and he laid his hands on him and commissioned him, as YHWH had spoken through Moses."
+   },
+   "reason_ko": "18절은 단수 \"손\"인데 여기서는 쌍수 \"두 손\"이다. ביד משה는 \"모세를 통하여\"로 옮겼다.",
+   "strongest_objection_ko": "모세가 한 일을 말하면서 \"모세를 통하여\"라고 하는 것이 어색하여 \"모세에게\"로 바꾸고 싶을 수 있다.",
+   "current_opinion_ko": "히브리어대로 옮기고 차이를 각주로 알린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"여호와께서 모세에게 명하신 대로\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"as the Lord commanded Moses.\""
+    }
+   ]
+  }
+ ],
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "27:14 ko가 en, 20:12와 다름(\"드러내라\")",
+    "27:21 각주에 여호수아로 보는 읽기가 없음",
+    "27:21 \"온 회중\"의 접속사를 동격으로 옮김",
+    "27:21 칠십인역 차이가 빠졌을 수 있음",
+    "27:5, 9 편집 주를 확인하지 못함"
+   ],
+   "fixed": [
+    "\"대하라\"로 고침",
+    "더함",
+    "\"과/and\"로 고침",
+    "내려받은 본문에서 확인하고 더함",
+    "작성자가 패킷 raw_xml에서 확인함. 고칠 것 없음"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "27:16 16:22와 같다는 말이 부정확함",
+    "27:21 각주",
+    "27:14 노트의 풀이와 번역이 다름",
+    "27:18 각주의 \"두\"",
+    "27:21 접속사",
+    "27:17 ko가 직접 청하는 말로 바뀜",
+    "27:3 ko와 en의 맞세움 위치가 다름",
+    "27:14 ko/en"
+   ],
+   "fixed": [
+    "고침",
+    "더함",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ]
+}
