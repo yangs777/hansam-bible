@@ -1,0 +1,398 @@
+{
+ "unit_id": "num.29.1-20",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 같은 작업의 앞선 준비 자료(레 16·23장, 민 15장, 민 28장)에서 낱말과 이름 표기를 맞추었다. 그 밖의 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "executed_at_utc": "2027-01-01T13:24:11Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.29.1-20.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.29.4",
+    "question_ko": "MT \"십분의 일 하나\", 열어 본 칠십인역 δέκατον δέκατον(되풀이)."
+   },
+   {
+    "verses": "Num.29.8",
+    "question_ko": "열어 본 칠십인역에는 καρπώματα Κυρίῳ가 더 있다."
+   },
+   {
+    "verses": "Num.29.11",
+    "question_ko": "열어 본 칠십인역에는 ἐξιλάσασθαι περὶ ὑμῶν이 더 있고, 끝에도 \"법규에 따라, 향기로운 냄새가 되게, 주께 살라 바치는 제물\"에 해당하는 말이 더 있다."
+   },
+   {
+    "verses": "Num.29.13",
+    "question_ko": "열어 본 칠십인역에는 τῇ ἡμέρᾳ τῇ πρώτῃ가 더 있다."
+   },
+   {
+    "verses": "Num.29.15",
+    "question_ko": "MT의 특별한 점. 번역에는 영향이 없다."
+   },
+   {
+    "verses": "Num.29.16",
+    "question_ko": "MT \"거기에 딸린\"(단수), 열어 본 칠십인역 αὐτῶν(복수)."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2027-01-01T13:22:25.348116+00:00",
+    "excerpt": "Num.29.1 ובחדש השביעי באחד לחדש מקרא קדש יהיה לכם כל מלאכת עבדה לא תעשו יום תרועה יהיה לכם ; Num.29.11 שעיר עזים אחד חטאת מלבד חטאת הכפרים ועלת התמיד ומנחתה ונסכיהם ; Num.29.15 ועשרון עשרון לכבש האחד לארבעה עשר כבשים ; Num.29.16 ושעיר עזים אחד חטאת מלבד עלת התמיד מנחתה ונסכה ; Num.29.19 ושעיר עזים אחד חטאת מלבד עלת התמיד ומנחתה ונסכיהם (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 29 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM29.htm",
+    "accessed_utc": "2027-01-01T13:19:54Z",
+    "excerpt": "1 ἡμέρα σημασίας ἔσται ὑμῖν ; 4 Δέκατον δέκατον τῷ ἀμνῷ τῷ ἑνὶ ; 8 καρπώματα Κυρίῳ ; 11 περὶ ἁμαρτίας, ἐξιλάσασθαι περὶ ὑμῶν … κατὰ τὴν σύγκρισιν εἰς ὀσμὴν εὐωδίας κάρπωμα Κυρίῳ ; 13 τῇ ἡμέρᾳ τῇ πρώτῃ μόσχους ἐκ βοῶν τρεῖς καὶ δέκα ; 16 αἱ θυσίαι αὐτῶν καὶ αἱ σπονδαὶ αὐτῶν",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 열어 본 칠십인역의 긴 읽기(8, 11, 13절)는 비슷한 절에 맞추거나 분명하게 한 것일 수 있어 각주에만 둔다. 제물의 수는 차이가 없다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "verses": [
+  {
+   "id": "Num.29.1",
+   "hebrew_sha256": "010ef15055bb9fbbfc919debbb032c89f9a06b2b289a0c78cfad8cfeba3ca76f",
+   "translations": {
+    "ko": "\"'일곱째 달 그달 초하루에는 너희에게 거룩한 모임이 있어야 한다. 어떤 고된 일도 하지 말아야 한다. 그날은 너희에게 큰 소리를 울리는 날이어야 한다.",
+    "en": "\"'And in the seventh month, on the first of the month, you shall have a holy gathering; you shall not do any laborious work. It shall be for you a day of loud blast."
+   },
+   "reason_ko": "28장의 말씀이 이어지므로 따옴표를 새로 열었다. תרועה는 크게 울리는 소리이다. 레 23:24의 준비 자료는 ko \"외침\", en \"loud blast\"이다.",
+   "strongest_objection_ko": "תרועה는 사람의 외침일 수도 나팔 소리일 수도 있는데 여기서는 밝히지 않는다.",
+   "current_opinion_ko": "두 가지를 다 담도록 \"큰 소리를 울리는 날\"로 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "레 23:24의 채택 번역이 정해지면 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"큰 소리\"(테루아)는 외치는 소리일 수도 나팔 소리일 수도 있다.",
+     "en": "\"Loud blast\" (Hebrew teruah) may be a shout or the sound of a trumpet."
+    }
+   ]
+  },
+  {
+   "id": "Num.29.2",
+   "hebrew_sha256": "ca743e8e341efe6369d10c356818c61b210daea0781b0b031000212c956ea9d8",
+   "translations": {
+    "ko": "너희는 여호와께 향기로운 냄새가 되는 번제물로, 수송아지 한 마리와 숫양 한 마리와 일 년 된 흠 없는 어린 숫양 일곱 마리를 바쳐라.",
+    "en": "And you shall offer a burnt offering for a pleasing aroma to YHWH: one young bull, one ram, seven male lambs a year old without defect;"
+   },
+   "reason_ko": "여기 동사는 28:19, 27의 הקריב(\"드리다\")가 아니라 עשה여서 \"바치다/offer\"로 구별하였다.",
+   "strongest_objection_ko": "한국어에서 \"드리다\"와 \"바치다\"의 차이는 크지 않다.",
+   "current_opinion_ko": "히브리어 동사의 차이를 되도록 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.3",
+   "hebrew_sha256": "67c5e437da9c49f42725ae97888885e8a5a1e0bf3a1b8ffa72faba61fa2f3946",
+   "translations": {
+    "ko": "그것들에 딸린 곡식 제물은 기름을 섞은 고운 가루로, 수송아지에는 십분의 삼 에바, 숫양에는 십분의 이 에바이며,",
+    "en": "and their grain offering, fine flour mixed with oil: three-tenths of an ephah for the bull, two-tenths for the ram,"
+   },
+   "reason_ko": "28:20, 28과 같은 비율이다. \"에바\"는 28:5에 따라 보충하였다.",
+   "strongest_objection_ko": "히브리어에는 단위가 없이 \"십분의 삼\"이라고만 한다.",
+   "current_opinion_ko": "앞과 같이 에바를 보충한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.4",
+   "hebrew_sha256": "5ab41a99701251bb5258e75a0fd834735a0700fdbb7cbb7284e9788dda8c3bb6",
+   "translations": {
+    "ko": "어린 양 일곱 마리에는 한 마리마다 십분의 일 에바이다.",
+    "en": "and one tenth for every one of the seven lambs;"
+   },
+   "reason_ko": "여기에는 28:21, 29의 \"십분의 일씩\"(되풀이) 대신 \"십분의 일 하나\"(עשרון אחד)로 되어 있다.",
+   "strongest_objection_ko": "뜻은 같으므로 차이를 드러내지 않아도 된다.",
+   "current_opinion_ko": "영어는 \"one tenth\", 한국어는 \"씩\"을 빼서 작은 차이를 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.5",
+   "hebrew_sha256": "78d714670078f4a43950255809715b220e20591573d35439e945b12e08221f34",
+   "translations": {
+    "ko": "또 너희를 위하여 속죄하도록 숫염소 한 마리를 속죄제물로 바쳐라.",
+    "en": "and one male goat as a sin offering, to make atonement for you;"
+   },
+   "reason_ko": "28:22과 비슷하며 \"염소\"(עזים)라는 말이 더 있다.",
+   "strongest_objection_ko": "히브리어에는 동사가 없다. 한국어의 \"바쳐라\"는 보충이다.",
+   "current_opinion_ko": "28:22과 같은 방식으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.6",
+   "hebrew_sha256": "2890c35a0fc9aa2856375889ff9d3ef8a78989eaa758d3c9fad35914e9ddbb3d",
+   "translations": {
+    "ko": "이것은 초하루의 번제물과 거기에 딸린 곡식 제물, 그리고 늘 바치는 번제물과 거기에 딸린 곡식 제물, 그리고 법규대로 그것들에 딸린 부어 드리는 제물 외에 더 바치는 것이다. 향기로운 냄새가 되게 여호와께 살라 바치는 제물이다.",
+    "en": "besides the burnt offering of the new month and its grain offering, and the regular burnt offering and its grain offering, and their drink offerings according to the rule for them, for a pleasing aroma, an offering by fire to YHWH."
+   },
+   "reason_ko": "עלת החדש는 28:11-15의 매달 초하루 번제물이다. 일곱째 달 초하루에는 세 가지 번제물이 겹친다. משפט는 15:24과 같은 낱말 \"법규/rule\"로 옮겼다.",
+   "strongest_objection_ko": "끝의 \"향기로운 냄새, 살라 바치는 제물\"이 2절의 제물을 가리키는지 바로 앞의 제물들을 가리키는지 분명하지 않다.",
+   "current_opinion_ko": "영어는 이어 두고, 한국어는 주어를 밝히지 않은 문장으로 나눈다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.7",
+   "hebrew_sha256": "4943962bb4a464b3fc55a82aeec0b97ca1b232d31b3a17bb2a5a9abe9f45cda3",
+   "translations": {
+    "ko": "이 일곱째 달 열흘날에는 너희에게 거룩한 모임이 있어야 한다. 너희는 스스로를 괴롭게 하고, 어떤 일도 하지 말아야 한다.",
+    "en": "And on the tenth of this seventh month you shall have a holy gathering, and you shall afflict yourselves; you shall not do any work."
+   },
+   "reason_ko": "ענה נפש는 레 16장, 23:27과 같이 \"스스로를 괴롭게 하다/afflict yourselves\"이다. 여기서는 \"고된 일\"이 아니라 \"어떤 일도\"(כל מלאכה)이다.",
+   "strongest_objection_ko": "금식을 뜻한다고 보는 것이 일반적이지만 본문은 금식이라고 말하지 않는다. \"속죄일\"이라는 이름도 나오지 않는다.",
+   "current_opinion_ko": "\"금식\"이나 \"속죄일\"을 넣지 않는다.",
+   "reconsider_if_ko": "레 23:27의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.8",
+   "hebrew_sha256": "5c8f6af84c31b200445a53f9bd7fb96168b43d838ad014e6f62336d393d94cea",
+   "translations": {
+    "ko": "너희는 여호와께 향기로운 냄새가 되는 번제물로, 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 일곱 마리를 드려라. 너희에게 흠 없는 것이어야 한다.",
+    "en": "And you shall present a burnt offering to YHWH, a pleasing aroma: one young bull, one ram, seven male lambs a year old; they shall be without defect for you;"
+   },
+   "reason_ko": "동사는 הקריב이므로 \"드리다/present\"로 옮겼다. 제물의 수는 2절과 같다.",
+   "strongest_objection_ko": "\"흠 없는\"이 어린 양만 가리키는지 모두를 가리키는지 분명하지 않다.",
+   "current_opinion_ko": "28:19과 같이 문장을 나누어 모두에 걸릴 수 있게 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"주께 살라 바치는 제물\"이 더 있다.",
+     "en": "The Septuagint text consulted adds \"offerings by fire to the Lord.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.29.9",
+   "hebrew_sha256": "b93231bcd9f5fdf718462d9d95167666eefe2b2fa4787ae2985e76a08f6c4954",
+   "translations": {
+    "ko": "그것들에 딸린 곡식 제물은 기름을 섞은 고운 가루로, 수송아지에는 십분의 삼 에바, 숫양 한 마리에는 십분의 이 에바이며,",
+    "en": "and their grain offering, fine flour mixed with oil: three-tenths of an ephah for the bull, two-tenths for the one ram,"
+   },
+   "reason_ko": "3절과 같은 비율이며 숫양에 \"한\"(האחד)이 더 있다.",
+   "strongest_objection_ko": "\"한\"을 옮기지 않아도 뜻은 같다.",
+   "current_opinion_ko": "작은 차이도 그대로 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.10",
+   "hebrew_sha256": "d5f95806cc2121c54fab7bf8ad2268ebc592063d218814c344cffc3e8a328901",
+   "translations": {
+    "ko": "어린 양 일곱 마리에는 한 마리마다 십분의 일 에바씩이다.",
+    "en": "a tenth each for every one of the seven lambs;"
+   },
+   "reason_ko": "28:29과 같은 글이다.",
+   "strongest_objection_ko": "4절과 표현이 조금 다르다.",
+   "current_opinion_ko": "\"씩/each\"으로 되풀이의 뜻을 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.11",
+   "hebrew_sha256": "9edfcf6b63a6ac63fe3cae126c3d02ac309ff815b72a1a6db531db592719add9",
+   "translations": {
+    "ko": "숫염소 한 마리를 속죄제물로 바쳐라. 이것은 속죄의 속죄제물과, 늘 바치는 번제물과 거기에 딸린 곡식 제물과 그것들에 딸린 부어 드리는 제물 외에 더 바치는 것이다.",
+    "en": "one male goat as a sin offering, besides the sin offering of atonement, and the regular burnt offering and its grain offering, and their drink offerings."
+   },
+   "reason_ko": "חטאת הכפרים은 레 16장의 속죄일에 바치는 속죄제물을 가리키는 것으로 보인다. 5절과 달리 \"너희를 위하여 속죄하도록\"이라는 말이 없다.",
+   "strongest_objection_ko": "한국어 \"속죄의 속죄제물\"은 말이 겹친다. \"속죄일의 속죄제물\"이 매끄럽지만 \"일\"(날)은 본문에 없다.",
+   "current_opinion_ko": "글자대로 옮기고 뜻은 각주로 알린다.",
+   "reconsider_if_ko": "레 16장의 채택 번역이 정해지면 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "레위기 16장의 속죄일에 바치는 속죄제물을 가리키는 듯하다.",
+     "en": "Probably the sin offering of the Day of Atonement in Leviticus 16."
+    },
+    {
+     "ko": "열어 본 칠십인역에는 \"너희를 위하여 속죄하도록\"이 더 있고, 끝에 \"법규대로, 향기로운 냄새가 되게, 주께 살라 바치는 제물\"이 더 있다.",
+     "en": "The Septuagint text consulted adds \"to make atonement for you,\" and at the end \"according to the rule, for a pleasing aroma, an offering by fire to the Lord.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.29.12",
+   "hebrew_sha256": "6aafa3c49a5976a494efa7b89cc175ec5751dd6470424c6a73ef81788398d98f",
+   "translations": {
+    "ko": "일곱째 달 열닷새날에는 너희에게 거룩한 모임이 있어야 한다. 어떤 고된 일도 하지 말아야 한다. 너희는 이레 동안 여호와의 절기를 지켜야 한다.",
+    "en": "And on the fifteenth day of the seventh month you shall have a holy gathering; you shall not do any laborious work, and you shall celebrate a feast to YHWH for seven days."
+   },
+   "reason_ko": "חגג חג는 레 23:39과 같이 \"절기를 지키다/celebrate a feast\"로 옮겼다.",
+   "strongest_objection_ko": "레 23:34의 \"초막절\"이라는 이름이 여기에는 없다.",
+   "current_opinion_ko": "이름을 채우지 않는다.",
+   "reconsider_if_ko": "레 23:39의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.13",
+   "hebrew_sha256": "e57328209d733feafbe5d7af77609000d008e6673987fdb7d4b42680f4a44260",
+   "translations": {
+    "ko": "너희는 번제물, 곧 살라 바치는 제물, 여호와께 향기로운 냄새가 되는 것으로 수송아지 열세 마리와 숫양 두 마리와 일 년 된 어린 숫양 열네 마리를 드려라. 흠 없는 것이어야 한다.",
+    "en": "And you shall present a burnt offering, an offering by fire, a pleasing aroma to YHWH: thirteen young bulls, two rams, fourteen male lambs a year old; they shall be without defect;"
+   },
+   "reason_ko": "첫째 날의 수이다. 수송아지는 날마다 한 마리씩 줄어 둘째 날 열둘, 셋째 날 열하나가 된다(17, 20절).",
+   "strongest_objection_ko": "왜 수가 줄어드는지 본문은 설명하지 않는다.",
+   "current_opinion_ko": "설명을 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"첫째 날에\"가 더 있다.",
+     "en": "The Septuagint text consulted adds \"on the first day.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.29.14",
+   "hebrew_sha256": "f2df019cc404aee9547346894ee73d356dff39d543907e64e077ebb27053a3b7",
+   "translations": {
+    "ko": "그것들에 딸린 곡식 제물은 기름을 섞은 고운 가루로, 수송아지 열세 마리에는 한 마리마다 십분의 삼 에바, 숫양 두 마리에는 한 마리마다 십분의 이 에바이며,",
+    "en": "and their grain offering, fine flour mixed with oil: three-tenths of an ephah for each of the thirteen bulls, two-tenths for each of the two rams,"
+   },
+   "reason_ko": "비율은 앞과 같다. \"한 마리에, 열세 마리에\"라는 두 말을 한 구절로 묶었다.",
+   "strongest_objection_ko": "묶으면서 히브리어의 되풀이가 사라진다.",
+   "current_opinion_ko": "28:21과 같은 방식으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.15",
+   "hebrew_sha256": "c432536b9cd566e70e453133149ea317131bc9ed0fd7f8f9d7eb0205722e92a5",
+   "translations": {
+    "ko": "어린 양 열네 마리에는 한 마리마다 십분의 일 에바씩이다.",
+    "en": "and a tenth each for every one of the fourteen lambs;"
+   },
+   "reason_ko": "10절과 같은 틀이나 앞에 접속사가 있고 수가 다르며 \"어린 양\"에 관사가 없다.",
+   "strongest_objection_ko": "점이 찍힌 글자를 지우라는 표시로 보면 되풀이된 말의 꼴이 달라질 수 있다.",
+   "current_opinion_ko": "본문 글자를 그대로 두고 옮긴다.",
+   "reconsider_if_ko": "점의 뜻을 밝히는 사본 증거를 확인하면 다시 본다.",
+   "footnote_candidates": [],
+   "hard_points_ko": "첫 번째 \"십분의 일\"(ועשרון)의 둘째 바브(ו, 레쉬 뒤) 자리에 특별한 점이 찍혀 있다. 원본 XML의 편집 주도 이런 점(puncta extraordinaria)을 설명한다. 점의 뜻은 확실하지 않으며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.29.16",
+   "hebrew_sha256": "b9d21173a2d0217c2ced26ec2d8390ef663132bf96f911abbde7fc897e2aa49e",
+   "translations": {
+    "ko": "또 숫염소 한 마리를 속죄제물로 바쳐라. 이것은 늘 바치는 번제물과 거기에 딸린 곡식 제물과 부어 드리는 제물 외에 더 바치는 것이다.",
+    "en": "and one male goat as a sin offering, besides the regular burnt offering, its grain offering and its drink offering."
+   },
+   "reason_ko": "\"부어 드리는 제물\"은 여기서 단수(נסכה)이며 늘 바치는 번제물을 가리킨다.",
+   "strongest_objection_ko": "19절에는 같은 자리에 복수 \"그것들에 딸린\"(נסכיהם)이 있다.",
+   "current_opinion_ko": "절마다 히브리어 꼴대로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.17",
+   "hebrew_sha256": "319953e07a07fd6edcc6758745bd1542cf2cc04cfb1a0056322ba031fa79933c",
+   "translations": {
+    "ko": "둘째 날에는 수송아지 열두 마리와 숫양 두 마리와 일 년 된 흠 없는 어린 숫양 열네 마리를 바치고,",
+    "en": "And on the second day: twelve young bulls, two rams, fourteen male lambs a year old without defect,"
+   },
+   "reason_ko": "히브리어에는 동사가 없다. 한국어는 \"바치고\"를 보충하였다.",
+   "strongest_objection_ko": "13절의 동사(הקריב)를 따라 \"드리고\"로 보충할 수도 있다.",
+   "current_opinion_ko": "뜻이 같으므로 \"바치다\"로 잇는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.18",
+   "hebrew_sha256": "214e19830be9ee97bb49b0a65e8d05cfe3a438a006d1a46e1102d6377a8eee8f",
+   "translations": {
+    "ko": "수송아지와 숫양과 어린 양의 수에 따라, 그것들에 딸린 곡식 제물과 부어 드리는 제물을 법규대로 바쳐라.",
+    "en": "and their grain offering and their drink offerings for the bulls, for the rams and for the lambs, by their number, according to the rule;"
+   },
+   "reason_ko": "כמשפט는 6절과 같이 \"법규대로/according to the rule\"로 옮겼다. 6절에는 접미사가 있는 꼴(כמשפטם)이 쓰였다. 14-15절과 15:4-10의 비율을 가리킨다.",
+   "strongest_objection_ko": "\"수에 따라\"가 짐승의 수인지 제물의 수인지 밝히지 않는다.",
+   "current_opinion_ko": "짐승의 수로 본다.",
+   "reconsider_if_ko": "같은 말이 37절까지 되풀이되므로 바꾸면 모두 함께 바꾼다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.19",
+   "hebrew_sha256": "7ddfab793f12ecda52d9c2c79b532a3e50b2527968815d1b2fd9ebf1b1bf8b20",
+   "translations": {
+    "ko": "또 숫염소 한 마리를 속죄제물로 바쳐라. 이것은 늘 바치는 번제물과 거기에 딸린 곡식 제물과 그것들에 딸린 부어 드리는 제물 외에 더 바치는 것이다.",
+    "en": "and one male goat as a sin offering, besides the regular burnt offering and its grain offering, and their drink offerings."
+   },
+   "reason_ko": "16절과 거의 같으나 \"그것들에 딸린 부어 드리는 제물\"(נסכיהם)이 복수이다.",
+   "strongest_objection_ko": "\"그것들\"이 무엇을 가리키는지 분명하지 않다.",
+   "current_opinion_ko": "히브리어 복수를 그대로 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.29.20",
+   "hebrew_sha256": "7ae5db228623471bf43d022aa697f7e8dcf56e2de30399b69a1c023aeb3522d7",
+   "translations": {
+    "ko": "셋째 날에는 수송아지 열한 마리와 숫양 두 마리와 일 년 된 흠 없는 어린 숫양 열네 마리를 바치고,",
+    "en": "And on the third day: eleven bulls, two rams, fourteen male lambs a year old without defect,"
+   },
+   "reason_ko": "여기서는 \"수송아지\"가 פרים만으로 되어 있고 17절의 בני בקר가 없다. 영어는 \"bulls\"로 구별하였다.",
+   "strongest_objection_ko": "한국어는 두 꼴을 모두 \"수송아지\"로 옮겨 차이가 드러나지 않는다.",
+   "current_opinion_ko": "한국어는 같은 짐승을 한 말로 부른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ],
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "29:15 점이 어느 바브에 있는지 분명하지 않음",
+    "29:15 10절과 수만 다르다는 말이 틀림",
+    "29:18 되풀이 범위는 37절까지",
+    "29:1 따옴표가 28:31과 맞지 않음",
+    "29:8 각주 ko/en(여호와/주)",
+    "29:11 ko \"또\"가 본문에 없음"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "뺌"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "29:15 10절과의 차이, 점의 자리",
+    "29:18 범위와 6절과의 표현 차이",
+    "29:11 ko \"또\"",
+    "29:11 끝의 칠십인역 추가가 각주에 없음",
+    "29:8 각주 ko/en"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "뺌",
+    "더함",
+    "고침"
+   ]
+  }
+ ]
+}
