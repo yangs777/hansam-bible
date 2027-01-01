@@ -1,0 +1,488 @@
+{
+ "unit_id": "num.26.1-22",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 같은 작업의 앞선 준비 자료(창 46장, 민 1·16·22·25장)에서 낱말과 이름 표기를 맞추었다. 그 밖의 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "executed_at_utc": "2027-01-01T13:12:32Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.26.1-22.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.26.1",
+    "question_ko": "열어 본 칠십인역은 MT 25:19의 말을 이 절에 두고 \"아론의 아들\"이 없다."
+   },
+   {
+    "verses": "Num.26.3",
+    "question_ko": "MT אתם에 해당하는 말이 열어 본 칠십인역에는 없다."
+   },
+   {
+    "verses": "Num.26.4",
+    "question_ko": "MT \"모세와 이스라엘 자손\"의 연결. 열어 본 칠십인역은 \"모세에게\"(τῷ Μωυσῇ) 뒤에 \"이스라엘 자손\"을 주격(οἱ υἱοὶ)으로 두어 명단의 제목처럼 읽는다."
+   },
+   {
+    "verses": "Num.26.9",
+    "question_ko": "케티브 קרואי / 케레 קריאי. 뜻은 같다. 끝말은 열어 본 칠십인역에서 \"주의 반역에서\"(ἐν τῇ ἐπισυστάσει Κυρίου)라는 명사 구절이다."
+   },
+   {
+    "verses": "Num.26.10",
+    "question_ko": "MT \"그 무리\"에서 열어 본 칠십인역은 \"그의 무리\"(τῆς συναγωγῆς αὐτοῦ; 공개본에는 συναγωγῆ로 적힘)이다."
+   },
+   {
+    "verses": "Num.26.14",
+    "question_ko": "열어 본 칠십인역에는 \"그들의 점검에서\"(ἐκ τῆς ἐπισκέψεως αὐτῶν)가 더 있다."
+   },
+   {
+    "verses": "Num.26.15-18",
+    "question_ko": "열어 본 칠십인역에서는 갓 지파가 24-27절, 곧 스불론 뒤에 있고 수가 44,500이다(MT 40,500). 16절의 에리는 Ἀδδὶ로 되어 있다."
+   },
+   {
+    "verses": "Num.26.21",
+    "question_ko": "MT 하물에서 열어 본 칠십인역은 Ἰαμοῦν이다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2027-01-01T13:09:34.708477+00:00",
+    "excerpt": "Num.26.4 מבן עשרים שנה ומעלה כאשר צוה יהוה את משה ובני ישראל היצאים מארץ מצרים ; Num.26.10 ותפתח הארץ את פיה ותבלע אתם ואת קרח במות העדה באכל האש את חמשים ומאתים איש ויהיו לנס ; Num.26.18 אלה משפחת בני גד לפקדיהם ארבעים אלף וחמש מאות (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 26 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM26.htm",
+    "accessed_utc": "2027-01-01T13:09:50Z",
+    "excerpt": "1 Καὶ ἐγένετο μετὰ τὴν πληγὴν, καὶ ἐλάλησε Κύριος πρὸς Μωυσῆν καὶ Ἐλεάζαρ τὸν ἱερέα, λέγων ; 3 Καὶ ἐλάλησε Μωυσῆς καὶ Ἐλεάζαρ ὁ ἱερεὺς ἐν Ἀραβὼθ Μωἀβ ; 9 ἐν τῇ ἐπισυστάσει Κυρίου ; 10 ἐν τῷ θανάτῳ τῆς συναγωγῆ αὐτοῦ ; 4 ὃν τρόπον συνέταξε Κύριος τῷ Μωυσῇ· καὶ οἱ υἱοὶ Ἰσραὴλ οἱ ἐξελθόντες ἐξ Αἰγύπτου ; 14 ἐκ τῆς ἐπισκέψεως αὐτῶν ; 17 τῷ Ἰαμοῦν, δῆμος ὁ Ἰαμουνί (= MT 21) ; 25 τῷ Ἀδδὶ (= MT 16) ; 27 τέσσαρες καὶ τεσσαράκοντα χιλιάδες καὶ πεντακόσιοι (= MT 18)",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT의 글자를 따른다. 4절은 글자를 바꾸지 않고 악센트와 다르게 끊어 읽었으며 다른 읽기를 각주에 두었다. 이름과 숫자의 차이는 각주로 알린다. 창 46장의 이름에 맞추어 고치지 않는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "verses": [
+  {
+   "id": "Num.26.1",
+   "hebrew_sha256": "deb684627e2f0be7984eef4b44da08bd7de914a10041e5ae890526f6dea4c11e",
+   "translations": {
+    "ko": "여호와께서 모세와 제사장 아론의 아들 엘르아살에게 말씀하셨다.",
+    "en": "YHWH said to Moses and to Eleazar son of Aaron the priest,"
+   },
+   "reason_ko": "25:19의 \"재앙이 있은 뒤에,\"에서 이어지는 주절이다. לאמר는 인용을 여는 말이라 따로 옮기지 않았다.",
+   "strongest_objection_ko": "\"제사장\"이 아론을 꾸미는지 엘르아살을 꾸미는지 이 절만으로는 정해지지 않는다.",
+   "current_opinion_ko": "히브리어 어순처럼 두 가지가 다 가능하게 둔다. 3절은 엘르아살을 제사장이라고 부른다.",
+   "reconsider_if_ko": "25:19과 26:1을 한 절로 묶어 펴내기로 하면 문장을 함께 다듬는다.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역은 \"재앙이 있은 뒤에\"를 이 절에 두며, \"아론의 아들\"이 없이 \"제사장 엘르아살\"로 되어 있다.",
+     "en": "The Septuagint text consulted places \"after the plague\" in this verse and has \"Eleazar the priest,\" without \"son of Aaron.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.26.2",
+   "hebrew_sha256": "b7ed826b81793f2ad492d41ab199ef4a903be6d780d18f8fa13d6781332d0ae0",
+   "translations": {
+    "ko": "\"이스라엘 자손의 온 회중의 수를 세어라. 스무 살 이상으로 이스라엘에서 군대에 나갈 수 있는 사람을 모두, 조상의 집안에 따라 세어라.\"",
+    "en": "\"Take the count of the whole congregation of the children of Israel, from twenty years old and up, by their ancestral houses, all in Israel who go out to the army.\""
+   },
+   "reason_ko": "נשא ראש, עדה, בית אבות, יצא צבא를 1:2-3과 같은 말로 옮겼다. 한국어는 문장을 나누며 \"세어라\"를 한 번 더 썼다.",
+   "strongest_objection_ko": "글자대로는 \"머리를 들어라\"이며, \"군대에 나갈 수 있는\"은 \"군대에 나가는\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "1장의 첫 인구 조사와 같은 말을 써서 두 조사가 이어짐을 보인다.",
+   "reconsider_if_ko": "1:2-3의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.26.3",
+   "hebrew_sha256": "013986374c99e361727f8880cdc2134aa4426bd4c8980df8e0e5e533ea4f8d48",
+   "translations": {
+    "ko": "모세와 제사장 엘르아살이 여리고 부근 요단 강가 모압 평지에서 그들에게 말하였다.",
+    "en": "So Moses and Eleazar the priest spoke with them in the plains of Moab by the Jordan at Jericho, saying,"
+   },
+   "reason_ko": "지명은 22:1과 같은 말로 옮겼다. \"강가\"는 על(곁에)을 풀어 쓴 말이다.",
+   "strongest_objection_ko": "דבר 뒤의 אתם은 \"그들과 함께\"(전치사)로도 \"그들을\"(목적어)로도 읽힐 수 있고, \"그들\"이 누구인지 본문이 밝히지 않는다.",
+   "current_opinion_ko": "사람들에게 말한 것으로 옮기고 \"그들\"을 그대로 둔다.",
+   "reconsider_if_ko": "אתם을 달리 읽게 하는 사본 증거가 확인되면 다시 본다.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그들에게\"가 없다.",
+     "en": "The Septuagint text consulted lacks \"with them.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.26.4",
+   "hebrew_sha256": "d85d9941a1326a6caa64be73c251c96cafae1ee94e43798804e0919d7dd52c2e",
+   "translations": {
+    "ko": "\"스무 살 이상인 사람을 세어라.\" 여호와께서 모세에게 명하신 대로였다. 이집트 땅에서 나온 이스라엘 자손은 이러하다.",
+    "en": "\"Count those from twenty years old and up,\" as YHWH had commanded Moses. The children of Israel who came out of the land of Egypt were these:"
+   },
+   "reason_ko": "히브리어에는 \"스무 살 이상\"만 있고 동사가 없어 2절에서 \"세어라\"를 보충하였다. 뒷부분은 \"이스라엘 자손\" 앞에 목적어 표지 את가 없어 뒤따르는 명단의 제목으로 보았고, \"이러하다\"를 보충하였다.",
+   "strongest_objection_ko": "히브리어 악센트는 \"모세와 이스라엘 자손에게 명하신 대로\"로 묶는 쪽에 가깝다. 이 조사를 받은 사람 대부분은 이집트를 떠날 때의 어른이 아니었다(26:64-65).",
+   "current_opinion_ko": "제목으로 읽는 쪽이 문법에 더 맞고 열어 본 칠십인역과도 통한다고 본다. 다른 읽기는 각주에 둔다.",
+   "reconsider_if_ko": "악센트를 따르는 것을 원칙으로 정하면 본문과 각주를 바꾼다.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"여호와께서 모세와, 이집트 땅에서 나온 이스라엘 자손에게 명하신 대로였다.\"",
+     "en": "Or \"as YHWH had commanded Moses and the children of Israel who came out of the land of Egypt.\""
+    },
+    {
+     "ko": "\"세어라\"는 히브리어에 없는 말을 2절에서 보충한 것이다.",
+     "en": "\"Count those\" is supplied from verse 2; the Hebrew has no verb here."
+    }
+   ],
+   "hard_points_ko": "문장이 짧게 끊겨 있어 동사와 제목 연결말을 보충하였다. 보충한 말은 히브리어에 없다."
+  },
+  {
+   "id": "Num.26.5",
+   "hebrew_sha256": "22dcc347b9de74cbca421f0dc83acebd1762abd52897319b66fbe2cda36fa9f5",
+   "translations": {
+    "ko": "이스라엘의 맏아들 르우벤. 르우벤의 자손은 하녹에게서 난 하녹 가문, 발루에게서 난 발루 가문,",
+    "en": "Reuben, the firstborn of Israel. The sons of Reuben: Hanoch, the clan of the Hanochites; of Pallu, the clan of the Palluites;"
+   },
+   "reason_ko": "이름은 창 46:9과 같게 적었다. 한국어는 가문 이름의 민족형 어미(-י)를 따로 나타내지 않고 \"하녹 가문\"으로 적는다.",
+   "strongest_objection_ko": "히브리어에서 하녹 앞에는 다른 이름과 달리 전치사 ל가 없다. 한국어 \"~에게서 난\"은 이 차이를 드러내지 않는다.",
+   "current_opinion_ko": "같은 틀의 명단이므로 한국어는 고르게 옮기고, 영어는 전치사가 없는 것을 그대로 보인다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.26.6",
+   "hebrew_sha256": "aa941454d56747acd5c33815afd73431be0bfbe389c8785590f3ab16ddda4cf8",
+   "translations": {
+    "ko": "헤스론에게서 난 헤스론 가문, 갈미에게서 난 갈미 가문이다.",
+    "en": "of Hezron, the clan of the Hezronites; of Carmi, the clan of the Carmites."
+   },
+   "reason_ko": "5절의 명단이 이어진다.",
+   "strongest_objection_ko": "21절에도 유다 지파의 헤스론 가문이 있어 혼동할 수 있다.",
+   "current_opinion_ko": "히브리어 이름이 같으므로 같게 적는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.26.7",
+   "hebrew_sha256": "09e7fcf7f6c439105610a9afda2ecba99f19e82ca6f4b64ce29527c214075dc3",
+   "translations": {
+    "ko": "이들이 르우벤 사람의 가문들이며, 점검을 받은 사람은 사만 삼천칠백삼십 명이었다.",
+    "en": "These are the clans of the Reubenites; those mustered of them were forty-three thousand seven hundred and thirty."
+   },
+   "reason_ko": "פקדים은 1장과 같이 \"점검을 받은 사람/those mustered\"로 옮겼다. 숫자는 43,730이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아니라 씨족이나 부대 단위로 보는 견해가 있다.",
+   "current_opinion_ko": "백과 십 단위가 뒤따르므로 \"천\"으로 옮긴다. 1:21의 46,500보다 적다.",
+   "reconsider_if_ko": "1장의 אלף 처리 방침이 바뀌면 함께 바꾼다.",
+   "footnote_candidates": [],
+   "hard_points_ko": "원본 XML에 \"르우벤 사람\"(הראובני)의 낱말 형태에 관한 편집 주가 있다. BHS와 같은 꼴을 지켰다는 내용이며 번역은 달라지지 않는다."
+  },
+  {
+   "id": "Num.26.8",
+   "hebrew_sha256": "c88eccc14a302bd5b5fa0ad09d29f683ff40976c08cb62509777372111a7002e",
+   "translations": {
+    "ko": "발루의 아들은 엘리압이고,",
+    "en": "The sons of Pallu: Eliab."
+   },
+   "reason_ko": "히브리어는 \"아들들\"(בני)이라고 복수로 쓰고 한 사람만 적는다. 명단의 굳은 표현이다.",
+   "strongest_objection_ko": "한국어 \"아들\"은 복수를 드러내지 않는다.",
+   "current_opinion_ko": "한국어는 자연스럽게, 영어는 복수 그대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.26.9",
+   "hebrew_sha256": "e21ff69f58129e74193b6076ae9757bcb7dcfedf081147c6bfad19d580fe88d2",
+   "translations": {
+    "ko": "엘리압의 아들들은 느무엘과 다단과 아비람이다. 이 다단과 아비람은 회중에서 부름받은 이들로서, 고라의 무리에 들어 모세와 아론에게 맞서 다투었으니, 그들이 여호와께 맞서 다툴 때였다.",
+    "en": "The sons of Eliab: Nemuel, Dathan and Abiram. These are the Dathan and Abiram, called from the congregation, who contended against Moses and against Aaron in the company of Korah, when they contended against YHWH."
+   },
+   "reason_ko": "עדה는 앞에서 정한 대로 이스라엘 전체는 \"회중/congregation\", 고라의 경우는 \"무리/company\"로 옮겼다. 같은 동사 נצה(히필)가 두 번 나와 둘 다 \"맞서 다투다\"로 옮겼다.",
+   "strongest_objection_ko": "\"회중에서 부름받은 이들\"은 \"회중이 불러 세운 이들\"이나 \"회중의 대표\"로도 볼 수 있다. 마지막 구절의 \"그들\"은 고라의 무리일 수도, 다단과 아비람을 포함한 모두일 수도 있다.",
+   "current_opinion_ko": "16:2의 \"부름받은 이들\"과 이어지게 옮긴다.",
+   "reconsider_if_ko": "16:2의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "또는 \"회중의 대표들로서\".",
+     "en": "Or \"representatives of the congregation.\""
+    }
+   ],
+   "hard_points_ko": "케티브 קרואי(수동 분사)와 케레 קְרִיאֵי(형용사)가 다르다. 둘 다 \"부름받은 이들\"이라는 뜻이어서 번역은 같다. 케레를 따랐다."
+  },
+  {
+   "id": "Num.26.10",
+   "hebrew_sha256": "7b32cc65464e4a9e63b7ff2724140c0e3d2c9c6721a7a7a0c939c5a2f0ea6ae7",
+   "translations": {
+    "ko": "그 무리가 죽을 때에, 곧 불이 이백오십 명을 삼킬 때에, 땅이 입을 벌려 그들과 고라를 삼켰다. 그리하여 그들은 경고의 표가 되었다.",
+    "en": "And the earth opened its mouth and swallowed them and Korah, when the company died, when the fire consumed the two hundred and fifty men; and they became a warning sign."
+   },
+   "reason_ko": "בלע는 땅, אכל은 불에 쓰였고 한국어는 16:32, 35과 같이 둘 다 \"삼키다\"로 옮겼다. נס은 깃대나 표지를 뜻하며 여기서는 경고의 표로 보았다.",
+   "strongest_objection_ko": "16:32은 \"고라에게 속한 모든 사람\"이 삼켜졌다고 하여, 고라 자신이 땅에 삼켜졌는지 불에 죽었는지 다투어진다. 이 절을 \"그들을 삼켰고, 고라는 그 무리가 죽을 때에…\"로 끊어 읽자는 견해가 있다.",
+   "current_opinion_ko": "악센트는 \"고라\"를 \"그들\"과 함께 묶으므로 땅이 고라도 삼킨 것으로 옮긴다.",
+   "reconsider_if_ko": "\"고라\"를 뒷말에 붙이는 사본 증거를 직접 확인하면 다시 본다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"경고의 표\"는 글자대로는 \"깃대\" 또는 \"표지\"이다.",
+     "en": "Literally \"a banner\" or \"a sign.\""
+    }
+   ],
+   "hard_points_ko": "히브리어는 \"무리가 죽을 때에, 불이 … 삼킬 때에\"라는 두 시간 구절이다. 한국어는 어순 때문에 이 두 구절을 앞에 두었고 영어는 히브리어 순서대로 두었다."
+  },
+  {
+   "id": "Num.26.11",
+   "hebrew_sha256": "7c1507f2e0d68bf40b26860412300f2de9473b1c87277947ebdd2735f7e1f217",
+   "translations": {
+    "ko": "그러나 고라의 아들들은 죽지 않았다.",
+    "en": "But the sons of Korah did not die."
+   },
+   "reason_ko": "앞 절과 맞서는 내용이라 접속사 ו를 \"그러나\"로 옮겼다.",
+   "strongest_objection_ko": "בני קרח는 \"고라 자손\"으로도 옮길 수 있다.",
+   "current_opinion_ko": "사건 당시의 일을 말하므로 \"아들들\"로 옮긴다.",
+   "reconsider_if_ko": "시편 표제의 \"고라 자손\"과 표기를 맞추기로 하면 다시 본다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.26.12",
+   "hebrew_sha256": "625f790dc3c3c04004d6501863e63283685b44dc81c7ca11c6cfd612a87c22ed",
+   "translations": {
+    "ko": "시므온의 자손은 가문별로 이러하다. 느무엘에게서 난 느무엘 가문, 야민에게서 난 야민 가문, 야긴에게서 난 야긴 가문,",
+    "en": "The sons of Simeon by their clans: of Nemuel, the clan of the Nemuelites; of Jamin, the clan of the Jaminites; of Jachin, the clan of the Jachinites;"
+   },
+   "reason_ko": "\"이러하다\"는 명단을 여는 보충말이다.",
+   "strongest_objection_ko": "창 46:10에는 느무엘 대신 여무엘이 있고 오핫도 있다.",
+   "current_opinion_ko": "이 절의 히브리어대로 느무엘로 적고 다른 명단에 맞추지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "창 46:10에는 \"여무엘\"로 되어 있다.",
+     "en": "Gen 46:10 has \"Jemuel.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.26.13",
+   "hebrew_sha256": "d50c0bf52a4fb7e3afcda6369282b831591647b010692752760e05fc632f4f78",
+   "translations": {
+    "ko": "세라에게서 난 세라 가문, 사울에게서 난 사울 가문이다.",
+    "en": "of Zerah, the clan of the Zerahites; of Shaul, the clan of the Shaulites."
+   },
+   "reason_ko": "12절의 명단이 이어진다. 사울은 창 46:10과 같은 이름이다.",
+   "strongest_objection_ko": "창 46:10에는 세라 대신 스할이 있다.",
+   "current_opinion_ko": "이 절의 히브리어대로 세라로 적는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "창 46:10에는 \"스할\"로 되어 있다.",
+     "en": "Gen 46:10 has \"Zohar.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.26.14",
+   "hebrew_sha256": "eca710082500d760df7f0ab04cee7a0fdcb9db3ee6c04f5d0baf7c7d475f09c4",
+   "translations": {
+    "ko": "이들이 시므온 사람의 가문들이며, 이만 이천이백 명이었다.",
+    "en": "These are the clans of the Simeonites: twenty-two thousand two hundred."
+   },
+   "reason_ko": "숫자는 22,200이다. 다른 지파와 달리 \"점검을 받은 사람\"이라는 말이 없다.",
+   "strongest_objection_ko": "1:23의 59,300에서 크게 줄어 숫자의 정확성을 묻는 이들이 있다.",
+   "current_opinion_ko": "본문 숫자를 그대로 둔다. 줄어든 까닭은 본문이 말하지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그들의 점검에서\"라는 말이 더 있다.",
+     "en": "The Septuagint text consulted adds \"from their muster.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.26.15",
+   "hebrew_sha256": "254d230ce673c9a6b20302c498609e2b7e121342ed2f0e03e35bf22b994a07d3",
+   "translations": {
+    "ko": "갓의 자손은 가문별로 이러하다. 스본에게서 난 스본 가문, 학기에게서 난 학기 가문, 수니에게서 난 수니 가문,",
+    "en": "The sons of Gad by their clans: of Zephon, the clan of the Zephonites; of Haggi, the clan of the Haggites; of Shuni, the clan of the Shunites;"
+   },
+   "reason_ko": "이름은 창 46:16과 견주어 적었다.",
+   "strongest_objection_ko": "창 46:16에는 스본 대신 시본(צפיון)으로 되어 있다.",
+   "current_opinion_ko": "이 절의 히브리어 צפון대로 적는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "창 46:16에는 \"시본\"으로 되어 있다.",
+     "en": "Gen 46:16 has \"Ziphion.\""
+    },
+    {
+     "ko": "열어 본 칠십인역에서는 갓 지파(15-18절)가 스불론 지파 뒤에 나온다.",
+     "en": "In the Septuagint text consulted, Gad (verses 15-18) comes after Zebulun."
+    }
+   ]
+  },
+  {
+   "id": "Num.26.16",
+   "hebrew_sha256": "db92c95dc6bd960c8ed071058bf4fbe9c94101971c372b8764c0909feca6a69d",
+   "translations": {
+    "ko": "오스니에게서 난 오스니 가문, 에리에게서 난 에리 가문,",
+    "en": "of Ozni, the clan of the Oznites; of Eri, the clan of the Erites;"
+   },
+   "reason_ko": "갓 지파의 명단이 이어진다.",
+   "strongest_objection_ko": "창 46:16에는 오스니 자리에 에스본이 있다.",
+   "current_opinion_ko": "두 이름이 같은 사람인지는 이 절이 말하지 않으므로 그대로 적는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 에리 대신 \"앗디\"(Ἀδδὶ)로 되어 있다.",
+     "en": "The Septuagint text consulted has \"Addi\" instead of Eri."
+    },
+    {
+     "ko": "창 46:16에는 이 자리에 \"에스본\"이 있다.",
+     "en": "Gen 46:16 has \"Ezbon\" in this place."
+    }
+   ]
+  },
+  {
+   "id": "Num.26.17",
+   "hebrew_sha256": "dfa820dbaa02798d4b1c6efcaa53f54c75607a39d41b295f7645398c0a27b609",
+   "translations": {
+    "ko": "아롯에게서 난 아롯 가문, 아렐리에게서 난 아렐리 가문이다.",
+    "en": "of Arod, the clan of the Arodites; of Areli, the clan of the Arelites."
+   },
+   "reason_ko": "갓 지파의 명단이 끝난다.",
+   "strongest_objection_ko": "창 46:16에는 아롯이 \"아로디\"로 되어 있다.",
+   "current_opinion_ko": "이 절의 히브리어 ארוד대로 적는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "창 46:16에는 \"아로디\"로 되어 있다.",
+     "en": "Gen 46:16 has \"Arodi.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.26.18",
+   "hebrew_sha256": "e2d71e7de13ad8bb7761577255b77767f5e31f6a9f375fa3a19776107eb2001b",
+   "translations": {
+    "ko": "이들이 갓 자손의 가문들이며, 점검을 받은 사람은 사만 오백 명이었다.",
+    "en": "These are the clans of the sons of Gad, by those mustered of them: forty thousand five hundred."
+   },
+   "reason_ko": "숫자는 40,500이다. לפקדיהם의 ל은 \"점검을 받은 수에 따라\"라는 뜻이다.",
+   "strongest_objection_ko": "열어 본 칠십인역의 숫자는 44,500으로 다르다.",
+   "current_opinion_ko": "히브리어 숫자를 따르고 차이를 각주에 둔다.",
+   "reconsider_if_ko": "51절 총계와 맞추어 볼 때 다른 숫자가 더 낫다는 증거가 나오면 다시 본다.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"사만 사천오백\"으로 되어 있다.",
+     "en": "The Septuagint text consulted has \"forty-four thousand five hundred.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.26.19",
+   "hebrew_sha256": "9700866eca645b3114c4fc8817dfbe30b6ebab733ae98f1d7937f3fe1d95b8a2",
+   "translations": {
+    "ko": "유다의 아들은 엘과 오난인데, 엘과 오난은 가나안 땅에서 죽었다.",
+    "en": "The sons of Judah: Er and Onan; and Er and Onan died in the land of Canaan."
+   },
+   "reason_ko": "창 46:12과 같은 말로 옮겼다.",
+   "strongest_objection_ko": "본문은 두 사람이 죽었다고만 하고, 그래서 가문이 없다고 직접 말하지는 않는다.",
+   "current_opinion_ko": "히브리어 순서대로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.26.20",
+   "hebrew_sha256": "d818c74dfb6ef95780810d056a1a0df8f373c6827459ad7e66b069def73c1f50",
+   "translations": {
+    "ko": "유다의 자손은 가문별로 이러하였다. 셀라에게서 난 셀라 가문, 베레스에게서 난 베레스 가문, 세라에게서 난 세라 가문이다.",
+    "en": "And the sons of Judah by their clans were: of Shelah, the clan of the Shelanites; of Perez, the clan of the Perezites; of Zerah, the clan of the Zerahites."
+   },
+   "reason_ko": "ויהיו가 있어 \"이러하였다/were\"로 옮겼다.",
+   "strongest_objection_ko": "시므온 지파에도 세라 가문이 있다(13절).",
+   "current_opinion_ko": "히브리어 이름이 같으므로 같게 적는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.26.21",
+   "hebrew_sha256": "a19b313f04485ca2f6fde222d6bcee379447faa2be77ac164accdcee9af56e39",
+   "translations": {
+    "ko": "베레스의 자손은 이러하였다. 헤스론에게서 난 헤스론 가문, 하물에게서 난 하물 가문이다.",
+    "en": "And the sons of Perez were: of Hezron, the clan of the Hezronites; of Hamul, the clan of the Hamulites."
+   },
+   "reason_ko": "창 46:12과 같은 이름이다.",
+   "strongest_objection_ko": "베레스 가문과 그 아래 두 가문의 관계가 한국어에서 겹쳐 보일 수 있다.",
+   "current_opinion_ko": "20절과 같은 틀로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 하물 대신 \"야문\"(Ἰαμοῦν)으로 되어 있다.",
+     "en": "The Septuagint text consulted has \"Iamoun\" instead of Hamul."
+    }
+   ]
+  },
+  {
+   "id": "Num.26.22",
+   "hebrew_sha256": "3e659099de35a2cd3f31ba9090b79486c6d25807d996f69633536bd589867fb7",
+   "translations": {
+    "ko": "이들이 유다의 가문들이며, 점검을 받은 사람은 칠만 육천오백 명이었다.",
+    "en": "These are the clans of Judah, by those mustered of them: seventy-six thousand five hundred."
+   },
+   "reason_ko": "숫자는 76,500이다. 18절과 같은 틀이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아닌 단위로 보는 견해가 있다.",
+   "current_opinion_ko": "1장과 같이 \"천\"으로 옮긴다.",
+   "reconsider_if_ko": "1장의 אלף 처리 방침이 바뀌면 함께 바꾼다.",
+   "footnote_candidates": []
+  }
+ ],
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "26:9 ko가 \"고라의 무리\"를 주어로 보충하여 en의 \"they\"와 다름",
+    "26:16 에리의 칠십인역 차이 각주가 빠짐",
+    "26:10 ko에서 때를 나타내는 두 구절이 사라짐",
+    "칠십인역 발췌에 1, 3, 9, 10절 근거가 없음",
+    "앞선 장과 말을 맞추었다는 내용은 검토자가 확인하지 못함"
+   ],
+   "fixed": [
+    "고침",
+    "더함",
+    "고침",
+    "발췌에 더함",
+    "작성자가 창 46장, 민 1·16·22장 자료를 열어 맞춘 것이며 검토로 확인된 것은 아님"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "26:9 ko 주어 보충",
+    "26:9 노트의 동사 기본형",
+    "26:16 각주 빠짐",
+    "26:14 각주 ko/en이 다름",
+    "26:19 반대 의견 문장이 부정확함",
+    "칠십인역 발췌 근거 부족"
+   ],
+   "fixed": [
+    "고침",
+    "נצה(히필)로 고침",
+    "더함",
+    "고침",
+    "고침",
+    "더함"
+   ]
+  }
+ ]
+}
