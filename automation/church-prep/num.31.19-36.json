@@ -1,0 +1,349 @@
+{
+ "unit_id": "num.31.19-36",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 같은 작업의 앞선 준비 자료(출 25장, 민 1·3·18·19·26·27장, 민 31:1-18)에서 낱말과 이름 표기를 맞추었다. 그 밖의 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "executed_at_utc": "2027-01-01T13:31:08Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.31.19-36.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.31.21",
+    "question_ko": "MT \"싸움에 나갔던\"(הבאים למלחמה), 열어 본 칠십인역 τοὺς ἐρχομένους ἐκ τῆς παρατάξεως τοῦ πολέμου."
+   },
+   {
+    "verses": "Num.31.22",
+    "question_ko": "열어 본 칠십인역은 납을 주석보다 먼저 적는다."
+   },
+   {
+    "verses": "Num.31.23",
+    "question_ko": "MT \"불을 지나가게 하여라\"에 해당하는 명령이 열어 본 칠십인역에는 따로 없다."
+   },
+   {
+    "verses": "Num.31.28",
+    "question_ko": "열어 본 칠십인역은 짐승을 늘어놓는 순서가 다르고 \"짐승들 가운데서\"가 더 있다. 30절도 순서가 다르다."
+   },
+   {
+    "verses": "Num.31.32-36",
+    "question_ko": "숫자의 차이는 없다."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2027-01-01T13:29:28.500772+00:00",
+    "excerpt": "Num.31.21 ויאמר אלעזר הכהן אל אנשי הצבא הבאים למלחמה זאת חקת התורה אשר צוה יהוה את משה ; Num.31.23 כל דבר אשר יבא באש תעבירו באש וטהר אך במי נדה יתחטא וכל אשר לא יבא באש תעבירו במים ; Num.31.28 והרמת מכס ליהוה מאת אנשי המלחמה היצאים לצבא אחד נפש מחמש המאות מן האדם ומן הבקר ומן החמרים ומן הצאן ; Num.31.32 ויהי המלקוח יתר הבז אשר בזזו עם הצבא צאן שש מאות אלף ושבעים אלף וחמשת אלפים ; Num.31.35 ונפש אדם מן הנשים אשר לא ידעו משכב זכר כל נפש שנים ושלשים אלף ; Num.31.36 ותהי המחצה חלק היצאים בצבא מספר הצאן שלש מאות אלף ושלשים אלף ושבעת אלפים וחמש מאות (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 31 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM31.htm",
+    "accessed_utc": "2027-01-01T13:26:36Z",
+    "excerpt": "21 τοὺς ἐρχομένους ἐκ τῆς παρατάξεως τοῦ πολέμου ; 22 μολίβου καὶ κασσιτέρου ; 23 πᾶν πρᾶγμα ὃ διελεύσεται ἐν πυρὶ, καὶ καθαρισθήσεται, ἀλλʼ ἢ τῷ ὕδατι τοῦ ἁγνισμοῦ ἁγνισθήσεται ; 28 μίαν ψυχὴν ἀπὸ πεντακοσίων, ἀπὸ τῶν ἀνθρώπων, καὶ ἀπὸ τῶν κτηνῶν, καὶ ἀπὸ τῶν βοῶν, καὶ ἀπὸ τῶν προβάτων, καὶ ἀπὸ τῶν ὄνων ; 30 ἀπὸ τῶν βοῶν, καὶ ἀπὸ τῶν προβάτων, καὶ ἀπὸ τῶν ὄνων, καὶ ἀπὸ πάντων τῶν κτηνῶν ; 32 ἑξακόσιαι χιλιάδες καὶ ἑβδομήκοντα καὶ πέντε χιλιάδες ; 33 δύο καὶ ἑβδομήκοντα χιλιάδες ; 34 μία καὶ ἑξήκοντα χιλιάδες ; 35 δύο καὶ τριάκοντα χιλιάδες ; 36 τριακόσιαι καὶ τριάκοντα χιλιάδες καὶ ἑπτακισχίλια καὶ πεντακόσια",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따른다. 21절의 차이는 각주로 알리고 나머지는 이문 목록에만 적는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "verses": [
+  {
+   "id": "Num.31.19",
+   "hebrew_sha256": "109b0bf9b531b24cdd9d6410b0d4759831b5306a72c1d83d723117e9a1857cf5",
+   "translations": {
+    "ko": "너희는 이레 동안 진영 밖에 진을 쳐라. 누구든지 사람을 죽였거나 죽임당한 사람을 만졌으면, 너희와 너희가 사로잡은 사람들은 셋째 날과 일곱째 날에 자기를 정결하게 하여라.",
+    "en": "And you, camp outside the camp for seven days. Everyone who has killed a person and everyone who has touched one slain, purify yourselves on the third day and on the seventh day, you and your captives."
+   },
+   "reason_ko": "18절에서 이어지는 모세의 말이다. 셋째 날과 일곱째 날의 규례는 19:11-19과 같으며 התחטא를 19:12과 같이 \"자기를 정결하게 하다/purify oneself\"로 옮겼다.",
+   "strongest_objection_ko": "\"너희와 너희가 사로잡은 사람들\"은 히브리어에서 문장 끝에 있어, 그 모두가 정결하게 하여야 하는지, 죽였거나 만진 이들만인지 분명하지 않다.",
+   "current_opinion_ko": "한국어와 영어 모두 정결하게 하라는 명령에 붙여 둔다.",
+   "reconsider_if_ko": "19:12의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.20",
+   "hebrew_sha256": "0be8e2717460c9b22713872b69640685166f56800e088699cb3eebf40aae855e",
+   "translations": {
+    "ko": "모든 옷과 가죽으로 만든 모든 물건과 염소 털로 만든 모든 것과 나무로 만든 모든 물건도 너희가 정결하게 하여라.\"",
+    "en": "And every garment, and every article of leather, and everything made of goats' hair, and every article of wood, you shall purify.\""
+   },
+   "reason_ko": "תתחטאו는 19절과 같은 재귀형이지만 물건이 목적어이므로 \"정결하게 하다/purify\"로 옮겼다.",
+   "strongest_objection_ko": "재귀형을 그대로 살리면 \"모든 옷 …에 대하여 너희 자신을 정결하게 하여라\"가 된다.",
+   "current_opinion_ko": "앞에 놓인 물건들을 목적어로 본다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.21",
+   "hebrew_sha256": "c1c8a6af4b4c490fca7bfad51bc2146e3a0d13d431b0c6e0b4fb48740d36f412",
+   "translations": {
+    "ko": "제사장 엘르아살이 싸움에 나갔던 군인들에게 말하였다. \"이것은 여호와께서 모세에게 명령하신 율법의 규례이다.",
+    "en": "And Eleazar the priest said to the men of the army who had gone to the war, \"This is the statute of the law that YHWH has commanded Moses:"
+   },
+   "reason_ko": "חקת התורה는 19:2과 같이 \"율법의 규례/statute of the law\"이다. אנשי הצבא=군인들이다.",
+   "strongest_objection_ko": "הבאים למלחמה는 \"싸움에 들어간\"이며 14절의 \"싸움에서 돌아오는\"과 다르다.",
+   "current_opinion_ko": "방향을 바꾸지 않고 \"싸움에 나갔던\"으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"싸움의 대열에서 오는\"으로 되어 있다.",
+     "en": "The Septuagint text consulted has \"coming from the battle line of the war.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.31.22",
+   "hebrew_sha256": "5ab0820ae40d0f2f64e1481d8054f1376b5c34efdf0771ce42d0dac2b97ae808",
+   "translations": {
+    "ko": "다만 금과 은과 청동과 쇠와 주석과 납,",
+    "en": "Only the gold and the silver, the bronze, the iron, the tin and the lead,"
+   },
+   "reason_ko": "23절의 \"불에 견디는 모든 것\"을 미리 늘어놓은 것이다.",
+   "strongest_objection_ko": "בדיל은 섞인 금속이나 불순물을 뜻할 수도 있으나 여기서는 금속 목록 속에 있어 주석으로 본다. נחשת는 구리일 수도 있다.",
+   "current_opinion_ko": "출 25:3에서 쓴 \"청동/bronze\"를 따른다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.23",
+   "hebrew_sha256": "6a89dd248cd15111518be82636a2e7c2a75be988c407238c2b3cbe176d4a63b9",
+   "translations": {
+    "ko": "곧 불에 견디는 모든 것은 불을 지나가게 하여라. 그러면 정결하게 된다. 다만 그것도 부정을 씻는 물로 정결하게 하여야 한다. 불에 견디지 못하는 모든 것은 물을 지나가게 하여라.",
+    "en": "everything that can stand fire, you shall pass through fire, and it will be clean; yet it shall also be purified with the water for impurity. And everything that cannot stand fire you shall pass through water."
+   },
+   "reason_ko": "יבא באש는 글자대로 \"불에 들어가다\"이며 \"불에 견디다\"로 풀었다. מי נדה는 19:9과 같이 \"부정을 씻는 물/water for impurity\"이다.",
+   "strongest_objection_ko": "끝의 \"물\"이 부정을 씻는 물인지 그냥 물인지 분명하지 않다.",
+   "current_opinion_ko": "\"물\"로만 옮긴다.",
+   "reconsider_if_ko": "19:9의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"불에 견디다\"는 글자대로는 \"불에 들어가다\"이다.",
+     "en": "\"Can stand fire\" is literally \"goes into fire.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.31.24",
+   "hebrew_sha256": "29fa9a828bfb12e323dea6337bec0fbc75e150afcc4f67c9fb7a386bf993382d",
+   "translations": {
+    "ko": "너희는 일곱째 날에 옷을 빨아야 한다. 그러면 정결하게 되고, 그 뒤에 진영에 들어올 수 있다.\"",
+    "en": "And you shall wash your clothes on the seventh day, and you will be clean; and afterward you may come into the camp.\""
+   },
+   "reason_ko": "כבס=빨다/wash이다. 엘르아살의 말이 여기서 끝난다.",
+   "strongest_objection_ko": "תבאו는 \"들어와야 한다\"로도 읽을 수 있다.",
+   "current_opinion_ko": "허락의 뜻으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.25",
+   "hebrew_sha256": "9c7597538135c389f25b603b85f3c5d40957716e1090fe989208b500af30570e",
+   "translations": {
+    "ko": "여호와께서 모세에게 말씀하셨다.",
+    "en": "And YHWH said to Moses,"
+   },
+   "reason_ko": "굳은 표현이다. לאמר는 한국어와 영어 모두 따로 옮기지 않았다.",
+   "strongest_objection_ko": "1절은 וידבר인데 여기는 ויאמר이다. 한국어는 차이를 드러내지 않는다.",
+   "current_opinion_ko": "27:6과 같은 방식으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.26",
+   "hebrew_sha256": "50e048e0b6226ed795f6f6d864e9c301e3d855766e0f85f218afec416b97217a",
+   "translations": {
+    "ko": "\"너와 제사장 엘르아살과 회중의 조상 집안 우두머리들은, 사로잡아 빼앗은 것, 곧 사람과 짐승의 수를 세어라.",
+    "en": "\"Take the count of the booty that was captured, of people and of animals, you and Eleazar the priest and the heads of the fathers' houses of the congregation;"
+   },
+   "reason_ko": "נשא ראש는 1:2, 26:2과 같이 \"수를 세다/take the count\"이다. ראשי אבות는 \"조상 집안 우두머리들\"로 보았다.",
+   "strongest_objection_ko": "מלקוח השבי의 두 명사 관계가 분명하지 않다(\"사로잡은 것의 전리품\").",
+   "current_opinion_ko": "\"사로잡아 빼앗은 것/booty that was captured\"로 묶는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.27",
+   "hebrew_sha256": "f1b54783f2377469ba2a311c6090095a1854782b3c5ac66b5fc5947f6387332c",
+   "translations": {
+    "ko": "그 빼앗은 것을, 군대로 나가 싸움을 맡은 사람들과 온 회중 사이에 반으로 나누어라.",
+    "en": "and divide the booty in half between those who took up the war, who went out to the army, and the whole congregation."
+   },
+   "reason_ko": "תפשי המלחמה는 글자대로 \"싸움을 손에 잡은 이들\"이다. חצה=반으로 나누다.",
+   "strongest_objection_ko": "\"싸움에 능한 이들\"이라는 뜻일 수도 있다.",
+   "current_opinion_ko": "싸움에 나간 사람들을 가리키는 말로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.28",
+   "hebrew_sha256": "a0794cce7373f82462d4b992425479481bdaa194e6a24297552387b0efae5970",
+   "translations": {
+    "ko": "군대로 나갔던, 싸움하는 사람들에게서는 여호와께 바칠 몫을 떼어 올려라. 사람과 소와 나귀와 양 떼 가운데서 오백에 한 목숨씩이다.",
+    "en": "And you shall lift out a levy for YHWH from the men of war who went out to the army: one life out of five hundred, of the people and of the cattle and of the donkeys and of the flock."
+   },
+   "reason_ko": "הרים은 18:26과 같이 \"떼어 올리다/lift out\"이다. מכס는 이 장에만 나오는 말로 \"세금, 바칠 몫\"을 뜻하며 ko \"바칠 몫\", en \"levy\"로 이 장 내내 같게 옮긴다.",
+   "strongest_objection_ko": "נפש(\"목숨, 생명\")는 그냥 세는 말로 보아 \"하나\"로 옮길 수도 있다.",
+   "current_opinion_ko": "\"한 목숨/one life\"로 살린다. 사람과 짐승을 함께 세는 말이다.",
+   "reconsider_if_ko": "이 장의 용어를 바꾸면 모든 절을 함께 바꾼다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.29",
+   "hebrew_sha256": "2ea925318abacf834280e62dc41d4265ba5db2038a33964aa2ed24947dfcee1e",
+   "translations": {
+    "ko": "너희는 그들의 절반에서 그것을 가져다가 여호와의 예물로 제사장 엘르아살에게 주어라.",
+    "en": "From their half you shall take it, and you shall give it to Eleazar the priest as the contribution of YHWH."
+   },
+   "reason_ko": "תרומת יהוה는 18:26, 28과 같이 \"여호와의 예물/contribution of YHWH\"이다.",
+   "strongest_objection_ko": "\"가져다가\"는 복수형, \"주어라\"는 단수형이라 명령을 받는 이가 바뀐다.",
+   "current_opinion_ko": "한국어는 이 차이를 드러내지 않고 한 문장으로 잇는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.30",
+   "hebrew_sha256": "b823706e439dda95e56f1d60646851663b36267900f53b273fa471a88bd57275",
+   "translations": {
+    "ko": "이스라엘 자손의 절반에서는 사람 가운데서, 또 소와 나귀와 양 떼 등 모든 짐승 가운데서 쉰에서 잡아낸 하나씩을 가져다가, 여호와의 성막에서 맡은 일을 지키는 레위 사람들에게 주어라.\"",
+    "en": "And from the half of the children of Israel you shall take one drawn out of every fifty, of the people, of the cattle, of the donkeys and of the flock, of all the animals, and you shall give them to the Levites, who keep the charge of the tabernacle of YHWH.\""
+   },
+   "reason_ko": "שמר משמרת은 3:7, 18:4과 같이 \"맡은 일을 지키다/keep the charge\"이다. אחד אחז는 \"잡아낸 하나\"이다.",
+   "strongest_objection_ko": "히브리어는 \"사람에서, 소에서, 나귀에서, 양 떼에서, 모든 짐승에서\"로 죽 늘어놓는다.",
+   "current_opinion_ko": "뒤의 \"모든 짐승\"은 소와 나귀와 양 떼를 묶는 말로 본다.",
+   "reconsider_if_ko": "47절의 같은 표현과 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.31",
+   "hebrew_sha256": "414ba8f7988f58d58e64e972fdcb64107594ab4bcac9fe1f261757ac74a7cc9d",
+   "translations": {
+    "ko": "모세와 제사장 엘르아살이 여호와께서 모세에게 명령하신 대로 하였다.",
+    "en": "And Moses and Eleazar the priest did as YHWH had commanded Moses."
+   },
+   "reason_ko": "27:22과 비슷한 글이다.",
+   "strongest_objection_ko": "동사는 단수이나 주어는 두 사람이다.",
+   "current_opinion_ko": "두 사람이 한 것으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.32",
+   "hebrew_sha256": "3aa37ff6b9792ca97a918bf1fe564a998a57aeff6ca00b0516e22c85c61cccd6",
+   "translations": {
+    "ko": "군대의 백성이 약탈한 것 가운데 남은 것, 곧 빼앗은 것은 양 떼가 육십칠만 오천 마리,",
+    "en": "And the booty, what remained of the plunder that the people of the army had plundered, was: of the flock, six hundred and seventy-five thousand;"
+   },
+   "reason_ko": "숫자는 675,000이다. בז=약탈한 것/plunder, יתר=남은 것이다.",
+   "strongest_objection_ko": "무엇을 빼고 남은 것인지 본문이 밝히지 않는다.",
+   "current_opinion_ko": "그대로 옮기고 설명을 넣지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.33",
+   "hebrew_sha256": "e5e62d295c4e0be9a81ff289f5f66f7774842770a26be14a3a506590bd3a2402",
+   "translations": {
+    "ko": "소가 칠만 이천 마리,",
+    "en": "and of cattle, seventy-two thousand;"
+   },
+   "reason_ko": "숫자는 72,000이다.",
+   "strongest_objection_ko": "אלף를 \"천\"이 아닌 단위로 보는 견해가 있다.",
+   "current_opinion_ko": "36절 아래의 나눔과 맞으므로 \"천\"으로 옮긴다.",
+   "reconsider_if_ko": "1장의 אלף 처리 방침이 바뀌면 함께 바꾼다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.34",
+   "hebrew_sha256": "4727cbd59e2cfb78dc799612a716c40d459b950b639986424bd1fdcf6564d290",
+   "translations": {
+    "ko": "나귀가 육만 천 마리,",
+    "en": "and of donkeys, sixty-one thousand;"
+   },
+   "reason_ko": "숫자는 61,000이다.",
+   "strongest_objection_ko": "33절과 같다.",
+   "current_opinion_ko": "33절과 같은 방식으로 옮긴다.",
+   "reconsider_if_ko": "1장의 אלף 처리 방침이 바뀌면 함께 바꾼다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.35",
+   "hebrew_sha256": "87c6b4a4aa2c759690c05864f2e468e0040862ceda6f0cd3a23eac94174b3342",
+   "translations": {
+    "ko": "사람의 목숨은 남자와 누운 일을 알지 못하는 여자들로, 모두 삼만 이천 명이었다.",
+    "en": "and of human lives, of the women who had not known lying with a male, all the lives were thirty-two thousand."
+   },
+   "reason_ko": "숫자는 32,000이다. נפש אדם은 \"사람의 목숨/human lives\"로 옮겼다. 말은 18절과 같다.",
+   "strongest_objection_ko": "사람을 짐승과 함께 세는 내용이 읽기 힘들어 부드럽게 바꾸고 싶을 수 있다. נשים은 어른 여자만이 아니라 18절의 어린것들을 가리킨다.",
+   "current_opinion_ko": "본문이 말하는 대로 옮기고 더하거나 누그러뜨리지 않는다.",
+   "reconsider_if_ko": "18절의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.31.36",
+   "hebrew_sha256": "5886dd5712fbf7dbad182d476d0d0047ec680c80ea11ba57a2d397b3dbe71114",
+   "translations": {
+    "ko": "그 절반, 곧 군대로 나갔던 사람들의 몫은 양 떼의 수가 삼십삼만 칠천오백 마리였다.",
+    "en": "And the half, the share of those who had gone out to the army, was: the number of the flock, three hundred and thirty-seven thousand five hundred;"
+   },
+   "reason_ko": "숫자는 337,500으로 32절의 675,000의 꼭 절반이다.",
+   "strongest_objection_ko": "חלק는 \"몫/share\"이며 28절의 מכס(\"바칠 몫\")와 다른 말이다.",
+   "current_opinion_ko": "영어는 share와 levy로 구별하고 한국어는 \"몫\"과 \"바칠 몫\"으로 구별한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  }
+ ],
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "31:19 ko에서 \"너희와 사로잡은 사람들\"의 자리",
+    "31:20 ko \"그릇\"이 뜻을 좁힘",
+    "31:26 ko \"포함하여 모두\"",
+    "31:28 ko \"목숨\"이 빠지고 \"싸움꾼\"이 낮춤말로 들림",
+    "31:30 ko \"잡아낸\"이 빠지고 사람이 짐승에 들어가는 듯함",
+    "en \"went out to the army\"가 어색함"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "고침",
+    "히브리어 לצבא를 3-6절과 같은 말로 옮기려고 그대로 둠"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "31:30 ko \"잡아낸\"",
+    "31:20 ko \"그릇\"",
+    "31:21 각주 ko \"돌아오는\""
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "고침"
+   ]
+  }
+ ]
+}
