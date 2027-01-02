@@ -1,6 +1,6 @@
 # Genesis 23
 
-Hansam Yang · Original Bible · v0.4.79
+Hansam Yang · Original Bible · v0.4.80
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -46,7 +46,7 @@ Final opinion (Korean original): 두 독립초기안과 기존 Claude는127년�
 
 Counterargument (Korean): 반복된 년을 모두 옮기는 대안도 있으나 숫자 단위의 강조인지 문체인지는 단정하지 않는다. 끝구 'שְׁנֵי חַיֵּי שָׂרָה'를 단순 동격('곧 사라의 생애의 햇수라')으로 두거나, 히브리어 연수 나열('백 년과 이십 년과 칠 년')을 축어적으로 유지해야 한다는 반론이 있다. 실제 Gemini 최종 반론: ‘שְׁנֵי חַיֵּי שָׂרָה’를 생략한 그리스어(Swete1901 36쪽)가 번역 압축이 아니라 더 짧은 고대 히브리어 본문을 반영했을 가능성과, 한국어에서 ‘백 년과 이십 년과 칠 년’의 연수 반복 및 종결부 ‘햇수’ 어휘를 축어적으로 살려야 한다는 반론이 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 2 · HYB.GEN.023.002
 
@@ -82,7 +82,7 @@ Final opinion (Korean original): 기럇아르바/헤브론 동격과 애도·울
 
 Counterargument (Korean): 아브라함의 출발지나 별거 여부는 오다만으로 알 수 없다. 'וַיָּבֹא'를 고인이 안치된 장막으로 '들어갔다(went in)'로 보거나, 공식 애도 의례를 위해 '나아갔다'로 구체화해야 한다는 견해가 있다. 실제 Gemini 최종 반론: 사마리아 전사(אל עמק)와 그리스어(Swete1901 36쪽 골짜기 추가)가 공유하는 더 긴 지리 표기가 오래된 본문일 수 있으며, 한국어에서도 목적 부정사(לְ)를 살려 ‘애곡하며 울려고 왔다’로 옮겨야 한다는 반론이 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 3 · HYB.GEN.023.003
 
@@ -118,7 +118,7 @@ Final opinion (Korean original): 내 죽은 이의 문맥상 대상은 아내이
 
 Counterargument (Korean): 헷 자손과 후기 대제국의 역사적 동일성은 이 호칭만으로 확정하지 않는다. 성별이 표시되지 않은 원문 'מֵתוֹ'의 보편적·법적 용법을 살려 '고인'이나 '시신'으로 중립화하고, 'בְּנֵי־חֵת'은 민족명 '헷 족속 / Hittites'으로 옮겨야 자연스럽다는 반론이 있다. 실제 Gemini 최종 반론: ‘מֵתוֹ’는 성별·관계 명시가 없는 포괄적 법·서사 표현이므로 ‘죽은 아내’ 대신 ‘죽은 이/고인(his dead)’으로 중립 유지해야 하며, ‘בְּנֵי־חֵת’ 역시 가독성상 ‘헷 족속/the Hittites’로 통일해야 한다는 반론이 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 4 · HYB.GEN.023.004
 
@@ -154,7 +154,7 @@ Final opinion (Korean original): 거류 신분의 두 명사를 나그네로 머
 
 Counterargument (Korean): 나그네와 거주자 두 표현을 두 지위로 나누는 번역도 가능하다. out of my sight는 망자에 대한 혐오를 뜻하지 않는다. 'גֵּר־וְתוֹשָׁב'을 하나의 중언법(hendiadys)으로 보고 '외국인 거주민(resident alien)' 하나로 합치거나, 'תְּנוּ לִי'를 '매도하십시오'로 의역해야 한다는 반론이 있다. 실제 Gemini 최종 반론: ‘גֵּר־וְתוֹשָׁב’을 단일 통합 개념이 아닌 두 별개 법적 신분어(‘나그네이자 거류민’)로 나란히 살려야 하며, ‘מֵתִי’ 역시 ‘내 죽은 이(my dead)’로 직역해야 한다는 반론이 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 5 · HYB.GEN.023.005
 
@@ -190,7 +190,7 @@ Final opinion (Korean original): 그에게를 자연스러운 발화 도입으�
 
 Counterargument (Korean): 그에게 말하여 이르되를 모두 옮기면 한국어가 중복된다. '대답하여 이르되'에서 중복되는 '그에게(לוֹ)'를 생략하는 편이 한국어·영어 문체에 더 간결하다는 반론이 있다. 실제 Gemini 최종 반론: 고대 사마리아 전사(לא)와 그리스어(Swete1901 36쪽 ‘No, my lord’)가 공유하는 부정어 도입(‘아니요’)이 정중한 거절·양보의 대화 관용구를 보존한 원문일 수 있고, 또는 ‘לו’를 ‘לוּ’(‘부디’)로 읽어 6절 초두에 붙이는 읽기가 더 매끄럽다는 반론이 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 6 · HYB.GEN.023.006
 
@@ -226,7 +226,7 @@ Final opinion (Korean original): 두 독립초기안의 하나님의 지도자/p
 
 Counterargument (Korean): 엘로힘의 속격을 최상급인 매우 높은 지도자로 읽는 대안도 가능하며 하나님이 임명했다는 구체 설명은 덧붙이지 않는다. 비이스라엘인인 헷 자손의 화법에서 'נְשִׂיא אֱלֹהִים'은 신명 칭호가 아니라 히브리어 최상급 수식어인 '매우 위대한 군장 / a mighty prince'을 뜻한다는 강력한 반론이 있다. 실제 Gemini 최종 반론: 'נְשִׂיא אֱלֹהִים'은 비이스라엘인 화자 문맥에서 최상급 수식어('매우 위대한/높은 지도자')로 쓰였을 가능성이 크며, 'לֹא־יִכְלֶה מִמְּךָ מִקְּבֹר'를 '거절할 사람은 없다'로 의역하기보다 '자기 무덤을 아끼며 막지 않을 것이다'에 가깝게 직역해야 한다는 반론이 있다. 또한 현대 BHS/BHQ·괴팅겐 비평장치와 독립 사본 전면 대조는 미열람이다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 7 · HYB.GEN.023.007
 
@@ -262,7 +262,7 @@ Final opinion (Korean original): 몸을 굽히는 경의와 주민/헷 자손 �
 
 Counterargument (Korean): 절을 하다와 몸을 굽히다는 모두 가능한 존중의 동작이며 예배라고 단정하지 않는다. 'עַם־הָאָרֶץ'을 단순 '주민'이 아니라 성읍 회의의 의결권을 가진 '토착 지주·유지 계층'으로 더 구체화해야 한다는 견해가 있다. 실제 Gemini 최종 반론: 'עַם־הָאָרֶץ'이 단순 거주민이 아니라 성읍 회의의 의결권을 가진 토착 유력 계층을 가리키며, 전치사 'לְ'의 반복이 완전 동격이 아니라 대상을 좁히는 부연('그 땅 백성, 곧 헷 자손')일 수 있다는 견해가 있다. 또한 현대 비평장치와 독립 사본 전면 대조가 완료되지 않았다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 8 · HYB.GEN.023.008
 
@@ -298,7 +298,7 @@ Final opinion (Korean original): 뜻이 있다와 중개 요청을 유지한다.
 
 Counterargument (Korean): 영혼이 있다는 직역은 이 의향 관용구를 왜곡한다. 강요나 법적 절차를 임의로 더하지 않는다. 'פִּגְעוּ־לִי בְּ'가 단순 부탁보다 강한 '설득하다·압력을 넣어 중재하다'의 어감을 지니므로 더 적극적인 교섭 어휘를 써야 한다는 반론이 있다. 실제 Gemini 최종 반론: 사마리아 전사(CACCHT 확인)에 '소할의 아들' 뒤 'החתי'가 실려 있어 이를 10절과의 조화적 첨가로 단정하기보다 더 이른 전승일 가능성을 배제할 수 없다. 또한 'מֵתִי'를 '죽은 이'로 직역하면 문맥상 사라임이 한 번에 드러나지 않으며, 'פִּגְעוּ־לִי בְ'가 단순 청탁보다 강한 설득·압력 요청이라는 반론도 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 9 · HYB.GEN.023.009
 
@@ -334,7 +334,7 @@ Final opinion (Korean original): 막벨라는 지명으로 유지하고 이중�
 
 Counterargument (Korean): 막벨라를 이중굴로 해석하는 대안과 단순 지명 유지가 경쟁한다. 주다를 무상 증여로 단정하지 않는다. 'הַמַּכְפֵּלָה'에 정관사 'הַ'가 붙고 어근 'כפל'(겹치다)에서 왔으므로 '이중 굴(the double cave)'이라는 보통명사적 지형 묘사로 번역해야 하며, 'בְּכֶסֶף מָלֵא'는 '온전한 무게의 은(full silver)'으로 직역해야 한다는 반론이 있다. 실제 Gemini 최종 반론: 정관사 'הַ'와 어근 'כפל'(겹치다) 및 직접 확인한 Swete1901 36쪽('τὸ σπήλαιον τὸ διπλοῦν')에 근거해 '막벨라'를 지명이 아닌 보통명사 '이중 굴'로, 'בְּכֶסֶף מָלֵא'를 화폐 이전의 은 중량 관념을 살려 '온전한 무게의 은'으로 옮겨야 한다는 반론이 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 10 · HYB.GEN.023.010
 
@@ -370,7 +370,7 @@ Final opinion (Korean original): 앉아 있었다는 공개협상 문맥과 직�
 
 Counterargument (Korean): ישב는 거주하다로도 이해할 수 있다. 성문 출입자는 문맥상 공동체이지만 성인 남성만이라고 덧붙이지 않는다. 'יֹשֵׁב בְּתוֹךְ'을 일시적 착석이 아니라 '헷 자손 가운데 거주하고 있었다(dwelt)'로 보아 에브론의 지역 정착민·유력자 지위를 나타내는 배경 설명으로 읽어야 한다는 반론이 있다. 실제 Gemini 최종 반론: 주어+분사 구문 'וְעֶפְרוֹן יֹשֵׁב בְּתוֹךְ בְּנֵי־חֵת'을 일시적 착석이 아닌 정착 배경('거주하고 있었다')으로 읽을 여지가 있고, 'לְכֹל בָּאֵי שַׁעַר־עִירֹו'를 별개 전치사구('모든 ~ 앞에서')가 아닌 'בְּנֵי־חֵת'의 동격('곧 그 성문에 드나드는 모든 사람')으로 보아야 한다는 반론이 있다. 그리스어(Swete1901)가 '성문' 없이 '성읍'만 가리키는 차이도 현대 장치로 더 확인해야 한다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 11 · HYB.GEN.023.011
 
@@ -406,7 +406,7 @@ Final opinion (Korean original): 세 차례의 주다와 부정 응답을 보존
 
 Counterargument (Korean): 무상 증여인지 가격 협상 예법인지 원동사만으로 판정할 수 없으며 이후 대금 지불과 구별한다. 완료형 그대로 '이미 드렸습니다(I have given)'로 옮겨 의례적 기정사실화를 드러내거나, 말로는 무상 증여를 선언하나 실질은 '밭 전체' 매입을 유도하는 외교적 거절·흥정 화법임을 더 명시해야 한다는 반론이 있다. (WLC 휴지형 'לָךְ'을 OSHB 형태소가 여성 2인칭으로 태깅했으나 문맥상 남성 아브라함을 가리키는 휴지형이다.) 실제 Gemini 최종 반론: 고대 근동 서신·거래 예법과 현대 한국어 자연스러움을 중시하면 '어르신·제 백성'이라는 경어 선택과 완료형의 기정사실적 뉘앙스('이미 드렸습니다/I have given')가 협상 수사의 의례성을 더 잘 드러낸다는 반론이 성립한다. 또한 Swete1901 36쪽의 짧은 문맥('주다' 2회, 'לֹא' 대신 '내 편이 되어')이 단순 의역이 아니라 더 짧은 히브리어 저본을 반영할 가능성도 현대 전체 비평장치 미열람 상태에서는 완전히 배제할 수 없다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 12 · HYB.GEN.023.012
 
@@ -440,7 +440,7 @@ Final opinion (Korean original): 7절과 같은 경의 동작을 유지한다. �
 
 Counterargument (Korean): 7절 일어나다는 이 절에 없으므로 추가하지 않는다. 이번 절은 에브론의 제안을 정중히 사양하면서도 공동체의 호의에 감사하는 맥락이므로 '공손히 절하며' 등 어조 변화를 줄 수 있다는 의견이 있다. 실제 Gemini 최종 반론: 창세기 23장 문맥에서 'עַם הָאָרֶץ'은 헤브론 지역 성문 회중·토착 주민 집단을 가리키는 관용적 표현이므로 한국어에서 왕정적 뉘앙스를 피하고자 '주민들'을 택하고, 서사문 초두의 'וַ'를 한국어 문체상 생략하는 것이 더 자연스럽다는 반론이 가능하다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 13 · HYB.GEN.023.013
 
@@ -476,7 +476,7 @@ Final opinion (Korean original): 난구를 부디 들어달라는 청원과 밭�
 
 Counterargument (Korean): 그대가 동의한다면을 명시하는 대안이 있고 נתתי는 주겠다는 수행 제안으로 읽는다. 이미 지불했다고 확정하지 않는다. 'אַךְ אִם־אַתָּה'를 '만일 당신이 [허락한다면]'으로 끊기는 조건절로 살리고 'לוּ שְׁמָעֵנִי'를 '부디 들으소서'로 분리해야 하며, 'נָתַתִּי'도 '지불하겠습니다'나 '이미 준비했습니다'로 옮겨야 한다는 반론이 있다. 실제 Gemini 최종 반론: 희귀 결합 'אַךְ אִם־אַתָּה לוּ'를 한국어·영어 독자 본문에서 대시로 끊어 놓으면 가독성이 떨어지므로, 관용적 청원('다만 당신만은 부디' 또는 '만일 동의하신다면')으로 풀고 'נָתַתִּי'도 화폐를 아직 계량(16절)하기 전이므로 미래 의지('드리겠습니다/I will give')로 옮기는 편이 16절 서사와 자연스럽다는 반론이 유력하다. 또한 사마리아 'לי'와 그리스어 'ἐπειδὴ πρὸς ἐμοῦ εἶ'(및 단독 동사 'נתתי' 부재)가 파격적인 WLC보다 이른 문맥을 보존했을 가능성도 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 14 · HYB.GEN.023.014
 
@@ -512,7 +512,7 @@ Final opinion (Korean original): 5절과 같은 간결한 대화 도입을 택�
 
 Counterargument (Korean): 그에게 말하여 이르되를 모두 반복하지 않는다. 5절과 마찬가지로 '그에게(לוֹ)'를 생략해 발화 도입을 간결하게 처리할 수 있다는 반론이 있다. 실제 Gemini 최종 반론: 히브리어 서사 관용구 'וַיַּעַן ... לֵאמֹר לוֹ'에서 'לֵאמֹר לוֹ'는 한국어·영어 현대 번역에서 '대답하였다 / answered:'로 압축해도 의미 손실이 크지 않으며, 오히려 '그에게 말하였다'를 덧붙이면 5절 등 다른 발화 도입구와의 문체 간결성이 떨어진다는 반론이 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 15 · HYB.GEN.023.015
 
@@ -548,7 +548,7 @@ Final opinion (Korean original): 은 사백 세겔과 대수롭지 않다는 수
 
 Counterargument (Korean): 실제 시장가·폭리·오늘날 화폐가치나 협상 의도를 원문 밖에서 확정하지 않는다. 'מַה־הִוא'를 문자 그대로 '그것이 무엇이겠습니까'로 두어 에브론의 표면적 겸양과 실제 고액 요구 사이의 미묘한 긴장을 독자에게 그대로 맡겨야 한다는 반론이 있다. 실제 Gemini 최종 반론: 직역 '그것이 무엇이겠습니까'를 한국어에도 두어야 에브론의 표면적 사양과 실질적 고액 제시 사이의 아이러니를 독자가 스스로 해석할 수 있다는 반론(gemini_initial·gpt_final의 반론 기재 내용)과, 영어 관용 어순상 'between you and me'가 'between me and you'보다 자연스럽다는 반론이 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 16 · HYB.GEN.023.016
 
@@ -584,7 +584,7 @@ Final opinion (Korean original): 동의와 은을 달아 지불하는 행동을 
 
 Counterargument (Korean): 주화·정확한 현대 질량·국가 공인 규격을 말하지 않는다. 상인에게 통용되는 은 자체를 수식하는 대안도 가능하다. 'וַיִּשְׁמַע ... אֶל־עֶפְרוֹן'을 '동의했다(agreed with)'로 의역하거나, 'עֹבֵר לַסֹּחֵר'을 '상인이 요구하는 표준 중량에 맞춘 은'으로 더 풀이해야 한다는 반론이 있다. 실제 Gemini 최종 반론: 'וַיִּשְׁמַע ... אֶל־עֶפְרוֹן'은 단순 청취가 아니라 수락을 뜻하므로 한국어 '받아들였다'에 맞춰 영어도 'listened to/heeded'보다 'agreed with Ephron'으로 옮겨야 한다는 반론과, 'עֹבֵר לַסֹּחֵר'는 은을 저울에 달아 주는 문맥('וַיִּשְׁקֹל')상 상인 통용 중량 기준을 뜻할 가능성이 높다는 반론이 있다. 또한 현대 BHS/BHQ·괴팅겐 전체 장치와 독립 원사본 전면 대조는 미열람 상태다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 17 · HYB.GEN.023.017
 
@@ -620,7 +620,7 @@ Final opinion (Korean original): 17–18절 단일 소유확정 문장을 이어
 
 Counterargument (Korean): לִפְנֵי는 맞은편/앞이며 정확한 방위 동쪽을 확정하지 않는다. 경계 안 모든 나무를 경계선 위 나무만으로 좁히지 않는다. 방위 표현 'לִפְנֵי מַמְרֵא'는 동쪽을 정면으로 삼는 히브리어 방위 관념상 '마므레 동쪽(east of Mamre)'을 뜻한다는 반론이 유력하며, 영어 번역에서는 17절 첫 단어 'וַיָּקָם'을 17절 끝에 'passed/was conveyed'로 두는 편이 절 단위 완결성에 유리하다는 의견도 있다. 실제 Gemini 최종 반론: 'לִפְנֵי מַמְרֵא'는 히브리어 방위 관념상 '마므레 동쪽(east of Mamre)'을 가리킨다는 해석이 유력하며, 17–18절을 두 절 모두 독립 문장으로 읽히게 하려면 17절 끝에 동사를 두거나 18절에 대명사 주어를 보충해야 한다는 반론이 있다. 또한 'כָל־הָעֵץ אֲשֶׁר בַּשָּׂדֶה אֲשֶׁר בְּכָל־גְּבֻלוֹ'의 두 관계절이 각각 '나무'와 '밭' 중 무엇을 수식하는지에 따른 통사적 해석 차이가 남는다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 18 · HYB.GEN.023.018
 
@@ -656,7 +656,7 @@ Final opinion (Korean original): 17절의 단수 field 주어와 appositive 목�
 
 Counterargument (Korean): 성문에 들어오는 모든 사람을 별도의 법정 구성원·증인 수로 제한하지 않는다. 18절만 단독으로 읽을 때 문장 주어가 생략되어 보이므로 '그 모든 것이 ... 확정되었다'처럼 대명사 주어를 보충해 절 단위 자족성을 높여야 한다는 반론이 있다. 실제 Gemini 최종 반론: 'בְּכֹל בָּאֵי שַׁעַר־עִירוֹ'는 '헷 자손, 곧 자기 성문에 들어오는 모든 사람'이라는 동격 포괄(church_existing)로 읽을 수도 있고, 'עִירוֹ'의 '그'를 에브론이 아니라 조상 헷으로 읽을 여지도 있다. 또한 절 단위 가독성을 위해 18절에 별도 대명사 주어를 세워야 한다는 반론도 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 19 · HYB.GEN.023.019
 
@@ -692,7 +692,7 @@ Final opinion (Korean original): 초기안의 장소표현을 마므레, 곧 헤
 
 Counterargument (Korean): 마므레와 헤브론의 동격은 지역 명칭 설명이며 막벨라=헤브론으로 옮기지 않는다. 17절과 마찬가지로 'עַל־פְּנֵי מַמְרֵא'는 '마므레 동쪽(east of Mamre)'으로 옮겨야 지리적 방위가 정확해진다는 반론이 있으며, 'הִוא חֶבְרוֹן'이 '막벨라'가 아니라 '마므레'를 가리킨다는 점에서 괄호나 어순으로 수식 대상을 더 명확히 해야 한다는 지적이 있다. 실제 Gemini 최종 반론: 'עַל־פְּנֵי מַמְרֵא'를 '마므레 동쪽(east of Mamre)'으로 옮겨야 지리적 방위가 분명해진다는 반론과, 'הִוא חֶבְרוֹן'이 마므레 지명 자체와의 동격인지 그 일대 지역 전체를 가리키는 설명인지 본문만으로 단정하기 어렵다는 반론이 있다. 또한 그리스어는 '막벨라'를 고유지명 대신 '이중굴(τὸ διπλοῦν)'로 해석한다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## 20 · HYB.GEN.023.020
 
@@ -728,7 +728,7 @@ Final opinion (Korean original): 토지·굴의 매장지 소유와 헷 자손�
 
 Counterargument (Korean): 에브론 개인 매매와 공동체 확인의 법적 세부 절차는 서사만으로 복원하지 않는다. 'וַיָּקָם ... מֵאֵת בְּנֵי־חֵת'에서 'מֵאֵת'을 행위 주체('헷 자손에 의해')보다 출처('헷 자손으로부터')로 더 분명히 살려야 하며, '넘어와' 같은 부가 동사 없이 '소유지로 확정되었다'만으로 충분하다는 반론이 있다. 실제 Gemini 최종 반론: 'מֵאֵת בְּנֵי־חֵת'는 단순 출처('from')를 넘어 양도·승인 주체('by/on the part of the Hittites')를 함축하며, 'וַיָּקָם' 역시 앞선 매매·매장을 포괄하는 요약 종결이므로 '이렇게 해서 / Thus'와 '이전·양도' 표현이 문맥 전달에 더 명확하다는 반론이 있다.
 
-This verse first appeared in v0.4.79. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
+This verse first appeared in v0.4.79, and its wording has not changed since. [All editions](https://yangs777.github.io/hansam-bible/data/releases/)
 
 ## Notes
 
@@ -736,7 +736,7 @@ The pinned Hebrew base is provisionally selected; alternatives, reasons and acce
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 23:1–20 (en), research pilot v0.4.79. https://yangs777.github.io/hansam-bible/en/genesis-23/
+Hansam Yang. Original Bible: Genesis 23:1–20 (en), research pilot v0.4.80. https://yangs777.github.io/hansam-bible/en/genesis-23/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

@@ -1,6 +1,6 @@
 # 창세기 22장
 
-Hansam Yang · Original Bible · v0.4.79
+Hansam Yang · Original Bible · v0.4.80
 
 AI 보조 번역 초안 · 원어·모국어 전문가 검수 전
 
@@ -884,7 +884,7 @@ Counterargument (Korean): 첨언의 문자적 형태는 그의 첩, 이름은 �
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 22:1–24 (ko), research pilot v0.4.79. https://yangs777.github.io/hansam-bible/ko/genesis-22/
+Hansam Yang. Original Bible: Genesis 22:1–24 (ko), research pilot v0.4.80. https://yangs777.github.io/hansam-bible/ko/genesis-22/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 

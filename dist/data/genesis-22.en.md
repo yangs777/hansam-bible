@@ -1,6 +1,6 @@
 # Genesis 22
 
-Hansam Yang · Original Bible · v0.4.79
+Hansam Yang · Original Bible · v0.4.80
 
 AI-assisted translation draft · specialist and native-language review pending
 
@@ -884,7 +884,7 @@ The pinned Hebrew base is provisionally selected; alternatives, reasons and acce
 
 ## Citation
 
-Hansam Yang. Original Bible: Genesis 22:1–24 (en), research pilot v0.4.79. https://yangs777.github.io/hansam-bible/en/genesis-22/
+Hansam Yang. Original Bible: Genesis 22:1–24 (en), research pilot v0.4.80. https://yangs777.github.io/hansam-bible/en/genesis-22/
 
 Editorial material: CC BY 4.0 to the extent rights are held. Ancient WLC text: public domain. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible.
 
