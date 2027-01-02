@@ -1,0 +1,434 @@
+{
+ "unit_id": "num.32.1-21",
+ "state": "unadopted_model_prep",
+ "provider": "Anthropic (Claude Code desktop, local scheduled task on church PC, Pro plan included quota)",
+ "model_identity": {
+  "requested": "claude-opus-5-6 (Opus 5.6) as reported by the session environment",
+  "not_exposed": "exact model snapshot, sampling parameters and system-level settings are not exposed to the session"
+ },
+ "method_ko": "패킷의 히브리어·형태 정보를 바탕으로 번역했다. 같은 작업의 앞선 준비 자료(민 11·13·14·21·25·26장, 민 30·31장)에서 낱말과 이름 표기를 맞추었다. 그 밖의 AI 기록은 참고하지 않았고 현대 성경 번역을 열어 보지 않았다. 본문 이문은 직접 연 칠십인역 공개본 하나로만 대조했다. 2026-12-12 소유자 지시에 따라 한국어와 영어만 쓴다(스페인어 중단). 이 준비 자료(dossier)는 채택본이 아니며 게시물도 아니다.",
+ "disclaimer_ko": "Claude 단일 모델의 준비 자료이다. GPT/Gemini의 독립 검토가 아니며 사람의 검토도 아니다. 채택·인증되지 않았다.",
+ "executed_at_utc": "2027-01-02T00:23:05Z",
+ "packet_ref": {
+  "packet": "automation/church-prep/num.32.1-21.packet.json",
+  "source": {
+   "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+   "file_sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+   "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+   "rights": {
+    "text": "Westminster Leningrad Codex — public domain",
+    "morphology": "Open Scriptures Hebrew Bible — CC BY 4.0"
+   }
+  }
+ },
+ "textual_basis": {
+  "baseline": "WLC 4.20 / OSHB morphhb at commit 3d15126fb1ef74867fc1434be1942e837932691f (Num.xml sha256 02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896), as named in automation/church-worker/WORKER.md step 6: a reproducible transcription of the Leningrad Codex, not the earliest wording.",
+  "variant_questions": [
+   {
+    "verses": "Num.32.2",
+    "question_ko": "지파 순서: MT 갓-르우벤, 열어 본 칠십인역 르우벤-갓."
+   },
+   {
+    "verses": "Num.32.4",
+    "question_ko": "MT הכה(\"치다\"), 열어 본 칠십인역 παραδέδωκε(\"넘겨주다\")."
+   },
+   {
+    "verses": "Num.32.7",
+    "question_ko": "케티브 תנואון / 케레 תניאון. 뜻은 거의 같다."
+   },
+   {
+    "verses": "Num.32.11",
+    "question_ko": "열어 본 칠십인역에는 οἱ ἐπιστάμενοι τὸ ἀγαθὸν καὶ τὸ κακὸν이 더 있다."
+   },
+   {
+    "verses": "Num.32.12",
+    "question_ko": "MT הקנזי, 열어 본 칠십인역 ὁ διακεχωρισμένος."
+   },
+   {
+    "verses": "Num.32.14",
+    "question_ko": "MT תרבות, 열어 본 칠십인역 σύντριμμα(\"부스러기, 파멸\")."
+   },
+   {
+    "verses": "Num.32.15",
+    "question_ko": "MT \"이 온 백성을 망하게 하다\", 열어 본 칠십인역 ἀνομήσετε εἰς ὅλην τὴν συναγωγὴν ταύτην(\"이 온 회중에게 불법을 행하다\")."
+   },
+   {
+    "verses": "Num.32.17",
+    "question_ko": "MT חשים, 열어 본 칠십인역 προφυλακὴν."
+   }
+  ],
+  "witnesses_opened": [
+   {
+    "name": "OSHB morphhb Num.xml (WLC 4.20)",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/3d15126fb1ef74867fc1434be1942e837932691f/wlc/Num.xml",
+    "accessed_utc": "2027-01-01T13:32:46.913807+00:00",
+    "excerpt": "Num.32.3 עטרות ודיבן ויעזר ונמרה וחשבון ואלעלה ושבם ונבו ובען ; Num.32.7 ולמה תנואון את לב בני ישראל מעבר אל הארץ אשר נתן להם יהוה ; Num.32.14 והנה קמתם תחת אבתיכם תרבות אנשים חטאים לספות עוד על חרון אף יהוה אל ישראל ; Num.32.17 ואנחנו נחלץ חשים לפני בני ישראל עד אשר אם הביאנם אל מקומם וישב טפנו בערי המבצר מפני ישבי הארץ ; Num.32.19 כי לא ננחל אתם מעבר לירדן והלאה כי באה נחלתנו אלינו מעבר הירדן מזרחה (accents and vowels omitted)",
+    "via": "packet written by tools/church_next.py (pinned commit)"
+   },
+   {
+    "name": "Septuagint Greek text, Num 32 (ebible.org \"grcbrent\", Brenton edition Greek text)",
+    "url": "https://ebible.org/grcbrent/NUM32.htm",
+    "accessed_utc": "2027-01-01T13:31:57Z",
+    "excerpt": "2 οἱ υἱοὶ Ῥουβὴν καὶ οἱ υἱοὶ Γὰδ ; 4 τὴν γῆν ἣν παραδέδωκε Κύριος ; 11 ἀπὸ εἰκοσαετοῦς καὶ ἐπάνω, οἱ ἐπιστάμενοι τὸ ἀγαθὸν καὶ τὸ κακὸν ; 12 Χάλεβ υἱὸς Ἰεφοννὴ ὁ διακεχωρισμένος ; 14 σύντριμμα ἀνθρώπων ἁμαρτωλῶν ; 15 ἀνομήσετε εἰς ὅλην τὴν συναγωγὴν ταύτην ; 17 ἐνοπλισάμενοι προφυλακὴν πρότεροι τῶν υἱῶν Ἰσραὴλ",
+    "via": "direct download in this session (one page per chapter, reused for every unit of the chapter)"
+   }
+  ],
+  "assessment_ko": "모든 절에서 MT를 따르고 7절은 케레를 따른다. 11절의 칠십인역 긴 읽기는 비슷한 본문에서 온 것일 수 있어 각주에만 둔다. 14절과 15절의 차이는 이문 목록에만 적는다.",
+  "access_gaps_ko": "BHS/BHQ 비평 장치, 괴팅겐 칠십인역 비평판, 사마리아 오경, 사해 사본, 타르굼·페쉬타, 불가타, 레닌그라드 사본 사진은 확인하지 않았다. 칠십인역은 브렌턴판 본문 한 가지만 보았다."
+ },
+ "verses": [
+  {
+   "id": "Num.32.1",
+   "hebrew_sha256": "c2d8ee24421978623989a0b8e470a3ce13ca3dfebe963d7b1193a6a70c5624ba",
+   "translations": {
+    "ko": "르우벤 자손과 갓 자손에게는 가축 떼가 많았는데, 매우 큰 떼였다. 그들이 야셀 땅과 길르앗 땅을 보니, 그곳은 가축을 칠 만한 곳이었다.",
+    "en": "Now the sons of Reuben and the sons of Gad had many herds of livestock, a very great number. And they saw the land of Jazer and the land of Gilead, and look, the place was a place for livestock."
+   },
+   "reason_ko": "מקנה=가축, 가축 떼/livestock으로 이 단원에서 같게 옮긴다. 야셀은 21:32과 같게 적었다.",
+   "strongest_objection_ko": "הנה(\"보라\")를 한국어는 \"보니\"로 녹였다.",
+   "current_opinion_ko": "영어는 \"look\"으로 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.2",
+   "hebrew_sha256": "c0d618b9490d7646197a6a92a1904a23020a39641ab89ec3a41337c34e7c7946",
+   "translations": {
+    "ko": "갓 자손과 르우벤 자손이 와서 모세와 제사장 엘르아살과 회중의 지도자들에게 말하였다.",
+    "en": "So the sons of Gad and the sons of Reuben came and said to Moses and to Eleazar the priest and to the leaders of the congregation,"
+   },
+   "reason_ko": "1절과 달리 갓이 르우벤보다 먼저 나온다. 히브리어 순서를 따랐다.",
+   "strongest_objection_ko": "두 순서를 하나로 맞추면 읽기 쉽다.",
+   "current_opinion_ko": "맞추지 않는다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 르우벤이 먼저 나온다.",
+     "en": "The Septuagint text consulted names Reuben first."
+    }
+   ]
+  },
+  {
+   "id": "Num.32.3",
+   "hebrew_sha256": "08977df1e90cf6e25eb8fb668251715c9ff94ce286ec9f501d652a2bc2bf155f",
+   "translations": {
+    "ko": "\"아다롯과 디본과 야셀과 니므라와 헤스본과 엘르알레와 스밤과 느보와 브온,",
+    "en": "\"Ataroth and Dibon and Jazer and Nimrah and Heshbon and Elealeh and Sebam and Nebo and Beon,"
+   },
+   "reason_ko": "아홉 성읍의 이름이다. 문장은 4절로 이어진다. 헤스본과 디본은 21:30과 같게 적었다.",
+   "strongest_objection_ko": "스밤은 38절의 십마, 브온은 38절의 바알므온과 같은 곳으로 보는 견해가 있다.",
+   "current_opinion_ko": "이 절의 히브리어 꼴대로 적고 맞추지 않는다.",
+   "reconsider_if_ko": "34-38절의 이름과 함께 살핀다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.4",
+   "hebrew_sha256": "b6da57d05b482e7ade4cca7266ca462f2a90321a083a17c391acd674a70730e6",
+   "translations": {
+    "ko": "곧 여호와께서 이스라엘 회중 앞에서 치신 땅은 가축을 칠 만한 땅이고, 당신의 종들에게는 가축이 있습니다.\"",
+    "en": "the land that YHWH struck before the congregation of Israel is a land for livestock, and your servants have livestock.\""
+   },
+   "reason_ko": "\"땅을 치다\"는 그 땅 주민을 이기게 하셨다는 뜻이다. 글자대로 두었다.",
+   "strongest_objection_ko": "הכה를 \"정복하다\"로 풀 수 있다.",
+   "current_opinion_ko": "풀지 않고 \"치다/strike\"로 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"치신\" 대신 \"넘겨주신\"으로 되어 있다.",
+     "en": "The Septuagint text consulted has \"delivered up\" instead of \"struck.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.32.5",
+   "hebrew_sha256": "bbbae384423a593ad0f47c6d25660dfa505af0187d9a0c2b9f1568c26737feba",
+   "translations": {
+    "ko": "그들이 또 말하였다. \"저희가 당신의 눈에 은혜를 입었다면, 이 땅을 당신의 종들에게 소유지로 주십시오. 저희가 요단을 건너지 않게 해 주십시오.\"",
+    "en": "And they said, \"If we have found favor in your eyes, let this land be given to your servants as a holding. Do not make us cross the Jordan.\""
+   },
+   "reason_ko": "\"눈에 은혜를 입다\"는 11:11, 15과 같고 אחזה=소유지/holding이다. 2절에 이어 \"말하였다\"가 다시 나온다.",
+   "strongest_objection_ko": "יתן은 수동형(\"주어지게 하십시오\")이다.",
+   "current_opinion_ko": "한국어는 능동으로 풀고 영어는 수동을 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.6",
+   "hebrew_sha256": "724bef7f214462e322d16189815ca41def30fc3947a93e875b82275059ae4eeb",
+   "translations": {
+    "ko": "모세가 갓 자손과 르우벤 자손에게 말하였다. \"너희 형제들은 싸우러 가는데, 너희는 여기 머물러 있겠다는 것이냐?",
+    "en": "And Moses said to the sons of Gad and to the sons of Reuben, \"Shall your brothers go to the war while you sit here?"
+   },
+   "reason_ko": "꾸짖는 물음이다. ישב는 \"앉다, 머물다\"이다.",
+   "strongest_objection_ko": "한국어 \"-겠다는 것이냐\"는 꾸짖는 어조를 조금 더한다.",
+   "current_opinion_ko": "물음 꼴을 살린다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.7",
+   "hebrew_sha256": "6d1bf6f037aa3a89324136a0e8aa49fc91f70e680992243cc5bd38629bec01e5",
+   "translations": {
+    "ko": "그런데 어찌하여 너희는 이스라엘 자손의 마음을 꺾어, 여호와께서 그들에게 주신 땅으로 건너가지 못하게 하느냐?",
+    "en": "And why do you discourage the heart of the children of Israel from crossing over into the land that YHWH has given them?"
+   },
+   "reason_ko": "הניא לב는 글자대로 \"마음을 막다\"이며 \"마음을 꺾다/discourage the heart\"로 옮겼다. 30장의 הניא(\"막다\")와 같은 동사이다.",
+   "strongest_objection_ko": "30장과 같은 말로 옮기면 이어짐이 보이나 \"마음을 막다\"는 어색하다.",
+   "current_opinion_ko": "뜻이 통하는 말을 쓰고 어근은 여기에 밝힌다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [],
+   "hard_points_ko": "케티브 תנואון과 케레 תְּנִיאוּן이 다르다. 케티브는 같은 어근 נוא의 다른 꼴(칼형)로 볼 수 있으며 뜻은 거의 같다. 케레를 따랐다."
+  },
+  {
+   "id": "Num.32.8",
+   "hebrew_sha256": "509ad30d578f671fd0655390a58f1e2470b6c971ba694d834bcca43b20d0a353",
+   "translations": {
+    "ko": "내가 가데스바네아에서 너희의 조상들을 보내어 그 땅을 보게 하였을 때에, 그들이 그렇게 하였다.",
+    "en": "This is what your fathers did when I sent them from Kadesh-barnea to see the land."
+   },
+   "reason_ko": "אבות=조상들/fathers이며 13-14장의 일이다. ראה를 \"보다\"로 옮겼다(13장의 תור \"살펴보다\"와 다른 말).",
+   "strongest_objection_ko": "이들은 바로 앞 세대이므로 \"아버지들\"로도 옮길 수 있다.",
+   "current_opinion_ko": "14:23의 \"조상들\"과 같은 말을 쓴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.9",
+   "hebrew_sha256": "fdb5d901b715a1702726cf198620096f1fcf3657325b83188c79764000671db1",
+   "translations": {
+    "ko": "그들은 에스골 골짜기까지 올라가 그 땅을 보고는, 이스라엘 자손의 마음을 꺾어, 여호와께서 그들에게 주신 땅에 들어가지 못하게 하였다.",
+    "en": "They went up as far as the Valley of Eshcol and saw the land, and they discouraged the heart of the children of Israel, so that they would not go into the land that YHWH had given them."
+   },
+   "reason_ko": "에스골 골짜기는 13:23과 같게 적었다. \"마음을 꺾다\"는 7절과 같은 말이다.",
+   "strongest_objection_ko": "לבלתי בא는 결과(\"들어가지 못하게\")로도 목적으로도 볼 수 있다.",
+   "current_opinion_ko": "결과와 목적을 모두 담을 수 있는 말로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.10",
+   "hebrew_sha256": "9db95c676538b64a36e61b487175f18a8cd819220a7904bafca464dcc79f85ef",
+   "translations": {
+    "ko": "그날 여호와께서 노하여 맹세하셨다.",
+    "en": "And the anger of YHWH burned on that day, and he swore, saying,"
+   },
+   "reason_ko": "חרה אף는 25:3과 같이 ko \"노하다\", en \"anger burned\"로 옮겼다.",
+   "strongest_objection_ko": "한국어는 \"타오르다\"의 그림을 드러내지 않는다.",
+   "current_opinion_ko": "앞의 번역과 같은 방식으로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.11",
+   "hebrew_sha256": "73b1f1e3fc4fae7d0f9ebe188085bad833d65d219e9ba38ccdc5b7ef983aaa99",
+   "translations": {
+    "ko": "'이집트에서 올라온 사람들 가운데 스무 살 이상인 자들은, 내가 아브라함과 이삭과 야곱에게 맹세한 땅을 결코 보지 못할 것이다. 그들이 나를 온전히 따르지 않았기 때문이다.",
+    "en": "'The men who came up from Egypt, from twenty years old and up, shall never see the ground that I swore to Abraham, to Isaac and to Jacob, because they have not followed me fully,"
+   },
+   "reason_ko": "\"만일 … 본다면\"(אם יראו)은 맹세의 꼴로 강한 부정이다. מלא אחרי는 14:24과 같이 \"온전히 따르다/follow fully\"이다.",
+   "strongest_objection_ko": "אדמה는 앞의 ארץ(\"땅\")와 다른 말인데 한국어는 모두 \"땅\"이다.",
+   "current_opinion_ko": "영어는 \"ground\"로 구별한다.",
+   "reconsider_if_ko": "14:23-24의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"스무 살 이상인\" 뒤에 \"좋은 것과 나쁜 것을 아는\"이 더 있다.",
+     "en": "After \"from twenty years old and up\" the Septuagint text consulted adds \"who know good and evil.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.32.12",
+   "hebrew_sha256": "354bfef3c05c57300fa50225e32213848d90ca499c96b591618cbc012dc4a2df",
+   "translations": {
+    "ko": "다만 그니스 사람 여분네의 아들 갈렙과 눈의 아들 여호수아는 볼 것이다. 그들은 여호와를 온전히 따랐기 때문이다.'",
+    "en": "except Caleb son of Jephunneh the Kenizzite and Joshua son of Nun, because they have followed YHWH fully.'"
+   },
+   "reason_ko": "한국어의 \"볼 것이다\"는 \"~ 말고는\"(בלתי)을 풀어 쓴 보충이다. 이름은 14:30, 26:65과 같게 적었다.",
+   "strongest_objection_ko": "\"여호와를\"이라고 삼인칭으로 말하므로 맹세가 11절에서 끝나고 이 절은 모세의 말일 수도 있다.",
+   "current_opinion_ko": "문장이 이어지므로 따옴표 안에 둔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "열어 본 칠십인역에는 \"그니스 사람\" 대신 \"따로 구별된 이\"로 되어 있다.",
+     "en": "The Septuagint text consulted has \"the one set apart\" instead of \"the Kenizzite.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.32.13",
+   "hebrew_sha256": "e7067b51dcf0e715619e601297f3ebb129cde4a2bc19be9599d5baa891357dba",
+   "translations": {
+    "ko": "여호와께서 이스라엘에게 노하셔서, 여호와의 눈에 악한 일을 한 그 세대가 모두 없어질 때까지, 그들을 사십 년 동안 광야에서 떠돌게 하셨다.",
+    "en": "And the anger of YHWH burned against Israel, and he made them wander in the wilderness for forty years, until the whole generation that had done evil in the eyes of YHWH had come to an end."
+   },
+   "reason_ko": "תמם=없어지다, 끝이 나다/come to an end는 14:33, 35과 같다. הניע는 \"흔들리게 하다, 떠돌게 하다\"이다.",
+   "strongest_objection_ko": "הניע를 \"이리저리 흔들다\"로 옮기면 그림이 더 강하다.",
+   "current_opinion_ko": "사십 년 동안의 일이므로 \"떠돌게 하다\"로 옮긴다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.14",
+   "hebrew_sha256": "6bb818d8c33c6ce26fb104182163c9123024be1bf5b223d1cc8ed44b4b3a0394",
+   "translations": {
+    "ko": "보아라, 너희가 죄인들의 떼가 되어 너희 조상들을 대신하여 일어나, 이스라엘을 향한 여호와의 타오르는 진노를 더욱 더하려 하고 있다.",
+    "en": "And look, you have risen up in the place of your fathers, a brood of sinful men, to add still more to the burning anger of YHWH against Israel."
+   },
+   "reason_ko": "חרון אף는 25:4과 같이 \"타오르는 진노/burning anger\"이다. תרבות는 구약에 여기만 나오는 말로 \"불어난 무리, 자란 새끼들\"의 뜻으로 보았다.",
+   "strongest_objection_ko": "תרבות의 뜻이 확실하지 않다. ko \"떼\"와 en \"brood\"는 느낌이 조금 다르다.",
+   "current_opinion_ko": "얕잡는 말이라는 점을 살려 옮기고 각주로 알린다.",
+   "reconsider_if_ko": "תרבות의 뜻을 밝히는 증거를 확인하면 다시 본다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"떼\"로 옮긴 히브리어 낱말은 구약에 여기만 나와 뜻이 확실하지 않다.",
+     "en": "The Hebrew word rendered \"brood\" occurs only here in the Hebrew Bible, and its meaning is uncertain."
+    }
+   ]
+  },
+  {
+   "id": "Num.32.15",
+   "hebrew_sha256": "57c203dac14f132fb7df3c8fb2e8f0c403ca52640353a7c655b19791a716d42c",
+   "translations": {
+    "ko": "너희가 그를 따르지 않고 돌아서면, 그가 이 백성을 다시 광야에 버려두실 것이고, 너희는 이 온 백성을 망하게 할 것이기 때문이다.\"",
+    "en": "For if you turn back from following him, he will once more leave them in the wilderness, and you will destroy all this people.\""
+   },
+   "reason_ko": "\"따르지 않고 돌아서다\"는 14:43과 같은 말이다. 히브리어는 \"그를(להניחו) 광야에 버려두다\"로 단수이며 백성을 가리킨다.",
+   "strongest_objection_ko": "להניחו의 \"그\"를 한국어는 \"이 백성\", 영어는 \"them\"으로 풀었다.",
+   "current_opinion_ko": "가리키는 바가 분명하므로 풀어 옮긴다.",
+   "reconsider_if_ko": "14:43의 채택 번역이 달라지면 맞춘다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.16",
+   "hebrew_sha256": "d1e9899119713619c52ff4c7ce5245ab0a7e557d939dc712b079cbbee4d06444",
+   "translations": {
+    "ko": "그들이 그에게 다가와 말하였다. \"저희가 여기에 저희 가축을 위하여 양 우리를 짓고, 저희 어린것들을 위하여 성읍들을 세우겠습니다.",
+    "en": "Then they came up to him and said, \"We will build sheepfolds here for our livestock, and towns for our little ones."
+   },
+   "reason_ko": "טף=어린것들/little ones이다. 동사 בנה 하나를 한국어는 \"짓다\"와 \"세우다\"로 나누어 썼다.",
+   "strongest_objection_ko": "טף는 아내까지 포함한 식구를 뜻할 수도 있다. 26절에는 아내들이 따로 나온다.",
+   "current_opinion_ko": "26절과 구별되도록 \"어린것들\"로 옮긴다.",
+   "reconsider_if_ko": "24, 26절과 함께 살핀다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.17",
+   "hebrew_sha256": "e4fd2653d760c62729e914bed34252df1254c00da49700dfb75c690d046d180f",
+   "translations": {
+    "ko": "그러나 저희는 서둘러 무장하고, 이스라엘 자손을 그들의 자리로 데려다줄 때까지 그들 앞에서 가겠습니다. 저희 어린것들은 이 땅의 주민들 때문에 요새 성읍들에 머물 것입니다.",
+    "en": "But we ourselves will arm in haste and go before the children of Israel, until we have brought them to their place; and our little ones shall live in the fortified towns because of the inhabitants of the land."
+   },
+   "reason_ko": "נחלץ=무장하다/arm(31:3, 5과 같은 어근), חשים은 \"서두르는\"으로 보았다. \"가다\"는 보충한 말이다.",
+   "strongest_objection_ko": "חשים을 חמשים(\"전투 대열을 이루어\")으로 고쳐 읽는 견해가 있다. 열어 본 칠십인역의 \"앞선 파수대로\"도 다른 읽기를 비칠 수 있다.",
+   "current_opinion_ko": "히브리어 글자를 바꾸지 않고 각주로 알린다.",
+   "reconsider_if_ko": "חמשים으로 읽는 히브리어 증거를 확인하면 다시 본다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"서둘러\"로 옮긴 히브리어 낱말은 여기서 뜻이 확실하지 않다. 열어 본 칠십인역에는 \"앞선 파수대로\"로 되어 있다.",
+     "en": "The Hebrew word rendered \"in haste\" is uncertain here; the Septuagint text consulted has \"as an advance guard.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.32.18",
+   "hebrew_sha256": "5f103d47b611285c6a0bbe6da1e0518833a4a79cb7285541fc80c8baddbf6244",
+   "translations": {
+    "ko": "이스라엘 자손이 저마다 자기 상속 재산을 받을 때까지, 저희는 저희 집으로 돌아가지 않겠습니다.",
+    "en": "We will not return to our houses until the children of Israel have each received his inheritance."
+   },
+   "reason_ko": "התנחל은 \"상속 재산으로 차지하다\"이며 נחלה=상속 재산/inheritance와 한 어근이다.",
+   "strongest_objection_ko": "영어 \"each received his inheritance\"는 동사와 명사가 같은 어근임을 드러내지 않는다.",
+   "current_opinion_ko": "뜻이 통하는 쪽을 택한다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.19",
+   "hebrew_sha256": "5deb430400ad0ecb67e636470575ebeb1a99eb48d8f44f3fafe9a7982d87ab61",
+   "translations": {
+    "ko": "저희는 요단 저쪽과 그 너머에서는 그들과 함께 상속받지 않겠습니다. 저희의 상속 재산은 요단 이쪽 해 뜨는 쪽에서 저희에게 돌아왔기 때문입니다.\"",
+    "en": "For we will not inherit with them on the other side of the Jordan and beyond, because our inheritance has come to us on this side of the Jordan, toward the sunrise.\""
+   },
+   "reason_ko": "히브리어는 두 번 거의 같은 말(מעבר לירדן / מעבר הירדן, \"요단 건너편\")을 쓴다. 첫머리의 כי는 뒤의 \"때문입니다\"와 겹쳐 한국어에서 옮기지 않았다. 앞은 서쪽, 뒤는 \"해 뜨는 쪽\"이라는 말이 붙어 동쪽이다. \"해 뜨는 쪽/toward the sunrise\"는 21:11과 같다.",
+   "strongest_objection_ko": "같은 말을 \"저쪽\"과 \"이쪽\"으로 나누어 옮긴 것은 뜻풀이이다.",
+   "current_opinion_ko": "그대로 두면 뜻이 통하지 않으므로 나누고 각주로 알린다.",
+   "reconsider_if_ko": "32절과 34:15의 번역과 맞춘다.",
+   "footnote_candidates": [
+    {
+     "ko": "\"요단 저쪽\"과 \"요단 이쪽\"은 히브리어에서 사실상 같은 말(\"요단 건너편\")이다.",
+     "en": "\"The other side of the Jordan\" and \"this side of the Jordan\" render virtually the same Hebrew expression, \"across the Jordan.\""
+    }
+   ]
+  },
+  {
+   "id": "Num.32.20",
+   "hebrew_sha256": "bd1a256a4b241931cc7ad4adc5b819a849ade3bd67b45aff4f34be2f2402b5e8",
+   "translations": {
+    "ko": "모세가 그들에게 말하였다. \"너희가 이 일을 하면, 곧 너희가 여호와 앞에서 싸우러 나가려고 무장하고,",
+    "en": "And Moses said to them, \"If you do this thing, if you arm yourselves before YHWH for the war,"
+   },
+   "reason_ko": "조건을 나타내는 말(אם)이 두 번 나온다. 문장은 21-22절로 이어진다.",
+   "strongest_objection_ko": "히브리어 문장을 여기서 끊을 수도 있다.",
+   "current_opinion_ko": "22절의 \"그 뒤에\"까지 이어지는 조건으로 본다.",
+   "reconsider_if_ko": "22절을 옮길 때 이어짐을 다시 확인한다.",
+   "footnote_candidates": []
+  },
+  {
+   "id": "Num.32.21",
+   "hebrew_sha256": "6ed29b45368bd02cb3dd9685e28ac548f1a1cd026074b78137d702000e66fd84",
+   "translations": {
+    "ko": "너희 가운데 무장한 사람이 모두 여호와 앞에서 요단을 건너가, 그분이 자기 원수들을 자기 앞에서 쫓아내실 때까지 있고,",
+    "en": "and every armed man of you crosses the Jordan before YHWH, until he has driven out his enemies from before him,"
+   },
+   "reason_ko": "20절의 조건이 이어지고 문장은 22절에서 끝난다. הוריש는 \"쫓아내다/drive out\"로 21:32과 같다.",
+   "strongest_objection_ko": "\"그\"를 여호와가 아니라 무장한 사람으로 볼 수도 있다.",
+   "current_opinion_ko": "바로 앞의 여호와로 보고, 한국어는 \"그분\"으로 밝혔다.",
+   "reconsider_if_ko": "없음.",
+   "footnote_candidates": [
+    {
+     "ko": "\"그분\"은 여호와를 가리키는 것으로 보았으나, 히브리어로는 무장한 사람을 가리킬 수도 있다.",
+     "en": "\"He\" is taken as YHWH; the Hebrew could also refer to the armed man."
+    }
+   ],
+   "hard_points_ko": "문장이 이 절에서 끝나지 않고 다음 절(다음 단원)로 이어진다. 한국어의 \"있고\"는 문장을 잇기 위한 보충이다."
+  }
+ ],
+ "self_review": [
+  {
+   "reviewer": "goldfish A (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "32:19 \"요단 건너편\" 두 말이 꼭 같지는 않음",
+    "32:19 ko 첫 כי가 빠짐",
+    "32:15 ko 첫 כי가 빠짐",
+    "32:16 ko \"모세에게\""
+   ],
+   "fixed": [
+    "노트와 각주를 고침",
+    "생략한 까닭을 밝힘",
+    "\"때문이다\"로 살림",
+    "\"그에게\"로 고침"
+   ]
+  },
+  {
+   "reviewer": "goldfish B (fresh Claude subagent, same model family; given only packet + dossier)",
+   "kind_ko": "Claude 자체 검토. GPT/Gemini 독립 검토가 아님.",
+   "findings_ko": [
+    "32:11 각주의 인용이 번역문과 다름",
+    "32:19 두 말이 꼭 같지는 않음",
+    "32:15, 19 ko כי",
+    "32:14 각주와 노트가 다름",
+    "32:4 en 쉼표",
+    "32:7 ko 접속사"
+   ],
+   "fixed": [
+    "고침",
+    "고침",
+    "15절은 살리고 19절은 까닭을 밝힘",
+    "맞춤",
+    "뺌",
+    "더함"
+   ]
+  }
+ ]
+}
